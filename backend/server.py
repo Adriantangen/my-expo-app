@@ -13,7 +13,7 @@ from datetime import datetime, timezone, timedelta
 import bcrypt
 from jose import jwt, JWTError
 import httpx
-from openai import OpenAI
+from emergentintegrations.llm.chat import LlmChat, UserMessage
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
@@ -28,45 +28,27 @@ JWT_SECRET_KEY = os.environ.get('JWT_SECRET_KEY', 'default_secret_key')
 JWT_ALGORITHM = os.environ.get('JWT_ALGORITHM', 'HS256')
 JWT_ACCESS_TOKEN_EXPIRE_MINUTES = int(os.environ.get('JWT_ACCESS_TOKEN_EXPIRE_MINUTES', 10080))
 
-# OpenAI Configuration
+# AI Configuration using Emergent Integrations
 EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY')
-AI_GATEWAY_URL = "https://ai-gateway.emergentagi.com/v1/chat/completions"
 
-import requests
-import urllib3
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
-
-def call_ai_gateway(messages: list, max_tokens: int = 500, temperature: float = 0.7):
-    """Call AI gateway directly using requests with SSL verification disabled"""
+async def call_ai_with_emergent(system_message: str, user_message: str, max_tokens: int = 500) -> Optional[str]:
+    """Call AI using emergentintegrations library"""
     if not EMERGENT_LLM_KEY:
+        logger.warning("EMERGENT_LLM_KEY not configured")
         return None
     
     try:
-        response = requests.post(
-            AI_GATEWAY_URL,
-            headers={
-                "Content-Type": "application/json",
-                "Authorization": f"Bearer {EMERGENT_LLM_KEY}"
-            },
-            json={
-                "model": "gpt-4o",
-                "messages": messages,
-                "max_tokens": max_tokens,
-                "temperature": temperature
-            },
-            verify=False,
-            timeout=60
-        )
+        chat = LlmChat(
+            api_key=EMERGENT_LLM_KEY,
+            session_id=f"therapy-{uuid.uuid4().hex[:8]}",
+            system_message=system_message
+        ).with_model("openai", "gpt-4o")
         
-        if response.status_code == 200:
-            data = response.json()
-            return data["choices"][0]["message"]["content"]
-        else:
-            logger.error(f"AI Gateway error: {response.status_code} - {response.text}")
-            return None
+        msg = UserMessage(text=user_message)
+        response = await chat.send_message(msg)
+        return response
     except Exception as e:
-        logger.error(f"AI Gateway request failed: {e}")
-        # Return fallback response when AI is unavailable
+        logger.error(f"AI request failed: {e}")
         return None
 
 # Fallback reflections for when AI is unavailable
