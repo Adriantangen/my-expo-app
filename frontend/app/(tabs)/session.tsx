@@ -372,9 +372,9 @@ export default function SessionScreen() {
         {renderStep()}
 
         <View style={styles.footer}>
-          {step < 5 ? (
+          {step < 6 ? (
             <>
-              {step === 4 && (
+              {(step === 4 || step === 5) && (
                 <TouchableOpacity
                   style={styles.skipButton}
                   onPress={handleNext}
