@@ -201,10 +201,11 @@ export default function SessionScreen() {
 
   const resetForm = () => {
     setStep(1);
-    setSituation('');
+    setHowAreYou('');
     setSelectedFeelings([]);
     setThoughts('');
     setBodySensations('');
+    setWhyFeelThisWay('');
     setReflection('');
     setExercise('');
     setEntryId(null);
