@@ -294,14 +294,14 @@ const styles = StyleSheet.create({
     marginBottom: spacing.xl,
   },
   greeting: {
-    fontSize: typography.sizes.lg,
-    color: colors.text.secondary,
-    fontWeight: typography.weights.medium,
-  },
-  userName: {
-    fontSize: typography.sizes['3xl'],
+    fontSize: typography.sizes['2xl'],
     color: colors.text.primary,
     fontWeight: typography.weights.bold,
+  },
+  greetingSub: {
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
+    marginTop: spacing.xs,
   },
   profileButton: {
     padding: spacing.xs,
