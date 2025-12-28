@@ -30,10 +30,16 @@ JWT_ACCESS_TOKEN_EXPIRE_MINUTES = int(os.environ.get('JWT_ACCESS_TOKEN_EXPIRE_MI
 
 # OpenAI Configuration
 EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY')
-openai_client = OpenAI(
-    api_key=EMERGENT_LLM_KEY,
-    base_url="https://ai-gateway.emergentagi.com/v1"
-) if EMERGENT_LLM_KEY else None
+openai_client = None
+if EMERGENT_LLM_KEY:
+    import httpx
+    # Create custom httpx client to handle SSL issues
+    http_client = httpx.Client(verify=False, timeout=60.0)
+    openai_client = OpenAI(
+        api_key=EMERGENT_LLM_KEY,
+        base_url="https://ai-gateway.emergentagi.com/v1",
+        http_client=http_client
+    )
 
 app = FastAPI()
 api_router = APIRouter(prefix="/api")
