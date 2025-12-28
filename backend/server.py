@@ -30,16 +30,43 @@ JWT_ACCESS_TOKEN_EXPIRE_MINUTES = int(os.environ.get('JWT_ACCESS_TOKEN_EXPIRE_MI
 
 # OpenAI Configuration
 EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY')
-openai_client = None
-if EMERGENT_LLM_KEY:
-    import httpx
-    # Create custom httpx client to handle SSL issues
-    http_client = httpx.Client(verify=False, timeout=60.0)
-    openai_client = OpenAI(
-        api_key=EMERGENT_LLM_KEY,
-        base_url="https://ai-gateway.emergentagi.com/v1",
-        http_client=http_client
-    )
+AI_GATEWAY_URL = "https://ai-gateway.emergentagi.com/v1/chat/completions"
+
+import requests
+import urllib3
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
+def call_ai_gateway(messages: list, max_tokens: int = 500, temperature: float = 0.7):
+    """Call AI gateway directly using requests with SSL verification disabled"""
+    if not EMERGENT_LLM_KEY:
+        return None
+    
+    try:
+        response = requests.post(
+            AI_GATEWAY_URL,
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {EMERGENT_LLM_KEY}"
+            },
+            json={
+                "model": "gpt-4o",
+                "messages": messages,
+                "max_tokens": max_tokens,
+                "temperature": temperature
+            },
+            verify=False,
+            timeout=60
+        )
+        
+        if response.status_code == 200:
+            data = response.json()
+            return data["choices"][0]["message"]["content"]
+        else:
+            logger.error(f"AI Gateway error: {response.status_code} - {response.text}")
+            return None
+    except Exception as e:
+        logger.error(f"AI Gateway request failed: {e}")
+        return None
 
 app = FastAPI()
 api_router = APIRouter(prefix="/api")
