@@ -711,6 +711,64 @@ async def save_ai_content(entry_id: str, request: Request, current_user: User = 
     )
     return DiaryEntry(**entry)
 
+# ==================== LIFE ENTRIES ENDPOINTS ====================
+
+class LifeEntryCreate(BaseModel):
+    area_id: str
+    entry: str
+
+class LifeEntry(BaseModel):
+    entry_id: str
+    user_id: str
+    area_id: str
+    entry: str
+    created_at: datetime
+    updated_at: datetime
+
+@api_router.get("/life", response_model=List[LifeEntry])
+async def get_life_entries(current_user: User = Depends(require_auth)):
+    entries = await db.life_entries.find(
+        {"user_id": current_user.user_id},
+        {"_id": 0}
+    ).to_list(100)
+    return [LifeEntry(**entry) for entry in entries]
+
+@api_router.post("/life", response_model=LifeEntry)
+async def create_or_update_life_entry(entry_data: LifeEntryCreate, current_user: User = Depends(require_auth)):
+    now = datetime.now(timezone.utc)
+    
+    # Check if entry exists for this area
+    existing = await db.life_entries.find_one(
+        {"user_id": current_user.user_id, "area_id": entry_data.area_id},
+        {"_id": 0}
+    )
+    
+    if existing:
+        # Update existing entry
+        await db.life_entries.update_one(
+            {"user_id": current_user.user_id, "area_id": entry_data.area_id},
+            {"$set": {"entry": entry_data.entry, "updated_at": now}}
+        )
+        entry_id = existing["entry_id"]
+    else:
+        # Create new entry
+        entry_id = f"life_{uuid.uuid4().hex[:12]}"
+        entry_doc = {
+            "entry_id": entry_id,
+            "user_id": current_user.user_id,
+            "area_id": entry_data.area_id,
+            "entry": entry_data.entry,
+            "created_at": now,
+            "updated_at": now
+        }
+        await db.life_entries.insert_one(entry_doc)
+    
+    entry = await db.life_entries.find_one(
+        {"user_id": current_user.user_id, "area_id": entry_data.area_id},
+        {"_id": 0}
+    )
+    return LifeEntry(**entry)
+
 # ==================== ROOT ====================
 
 @api_router.get("/")
