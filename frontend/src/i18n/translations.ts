@@ -97,12 +97,37 @@ export const translations = {
     personalGrowth: "Personlig utvikling",
     howIsThisArea: "Hvordan er det med dette området i livet ditt nå?",
     
-    // Chat
-    chatWithTherapist: "Chat med terapeut",
-    therapistAvailable: "Terapeut tilgjengelig",
-    therapistUnavailable: "Terapeut ikke tilgjengelig",
-    aiResponding: "AI svarer",
+    // Chat - AI only
+    chat: "Chat",
+    aiChat: "AI Veileder",
+    guidanceAndReflection: "Veiledning og refleksjon",
+    notHealthcare: "Dette er ikke helsehjelp. For veiledning og refleksjon.",
+    chatWelcomeAI: "Hei! Jeg er her for å lytte og støtte deg med veiledning og refleksjon. Fortell meg gjerne hvordan du har det.",
+    chatAIFallback: "Jeg forstår at dette er viktig for deg. Kan du fortelle meg mer?",
     typeMessage: "Skriv en melding...",
+    typing: "Skriver...",
+    
+    // Crisis support
+    crisisResponse: "Jeg hører deg, og det du føler er viktig. Det høres ut som du har det veldig vanskelig akkurat nå. Jeg vil anbefale deg å snakke med noen som kan hjelpe:",
+    crisisReminder: "Du er ikke alene. Det finnes hjelp, og det er modige å be om den.",
+    weCarAboutYou: "Vi bryr oss om deg",
+    crisisModalText: "Det du føler er viktig. Vennligst ta kontakt med en av disse hjelpetelefonene for å snakke med noen som kan hjelpe.",
+    iUnderstand: "Jeg forstår",
+    importantInfo: "Viktig informasjon",
+    
+    // Understanding section
+    understanding: "Forståelse",
+    learnAboutMentalHealth: "Lær mer om mental helse",
+    depression: "Depresjon",
+    anxiety: "Angst",
+    thoughtPatterns: "Tankemønstre",
+    coping: "Mestring",
+    selfEsteem: "Selvfølelse",
+    stress: "Stress",
+    readMore: "Les mer",
+    understandingDisclaimer: "Denne informasjonen er kun for generell kunnskap og erstatter ikke profesjonell rådgivning eller behandling.",
+    seekHelpIfNeeded: "Hvis du sliter, ikke nøl med å søke profesjonell hjelp. Du fortjener støtte.",
+    
     send: "Send",
     
     // Notes
