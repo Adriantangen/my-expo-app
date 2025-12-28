@@ -165,7 +165,6 @@ export const translations = {
     sendFeedback: "Send tilbakemelding",
     feedbackDescription: "Vi setter pris på din tilbakemelding! Del gjerne tanker, forslag eller problemer du har opplevd.",
     feedbackPlaceholder: "Skriv din tilbakemelding her...",
-    send: "Send",
     feedbackSent: "Tilbakemelding sendt",
     feedbackThanks: "Takk for din tilbakemelding! Vi leser alle meldinger.",
     feedbackError: "Kunne ikke sende tilbakemelding. Prøv igjen senere.",
