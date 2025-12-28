@@ -53,36 +53,36 @@ const DAILY_QUOTES = [
 ];
 
 // Friendly greetings based on time of day
-const getGreeting = (name: string): { main: string; sub: string; emoji: string; color: string } => {
+const getGreeting = (name: string): { main: string; sub: string; color: string } => {
   const hour = new Date().getHours();
   const firstName = name?.split(' ')[0] || '';
   
   if (hour >= 5 && hour < 12) {
     const mornings = [
-      { main: `God morgen, ${firstName}!`, sub: "Håper du får en fin start på dagen", emoji: "☀️", color: "#F5B041" },
-      { main: `Hei, ${firstName}!`, sub: "Klar for en ny dag?", emoji: "🌅", color: "#E59866" },
-      { main: `God morgen!`, sub: `Så fint å se deg, ${firstName}`, emoji: "🌻", color: "#F4D03F" },
+      { main: `God morgen, ${firstName}!`, sub: "Håper du får en fin start på dagen", color: "#F5B041" },
+      { main: `Hei, ${firstName}!`, sub: "Klar for en ny dag?", color: "#E59866" },
+      { main: `God morgen!`, sub: `Så fint å se deg, ${firstName}`, color: "#F4D03F" },
     ];
     return mornings[Math.floor(Math.random() * mornings.length)];
   } else if (hour >= 12 && hour < 17) {
     const afternoons = [
-      { main: `Hei, ${firstName}!`, sub: "Hvordan går dagen din?", emoji: "🌤️", color: "#5DADE2" },
-      { main: `God ettermiddag!`, sub: `Fint å se deg, ${firstName}`, emoji: "✨", color: "#AF7AC5" },
-      { main: `Hei der, ${firstName}!`, sub: "Håper dagen har vært god", emoji: "🌸", color: "#F1948A" },
+      { main: `Hei, ${firstName}!`, sub: "Hvordan går dagen din?", color: "#5DADE2" },
+      { main: `God ettermiddag!`, sub: `Fint å se deg, ${firstName}`, color: "#AF7AC5" },
+      { main: `Hei der, ${firstName}!`, sub: "Håper dagen har vært god", color: "#F1948A" },
     ];
     return afternoons[Math.floor(Math.random() * afternoons.length)];
   } else if (hour >= 17 && hour < 21) {
     const evenings = [
-      { main: `God kveld, ${firstName}!`, sub: "Tid for å lande litt?", emoji: "🌙", color: "#85C1E9" },
-      { main: `Hei, ${firstName}!`, sub: "Hvordan har dagen vært?", emoji: "🌆", color: "#E59866" },
-      { main: `God kveld!`, sub: `Godt å se deg, ${firstName}`, emoji: "💫", color: "#D7BDE2" },
+      { main: `God kveld, ${firstName}!`, sub: "Tid for å lande litt?", color: "#85C1E9" },
+      { main: `Hei, ${firstName}!`, sub: "Hvordan har dagen vært?", color: "#E59866" },
+      { main: `God kveld!`, sub: `Godt å se deg, ${firstName}`, color: "#D7BDE2" },
     ];
     return evenings[Math.floor(Math.random() * evenings.length)];
   } else {
     const nights = [
-      { main: `God kveld, ${firstName}!`, sub: "Tid for litt ro og refleksjon?", emoji: "🌜", color: "#7FB3D5" },
-      { main: `Hei, ${firstName}!`, sub: "Slapper du av litt?", emoji: "✨", color: "#BB8FCE" },
-      { main: `God natt snart!`, sub: `Fint at du tar deg tid, ${firstName}`, emoji: "🌟", color: "#F9E79F" },
+      { main: `God kveld, ${firstName}!`, sub: "Tid for litt ro og refleksjon?", color: "#7FB3D5" },
+      { main: `Hei, ${firstName}!`, sub: "Slapper du av litt?", color: "#BB8FCE" },
+      { main: `God natt snart!`, sub: `Fint at du tar deg tid, ${firstName}`, color: "#F9E79F" },
     ];
     return nights[Math.floor(Math.random() * nights.length)];
   }
