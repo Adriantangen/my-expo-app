@@ -85,6 +85,8 @@ export default function HomeScreen() {
     return emojis[feeling] || '💭';
   };
 
+  const firstName = user?.name?.split(' ')[0] || 'User';
+
   return (
     <SafeAreaView style={styles.container}>
       <ScrollView
@@ -99,21 +101,22 @@ export default function HomeScreen() {
           />
         }
       >
+        {/* Header with greeting */}
         <View style={styles.header}>
           <View>
             <Text style={styles.greeting}>
-              {t('welcomeBack')}, {user?.name?.split(' ')[0] || 'User'}
+              {t('hi')}, {firstName}
             </Text>
-            <Text style={styles.subtitle}>{t('howAreYou')}</Text>
           </View>
           <View style={styles.logoContainer}>
-            <Ionicons name="leaf" size={32} color="#7c9a92" />
+            <Ionicons name="leaf" size={28} color="#7c9a92" />
           </View>
         </View>
 
+        {/* Start Reflection Card */}
         <TouchableOpacity
           style={styles.startButton}
-          onPress={() => router.push('/(tabs)/session')}
+          onPress={() => router.push('/(tabs)/today')}
         >
           <View style={styles.startButtonContent}>
             <View style={styles.startButtonIcon}>
@@ -122,13 +125,14 @@ export default function HomeScreen() {
             <View style={styles.startButtonText}>
               <Text style={styles.startButtonTitle}>{t('startReflection')}</Text>
               <Text style={styles.startButtonSubtitle}>
-                {t('whatHappened')}
+                {t('howAreYou')}
               </Text>
             </View>
           </View>
           <Ionicons name="chevron-forward" size={24} color="#7c9a92" />
         </TouchableOpacity>
 
+        {/* Recent Entries Section */}
         <View style={styles.section}>
           <View style={styles.sectionHeader}>
             <Text style={styles.sectionTitle}>{t('recentEntries')}</Text>
@@ -170,6 +174,7 @@ export default function HomeScreen() {
           )}
         </View>
 
+        {/* Disclaimer */}
         <View style={styles.disclaimerContainer}>
           <Ionicons name="information-circle-outline" size={16} color="#6b7a99" />
           <Text style={styles.disclaimerText}>{t('disclaimer')}</Text>
@@ -198,42 +203,43 @@ const styles = StyleSheet.create({
     marginBottom: 24,
   },
   greeting: {
-    fontSize: 24,
+    fontSize: 28,
     fontWeight: '700',
     color: '#e8eaf6',
-    marginBottom: 4,
-  },
-  subtitle: {
-    fontSize: 16,
-    color: '#8b9dc3',
   },
   logoContainer: {
-    width: 56,
-    height: 56,
-    borderRadius: 28,
+    width: 52,
+    height: 52,
+    borderRadius: 26,
     backgroundColor: 'rgba(124, 154, 146, 0.15)',
     justifyContent: 'center',
     alignItems: 'center',
   },
   startButton: {
     backgroundColor: '#252b3d',
-    borderRadius: 16,
+    borderRadius: 20,
     padding: 20,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 24,
+    marginBottom: 28,
     borderWidth: 1,
-    borderColor: '#363f5a',
+    borderColor: 'rgba(124, 154, 146, 0.3)',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.15,
+    shadowRadius: 12,
+    elevation: 5,
   },
   startButtonContent: {
     flexDirection: 'row',
     alignItems: 'center',
+    flex: 1,
   },
   startButtonIcon: {
-    width: 48,
-    height: 48,
-    borderRadius: 24,
+    width: 52,
+    height: 52,
+    borderRadius: 16,
     backgroundColor: '#7c9a92',
     justifyContent: 'center',
     alignItems: 'center',
@@ -275,7 +281,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingVertical: 40,
     backgroundColor: '#252b3d',
-    borderRadius: 16,
+    borderRadius: 20,
     borderWidth: 1,
     borderColor: '#363f5a',
   },
@@ -291,7 +297,7 @@ const styles = StyleSheet.create({
   },
   entryCard: {
     backgroundColor: '#252b3d',
-    borderRadius: 12,
+    borderRadius: 16,
     padding: 16,
     marginBottom: 12,
     borderWidth: 1,
@@ -325,6 +331,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     paddingVertical: 16,
+    paddingHorizontal: 20,
+    backgroundColor: 'rgba(107, 122, 153, 0.1)',
+    borderRadius: 12,
+    marginTop: 8,
   },
   disclaimerText: {
     fontSize: 12,
