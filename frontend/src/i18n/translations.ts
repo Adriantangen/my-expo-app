@@ -530,8 +530,6 @@ export const translations = {
     proud: "Fier",
     loved: "Aimé",
     relieved: "Soulagé",
-    peaceful: "Paisible",
-    afraid: "Effrayé",
     guilty: "Coupable",
     ashamed: "Honteux",
     tired: "Fatigué",
