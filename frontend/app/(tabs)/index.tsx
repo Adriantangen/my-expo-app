@@ -164,14 +164,9 @@ export default function HomeScreen() {
       >
         {/* Header */}
         <View style={styles.header}>
-          <View style={styles.greetingRow}>
-            <View style={[styles.emojiContainer, { backgroundColor: `${greeting.color}25` }]}>
-              <Text style={styles.emoji}>{greeting.emoji}</Text>
-            </View>
-            <View style={styles.greetingContainer}>
-              <Text style={[styles.greeting, { color: greeting.color }]}>{greeting.main}</Text>
-              <Text style={styles.greetingSub}>{greeting.sub}</Text>
-            </View>
+          <View style={styles.greetingContainer}>
+            <Text style={[styles.greeting, { color: greeting.color }]}>{greeting.main}</Text>
+            <Text style={styles.greetingSub}>{greeting.sub}</Text>
           </View>
           <TouchableOpacity 
             style={styles.profileButton}
