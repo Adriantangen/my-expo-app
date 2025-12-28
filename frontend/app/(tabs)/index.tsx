@@ -190,7 +190,7 @@ export default function HomeScreen() {
         <View style={styles.encouragementCard}>
           <Ionicons name="sparkles" size={20} color={colors.accent.warm} />
           <Text style={styles.encouragementText}>
-            {t('dailyEncouragement')}
+            {dailyQuote}
           </Text>
         </View>
 
