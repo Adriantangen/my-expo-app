@@ -342,7 +342,7 @@ class TerapidagbokenAPITester:
             
             success = response.status_code == 401
             self.log_result("Invalid Auth Handling", success, 
-                          "Correctly rejected invalid token" if success else "Should reject invalid token")
+                          "Correctly rejected invalid token" if success else f"Expected 401, got {response.status_code}")
             return success
                 
         except Exception as e:
