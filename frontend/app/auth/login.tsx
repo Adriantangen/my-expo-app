@@ -8,7 +8,6 @@ import {
   ScrollView,
   KeyboardAvoidingView,
   Platform,
-  Alert,
   ActivityIndicator,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -16,6 +15,7 @@ import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
+import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 
 export default function LoginScreen() {
   const { t } = useTranslation();
@@ -30,7 +30,7 @@ export default function LoginScreen() {
 
   const handleLogin = async () => {
     if (!email || !password) {
-      setError('Please fill in all fields');
+      setError(t('fillAllFields'));
       return;
     }
 
@@ -41,7 +41,7 @@ export default function LoginScreen() {
       await login(email, password);
       router.replace('/(tabs)');
     } catch (e: any) {
-      setError(e.message || 'Login failed');
+      setError(e.message || t('loginFailed'));
     } finally {
       setIsLoading(false);
     }
@@ -54,7 +54,7 @@ export default function LoginScreen() {
     try {
       await loginWithGoogle();
     } catch (e: any) {
-      setError(e.message || 'Google login failed');
+      setError(e.message || t('googleLoginFailed'));
     } finally {
       setIsLoading(false);
     }
@@ -69,58 +69,76 @@ export default function LoginScreen() {
         <ScrollView
           contentContainerStyle={styles.scrollContent}
           showsVerticalScrollIndicator={false}
+          keyboardShouldPersistTaps="handled"
         >
+          {/* Header */}
           <View style={styles.header}>
             <View style={styles.logoContainer}>
-              <Ionicons name="leaf" size={48} color="#7c9a92" />
+              <Ionicons name="leaf" size={40} color={colors.accent.primary} />
             </View>
             <Text style={styles.title}>{t('appName')}</Text>
             <Text style={styles.subtitle}>{t('welcomeBack')}</Text>
           </View>
 
-          <View style={styles.form}>
-            {error ? <Text style={styles.errorText}>{error}</Text> : null}
+          {/* Form Card */}
+          <View style={styles.formCard}>
+            {error ? (
+              <View style={styles.errorContainer}>
+                <Ionicons name="alert-circle" size={18} color={colors.status.error} />
+                <Text style={styles.errorText}>{error}</Text>
+              </View>
+            ) : null}
 
-            <View style={styles.inputContainer}>
-              <Ionicons name="mail-outline" size={20} color="#8b9dc3" style={styles.inputIcon} />
-              <TextInput
-                style={styles.input}
-                placeholder={t('email')}
-                placeholderTextColor="#6b7a99"
-                value={email}
-                onChangeText={setEmail}
-                keyboardType="email-address"
-                autoCapitalize="none"
-                autoCorrect={false}
-              />
+            <View style={styles.inputGroup}>
+              <Text style={styles.inputLabel}>{t('email')}</Text>
+              <View style={styles.inputContainer}>
+                <Ionicons name="mail-outline" size={20} color={colors.text.tertiary} style={styles.inputIcon} />
+                <TextInput
+                  style={styles.input}
+                  placeholder={t('enterEmail')}
+                  placeholderTextColor={colors.text.tertiary}
+                  value={email}
+                  onChangeText={setEmail}
+                  keyboardType="email-address"
+                  autoCapitalize="none"
+                  autoCorrect={false}
+                />
+              </View>
             </View>
 
-            <View style={styles.inputContainer}>
-              <Ionicons name="lock-closed-outline" size={20} color="#8b9dc3" style={styles.inputIcon} />
-              <TextInput
-                style={styles.input}
-                placeholder={t('password')}
-                placeholderTextColor="#6b7a99"
-                value={password}
-                onChangeText={setPassword}
-                secureTextEntry={!showPassword}
-              />
-              <TouchableOpacity onPress={() => setShowPassword(!showPassword)}>
-                <Ionicons
-                  name={showPassword ? 'eye-off-outline' : 'eye-outline'}
-                  size={20}
-                  color="#8b9dc3"
+            <View style={styles.inputGroup}>
+              <Text style={styles.inputLabel}>{t('password')}</Text>
+              <View style={styles.inputContainer}>
+                <Ionicons name="lock-closed-outline" size={20} color={colors.text.tertiary} style={styles.inputIcon} />
+                <TextInput
+                  style={styles.input}
+                  placeholder={t('enterPassword')}
+                  placeholderTextColor={colors.text.tertiary}
+                  value={password}
+                  onChangeText={setPassword}
+                  secureTextEntry={!showPassword}
                 />
-              </TouchableOpacity>
+                <TouchableOpacity 
+                  onPress={() => setShowPassword(!showPassword)}
+                  style={styles.eyeButton}
+                >
+                  <Ionicons
+                    name={showPassword ? 'eye-off-outline' : 'eye-outline'}
+                    size={20}
+                    color={colors.text.tertiary}
+                  />
+                </TouchableOpacity>
+              </View>
             </View>
 
             <TouchableOpacity
               style={[styles.loginButton, isLoading && styles.buttonDisabled]}
               onPress={handleLogin}
               disabled={isLoading}
+              activeOpacity={0.8}
             >
               {isLoading ? (
-                <ActivityIndicator color="#fff" />
+                <ActivityIndicator color={colors.text.inverse} />
               ) : (
                 <Text style={styles.loginButtonText}>{t('signIn')}</Text>
               )}
@@ -136,17 +154,19 @@ export default function LoginScreen() {
               style={styles.googleButton}
               onPress={handleGoogleLogin}
               disabled={isLoading}
+              activeOpacity={0.8}
             >
               <Ionicons name="logo-google" size={20} color="#fff" />
               <Text style={styles.googleButtonText}>{t('continueWithGoogle')}</Text>
             </TouchableOpacity>
+          </View>
 
-            <View style={styles.footer}>
-              <Text style={styles.footerText}>{t('dontHaveAccount')}</Text>
-              <TouchableOpacity onPress={() => router.push('/auth/register')}>
-                <Text style={styles.footerLink}>{t('signUp')}</Text>
-              </TouchableOpacity>
-            </View>
+          {/* Footer */}
+          <View style={styles.footer}>
+            <Text style={styles.footerText}>{t('dontHaveAccount')}</Text>
+            <TouchableOpacity onPress={() => router.push('/auth/register')}>
+              <Text style={styles.footerLink}>{t('signUp')}</Text>
+            </TouchableOpacity>
           </View>
 
           <Text style={styles.disclaimer}>{t('disclaimer')}</Text>
@@ -159,131 +179,154 @@ export default function LoginScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1a1f2e',
+    backgroundColor: colors.background.primary,
   },
   keyboardView: {
     flex: 1,
   },
   scrollContent: {
     flexGrow: 1,
-    padding: 24,
+    padding: spacing.xl,
     justifyContent: 'center',
   },
   header: {
     alignItems: 'center',
-    marginBottom: 40,
+    marginBottom: spacing['2xl'],
   },
   logoContainer: {
-    width: 80,
-    height: 80,
-    borderRadius: 40,
-    backgroundColor: 'rgba(124, 154, 146, 0.15)',
+    width: 72,
+    height: 72,
+    borderRadius: borderRadius.xl,
+    backgroundColor: colors.accent.tertiary,
     justifyContent: 'center',
     alignItems: 'center',
-    marginBottom: 16,
+    marginBottom: spacing.base,
   },
   title: {
-    fontSize: 28,
-    fontWeight: '700',
-    color: '#e8eaf6',
-    marginBottom: 8,
+    fontSize: typography.sizes['3xl'],
+    fontWeight: typography.weights.bold,
+    color: colors.text.primary,
+    marginBottom: spacing.xs,
   },
   subtitle: {
-    fontSize: 16,
-    color: '#8b9dc3',
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
   },
-  form: {
-    marginBottom: 24,
+  formCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.xl,
+    marginBottom: spacing.xl,
+    ...shadows.md,
+  },
+  errorContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: `${colors.status.error}15`,
+    borderRadius: borderRadius.md,
+    padding: spacing.md,
+    marginBottom: spacing.base,
   },
   errorText: {
-    color: '#e57373',
-    textAlign: 'center',
-    marginBottom: 16,
-    fontSize: 14,
+    color: colors.status.error,
+    fontSize: typography.sizes.sm,
+    marginLeft: spacing.sm,
+    flex: 1,
+  },
+  inputGroup: {
+    marginBottom: spacing.base,
+  },
+  inputLabel: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.medium,
+    color: colors.text.primary,
+    marginBottom: spacing.sm,
   },
   inputContainer: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#252b3d',
-    borderRadius: 12,
-    paddingHorizontal: 16,
-    marginBottom: 16,
+    backgroundColor: colors.background.secondary,
+    borderRadius: borderRadius.md,
+    paddingHorizontal: spacing.base,
     borderWidth: 1,
-    borderColor: '#363f5a',
+    borderColor: colors.ui.border,
   },
   inputIcon: {
-    marginRight: 12,
+    marginRight: spacing.sm,
   },
   input: {
     flex: 1,
-    paddingVertical: 16,
-    fontSize: 16,
-    color: '#e8eaf6',
+    paddingVertical: spacing.md,
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
+  },
+  eyeButton: {
+    padding: spacing.xs,
   },
   loginButton: {
-    backgroundColor: '#7c9a92',
-    borderRadius: 12,
-    paddingVertical: 16,
+    backgroundColor: colors.accent.primary,
+    borderRadius: borderRadius.md,
+    paddingVertical: spacing.base,
     alignItems: 'center',
-    marginTop: 8,
+    marginTop: spacing.sm,
   },
   buttonDisabled: {
     opacity: 0.7,
   },
   loginButtonText: {
-    color: '#fff',
-    fontSize: 16,
-    fontWeight: '600',
+    color: colors.text.inverse,
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
   },
   divider: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginVertical: 24,
+    marginVertical: spacing.xl,
   },
   dividerLine: {
     flex: 1,
     height: 1,
-    backgroundColor: '#363f5a',
+    backgroundColor: colors.ui.divider,
   },
   dividerText: {
-    color: '#8b9dc3',
-    marginHorizontal: 16,
-    fontSize: 14,
+    color: colors.text.tertiary,
+    marginHorizontal: spacing.base,
+    fontSize: typography.sizes.sm,
   },
   googleButton: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: '#4285f4',
-    borderRadius: 12,
-    paddingVertical: 16,
+    borderRadius: borderRadius.md,
+    paddingVertical: spacing.base,
   },
   googleButtonText: {
     color: '#fff',
-    fontSize: 16,
-    fontWeight: '600',
-    marginLeft: 12,
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    marginLeft: spacing.sm,
   },
   footer: {
     flexDirection: 'row',
     justifyContent: 'center',
-    marginTop: 24,
+    marginBottom: spacing.xl,
   },
   footerText: {
-    color: '#8b9dc3',
-    fontSize: 14,
+    color: colors.text.secondary,
+    fontSize: typography.sizes.sm,
   },
   footerLink: {
-    color: '#7c9a92',
-    fontSize: 14,
-    fontWeight: '600',
-    marginLeft: 4,
+    color: colors.accent.primary,
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
+    marginLeft: spacing.xs,
   },
   disclaimer: {
     textAlign: 'center',
-    color: '#6b7a99',
-    fontSize: 12,
+    color: colors.text.tertiary,
+    fontSize: typography.sizes.xs,
     marginTop: 'auto',
-    paddingTop: 24,
+    lineHeight: typography.sizes.xs * typography.lineHeights.relaxed,
   },
 });
