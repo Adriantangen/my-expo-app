@@ -13,6 +13,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
+import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
@@ -63,29 +64,17 @@ export default function HomeScreen() {
     return date.toLocaleDateString(language === 'no' ? 'nb-NO' : language, {
       day: 'numeric',
       month: 'short',
-      year: 'numeric',
     });
   };
 
-  const getFeelingEmoji = (feeling: string) => {
-    const emojis: Record<string, string> = {
-      happy: '☀️',
-      sad: '😢',
-      anxious: '😰',
-      angry: '😠',
-      calm: '😌',
-      frustrated: '😤',
-      grateful: '🙏',
-      lonely: '😔',
-      hopeful: '✨',
-      overwhelmed: '😵',
-      content: '😊',
-      confused: '🤔',
-    };
-    return emojis[feeling] || '💭';
-  };
+  const currentHour = new Date().getHours();
+  const greeting = currentHour < 12 
+    ? t('goodMorning') 
+    : currentHour < 18 
+    ? t('goodAfternoon') 
+    : t('goodEvening');
 
-  const firstName = user?.name?.split(' ')[0] || 'User';
+  const firstName = user?.name?.split(' ')[0] || '';
 
   return (
     <SafeAreaView style={styles.container}>
@@ -97,60 +86,81 @@ export default function HomeScreen() {
           <RefreshControl
             refreshing={isRefreshing}
             onRefresh={onRefresh}
-            tintColor="#7c9a92"
+            tintColor={colors.accent.primary}
           />
         }
       >
-        {/* Header with greeting */}
+        {/* Header */}
         <View style={styles.header}>
           <View>
-            <Text style={styles.greeting}>
-              {t('hi')}, {firstName}
-            </Text>
+            <Text style={styles.greeting}>{greeting},</Text>
+            <Text style={styles.userName}>{firstName}</Text>
           </View>
-          <View style={styles.logoContainer}>
-            <Ionicons name="leaf" size={28} color="#7c9a92" />
+          <TouchableOpacity 
+            style={styles.profileButton}
+            onPress={() => router.push('/(tabs)/settings')}
+          >
+            <Ionicons name="person-circle-outline" size={40} color={colors.accent.primary} />
+          </TouchableOpacity>
+        </View>
+
+        {/* Main Action Card */}
+        <TouchableOpacity
+          style={styles.mainCard}
+          onPress={() => router.push('/(tabs)/session')}
+          activeOpacity={0.9}
+        >
+          <View style={styles.mainCardContent}>
+            <View style={styles.mainCardIcon}>
+              <Ionicons name="leaf" size={32} color={colors.accent.primary} />
+            </View>
+            <View style={styles.mainCardText}>
+              <Text style={styles.mainCardTitle}>{t('howAreYouToday')}</Text>
+              <Text style={styles.mainCardSubtitle}>{t('startReflection')}</Text>
+            </View>
+          </View>
+          <View style={styles.mainCardArrow}>
+            <Ionicons name="arrow-forward" size={20} color={colors.accent.primary} />
+          </View>
+        </TouchableOpacity>
+
+        {/* Quick Stats */}
+        <View style={styles.statsRow}>
+          <View style={styles.statCard}>
+            <Text style={styles.statNumber}>{entries.length}</Text>
+            <Text style={styles.statLabel}>{t('totalReflections')}</Text>
+          </View>
+          <View style={styles.statCard}>
+            <Text style={styles.statNumber}>
+              {entries.filter(e => {
+                const date = new Date(e.created_at);
+                const today = new Date();
+                return date.toDateString() === today.toDateString();
+              }).length}
+            </Text>
+            <Text style={styles.statLabel}>{t('today')}</Text>
           </View>
         </View>
 
-        {/* Start Reflection Card */}
-        <TouchableOpacity
-          style={styles.startButton}
-          onPress={() => router.push('/(tabs)/today')}
-        >
-          <View style={styles.startButtonContent}>
-            <View style={styles.startButtonIcon}>
-              <Ionicons name="add" size={28} color="#fff" />
-            </View>
-            <View style={styles.startButtonText}>
-              <Text style={styles.startButtonTitle}>{t('startReflection')}</Text>
-              <Text style={styles.startButtonSubtitle}>
-                {t('howAreYou')}
-              </Text>
-            </View>
-          </View>
-          <Ionicons name="chevron-forward" size={24} color="#7c9a92" />
-        </TouchableOpacity>
+        {/* Today's Encouragement */}
+        <View style={styles.encouragementCard}>
+          <Ionicons name="sparkles" size={20} color={colors.accent.warm} />
+          <Text style={styles.encouragementText}>
+            {t('dailyEncouragement')}
+          </Text>
+        </View>
 
-        {/* Recent Entries Section */}
-        <View style={styles.section}>
-          <View style={styles.sectionHeader}>
-            <Text style={styles.sectionTitle}>{t('recentEntries')}</Text>
-            {entries.length > 0 && (
+        {/* Recent Entries */}
+        {entries.length > 0 && (
+          <View style={styles.section}>
+            <View style={styles.sectionHeader}>
+              <Text style={styles.sectionTitle}>{t('recentReflections')}</Text>
               <TouchableOpacity onPress={() => router.push('/(tabs)/notes')}>
-                <Text style={styles.seeAll}>{t('myNotes')}</Text>
+                <Text style={styles.seeAllText}>{t('seeAll')}</Text>
               </TouchableOpacity>
-            )}
-          </View>
-
-          {entries.length === 0 ? (
-            <View style={styles.emptyState}>
-              <Ionicons name="book-outline" size={48} color="#6b7a99" />
-              <Text style={styles.emptyText}>{t('noEntriesYet')}</Text>
-              <Text style={styles.emptySubtext}>{t('startFirstEntry')}</Text>
             </View>
-          ) : (
-            entries.map((entry) => (
+            
+            {entries.slice(0, 3).map((entry) => (
               <TouchableOpacity
                 key={entry.entry_id}
                 style={styles.entryCard}
@@ -158,11 +168,15 @@ export default function HomeScreen() {
               >
                 <View style={styles.entryHeader}>
                   <Text style={styles.entryDate}>{formatDate(entry.created_at)}</Text>
-                  <View style={styles.entryFeelings}>
-                    {entry.feelings.slice(0, 3).map((f, i) => (
-                      <Text key={i} style={styles.feelingEmoji}>
-                        {getFeelingEmoji(f)}
-                      </Text>
+                  <View style={styles.feelingDots}>
+                    {entry.feelings.slice(0, 3).map((feeling, index) => (
+                      <View
+                        key={index}
+                        style={[
+                          styles.feelingDot,
+                          { backgroundColor: colors.feelings[feeling as keyof typeof colors.feelings] || colors.accent.secondary }
+                        ]}
+                      />
                     ))}
                   </View>
                 </View>
@@ -170,15 +184,20 @@ export default function HomeScreen() {
                   {entry.situation}
                 </Text>
               </TouchableOpacity>
-            ))
-          )}
-        </View>
+            ))}
+          </View>
+        )}
 
-        {/* Disclaimer */}
-        <View style={styles.disclaimerContainer}>
-          <Ionicons name="information-circle-outline" size={16} color="#6b7a99" />
-          <Text style={styles.disclaimerText}>{t('disclaimer')}</Text>
-        </View>
+        {/* Empty State */}
+        {entries.length === 0 && (
+          <View style={styles.emptyState}>
+            <View style={styles.emptyIcon}>
+              <Ionicons name="journal-outline" size={48} color={colors.text.tertiary} />
+            </View>
+            <Text style={styles.emptyTitle}>{t('noReflectionsYet')}</Text>
+            <Text style={styles.emptySubtitle}>{t('startFirstReflection')}</Text>
+          </View>
+        )}
       </ScrollView>
     </SafeAreaView>
   );
@@ -187,160 +206,191 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1a1f2e',
+    backgroundColor: colors.background.primary,
   },
   scrollView: {
     flex: 1,
   },
   scrollContent: {
-    padding: 20,
-    paddingBottom: 40,
+    padding: spacing.lg,
+    paddingBottom: spacing['3xl'],
   },
   header: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 24,
+    marginBottom: spacing.xl,
   },
   greeting: {
-    fontSize: 28,
-    fontWeight: '700',
-    color: '#e8eaf6',
+    fontSize: typography.sizes.lg,
+    color: colors.text.secondary,
+    fontWeight: typography.weights.medium,
   },
-  logoContainer: {
-    width: 52,
-    height: 52,
-    borderRadius: 26,
-    backgroundColor: 'rgba(124, 154, 146, 0.15)',
-    justifyContent: 'center',
-    alignItems: 'center',
+  userName: {
+    fontSize: typography.sizes['3xl'],
+    color: colors.text.primary,
+    fontWeight: typography.weights.bold,
   },
-  startButton: {
-    backgroundColor: '#252b3d',
-    borderRadius: 20,
-    padding: 20,
+  profileButton: {
+    padding: spacing.xs,
+  },
+  mainCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.lg,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 28,
-    borderWidth: 1,
-    borderColor: 'rgba(124, 154, 146, 0.3)',
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.15,
-    shadowRadius: 12,
-    elevation: 5,
+    marginBottom: spacing.lg,
+    ...shadows.lg,
   },
-  startButtonContent: {
+  mainCardContent: {
     flexDirection: 'row',
     alignItems: 'center',
     flex: 1,
   },
-  startButtonIcon: {
-    width: 52,
-    height: 52,
-    borderRadius: 16,
-    backgroundColor: '#7c9a92',
+  mainCardIcon: {
+    width: 56,
+    height: 56,
+    borderRadius: borderRadius.lg,
+    backgroundColor: colors.accent.tertiary,
     justifyContent: 'center',
     alignItems: 'center',
-    marginRight: 16,
+    marginRight: spacing.base,
   },
-  startButtonText: {
+  mainCardText: {
     flex: 1,
   },
-  startButtonTitle: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#e8eaf6',
-    marginBottom: 4,
+  mainCardTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+    marginBottom: spacing.xs,
   },
-  startButtonSubtitle: {
-    fontSize: 14,
-    color: '#8b9dc3',
+  mainCardSubtitle: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+  },
+  mainCardArrow: {
+    width: 36,
+    height: 36,
+    borderRadius: borderRadius.full,
+    backgroundColor: colors.accent.tertiary,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  statsRow: {
+    flexDirection: 'row',
+    gap: spacing.md,
+    marginBottom: spacing.lg,
+  },
+  statCard: {
+    flex: 1,
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    alignItems: 'center',
+    ...shadows.sm,
+  },
+  statNumber: {
+    fontSize: typography.sizes['2xl'],
+    fontWeight: typography.weights.bold,
+    color: colors.accent.primary,
+    marginBottom: spacing.xs,
+  },
+  statLabel: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+  },
+  encouragementCard: {
+    backgroundColor: colors.accent.warmLight,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: spacing.xl,
+  },
+  encouragementText: {
+    flex: 1,
+    marginLeft: spacing.md,
+    fontSize: typography.sizes.sm,
+    color: colors.text.primary,
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
+    fontStyle: 'italic',
   },
   section: {
-    marginBottom: 24,
+    marginBottom: spacing.lg,
   },
   sectionHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 16,
+    marginBottom: spacing.md,
   },
   sectionTitle: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#e8eaf6',
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
   },
-  seeAll: {
-    fontSize: 14,
-    color: '#7c9a92',
-    fontWeight: '500',
-  },
-  emptyState: {
-    alignItems: 'center',
-    paddingVertical: 40,
-    backgroundColor: '#252b3d',
-    borderRadius: 20,
-    borderWidth: 1,
-    borderColor: '#363f5a',
-  },
-  emptyText: {
-    fontSize: 16,
-    color: '#8b9dc3',
-    marginTop: 16,
-    marginBottom: 4,
-  },
-  emptySubtext: {
-    fontSize: 14,
-    color: '#6b7a99',
+  seeAllText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.accent,
+    fontWeight: typography.weights.medium,
   },
   entryCard: {
-    backgroundColor: '#252b3d',
-    borderRadius: 16,
-    padding: 16,
-    marginBottom: 12,
-    borderWidth: 1,
-    borderColor: '#363f5a',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.md,
+    padding: spacing.base,
+    marginBottom: spacing.sm,
+    ...shadows.sm,
   },
   entryHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   entryDate: {
-    fontSize: 12,
-    color: '#7c9a92',
-    fontWeight: '500',
+    fontSize: typography.sizes.sm,
+    color: colors.text.tertiary,
+    fontWeight: typography.weights.medium,
   },
-  entryFeelings: {
+  feelingDots: {
     flexDirection: 'row',
+    gap: spacing.xs,
   },
-  feelingEmoji: {
-    fontSize: 16,
-    marginLeft: 4,
+  feelingDot: {
+    width: 10,
+    height: 10,
+    borderRadius: 5,
   },
   entrySituation: {
-    fontSize: 14,
-    color: '#c5cae9',
-    lineHeight: 20,
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
+    lineHeight: typography.sizes.base * typography.lineHeights.normal,
   },
-  disclaimerContainer: {
-    flexDirection: 'row',
+  emptyState: {
     alignItems: 'center',
-    justifyContent: 'center',
-    paddingVertical: 16,
-    paddingHorizontal: 20,
-    backgroundColor: 'rgba(107, 122, 153, 0.1)',
-    borderRadius: 12,
-    marginTop: 8,
+    paddingVertical: spacing['3xl'],
   },
-  disclaimerText: {
-    fontSize: 12,
-    color: '#6b7a99',
-    marginLeft: 8,
+  emptyIcon: {
+    width: 80,
+    height: 80,
+    borderRadius: borderRadius.full,
+    backgroundColor: colors.background.secondary,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.lg,
+  },
+  emptyTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+    marginBottom: spacing.sm,
+  },
+  emptySubtitle: {
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
     textAlign: 'center',
-    flex: 1,
   },
 });
