@@ -148,6 +148,28 @@ export const translations = {
     save: "Lagre",
     writeFreely: "Skriv fritt om dette området av livet ditt...",
     
+    // Chat
+    chat: "Chat",
+    supportChat: "Støttechat",
+    therapistOnline: "Terapeut tilgjengelig",
+    aiAssistantActive: "AI-assistent aktiv",
+    chatWelcome: "Hei! Jeg er her for å lytte og støtte deg. Fortell meg gjerne hvordan du har det, eller hva du tenker på.",
+    chatDisclaimer: "Denne chatten erstatter ikke profesjonell hjelp. Ved akutt krise, kontakt nødetat.",
+    chatAIFallback: "Jeg forstår at dette er viktig for deg. Kan du fortelle meg mer?",
+    typeMessage: "Skriv en melding...",
+    typing: "Skriver...",
+    
+    // Feedback
+    support: "Støtte",
+    sendFeedback: "Send tilbakemelding",
+    feedbackDescription: "Vi setter pris på din tilbakemelding! Del gjerne tanker, forslag eller problemer du har opplevd.",
+    feedbackPlaceholder: "Skriv din tilbakemelding her...",
+    send: "Send",
+    feedbackSent: "Tilbakemelding sendt",
+    feedbackThanks: "Takk for din tilbakemelding! Vi leser alle meldinger.",
+    feedbackError: "Kunne ikke sende tilbakemelding. Prøv igjen senere.",
+    logoutConfirm: "Er du sikker på at du vil logge ut?",
+    
     // Subscription
     freeTrial: "7 dagers gratis prøveperiode",
     trialEndsIn: "Prøveperioden utløper om",
