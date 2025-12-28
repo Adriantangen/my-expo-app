@@ -390,8 +390,6 @@ export const translations = {
     proud: "Stolz",
     loved: "Geliebt",
     relieved: "Erleichtert",
-    peaceful: "Friedlich",
-    afraid: "Ängstlich",
     guilty: "Schuldig",
     ashamed: "Beschämt",
     tired: "Müde",
