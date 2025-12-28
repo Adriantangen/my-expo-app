@@ -47,17 +47,18 @@ export default function SessionScreen() {
   const { language } = useLanguage();
 
   const [step, setStep] = useState(1);
-  const [situation, setSituation] = useState('');
+  const [howAreYou, setHowAreYou] = useState('');
   const [selectedFeelings, setSelectedFeelings] = useState<string[]>([]);
   const [thoughts, setThoughts] = useState('');
   const [bodySensations, setBodySensations] = useState('');
+  const [whyFeelThisWay, setWhyFeelThisWay] = useState('');
   const [reflection, setReflection] = useState('');
   const [exercise, setExercise] = useState('');
   const [isGenerating, setIsGenerating] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
   const [entryId, setEntryId] = useState<string | null>(null);
 
-  const totalSteps = 5;
+  const totalSteps = 6;
 
   const toggleFeeling = (feeling: string) => {
     setSelectedFeelings((prev) =>
