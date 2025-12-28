@@ -260,6 +260,9 @@ backend:
         - working: true
         - agent: "testing"
         - comment: "✅ COMPREHENSIVE TEST PASSED: POST /api/ai/exercise generates appropriate exercises. Fallback system working correctly (259 chars generated)."
+        - working: true
+        - agent: "main"
+        - comment: "✅ AI INTEGRATION FIXED: Now generates real, dynamic, personalized exercises using GPT-4o via emergentintegrations library."
 
   - task: "Authentication security"
     implemented: true
