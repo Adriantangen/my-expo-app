@@ -676,14 +676,10 @@ async def generate_exercise(data: AIReflectionRequest, current_user: User = Depe
         thoughts=data.thoughts
     )
     
-    messages = [
-        {"role": "system", "content": prompts["system"]},
-        {"role": "user", "content": user_prompt}
-    ]
+    # Use emergentintegrations for AI calls
+    exercise = await call_ai_with_emergent(prompts["system"], user_prompt, max_tokens=200)
     
-    exercise = call_ai_gateway(messages, max_tokens=200, temperature=0.7)
-    
-    # Use fallback if AI gateway fails
+    # Use fallback if AI fails
     if not exercise:
         exercise = get_fallback_exercise(data.language)
     
