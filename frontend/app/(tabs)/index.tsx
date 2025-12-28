@@ -52,6 +52,42 @@ const DAILY_QUOTES = [
   "Du gjør en fantastisk jobb bare ved å prøve.",
 ];
 
+// Friendly greetings based on time of day
+const getGreeting = (name: string): { main: string; sub: string } => {
+  const hour = new Date().getHours();
+  const firstName = name?.split(' ')[0] || '';
+  
+  if (hour >= 5 && hour < 12) {
+    const mornings = [
+      { main: `God morgen, ${firstName}! ☀️`, sub: "Håper du får en fin start på dagen" },
+      { main: `Hei, ${firstName}! 🌅`, sub: "Klar for en ny dag?" },
+      { main: `God morgen! 🌻`, sub: `Så fint å se deg, ${firstName}` },
+    ];
+    return mornings[Math.floor(Math.random() * mornings.length)];
+  } else if (hour >= 12 && hour < 17) {
+    const afternoons = [
+      { main: `Hei, ${firstName}! 🌤️`, sub: "Hvordan går dagen din?" },
+      { main: `God ettermiddag! ✨`, sub: `Fint å se deg, ${firstName}` },
+      { main: `Hei der, ${firstName}! 🌸`, sub: "Håper dagen har vært god" },
+    ];
+    return afternoons[Math.floor(Math.random() * afternoons.length)];
+  } else if (hour >= 17 && hour < 21) {
+    const evenings = [
+      { main: `God kveld, ${firstName}! 🌙`, sub: "Tid for å lande litt?" },
+      { main: `Hei, ${firstName}! 🌆`, sub: "Hvordan har dagen vært?" },
+      { main: `God kveld! 💫`, sub: `Godt å se deg, ${firstName}` },
+    ];
+    return evenings[Math.floor(Math.random() * evenings.length)];
+  } else {
+    const nights = [
+      { main: `God kveld, ${firstName}! 🌜`, sub: "Tid for litt ro og refleksjon?" },
+      { main: `Hei, ${firstName}! ✨`, sub: "Slapper du av litt?" },
+      { main: `God natt snart! 🌟`, sub: `Fint at du tar deg tid, ${firstName}` },
+    ];
+    return nights[Math.floor(Math.random() * nights.length)];
+  }
+};
+
 const getDailyQuote = (): string => {
   const today = new Date();
   const dayOfYear = Math.floor(
