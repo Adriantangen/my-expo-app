@@ -1,8 +1,30 @@
 import React from 'react';
 import { Tabs } from 'expo-router';
+import { View, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { colors, typography, spacing } from '../../src/theme';
+
+// Custom tab bar icon with color
+const TabIcon = ({ 
+  name, 
+  color, 
+  focused, 
+  activeColor 
+}: { 
+  name: string; 
+  color: string; 
+  focused: boolean;
+  activeColor: string;
+}) => (
+  <View style={[styles.iconContainer, focused && { backgroundColor: `${activeColor}15` }]}>
+    <Ionicons 
+      name={focused ? name : `${name}-outline` as any} 
+      size={22} 
+      color={focused ? activeColor : color} 
+    />
+  </View>
+);
 
 export default function TabLayout() {
   const { t } = useTranslation();
@@ -17,7 +39,7 @@ export default function TabLayout() {
           borderTopWidth: 1,
           height: 84,
           paddingBottom: 24,
-          paddingTop: 12,
+          paddingTop: 8,
           elevation: 0,
           shadowOpacity: 0,
         },
@@ -26,7 +48,7 @@ export default function TabLayout() {
         tabBarLabelStyle: {
           fontSize: typography.sizes.xs,
           fontWeight: typography.weights.medium,
-          marginTop: spacing.xs,
+          marginTop: 2,
         },
       }}
     >
@@ -34,8 +56,13 @@ export default function TabLayout() {
         name="index"
         options={{
           title: t('home'),
-          tabBarIcon: ({ color, size }) => (
-            <Ionicons name="home-outline" size={22} color={color} />
+          tabBarIcon: ({ focused }) => (
+            <TabIcon 
+              name="home" 
+              color={colors.text.tertiary} 
+              focused={focused}
+              activeColor={colors.accent.primary}
+            />
           ),
         }}
       />
@@ -43,8 +70,27 @@ export default function TabLayout() {
         name="today"
         options={{
           title: t('today'),
-          tabBarIcon: ({ color, size }) => (
-            <Ionicons name="sunny-outline" size={22} color={color} />
+          tabBarIcon: ({ focused }) => (
+            <TabIcon 
+              name="sunny" 
+              color={colors.text.tertiary} 
+              focused={focused}
+              activeColor="#F5D69E"
+            />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="chat"
+        options={{
+          title: t('chat'),
+          tabBarIcon: ({ focused }) => (
+            <TabIcon 
+              name="chatbubbles" 
+              color={colors.text.tertiary} 
+              focused={focused}
+              activeColor="#8BA8B9"
+            />
           ),
         }}
       />
@@ -52,17 +98,13 @@ export default function TabLayout() {
         name="life"
         options={{
           title: t('life'),
-          tabBarIcon: ({ color, size }) => (
-            <Ionicons name="heart-outline" size={22} color={color} />
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="notes"
-        options={{
-          title: t('myNotes'),
-          tabBarIcon: ({ color, size }) => (
-            <Ionicons name="book-outline" size={22} color={color} />
+          tabBarIcon: ({ focused }) => (
+            <TabIcon 
+              name="heart" 
+              color={colors.text.tertiary} 
+              focused={focused}
+              activeColor="#D4A5A5"
+            />
           ),
         }}
       />
@@ -70,18 +112,29 @@ export default function TabLayout() {
         name="settings"
         options={{
           title: t('settings'),
-          tabBarIcon: ({ color, size }) => (
-            <Ionicons name="settings-outline" size={22} color={color} />
+          tabBarIcon: ({ focused }) => (
+            <TabIcon 
+              name="settings" 
+              color={colors.text.tertiary} 
+              focused={focused}
+              activeColor={colors.text.secondary}
+            />
           ),
         }}
       />
-      {/* Hide session from tab bar - it's accessed via buttons */}
-      <Tabs.Screen
-        name="session"
-        options={{
-          href: null,
-        }}
-      />
+      {/* Hidden screens */}
+      <Tabs.Screen name="session" options={{ href: null }} />
+      <Tabs.Screen name="notes" options={{ href: null }} />
     </Tabs>
   );
 }
+
+const styles = StyleSheet.create({
+  iconContainer: {
+    width: 40,
+    height: 32,
+    borderRadius: 16,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+});
