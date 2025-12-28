@@ -66,7 +66,33 @@ def call_ai_gateway(messages: list, max_tokens: int = 500, temperature: float = 
             return None
     except Exception as e:
         logger.error(f"AI Gateway request failed: {e}")
+        # Return fallback response when AI is unavailable
         return None
+
+# Fallback reflections for when AI is unavailable
+FALLBACK_REFLECTIONS = {
+    "no": """Det du beskriver høres virkelig utfordrende ut, og det er helt forståelig at du føler deg slik. Følelsene dine er gyldige, og det at du tar deg tid til å reflektere over dem viser stor selvinnsikt.
+
+Tankene som dukker opp i vanskelige situasjoner kan ofte føles overveldende. Det kan være nyttig å minne seg selv på at tanker ikke alltid gjenspeiler hele sannheten - de er ofte farget av øyeblikkets følelser.
+
+Ta deg tid til å være snill mot deg selv. Denne situasjonen er midlertidig, og du har styrken til å komme gjennom dette.""",
+    "en": """What you're describing sounds really challenging, and it's completely understandable that you feel this way. Your feelings are valid, and the fact that you're taking time to reflect on them shows great self-awareness.
+
+The thoughts that come up in difficult situations can often feel overwhelming. It can be helpful to remind yourself that thoughts don't always reflect the whole truth - they're often colored by the emotions of the moment.
+
+Take time to be kind to yourself. This situation is temporary, and you have the strength to get through this.""",
+}
+
+FALLBACK_EXERCISES = {
+    "no": """Prøv denne enkle pusteøvelsen: Pust inn gjennom nesen i 4 sekunder, hold pusten i 4 sekunder, og pust ut gjennom munnen i 6 sekunder. Gjenta dette 3-5 ganger. Denne øvelsen kan hjelpe deg å roe ned nervesystemet og skape rom for klarere tanker.""",
+    "en": """Try this simple breathing exercise: Breathe in through your nose for 4 seconds, hold for 4 seconds, and breathe out through your mouth for 6 seconds. Repeat this 3-5 times. This exercise can help calm your nervous system and create space for clearer thoughts.""",
+}
+
+def get_fallback_reflection(language: str) -> str:
+    return FALLBACK_REFLECTIONS.get(language, FALLBACK_REFLECTIONS["en"])
+
+def get_fallback_exercise(language: str) -> str:
+    return FALLBACK_EXERCISES.get(language, FALLBACK_EXERCISES["en"])
 
 app = FastAPI()
 api_router = APIRouter(prefix="/api")
