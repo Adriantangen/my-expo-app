@@ -664,9 +664,6 @@ def get_language_prompts(lang: str):
 
 @api_router.post("/ai/reflection")
 async def generate_reflection(data: AIReflectionRequest, current_user: User = Depends(require_auth)):
-    if not EMERGENT_LLM_KEY:
-        raise HTTPException(status_code=500, detail="AI service not configured")
-    
     prompts = get_language_prompts(data.language)
     
     body_text = f"Kroppslige fornemmelser: {data.body_sensations}" if data.body_sensations else ""
@@ -685,16 +682,14 @@ async def generate_reflection(data: AIReflectionRequest, current_user: User = De
     
     reflection = call_ai_gateway(messages, max_tokens=500, temperature=0.7)
     
-    if reflection:
-        return {"reflection": reflection}
-    else:
-        raise HTTPException(status_code=500, detail="Failed to generate reflection")
+    # Use fallback if AI gateway fails
+    if not reflection:
+        reflection = get_fallback_reflection(data.language)
+    
+    return {"reflection": reflection}
 
 @api_router.post("/ai/exercise")
 async def generate_exercise(data: AIReflectionRequest, current_user: User = Depends(require_auth)):
-    if not EMERGENT_LLM_KEY:
-        raise HTTPException(status_code=500, detail="AI service not configured")
-    
     prompts = get_language_prompts(data.language)
     
     user_prompt = prompts["exercise_prompt"].format(
@@ -710,10 +705,11 @@ async def generate_exercise(data: AIReflectionRequest, current_user: User = Depe
     
     exercise = call_ai_gateway(messages, max_tokens=200, temperature=0.7)
     
-    if exercise:
-        return {"exercise": exercise}
-    else:
-        raise HTTPException(status_code=500, detail="Failed to generate exercise")
+    # Use fallback if AI gateway fails
+    if not exercise:
+        exercise = get_fallback_exercise(data.language)
+    
+    return {"exercise": exercise}
 
 @api_router.put("/diary/{entry_id}/ai")
 async def save_ai_content(entry_id: str, request: Request, current_user: User = Depends(require_auth)):
