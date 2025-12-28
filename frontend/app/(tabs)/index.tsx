@@ -165,8 +165,8 @@ export default function HomeScreen() {
         {/* Header */}
         <View style={styles.header}>
           <View>
-            <Text style={styles.greeting}>{greeting},</Text>
-            <Text style={styles.userName}>{firstName}</Text>
+            <Text style={styles.greeting}>{greeting.main}</Text>
+            <Text style={styles.greetingSub}>{greeting.sub}</Text>
           </View>
           <TouchableOpacity 
             style={styles.profileButton}
