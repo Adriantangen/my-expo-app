@@ -89,15 +89,6 @@ export const translations = {
     generatingExercise: "Genererer øvelse...",
     entrySaved: "Innlegget er lagret",
     
-    // Reflection
-    yourReflection: "Din refleksjon",
-    generatingReflection: "Genererer refleksjon...",
-    suggestedExercise: "Foreslått øvelse",
-    generatingExercise: "Genererer øvelse...",
-    saveEntry: "Lagre innlegg",
-    entrySaved: "Innlegg lagret!",
-    summary: "Oppsummering",
-    
     // Life section
     lifeOverview: "Livsoversikt",
     lifeAreas: "Livsområder",
