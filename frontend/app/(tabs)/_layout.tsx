@@ -5,26 +5,14 @@ import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { colors, typography, spacing } from '../../src/theme';
 
-// Custom tab bar icon with color
-const TabIcon = ({ 
-  name, 
-  color, 
-  focused, 
-  activeColor 
-}: { 
-  name: string; 
-  color: string; 
-  focused: boolean;
-  activeColor: string;
-}) => (
-  <View style={[styles.iconContainer, focused && { backgroundColor: `${activeColor}15` }]}>
-    <Ionicons 
-      name={focused ? name : `${name}-outline` as any} 
-      size={22} 
-      color={focused ? activeColor : color} 
-    />
-  </View>
-);
+// Tab icon colors - each tab has its own color
+const TAB_COLORS = {
+  home: '#7B9E87',      // Sage green
+  today: '#F5B041',     // Warm orange/yellow
+  chat: '#5DADE2',      // Sky blue
+  life: '#E57373',      // Soft red/pink
+  settings: '#9E9E9E',  // Gray
+};
 
 export default function TabLayout() {
   const { t } = useTranslation();
@@ -43,7 +31,7 @@ export default function TabLayout() {
           elevation: 0,
           shadowOpacity: 0,
         },
-        tabBarActiveTintColor: colors.accent.primary,
+        tabBarActiveTintColor: colors.text.primary,
         tabBarInactiveTintColor: colors.text.tertiary,
         tabBarLabelStyle: {
           fontSize: typography.sizes.xs,
@@ -57,13 +45,15 @@ export default function TabLayout() {
         options={{
           title: t('home'),
           tabBarIcon: ({ focused }) => (
-            <TabIcon 
-              name="home" 
-              color={colors.text.tertiary} 
-              focused={focused}
-              activeColor={colors.accent.primary}
-            />
+            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.home}20` }]}>
+              <Ionicons 
+                name={focused ? "home" : "home-outline"} 
+                size={24} 
+                color={TAB_COLORS.home} 
+              />
+            </View>
           ),
+          tabBarActiveTintColor: TAB_COLORS.home,
         }}
       />
       <Tabs.Screen
@@ -71,13 +61,15 @@ export default function TabLayout() {
         options={{
           title: t('today'),
           tabBarIcon: ({ focused }) => (
-            <TabIcon 
-              name="sunny" 
-              color={colors.text.tertiary} 
-              focused={focused}
-              activeColor="#F5D69E"
-            />
+            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.today}20` }]}>
+              <Ionicons 
+                name={focused ? "sunny" : "sunny-outline"} 
+                size={24} 
+                color={TAB_COLORS.today} 
+              />
+            </View>
           ),
+          tabBarActiveTintColor: TAB_COLORS.today,
         }}
       />
       <Tabs.Screen
@@ -85,13 +77,15 @@ export default function TabLayout() {
         options={{
           title: t('chat'),
           tabBarIcon: ({ focused }) => (
-            <TabIcon 
-              name="chatbubbles" 
-              color={colors.text.tertiary} 
-              focused={focused}
-              activeColor="#8BA8B9"
-            />
+            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.chat}20` }]}>
+              <Ionicons 
+                name={focused ? "chatbubbles" : "chatbubbles-outline"} 
+                size={24} 
+                color={TAB_COLORS.chat} 
+              />
+            </View>
           ),
+          tabBarActiveTintColor: TAB_COLORS.chat,
         }}
       />
       <Tabs.Screen
@@ -99,13 +93,15 @@ export default function TabLayout() {
         options={{
           title: t('life'),
           tabBarIcon: ({ focused }) => (
-            <TabIcon 
-              name="heart" 
-              color={colors.text.tertiary} 
-              focused={focused}
-              activeColor="#D4A5A5"
-            />
+            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.life}20` }]}>
+              <Ionicons 
+                name={focused ? "heart" : "heart-outline"} 
+                size={24} 
+                color={TAB_COLORS.life} 
+              />
+            </View>
           ),
+          tabBarActiveTintColor: TAB_COLORS.life,
         }}
       />
       <Tabs.Screen
@@ -113,13 +109,15 @@ export default function TabLayout() {
         options={{
           title: t('settings'),
           tabBarIcon: ({ focused }) => (
-            <TabIcon 
-              name="settings" 
-              color={colors.text.tertiary} 
-              focused={focused}
-              activeColor={colors.text.secondary}
-            />
+            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.settings}20` }]}>
+              <Ionicons 
+                name={focused ? "settings" : "settings-outline"} 
+                size={24} 
+                color={TAB_COLORS.settings} 
+              />
+            </View>
           ),
+          tabBarActiveTintColor: TAB_COLORS.settings,
         }}
       />
       {/* Hidden screens */}
@@ -130,8 +128,8 @@ export default function TabLayout() {
 }
 
 const styles = StyleSheet.create({
-  iconContainer: {
-    width: 40,
+  iconWrapper: {
+    width: 44,
     height: 32,
     borderRadius: 16,
     justifyContent: 'center',
