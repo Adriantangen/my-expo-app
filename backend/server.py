@@ -638,7 +638,7 @@ def get_language_prompts(lang: str):
 
 @api_router.post("/ai/reflection")
 async def generate_reflection(data: AIReflectionRequest, current_user: User = Depends(require_auth)):
-    if not openai_client:
+    if not EMERGENT_LLM_KEY:
         raise HTTPException(status_code=500, detail="AI service not configured")
     
     prompts = get_language_prompts(data.language)
@@ -652,25 +652,21 @@ async def generate_reflection(data: AIReflectionRequest, current_user: User = De
         body_sensations=body_text
     )
     
-    try:
-        response = openai_client.chat.completions.create(
-            model="gpt-4o",
-            messages=[
-                {"role": "system", "content": prompts["system"]},
-                {"role": "user", "content": user_prompt}
-            ],
-            max_tokens=500,
-            temperature=0.7
-        )
-        reflection = response.choices[0].message.content
+    messages = [
+        {"role": "system", "content": prompts["system"]},
+        {"role": "user", "content": user_prompt}
+    ]
+    
+    reflection = call_ai_gateway(messages, max_tokens=500, temperature=0.7)
+    
+    if reflection:
         return {"reflection": reflection}
-    except Exception as e:
-        logger.error(f"AI reflection error: {e}")
+    else:
         raise HTTPException(status_code=500, detail="Failed to generate reflection")
 
 @api_router.post("/ai/exercise")
 async def generate_exercise(data: AIReflectionRequest, current_user: User = Depends(require_auth)):
-    if not openai_client:
+    if not EMERGENT_LLM_KEY:
         raise HTTPException(status_code=500, detail="AI service not configured")
     
     prompts = get_language_prompts(data.language)
@@ -681,20 +677,16 @@ async def generate_exercise(data: AIReflectionRequest, current_user: User = Depe
         thoughts=data.thoughts
     )
     
-    try:
-        response = openai_client.chat.completions.create(
-            model="gpt-4o",
-            messages=[
-                {"role": "system", "content": prompts["system"]},
-                {"role": "user", "content": user_prompt}
-            ],
-            max_tokens=200,
-            temperature=0.7
-        )
-        exercise = response.choices[0].message.content
+    messages = [
+        {"role": "system", "content": prompts["system"]},
+        {"role": "user", "content": user_prompt}
+    ]
+    
+    exercise = call_ai_gateway(messages, max_tokens=200, temperature=0.7)
+    
+    if exercise:
         return {"exercise": exercise}
-    except Exception as e:
-        logger.error(f"AI exercise error: {e}")
+    else:
         raise HTTPException(status_code=500, detail="Failed to generate exercise")
 
 @api_router.put("/diary/{entry_id}/ai")
