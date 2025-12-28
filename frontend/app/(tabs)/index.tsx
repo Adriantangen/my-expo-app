@@ -148,15 +148,6 @@ export default function HomeScreen() {
     });
   };
 
-  const currentHour = new Date().getHours();
-  const greeting = currentHour < 12 
-    ? t('goodMorning') 
-    : currentHour < 18 
-    ? t('goodAfternoon') 
-    : t('goodEvening');
-
-  const firstName = user?.name?.split(' ')[0] || '';
-
   return (
     <SafeAreaView style={styles.container}>
       <ScrollView
