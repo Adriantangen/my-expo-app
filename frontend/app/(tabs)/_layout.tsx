@@ -36,11 +36,20 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="session"
+        name="today"
         options={{
-          title: t('newSession'),
+          title: t('today'),
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="add-circle" size={size} color={color} />
+            <Ionicons name="sunny" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="life"
+        options={{
+          title: t('life'),
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="heart" size={size} color={color} />
           ),
         }}
       />
@@ -60,6 +69,13 @@ export default function TabLayout() {
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="settings" size={size} color={color} />
           ),
+        }}
+      />
+      {/* Hide session from tab bar - it's accessed via buttons */}
+      <Tabs.Screen
+        name="session"
+        options={{
+          href: null,
         }}
       />
     </Tabs>
