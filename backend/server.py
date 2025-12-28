@@ -657,14 +657,10 @@ async def generate_reflection(data: AIReflectionRequest, current_user: User = De
         body_sensations=body_text
     )
     
-    messages = [
-        {"role": "system", "content": prompts["system"]},
-        {"role": "user", "content": user_prompt}
-    ]
+    # Use emergentintegrations for AI calls
+    reflection = await call_ai_with_emergent(prompts["system"], user_prompt, max_tokens=500)
     
-    reflection = call_ai_gateway(messages, max_tokens=500, temperature=0.7)
-    
-    # Use fallback if AI gateway fails
+    # Use fallback if AI fails
     if not reflection:
         reflection = get_fallback_reflection(data.language)
     
