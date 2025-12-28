@@ -71,24 +71,26 @@ export default function SessionScreen() {
   const canProceed = () => {
     switch (step) {
       case 1:
-        return situation.trim().length > 0;
+        return howAreYou.trim().length > 0;
       case 2:
         return selectedFeelings.length > 0;
       case 3:
         return thoughts.trim().length > 0;
       case 4:
         return true; // Body sensations is optional
+      case 5:
+        return true; // Why feel this way is optional
       default:
         return true;
     }
   };
 
   const handleNext = async () => {
-    if (step < 4) {
+    if (step < 5) {
       setStep(step + 1);
-    } else if (step === 4) {
+    } else if (step === 5) {
       // Generate AI reflection
-      setStep(5);
+      setStep(6);
       await generateReflection();
     }
   };
