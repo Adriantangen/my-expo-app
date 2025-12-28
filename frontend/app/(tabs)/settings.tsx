@@ -121,17 +121,22 @@ export default function SettingsScreen() {
         {/* Profile Section */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>{t('profile')}</Text>
-          <View style={styles.profileCard}>
+          <TouchableOpacity 
+            style={styles.profileCard}
+            onPress={() => setShowAvatarPicker(true)}
+            activeOpacity={0.8}
+          >
             <View style={styles.avatar}>
-              <Text style={styles.avatarText}>
-                {user?.name?.charAt(0).toUpperCase() || 'U'}
-              </Text>
+              <Text style={styles.avatarText}>{selectedAvatar.emoji}</Text>
             </View>
             <View style={styles.profileInfo}>
               <Text style={styles.profileName}>{user?.name || 'User'}</Text>
               <Text style={styles.profileEmail}>{user?.email}</Text>
             </View>
-          </View>
+            <View style={styles.editAvatarBadge}>
+              <Ionicons name="pencil" size={12} color={colors.text.inverse} />
+            </View>
+          </TouchableOpacity>
         </View>
 
         {/* Language Section */}
