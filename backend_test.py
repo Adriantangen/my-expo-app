@@ -337,8 +337,10 @@ class TerapidagbokenAPITester:
     def test_invalid_auth(self):
         """Test API with invalid authentication"""
         try:
+            # Use a fresh session to avoid cookie interference
+            fresh_session = requests.Session()
             headers = {"Authorization": "Bearer invalid_token"}
-            response = self.session.get(f"{self.base_url}/auth/me", headers=headers)
+            response = fresh_session.get(f"{self.base_url}/auth/me", headers=headers)
             
             success = response.status_code == 401
             self.log_result("Invalid Auth Handling", success, 
