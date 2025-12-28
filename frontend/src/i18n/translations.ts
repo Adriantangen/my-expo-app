@@ -59,7 +59,8 @@ export const translations = {
     // Session questions (6 steps)
     howAreYouToday: "Hvordan har du det i dag?",
     howAreYouPlaceholder: "Beskriv hvordan du føler deg akkurat nå...",
-    whatDidYouFeel: "Hva følte du?",
+    howDoYouFeel: "Hvordan føler du deg?",
+    whatDidYouFeel: "Hvordan føler du deg?",
     selectAllThatApply: "Velg alle som passer",
     whatThoughts: "Hvilke tanker dukket opp?",
     whatThoughtsPlaceholder: "Skriv ned tankene som kom til deg...",
