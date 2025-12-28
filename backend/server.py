@@ -1,15 +1,19 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter, Depends, HTTPException, Request, Response
+from fastapi.security import HTTPBearer
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
 from pathlib import Path
-from pydantic import BaseModel, Field
-from typing import List
+from pydantic import BaseModel, Field, EmailStr
+from typing import List, Optional
 import uuid
-from datetime import datetime
-
+from datetime import datetime, timezone, timedelta
+import bcrypt
+from jose import jwt, JWTError
+import httpx
+from openai import OpenAI
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
@@ -19,40 +23,684 @@ mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
-# Create the main app without a prefix
+# JWT Configuration
+JWT_SECRET_KEY = os.environ.get('JWT_SECRET_KEY', 'default_secret_key')
+JWT_ALGORITHM = os.environ.get('JWT_ALGORITHM', 'HS256')
+JWT_ACCESS_TOKEN_EXPIRE_MINUTES = int(os.environ.get('JWT_ACCESS_TOKEN_EXPIRE_MINUTES', 10080))
+
+# OpenAI Configuration
+EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY')
+openai_client = OpenAI(
+    api_key=EMERGENT_LLM_KEY,
+    base_url="https://ai-gateway.emergentagi.com/v1"
+) if EMERGENT_LLM_KEY else None
+
 app = FastAPI()
-
-# Create a router with the /api prefix
 api_router = APIRouter(prefix="/api")
+security = HTTPBearer(auto_error=False)
 
+# Logging
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+)
+logger = logging.getLogger(__name__)
 
-# Define Models
-class StatusCheck(BaseModel):
-    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
-    client_name: str
-    timestamp: datetime = Field(default_factory=datetime.utcnow)
+# ==================== MODELS ====================
 
-class StatusCheckCreate(BaseModel):
-    client_name: str
+class UserCreate(BaseModel):
+    email: EmailStr
+    password: str
+    name: str
+    preferred_language: str = "no"
 
-# Add your routes to the router instead of directly to app
+class UserLogin(BaseModel):
+    email: EmailStr
+    password: str
+
+class User(BaseModel):
+    user_id: str
+    email: str
+    name: str
+    picture: Optional[str] = None
+    preferred_language: str = "no"
+    created_at: datetime
+
+class UserUpdate(BaseModel):
+    name: Optional[str] = None
+    preferred_language: Optional[str] = None
+    picture: Optional[str] = None
+
+class TokenResponse(BaseModel):
+    access_token: str
+    token_type: str = "bearer"
+    user: User
+
+class DiaryEntry(BaseModel):
+    entry_id: str
+    user_id: str
+    situation: str
+    feelings: List[str]
+    thoughts: str
+    body_sensations: Optional[str] = None
+    ai_reflection: Optional[str] = None
+    ai_exercise: Optional[str] = None
+    language: str = "no"
+    created_at: datetime
+    updated_at: datetime
+
+class DiaryEntryCreate(BaseModel):
+    situation: str
+    feelings: List[str]
+    thoughts: str
+    body_sensations: Optional[str] = None
+    language: str = "no"
+
+class AIReflectionRequest(BaseModel):
+    situation: str
+    feelings: List[str]
+    thoughts: str
+    body_sensations: Optional[str] = None
+    language: str = "no"
+
+class SessionDataResponse(BaseModel):
+    id: str
+    email: str
+    name: str
+    picture: Optional[str] = None
+    session_token: str
+
+# ==================== AUTH HELPERS ====================
+
+def hash_password(password: str) -> str:
+    return bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt()).decode('utf-8')
+
+def verify_password(password: str, hashed: str) -> bool:
+    return bcrypt.checkpw(password.encode('utf-8'), hashed.encode('utf-8'))
+
+def create_access_token(data: dict, expires_delta: Optional[timedelta] = None):
+    to_encode = data.copy()
+    expire = datetime.now(timezone.utc) + (expires_delta or timedelta(minutes=JWT_ACCESS_TOKEN_EXPIRE_MINUTES))
+    to_encode.update({"exp": expire})
+    return jwt.encode(to_encode, JWT_SECRET_KEY, algorithm=JWT_ALGORITHM)
+
+async def get_current_user(request: Request) -> Optional[User]:
+    # Try cookie first
+    session_token = request.cookies.get("session_token")
+    
+    # Try Authorization header as fallback
+    if not session_token:
+        auth_header = request.headers.get("Authorization")
+        if auth_header and auth_header.startswith("Bearer "):
+            session_token = auth_header.split(" ")[1]
+    
+    if not session_token:
+        return None
+    
+    # Check user_sessions for Google OAuth sessions
+    session = await db.user_sessions.find_one({"session_token": session_token}, {"_id": 0})
+    if session:
+        expires_at = session.get("expires_at")
+        if expires_at:
+            if expires_at.tzinfo is None:
+                expires_at = expires_at.replace(tzinfo=timezone.utc)
+            if expires_at < datetime.now(timezone.utc):
+                return None
+        user_doc = await db.users.find_one({"user_id": session["user_id"]}, {"_id": 0})
+        if user_doc:
+            return User(**user_doc)
+    
+    # Try JWT token for email/password auth
+    try:
+        payload = jwt.decode(session_token, JWT_SECRET_KEY, algorithms=[JWT_ALGORITHM])
+        user_id = payload.get("sub")
+        if user_id:
+            user_doc = await db.users.find_one({"user_id": user_id}, {"_id": 0})
+            if user_doc:
+                return User(**user_doc)
+    except JWTError:
+        pass
+    
+    return None
+
+async def require_auth(request: Request) -> User:
+    user = await get_current_user(request)
+    if not user:
+        raise HTTPException(status_code=401, detail="Not authenticated")
+    return user
+
+# ==================== AUTH ENDPOINTS ====================
+
+@api_router.post("/auth/register", response_model=TokenResponse)
+async def register(user_data: UserCreate, response: Response):
+    # Check if user exists
+    existing = await db.users.find_one({"email": user_data.email}, {"_id": 0})
+    if existing:
+        raise HTTPException(status_code=400, detail="Email already registered")
+    
+    user_id = f"user_{uuid.uuid4().hex[:12]}"
+    hashed_password = hash_password(user_data.password)
+    
+    user_doc = {
+        "user_id": user_id,
+        "email": user_data.email,
+        "name": user_data.name,
+        "password_hash": hashed_password,
+        "preferred_language": user_data.preferred_language,
+        "picture": None,
+        "created_at": datetime.now(timezone.utc)
+    }
+    
+    await db.users.insert_one(user_doc)
+    
+    access_token = create_access_token({"sub": user_id})
+    
+    response.set_cookie(
+        key="session_token",
+        value=access_token,
+        httponly=True,
+        secure=True,
+        samesite="none",
+        path="/",
+        max_age=JWT_ACCESS_TOKEN_EXPIRE_MINUTES * 60
+    )
+    
+    user = User(
+        user_id=user_id,
+        email=user_data.email,
+        name=user_data.name,
+        preferred_language=user_data.preferred_language,
+        picture=None,
+        created_at=user_doc["created_at"]
+    )
+    
+    return TokenResponse(access_token=access_token, user=user)
+
+@api_router.post("/auth/login", response_model=TokenResponse)
+async def login(user_data: UserLogin, response: Response):
+    user_doc = await db.users.find_one({"email": user_data.email}, {"_id": 0})
+    
+    if not user_doc or "password_hash" not in user_doc:
+        raise HTTPException(status_code=401, detail="Invalid email or password")
+    
+    if not verify_password(user_data.password, user_doc["password_hash"]):
+        raise HTTPException(status_code=401, detail="Invalid email or password")
+    
+    access_token = create_access_token({"sub": user_doc["user_id"]})
+    
+    response.set_cookie(
+        key="session_token",
+        value=access_token,
+        httponly=True,
+        secure=True,
+        samesite="none",
+        path="/",
+        max_age=JWT_ACCESS_TOKEN_EXPIRE_MINUTES * 60
+    )
+    
+    user = User(
+        user_id=user_doc["user_id"],
+        email=user_doc["email"],
+        name=user_doc["name"],
+        preferred_language=user_doc.get("preferred_language", "no"),
+        picture=user_doc.get("picture"),
+        created_at=user_doc["created_at"]
+    )
+    
+    return TokenResponse(access_token=access_token, user=user)
+
+@api_router.post("/auth/google/session")
+async def exchange_google_session(request: Request, response: Response):
+    """Exchange Google OAuth session_id for session_token"""
+    body = await request.json()
+    session_id = body.get("session_id")
+    
+    if not session_id:
+        raise HTTPException(status_code=400, detail="session_id required")
+    
+    async with httpx.AsyncClient() as client:
+        resp = await client.get(
+            "https://demobackend.emergentagent.com/auth/v1/env/oauth/session-data",
+            headers={"X-Session-ID": session_id}
+        )
+        
+        if resp.status_code != 200:
+            raise HTTPException(status_code=401, detail="Invalid session")
+        
+        user_data = resp.json()
+    
+    # Check if user exists
+    existing = await db.users.find_one({"email": user_data["email"]}, {"_id": 0})
+    
+    if existing:
+        user_id = existing["user_id"]
+    else:
+        # Create new user
+        user_id = f"user_{uuid.uuid4().hex[:12]}"
+        new_user = {
+            "user_id": user_id,
+            "email": user_data["email"],
+            "name": user_data["name"],
+            "picture": user_data.get("picture"),
+            "preferred_language": "no",
+            "created_at": datetime.now(timezone.utc)
+        }
+        await db.users.insert_one(new_user)
+    
+    # Store session
+    session_token = user_data["session_token"]
+    await db.user_sessions.insert_one({
+        "user_id": user_id,
+        "session_token": session_token,
+        "expires_at": datetime.now(timezone.utc) + timedelta(days=7),
+        "created_at": datetime.now(timezone.utc)
+    })
+    
+    response.set_cookie(
+        key="session_token",
+        value=session_token,
+        httponly=True,
+        secure=True,
+        samesite="none",
+        path="/",
+        max_age=7 * 24 * 60 * 60
+    )
+    
+    user_doc = await db.users.find_one({"user_id": user_id}, {"_id": 0})
+    user = User(**user_doc)
+    
+    return {"session_token": session_token, "user": user.model_dump()}
+
+@api_router.get("/auth/me")
+async def get_me(current_user: User = Depends(require_auth)):
+    return current_user
+
+@api_router.post("/auth/logout")
+async def logout(request: Request, response: Response):
+    session_token = request.cookies.get("session_token")
+    if session_token:
+        await db.user_sessions.delete_one({"session_token": session_token})
+    
+    response.delete_cookie(key="session_token", path="/")
+    return {"message": "Logged out successfully"}
+
+@api_router.put("/auth/profile")
+async def update_profile(update_data: UserUpdate, current_user: User = Depends(require_auth)):
+    update_dict = {k: v for k, v in update_data.model_dump().items() if v is not None}
+    
+    if update_dict:
+        await db.users.update_one(
+            {"user_id": current_user.user_id},
+            {"$set": update_dict}
+        )
+    
+    user_doc = await db.users.find_one({"user_id": current_user.user_id}, {"_id": 0})
+    return User(**user_doc)
+
+# ==================== DIARY ENDPOINTS ====================
+
+@api_router.post("/diary", response_model=DiaryEntry)
+async def create_diary_entry(entry_data: DiaryEntryCreate, current_user: User = Depends(require_auth)):
+    entry_id = f"entry_{uuid.uuid4().hex[:12]}"
+    now = datetime.now(timezone.utc)
+    
+    entry_doc = {
+        "entry_id": entry_id,
+        "user_id": current_user.user_id,
+        "situation": entry_data.situation,
+        "feelings": entry_data.feelings,
+        "thoughts": entry_data.thoughts,
+        "body_sensations": entry_data.body_sensations,
+        "ai_reflection": None,
+        "ai_exercise": None,
+        "language": entry_data.language,
+        "created_at": now,
+        "updated_at": now
+    }
+    
+    await db.diary_entries.insert_one(entry_doc)
+    return DiaryEntry(**entry_doc)
+
+@api_router.get("/diary", response_model=List[DiaryEntry])
+async def get_diary_entries(current_user: User = Depends(require_auth)):
+    entries = await db.diary_entries.find(
+        {"user_id": current_user.user_id},
+        {"_id": 0}
+    ).sort("created_at", -1).to_list(1000)
+    return [DiaryEntry(**entry) for entry in entries]
+
+@api_router.get("/diary/{entry_id}", response_model=DiaryEntry)
+async def get_diary_entry(entry_id: str, current_user: User = Depends(require_auth)):
+    entry = await db.diary_entries.find_one(
+        {"entry_id": entry_id, "user_id": current_user.user_id},
+        {"_id": 0}
+    )
+    if not entry:
+        raise HTTPException(status_code=404, detail="Entry not found")
+    return DiaryEntry(**entry)
+
+@api_router.delete("/diary/{entry_id}")
+async def delete_diary_entry(entry_id: str, current_user: User = Depends(require_auth)):
+    result = await db.diary_entries.delete_one(
+        {"entry_id": entry_id, "user_id": current_user.user_id}
+    )
+    if result.deleted_count == 0:
+        raise HTTPException(status_code=404, detail="Entry not found")
+    return {"message": "Entry deleted"}
+
+# ==================== AI REFLECTION ENDPOINTS ====================
+
+LANGUAGE_PROMPTS = {
+    "no": {
+        "system": """Du er en varm, støttende og empatisk terapeutisk assistent som hjelper mennesker med selvrefleksjon. 
+Du bruker prinsipper fra kognitiv atferdsterapi og emosjonsfokusert terapi.
+Svar alltid på norsk med et varmt, ikke-klinisk språk.
+Du skal ALDRI diagnostisere eller gi bastante konklusjoner.
+Fokuser på selvmedfølelse, nysgjerrighet og nye perspektiver.""",
+        "reflection_prompt": """Basert på denne dagbokoppføringen, gi en varm og støttende refleksjon:
+
+Situasjon: {situation}
+Følelser: {feelings}
+Tanker: {thoughts}
+{body_sensations}
+
+Gi en kort, empatisk refleksjon (2-3 avsnitt) som:
+1. Validerer følelsene og opplevelsen
+2. Utforsker tankemønsteret forsiktig
+3. Tilbyr et alternativt perspektiv uten å være belærende
+
+Husk: Vær varm og støttende, ikke klinisk.""",
+        "exercise_prompt": """Basert på denne refleksjonen, foreslå EN konkret, enkel øvelse:
+
+Situasjon: {situation}
+Følelser: {feelings}
+Tanker: {thoughts}
+
+Gi en kort, gjennomførbar øvelse (maks 100 ord) som brukeren kan gjøre akkurat nå for å jobbe med dette."""
+    },
+    "en": {
+        "system": """You are a warm, supportive, and empathetic therapeutic assistant helping people with self-reflection.
+You use principles from cognitive behavioral therapy and emotion-focused therapy.
+Always respond in English with warm, non-clinical language.
+NEVER diagnose or make definitive conclusions.
+Focus on self-compassion, curiosity, and new perspectives.""",
+        "reflection_prompt": """Based on this diary entry, provide a warm and supportive reflection:
+
+Situation: {situation}
+Feelings: {feelings}
+Thoughts: {thoughts}
+{body_sensations}
+
+Provide a brief, empathetic reflection (2-3 paragraphs) that:
+1. Validates the feelings and experience
+2. Gently explores the thought pattern
+3. Offers an alternative perspective without being preachy
+
+Remember: Be warm and supportive, not clinical.""",
+        "exercise_prompt": """Based on this reflection, suggest ONE concrete, simple exercise:
+
+Situation: {situation}
+Feelings: {feelings}
+Thoughts: {thoughts}
+
+Provide a brief, actionable exercise (max 100 words) that the user can do right now to work through this."""
+    },
+    "de": {
+        "system": """Du bist ein warmer, unterstützender und einfühlsamer therapeutischer Assistent, der Menschen bei der Selbstreflexion hilft.
+Du verwendest Prinzipien aus der kognitiven Verhaltenstherapie und der emotionsfokussierten Therapie.
+Antworte immer auf Deutsch mit warmer, nicht-klinischer Sprache.
+Stelle NIEMALS Diagnosen oder ziehe endgültige Schlussfolgerungen.
+Konzentriere dich auf Selbstmitgefühl, Neugier und neue Perspektiven.""",
+        "reflection_prompt": """Basierend auf diesem Tagebucheintrag, gib eine warme und unterstützende Reflexion:
+
+Situation: {situation}
+Gefühle: {feelings}
+Gedanken: {thoughts}
+{body_sensations}
+
+Gib eine kurze, einfühlsame Reflexion (2-3 Absätze), die:
+1. Die Gefühle und Erfahrung validiert
+2. Das Denkmuster sanft erkundet
+3. Eine alternative Perspektive anbietet, ohne belehrend zu sein""",
+        "exercise_prompt": """Schlage EINE konkrete, einfache Übung vor:
+
+Situation: {situation}
+Gefühle: {feelings}
+Gedanken: {thoughts}
+
+Gib eine kurze, umsetzbare Übung (max 100 Wörter)."""
+    },
+    "fr": {
+        "system": """Vous êtes un assistant thérapeutique chaleureux, bienveillant et empathique qui aide les gens à la réflexion personnelle.
+Vous utilisez les principes de la thérapie cognitivo-comportementale et de la thérapie centrée sur les émotions.
+Répondez toujours en français avec un langage chaleureux et non clinique.
+Ne JAMAIS diagnostiquer ou tirer des conclusions définitives.
+Concentrez-vous sur l'auto-compassion, la curiosité et les nouvelles perspectives.""",
+        "reflection_prompt": """Basé sur cette entrée de journal, fournissez une réflexion chaleureuse et bienveillante:
+
+Situation: {situation}
+Sentiments: {feelings}
+Pensées: {thoughts}
+{body_sensations}
+
+Fournissez une brève réflexion empathique (2-3 paragraphes).""",
+        "exercise_prompt": """Suggérez UN exercice concret et simple (max 100 mots)."""
+    },
+    "es": {
+        "system": """Eres un asistente terapéutico cálido, comprensivo y empático que ayuda a las personas con la autorreflexión.
+Utilizas principios de la terapia cognitivo-conductual y la terapia centrada en las emociones.
+Responde siempre en español con un lenguaje cálido y no clínico.
+NUNCA diagnostiques ni saques conclusiones definitivas.
+Céntrate en la autocompasión, la curiosidad y las nuevas perspectivas.""",
+        "reflection_prompt": """Basado en esta entrada del diario, proporciona una reflexión cálida y comprensiva:
+
+Situación: {situation}
+Sentimientos: {feelings}
+Pensamientos: {thoughts}
+{body_sensations}
+
+Proporciona una breve reflexión empática (2-3 párrafos).""",
+        "exercise_prompt": """Sugiere UN ejercicio concreto y sencillo (máx 100 palabras)."""
+    },
+    "ru": {
+        "system": """Вы теплый, поддерживающий и эмпатичный терапевтический ассистент, помогающий людям с саморефлексией.
+Вы используете принципы когнитивно-поведенческой терапии и эмоционально-фокусированной терапии.
+Всегда отвечайте на русском языке теплым, неклиническим языком.
+НИКОГДА не ставьте диагнозы и не делайте окончательных выводов.
+Сосредоточьтесь на самосострадании, любопытстве и новых перспективах.""",
+        "reflection_prompt": """На основе этой записи в дневнике дайте теплое и поддерживающее размышление:
+
+Ситуация: {situation}
+Чувства: {feelings}
+Мысли: {thoughts}
+{body_sensations}
+
+Дайте краткое, эмпатичное размышление (2-3 абзаца).""",
+        "exercise_prompt": """Предложите ОДНО конкретное, простое упражнение (макс. 100 слов)."""
+    },
+    "ar": {
+        "system": """أنت مساعد علاجي دافئ وداعم ومتعاطف يساعد الناس في التأمل الذاتي.
+تستخدم مبادئ العلاج السلوكي المعرفي والعلاج المركز على المشاعر.
+أجب دائمًا باللغة العربية بلغة دافئة وغير سريرية.
+لا تشخص أبدًا أو تصل إلى استنتاجات نهائية.
+ركز على التعاطف مع الذات والفضول ووجهات النظر الجديدة.""",
+        "reflection_prompt": """بناءً على هذه المدخلة في اليومية، قدم تأملًا دافئًا وداعمًا:
+
+الموقف: {situation}
+المشاعر: {feelings}
+الأفكار: {thoughts}
+{body_sensations}
+
+قدم تأملًا موجزًا ومتعاطفًا (2-3 فقرات).""",
+        "exercise_prompt": """اقترح تمرينًا واحدًا ملموسًا وبسيطًا (بحد أقصى 100 كلمة)."""
+    },
+    "pl": {
+        "system": """Jesteś ciepłym, wspierającym i empatycznym asystentem terapeutycznym pomagającym ludziom w autorefleksji.
+Stosuj zasady terapii poznawczo-behawioralnej i terapii skoncentrowanej na emocjach.
+Zawsze odpowiadaj po polsku ciepłym, nieklinicznym językiem.
+NIGDY nie stawiaj diagnoz ani nie wyciągaj ostatecznych wniosków.
+Skup się na współczuciu dla siebie, ciekawości i nowych perspektywach.""",
+        "reflection_prompt": """Na podstawie tego wpisu w dzienniku, przekaż ciepłą i wspierającą refleksję:
+
+Sytuacja: {situation}
+Uczucia: {feelings}
+Myśli: {thoughts}
+{body_sensations}
+
+Przekaż krótką, empatyczną refleksję (2-3 akapity).""",
+        "exercise_prompt": """Zaproponuj JEDNO konkretne, proste ćwiczenie (maks. 100 słów)."""
+    },
+    "sv": {
+        "system": """Du är en varm, stödjande och empatisk terapeutisk assistent som hjälper människor med självreflektion.
+Du använder principer från kognitiv beteendeterapi och emotionsfokuserad terapi.
+Svara alltid på svenska med ett varmt, icke-kliniskt språk.
+Diagnostisera ALDRIG eller dra slutgiltiga slutsatser.
+Fokusera på självmedkänsla, nyfikenhet och nya perspektiv.""",
+        "reflection_prompt": """Baserat på denna dagboksinlägg, ge en varm och stödjande reflektion:
+
+Situation: {situation}
+Känslor: {feelings}
+Tankar: {thoughts}
+{body_sensations}
+
+Ge en kort, empatisk reflektion (2-3 stycken).""",
+        "exercise_prompt": """Föreslå EN konkret, enkel övning (max 100 ord)."""
+    },
+    "da": {
+        "system": """Du er en varm, støttende og empatisk terapeutisk assistent, der hjælper mennesker med selvrefleksion.
+Du bruger principper fra kognitiv adfærdsterapi og emotionsfokuseret terapi.
+Svar altid på dansk med et varmt, ikke-klinisk sprog.
+Diagnosticer ALDRIG eller træk endelige konklusioner.
+Fokuser på selvmedfølelse, nysgerrighed og nye perspektiver.""",
+        "reflection_prompt": """Baseret på denne dagbogsindføring, giv en varm og støttende refleksion:
+
+Situation: {situation}
+Følelser: {feelings}
+Tanker: {thoughts}
+{body_sensations}
+
+Giv en kort, empatisk refleksion (2-3 afsnit).""",
+        "exercise_prompt": """Foreslå ÉN konkret, simpel øvelse (maks 100 ord)."""
+    },
+    "it": {
+        "system": """Sei un assistente terapeutico caloroso, solidale ed empatico che aiuta le persone nell'autoriflessione.
+Utilizzi principi della terapia cognitivo-comportamentale e della terapia focalizzata sulle emozioni.
+Rispondi sempre in italiano con un linguaggio caldo e non clinico.
+Non diagnosticare MAI o trarre conclusioni definitive.
+Concentrati sull'autocompassione, la curiosità e le nuove prospettive.""",
+        "reflection_prompt": """Basato su questa voce del diario, fornisci una riflessione calda e solidale:
+
+Situazione: {situation}
+Sentimenti: {feelings}
+Pensieri: {thoughts}
+{body_sensations}
+
+Fornisci una breve riflessione empatica (2-3 paragrafi).""",
+        "exercise_prompt": """Suggerisci UN esercizio concreto e semplice (max 100 parole)."""
+    }
+}
+
+def get_language_prompts(lang: str):
+    return LANGUAGE_PROMPTS.get(lang, LANGUAGE_PROMPTS["en"])
+
+@api_router.post("/ai/reflection")
+async def generate_reflection(data: AIReflectionRequest, current_user: User = Depends(require_auth)):
+    if not openai_client:
+        raise HTTPException(status_code=500, detail="AI service not configured")
+    
+    prompts = get_language_prompts(data.language)
+    
+    body_text = f"Kroppslige fornemmelser: {data.body_sensations}" if data.body_sensations else ""
+    
+    user_prompt = prompts["reflection_prompt"].format(
+        situation=data.situation,
+        feelings=", ".join(data.feelings),
+        thoughts=data.thoughts,
+        body_sensations=body_text
+    )
+    
+    try:
+        response = openai_client.chat.completions.create(
+            model="gpt-4o",
+            messages=[
+                {"role": "system", "content": prompts["system"]},
+                {"role": "user", "content": user_prompt}
+            ],
+            max_tokens=500,
+            temperature=0.7
+        )
+        reflection = response.choices[0].message.content
+        return {"reflection": reflection}
+    except Exception as e:
+        logger.error(f"AI reflection error: {e}")
+        raise HTTPException(status_code=500, detail="Failed to generate reflection")
+
+@api_router.post("/ai/exercise")
+async def generate_exercise(data: AIReflectionRequest, current_user: User = Depends(require_auth)):
+    if not openai_client:
+        raise HTTPException(status_code=500, detail="AI service not configured")
+    
+    prompts = get_language_prompts(data.language)
+    
+    user_prompt = prompts["exercise_prompt"].format(
+        situation=data.situation,
+        feelings=", ".join(data.feelings),
+        thoughts=data.thoughts
+    )
+    
+    try:
+        response = openai_client.chat.completions.create(
+            model="gpt-4o",
+            messages=[
+                {"role": "system", "content": prompts["system"]},
+                {"role": "user", "content": user_prompt}
+            ],
+            max_tokens=200,
+            temperature=0.7
+        )
+        exercise = response.choices[0].message.content
+        return {"exercise": exercise}
+    except Exception as e:
+        logger.error(f"AI exercise error: {e}")
+        raise HTTPException(status_code=500, detail="Failed to generate exercise")
+
+@api_router.put("/diary/{entry_id}/ai")
+async def save_ai_content(entry_id: str, request: Request, current_user: User = Depends(require_auth)):
+    body = await request.json()
+    reflection = body.get("ai_reflection")
+    exercise = body.get("ai_exercise")
+    
+    update_data = {"updated_at": datetime.now(timezone.utc)}
+    if reflection:
+        update_data["ai_reflection"] = reflection
+    if exercise:
+        update_data["ai_exercise"] = exercise
+    
+    result = await db.diary_entries.update_one(
+        {"entry_id": entry_id, "user_id": current_user.user_id},
+        {"$set": update_data}
+    )
+    
+    if result.matched_count == 0:
+        raise HTTPException(status_code=404, detail="Entry not found")
+    
+    entry = await db.diary_entries.find_one(
+        {"entry_id": entry_id, "user_id": current_user.user_id},
+        {"_id": 0}
+    )
+    return DiaryEntry(**entry)
+
+# ==================== ROOT ====================
+
 @api_router.get("/")
 async def root():
-    return {"message": "Hello World"}
+    return {"message": "Terapidagboken API", "version": "1.0.0"}
 
-@api_router.post("/status", response_model=StatusCheck)
-async def create_status_check(input: StatusCheckCreate):
-    status_dict = input.dict()
-    status_obj = StatusCheck(**status_dict)
-    _ = await db.status_checks.insert_one(status_obj.dict())
-    return status_obj
+@api_router.get("/health")
+async def health():
+    return {"status": "healthy"}
 
-@api_router.get("/status", response_model=List[StatusCheck])
-async def get_status_checks():
-    status_checks = await db.status_checks.find().to_list(1000)
-    return [StatusCheck(**status_check) for status_check in status_checks]
-
-# Include the router in the main app
+# Include router and middleware
 app.include_router(api_router)
 
 app.add_middleware(
@@ -62,13 +710,6 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
-# Configure logging
-logging.basicConfig(
-    level=logging.INFO,
-    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
-)
-logger = logging.getLogger(__name__)
 
 @app.on_event("shutdown")
 async def shutdown_db_client():
