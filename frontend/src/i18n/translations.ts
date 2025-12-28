@@ -122,6 +122,31 @@ export const translations = {
     alreadyHaveAccount: "Har du allerede konto?",
     signUp: "Registrer deg",
     signIn: "Logg inn",
+    welcomeBack: "Velkommen tilbake",
+    enterEmail: "Skriv inn e-postadressen din",
+    enterPassword: "Skriv inn passordet ditt",
+    fillAllFields: "Vennligst fyll ut alle felt",
+    loginFailed: "Innlogging feilet",
+    googleLoginFailed: "Google-innlogging feilet",
+    
+    // Home screen
+    goodMorning: "God morgen",
+    goodAfternoon: "God ettermiddag",
+    goodEvening: "God kveld",
+    totalReflections: "Totalt refleksjoner",
+    recentReflections: "Nylige refleksjoner",
+    seeAll: "Se alle",
+    noReflectionsYet: "Ingen refleksjoner ennå",
+    startFirstReflection: "Start din første refleksjon for å komme i gang",
+    dailyEncouragement: "Husk at hver dag er en ny mulighet til å ta vare på deg selv. Du gjør en fantastisk jobb ved å reflektere over dine tanker og følelser.",
+    todaysMood: "Dagens humør",
+    
+    // Life section extra
+    reflectOnLifeAreas: "Reflekter over ulike områder av livet ditt",
+    update: "Oppdater",
+    reflect: "Reflekter",
+    save: "Lagre",
+    writeFreely: "Skriv fritt om dette området av livet ditt...",
     
     // Subscription
     freeTrial: "7 dagers gratis prøveperiode",
