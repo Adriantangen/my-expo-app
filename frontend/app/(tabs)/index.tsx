@@ -112,6 +112,7 @@ export default function HomeScreen() {
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [dailyQuote] = useState(getDailyQuote());
+  const [greeting] = useState(() => getGreeting(user?.name || ''));
 
   useEffect(() => {
     fetchEntries();
