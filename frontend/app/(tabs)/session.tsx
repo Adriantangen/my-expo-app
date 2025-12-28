@@ -329,7 +329,7 @@ export default function SessionScreen() {
               <Text style={styles.reflectionTitle}>{t('suggestedExercise')}</Text>
               {isGenerating && !exercise ? (
                 <View style={styles.loadingContainer}>
-                  <ActivityIndicator size="small" color="#7c9a92" />
+                  <ActivityIndicator size="small" color={colors.accent.primary} />
                   <Text style={styles.loadingText}>{t('generatingExercise')}</Text>
                 </View>
               ) : (
