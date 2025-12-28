@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useCallback } from 'react';
 import {
   View,
   Text,
@@ -13,6 +13,7 @@ import { useRouter, useFocusEffect } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
+import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
@@ -25,21 +26,6 @@ interface DiaryEntry {
   ai_exercise?: string;
   created_at: string;
 }
-
-const FEELING_COLORS: Record<string, string> = {
-  happy: '#FFD93D',
-  sad: '#6B8E9F',
-  anxious: '#C97B84',
-  angry: '#E85D5D',
-  calm: '#7c9a92',
-  frustrated: '#D4A574',
-  grateful: '#98D8AA',
-  lonely: '#A394B8',
-  hopeful: '#F9C784',
-  overwhelmed: '#9B7EBD',
-  content: '#88C9A1',
-  confused: '#B4A5C9',
-};
 
 export default function TodayScreen() {
   const { t } = useTranslation();
@@ -61,7 +47,6 @@ export default function TodayScreen() {
       if (response.ok) {
         const entries: DiaryEntry[] = await response.json();
         
-        // Filter for today's entries
         const today = new Date();
         today.setHours(0, 0, 0, 0);
         
@@ -100,13 +85,11 @@ export default function TodayScreen() {
       allFeelings.push(...entry.feelings);
     });
     
-    // Count feelings
     const feelingCounts: Record<string, number> = {};
     allFeelings.forEach((feeling) => {
       feelingCounts[feeling] = (feelingCounts[feeling] || 0) + 1;
     });
     
-    // Sort by count
     const sortedFeelings = Object.entries(feelingCounts)
       .sort((a, b) => b[1] - a[1])
       .slice(0, 5);
@@ -116,13 +99,14 @@ export default function TodayScreen() {
 
   const moodSummary = getMoodSummary();
   const currentHour = new Date().getHours();
-  const greeting = currentHour < 12 ? 'God morgen' : currentHour < 18 ? 'God ettermiddag' : 'God kveld';
+  const greeting = currentHour < 12 ? t('goodMorning') : currentHour < 18 ? t('goodAfternoon') : t('goodEvening');
+  const firstName = user?.name?.split(' ')[0] || '';
 
   if (loading) {
     return (
       <SafeAreaView style={styles.container}>
         <View style={styles.loadingContainer}>
-          <ActivityIndicator size="large" color="#7c9a92" />
+          <ActivityIndicator size="large" color={colors.accent.primary} />
         </View>
       </SafeAreaView>
     );
@@ -133,17 +117,18 @@ export default function TodayScreen() {
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.scrollContent}
+        showsVerticalScrollIndicator={false}
         refreshControl={
           <RefreshControl
             refreshing={refreshing}
             onRefresh={onRefresh}
-            tintColor="#7c9a92"
+            tintColor={colors.accent.primary}
           />
         }
       >
         {/* Header */}
         <View style={styles.header}>
-          <Text style={styles.greeting}>{greeting}, {user?.name?.split(' ')[0]}!</Text>
+          <Text style={styles.greeting}>{greeting}, {firstName}!</Text>
           <Text style={styles.dateText}>
             {new Date().toLocaleDateString('no-NO', {
               weekday: 'long',
@@ -157,34 +142,36 @@ export default function TodayScreen() {
         <TouchableOpacity
           style={styles.quickAction}
           onPress={() => router.push('/(tabs)/session')}
+          activeOpacity={0.9}
         >
           <View style={styles.quickActionContent}>
-            <Ionicons name="add-circle" size={32} color="#7c9a92" />
+            <View style={styles.quickActionIcon}>
+              <Ionicons name="add" size={28} color={colors.background.card} />
+            </View>
             <View style={styles.quickActionText}>
               <Text style={styles.quickActionTitle}>{t('howAreYou')}</Text>
               <Text style={styles.quickActionSubtitle}>{t('startReflection')}</Text>
             </View>
           </View>
-          <Ionicons name="chevron-forward" size={24} color="#6b7a99" />
+          <Ionicons name="chevron-forward" size={24} color={colors.text.tertiary} />
         </TouchableOpacity>
 
         {/* Mood Summary */}
         {moodSummary && moodSummary.length > 0 && (
           <View style={styles.section}>
-            <Text style={styles.sectionTitle}>{t('todaysReflections')}</Text>
-            <View style={styles.moodSummary}>
-              <Text style={styles.moodLabel}>Dagens følelser:</Text>
+            <Text style={styles.sectionTitle}>{t('todaysMood')}</Text>
+            <View style={styles.moodCard}>
               <View style={styles.moodChips}>
                 {moodSummary.map(([feeling, count]) => (
                   <View
                     key={feeling}
                     style={[
                       styles.moodChip,
-                      { backgroundColor: FEELING_COLORS[feeling] || '#7c9a92' },
+                      { backgroundColor: colors.feelings[feeling as keyof typeof colors.feelings] || colors.accent.secondary },
                     ]}
                   >
                     <Text style={styles.moodChipText}>
-                      {t(feeling)} ({count})
+                      {t(feeling)} {count > 1 ? `(${count})` : ''}
                     </Text>
                   </View>
                 ))}
@@ -201,7 +188,9 @@ export default function TodayScreen() {
           
           {todaysEntries.length === 0 ? (
             <View style={styles.emptyState}>
-              <Ionicons name="sunny-outline" size={48} color="#6b7a99" />
+              <View style={styles.emptyIcon}>
+                <Ionicons name="sunny-outline" size={40} color={colors.text.tertiary} />
+              </View>
               <Text style={styles.emptyText}>{t('noReflectionsToday')}</Text>
               <TouchableOpacity
                 style={styles.startButton}
@@ -225,12 +214,12 @@ export default function TodayScreen() {
                     })}
                   </Text>
                   <View style={styles.entryFeelings}>
-                    {entry.feelings.slice(0, 3).map((feeling) => (
+                    {entry.feelings.slice(0, 3).map((feeling, index) => (
                       <View
-                        key={feeling}
+                        key={index}
                         style={[
                           styles.feelingDot,
-                          { backgroundColor: FEELING_COLORS[feeling] || '#7c9a92' },
+                          { backgroundColor: colors.feelings[feeling as keyof typeof colors.feelings] || colors.accent.secondary },
                         ]}
                       />
                     ))}
@@ -241,7 +230,7 @@ export default function TodayScreen() {
                 </Text>
                 {entry.ai_reflection && (
                   <View style={styles.hasReflection}>
-                    <Ionicons name="sparkles" size={14} color="#F9C784" />
+                    <Ionicons name="sparkles" size={14} color={colors.accent.warm} />
                     <Text style={styles.hasReflectionText}>AI-refleksjon</Text>
                   </View>
                 )}
@@ -257,7 +246,7 @@ export default function TodayScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1a1f2e',
+    backgroundColor: colors.background.primary,
   },
   loadingContainer: {
     flex: 1,
@@ -268,156 +257,166 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   scrollContent: {
-    padding: 20,
+    padding: spacing.lg,
+    paddingBottom: spacing['3xl'],
   },
   header: {
-    marginBottom: 24,
+    marginBottom: spacing.xl,
   },
   greeting: {
-    fontSize: 28,
-    fontWeight: '700',
-    color: '#e8eaf6',
-    marginBottom: 4,
+    fontSize: typography.sizes['2xl'],
+    fontWeight: typography.weights.bold,
+    color: colors.text.primary,
+    marginBottom: spacing.xs,
   },
   dateText: {
-    fontSize: 16,
-    color: '#8b9dc3',
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
     textTransform: 'capitalize',
   },
   quickAction: {
-    backgroundColor: '#252b3d',
-    borderRadius: 16,
-    padding: 20,
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.lg,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 24,
-    borderWidth: 1,
-    borderColor: '#363f5a',
+    marginBottom: spacing.xl,
+    ...shadows.md,
   },
   quickActionContent: {
     flexDirection: 'row',
     alignItems: 'center',
   },
+  quickActionIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: borderRadius.md,
+    backgroundColor: colors.accent.primary,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.base,
+  },
   quickActionText: {
-    marginLeft: 16,
+    flex: 1,
   },
   quickActionTitle: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#e8eaf6',
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
   },
   quickActionSubtitle: {
-    fontSize: 14,
-    color: '#8b9dc3',
-    marginTop: 2,
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginTop: spacing.xs,
   },
   section: {
-    marginBottom: 24,
+    marginBottom: spacing.xl,
   },
   sectionTitle: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#e8eaf6',
-    marginBottom: 12,
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+    marginBottom: spacing.md,
   },
-  moodSummary: {
-    backgroundColor: '#252b3d',
-    borderRadius: 12,
-    padding: 16,
-    borderWidth: 1,
-    borderColor: '#363f5a',
-  },
-  moodLabel: {
-    fontSize: 14,
-    color: '#8b9dc3',
-    marginBottom: 12,
+  moodCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    ...shadows.sm,
   },
   moodChips: {
     flexDirection: 'row',
     flexWrap: 'wrap',
+    gap: spacing.sm,
   },
   moodChip: {
-    paddingHorizontal: 12,
-    paddingVertical: 6,
-    borderRadius: 16,
-    marginRight: 8,
-    marginBottom: 8,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.full,
   },
   moodChipText: {
-    fontSize: 13,
-    fontWeight: '600',
-    color: '#1a1f2e',
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.medium,
+    color: colors.text.primary,
   },
   emptyState: {
     alignItems: 'center',
-    padding: 40,
-    backgroundColor: '#252b3d',
-    borderRadius: 16,
-    borderWidth: 1,
-    borderColor: '#363f5a',
+    padding: spacing['2xl'],
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    ...shadows.sm,
+  },
+  emptyIcon: {
+    width: 72,
+    height: 72,
+    borderRadius: borderRadius.full,
+    backgroundColor: colors.background.secondary,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.base,
   },
   emptyText: {
-    fontSize: 16,
-    color: '#8b9dc3',
-    marginTop: 12,
-    marginBottom: 20,
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
+    marginBottom: spacing.lg,
+    textAlign: 'center',
   },
   startButton: {
-    backgroundColor: '#7c9a92',
-    paddingHorizontal: 24,
-    paddingVertical: 12,
-    borderRadius: 8,
+    backgroundColor: colors.accent.primary,
+    paddingHorizontal: spacing.xl,
+    paddingVertical: spacing.md,
+    borderRadius: borderRadius.md,
   },
   startButtonText: {
-    color: '#fff',
-    fontSize: 16,
-    fontWeight: '600',
+    color: colors.text.inverse,
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
   },
   entryCard: {
-    backgroundColor: '#252b3d',
-    borderRadius: 12,
-    padding: 16,
-    marginBottom: 12,
-    borderWidth: 1,
-    borderColor: '#363f5a',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    marginBottom: spacing.md,
+    ...shadows.sm,
   },
   entryHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 8,
+    marginBottom: spacing.sm,
   },
   entryTime: {
-    fontSize: 14,
-    color: '#8b9dc3',
-    fontWeight: '500',
+    fontSize: typography.sizes.sm,
+    color: colors.text.tertiary,
+    fontWeight: typography.weights.medium,
   },
   entryFeelings: {
     flexDirection: 'row',
+    gap: spacing.xs,
   },
   feelingDot: {
-    width: 12,
-    height: 12,
-    borderRadius: 6,
-    marginLeft: 4,
+    width: 10,
+    height: 10,
+    borderRadius: 5,
   },
   entrySituation: {
-    fontSize: 15,
-    color: '#c5cae9',
-    lineHeight: 22,
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
+    lineHeight: typography.sizes.base * typography.lineHeights.normal,
   },
   hasReflection: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginTop: 8,
-    paddingTop: 8,
+    marginTop: spacing.sm,
+    paddingTop: spacing.sm,
     borderTopWidth: 1,
-    borderTopColor: '#363f5a',
+    borderTopColor: colors.ui.divider,
   },
   hasReflectionText: {
-    fontSize: 12,
-    color: '#F9C784',
-    marginLeft: 6,
+    fontSize: typography.sizes.xs,
+    color: colors.accent.warm,
+    marginLeft: spacing.xs,
+    fontWeight: typography.weights.medium,
   },
 });
