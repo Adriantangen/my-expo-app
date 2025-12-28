@@ -164,16 +164,21 @@ export default function HomeScreen() {
       >
         {/* Header */}
         <View style={styles.header}>
-          <View style={styles.greetingContainer}>
-            <Text style={styles.greeting}>{greeting.main}</Text>
-            <Text style={styles.greetingSub}>{greeting.sub}</Text>
+          <View style={styles.greetingRow}>
+            <View style={[styles.emojiContainer, { backgroundColor: `${greeting.color}25` }]}>
+              <Text style={styles.emoji}>{greeting.emoji}</Text>
+            </View>
+            <View style={styles.greetingContainer}>
+              <Text style={[styles.greeting, { color: greeting.color }]}>{greeting.main}</Text>
+              <Text style={styles.greetingSub}>{greeting.sub}</Text>
+            </View>
           </View>
           <TouchableOpacity 
             style={styles.profileButton}
             onPress={() => router.push('/(tabs)/settings')}
           >
-            <View style={styles.profileAvatar}>
-              <Text style={styles.profileAvatarText}>
+            <View style={[styles.profileAvatar, { borderColor: greeting.color }]}>
+              <Text style={[styles.profileAvatarText, { color: greeting.color }]}>
                 {user?.name?.charAt(0).toUpperCase() || '👤'}
               </Text>
             </View>
