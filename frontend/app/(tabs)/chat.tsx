@@ -9,11 +9,14 @@ import {
   KeyboardAvoidingView,
   Platform,
   ActivityIndicator,
+  Linking,
+  Modal,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
+import { useLanguage } from '../../src/context/LanguageContext';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
@@ -21,46 +24,79 @@ const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 interface Message {
   id: string;
   text: string;
-  sender: 'user' | 'ai' | 'therapist';
+  sender: 'user' | 'ai';
   timestamp: Date;
-  senderName?: string;
+  isCrisisResponse?: boolean;
 }
+
+// Crisis helplines by country/language
+const CRISIS_HELPLINES: Record<string, { name: string; phone: string; website?: string }[]> = {
+  no: [
+    { name: 'Mental Helse Hjelpetelefonen', phone: '116 123', website: 'https://mentalhelse.no' },
+    { name: 'Kirkens SOS', phone: '22 40 00 40', website: 'https://kirkens-sos.no' },
+    { name: 'Røde Kors', phone: '800 33 321' },
+  ],
+  en: [
+    { name: 'International Association for Suicide Prevention', phone: '', website: 'https://www.iasp.info/resources/Crisis_Centres/' },
+    { name: 'Crisis Text Line', phone: 'Text HOME to 741741' },
+  ],
+  sv: [
+    { name: 'Mind Självmordslinjen', phone: '90101', website: 'https://mind.se' },
+  ],
+  da: [
+    { name: 'Livslinien', phone: '70 201 201', website: 'https://livslinien.dk' },
+  ],
+  de: [
+    { name: 'Telefonseelsorge', phone: '0800 111 0 111' },
+  ],
+};
+
+// Keywords that indicate crisis
+const CRISIS_KEYWORDS = [
+  'selvmord', 'ta livet mitt', 'vil dø', 'orker ikke mer', 'ingen vits', 'suicide',
+  'kill myself', 'end my life', 'want to die', 'no point', 'hopeless',
+  'selbstmord', 'suicidio', 'självmord', 'zelfmoord'
+];
 
 export default function ChatScreen() {
   const { t } = useTranslation();
   const { token, user } = useAuth();
+  const { language } = useLanguage();
   const scrollViewRef = useRef<ScrollView>(null);
   
   const [messages, setMessages] = useState<Message[]>([]);
   const [inputText, setInputText] = useState('');
   const [isLoading, setIsLoading] = useState(false);
-  const [therapistOnline, setTherapistOnline] = useState(false);
+  const [showCrisisModal, setShowCrisisModal] = useState(false);
 
   // Initial welcome message
   useEffect(() => {
     const welcomeMessage: Message = {
       id: '0',
-      text: t('chatWelcome'),
+      text: t('chatWelcomeAI'),
       sender: 'ai',
       timestamp: new Date(),
-      senderName: 'AI Assistent',
     };
     setMessages([welcomeMessage]);
-    checkTherapistStatus();
   }, []);
 
-  const checkTherapistStatus = async () => {
-    try {
-      const response = await fetch(`${BACKEND_URL}/api/chat/therapist-status`, {
-        headers: { Authorization: `Bearer ${token}` },
-      });
-      if (response.ok) {
-        const data = await response.json();
-        setTherapistOnline(data.online);
-      }
-    } catch (error) {
-      console.log('Failed to check therapist status');
-    }
+  const detectCrisis = (text: string): boolean => {
+    const lowerText = text.toLowerCase();
+    return CRISIS_KEYWORDS.some(keyword => lowerText.includes(keyword));
+  };
+
+  const getCrisisResponse = (): string => {
+    const helplines = CRISIS_HELPLINES[language] || CRISIS_HELPLINES['en'];
+    let response = t('crisisResponse') + '\n\n';
+    
+    helplines.forEach(line => {
+      response += `📞 ${line.name}`;
+      if (line.phone) response += `: ${line.phone}`;
+      response += '\n';
+    });
+    
+    response += '\n' + t('crisisReminder');
+    return response;
   };
 
   const sendMessage = async () => {
@@ -74,8 +110,24 @@ export default function ChatScreen() {
     };
 
     setMessages((prev) => [...prev, userMessage]);
+    const messageText = inputText.trim();
     setInputText('');
     setIsLoading(true);
+
+    // Check for crisis keywords
+    if (detectCrisis(messageText)) {
+      setShowCrisisModal(true);
+      const crisisMessage: Message = {
+        id: (Date.now() + 1).toString(),
+        text: getCrisisResponse(),
+        sender: 'ai',
+        timestamp: new Date(),
+        isCrisisResponse: true,
+      };
+      setMessages((prev) => [...prev, crisisMessage]);
+      setIsLoading(false);
+      return;
+    }
 
     try {
       const response = await fetch(`${BACKEND_URL}/api/chat/message`, {
@@ -84,7 +136,7 @@ export default function ChatScreen() {
           'Content-Type': 'application/json',
           Authorization: `Bearer ${token}`,
         },
-        body: JSON.stringify({ message: inputText.trim() }),
+        body: JSON.stringify({ message: messageText }),
       });
 
       if (response.ok) {
@@ -92,21 +144,18 @@ export default function ChatScreen() {
         const aiMessage: Message = {
           id: (Date.now() + 1).toString(),
           text: data.response,
-          sender: data.from_therapist ? 'therapist' : 'ai',
+          sender: 'ai',
           timestamp: new Date(),
-          senderName: data.from_therapist ? data.therapist_name : 'AI Assistent',
         };
         setMessages((prev) => [...prev, aiMessage]);
       }
     } catch (error) {
       console.log('Failed to send message:', error);
-      // Show AI fallback response
       const fallbackMessage: Message = {
         id: (Date.now() + 1).toString(),
         text: t('chatAIFallback'),
         sender: 'ai',
         timestamp: new Date(),
-        senderName: 'AI Assistent',
       };
       setMessages((prev) => [...prev, fallbackMessage]);
     } finally {
@@ -129,30 +178,31 @@ export default function ChatScreen() {
     });
   };
 
+  const callHelpline = (phone: string) => {
+    if (phone && !phone.includes('Text')) {
+      Linking.openURL(`tel:${phone.replace(/\s/g, '')}`);
+    }
+  };
+
   return (
     <SafeAreaView style={styles.container}>
       {/* Header */}
       <View style={styles.header}>
         <View style={styles.headerContent}>
           <View style={styles.headerIcon}>
-            <Ionicons name="chatbubbles" size={24} color={colors.background.card} />
+            <Ionicons name="sparkles" size={24} color={colors.background.card} />
           </View>
           <View>
-            <Text style={styles.headerTitle}>{t('supportChat')}</Text>
-            <View style={styles.statusRow}>
-              <View style={[styles.statusDot, therapistOnline ? styles.statusOnline : styles.statusOffline]} />
-              <Text style={styles.statusText}>
-                {therapistOnline ? t('therapistOnline') : t('aiAssistantActive')}
-              </Text>
-            </View>
+            <Text style={styles.headerTitle}>{t('aiChat')}</Text>
+            <Text style={styles.headerSubtitle}>{t('guidanceAndReflection')}</Text>
           </View>
         </View>
       </View>
 
-      {/* Info Banner */}
-      <View style={styles.infoBanner}>
-        <Ionicons name="information-circle" size={18} color={colors.accent.primary} />
-        <Text style={styles.infoBannerText}>{t('chatDisclaimer')}</Text>
+      {/* Disclaimer Banner */}
+      <View style={styles.disclaimerBanner}>
+        <Ionicons name="information-circle" size={18} color={colors.accent.warm} />
+        <Text style={styles.disclaimerText}>{t('notHealthcare')}</Text>
       </View>
 
       {/* Messages */}
@@ -175,13 +225,13 @@ export default function ChatScreen() {
                 message.sender === 'user' && styles.messageRowUser,
               ]}
             >
-              {message.sender !== 'user' && (
+              {message.sender === 'ai' && (
                 <View style={[
                   styles.senderBadge,
-                  message.sender === 'therapist' ? styles.therapistBadge : styles.aiBadge,
+                  message.isCrisisResponse ? styles.crisisBadge : styles.aiBadge,
                 ]}>
                   <Ionicons
-                    name={message.sender === 'therapist' ? 'person' : 'sparkles'}
+                    name={message.isCrisisResponse ? 'heart' : 'sparkles'}
                     size={14}
                     color={colors.background.card}
                   />
@@ -190,20 +240,21 @@ export default function ChatScreen() {
               <View style={[
                 styles.messageBubble,
                 message.sender === 'user' && styles.userBubble,
-                message.sender === 'therapist' && styles.therapistBubble,
                 message.sender === 'ai' && styles.aiBubble,
+                message.isCrisisResponse && styles.crisisBubble,
               ]}>
-                {message.sender !== 'user' && (
+                {message.sender === 'ai' && (
                   <Text style={[
                     styles.senderName,
-                    message.sender === 'therapist' && styles.therapistName,
+                    message.isCrisisResponse && styles.crisisName,
                   ]}>
-                    {message.senderName}
+                    {message.isCrisisResponse ? t('importantInfo') : 'AI Veileder'}
                   </Text>
                 )}
                 <Text style={[
                   styles.messageText,
                   message.sender === 'user' && styles.userMessageText,
+                  message.isCrisisResponse && styles.crisisText,
                 ]}>
                   {message.text}
                 </Text>
@@ -254,6 +305,45 @@ export default function ChatScreen() {
           </TouchableOpacity>
         </View>
       </KeyboardAvoidingView>
+
+      {/* Crisis Modal */}
+      <Modal
+        visible={showCrisisModal}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowCrisisModal(false)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={styles.crisisModal}>
+            <View style={styles.crisisModalHeader}>
+              <Ionicons name="heart" size={32} color="#E57373" />
+              <Text style={styles.crisisModalTitle}>{t('weCarAboutYou')}</Text>
+            </View>
+            <Text style={styles.crisisModalText}>{t('crisisModalText')}</Text>
+            
+            {(CRISIS_HELPLINES[language] || CRISIS_HELPLINES['en']).map((line, index) => (
+              <TouchableOpacity
+                key={index}
+                style={styles.helplineButton}
+                onPress={() => line.phone && callHelpline(line.phone)}
+              >
+                <Ionicons name="call" size={20} color={colors.accent.primary} />
+                <View style={styles.helplineInfo}>
+                  <Text style={styles.helplineName}>{line.name}</Text>
+                  {line.phone && <Text style={styles.helplinePhone}>{line.phone}</Text>}
+                </View>
+              </TouchableOpacity>
+            ))}
+            
+            <TouchableOpacity
+              style={styles.closeModalButton}
+              onPress={() => setShowCrisisModal(false)}
+            >
+              <Text style={styles.closeModalText}>{t('iUnderstand')}</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      </Modal>
     </SafeAreaView>
   );
 }
@@ -278,7 +368,7 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: borderRadius.md,
-    backgroundColor: '#8BA8B9',
+    backgroundColor: '#5DADE2',
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: spacing.md,
@@ -288,40 +378,24 @@ const styles = StyleSheet.create({
     fontWeight: typography.weights.semibold,
     color: colors.text.primary,
   },
-  statusRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginTop: spacing.xs,
-  },
-  statusDot: {
-    width: 8,
-    height: 8,
-    borderRadius: 4,
-    marginRight: spacing.xs,
-  },
-  statusOnline: {
-    backgroundColor: '#7B9E87',
-  },
-  statusOffline: {
-    backgroundColor: colors.text.tertiary,
-  },
-  statusText: {
+  headerSubtitle: {
     fontSize: typography.sizes.xs,
     color: colors.text.secondary,
+    marginTop: 2,
   },
-  infoBanner: {
+  disclaimerBanner: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: colors.accent.tertiary,
+    backgroundColor: colors.accent.warmLight,
     paddingHorizontal: spacing.base,
     paddingVertical: spacing.sm,
   },
-  infoBannerText: {
+  disclaimerText: {
     flex: 1,
     marginLeft: spacing.sm,
     fontSize: typography.sizes.xs,
-    color: colors.text.secondary,
-    lineHeight: typography.sizes.xs * typography.lineHeights.relaxed,
+    color: colors.text.primary,
+    fontWeight: typography.weights.medium,
   },
   chatContainer: {
     flex: 1,
@@ -351,10 +425,10 @@ const styles = StyleSheet.create({
     marginBottom: spacing.xs,
   },
   aiBadge: {
-    backgroundColor: '#8BA8B9',
+    backgroundColor: '#5DADE2',
   },
-  therapistBadge: {
-    backgroundColor: '#7B9E87',
+  crisisBadge: {
+    backgroundColor: '#E57373',
   },
   messageBubble: {
     maxWidth: '75%',
@@ -371,20 +445,19 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: colors.ui.border,
   },
-  therapistBubble: {
-    backgroundColor: '#E8F0EB',
-    borderBottomLeftRadius: spacing.xs,
+  crisisBubble: {
+    backgroundColor: '#FFF5F5',
+    borderColor: '#E57373',
     borderWidth: 1,
-    borderColor: '#7B9E87',
   },
   senderName: {
     fontSize: typography.sizes.xs,
     fontWeight: typography.weights.semibold,
-    color: '#8BA8B9',
+    color: '#5DADE2',
     marginBottom: spacing.xs,
   },
-  therapistName: {
-    color: '#5D7A67',
+  crisisName: {
+    color: '#E57373',
   },
   messageText: {
     fontSize: typography.sizes.base,
@@ -393,6 +466,9 @@ const styles = StyleSheet.create({
   },
   userMessageText: {
     color: colors.text.inverse,
+  },
+  crisisText: {
+    color: colors.text.primary,
   },
   messageTime: {
     fontSize: typography.sizes.xs,
@@ -453,5 +529,71 @@ const styles = StyleSheet.create({
   },
   sendButtonDisabled: {
     backgroundColor: colors.background.secondary,
+  },
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.5)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: spacing.lg,
+  },
+  crisisModal: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.xl,
+    width: '100%',
+    maxWidth: 340,
+  },
+  crisisModalHeader: {
+    alignItems: 'center',
+    marginBottom: spacing.base,
+  },
+  crisisModalTitle: {
+    fontSize: typography.sizes.xl,
+    fontWeight: typography.weights.bold,
+    color: colors.text.primary,
+    marginTop: spacing.sm,
+    textAlign: 'center',
+  },
+  crisisModalText: {
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
+    textAlign: 'center',
+    marginBottom: spacing.lg,
+    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
+  },
+  helplineButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: colors.background.secondary,
+    borderRadius: borderRadius.md,
+    padding: spacing.md,
+    marginBottom: spacing.sm,
+  },
+  helplineInfo: {
+    marginLeft: spacing.md,
+    flex: 1,
+  },
+  helplineName: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+  },
+  helplinePhone: {
+    fontSize: typography.sizes.sm,
+    color: colors.accent.primary,
+    marginTop: 2,
+  },
+  closeModalButton: {
+    backgroundColor: colors.accent.primary,
+    borderRadius: borderRadius.md,
+    paddingVertical: spacing.md,
+    marginTop: spacing.base,
+  },
+  closeModalText: {
+    color: colors.text.inverse,
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    textAlign: 'center',
   },
 });
