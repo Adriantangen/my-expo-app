@@ -317,7 +317,7 @@ export default function SessionScreen() {
               <Text style={styles.reflectionTitle}>{t('yourReflection')}</Text>
               {isGenerating && !reflection ? (
                 <View style={styles.loadingContainer}>
-                  <ActivityIndicator size="large" color="#7c9a92" />
+                  <ActivityIndicator size="large" color={colors.accent.primary} />
                   <Text style={styles.loadingText}>{t('generatingReflection')}</Text>
                 </View>
               ) : (
