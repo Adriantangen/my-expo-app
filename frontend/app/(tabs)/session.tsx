@@ -621,24 +621,3 @@ const styles = StyleSheet.create({
     fontWeight: typography.weights.semibold,
   },
 });
-    marginRight: 8,
-  },
-  saveButton: {
-    flex: 1,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: '#7c9a92',
-    borderRadius: 12,
-    paddingVertical: 16,
-  },
-  buttonDisabled: {
-    opacity: 0.7,
-  },
-  saveButtonText: {
-    color: '#fff',
-    fontSize: 16,
-    fontWeight: '600',
-    marginLeft: 8,
-  },
-});
