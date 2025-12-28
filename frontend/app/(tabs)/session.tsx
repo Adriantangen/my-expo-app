@@ -355,7 +355,7 @@ export default function SessionScreen() {
             style={styles.backButton}
             onPress={() => (step > 1 ? setStep(step - 1) : router.back())}
           >
-            <Ionicons name="arrow-back" size={24} color="#e8eaf6" />
+            <Ionicons name="arrow-back" size={24} color={colors.text.primary} />
           </TouchableOpacity>
           <View style={styles.progress}>
             <Text style={styles.progressText}>
