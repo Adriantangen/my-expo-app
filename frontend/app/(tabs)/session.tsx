@@ -334,7 +334,7 @@ export default function SessionScreen() {
                 </View>
               ) : (
                 <View style={styles.exerciseCard}>
-                  <Ionicons name="bulb" size={24} color="#F9C784" />
+                  <Ionicons name="bulb" size={24} color={colors.accent.warm} />
                   <Text style={styles.exerciseText}>{exercise}</Text>
                 </View>
               )}
