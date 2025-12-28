@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useCallback } from 'react';
 import {
   View,
   Text,
@@ -17,6 +17,7 @@ import { useFocusEffect } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
+import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
@@ -25,19 +26,17 @@ interface LifeArea {
   key: string;
   icon: string;
   color: string;
-  lastEntry?: string;
-  lastUpdated?: string;
 }
 
 const LIFE_AREAS: LifeArea[] = [
-  { id: 'work', key: 'work', icon: 'briefcase', color: '#7c9a92' },
-  { id: 'relationships', key: 'relationships', icon: 'heart', color: '#C97B84' },
-  { id: 'health', key: 'health', icon: 'fitness', color: '#98D8AA' },
-  { id: 'finances', key: 'finances', icon: 'wallet', color: '#F9C784' },
-  { id: 'social', key: 'social', icon: 'people', color: '#9B7EBD' },
-  { id: 'hobbies', key: 'hobbies', icon: 'game-controller', color: '#FFD93D' },
-  { id: 'spirituality', key: 'spirituality', icon: 'leaf', color: '#88C9A1' },
-  { id: 'personalGrowth', key: 'personalGrowth', icon: 'trending-up', color: '#6B8E9F' },
+  { id: 'work', key: 'work', icon: 'briefcase-outline', color: colors.accent.primary },
+  { id: 'relationships', key: 'relationships', icon: 'heart-outline', color: colors.feelings.anxious },
+  { id: 'health', key: 'health', icon: 'fitness-outline', color: colors.feelings.grateful },
+  { id: 'finances', key: 'finances', icon: 'wallet-outline', color: colors.accent.warm },
+  { id: 'social', key: 'social', icon: 'people-outline', color: colors.feelings.overwhelmed },
+  { id: 'hobbies', key: 'hobbies', icon: 'game-controller-outline', color: colors.feelings.happy },
+  { id: 'spirituality', key: 'spirituality', icon: 'leaf-outline', color: colors.feelings.content },
+  { id: 'personalGrowth', key: 'personalGrowth', icon: 'trending-up-outline', color: colors.feelings.sad },
 ];
 
 export default function LifeScreen() {
@@ -142,7 +141,7 @@ export default function LifeScreen() {
     return (
       <SafeAreaView style={styles.container}>
         <View style={styles.loadingContainer}>
-          <ActivityIndicator size="large" color="#7c9a92" />
+          <ActivityIndicator size="large" color={colors.accent.primary} />
         </View>
       </SafeAreaView>
     );
@@ -153,11 +152,12 @@ export default function LifeScreen() {
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.scrollContent}
+        showsVerticalScrollIndicator={false}
         refreshControl={
           <RefreshControl
             refreshing={refreshing}
             onRefresh={onRefresh}
-            tintColor="#7c9a92"
+            tintColor={colors.accent.primary}
           />
         }
       >
@@ -165,7 +165,7 @@ export default function LifeScreen() {
         <View style={styles.header}>
           <Text style={styles.title}>{t('lifeOverview')}</Text>
           <Text style={styles.subtitle}>
-            Reflekter over ulike områder av livet ditt
+            {t('reflectOnLifeAreas')}
           </Text>
         </View>
 
@@ -176,11 +176,12 @@ export default function LifeScreen() {
             return (
               <TouchableOpacity
                 key={area.id}
-                style={[styles.areaCard, hasEntry && { borderColor: area.color }]}
+                style={[styles.areaCard, hasEntry && styles.areaCardActive]}
                 onPress={() => openAreaModal(area)}
+                activeOpacity={0.9}
               >
                 <View style={[styles.areaIcon, { backgroundColor: `${area.color}20` }]}>
-                  <Ionicons name={area.icon as any} size={28} color={area.color} />
+                  <Ionicons name={area.icon as any} size={26} color={area.color} />
                 </View>
                 <Text style={styles.areaName}>{t(area.key)}</Text>
                 {hasEntry ? (
@@ -192,9 +193,9 @@ export default function LifeScreen() {
                 )}
                 <View style={styles.updateButton}>
                   <Text style={[styles.updateButtonText, { color: area.color }]}>
-                    {t('updateLifeArea')}
+                    {hasEntry ? t('update') : t('reflect')}
                   </Text>
-                  <Ionicons name="chevron-forward" size={16} color={area.color} />
+                  <Ionicons name="chevron-forward" size={14} color={area.color} />
                 </View>
               </TouchableOpacity>
             );
@@ -220,14 +221,14 @@ export default function LifeScreen() {
                 style={styles.closeButton}
                 onPress={() => setModalVisible(false)}
               >
-                <Ionicons name="close" size={24} color="#e8eaf6" />
+                <Ionicons name="close" size={24} color={colors.text.primary} />
               </TouchableOpacity>
               <View style={styles.modalTitleContainer}>
                 {selectedArea && (
                   <View style={[styles.modalIcon, { backgroundColor: `${selectedArea.color}20` }]}>
                     <Ionicons
                       name={selectedArea.icon as any}
-                      size={24}
+                      size={22}
                       color={selectedArea.color}
                     />
                   </View>
@@ -242,9 +243,9 @@ export default function LifeScreen() {
                 disabled={saving}
               >
                 {saving ? (
-                  <ActivityIndicator size="small" color="#fff" />
+                  <ActivityIndicator size="small" color={colors.text.inverse} />
                 ) : (
-                  <Text style={styles.saveButtonText}>{t('saveEntry')}</Text>
+                  <Text style={styles.saveButtonText}>{t('save')}</Text>
                 )}
               </TouchableOpacity>
             </View>
@@ -255,8 +256,8 @@ export default function LifeScreen() {
             {/* Text Input */}
             <TextInput
               style={styles.entryInput}
-              placeholder="Skriv fritt om dette området av livet ditt..."
-              placeholderTextColor="#6b7a99"
+              placeholder={t('writeFreely')}
+              placeholderTextColor={colors.text.tertiary}
               value={entryText}
               onChangeText={setEntryText}
               multiline
@@ -273,7 +274,7 @@ export default function LifeScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1a1f2e',
+    backgroundColor: colors.background.primary,
   },
   loadingContainer: {
     flex: 1,
@@ -284,20 +285,21 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   scrollContent: {
-    padding: 20,
+    padding: spacing.lg,
+    paddingBottom: spacing['3xl'],
   },
   header: {
-    marginBottom: 24,
+    marginBottom: spacing.xl,
   },
   title: {
-    fontSize: 28,
-    fontWeight: '700',
-    color: '#e8eaf6',
-    marginBottom: 4,
+    fontSize: typography.sizes['2xl'],
+    fontWeight: typography.weights.bold,
+    color: colors.text.primary,
+    marginBottom: spacing.xs,
   },
   subtitle: {
-    fontSize: 16,
-    color: '#8b9dc3',
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
   },
   areasGrid: {
     flexDirection: 'row',
@@ -306,58 +308,61 @@ const styles = StyleSheet.create({
   },
   areaCard: {
     width: '48%',
-    backgroundColor: '#252b3d',
-    borderRadius: 16,
-    padding: 16,
-    marginBottom: 16,
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.base,
+    marginBottom: spacing.md,
+    ...shadows.sm,
+  },
+  areaCardActive: {
     borderWidth: 2,
-    borderColor: '#363f5a',
+    borderColor: colors.accent.tertiary,
   },
   areaIcon: {
-    width: 56,
-    height: 56,
-    borderRadius: 28,
+    width: 52,
+    height: 52,
+    borderRadius: borderRadius.lg,
     justifyContent: 'center',
     alignItems: 'center',
-    marginBottom: 12,
+    marginBottom: spacing.md,
   },
   areaName: {
-    fontSize: 16,
-    fontWeight: '600',
-    color: '#e8eaf6',
-    marginBottom: 4,
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+    marginBottom: spacing.xs,
   },
   lastUpdated: {
-    fontSize: 12,
-    color: '#8b9dc3',
-    marginBottom: 12,
+    fontSize: typography.sizes.xs,
+    color: colors.text.secondary,
+    marginBottom: spacing.md,
   },
   notAnswered: {
-    fontSize: 12,
-    color: '#6b7a99',
-    marginBottom: 12,
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginBottom: spacing.md,
   },
   updateButton: {
     flexDirection: 'row',
     alignItems: 'center',
   },
   updateButtonText: {
-    fontSize: 14,
-    fontWeight: '500',
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.medium,
   },
   modalContainer: {
     flex: 1,
-    backgroundColor: '#1a1f2e',
+    backgroundColor: colors.background.primary,
   },
   modalContent: {
     flex: 1,
-    padding: 20,
+    padding: spacing.lg,
   },
   modalHeader: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 24,
+    marginBottom: spacing.xl,
   },
   closeButton: {
     width: 44,
@@ -370,47 +375,50 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   modalIcon: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
+    width: 36,
+    height: 36,
+    borderRadius: borderRadius.md,
     justifyContent: 'center',
     alignItems: 'center',
-    marginRight: 12,
+    marginRight: spacing.sm,
   },
   modalTitle: {
-    fontSize: 20,
-    fontWeight: '600',
-    color: '#e8eaf6',
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
   },
   saveButton: {
-    backgroundColor: '#7c9a92',
-    paddingHorizontal: 16,
-    paddingVertical: 10,
-    borderRadius: 8,
+    backgroundColor: colors.accent.primary,
+    paddingHorizontal: spacing.base,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.md,
+    minWidth: 70,
+    alignItems: 'center',
   },
   saveButtonDisabled: {
     opacity: 0.7,
   },
   saveButtonText: {
-    color: '#fff',
-    fontSize: 14,
-    fontWeight: '600',
+    color: colors.text.inverse,
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
   },
   questionText: {
-    fontSize: 18,
-    fontWeight: '500',
-    color: '#e8eaf6',
-    marginBottom: 16,
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.medium,
+    color: colors.text.primary,
+    marginBottom: spacing.base,
   },
   entryInput: {
     flex: 1,
-    backgroundColor: '#252b3d',
-    borderRadius: 12,
-    padding: 16,
-    fontSize: 16,
-    color: '#e8eaf6',
+    backgroundColor: colors.background.secondary,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
     borderWidth: 1,
-    borderColor: '#363f5a',
+    borderColor: colors.ui.border,
     textAlignVertical: 'top',
+    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
   },
 });
