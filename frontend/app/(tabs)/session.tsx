@@ -216,13 +216,13 @@ export default function SessionScreen() {
       case 1:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>{t('whatHappened')}</Text>
+            <Text style={styles.stepQuestion}>{t('howAreYouToday')}</Text>
             <TextInput
               style={styles.textArea}
-              placeholder={t('whatHappenedPlaceholder')}
+              placeholder={t('howAreYouPlaceholder')}
               placeholderTextColor="#6b7a99"
-              value={situation}
-              onChangeText={setSituation}
+              value={howAreYou}
+              onChangeText={setHowAreYou}
               multiline
               numberOfLines={6}
               textAlignVertical="top"
@@ -294,8 +294,25 @@ export default function SessionScreen() {
         );
       case 5:
         return (
+          <View style={styles.stepContent}>
+            <Text style={styles.stepQuestion}>{t('whyDoYouFeelThisWay')}</Text>
+            <TextInput
+              style={styles.textArea}
+              placeholder={t('whyDoYouFeelPlaceholder')}
+              placeholderTextColor="#6b7a99"
+              value={whyFeelThisWay}
+              onChangeText={setWhyFeelThisWay}
+              multiline
+              numberOfLines={6}
+              textAlignVertical="top"
+            />
+          </View>
+        );
+      case 6:
+        return (
           <ScrollView style={styles.reflectionScroll} showsVerticalScrollIndicator={false}>
             <View style={styles.stepContent}>
+              <Text style={styles.reflectionTitle}>{t('summary')}</Text>
               <Text style={styles.reflectionTitle}>{t('yourReflection')}</Text>
               {isGenerating && !reflection ? (
                 <View style={styles.loadingContainer}>
