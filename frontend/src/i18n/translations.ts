@@ -21,7 +21,7 @@ export const translations = {
     todaysReflections: "Dagens refleksjoner",
     noReflectionsToday: "Ingen refleksjoner i dag ennå",
     
-    // Feelings
+    // Feelings - expanded list
     selectFeelings: "Velg følelser",
     happy: "Glad",
     sad: "Trist",
@@ -35,6 +35,20 @@ export const translations = {
     overwhelmed: "Overveldet",
     content: "Fornøyd",
     confused: "Forvirret",
+    excited: "Spent",
+    proud: "Stolt",
+    loved: "Elsket",
+    relieved: "Lettet",
+    peaceful: "Fredelig",
+    afraid: "Redd",
+    guilty: "Skyldig",
+    ashamed: "Skamfull",
+    tired: "Sliten",
+    stressed: "Stresset",
+    bored: "Kjeder meg",
+    restless: "Rastløs",
+    numb: "Følelsesløs",
+    uncertain: "Usikker",
     
     // Session steps
     step: "Steg",
