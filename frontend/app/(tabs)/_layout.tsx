@@ -9,7 +9,8 @@ import { colors, typography } from '../../src/theme';
 const TAB_COLORS = {
   home: '#7B9E87',
   today: '#F5B041',
-  chat: '#5DADE2',
+  diary: '#5DADE2',
+  chat: '#AF7AC5',
   life: '#E57373',
   understanding: '#9B7EBD',
   settings: '#9E9E9E',
@@ -54,15 +55,15 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="today"
+        name="diary"
         options={{
-          title: t('today'),
+          title: t('diary'),
           tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.today}20` }]}>
-              <Ionicons name={focused ? "sunny" : "sunny-outline"} size={22} color={TAB_COLORS.today} />
+            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.diary}20` }]}>
+              <Ionicons name={focused ? "journal" : "journal-outline"} size={22} color={TAB_COLORS.diary} />
             </View>
           ),
-          tabBarActiveTintColor: TAB_COLORS.today,
+          tabBarActiveTintColor: TAB_COLORS.diary,
         }}
       />
       <Tabs.Screen
@@ -116,6 +117,7 @@ export default function TabLayout() {
       {/* Hidden screens */}
       <Tabs.Screen name="session" options={{ href: null }} />
       <Tabs.Screen name="notes" options={{ href: null }} />
+      <Tabs.Screen name="today" options={{ href: null }} />
     </Tabs>
   );
 }
