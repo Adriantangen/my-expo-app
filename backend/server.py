@@ -106,11 +106,39 @@ class User(BaseModel):
     picture: Optional[str] = None
     preferred_language: str = "no"
     created_at: datetime
+    # 2FA fields
+    two_fa_enabled: bool = False
+    two_fa_methods: List[str] = []  # ["sms", "email", "authenticator"]
+    phone_number: Optional[str] = None
+    last_2fa_verification: Optional[datetime] = None
+    biometric_enabled: bool = False
 
 class UserUpdate(BaseModel):
     name: Optional[str] = None
     preferred_language: Optional[str] = None
     picture: Optional[str] = None
+    phone_number: Optional[str] = None
+    two_fa_enabled: Optional[bool] = None
+    two_fa_methods: Optional[List[str]] = None
+    biometric_enabled: Optional[bool] = None
+
+# 2FA Models
+class TwoFASetupRequest(BaseModel):
+    method: str  # "sms", "email", "authenticator"
+    phone_number: Optional[str] = None
+
+class TwoFAVerifyRequest(BaseModel):
+    code: str
+    method: str
+
+class TwoFAStatusResponse(BaseModel):
+    requires_2fa: bool
+    days_since_last_verification: int
+    available_methods: List[str]
+
+class BiometricLoginRequest(BaseModel):
+    email: EmailStr
+    biometric_token: str  # A token stored securely on device after initial login
 
 class TokenResponse(BaseModel):
     access_token: str
