@@ -164,7 +164,7 @@ export default function HomeScreen() {
       >
         {/* Header */}
         <View style={styles.header}>
-          <View>
+          <View style={styles.greetingContainer}>
             <Text style={styles.greeting}>{greeting.main}</Text>
             <Text style={styles.greetingSub}>{greeting.sub}</Text>
           </View>
@@ -172,7 +172,11 @@ export default function HomeScreen() {
             style={styles.profileButton}
             onPress={() => router.push('/(tabs)/settings')}
           >
-            <Ionicons name="person-circle-outline" size={40} color={colors.accent.primary} />
+            <View style={styles.profileAvatar}>
+              <Text style={styles.profileAvatarText}>
+                {user?.name?.charAt(0).toUpperCase() || '👤'}
+              </Text>
+            </View>
           </TouchableOpacity>
         </View>
 
