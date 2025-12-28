@@ -21,24 +21,46 @@ import { colors, typography, spacing, borderRadius, shadows } from '../../src/th
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
+// Expanded feelings list
 const FEELINGS = [
-  'happy', 'sad', 'anxious', 'angry', 'calm', 'frustrated',
-  'grateful', 'lonely', 'hopeful', 'overwhelmed', 'content', 'confused',
+  // Positive
+  'happy', 'grateful', 'hopeful', 'calm', 'content', 'excited', 'proud', 'loved', 'relieved', 'peaceful',
+  // Negative
+  'sad', 'anxious', 'angry', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'afraid', 'guilty', 'ashamed',
+  // Neutral/Mixed
+  'tired', 'stressed', 'bored', 'restless', 'numb', 'uncertain',
 ];
 
 const FEELING_COLORS: Record<string, string> = {
+  // Positive - warm/bright colors
   happy: '#FFD93D',
+  grateful: '#98D8AA',
+  hopeful: '#F9C784',
+  calm: '#7c9a92',
+  content: '#88C9A1',
+  excited: '#FFB347',
+  proud: '#DDA0DD',
+  loved: '#FFB6C1',
+  relieved: '#98FB98',
+  peaceful: '#B0E0E6',
+  // Negative - cooler/muted colors
   sad: '#6B8E9F',
   anxious: '#C97B84',
   angry: '#E85D5D',
-  calm: '#7c9a92',
   frustrated: '#D4A574',
-  grateful: '#98D8AA',
   lonely: '#A394B8',
-  hopeful: '#F9C784',
   overwhelmed: '#9B7EBD',
-  content: '#88C9A1',
   confused: '#B4A5C9',
+  afraid: '#DEB887',
+  guilty: '#BC8F8F',
+  ashamed: '#C9A0DC',
+  // Neutral - gray tones
+  tired: '#A9A9A9',
+  stressed: '#CD853F',
+  bored: '#D3D3D3',
+  restless: '#DAA520',
+  numb: '#B0B0B0',
+  uncertain: '#C0C0C0',
 };
 
 export default function SessionScreen() {
