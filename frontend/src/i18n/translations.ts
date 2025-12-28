@@ -69,6 +69,26 @@ export const translations = {
     whyDoYouFeelThisWay: "Hvorfor tror du at du har det slik?",
     whyDoYouFeelPlaceholder: "Reflekter over hva som kan ligge bak disse følelsene...",
     
+    // Session steps
+    step: "Steg",
+    of: "av",
+    next: "Neste",
+    skip: "Hopp over",
+    saveEntry: "Lagre",
+    saving: "Lagrer...",
+    whatHappened: "Hva har skjedd?",
+    whatHappenedPlaceholder: "Beskriv situasjonen eller hendelsen...",
+    bodyFeeling: "Hvor i kroppen kjenner du det?",
+    bodyFeelingPlaceholder: "F.eks. spenning i skuldrene, vondt i magen...",
+    whyDoYouFeelThisWay: "Hvorfor tror du at du føler det slik?",
+    whyDoYouFeelPlaceholder: "Prøv å utforske hva som kan ligge bak følelsene dine...",
+    summary: "Oppsummering",
+    yourReflection: "Din refleksjon",
+    suggestedExercise: "Foreslått øvelse",
+    generatingReflection: "Genererer refleksjon...",
+    generatingExercise: "Genererer øvelse...",
+    entrySaved: "Innlegget er lagret",
+    
     // Reflection
     yourReflection: "Din refleksjon",
     generatingReflection: "Genererer refleksjon...",
