@@ -105,7 +105,7 @@ export default function SessionScreen() {
           Authorization: `Bearer ${token}`,
         },
         body: JSON.stringify({
-          situation,
+          situation: howAreYou,
           feelings: selectedFeelings,
           thoughts,
           body_sensations: bodySensations || null,
