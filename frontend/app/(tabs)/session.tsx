@@ -221,7 +221,7 @@ export default function SessionScreen() {
             <TextInput
               style={styles.textArea}
               placeholder={t('howAreYouPlaceholder')}
-              placeholderTextColor="#6b7a99"
+              placeholderTextColor={colors.text.tertiary}
               value={howAreYou}
               onChangeText={setHowAreYou}
               multiline
@@ -268,7 +268,7 @@ export default function SessionScreen() {
             <TextInput
               style={styles.textArea}
               placeholder={t('whatThoughtsPlaceholder')}
-              placeholderTextColor="#6b7a99"
+              placeholderTextColor={colors.text.tertiary}
               value={thoughts}
               onChangeText={setThoughts}
               multiline
@@ -284,7 +284,7 @@ export default function SessionScreen() {
             <TextInput
               style={styles.textArea}
               placeholder={t('bodyFeelingPlaceholder')}
-              placeholderTextColor="#6b7a99"
+              placeholderTextColor={colors.text.tertiary}
               value={bodySensations}
               onChangeText={setBodySensations}
               multiline
@@ -300,7 +300,7 @@ export default function SessionScreen() {
             <TextInput
               style={styles.textArea}
               placeholder={t('whyDoYouFeelPlaceholder')}
-              placeholderTextColor="#6b7a99"
+              placeholderTextColor={colors.text.tertiary}
               value={whyFeelThisWay}
               onChangeText={setWhyFeelThisWay}
               multiline
