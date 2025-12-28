@@ -3,6 +3,11 @@ export const translations = {
     // App
     appName: "Terapidagboken",
     
+    // Diary
+    diary: "Dagbok",
+    allYourReflections: "Alle dine refleksjoner",
+    noDiaryEntries: "Ingen innlegg ennå",
+    
     // Navigation
     home: "Hjem",
     today: "I dag",
