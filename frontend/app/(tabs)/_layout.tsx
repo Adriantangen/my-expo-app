@@ -2,6 +2,7 @@ import React from 'react';
 import { Tabs } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
+import { colors, typography, spacing } from '../../src/theme';
 
 export default function TabLayout() {
   const { t } = useTranslation();
@@ -11,18 +12,21 @@ export default function TabLayout() {
       screenOptions={{
         headerShown: false,
         tabBarStyle: {
-          backgroundColor: '#1a1f2e',
-          borderTopColor: '#2a3142',
+          backgroundColor: colors.background.card,
+          borderTopColor: colors.ui.border,
           borderTopWidth: 1,
-          height: 80,
-          paddingBottom: 20,
-          paddingTop: 10,
+          height: 84,
+          paddingBottom: 24,
+          paddingTop: 12,
+          elevation: 0,
+          shadowOpacity: 0,
         },
-        tabBarActiveTintColor: '#7c9a92',
-        tabBarInactiveTintColor: '#6b7a99',
+        tabBarActiveTintColor: colors.accent.primary,
+        tabBarInactiveTintColor: colors.text.tertiary,
         tabBarLabelStyle: {
-          fontSize: 12,
-          fontWeight: '500',
+          fontSize: typography.sizes.xs,
+          fontWeight: typography.weights.medium,
+          marginTop: spacing.xs,
         },
       }}
     >
@@ -31,7 +35,7 @@ export default function TabLayout() {
         options={{
           title: t('home'),
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="home" size={size} color={color} />
+            <Ionicons name="home-outline" size={22} color={color} />
           ),
         }}
       />
@@ -40,7 +44,7 @@ export default function TabLayout() {
         options={{
           title: t('today'),
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="sunny" size={size} color={color} />
+            <Ionicons name="sunny-outline" size={22} color={color} />
           ),
         }}
       />
@@ -49,7 +53,7 @@ export default function TabLayout() {
         options={{
           title: t('life'),
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="heart" size={size} color={color} />
+            <Ionicons name="heart-outline" size={22} color={color} />
           ),
         }}
       />
@@ -58,7 +62,7 @@ export default function TabLayout() {
         options={{
           title: t('myNotes'),
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="book" size={size} color={color} />
+            <Ionicons name="book-outline" size={22} color={color} />
           ),
         }}
       />
@@ -67,7 +71,7 @@ export default function TabLayout() {
         options={{
           title: t('settings'),
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="settings" size={size} color={color} />
+            <Ionicons name="settings-outline" size={22} color={color} />
           ),
         }}
       />
