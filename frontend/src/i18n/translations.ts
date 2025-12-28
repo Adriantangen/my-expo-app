@@ -250,8 +250,6 @@ export const translations = {
     proud: "Proud",
     loved: "Loved",
     relieved: "Relieved",
-    peaceful: "Peaceful",
-    afraid: "Afraid",
     guilty: "Guilty",
     ashamed: "Ashamed",
     tired: "Tired",
