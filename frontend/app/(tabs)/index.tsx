@@ -310,18 +310,33 @@ const styles = StyleSheet.create({
     borderBottomLeftRadius: borderRadius.xl,
     borderBottomRightRadius: borderRadius.xl,
   },
+  greetingRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    flex: 1,
+  },
+  emojiContainer: {
+    width: 52,
+    height: 52,
+    borderRadius: borderRadius.lg,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.md,
+  },
+  emoji: {
+    fontSize: 28,
+  },
   greetingContainer: {
     flex: 1,
   },
   greeting: {
-    fontSize: typography.sizes['2xl'],
-    color: colors.accent.primary,
+    fontSize: typography.sizes.xl,
     fontWeight: typography.weights.bold,
   },
   greetingSub: {
-    fontSize: typography.sizes.base,
+    fontSize: typography.sizes.sm,
     color: colors.text.secondary,
-    marginTop: spacing.xs,
+    marginTop: 2,
   },
   profileButton: {
     padding: spacing.xs,
@@ -330,16 +345,14 @@ const styles = StyleSheet.create({
     width: 48,
     height: 48,
     borderRadius: 24,
-    backgroundColor: colors.accent.tertiary,
+    backgroundColor: colors.background.secondary,
     justifyContent: 'center',
     alignItems: 'center',
     borderWidth: 2,
-    borderColor: colors.accent.primary,
   },
   profileAvatarText: {
     fontSize: typography.sizes.xl,
     fontWeight: typography.weights.bold,
-    color: colors.accent.primary,
   },
   mainCard: {
     backgroundColor: colors.background.card,
