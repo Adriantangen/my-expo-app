@@ -69,11 +69,7 @@ export const translations = {
     whyDoYouFeelThisWay: "Hvorfor tror du at du har det slik?",
     whyDoYouFeelPlaceholder: "Reflekter over hva som kan ligge bak disse følelsene...",
     
-    // Session steps
-    step: "Steg",
-    of: "av",
-    next: "Neste",
-    skip: "Hopp over",
+    // Additional session fields
     saveEntry: "Lagre",
     saving: "Lagrer...",
     whatHappened: "Hva har skjedd?",
