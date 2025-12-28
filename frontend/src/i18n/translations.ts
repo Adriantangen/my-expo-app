@@ -39,8 +39,6 @@ export const translations = {
     proud: "Stolt",
     loved: "Elsket",
     relieved: "Lettet",
-    peaceful: "Fredelig",
-    afraid: "Redd",
     guilty: "Skyldig",
     ashamed: "Skamfull",
     tired: "Sliten",
