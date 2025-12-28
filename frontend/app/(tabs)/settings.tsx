@@ -9,6 +9,10 @@ import {
   Modal,
   FlatList,
   Alert,
+  TextInput,
+  ActivityIndicator,
+  KeyboardAvoidingView,
+  Platform,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
@@ -17,21 +21,27 @@ import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
 import { LANGUAGES } from '../../src/i18n/translations';
+import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
+
+const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
 export default function SettingsScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { user, logout } = useAuth();
+  const { user, token, logout } = useAuth();
   const { language, setLanguage } = useLanguage();
   const [showLanguagePicker, setShowLanguagePicker] = useState(false);
+  const [showFeedbackModal, setShowFeedbackModal] = useState(false);
   const [notificationsEnabled, setNotificationsEnabled] = useState(false);
+  const [feedbackText, setFeedbackText] = useState('');
+  const [sendingFeedback, setSendingFeedback] = useState(false);
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
 
   const handleLogout = () => {
     Alert.alert(
       t('logout'),
-      '',
+      t('logoutConfirm'),
       [
         { text: t('cancel'), style: 'cancel' },
         {
@@ -44,6 +54,35 @@ export default function SettingsScreen() {
         },
       ]
     );
+  };
+
+  const handleSendFeedback = async () => {
+    if (!feedbackText.trim()) return;
+    
+    setSendingFeedback(true);
+    try {
+      const response = await fetch(`${BACKEND_URL}/api/feedback`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${token}`,
+        },
+        body: JSON.stringify({ message: feedbackText.trim() }),
+      });
+      
+      if (response.ok) {
+        Alert.alert(
+          t('feedbackSent'),
+          t('feedbackThanks'),
+          [{ text: 'OK', onPress: () => setShowFeedbackModal(false) }]
+        );
+        setFeedbackText('');
+      }
+    } catch (error) {
+      Alert.alert(t('error'), t('feedbackError'));
+    } finally {
+      setSendingFeedback(false);
+    }
   };
 
   return (
@@ -77,14 +116,16 @@ export default function SettingsScreen() {
             onPress={() => setShowLanguagePicker(true)}
           >
             <View style={styles.settingLeft}>
-              <Ionicons name="language" size={22} color="#7c9a92" />
+              <View style={[styles.settingIcon, { backgroundColor: '#E8F0EB' }]}>
+                <Ionicons name="language" size={20} color={colors.accent.primary} />
+              </View>
               <Text style={styles.settingLabel}>{t('language')}</Text>
             </View>
             <View style={styles.settingRight}>
               <Text style={styles.settingValue}>
                 {selectedLang?.flag} {selectedLang?.name}
               </Text>
-              <Ionicons name="chevron-forward" size={20} color="#6b7a99" />
+              <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
             </View>
           </TouchableOpacity>
         </View>
@@ -94,30 +135,49 @@ export default function SettingsScreen() {
           <Text style={styles.sectionTitle}>{t('notifications')}</Text>
           <View style={styles.settingRow}>
             <View style={styles.settingLeft}>
-              <Ionicons name="notifications" size={22} color="#7c9a92" />
+              <View style={[styles.settingIcon, { backgroundColor: '#FEF3E6' }]}>
+                <Ionicons name="notifications" size={20} color={colors.accent.warm} />
+              </View>
               <Text style={styles.settingLabel}>{t('dailyReminder')}</Text>
             </View>
             <Switch
               value={notificationsEnabled}
               onValueChange={setNotificationsEnabled}
-              trackColor={{ false: '#363f5a', true: '#7c9a92' }}
-              thumbColor={notificationsEnabled ? '#fff' : '#8b9dc3'}
+              trackColor={{ false: colors.ui.border, true: colors.accent.primary }}
+              thumbColor={colors.background.card}
             />
           </View>
+        </View>
+
+        {/* Support Section */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>{t('support')}</Text>
+          <TouchableOpacity
+            style={styles.settingRow}
+            onPress={() => setShowFeedbackModal(true)}
+          >
+            <View style={styles.settingLeft}>
+              <View style={[styles.settingIcon, { backgroundColor: '#E8EDF5' }]}>
+                <Ionicons name="chatbox-ellipses" size={20} color="#8BA8B9" />
+              </View>
+              <Text style={styles.settingLabel}>{t('sendFeedback')}</Text>
+            </View>
+            <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+          </TouchableOpacity>
         </View>
 
         {/* Privacy Section */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>{t('privacy')}</Text>
           <View style={styles.privacyCard}>
-            <Ionicons name="shield-checkmark" size={24} color="#7c9a92" />
+            <Ionicons name="shield-checkmark" size={24} color={colors.accent.primary} />
             <Text style={styles.privacyText}>{t('privacyNote')}</Text>
           </View>
         </View>
 
         {/* Logout */}
         <TouchableOpacity style={styles.logoutButton} onPress={handleLogout}>
-          <Ionicons name="log-out-outline" size={22} color="#e57373" />
+          <Ionicons name="log-out-outline" size={22} color={colors.status.error} />
           <Text style={styles.logoutText}>{t('logout')}</Text>
         </TouchableOpacity>
 
@@ -136,7 +196,7 @@ export default function SettingsScreen() {
             <View style={styles.modalHeader}>
               <Text style={styles.modalTitle}>{t('language')}</Text>
               <TouchableOpacity onPress={() => setShowLanguagePicker(false)}>
-                <Ionicons name="close" size={24} color="#e8eaf6" />
+                <Ionicons name="close" size={24} color={colors.text.primary} />
               </TouchableOpacity>
             </View>
             <FlatList
@@ -157,13 +217,61 @@ export default function SettingsScreen() {
                     {item.flag} {item.name}
                   </Text>
                   {language === item.code && (
-                    <Ionicons name="checkmark" size={20} color="#7c9a92" />
+                    <Ionicons name="checkmark" size={20} color={colors.accent.primary} />
                   )}
                 </TouchableOpacity>
               )}
             />
           </View>
         </View>
+      </Modal>
+
+      {/* Feedback Modal */}
+      <Modal
+        visible={showFeedbackModal}
+        animationType="slide"
+        presentationStyle="pageSheet"
+        onRequestClose={() => setShowFeedbackModal(false)}
+      >
+        <KeyboardAvoidingView
+          behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+          style={styles.feedbackContainer}
+        >
+          <SafeAreaView style={styles.feedbackContent}>
+            <View style={styles.modalHeader}>
+              <TouchableOpacity onPress={() => setShowFeedbackModal(false)}>
+                <Ionicons name="close" size={24} color={colors.text.primary} />
+              </TouchableOpacity>
+              <Text style={styles.modalTitle}>{t('sendFeedback')}</Text>
+              <TouchableOpacity
+                style={[styles.sendButton, !feedbackText.trim() && styles.sendButtonDisabled]}
+                onPress={handleSendFeedback}
+                disabled={!feedbackText.trim() || sendingFeedback}
+              >
+                {sendingFeedback ? (
+                  <ActivityIndicator size="small" color={colors.text.inverse} />
+                ) : (
+                  <Text style={styles.sendButtonText}>{t('send')}</Text>
+                )}
+              </TouchableOpacity>
+            </View>
+
+            <Text style={styles.feedbackDescription}>
+              {t('feedbackDescription')}
+            </Text>
+
+            <TextInput
+              style={styles.feedbackInput}
+              placeholder={t('feedbackPlaceholder')}
+              placeholderTextColor={colors.text.tertiary}
+              value={feedbackText}
+              onChangeText={setFeedbackText}
+              multiline
+              textAlignVertical="top"
+              autoFocus
+            />
+          </SafeAreaView>
+        </KeyboardAvoidingView>
       </Modal>
     </SafeAreaView>
   );
@@ -172,176 +280,221 @@ export default function SettingsScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1a1f2e',
+    backgroundColor: colors.background.primary,
   },
   scrollView: {
     flex: 1,
   },
   header: {
-    paddingHorizontal: 20,
-    paddingTop: 16,
-    paddingBottom: 8,
+    paddingHorizontal: spacing.lg,
+    paddingTop: spacing.base,
+    paddingBottom: spacing.sm,
   },
   title: {
-    fontSize: 28,
-    fontWeight: '700',
-    color: '#e8eaf6',
+    fontSize: typography.sizes['2xl'],
+    fontWeight: typography.weights.bold,
+    color: colors.text.primary,
   },
   section: {
-    paddingHorizontal: 20,
-    paddingVertical: 16,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
   },
   sectionTitle: {
-    fontSize: 14,
-    fontWeight: '600',
-    color: '#8b9dc3',
+    fontSize: typography.sizes.xs,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.secondary,
     textTransform: 'uppercase',
     letterSpacing: 0.5,
-    marginBottom: 12,
+    marginBottom: spacing.sm,
   },
   profileCard: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#252b3d',
-    borderRadius: 12,
-    padding: 16,
-    borderWidth: 1,
-    borderColor: '#363f5a',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    ...shadows.sm,
   },
   avatar: {
     width: 56,
     height: 56,
     borderRadius: 28,
-    backgroundColor: '#7c9a92',
+    backgroundColor: colors.accent.primary,
     justifyContent: 'center',
     alignItems: 'center',
   },
   avatarText: {
-    fontSize: 24,
-    fontWeight: '600',
-    color: '#fff',
+    fontSize: typography.sizes['2xl'],
+    fontWeight: typography.weights.semibold,
+    color: colors.text.inverse,
   },
   profileInfo: {
-    marginLeft: 16,
+    marginLeft: spacing.base,
     flex: 1,
   },
   profileName: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#e8eaf6',
-    marginBottom: 4,
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+    marginBottom: spacing.xs,
   },
   profileEmail: {
-    fontSize: 14,
-    color: '#8b9dc3',
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
   },
   settingRow: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    backgroundColor: '#252b3d',
-    borderRadius: 12,
-    padding: 16,
-    borderWidth: 1,
-    borderColor: '#363f5a',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    ...shadows.sm,
   },
   settingLeft: {
     flexDirection: 'row',
     alignItems: 'center',
   },
+  settingIcon: {
+    width: 36,
+    height: 36,
+    borderRadius: borderRadius.md,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.md,
+  },
   settingLabel: {
-    fontSize: 16,
-    color: '#e8eaf6',
-    marginLeft: 12,
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
   },
   settingRight: {
     flexDirection: 'row',
     alignItems: 'center',
   },
   settingValue: {
-    fontSize: 14,
-    color: '#8b9dc3',
-    marginRight: 8,
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginRight: spacing.sm,
   },
   privacyCard: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: 'rgba(124, 154, 146, 0.1)',
-    borderRadius: 12,
-    padding: 16,
-    borderWidth: 1,
-    borderColor: 'rgba(124, 154, 146, 0.3)',
+    backgroundColor: colors.accent.tertiary,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
   },
   privacyText: {
     flex: 1,
-    fontSize: 14,
-    color: '#c5cae9',
-    marginLeft: 12,
-    lineHeight: 20,
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginLeft: spacing.md,
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
   logoutButton: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    marginHorizontal: 20,
-    marginTop: 24,
-    paddingVertical: 16,
-    backgroundColor: 'rgba(229, 115, 115, 0.1)',
-    borderRadius: 12,
+    marginHorizontal: spacing.lg,
+    marginTop: spacing.xl,
+    paddingVertical: spacing.base,
+    backgroundColor: `${colors.status.error}15`,
+    borderRadius: borderRadius.lg,
     borderWidth: 1,
-    borderColor: 'rgba(229, 115, 115, 0.3)',
+    borderColor: `${colors.status.error}30`,
   },
   logoutText: {
-    fontSize: 16,
-    fontWeight: '600',
-    color: '#e57373',
-    marginLeft: 8,
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    color: colors.status.error,
+    marginLeft: spacing.sm,
   },
   version: {
     textAlign: 'center',
-    color: '#6b7a99',
-    fontSize: 12,
-    marginTop: 24,
-    marginBottom: 32,
+    color: colors.text.tertiary,
+    fontSize: typography.sizes.xs,
+    marginTop: spacing.xl,
+    marginBottom: spacing['2xl'],
   },
   modalOverlay: {
     flex: 1,
-    backgroundColor: 'rgba(0, 0, 0, 0.5)',
+    backgroundColor: colors.ui.overlay,
     justifyContent: 'flex-end',
   },
   modalContent: {
-    backgroundColor: '#252b3d',
-    borderTopLeftRadius: 24,
-    borderTopRightRadius: 24,
+    backgroundColor: colors.background.card,
+    borderTopLeftRadius: borderRadius.xl,
+    borderTopRightRadius: borderRadius.xl,
     maxHeight: '70%',
   },
   modalHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    padding: 20,
+    padding: spacing.lg,
     borderBottomWidth: 1,
-    borderBottomColor: '#363f5a',
+    borderBottomColor: colors.ui.border,
   },
   modalTitle: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#e8eaf6',
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
   },
   languageItem: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingVertical: 16,
-    paddingHorizontal: 20,
+    paddingVertical: spacing.base,
+    paddingHorizontal: spacing.lg,
     borderBottomWidth: 1,
-    borderBottomColor: '#363f5a',
+    borderBottomColor: colors.ui.border,
   },
   languageItemSelected: {
-    backgroundColor: 'rgba(124, 154, 146, 0.1)',
+    backgroundColor: colors.accent.tertiary,
   },
   languageItemText: {
-    fontSize: 16,
-    color: '#e8eaf6',
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
+  },
+  feedbackContainer: {
+    flex: 1,
+    backgroundColor: colors.background.primary,
+  },
+  feedbackContent: {
+    flex: 1,
+    padding: spacing.lg,
+  },
+  feedbackDescription: {
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
+    marginBottom: spacing.base,
+    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
+  },
+  feedbackInput: {
+    flex: 1,
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+    textAlignVertical: 'top',
+    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
+  },
+  sendButton: {
+    backgroundColor: colors.accent.primary,
+    paddingHorizontal: spacing.base,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.md,
+    minWidth: 70,
+    alignItems: 'center',
+  },
+  sendButtonDisabled: {
+    opacity: 0.5,
+  },
+  sendButtonText: {
+    color: colors.text.inverse,
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
   },
 });
