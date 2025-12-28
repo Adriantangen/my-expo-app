@@ -797,6 +797,145 @@ async def create_or_update_life_entry(entry_data: LifeEntryCreate, current_user:
     )
     return LifeEntry(**entry)
 
+# ==================== CHAT ENDPOINTS ====================
+
+class ChatMessage(BaseModel):
+    message: str
+
+class ChatResponse(BaseModel):
+    response: str
+    from_therapist: bool
+    therapist_name: Optional[str] = None
+
+class FeedbackCreate(BaseModel):
+    message: str
+    category: Optional[str] = "general"
+
+class Feedback(BaseModel):
+    feedback_id: str
+    user_id: str
+    user_email: str
+    user_name: str
+    message: str
+    category: str
+    created_at: datetime
+    read: bool = False
+
+@api_router.get("/chat/therapist-status")
+async def get_therapist_status(current_user: User = Depends(require_auth)):
+    """Check if a therapist is currently online"""
+    # Check for online therapists in the database
+    online_therapist = await db.therapists.find_one(
+        {"is_online": True, "is_available": True}
+    )
+    return {"online": online_therapist is not None}
+
+@api_router.post("/chat/message", response_model=ChatResponse)
+async def send_chat_message(data: ChatMessage, current_user: User = Depends(require_auth)):
+    """Send a message to chat - routes to therapist if available, otherwise AI"""
+    
+    # Check for available therapist
+    online_therapist = await db.therapists.find_one(
+        {"is_online": True, "is_available": True}
+    )
+    
+    # Save the user message
+    message_doc = {
+        "message_id": f"msg_{uuid.uuid4().hex[:12]}",
+        "user_id": current_user.user_id,
+        "message": data.message,
+        "sender": "user",
+        "created_at": datetime.now(timezone.utc)
+    }
+    await db.chat_messages.insert_one(message_doc)
+    
+    if online_therapist:
+        # Route to therapist - for now, we'll simulate a response
+        # In production, this would create a notification for the therapist
+        return ChatResponse(
+            response="En terapeut er tilgjengelig og vil svare deg snart. Vennligst vent.",
+            from_therapist=True,
+            therapist_name=online_therapist.get("name", "Terapeut")
+        )
+    else:
+        # Use AI to respond
+        system_prompt = """Du er en empatisk og støttende AI-assistent i en terapidagbok-app.
+        Din rolle er å:
+        - Lytte aktivt og vise forståelse
+        - Stille åpne spørsmål for å hjelpe brukeren å reflektere
+        - Gi støtte uten å gi medisinske råd
+        - Oppmuntre til profesjonell hjelp når det trengs
+        - Være varm og ikke-dømmende
+        
+        Svar alltid på norsk. Hold svarene korte og fokuserte (2-3 setninger).
+        Avslutt gjerne med et spørsmål for å oppmuntre til videre refleksjon."""
+        
+        ai_response = await call_ai_with_emergent(system_prompt, data.message, max_tokens=200)
+        
+        if not ai_response:
+            ai_response = "Takk for at du deler dette med meg. Det høres ut som noe viktig for deg. Kan du fortelle meg mer om hvordan dette påvirker deg?"
+        
+        # Save AI response
+        ai_message_doc = {
+            "message_id": f"msg_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "message": ai_response,
+            "sender": "ai",
+            "created_at": datetime.now(timezone.utc)
+        }
+        await db.chat_messages.insert_one(ai_message_doc)
+        
+        return ChatResponse(
+            response=ai_response,
+            from_therapist=False,
+            therapist_name=None
+        )
+
+# ==================== FEEDBACK ENDPOINTS ====================
+
+@api_router.post("/feedback")
+async def create_feedback(data: FeedbackCreate, current_user: User = Depends(require_auth)):
+    """Submit feedback - only visible to admin"""
+    feedback_doc = {
+        "feedback_id": f"fb_{uuid.uuid4().hex[:12]}",
+        "user_id": current_user.user_id,
+        "user_email": current_user.email,
+        "user_name": current_user.name,
+        "message": data.message,
+        "category": data.category,
+        "created_at": datetime.now(timezone.utc),
+        "read": False
+    }
+    await db.feedback.insert_one(feedback_doc)
+    return {"success": True, "message": "Tilbakemelding sendt"}
+
+@api_router.get("/admin/feedback", response_model=List[Feedback])
+async def get_all_feedback(current_user: User = Depends(require_auth)):
+    """Get all feedback - admin only"""
+    # Check if user is admin
+    admin = await db.admins.find_one({"user_id": current_user.user_id, "is_super_admin": True})
+    if not admin:
+        raise HTTPException(status_code=403, detail="Admin access required")
+    
+    feedback_list = await db.feedback.find(
+        {},
+        {"_id": 0}
+    ).sort("created_at", -1).to_list(100)
+    return [Feedback(**fb) for fb in feedback_list]
+
+@api_router.put("/admin/feedback/{feedback_id}/read")
+async def mark_feedback_read(feedback_id: str, current_user: User = Depends(require_auth)):
+    """Mark feedback as read - admin only"""
+    admin = await db.admins.find_one({"user_id": current_user.user_id, "is_super_admin": True})
+    if not admin:
+        raise HTTPException(status_code=403, detail="Admin access required")
+    
+    await db.feedback.update_one(
+        {"feedback_id": feedback_id},
+        {"$set": {"read": True}}
+    )
+    return {"success": True}
+
 # ==================== ROOT ====================
 
 @api_router.get("/")
