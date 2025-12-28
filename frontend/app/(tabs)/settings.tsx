@@ -25,6 +25,30 @@ import { colors, typography, spacing, borderRadius, shadows } from '../../src/th
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
+// Available avatars
+const AVATARS = [
+  { id: 'default', emoji: '😊' },
+  { id: 'happy', emoji: '😄' },
+  { id: 'cool', emoji: '😎' },
+  { id: 'love', emoji: '🥰' },
+  { id: 'peace', emoji: '☮️' },
+  { id: 'star', emoji: '⭐' },
+  { id: 'flower', emoji: '🌸' },
+  { id: 'sun', emoji: '☀️' },
+  { id: 'moon', emoji: '🌙' },
+  { id: 'heart', emoji: '💚' },
+  { id: 'leaf', emoji: '🍃' },
+  { id: 'butterfly', emoji: '🦋' },
+  { id: 'rainbow', emoji: '🌈' },
+  { id: 'cloud', emoji: '☁️' },
+  { id: 'sparkle', emoji: '✨' },
+  { id: 'cat', emoji: '🐱' },
+  { id: 'dog', emoji: '🐶' },
+  { id: 'bird', emoji: '🐦' },
+  { id: 'panda', emoji: '🐼' },
+  { id: 'bear', emoji: '🧸' },
+];
+
 export default function SettingsScreen() {
   const { t } = useTranslation();
   const router = useRouter();
@@ -32,6 +56,8 @@ export default function SettingsScreen() {
   const { language, setLanguage } = useLanguage();
   const [showLanguagePicker, setShowLanguagePicker] = useState(false);
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
+  const [showAvatarPicker, setShowAvatarPicker] = useState(false);
+  const [selectedAvatar, setSelectedAvatar] = useState(AVATARS[0]);
   const [notificationsEnabled, setNotificationsEnabled] = useState(false);
   const [feedbackText, setFeedbackText] = useState('');
   const [sendingFeedback, setSendingFeedback] = useState(false);
