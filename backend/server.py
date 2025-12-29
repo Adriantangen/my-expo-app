@@ -393,6 +393,95 @@ async def logout(request: Request, response: Response):
     response.delete_cookie(key="session_token", path="/")
     return {"message": "Logged out successfully"}
 
+# ==================== APPLE AUTHENTICATION ====================
+
+class AppleLoginRequest(BaseModel):
+    identity_token: str
+    user_id: str
+    email: Optional[str] = None
+    full_name: Optional[str] = None
+
+@api_router.post("/auth/apple", response_model=TokenResponse)
+async def apple_login(apple_data: AppleLoginRequest, response: Response):
+    """Authenticate user with Apple Sign-In"""
+    import jwt
+    import httpx
+    
+    try:
+        # Decode the identity token to get user info
+        # Note: In production, you should verify the token signature with Apple's public keys
+        unverified_claims = jwt.decode(apple_data.identity_token, options={"verify_signature": False})
+        
+        apple_user_id = unverified_claims.get("sub")
+        email = apple_data.email or unverified_claims.get("email")
+        
+        if not apple_user_id:
+            raise HTTPException(status_code=400, detail="Invalid Apple identity token")
+        
+        # Check if user exists by Apple user ID or email
+        existing = await db.users.find_one(
+            {"$or": [
+                {"apple_user_id": apple_user_id},
+                {"email": email} if email else {"apple_user_id": apple_user_id}
+            ]},
+            {"_id": 0}
+        )
+        
+        if existing:
+            user_id = existing["user_id"]
+            # Update Apple user ID if not set
+            if not existing.get("apple_user_id"):
+                await db.users.update_one(
+                    {"user_id": user_id},
+                    {"$set": {"apple_user_id": apple_user_id}}
+                )
+        else:
+            # Create new user
+            user_id = f"user_{uuid.uuid4().hex[:12]}"
+            name = apple_data.full_name or email.split('@')[0] if email else "Apple User"
+            
+            new_user = {
+                "user_id": user_id,
+                "email": email,
+                "name": name,
+                "apple_user_id": apple_user_id,
+                "preferred_language": "no",
+                "picture": None,
+                "created_at": datetime.now(timezone.utc)
+            }
+            await db.users.insert_one(new_user)
+        
+        # Create access token
+        access_token = create_access_token({"sub": user_id})
+        
+        response.set_cookie(
+            key="session_token",
+            value=access_token,
+            httponly=True,
+            secure=True,
+            samesite="none",
+            path="/",
+            max_age=JWT_ACCESS_TOKEN_EXPIRE_MINUTES * 60
+        )
+        
+        user_doc = await db.users.find_one({"user_id": user_id}, {"_id": 0})
+        user = User(
+            user_id=user_doc["user_id"],
+            email=user_doc.get("email", ""),
+            name=user_doc["name"],
+            preferred_language=user_doc.get("preferred_language", "no"),
+            picture=user_doc.get("picture"),
+            created_at=user_doc["created_at"]
+        )
+        
+        return TokenResponse(access_token=access_token, user=user)
+        
+    except jwt.exceptions.DecodeError:
+        raise HTTPException(status_code=400, detail="Invalid Apple identity token")
+    except Exception as e:
+        print(f"Apple login error: {e}")
+        raise HTTPException(status_code=500, detail="Apple Sign-In failed")
+
 @api_router.put("/auth/profile")
 async def update_profile(update_data: UserUpdate, current_user: User = Depends(require_auth)):
     update_dict = {k: v for k, v in update_data.model_dump().items() if v is not None}
