@@ -197,6 +197,24 @@ export const translations = {
     loginFailed: "Innlogging feilet",
     googleLoginFailed: "Google-innlogging feilet",
     
+    // Registration
+    createAccount: "Opprett konto",
+    startYourJourney: "Start din reise mot bedre selvforståelse",
+    fullName: "Fullt navn",
+    confirmPassword: "Bekreft passord",
+    signUp: "Opprett konto",
+    alreadyHaveAccount: "Har du allerede en konto?",
+    signIn: "Logg inn",
+    
+    // Terms and Privacy
+    iAccept: "Jeg godtar",
+    termsOfUse: "vilkår for bruk",
+    privacyPolicy: "personvernerklæringen",
+    mustAcceptTerms: "Du må godta vilkårene og personvernerklæringen",
+    passwordsDoNotMatch: "Passordene stemmer ikke overens",
+    passwordTooShort: "Passordet må være minst 6 tegn",
+    registrationFailed: "Registrering mislyktes",
+    
     // Home screen
     goodMorning: "God morgen",
     goodAfternoon: "God ettermiddag",
