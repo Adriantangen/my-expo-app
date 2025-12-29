@@ -5,15 +5,17 @@ import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { colors, typography } from '../../src/theme';
 
-// Tab icon colors - more vibrant
+// Tab bar background - soft sage green for contrast
+const TAB_BAR_BG = '#E8F0EB';
+
+// Tab icon colors - harmonized with the new background
 const TAB_COLORS = {
   home: '#4A7C59',
   goals: '#D47F4A',
   diary: '#5E9EB5',
   chat: '#9B8AC4',
   life: '#E07B67',
-  understanding: '#7CC68E',
-  settings: '#7A7A8A',
+  understanding: '#4A7C59',
 };
 
 export default function TabLayout() {
@@ -24,21 +26,24 @@ export default function TabLayout() {
       screenOptions={{
         headerShown: false,
         tabBarStyle: {
-          backgroundColor: colors.background.card,
-          borderTopColor: colors.ui.border,
+          backgroundColor: TAB_BAR_BG,
+          borderTopColor: '#D4E4D9',
           borderTopWidth: 1,
-          height: 84,
-          paddingBottom: 24,
-          paddingTop: 8,
-          elevation: 0,
-          shadowOpacity: 0,
+          height: 88,
+          paddingBottom: 26,
+          paddingTop: 10,
+          elevation: 8,
+          shadowColor: '#000',
+          shadowOffset: { width: 0, height: -3 },
+          shadowOpacity: 0.1,
+          shadowRadius: 8,
         },
         tabBarActiveTintColor: colors.text.primary,
-        tabBarInactiveTintColor: colors.text.tertiary,
+        tabBarInactiveTintColor: '#6B8A73',
         tabBarLabelStyle: {
           fontSize: 10,
-          fontWeight: typography.weights.medium,
-          marginTop: 2,
+          fontWeight: typography.weights.semibold,
+          marginTop: 4,
         },
       }}
     >
@@ -47,8 +52,8 @@ export default function TabLayout() {
         options={{
           title: t('home'),
           tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.home}20` }]}>
-              <Ionicons name={focused ? "home" : "home-outline"} size={22} color={TAB_COLORS.home} />
+            <View style={[styles.iconWrapper, focused && styles.iconWrapperActive]}>
+              <Ionicons name={focused ? "home" : "home-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.home} />
             </View>
           ),
           tabBarActiveTintColor: TAB_COLORS.home,
@@ -59,8 +64,8 @@ export default function TabLayout() {
         options={{
           title: t('goals'),
           tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.goals}20` }]}>
-              <Ionicons name={focused ? "flag" : "flag-outline"} size={22} color={TAB_COLORS.goals} />
+            <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.goals }]}>
+              <Ionicons name={focused ? "flag" : "flag-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.goals} />
             </View>
           ),
           tabBarActiveTintColor: TAB_COLORS.goals,
@@ -71,8 +76,8 @@ export default function TabLayout() {
         options={{
           title: t('diary'),
           tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.diary}20` }]}>
-              <Ionicons name={focused ? "journal" : "journal-outline"} size={22} color={TAB_COLORS.diary} />
+            <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.diary }]}>
+              <Ionicons name={focused ? "journal" : "journal-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.diary} />
             </View>
           ),
           tabBarActiveTintColor: TAB_COLORS.diary,
@@ -83,8 +88,8 @@ export default function TabLayout() {
         options={{
           title: t('chat'),
           tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.chat}20` }]}>
-              <Ionicons name={focused ? "chatbubbles" : "chatbubbles-outline"} size={22} color={TAB_COLORS.chat} />
+            <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.chat }]}>
+              <Ionicons name={focused ? "chatbubbles" : "chatbubbles-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.chat} />
             </View>
           ),
           tabBarActiveTintColor: TAB_COLORS.chat,
@@ -95,8 +100,8 @@ export default function TabLayout() {
         options={{
           title: t('life'),
           tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.life}20` }]}>
-              <Ionicons name={focused ? "heart" : "heart-outline"} size={22} color={TAB_COLORS.life} />
+            <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.life }]}>
+              <Ionicons name={focused ? "heart" : "heart-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.life} />
             </View>
           ),
           tabBarActiveTintColor: TAB_COLORS.life,
@@ -107,8 +112,8 @@ export default function TabLayout() {
         options={{
           title: t('understanding'),
           tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.understanding}20` }]}>
-              <Ionicons name={focused ? "book" : "book-outline"} size={22} color={TAB_COLORS.understanding} />
+            <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.understanding }]}>
+              <Ionicons name={focused ? "book" : "book-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.understanding} />
             </View>
           ),
           tabBarActiveTintColor: TAB_COLORS.understanding,
@@ -125,10 +130,13 @@ export default function TabLayout() {
 
 const styles = StyleSheet.create({
   iconWrapper: {
-    width: 40,
-    height: 30,
-    borderRadius: 15,
+    width: 44,
+    height: 32,
+    borderRadius: 16,
     justifyContent: 'center',
     alignItems: 'center',
+  },
+  iconWrapperActive: {
+    backgroundColor: '#4A7C59',
   },
 });
