@@ -68,6 +68,30 @@ export default function ChatScreen() {
   const [inputText, setInputText] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [showCrisisModal, setShowCrisisModal] = useState(false);
+  const [showSuggestions, setShowSuggestions] = useState(true);
+
+  // Chat suggestions
+  const SUGGESTIONS = [
+    t('chatSuggestion1'),
+    t('chatSuggestion2'),
+    t('chatSuggestion3'),
+  ];
+
+  const handleSuggestionPress = (suggestion: string) => {
+    setInputText(suggestion);
+    setShowSuggestions(false);
+  };
+
+  const clearChat = () => {
+    const welcomeMessage: Message = {
+      id: '0',
+      text: t('chatWelcomeAI'),
+      sender: 'ai',
+      timestamp: new Date(),
+    };
+    setMessages([welcomeMessage]);
+    setShowSuggestions(true);
+  };
 
   // Initial welcome message
   useEffect(() => {
