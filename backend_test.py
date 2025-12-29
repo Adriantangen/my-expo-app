@@ -12,7 +12,7 @@ import sys
 import os
 
 # Base URL from frontend environment
-BASE_URL = "https://wellness-notes-1.preview.emergentagent.com/api"
+BASE_URL = "https://journal-app-12.preview.emergentagent.com/api"
 
 class TerapidagbokenAPITester:
     def __init__(self):
