@@ -128,7 +128,7 @@ export const translations = {
     chat: "Chat",
     aiChat: "AI Veileder",
     guidanceAndReflection: "Veiledning og refleksjon",
-    notHealthcare: "AI-veilederen gir generell støtte og refleksjon. For medisinsk eller psykologisk hjelp, kontakt fagperson.",
+    notHealthcare: "Dette er ikke helsehjelp men oppmuntring til refleksjon og selvhjelp.",
     chatWelcomeAI: "Hei! Jeg er her for å lytte og støtte deg med veiledning og refleksjon. Fortell meg gjerne hvordan du har det.",
     chatAIFallback: "Jeg forstår at dette er viktig for deg. Kan du fortelle meg mer?",
     typeMessage: "Skriv en melding...",
