@@ -574,6 +574,57 @@ export const translations = {
     errorOccurred: "An error occurred",
     tryAgain: "Try again",
     networkError: "Network error. Check your connection.",
+    
+    // Streak & Statistics (3)
+    currentStreak: "Current streak",
+    longestStreak: "Longest streak",
+    daysInARow: "days in a row",
+    day: "day",
+    keepItUp: "Keep it up!",
+    startStreak: "Reflect today to start your streak!",
+    weeklyProgress: "Weekly progress",
+    monthlyProgress: "Monthly progress",
+    
+    // Onboarding (4)
+    welcomeTitle: "Welcome to Therapy Diary",
+    welcomeSubtitle: "Your digital diary for self-reflection",
+    onboardingStep1Title: "Reflect daily",
+    onboardingStep1Text: "Take a few minutes each day to write down your thoughts and feelings. It helps you understand yourself better.",
+    onboardingStep2Title: "Track your progress",
+    onboardingStep2Text: "See how you develop over time with statistics and insights from your reflections.",
+    onboardingStep3Title: "Get AI support",
+    onboardingStep3Text: "Our AI guide is here to help you with guidance and support when you need it.",
+    getStarted: "Get started",
+    skipOnboarding: "Skip",
+    
+    // About & Help (5)
+    aboutApp: "About the app",
+    aboutAppDescription: "Therapy Diary is a digital diary designed to help you with self-reflection and mental well-being.",
+    help: "Help",
+    helpCenter: "Help center",
+    howToUse: "How to use the app",
+    faq: "Frequently asked questions",
+    contactUs: "Contact us",
+    version: "Version",
+    madeWith: "Made with",
+    forYourWellbeing: "for your well-being",
+    
+    // FAQ items
+    faqReflectionTitle: "How do I write a reflection?",
+    faqReflectionAnswer: "Tap 'Start reflection' on the home screen and follow the simple steps to document your thoughts and feelings.",
+    faqDataTitle: "Is my data safe?",
+    faqDataAnswer: "Yes, all your data is encrypted and stored securely. We never share your personal information.",
+    faqAITitle: "What can the AI guide help me with?",
+    faqAIAnswer: "The AI guide can provide guidance, suggest exercises, and help you reflect on your thoughts. It does not replace professional therapy.",
+    
+    // Chat improvements (6)
+    chatSuggestions: "Suggestions",
+    chatSuggestion1: "How can I manage stress?",
+    chatSuggestion2: "I need help relaxing",
+    chatSuggestion3: "Tell me about thought patterns",
+    newConversation: "New conversation",
+    clearChat: "Clear chat",
+    chatHistory: "Chat history",
   },
   
   de: {
