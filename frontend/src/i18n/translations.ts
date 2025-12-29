@@ -185,6 +185,7 @@ export const translations = {
     forgotPassword: "Glemt passord?",
     orContinueWith: "Eller fortsett med",
     continueWithGoogle: "Fortsett med Google",
+    continueWithApple: "Fortsett med Apple",
     dontHaveAccount: "Har du ikke konto?",
     alreadyHaveAccount: "Har du allerede konto?",
     signUp: "Registrer deg",
