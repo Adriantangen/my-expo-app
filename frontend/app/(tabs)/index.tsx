@@ -379,6 +379,33 @@ export default function HomeScreen() {
           </View>
         </View>
 
+        {/* Streak Card */}
+        <View style={styles.streakCard}>
+          <View style={styles.streakLeft}>
+            <View style={styles.streakIcon}>
+              <Ionicons name="flame" size={28} color="#FF6B35" />
+            </View>
+            <View>
+              <Text style={styles.streakNumber}>
+                {journalStats.currentStreak} {journalStats.currentStreak === 1 ? t('day') : t('days')}
+              </Text>
+              <Text style={styles.streakLabel}>{t('currentStreak')}</Text>
+            </View>
+          </View>
+          <View style={styles.streakRight}>
+            {journalStats.currentStreak > 0 ? (
+              <Text style={styles.streakMotivation}>🔥 {t('keepItUp')}</Text>
+            ) : (
+              <Text style={styles.streakHint}>{t('startStreak')}</Text>
+            )}
+            {journalStats.longestStreak > 0 && (
+              <Text style={styles.longestStreak}>
+                {t('longestStreak')}: {journalStats.longestStreak} {t('days')}
+              </Text>
+            )}
+          </View>
+        </View>
+
         {/* Today's Encouragement */}
         <View style={styles.encouragementCard}>
           <Ionicons name="sparkles" size={20} color={colors.accent.warm} />
