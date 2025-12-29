@@ -5,15 +5,15 @@ import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { colors, typography } from '../../src/theme';
 
-// Tab icon colors
+// Tab icon colors - more vibrant
 const TAB_COLORS = {
-  home: '#7B9E87',
-  today: '#F5B041',
-  diary: '#5DADE2',
-  chat: '#AF7AC5',
-  life: '#E57373',
-  understanding: '#9B7EBD',
-  settings: '#9E9E9E',
+  home: '#4A7C59',
+  goals: '#D47F4A',
+  diary: '#5E9EB5',
+  chat: '#9B8AC4',
+  life: '#E07B67',
+  understanding: '#7CC68E',
+  settings: '#7A7A8A',
 };
 
 export default function TabLayout() {
@@ -52,6 +52,18 @@ export default function TabLayout() {
             </View>
           ),
           tabBarActiveTintColor: TAB_COLORS.home,
+        }}
+      />
+      <Tabs.Screen
+        name="goals"
+        options={{
+          title: t('goals'),
+          tabBarIcon: ({ focused }) => (
+            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.goals}20` }]}>
+              <Ionicons name={focused ? "flag" : "flag-outline"} size={22} color={TAB_COLORS.goals} />
+            </View>
+          ),
+          tabBarActiveTintColor: TAB_COLORS.goals,
         }}
       />
       <Tabs.Screen
@@ -102,19 +114,8 @@ export default function TabLayout() {
           tabBarActiveTintColor: TAB_COLORS.understanding,
         }}
       />
-      <Tabs.Screen
-        name="settings"
-        options={{
-          title: t('settings'),
-          tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { backgroundColor: `${TAB_COLORS.settings}20` }]}>
-              <Ionicons name={focused ? "settings" : "settings-outline"} size={22} color={TAB_COLORS.settings} />
-            </View>
-          ),
-          tabBarActiveTintColor: TAB_COLORS.settings,
-        }}
-      />
-      {/* Hidden screens */}
+      {/* Hidden screens - accessible via navigation but not in tab bar */}
+      <Tabs.Screen name="settings" options={{ href: null }} />
       <Tabs.Screen name="session" options={{ href: null }} />
       <Tabs.Screen name="notes" options={{ href: null }} />
       <Tabs.Screen name="today" options={{ href: null }} />
