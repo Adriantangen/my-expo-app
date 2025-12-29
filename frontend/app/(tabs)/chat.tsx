@@ -649,4 +649,33 @@ const styles = StyleSheet.create({
     fontWeight: typography.weights.semibold,
     textAlign: 'center',
   },
+  suggestionsContainer: {
+    marginTop: spacing.md,
+    marginBottom: spacing.md,
+  },
+  suggestionsTitle: {
+    fontSize: typography.sizes.xs,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.tertiary,
+    marginBottom: spacing.sm,
+    textTransform: 'uppercase',
+    letterSpacing: 0.5,
+  },
+  suggestionsRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.sm,
+  },
+  suggestionChip: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+  },
+  suggestionText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.primary,
+  },
 });
