@@ -405,10 +405,14 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.base,
     borderBottomWidth: 1,
     borderBottomColor: colors.ui.border,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
   },
   headerContent: {
     flexDirection: 'row',
     alignItems: 'center',
+    flex: 1,
   },
   headerIcon: {
     width: 44,
@@ -428,6 +432,9 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.xs,
     color: colors.text.secondary,
     marginTop: 2,
+  },
+  newChatButton: {
+    padding: spacing.sm,
   },
   disclaimerBanner: {
     flexDirection: 'row',
