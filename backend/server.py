@@ -936,6 +936,96 @@ async def mark_feedback_read(feedback_id: str, current_user: User = Depends(requ
     )
     return {"success": True}
 
+# ==================== GOALS ENDPOINTS ====================
+
+class GoalCreate(BaseModel):
+    title: str
+    description: Optional[str] = None
+    category: str = "personal"
+
+class GoalUpdate(BaseModel):
+    title: Optional[str] = None
+    description: Optional[str] = None
+    category: Optional[str] = None
+    completed: Optional[bool] = None
+
+class Goal(BaseModel):
+    id: str
+    user_id: str
+    title: str
+    description: Optional[str] = None
+    category: str
+    completed: bool
+    created_at: datetime
+    updated_at: datetime
+
+@api_router.get("/goals", response_model=List[Goal])
+async def get_goals(current_user: User = Depends(require_auth)):
+    """Get all goals for the current user"""
+    goals = await db.goals.find(
+        {"user_id": current_user.user_id},
+        {"_id": 0}
+    ).sort("created_at", -1).to_list(100)
+    return [Goal(**goal) for goal in goals]
+
+@api_router.post("/goals", response_model=Goal)
+async def create_goal(data: GoalCreate, current_user: User = Depends(require_auth)):
+    """Create a new goal"""
+    now = datetime.now(timezone.utc)
+    goal_doc = {
+        "id": f"goal_{uuid.uuid4().hex[:12]}",
+        "user_id": current_user.user_id,
+        "title": data.title,
+        "description": data.description,
+        "category": data.category,
+        "completed": False,
+        "created_at": now,
+        "updated_at": now
+    }
+    await db.goals.insert_one(goal_doc)
+    return Goal(**goal_doc)
+
+@api_router.put("/goals/{goal_id}", response_model=Goal)
+async def update_goal(goal_id: str, data: GoalUpdate, current_user: User = Depends(require_auth)):
+    """Update a goal"""
+    goal = await db.goals.find_one(
+        {"id": goal_id, "user_id": current_user.user_id},
+        {"_id": 0}
+    )
+    if not goal:
+        raise HTTPException(status_code=404, detail="Goal not found")
+    
+    update_data = {"updated_at": datetime.now(timezone.utc)}
+    if data.title is not None:
+        update_data["title"] = data.title
+    if data.description is not None:
+        update_data["description"] = data.description
+    if data.category is not None:
+        update_data["category"] = data.category
+    if data.completed is not None:
+        update_data["completed"] = data.completed
+    
+    await db.goals.update_one(
+        {"id": goal_id, "user_id": current_user.user_id},
+        {"$set": update_data}
+    )
+    
+    updated_goal = await db.goals.find_one(
+        {"id": goal_id, "user_id": current_user.user_id},
+        {"_id": 0}
+    )
+    return Goal(**updated_goal)
+
+@api_router.delete("/goals/{goal_id}")
+async def delete_goal(goal_id: str, current_user: User = Depends(require_auth)):
+    """Delete a goal"""
+    result = await db.goals.delete_one(
+        {"id": goal_id, "user_id": current_user.user_id}
+    )
+    if result.deleted_count == 0:
+        raise HTTPException(status_code=404, detail="Goal not found")
+    return {"success": True, "message": "Goal deleted"}
+
 # ==================== ROOT ====================
 
 @api_router.get("/")
