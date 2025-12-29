@@ -242,6 +242,12 @@ const styles = StyleSheet.create({
     padding: spacing.lg,
     paddingBottom: spacing['3xl'],
   },
+  avatarGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+    gap: spacing.md,
+  },
   sectionTitle: {
     fontSize: typography.sizes.sm,
     fontWeight: typography.weights.semibold,
