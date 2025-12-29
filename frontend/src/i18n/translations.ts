@@ -206,6 +206,11 @@ export const translations = {
     seeAll: "Se alle",
     noReflectionsYet: "Ingen refleksjoner ennå",
     startFirstReflection: "Start din første refleksjon for å komme i gang",
+    journalSummary: "Din journal",
+    reflections: "Refleksjoner",
+    goalsCompleted: "Mål fullført",
+    lifeAreas: "Livsområder",
+    thisWeek: "Denne uken",
     dailyEncouragement: "Husk at hver dag er en ny mulighet til å ta vare på deg selv. Du gjør en fantastisk jobb ved å reflektere over dine tanker og følelser.",
     todaysMood: "Dagens humør",
     
