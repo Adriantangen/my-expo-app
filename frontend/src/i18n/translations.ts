@@ -125,7 +125,6 @@ export const translations = {
     howIsThisArea: "Hvordan er det med dette området i livet ditt nå?",
     
     // Chat - AI only
-    chat: "Chat",
     aiChat: "AI Veileder",
     guidanceAndReflection: "Veiledning og refleksjon",
     notHealthcare: "Dette er ikke helsehjelp men oppmuntring til refleksjon og selvhjelp.",
