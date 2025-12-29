@@ -336,7 +336,7 @@ export default function SessionScreen() {
           <ScrollView style={styles.reflectionScroll} showsVerticalScrollIndicator={false}>
             <View style={styles.stepContent}>
               <Text style={styles.reflectionTitle}>{t('summary')}</Text>
-              <Text style={styles.reflectionTitle}>{t('yourReflection')}</Text>
+              <Text style={styles.reflectionTitle}>{t('reflection')}</Text>
               {isGenerating && !reflection ? (
                 <View style={styles.loadingContainer}>
                   <ActivityIndicator size="large" color={colors.accent.primary} />

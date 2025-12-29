@@ -1,64 +1,78 @@
 // Terapidagboken - Professional Therapy App Theme
-// Warm, calming colors designed for mental wellness
+// Warm, vibrant colors designed for mental wellness with stronger contrast
 
 export const colors = {
   // Primary backgrounds - warm, soft tones
   background: {
-    primary: '#FAF8F5',      // Warm off-white
-    secondary: '#F5F2ED',    // Soft cream
+    primary: '#FDF8F3',      // Warm cream white
+    secondary: '#F5EDE6',    // Soft cream
     card: '#FFFFFF',         // Pure white for cards
     elevated: '#FFFFFF',     // Elevated surfaces
   },
   
-  // Accent colors - calming, therapeutic
+  // Accent colors - more vibrant therapeutic colors
   accent: {
-    primary: '#7B9E87',      // Sage green - main accent
-    secondary: '#A8C5B5',    // Light sage
-    tertiary: '#E8F0EB',     // Very light sage
-    warm: '#D4A574',         // Warm terracotta
-    warmLight: '#F5E6D8',    // Light terracotta
+    primary: '#4A7C59',      // Rich forest green - stronger contrast
+    secondary: '#6B9B7A',    // Medium sage
+    tertiary: '#E3F0E8',     // Very light sage
+    warm: '#D47F4A',         // Vibrant terracotta/orange
+    warmLight: '#FEF0E6',    // Light warm
+    coral: '#E07B67',        // Soft coral for highlights
+    lavender: '#9B8AC4',     // Soft purple for variety
   },
   
-  // Text colors
+  // Text colors - stronger contrast
   text: {
-    primary: '#2D3436',      // Dark gray, not pure black
-    secondary: '#636E72',    // Medium gray
-    tertiary: '#95A5A6',     // Light gray
+    primary: '#1A1A2E',      // Deep navy black for better readability
+    secondary: '#4A4A5A',    // Medium dark gray
+    tertiary: '#7A7A8A',     // Light gray
     inverse: '#FFFFFF',      // White text on dark
-    accent: '#5D7A67',       // Darker sage for links
+    accent: '#3D6B4F',       // Darker green for links
   },
   
-  // Feeling colors - soft, therapeutic versions
+  // Feeling colors - more vibrant therapeutic versions
   feelings: {
-    happy: '#F9D77E',        // Soft yellow
-    sad: '#8BA8B9',          // Soft blue
-    anxious: '#D4A5A5',      // Dusty rose
-    angry: '#E09090',        // Soft coral
-    calm: '#A8C5B5',         // Sage
-    frustrated: '#D4B896',   // Tan
-    grateful: '#B5D4B5',     // Mint
-    lonely: '#B8A9C9',       // Lavender
-    hopeful: '#F5D69E',      // Golden
-    overwhelmed: '#C9B8D4',  // Soft purple
-    content: '#B5D4C5',      // Seafoam
-    confused: '#C5C5D4',     // Gray lavender
+    happy: '#FFD166',        // Bright golden yellow
+    sad: '#5E9EB5',          // Ocean blue
+    anxious: '#E07B67',      // Coral
+    angry: '#E85D5D',        // Warm red
+    calm: '#6B9B7A',         // Sage green
+    frustrated: '#D47F4A',   // Terracotta
+    grateful: '#7CC68E',     // Fresh mint
+    lonely: '#9B8AC4',       // Lavender
+    hopeful: '#FFBE5C',      // Warm gold
+    overwhelmed: '#B68AC4',  // Purple
+    content: '#7CC6A5',      // Seafoam
+    confused: '#A8A3C4',     // Soft violet
+    excited: '#FF9F6B',      // Peach orange
+    proud: '#D88BC4',        // Pink
+    loved: '#FF8FAB',        // Rose pink
+    relieved: '#7EC8A3',     // Mint green
+    guilty: '#C48A8A',       // Dusty rose
+    ashamed: '#B8A3C9',      // Muted purple
+    tired: '#8E8E9E',        // Gray
+    stressed: '#D4885C',     // Burnt orange
+    bored: '#A5A5B5',        // Cool gray
+    restless: '#E0A35C',     // Amber
+    numb: '#9E9EA8',         // Neutral gray
+    uncertain: '#A3B5C9',    // Steel blue
   },
   
-  // UI elements
+  // UI elements - slightly stronger
   ui: {
-    border: '#E8E4DF',       // Subtle border
-    borderFocus: '#7B9E87',  // Focus state
-    divider: '#F0ECE6',      // Divider lines
-    shadow: 'rgba(0, 0, 0, 0.06)', // Soft shadows
-    overlay: 'rgba(45, 52, 54, 0.5)', // Modal overlay
+    border: '#E0DCD6',       // Subtle border
+    borderFocus: '#4A7C59',  // Focus state - matching primary
+    divider: '#EDE8E2',      // Divider lines
+    shadow: 'rgba(0, 0, 0, 0.08)', // Soft shadows
+    overlay: 'rgba(26, 26, 46, 0.6)', // Modal overlay
   },
   
-  // Status colors
+  // Status colors - more vibrant
   status: {
-    success: '#7B9E87',
-    error: '#E09090',
-    warning: '#F5D69E',
-    info: '#8BA8B9',
+    success: '#4A7C59',
+    error: '#E07B67',
+    warning: '#FFBE5C',
+    info: '#5E9EB5',
   },
 };
 
