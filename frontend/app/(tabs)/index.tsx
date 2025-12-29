@@ -171,15 +171,93 @@ export default function HomeScreen() {
         const weekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
         const thisWeek = data.filter((e: DiaryEntry) => new Date(e.created_at) > weekAgo);
         
+        // Calculate streak
+        const { currentStreak, longestStreak } = calculateStreak(data);
+        
         setJournalStats(prev => ({
           ...prev,
           totalReflections: data.length,
           thisWeekReflections: thisWeek.length,
+          currentStreak,
+          longestStreak,
         }));
       }
     } catch (e) {
       console.log('Failed to fetch entries:', e);
     }
+  };
+  
+  const calculateStreak = (entries: DiaryEntry[]): { currentStreak: number; longestStreak: number } => {
+    if (entries.length === 0) return { currentStreak: 0, longestStreak: 0 };
+    
+    // Sort entries by date (newest first)
+    const sortedEntries = [...entries].sort(
+      (a, b) => new Date(b.created_at).getTime() - new Date(a.created_at).getTime()
+    );
+    
+    // Get unique days with entries
+    const uniqueDays = new Set<string>();
+    sortedEntries.forEach(entry => {
+      const date = new Date(entry.created_at).toDateString();
+      uniqueDays.add(date);
+    });
+    
+    const sortedDays = Array.from(uniqueDays)
+      .map(d => new Date(d))
+      .sort((a, b) => b.getTime() - a.getTime());
+    
+    // Calculate current streak
+    let currentStreak = 0;
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    const yesterday = new Date(today);
+    yesterday.setDate(yesterday.getDate() - 1);
+    
+    // Check if there's an entry today or yesterday to start the streak
+    const firstDay = sortedDays[0];
+    if (firstDay) {
+      firstDay.setHours(0, 0, 0, 0);
+      if (firstDay.getTime() === today.getTime() || firstDay.getTime() === yesterday.getTime()) {
+        currentStreak = 1;
+        let checkDate = new Date(firstDay);
+        checkDate.setDate(checkDate.getDate() - 1);
+        
+        for (let i = 1; i < sortedDays.length; i++) {
+          const entryDate = new Date(sortedDays[i]);
+          entryDate.setHours(0, 0, 0, 0);
+          
+          if (entryDate.getTime() === checkDate.getTime()) {
+            currentStreak++;
+            checkDate.setDate(checkDate.getDate() - 1);
+          } else {
+            break;
+          }
+        }
+      }
+    }
+    
+    // Calculate longest streak
+    let longestStreak = 0;
+    let tempStreak = 1;
+    
+    for (let i = 0; i < sortedDays.length - 1; i++) {
+      const currentDay = new Date(sortedDays[i]);
+      const nextDay = new Date(sortedDays[i + 1]);
+      currentDay.setHours(0, 0, 0, 0);
+      nextDay.setHours(0, 0, 0, 0);
+      
+      const diffDays = Math.round((currentDay.getTime() - nextDay.getTime()) / (1000 * 60 * 60 * 24));
+      
+      if (diffDays === 1) {
+        tempStreak++;
+      } else {
+        longestStreak = Math.max(longestStreak, tempStreak);
+        tempStreak = 1;
+      }
+    }
+    longestStreak = Math.max(longestStreak, tempStreak, currentStreak);
+    
+    return { currentStreak, longestStreak };
   };
 
   const fetchJournalStats = async () => {
