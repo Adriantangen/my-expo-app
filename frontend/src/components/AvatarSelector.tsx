@@ -11,34 +11,51 @@ import {
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows } from '../theme';
 
-// Avatar data - cartoon-style human characters
+// Avatar data - diverse cartoon-style human characters
 // Using DiceBear API for illustrated avatars
 const AVATAR_STYLES = [
-  // Row 1 - Adventurer style (cartoon humans)
+  // Adventurer style - diverse ages and ethnicities
   { id: 'avatar_1', seed: 'felix', style: 'adventurer' },
   { id: 'avatar_2', seed: 'anna', style: 'adventurer' },
   { id: 'avatar_3', seed: 'mike', style: 'adventurer' },
   { id: 'avatar_4', seed: 'sara', style: 'adventurer' },
-  // Row 2 - More adventurer variations
   { id: 'avatar_5', seed: 'john', style: 'adventurer' },
   { id: 'avatar_6', seed: 'emma', style: 'adventurer' },
   { id: 'avatar_7', seed: 'david', style: 'adventurer' },
   { id: 'avatar_8', seed: 'lisa', style: 'adventurer' },
-  // Row 3 - Lorelei style (cute illustrated)
-  { id: 'avatar_9', seed: 'alex', style: 'lorelei' },
-  { id: 'avatar_10', seed: 'sofia', style: 'lorelei' },
-  { id: 'avatar_11', seed: 'max', style: 'lorelei' },
-  { id: 'avatar_12', seed: 'nina', style: 'lorelei' },
-  // Row 4 - More Lorelei variations
-  { id: 'avatar_13', seed: 'lucas', style: 'lorelei' },
-  { id: 'avatar_14', seed: 'eva', style: 'lorelei' },
-  { id: 'avatar_15', seed: 'tom', style: 'lorelei' },
-  { id: 'avatar_16', seed: 'marie', style: 'lorelei' },
-  // Row 5 - Personas style
-  { id: 'avatar_17', seed: 'peter', style: 'personas' },
-  { id: 'avatar_18', seed: 'julia', style: 'personas' },
-  { id: 'avatar_19', seed: 'oscar', style: 'personas' },
-  { id: 'avatar_20', seed: 'ida', style: 'personas' },
+  // More diverse - light skin
+  { id: 'avatar_9', seed: 'oliver', style: 'adventurer' },
+  { id: 'avatar_10', seed: 'sophia', style: 'adventurer' },
+  { id: 'avatar_11', seed: 'william', style: 'adventurer' },
+  { id: 'avatar_12', seed: 'emily', style: 'adventurer' },
+  // Older characters
+  { id: 'avatar_13', seed: 'grandpa', style: 'adventurer' },
+  { id: 'avatar_14', seed: 'grandma', style: 'adventurer' },
+  { id: 'avatar_15', seed: 'elder', style: 'adventurer' },
+  { id: 'avatar_16', seed: 'senior', style: 'adventurer' },
+  // Lorelei style - cute illustrated, diverse
+  { id: 'avatar_17', seed: 'alex', style: 'lorelei' },
+  { id: 'avatar_18', seed: 'sofia', style: 'lorelei' },
+  { id: 'avatar_19', seed: 'max', style: 'lorelei' },
+  { id: 'avatar_20', seed: 'nina', style: 'lorelei' },
+  { id: 'avatar_21', seed: 'lucas', style: 'lorelei' },
+  { id: 'avatar_22', seed: 'eva', style: 'lorelei' },
+  { id: 'avatar_23', seed: 'tom', style: 'lorelei' },
+  { id: 'avatar_24', seed: 'marie', style: 'lorelei' },
+  // More lorelei - light/fair skin seeds
+  { id: 'avatar_25', seed: 'snow', style: 'lorelei' },
+  { id: 'avatar_26', seed: 'winter', style: 'lorelei' },
+  { id: 'avatar_27', seed: 'frost', style: 'lorelei' },
+  { id: 'avatar_28', seed: 'pearl', style: 'lorelei' },
+  // Personas style - professional, diverse ages
+  { id: 'avatar_29', seed: 'peter', style: 'personas' },
+  { id: 'avatar_30', seed: 'julia', style: 'personas' },
+  { id: 'avatar_31', seed: 'oscar', style: 'personas' },
+  { id: 'avatar_32', seed: 'ida', style: 'personas' },
+  { id: 'avatar_33', seed: 'mature', style: 'personas' },
+  { id: 'avatar_34', seed: 'wise', style: 'personas' },
+  { id: 'avatar_35', seed: 'young', style: 'personas' },
+  { id: 'avatar_36', seed: 'teen', style: 'personas' },
 ];
 
 const getAvatarUrl = (seed: string, style: string, size: number = 128) => {
