@@ -113,7 +113,8 @@ interface JournalStats {
   totalGoals: number;
   completedGoals: number;
   thisWeekReflections: number;
-  streak: number;
+  currentStreak: number;
+  longestStreak: number;
 }
 
 export default function HomeScreen() {
