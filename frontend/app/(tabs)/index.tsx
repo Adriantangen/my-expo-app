@@ -250,9 +250,13 @@ export default function HomeScreen() {
             onPress={() => router.push('/(tabs)/settings')}
           >
             <View style={[styles.profileAvatar, { borderColor: greeting.color }]}>
-              <Text style={[styles.profileAvatarText, { color: greeting.color }]}>
-                {user?.name?.charAt(0).toUpperCase() || '👤'}
-              </Text>
+              {avatarUrl ? (
+                <Image source={{ uri: avatarUrl }} style={styles.profileAvatarImage} />
+              ) : (
+                <Text style={[styles.profileAvatarText, { color: greeting.color }]}>
+                  {user?.name?.charAt(0).toUpperCase() || '👤'}
+                </Text>
+              )}
             </View>
           </TouchableOpacity>
         </View>
