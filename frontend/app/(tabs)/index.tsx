@@ -288,6 +288,60 @@ export default function HomeScreen() {
           </Text>
         </View>
 
+        {/* Journal Summary */}
+        <View style={styles.journalSummary}>
+          <View style={styles.sectionHeader}>
+            <Text style={styles.sectionTitle}>{t('journalSummary')}</Text>
+          </View>
+          <View style={styles.journalGrid}>
+            <TouchableOpacity 
+              style={styles.journalItem}
+              onPress={() => router.push('/(tabs)/diary')}
+            >
+              <View style={[styles.journalItemIcon, { backgroundColor: '#E3F0E8' }]}>
+                <Ionicons name="journal" size={20} color={colors.accent.primary} />
+              </View>
+              <Text style={styles.journalItemNumber}>{journalStats.totalReflections}</Text>
+              <Text style={styles.journalItemLabel}>{t('reflections')}</Text>
+            </TouchableOpacity>
+            
+            <TouchableOpacity 
+              style={styles.journalItem}
+              onPress={() => router.push('/(tabs)/goals')}
+            >
+              <View style={[styles.journalItemIcon, { backgroundColor: '#FEF0E6' }]}>
+                <Ionicons name="flag" size={20} color={colors.accent.warm} />
+              </View>
+              <Text style={styles.journalItemNumber}>
+                {journalStats.completedGoals}/{journalStats.totalGoals}
+              </Text>
+              <Text style={styles.journalItemLabel}>{t('goalsCompleted')}</Text>
+            </TouchableOpacity>
+            
+            <TouchableOpacity 
+              style={styles.journalItem}
+              onPress={() => router.push('/(tabs)/life')}
+            >
+              <View style={[styles.journalItemIcon, { backgroundColor: '#FFE8E8' }]}>
+                <Ionicons name="heart" size={20} color="#E07B67" />
+              </View>
+              <Text style={styles.journalItemNumber}>{journalStats.totalLifeEntries}</Text>
+              <Text style={styles.journalItemLabel}>{t('lifeAreas')}</Text>
+            </TouchableOpacity>
+            
+            <TouchableOpacity 
+              style={styles.journalItem}
+              onPress={() => router.push('/(tabs)/chat')}
+            >
+              <View style={[styles.journalItemIcon, { backgroundColor: '#F0E8F5' }]}>
+                <Ionicons name="chatbubbles" size={20} color="#9B8AC4" />
+              </View>
+              <Text style={styles.journalItemNumber}>{journalStats.thisWeekReflections}</Text>
+              <Text style={styles.journalItemLabel}>{t('thisWeek')}</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+
         {/* Recent Entries */}
         {entries.length > 0 && (
           <View style={styles.section}>
