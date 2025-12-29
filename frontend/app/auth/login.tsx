@@ -354,6 +354,26 @@ const styles = StyleSheet.create({
     fontWeight: typography.weights.semibold,
     marginLeft: spacing.sm,
   },
+  appleButton: {
+    width: '100%',
+    height: 50,
+    marginTop: spacing.md,
+  },
+  appleButtonFallback: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: '#000',
+    borderRadius: borderRadius.md,
+    paddingVertical: spacing.base,
+    marginTop: spacing.md,
+  },
+  appleButtonText: {
+    color: '#fff',
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    marginLeft: spacing.sm,
+  },
   footer: {
     flexDirection: 'row',
     justifyContent: 'center',
