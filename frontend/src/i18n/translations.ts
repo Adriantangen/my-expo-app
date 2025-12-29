@@ -201,8 +201,8 @@ export const translations = {
     goodMorning: "God morgen",
     goodAfternoon: "God ettermiddag",
     goodEvening: "God kveld",
-    totalReflections: "Totalt refleksjoner",
-    recentReflections: "Nylige refleksjoner",
+    totalReflections: "Refleksjoner totalt",
+    recentReflections: "Siste refleksjoner",
     seeAll: "Se alle",
     noReflectionsYet: "Ingen refleksjoner ennå",
     startFirstReflection: "Start din første refleksjon for å komme i gang",
@@ -211,6 +211,7 @@ export const translations = {
     goalsCompleted: "Mål fullført",
     lifeAreas: "Livsområder",
     thisWeek: "Denne uken",
+    today: "I dag",
     dailyEncouragement: "Husk at hver dag er en ny mulighet til å ta vare på deg selv. Du gjør en fantastisk jobb ved å reflektere over dine tanker og følelser.",
     todaysMood: "Dagens humør",
     
