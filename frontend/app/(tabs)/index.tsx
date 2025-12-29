@@ -104,18 +104,38 @@ interface DiaryEntry {
   created_at: string;
 }
 
+interface JournalStats {
+  totalReflections: number;
+  totalChats: number;
+  totalLifeEntries: number;
+  totalGoals: number;
+  completedGoals: number;
+  thisWeekReflections: number;
+  streak: number;
+}
+
 export default function HomeScreen() {
   const { t } = useTranslation();
   const router = useRouter();
   const { user, token } = useAuth();
   const { language } = useLanguage();
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
+  const [journalStats, setJournalStats] = useState<JournalStats>({
+    totalReflections: 0,
+    totalChats: 0,
+    totalLifeEntries: 0,
+    totalGoals: 0,
+    completedGoals: 0,
+    thisWeekReflections: 0,
+    streak: 0,
+  });
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [dailyQuote] = useState(getDailyQuote());
   const [greeting] = useState(() => getGreeting(user?.name || ''));
 
   useEffect(() => {
     fetchEntries();
+    fetchJournalStats();
   }, []);
 
   const fetchEntries = async () => {
@@ -128,15 +148,57 @@ export default function HomeScreen() {
       if (response.ok) {
         const data = await response.json();
         setEntries(data.slice(0, 5));
+        
+        // Calculate this week's reflections
+        const now = new Date();
+        const weekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
+        const thisWeek = data.filter((e: DiaryEntry) => new Date(e.created_at) > weekAgo);
+        
+        setJournalStats(prev => ({
+          ...prev,
+          totalReflections: data.length,
+          thisWeekReflections: thisWeek.length,
+        }));
       }
     } catch (e) {
       console.log('Failed to fetch entries:', e);
     }
   };
 
+  const fetchJournalStats = async () => {
+    try {
+      // Fetch goals
+      const goalsRes = await fetch(`${BACKEND_URL}/api/goals`, {
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      if (goalsRes.ok) {
+        const goals = await goalsRes.json();
+        setJournalStats(prev => ({
+          ...prev,
+          totalGoals: goals.length,
+          completedGoals: goals.filter((g: any) => g.completed).length,
+        }));
+      }
+
+      // Fetch life entries
+      const lifeRes = await fetch(`${BACKEND_URL}/api/life`, {
+        headers: { Authorization: `Bearer ${token}` },
+      });
+      if (lifeRes.ok) {
+        const lifeEntries = await lifeRes.json();
+        setJournalStats(prev => ({
+          ...prev,
+          totalLifeEntries: lifeEntries.length,
+        }));
+      }
+    } catch (e) {
+      console.log('Failed to fetch journal stats:', e);
+    }
+  };
+
   const onRefresh = async () => {
     setIsRefreshing(true);
-    await fetchEntries();
+    await Promise.all([fetchEntries(), fetchJournalStats()]);
     setIsRefreshing(false);
   };
 
