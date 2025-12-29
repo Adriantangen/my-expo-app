@@ -122,6 +122,7 @@ export default function HomeScreen() {
   const { user, token } = useAuth();
   const { language } = useLanguage();
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
+  const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const [journalStats, setJournalStats] = useState<JournalStats>({
     totalReflections: 0,
     totalChats: 0,
@@ -138,7 +139,19 @@ export default function HomeScreen() {
   useEffect(() => {
     fetchEntries();
     fetchJournalStats();
+    loadAvatar();
   }, []);
+
+  const loadAvatar = async () => {
+    try {
+      const savedAvatarUrl = await AsyncStorage.getItem('user_avatar_url');
+      if (savedAvatarUrl) {
+        setAvatarUrl(savedAvatarUrl);
+      }
+    } catch (e) {
+      console.log('Failed to load avatar:', e);
+    }
+  };
 
   const fetchEntries = async () => {
     try {
