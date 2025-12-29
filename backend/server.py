@@ -1137,6 +1137,255 @@ async def delete_goal(goal_id: str, current_user: User = Depends(require_auth)):
         raise HTTPException(status_code=404, detail="Goal not found")
     return {"success": True, "message": "Goal deleted"}
 
+# ==================== SUBSCRIPTION/PAYMENT ENDPOINTS ====================
+
+class CreateSubscriptionRequest(BaseModel):
+    plan_type: str  # "monthly" or "yearly"
+
+class SubscriptionResponse(BaseModel):
+    subscription_id: str
+    client_secret: str
+    status: str
+    plan_type: str
+    amount_nok: int
+
+@api_router.get("/subscription/plans")
+async def get_subscription_plans():
+    """Get available subscription plans"""
+    return {
+        "plans": [
+            {
+                "id": "monthly",
+                "name": "Månedlig",
+                "price_nok": 79,
+                "interval": "måned",
+                "description": "Perfekt for å prøve Terapidagboken"
+            },
+            {
+                "id": "yearly", 
+                "name": "Årlig",
+                "price_nok": 499,
+                "interval": "år",
+                "description": "Spar 449 kr per år",
+                "savings": "Spar 37%"
+            }
+        ],
+        "currency": "NOK",
+        "trial_days": 7
+    }
+
+@api_router.post("/subscription/create")
+async def create_subscription(data: CreateSubscriptionRequest, current_user: User = Depends(require_auth)):
+    """Create a new subscription for the user"""
+    if not STRIPE_SECRET_KEY:
+        raise HTTPException(status_code=500, detail="Stripe ikke konfigurert")
+    
+    plan = SUBSCRIPTION_PLANS.get(data.plan_type)
+    if not plan:
+        raise HTTPException(status_code=400, detail="Ugyldig abonnementstype")
+    
+    try:
+        # Check if user already has a Stripe customer ID
+        user_doc = await db.users.find_one({"user_id": current_user.user_id})
+        stripe_customer_id = user_doc.get("stripe_customer_id") if user_doc else None
+        
+        # Create Stripe customer if not exists
+        if not stripe_customer_id:
+            customer = stripe.Customer.create(
+                email=current_user.email,
+                name=current_user.name,
+                metadata={"user_id": current_user.user_id}
+            )
+            stripe_customer_id = customer.id
+            
+            # Save Stripe customer ID to user
+            await db.users.update_one(
+                {"user_id": current_user.user_id},
+                {"$set": {"stripe_customer_id": stripe_customer_id}}
+            )
+        
+        # Create a PaymentIntent for the subscription
+        payment_intent = stripe.PaymentIntent.create(
+            amount=plan["amount_ore"],
+            currency="nok",
+            customer=stripe_customer_id,
+            metadata={
+                "user_id": current_user.user_id,
+                "plan_type": data.plan_type,
+                "subscription": "true"
+            },
+            automatic_payment_methods={"enabled": True},
+        )
+        
+        # Store pending subscription in database
+        subscription_doc = {
+            "subscription_id": f"sub_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "stripe_customer_id": stripe_customer_id,
+            "stripe_payment_intent_id": payment_intent.id,
+            "plan_type": data.plan_type,
+            "amount_nok": plan["price_nok"],
+            "status": "pending",
+            "created_at": datetime.now(timezone.utc),
+            "updated_at": datetime.now(timezone.utc)
+        }
+        await db.subscriptions.insert_one(subscription_doc)
+        
+        return {
+            "subscription_id": subscription_doc["subscription_id"],
+            "client_secret": payment_intent.client_secret,
+            "status": "pending",
+            "plan_type": data.plan_type,
+            "amount_nok": plan["price_nok"],
+            "stripe_customer_id": stripe_customer_id
+        }
+        
+    except stripe.error.StripeError as e:
+        raise HTTPException(status_code=400, detail=f"Stripe feil: {str(e)}")
+
+@api_router.post("/subscription/confirm")
+async def confirm_subscription(
+    payment_intent_id: str,
+    current_user: User = Depends(require_auth)
+):
+    """Confirm subscription after successful payment"""
+    try:
+        # Verify payment intent
+        payment_intent = stripe.PaymentIntent.retrieve(payment_intent_id)
+        
+        if payment_intent.status != "succeeded":
+            raise HTTPException(status_code=400, detail="Betaling ikke fullført")
+        
+        # Update subscription status
+        now = datetime.now(timezone.utc)
+        plan_type = payment_intent.metadata.get("plan_type", "monthly")
+        
+        # Calculate subscription end date
+        if plan_type == "yearly":
+            expires_at = now + timedelta(days=365)
+        else:
+            expires_at = now + timedelta(days=30)
+        
+        await db.subscriptions.update_one(
+            {"stripe_payment_intent_id": payment_intent_id},
+            {
+                "$set": {
+                    "status": "active",
+                    "activated_at": now,
+                    "expires_at": expires_at,
+                    "updated_at": now
+                }
+            }
+        )
+        
+        # Update user's subscription status
+        await db.users.update_one(
+            {"user_id": current_user.user_id},
+            {
+                "$set": {
+                    "has_subscription": True,
+                    "subscription_expires_at": expires_at,
+                    "subscription_plan": plan_type
+                }
+            }
+        )
+        
+        return {
+            "success": True,
+            "message": "Abonnement aktivert!",
+            "expires_at": expires_at.isoformat()
+        }
+        
+    except stripe.error.StripeError as e:
+        raise HTTPException(status_code=400, detail=f"Stripe feil: {str(e)}")
+
+@api_router.get("/subscription/status")
+async def get_subscription_status(current_user: User = Depends(require_auth)):
+    """Get current user's subscription status"""
+    user_doc = await db.users.find_one({"user_id": current_user.user_id})
+    
+    if not user_doc:
+        raise HTTPException(status_code=404, detail="Bruker ikke funnet")
+    
+    has_subscription = user_doc.get("has_subscription", False)
+    expires_at = user_doc.get("subscription_expires_at")
+    plan = user_doc.get("subscription_plan")
+    
+    # Check if subscription has expired
+    if has_subscription and expires_at:
+        if isinstance(expires_at, datetime) and expires_at < datetime.now(timezone.utc):
+            has_subscription = False
+            await db.users.update_one(
+                {"user_id": current_user.user_id},
+                {"$set": {"has_subscription": False}}
+            )
+    
+    return {
+        "has_subscription": has_subscription,
+        "plan": plan,
+        "expires_at": expires_at.isoformat() if expires_at else None,
+        "is_trial": False  # Can implement trial logic here
+    }
+
+@api_router.post("/subscription/cancel")
+async def cancel_subscription(current_user: User = Depends(require_auth)):
+    """Cancel user's subscription (will expire at end of period)"""
+    # Mark subscription as canceled (will expire at end of period)
+    await db.subscriptions.update_one(
+        {"user_id": current_user.user_id, "status": "active"},
+        {
+            "$set": {
+                "status": "canceled",
+                "canceled_at": datetime.now(timezone.utc),
+                "updated_at": datetime.now(timezone.utc)
+            }
+        }
+    )
+    
+    return {
+        "success": True,
+        "message": "Abonnementet vil avsluttes ved slutten av perioden"
+    }
+
+@api_router.post("/webhooks/stripe")
+async def stripe_webhook(request: Request):
+    """Handle Stripe webhook events"""
+    payload = await request.body()
+    sig_header = request.headers.get("stripe-signature")
+    
+    if STRIPE_WEBHOOK_SECRET:
+        try:
+            event = stripe.Webhook.construct_event(
+                payload, sig_header, STRIPE_WEBHOOK_SECRET
+            )
+        except ValueError:
+            raise HTTPException(status_code=400, detail="Invalid payload")
+        except stripe.error.SignatureVerificationError:
+            raise HTTPException(status_code=400, detail="Invalid signature")
+    else:
+        # For testing without webhook secret
+        import json
+        event = json.loads(payload)
+    
+    event_type = event.get("type", event.get("type"))
+    
+    if event_type == "payment_intent.succeeded":
+        payment_intent = event["data"]["object"]
+        # Handle successful payment
+        await db.subscriptions.update_one(
+            {"stripe_payment_intent_id": payment_intent["id"]},
+            {"$set": {"status": "active", "updated_at": datetime.now(timezone.utc)}}
+        )
+    
+    elif event_type == "payment_intent.payment_failed":
+        payment_intent = event["data"]["object"]
+        await db.subscriptions.update_one(
+            {"stripe_payment_intent_id": payment_intent["id"]},
+            {"$set": {"status": "failed", "updated_at": datetime.now(timezone.utc)}}
+        )
+    
+    return {"received": True}
+
 # ==================== ROOT ====================
 
 @api_router.get("/")
