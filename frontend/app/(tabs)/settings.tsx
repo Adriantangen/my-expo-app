@@ -376,6 +376,11 @@ const styles = StyleSheet.create({
     backgroundColor: colors.accent.primary,
     justifyContent: 'center',
     alignItems: 'center',
+    overflow: 'hidden',
+  },
+  avatarImage: {
+    width: '100%',
+    height: '100%',
   },
   avatarText: {
     fontSize: typography.sizes['2xl'],
