@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   View,
   Text,
@@ -13,6 +13,7 @@ import {
   ActivityIndicator,
   KeyboardAvoidingView,
   Platform,
+  Image,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
@@ -22,32 +23,10 @@ import { useAuth } from '../../src/context/AuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
 import { LANGUAGES } from '../../src/i18n/translations';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
+import AvatarSelector, { getAvatarById } from '../../src/components/AvatarSelector';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
-
-// Available avatars
-const AVATARS = [
-  { id: 'default', emoji: '😊' },
-  { id: 'happy', emoji: '😄' },
-  { id: 'cool', emoji: '😎' },
-  { id: 'love', emoji: '🥰' },
-  { id: 'peace', emoji: '☮️' },
-  { id: 'star', emoji: '⭐' },
-  { id: 'flower', emoji: '🌸' },
-  { id: 'sun', emoji: '☀️' },
-  { id: 'moon', emoji: '🌙' },
-  { id: 'heart', emoji: '💚' },
-  { id: 'leaf', emoji: '🍃' },
-  { id: 'butterfly', emoji: '🦋' },
-  { id: 'rainbow', emoji: '🌈' },
-  { id: 'cloud', emoji: '☁️' },
-  { id: 'sparkle', emoji: '✨' },
-  { id: 'cat', emoji: '🐱' },
-  { id: 'dog', emoji: '🐶' },
-  { id: 'bird', emoji: '🐦' },
-  { id: 'panda', emoji: '🐼' },
-  { id: 'bear', emoji: '🧸' },
-];
 
 export default function SettingsScreen() {
   const { t } = useTranslation();
@@ -57,12 +36,42 @@ export default function SettingsScreen() {
   const [showLanguagePicker, setShowLanguagePicker] = useState(false);
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
   const [showAvatarPicker, setShowAvatarPicker] = useState(false);
-  const [selectedAvatar, setSelectedAvatar] = useState(AVATARS[0]);
+  const [avatarId, setAvatarId] = useState<string | null>(null);
+  const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const [notificationsEnabled, setNotificationsEnabled] = useState(false);
   const [feedbackText, setFeedbackText] = useState('');
   const [sendingFeedback, setSendingFeedback] = useState(false);
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
+
+  // Load saved avatar on mount
+  useEffect(() => {
+    loadAvatar();
+  }, []);
+
+  const loadAvatar = async () => {
+    try {
+      const savedAvatarId = await AsyncStorage.getItem('user_avatar_id');
+      const savedAvatarUrl = await AsyncStorage.getItem('user_avatar_url');
+      if (savedAvatarId && savedAvatarUrl) {
+        setAvatarId(savedAvatarId);
+        setAvatarUrl(savedAvatarUrl);
+      }
+    } catch (e) {
+      console.log('Failed to load avatar:', e);
+    }
+  };
+
+  const handleAvatarSelect = async (newAvatarId: string, newAvatarUrl: string) => {
+    setAvatarId(newAvatarId);
+    setAvatarUrl(newAvatarUrl);
+    try {
+      await AsyncStorage.setItem('user_avatar_id', newAvatarId);
+      await AsyncStorage.setItem('user_avatar_url', newAvatarUrl);
+    } catch (e) {
+      console.log('Failed to save avatar:', e);
+    }
+  };
 
   const handleLogout = () => {
     Alert.alert(
