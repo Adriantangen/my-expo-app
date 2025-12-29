@@ -131,7 +131,8 @@ export default function HomeScreen() {
     totalGoals: 0,
     completedGoals: 0,
     thisWeekReflections: 0,
-    streak: 0,
+    currentStreak: 0,
+    longestStreak: 0,
   });
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [dailyQuote] = useState(getDailyQuote());
