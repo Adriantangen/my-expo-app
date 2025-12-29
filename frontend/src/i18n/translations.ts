@@ -448,6 +448,9 @@ export const translations = {
     saving: "Saving...",
     
     searchEntries: "Search entries...",
+    
+    // Apple Sign-In
+    continueWithApple: "Continue with Apple",
     noMatchingEntries: "No matching entries",
     deleteEntry: "Delete entry",
     confirmDelete: "Are you sure you want to delete this entry?",
