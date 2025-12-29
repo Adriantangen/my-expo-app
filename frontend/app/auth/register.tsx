@@ -490,6 +490,11 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     marginBottom: 12,
+    flexWrap: 'wrap',
+  },
+  checkboxTouchable: {
+    flexDirection: 'row',
+    alignItems: 'center',
   },
   checkbox: {
     width: 22,
