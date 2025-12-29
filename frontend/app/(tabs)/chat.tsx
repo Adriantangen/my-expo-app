@@ -222,6 +222,9 @@ export default function ChatScreen() {
             <Text style={styles.headerSubtitle}>{t('guidanceAndReflection')}</Text>
           </View>
         </View>
+        <TouchableOpacity style={styles.newChatButton} onPress={clearChat}>
+          <Ionicons name="add-circle-outline" size={24} color={colors.accent.primary} />
+        </TouchableOpacity>
       </View>
 
       {/* Disclaimer Banner */}
