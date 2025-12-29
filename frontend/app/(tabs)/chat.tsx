@@ -137,6 +137,7 @@ export default function ChatScreen() {
     const messageText = inputText.trim();
     setInputText('');
     setIsLoading(true);
+    setShowSuggestions(false);
 
     // Check for crisis keywords
     if (detectCrisis(messageText)) {
