@@ -144,7 +144,7 @@ export default function AvatarSelector({
           contentContainerStyle={styles.grid}
           showsVerticalScrollIndicator={false}
         >
-          <Text style={styles.sectionTitle}>Eventyrere</Text>
+          <Text style={styles.sectionTitle}>Unge voksne</Text>
           <View style={styles.row}>
             {AVATAR_STYLES.filter(a => a.style === 'adventurer').slice(0, 4).map((avatar) => (
               <TouchableOpacity
@@ -189,8 +189,54 @@ export default function AvatarSelector({
               </TouchableOpacity>
             ))}
           </View>
+          <View style={styles.row}>
+            {AVATAR_STYLES.filter(a => a.style === 'adventurer').slice(8, 12).map((avatar) => (
+              <TouchableOpacity
+                key={avatar.id}
+                style={[
+                  styles.avatarItem,
+                  selectedId === avatar.id && styles.avatarItemSelected,
+                ]}
+                onPress={() => handleSelect(avatar)}
+              >
+                <Image
+                  source={{ uri: getAvatarUrl(avatar.seed, avatar.style, 100) }}
+                  style={styles.avatarImage}
+                />
+                {selectedId === avatar.id && (
+                  <View style={styles.checkmark}>
+                    <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
+                  </View>
+                )}
+              </TouchableOpacity>
+            ))}
+          </View>
 
-          <Text style={styles.sectionTitle}>Søte karakterer</Text>
+          <Text style={styles.sectionTitle}>Eldre karakterer</Text>
+          <View style={styles.row}>
+            {AVATAR_STYLES.filter(a => a.style === 'adventurer').slice(12, 16).map((avatar) => (
+              <TouchableOpacity
+                key={avatar.id}
+                style={[
+                  styles.avatarItem,
+                  selectedId === avatar.id && styles.avatarItemSelected,
+                ]}
+                onPress={() => handleSelect(avatar)}
+              >
+                <Image
+                  source={{ uri: getAvatarUrl(avatar.seed, avatar.style, 100) }}
+                  style={styles.avatarImage}
+                />
+                {selectedId === avatar.id && (
+                  <View style={styles.checkmark}>
+                    <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
+                  </View>
+                )}
+              </TouchableOpacity>
+            ))}
+          </View>
+
+          <Text style={styles.sectionTitle}>Søte illustrasjoner</Text>
           <View style={styles.row}>
             {AVATAR_STYLES.filter(a => a.style === 'lorelei').slice(0, 4).map((avatar) => (
               <TouchableOpacity
