@@ -16,13 +16,15 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
+import * as AppleAuthentication from 'expo-apple-authentication';
 import { useAuth } from '../../src/context/AuthContext';
 import { LANGUAGES } from '../../src/i18n/translations';
+import { colors, typography, spacing, borderRadius } from '../../src/theme';
 
 export default function RegisterScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { register, loginWithGoogle } = useAuth();
+  const { register, loginWithGoogle, loginWithApple } = useAuth();
 
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -33,22 +35,35 @@ export default function RegisterScreen() {
   const [showLanguagePicker, setShowLanguagePicker] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState('');
+  const [acceptedTerms, setAcceptedTerms] = useState(false);
+  const [acceptedPrivacy, setAcceptedPrivacy] = useState(false);
+  const [isAppleAvailable, setIsAppleAvailable] = useState(false);
+
+  // Check if Apple Sign-In is available
+  React.useEffect(() => {
+    AppleAuthentication.isAvailableAsync().then(setIsAppleAvailable);
+  }, []);
 
   const selectedLang = LANGUAGES.find((l) => l.code === selectedLanguage);
 
   const handleRegister = async () => {
     if (!name || !email || !password || !confirmPassword) {
-      setError('Please fill in all fields');
+      setError(t('fillAllFields'));
+      return;
+    }
+
+    if (!acceptedTerms || !acceptedPrivacy) {
+      setError(t('mustAcceptTerms'));
       return;
     }
 
     if (password !== confirmPassword) {
-      setError('Passwords do not match');
+      setError(t('passwordsDoNotMatch'));
       return;
     }
 
     if (password.length < 6) {
-      setError('Password must be at least 6 characters');
+      setError(t('passwordTooShort'));
       return;
     }
 
@@ -59,20 +74,46 @@ export default function RegisterScreen() {
       await register(email, password, name, selectedLanguage);
       router.replace('/(tabs)');
     } catch (e: any) {
-      setError(e.message || 'Registration failed');
+      setError(e.message || t('registrationFailed'));
     } finally {
       setIsLoading(false);
     }
   };
 
   const handleGoogleLogin = async () => {
+    if (!acceptedTerms || !acceptedPrivacy) {
+      setError(t('mustAcceptTerms'));
+      return;
+    }
+    
     setIsLoading(true);
     setError('');
 
     try {
       await loginWithGoogle();
     } catch (e: any) {
-      setError(e.message || 'Google login failed');
+      setError(e.message || t('googleLoginFailed'));
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const handleAppleLogin = async () => {
+    if (!acceptedTerms || !acceptedPrivacy) {
+      setError(t('mustAcceptTerms'));
+      return;
+    }
+    
+    setIsLoading(true);
+    setError('');
+
+    try {
+      await loginWithApple();
+      router.replace('/(tabs)');
+    } catch (e: any) {
+      if (e.code !== 'ERR_REQUEST_CANCELED') {
+        setError(e.message || t('loginFailed'));
+      }
     } finally {
       setIsLoading(false);
     }
