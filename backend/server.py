@@ -14,6 +14,7 @@ import bcrypt
 from jose import jwt, JWTError
 import httpx
 from emergentintegrations.llm.chat import LlmChat, UserMessage
+import stripe
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
@@ -30,6 +31,27 @@ JWT_ACCESS_TOKEN_EXPIRE_MINUTES = int(os.environ.get('JWT_ACCESS_TOKEN_EXPIRE_MI
 
 # AI Configuration using Emergent Integrations
 EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY')
+
+# Stripe Configuration
+STRIPE_SECRET_KEY = os.environ.get('STRIPE_SECRET_KEY', '')
+STRIPE_WEBHOOK_SECRET = os.environ.get('STRIPE_WEBHOOK_SECRET', '')
+stripe.api_key = STRIPE_SECRET_KEY
+
+# Subscription plans - NOK currency
+SUBSCRIPTION_PLANS = {
+    "monthly": {
+        "name": "Månedlig",
+        "price_nok": 79,
+        "amount_ore": 7900,  # In øre (smallest unit)
+        "interval": "month"
+    },
+    "yearly": {
+        "name": "Årlig",
+        "price_nok": 499,
+        "amount_ore": 49900,
+        "interval": "year"
+    }
+}
 
 async def call_ai_with_emergent(system_message: str, user_message: str, max_tokens: int = 500) -> Optional[str]:
     """Call AI using emergentintegrations library"""
