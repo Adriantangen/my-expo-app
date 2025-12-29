@@ -1,20 +1,35 @@
 {
   "expo": {
-    "name": "frontend",
-    "slug": "frontend",
+    "name": "Terapidagboken",
+    "slug": "terapidagboken",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "frontend",
+    "scheme": "terapidagboken",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.terapidagboken.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Vi bruker Face ID for sikker innlogging.",
+        "NSCameraUsageDescription": "Vi trenger tilgang til kameraet for å ta profilbilder.",
+        "NSPhotoLibraryUsageDescription": "Vi trenger tilgang til bildegalleriet for å velge profilbilder.",
+        "CFBundleAllowMixedLocalizations": true,
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "usesAppleSignIn": true,
+      "config": {
+        "usesNonExemptEncryption": false
+      }
     },
     "android": {
+      "package": "com.terapidagboken.app",
+      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#000"
+        "backgroundColor": "#E8F0EB"
       },
       "edgeToEdgeEnabled": true
     },
@@ -25,18 +40,36 @@
     },
     "plugins": [
       "expo-router",
+      "expo-apple-authentication",
+      "expo-localization",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Tillat $(PRODUCT_NAME) å bruke Face ID for sikker innlogging."
+        }
+      ],
       [
         "expo-splash-screen",
         {
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#000"
+          "backgroundColor": "#E8F0EB"
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "locales": {
+      "no": "./locales/no.json",
+      "en": "./locales/en.json"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    },
+    "owner": "your-expo-username"
   }
 }
