@@ -212,10 +212,53 @@ export default function RegisterScreen() {
               <Ionicons name="chevron-down" size={20} color="#8b9dc3" />
             </TouchableOpacity>
 
+            {/* Terms and Privacy Checkboxes */}
+            <View style={styles.termsContainer}>
+              <TouchableOpacity 
+                style={styles.checkboxRow}
+                onPress={() => setAcceptedTerms(!acceptedTerms)}
+              >
+                <View style={[styles.checkbox, acceptedTerms && styles.checkboxChecked]}>
+                  {acceptedTerms && <Ionicons name="checkmark" size={14} color="#fff" />}
+                </View>
+                <Text style={styles.checkboxLabel}>
+                  {t('iAccept')}{' '}
+                  <Text 
+                    style={styles.linkText}
+                    onPress={() => router.push('/legal/terms')}
+                  >
+                    {t('termsOfUse')}
+                  </Text>
+                </Text>
+              </TouchableOpacity>
+
+              <TouchableOpacity 
+                style={styles.checkboxRow}
+                onPress={() => setAcceptedPrivacy(!acceptedPrivacy)}
+              >
+                <View style={[styles.checkbox, acceptedPrivacy && styles.checkboxChecked]}>
+                  {acceptedPrivacy && <Ionicons name="checkmark" size={14} color="#fff" />}
+                </View>
+                <Text style={styles.checkboxLabel}>
+                  {t('iAccept')}{' '}
+                  <Text 
+                    style={styles.linkText}
+                    onPress={() => router.push('/legal/privacy')}
+                  >
+                    {t('privacyPolicy')}
+                  </Text>
+                </Text>
+              </TouchableOpacity>
+            </View>
+
             <TouchableOpacity
-              style={[styles.registerButton, isLoading && styles.buttonDisabled]}
+              style={[
+                styles.registerButton, 
+                isLoading && styles.buttonDisabled,
+                (!acceptedTerms || !acceptedPrivacy) && styles.buttonDisabled
+              ]}
               onPress={handleRegister}
-              disabled={isLoading}
+              disabled={isLoading || !acceptedTerms || !acceptedPrivacy}
             >
               {isLoading ? (
                 <ActivityIndicator color="#fff" />
@@ -231,13 +274,36 @@ export default function RegisterScreen() {
             </View>
 
             <TouchableOpacity
-              style={styles.googleButton}
+              style={[styles.googleButton, (!acceptedTerms || !acceptedPrivacy) && styles.buttonDisabled]}
               onPress={handleGoogleLogin}
-              disabled={isLoading}
+              disabled={isLoading || !acceptedTerms || !acceptedPrivacy}
             >
               <Ionicons name="logo-google" size={20} color="#fff" />
               <Text style={styles.googleButtonText}>{t('continueWithGoogle')}</Text>
             </TouchableOpacity>
+
+            {/* Apple Sign-In Button */}
+            {isAppleAvailable && (
+              <AppleAuthentication.AppleAuthenticationButton
+                buttonType={AppleAuthentication.AppleAuthenticationButtonType.SIGN_UP}
+                buttonStyle={AppleAuthentication.AppleAuthenticationButtonStyle.BLACK}
+                cornerRadius={12}
+                style={[styles.appleButton, (!acceptedTerms || !acceptedPrivacy) && styles.buttonDisabled]}
+                onPress={handleAppleLogin}
+              />
+            )}
+
+            {/* Fallback Apple button for web/Android */}
+            {!isAppleAvailable && Platform.OS !== 'ios' && (
+              <TouchableOpacity
+                style={[styles.appleButtonFallback, (!acceptedTerms || !acceptedPrivacy) && styles.buttonDisabled]}
+                onPress={handleAppleLogin}
+                disabled={isLoading || !acceptedTerms || !acceptedPrivacy}
+              >
+                <Ionicons name="logo-apple" size={20} color="#fff" />
+                <Text style={styles.appleButtonText}>{t('continueWithApple')}</Text>
+              </TouchableOpacity>
+            )}
 
             <View style={styles.footer}>
               <Text style={styles.footerText}>{t('alreadyHaveAccount')}</Text>
