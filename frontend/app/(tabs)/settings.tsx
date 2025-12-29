@@ -200,11 +200,24 @@ export default function SettingsScreen() {
           <Text style={styles.sectionTitle}>{t('support')}</Text>
           <TouchableOpacity
             style={styles.settingRow}
-            onPress={() => setShowFeedbackModal(true)}
+            onPress={() => router.push('/help')}
           >
             <View style={styles.settingLeft}>
               <View style={[styles.settingIcon, { backgroundColor: '#E8EDF5' }]}>
-                <Ionicons name="chatbox-ellipses" size={20} color="#8BA8B9" />
+                <Ionicons name="help-circle" size={20} color="#5DADE2" />
+              </View>
+              <Text style={styles.settingLabel}>{t('help')}</Text>
+            </View>
+            <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+          </TouchableOpacity>
+          <View style={{ height: spacing.sm }} />
+          <TouchableOpacity
+            style={styles.settingRow}
+            onPress={() => setShowFeedbackModal(true)}
+          >
+            <View style={styles.settingLeft}>
+              <View style={[styles.settingIcon, { backgroundColor: '#FEF0E6' }]}>
+                <Ionicons name="chatbox-ellipses" size={20} color={colors.accent.warm} />
               </View>
               <Text style={styles.settingLabel}>{t('sendFeedback')}</Text>
             </View>
