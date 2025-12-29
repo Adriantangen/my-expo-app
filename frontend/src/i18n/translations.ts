@@ -281,6 +281,58 @@ export const translations = {
     errorOccurred: "En feil oppstod",
     tryAgain: "Prøv igjen",
     networkError: "Nettverksfeil. Sjekk tilkoblingen.",
+    
+    // Streak & Statistics (3)
+    currentStreak: "Nåværende streak",
+    longestStreak: "Lengste streak",
+    daysInARow: "dager på rad",
+    day: "dag",
+    days: "dager",
+    keepItUp: "Fortsett sånn!",
+    startStreak: "Reflekter i dag for å starte din streak!",
+    weeklyProgress: "Ukentlig fremgang",
+    monthlyProgress: "Månedlig fremgang",
+    
+    // Onboarding (4)
+    welcomeTitle: "Velkommen til Terapidagboken",
+    welcomeSubtitle: "Din digitale dagbok for selvrefleksjon",
+    onboardingStep1Title: "Reflekter daglig",
+    onboardingStep1Text: "Ta noen minutter hver dag for å skrive ned tanker og følelser. Det hjelper deg å forstå deg selv bedre.",
+    onboardingStep2Title: "Spor fremgangen",
+    onboardingStep2Text: "Se hvordan du utvikler deg over tid med statistikk og innsikt fra dine refleksjoner.",
+    onboardingStep3Title: "Få AI-støtte",
+    onboardingStep3Text: "Vår AI-veileder er her for å hjelpe deg med veiledning og støtte når du trenger det.",
+    getStarted: "Kom i gang",
+    skipOnboarding: "Hopp over",
+    
+    // About & Help (5)
+    aboutApp: "Om appen",
+    aboutAppDescription: "Terapidagboken er en digital dagbok designet for å hjelpe deg med selvrefleksjon og mental velvære.",
+    help: "Hjelp",
+    helpCenter: "Hjelpesenter",
+    howToUse: "Hvordan bruke appen",
+    faq: "Ofte stilte spørsmål",
+    contactUs: "Kontakt oss",
+    version: "Versjon",
+    madeWith: "Laget med",
+    forYourWellbeing: "for din velvære",
+    
+    // FAQ items
+    faqReflectionTitle: "Hvordan skriver jeg en refleksjon?",
+    faqReflectionAnswer: "Trykk på 'Start refleksjon' på hjemskjermen og følg de enkle stegene for å dokumentere dine tanker og følelser.",
+    faqDataTitle: "Er mine data trygge?",
+    faqDataAnswer: "Ja, all din data er kryptert og lagret sikkert. Vi deler aldri din personlige informasjon.",
+    faqAITitle: "Hva kan AI-veilederen hjelpe meg med?",
+    faqAIAnswer: "AI-veilederen kan gi deg veiledning, foreslå øvelser og hjelpe deg å reflektere over dine tanker. Den erstatter ikke profesjonell terapi.",
+    
+    // Chat improvements (6)
+    chatSuggestions: "Forslag",
+    chatSuggestion1: "Hvordan kan jeg håndtere stress?",
+    chatSuggestion2: "Jeg trenger hjelp til å slappe av",
+    chatSuggestion3: "Fortell meg om tankemønstre",
+    newConversation: "Ny samtale",
+    clearChat: "Tøm chat",
+    chatHistory: "Chathistorikk",
   },
   
   en: {
