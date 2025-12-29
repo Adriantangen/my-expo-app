@@ -296,6 +296,24 @@ export default function ChatScreen() {
             </View>
           ))}
           
+          {/* Suggestions */}
+          {showSuggestions && messages.length === 1 && (
+            <View style={styles.suggestionsContainer}>
+              <Text style={styles.suggestionsTitle}>{t('chatSuggestions')}</Text>
+              <View style={styles.suggestionsRow}>
+                {SUGGESTIONS.map((suggestion, index) => (
+                  <TouchableOpacity
+                    key={index}
+                    style={styles.suggestionChip}
+                    onPress={() => handleSuggestionPress(suggestion)}
+                  >
+                    <Text style={styles.suggestionText}>{suggestion}</Text>
+                  </TouchableOpacity>
+                ))}
+              </View>
+            </View>
+          )}
+          
           {isLoading && (
             <View style={styles.loadingRow}>
               <View style={styles.aiBadge}>
