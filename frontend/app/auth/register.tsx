@@ -214,41 +214,35 @@ export default function RegisterScreen() {
 
             {/* Terms and Privacy Checkboxes */}
             <View style={styles.termsContainer}>
-              <TouchableOpacity 
-                style={styles.checkboxRow}
-                onPress={() => setAcceptedTerms(!acceptedTerms)}
-              >
-                <View style={[styles.checkbox, acceptedTerms && styles.checkboxChecked]}>
-                  {acceptedTerms && <Ionicons name="checkmark" size={14} color="#fff" />}
-                </View>
-                <Text style={styles.checkboxLabel}>
-                  {t('iAccept')}{' '}
-                  <Text 
-                    style={styles.linkText}
-                    onPress={() => router.push('/legal/terms')}
-                  >
-                    {t('termsOfUse')}
-                  </Text>
-                </Text>
-              </TouchableOpacity>
+              <View style={styles.checkboxRow}>
+                <TouchableOpacity 
+                  onPress={() => setAcceptedTerms(!acceptedTerms)}
+                  style={styles.checkboxTouchable}
+                >
+                  <View style={[styles.checkbox, acceptedTerms && styles.checkboxChecked]}>
+                    {acceptedTerms && <Ionicons name="checkmark" size={14} color="#fff" />}
+                  </View>
+                  <Text style={styles.checkboxLabel}>{t('iAccept')} </Text>
+                </TouchableOpacity>
+                <TouchableOpacity onPress={() => router.push('/legal/terms')}>
+                  <Text style={styles.linkText}>{t('termsOfUse')}</Text>
+                </TouchableOpacity>
+              </View>
 
-              <TouchableOpacity 
-                style={styles.checkboxRow}
-                onPress={() => setAcceptedPrivacy(!acceptedPrivacy)}
-              >
-                <View style={[styles.checkbox, acceptedPrivacy && styles.checkboxChecked]}>
-                  {acceptedPrivacy && <Ionicons name="checkmark" size={14} color="#fff" />}
-                </View>
-                <Text style={styles.checkboxLabel}>
-                  {t('iAccept')}{' '}
-                  <Text 
-                    style={styles.linkText}
-                    onPress={() => router.push('/legal/privacy')}
-                  >
-                    {t('privacyPolicy')}
-                  </Text>
-                </Text>
-              </TouchableOpacity>
+              <View style={styles.checkboxRow}>
+                <TouchableOpacity 
+                  onPress={() => setAcceptedPrivacy(!acceptedPrivacy)}
+                  style={styles.checkboxTouchable}
+                >
+                  <View style={[styles.checkbox, acceptedPrivacy && styles.checkboxChecked]}>
+                    {acceptedPrivacy && <Ionicons name="checkmark" size={14} color="#fff" />}
+                  </View>
+                  <Text style={styles.checkboxLabel}>{t('iAccept')} </Text>
+                </TouchableOpacity>
+                <TouchableOpacity onPress={() => router.push('/legal/privacy')}>
+                  <Text style={styles.linkText}>{t('privacyPolicy')}</Text>
+                </TouchableOpacity>
+              </View>
             </View>
 
             <TouchableOpacity
