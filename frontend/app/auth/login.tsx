@@ -182,6 +182,30 @@ export default function LoginScreen() {
               <Ionicons name="logo-google" size={20} color="#fff" />
               <Text style={styles.googleButtonText}>{t('continueWithGoogle')}</Text>
             </TouchableOpacity>
+
+            {/* Apple Sign-In Button */}
+            {isAppleAvailable && (
+              <AppleAuthentication.AppleAuthenticationButton
+                buttonType={AppleAuthentication.AppleAuthenticationButtonType.SIGN_IN}
+                buttonStyle={AppleAuthentication.AppleAuthenticationButtonStyle.BLACK}
+                cornerRadius={borderRadius.md}
+                style={styles.appleButton}
+                onPress={handleAppleLogin}
+              />
+            )}
+
+            {/* Fallback Apple button for web/Android */}
+            {!isAppleAvailable && Platform.OS !== 'ios' && (
+              <TouchableOpacity
+                style={styles.appleButtonFallback}
+                onPress={handleAppleLogin}
+                disabled={isLoading}
+                activeOpacity={0.8}
+              >
+                <Ionicons name="logo-apple" size={20} color="#fff" />
+                <Text style={styles.appleButtonText}>{t('continueWithApple')}</Text>
+              </TouchableOpacity>
+            )}
           </View>
 
           {/* Footer */}
