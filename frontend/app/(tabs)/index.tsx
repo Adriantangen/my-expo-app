@@ -533,6 +533,41 @@ const styles = StyleSheet.create({
     lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
     fontStyle: 'italic',
   },
+  journalSummary: {
+    marginBottom: spacing.xl,
+  },
+  journalGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.md,
+  },
+  journalItem: {
+    width: '47%',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    alignItems: 'center',
+    ...shadows.sm,
+  },
+  journalItemIcon: {
+    width: 44,
+    height: 44,
+    borderRadius: borderRadius.md,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.sm,
+  },
+  journalItemNumber: {
+    fontSize: typography.sizes.xl,
+    fontWeight: typography.weights.bold,
+    color: colors.text.primary,
+    marginBottom: spacing.xs,
+  },
+  journalItemLabel: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.secondary,
+    textAlign: 'center',
+  },
   section: {
     marginBottom: spacing.lg,
   },
