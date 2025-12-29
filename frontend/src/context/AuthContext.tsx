@@ -158,6 +158,55 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
   };
 
+  const loginWithApple = async () => {
+    try {
+      const credential = await AppleAuthentication.signInAsync({
+        requestedScopes: [
+          AppleAuthentication.AppleAuthenticationScope.FULL_NAME,
+          AppleAuthentication.AppleAuthenticationScope.EMAIL,
+        ],
+      });
+
+      // Extract user information
+      const { identityToken, email, fullName, user: appleUserId } = credential;
+
+      if (!identityToken) {
+        throw new Error('Apple Sign-In failed: No identity token received');
+      }
+
+      // Send to backend for verification and user creation
+      const response = await fetch(`${BACKEND_URL}/api/auth/apple`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          identity_token: identityToken,
+          user_id: appleUserId,
+          email: email,
+          full_name: fullName ? `${fullName.givenName || ''} ${fullName.familyName || ''}`.trim() : null,
+        }),
+      });
+
+      if (!response.ok) {
+        const error = await response.json();
+        throw new Error(error.detail || 'Apple Sign-In failed');
+      }
+
+      const data = await response.json();
+      await AsyncStorage.setItem('session_token', data.access_token);
+      await AsyncStorage.setItem('user', JSON.stringify(data.user));
+      setToken(data.access_token);
+      setUser(data.user);
+    } catch (e: any) {
+      if (e.code === 'ERR_REQUEST_CANCELED') {
+        // User cancelled, don't throw error
+        return;
+      }
+      throw e;
+    }
+  };
+
   const logout = async () => {
     try {
       await fetch(`${BACKEND_URL}/api/auth/logout`, {
