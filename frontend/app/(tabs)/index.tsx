@@ -628,7 +628,7 @@ const styles = StyleSheet.create({
   statsRow: {
     flexDirection: 'row',
     gap: spacing.md,
-    marginBottom: spacing.lg,
+    marginBottom: spacing.md,
   },
   statCard: {
     flex: 1,
@@ -647,6 +647,58 @@ const styles = StyleSheet.create({
   statLabel: {
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
+  },
+  streakCard: {
+    backgroundColor: '#FFF5F0',
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: spacing.lg,
+    borderWidth: 1,
+    borderColor: '#FFE4D6',
+  },
+  streakLeft: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  streakIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: borderRadius.md,
+    backgroundColor: '#FFE4D6',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.md,
+  },
+  streakNumber: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.bold,
+    color: '#FF6B35',
+  },
+  streakLabel: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.secondary,
+  },
+  streakRight: {
+    alignItems: 'flex-end',
+  },
+  streakMotivation: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
+    color: '#FF6B35',
+  },
+  streakHint: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    maxWidth: 120,
+    textAlign: 'right',
+  },
+  longestStreak: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: spacing.xs,
   },
   encouragementCard: {
     backgroundColor: colors.accent.warmLight,
