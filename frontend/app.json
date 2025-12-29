@@ -55,8 +55,7 @@
           "resizeMode": "contain",
           "backgroundColor": "#E8F0EB"
         }
-      ],
-      "@stripe/stripe-react-native"
+      ]
     ],
     "experiments": {
       "typedRoutes": true
