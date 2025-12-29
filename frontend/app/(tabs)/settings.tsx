@@ -136,7 +136,13 @@ export default function SettingsScreen() {
             activeOpacity={0.8}
           >
             <View style={styles.avatar}>
-              <Text style={styles.avatarText}>{selectedAvatar.emoji}</Text>
+              {avatarUrl ? (
+                <Image source={{ uri: avatarUrl }} style={styles.avatarImage} />
+              ) : (
+                <Text style={styles.avatarText}>
+                  {user?.name?.charAt(0).toUpperCase() || '👤'}
+                </Text>
+              )}
             </View>
             <View style={styles.profileInfo}>
               <Text style={styles.profileName}>{user?.name || 'User'}</Text>
