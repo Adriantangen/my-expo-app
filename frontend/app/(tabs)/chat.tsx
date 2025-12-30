@@ -161,7 +161,7 @@ export default function ChatScreen() {
           'Content-Type': 'application/json',
           Authorization: `Bearer ${token}`,
         },
-        body: JSON.stringify({ message: messageText }),
+        body: JSON.stringify({ message: messageText, language: language }),
       });
 
       if (response.ok) {
