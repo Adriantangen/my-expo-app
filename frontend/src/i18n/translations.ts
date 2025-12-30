@@ -702,6 +702,21 @@ export const translations = {
     newConversation: "New conversation",
     clearChat: "Clear chat",
     chatHistory: "Chat history",
+    
+    // Dynamic home screen content
+    howIsYourDayGoing: "How is your day going?",
+    howWasYourDay: "How was your day?",
+    timeToRelax: "Time for some peace and reflection",
+    dailyQuote1: "Every day is a new opportunity to take care of yourself.",
+    dailyQuote2: "You are stronger than you think, and you deserve care.",
+    dailyQuote3: "Small steps forward are still progress.",
+    dailyQuote4: "It's brave to be vulnerable and ask for help.",
+    dailyQuote5: "Your feelings are valid, and it's okay to feel them.",
+    dailyQuote6: "Take time to breathe. You're doing great.",
+    dailyQuote7: "Be as kind to yourself as you would be to a good friend.",
+    dailyQuote8: "Every reflection is a step towards self-understanding.",
+    dailyQuote9: "There is strength in acknowledging how you really feel.",
+    dailyQuote10: "You don't need to have all the answers today.",
   },
   
   de: {
