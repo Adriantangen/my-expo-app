@@ -2064,6 +2064,7 @@ export const translations = {
     entrySaved: "Wpis zapisany!",
     summary: "Podsumowanie",
     lifeOverview: "Przegląd życia",
+    reflectOnLifeAreas: "Przemyśl różne obszary swojego życia",
     lifeAreas: "Obszary życia",
     updateLifeArea: "Aktualizuj",
     lastUpdated: "Ostatnia aktualizacja",
