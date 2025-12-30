@@ -924,6 +924,7 @@ async def create_or_update_life_entry(entry_data: LifeEntryCreate, current_user:
 
 class ChatMessage(BaseModel):
     message: str
+    language: str = "no"
 
 class ChatResponse(BaseModel):
     response: str
