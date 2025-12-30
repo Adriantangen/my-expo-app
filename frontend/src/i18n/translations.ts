@@ -390,9 +390,9 @@ export const translations = {
     goalFlexibilityNote: "Husk: Du kan alltid justere eller pause målet ditt. Fokuser på fremgang, ikke perfeksjon!",
     
     // Badges & Gamification
-    yourBadges: "Dine badges",
-    earnedBadges: "Opptjente badges",
-    newBadge: "Ny badge!",
+    yourBadges: "Dine trofeer",
+    earnedBadges: "Opptjente trofeer",
+    newBadge: "Nytt trofé!",
     
     // Learning Games
     learningGames: "Lær og lek",
