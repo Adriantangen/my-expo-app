@@ -965,6 +965,21 @@ export const translations = {
     faq: "Häufig gestellte Fragen",
     contactUs: "Kontakt",
     version: "Version",
+    
+    // Dynamic home screen content
+    howIsYourDayGoing: "Wie läuft dein Tag?",
+    howWasYourDay: "Wie war dein Tag?",
+    timeToRelax: "Zeit für etwas Ruhe und Reflexion",
+    dailyQuote1: "Jeder Tag ist eine neue Chance, für dich selbst zu sorgen.",
+    dailyQuote2: "Du bist stärker als du denkst und verdienst Fürsorge.",
+    dailyQuote3: "Kleine Schritte vorwärts sind immer noch Fortschritt.",
+    dailyQuote4: "Es ist mutig, verletzlich zu sein und um Hilfe zu bitten.",
+    dailyQuote5: "Deine Gefühle sind berechtigt, und es ist ok, sie zu fühlen.",
+    dailyQuote6: "Nimm dir Zeit zum Atmen. Du machst das gut.",
+    dailyQuote7: "Sei so freundlich zu dir selbst wie zu einem guten Freund.",
+    dailyQuote8: "Jede Reflexion ist ein Schritt zur Selbsterkenntnis.",
+    dailyQuote9: "Es liegt Stärke darin, anzuerkennen, wie du dich wirklich fühlst.",
+    dailyQuote10: "Du brauchst nicht alle Antworten heute zu haben.",
   },
 
   fr: {
