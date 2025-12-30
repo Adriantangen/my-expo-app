@@ -1314,6 +1314,7 @@ export const translations = {
     // Navigation
     home: "Inicio",
     today: "Hoy",
+    totalReflections: "Reflexiones totales",
     life: "Vida",
     chat: "Chat",
     diary: "Diario",
