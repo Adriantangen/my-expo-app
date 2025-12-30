@@ -17,6 +17,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
+import { TROPHIES, TROPHY_CATEGORIES, RARITY_COLORS, Trophy } from '../../src/data/trophies';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
@@ -50,16 +51,6 @@ const DURATION_OPTIONS = [
   { id: 'month', days: 30, label: '1 måned' },
   { id: 'quarter', days: 90, label: '3 måneder' },
   { id: 'halfyear', days: 180, label: '6 måneder' },
-];
-
-// Badge types
-const BADGES = [
-  { id: 'first_goal', icon: 'flag', color: '#F5B041', title: 'Første steg', description: 'Du satte ditt første mål!' },
-  { id: 'streak_7', icon: 'flame', color: '#FF6B35', title: '7-dagers streak', description: '7 dager på rad med fremgang' },
-  { id: 'five_goals', icon: 'ribbon', color: '#9B8AC4', title: 'Målbevisst', description: 'Fullført 5 mål' },
-  { id: 'ten_goals', icon: 'trophy', color: '#F5B041', title: 'Mesteren', description: 'Fullført 10 mål' },
-  { id: 'health_hero', icon: 'heart', color: '#E07B67', title: 'Helsehelt', description: '3 helsemål fullført' },
-  { id: 'consistency', icon: 'star', color: '#5E9EB5', title: 'Konsistent', description: 'Logget fremgang 30 dager' },
 ];
 
 interface Goal {
