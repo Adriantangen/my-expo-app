@@ -2688,6 +2688,7 @@ export const translations = {
     // Navigation
     home: "Home",
     today: "Oggi",
+    totalReflections: "Riflessioni totali",
     life: "Vita",
     chat: "Chat",
     diary: "Diario",
