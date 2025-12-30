@@ -1373,10 +1373,14 @@ export const translations = {
 
   ru: {
     appName: "Терапевтический дневник",
+    // Navigation
     home: "Главная",
     today: "Сегодня",
     life: "Жизнь",
     chat: "Чат",
+    diary: "Дневник",
+    goals: "Цели",
+    understanding: "Понимание",
     myNotes: "Мои записи",
     settings: "Настройки",
     hi: "Привет",
