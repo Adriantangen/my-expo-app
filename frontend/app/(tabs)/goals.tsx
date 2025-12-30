@@ -125,29 +125,36 @@ export default function GoalsScreen() {
     }
   };
 
-  const checkAndAwardBadges = (updatedGoals: Goal[]) => {
-    const completedCount = updatedGoals.filter(g => g.completed).length;
-    const newBadges: Badge[] = [...earnedBadges];
-    
-    // Check for "5 goals" badge
-    if (completedCount >= 5 && !earnedBadges.find(b => b.id === 'five_goals')) {
-      const badge = BADGES.find(b => b.id === 'five_goals')!;
-      newBadges.push({ id: 'five_goals', earned_at: new Date().toISOString() });
-      setCelebrationBadge(badge);
-      setShowCelebration(true);
-      setTimeout(() => setShowCelebration(false), 3000);
+  const checkAndAwardBadges = async (updatedGoals: Goal[]) => {
+    try {
+      // Call backend to check and award badges
+      const response = await fetch(`${BACKEND_URL}/api/badges/check-and-award`, {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+      
+      if (response.ok) {
+        const data = await response.json();
+        
+        // Show celebration for newly awarded badges
+        if (data.awarded_badges && data.awarded_badges.length > 0) {
+          const newBadge = data.awarded_badges[0];
+          const badge = BADGES.find(b => b.id === newBadge.badge_type);
+          if (badge) {
+            setCelebrationBadge(badge);
+            setShowCelebration(true);
+            setTimeout(() => setShowCelebration(false), 3000);
+          }
+        }
+        
+        // Refresh badges list
+        fetchBadges();
+      }
+    } catch (e) {
+      console.log('Failed to check badges:', e);
     }
-    
-    // Check for "10 goals" badge
-    if (completedCount >= 10 && !earnedBadges.find(b => b.id === 'ten_goals')) {
-      const badge = BADGES.find(b => b.id === 'ten_goals')!;
-      newBadges.push({ id: 'ten_goals', earned_at: new Date().toISOString() });
-      setCelebrationBadge(badge);
-      setShowCelebration(true);
-      setTimeout(() => setShowCelebration(false), 3000);
-    }
-    
-    setEarnedBadges(newBadges);
   };
 
   const addGoal = async () => {
