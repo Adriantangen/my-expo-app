@@ -94,6 +94,7 @@ export const translations = {
     // Goals
     goals: "Mål",
     myGoals: "Mine mål",
+    myBadges: "Mine badges",
     setGoals: "Sett dine mål",
     addGoal: "Legg til mål",
     noGoalsYet: "Ingen mål ennå",
