@@ -1922,6 +1922,8 @@ export const translations = {
     chat: "Chatt",
     diary: "Dagbok",
     goals: "Mål",
+    myGoals: "Mina mål",
+    myBadges: "Mina märken",
     understanding: "Förståelse",
     myNotes: "Mina anteckningar",
     settings: "Inställningar",
