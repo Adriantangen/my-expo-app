@@ -1370,6 +1370,103 @@ const styles = StyleSheet.create({
   trophyCategoryChipTextActive: {
     color: colors.text.inverse,
   },
+  // New trophy card styles
+  trophyStatsCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: colors.accent.tertiary,
+    marginHorizontal: spacing.lg,
+    marginVertical: spacing.md,
+    padding: spacing.lg,
+    borderRadius: borderRadius.xl,
+    gap: spacing.lg,
+  },
+  trophyProgressRing: {
+    width: 64,
+    height: 64,
+    borderRadius: 32,
+    backgroundColor: colors.accent.primary,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  trophyProgressPercent: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.bold as any,
+    color: '#FFF',
+  },
+  trophyStatsText: {
+    flex: 1,
+  },
+  trophyStatsTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    marginBottom: spacing.xs,
+  },
+  trophyStatsSubtitle: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+  },
+  trophyGrid: {
+    gap: spacing.sm,
+    marginBottom: spacing.xl,
+  },
+  trophyCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.md,
+    gap: spacing.md,
+  },
+  trophyCardLocked: {
+    backgroundColor: colors.background.secondary,
+    opacity: 0.85,
+  },
+  trophyIconContainer: {
+    width: 56,
+    height: 56,
+    borderRadius: 16,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  trophyIconLocked: {
+    backgroundColor: colors.ui.border,
+  },
+  trophyCardContent: {
+    flex: 1,
+  },
+  trophyCardHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: spacing.xs,
+  },
+  trophyCardTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    flex: 1,
+  },
+  trophyCardTitleLocked: {
+    color: colors.text.tertiary,
+  },
+  trophyCardDesc: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    lineHeight: 18,
+  },
+  trophyCardHowTo: {
+    fontSize: typography.sizes.sm,
+    color: colors.accent.primary,
+    lineHeight: 18,
+  },
+  rarityDot: {
+    width: 10,
+    height: 10,
+    borderRadius: 5,
+    marginLeft: spacing.sm,
+  },
   rarityBadge: {
     position: 'absolute',
     top: 0,
