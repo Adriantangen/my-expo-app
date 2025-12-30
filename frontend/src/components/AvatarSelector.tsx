@@ -9,37 +9,53 @@ import {
   Image,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { colors, typography, spacing, borderRadius, shadows } from '../theme';
+import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../theme';
+import { useTranslation } from 'react-i18next';
 
-// Avatar data - diverse cartoon-style human characters
-// 50% light skin, 50% dark skin - no categories
+// Avatar data - organized by gender, hair color, and skin tone
+// Main categories: Female, Male, then Neutral at the bottom
 const AVATAR_STYLES = [
-  // Light skin avatars
-  { id: 'avatar_1', seed: 'felix', style: 'adventurer' },
-  { id: 'avatar_2', seed: 'anna', style: 'adventurer' },
-  { id: 'avatar_3', seed: 'emma', style: 'adventurer' },
-  { id: 'avatar_4', seed: 'sophia', style: 'adventurer' },
-  { id: 'avatar_5', seed: 'oliver', style: 'adventurer' },
-  { id: 'avatar_6', seed: 'william', style: 'adventurer' },
-  { id: 'avatar_7', seed: 'grandma', style: 'adventurer' },
-  { id: 'avatar_8', seed: 'grandpa', style: 'adventurer' },
-  { id: 'avatar_9', seed: 'snow', style: 'lorelei' },
-  { id: 'avatar_10', seed: 'winter', style: 'lorelei' },
-  { id: 'avatar_11', seed: 'pearl', style: 'lorelei' },
-  { id: 'avatar_12', seed: 'frost', style: 'lorelei' },
-  // Dark skin avatars
-  { id: 'avatar_13', seed: 'mike', style: 'adventurer' },
-  { id: 'avatar_14', seed: 'sara', style: 'adventurer' },
-  { id: 'avatar_15', seed: 'david', style: 'adventurer' },
-  { id: 'avatar_16', seed: 'lisa', style: 'adventurer' },
-  { id: 'avatar_17', seed: 'john', style: 'adventurer' },
-  { id: 'avatar_18', seed: 'elder', style: 'adventurer' },
-  { id: 'avatar_19', seed: 'senior', style: 'adventurer' },
-  { id: 'avatar_20', seed: 'mature', style: 'adventurer' },
-  { id: 'avatar_21', seed: 'alex', style: 'lorelei' },
-  { id: 'avatar_22', seed: 'sofia', style: 'lorelei' },
-  { id: 'avatar_23', seed: 'max', style: 'lorelei' },
-  { id: 'avatar_24', seed: 'nina', style: 'lorelei' },
+  // === FEMALES ===
+  // Blonde females
+  { id: 'f_blonde_1', seed: 'anna', style: 'adventurer', category: 'female', hair: 'blonde' },
+  { id: 'f_blonde_2', seed: 'emma', style: 'adventurer', category: 'female', hair: 'blonde' },
+  { id: 'f_blonde_3', seed: 'sophia', style: 'lorelei', category: 'female', hair: 'blonde' },
+  { id: 'f_blonde_4', seed: 'claire', style: 'lorelei', category: 'female', hair: 'blonde' },
+  // Brown hair females
+  { id: 'f_brown_1', seed: 'lisa', style: 'adventurer', category: 'female', hair: 'brown' },
+  { id: 'f_brown_2', seed: 'maria', style: 'adventurer', category: 'female', hair: 'brown' },
+  { id: 'f_brown_3', seed: 'julia', style: 'lorelei', category: 'female', hair: 'brown' },
+  { id: 'f_brown_4', seed: 'nina', style: 'lorelei', category: 'female', hair: 'brown' },
+  // Black hair females
+  { id: 'f_black_1', seed: 'sara', style: 'adventurer', category: 'female', hair: 'black' },
+  { id: 'f_black_2', seed: 'mia', style: 'adventurer', category: 'female', hair: 'black' },
+  { id: 'f_black_3', seed: 'luna', style: 'lorelei', category: 'female', hair: 'black' },
+  { id: 'f_black_4', seed: 'rosa', style: 'lorelei', category: 'female', hair: 'black' },
+  
+  // === MALES ===
+  // Blonde males
+  { id: 'm_blonde_1', seed: 'felix', style: 'adventurer', category: 'male', hair: 'blonde' },
+  { id: 'm_blonde_2', seed: 'oliver', style: 'adventurer', category: 'male', hair: 'blonde' },
+  { id: 'm_blonde_3', seed: 'erik', style: 'lorelei', category: 'male', hair: 'blonde' },
+  { id: 'm_blonde_4', seed: 'adam', style: 'lorelei', category: 'male', hair: 'blonde' },
+  // Brown hair males
+  { id: 'm_brown_1', seed: 'william', style: 'adventurer', category: 'male', hair: 'brown' },
+  { id: 'm_brown_2', seed: 'james', style: 'adventurer', category: 'male', hair: 'brown' },
+  { id: 'm_brown_3', seed: 'max', style: 'lorelei', category: 'male', hair: 'brown' },
+  { id: 'm_brown_4', seed: 'leo', style: 'lorelei', category: 'male', hair: 'brown' },
+  // Black hair males
+  { id: 'm_black_1', seed: 'mike', style: 'adventurer', category: 'male', hair: 'black' },
+  { id: 'm_black_2', seed: 'david', style: 'adventurer', category: 'male', hair: 'black' },
+  { id: 'm_black_3', seed: 'alex', style: 'lorelei', category: 'male', hair: 'black' },
+  { id: 'm_black_4', seed: 'noah', style: 'lorelei', category: 'male', hair: 'black' },
+  
+  // === NEUTRAL (at bottom) ===
+  { id: 'n_1', seed: 'neutral1', style: 'bottts', category: 'neutral', hair: 'none' },
+  { id: 'n_2', seed: 'neutral2', style: 'bottts', category: 'neutral', hair: 'none' },
+  { id: 'n_3', seed: 'neutral3', style: 'shapes', category: 'neutral', hair: 'none' },
+  { id: 'n_4', seed: 'neutral4', style: 'shapes', category: 'neutral', hair: 'none' },
+  { id: 'n_5', seed: 'abstract1', style: 'identicon', category: 'neutral', hair: 'none' },
+  { id: 'n_6', seed: 'abstract2', style: 'identicon', category: 'neutral', hair: 'none' },
 ];
 
 const getAvatarUrl = (seed: string, style: string, size: number = 128) => {
