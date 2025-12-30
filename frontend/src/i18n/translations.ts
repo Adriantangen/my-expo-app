@@ -2288,6 +2288,8 @@ export const translations = {
     lifeAreas: "Livsområden",
     updateLifeArea: "Uppdatera",
     lastUpdated: "Senast uppdaterad",
+    update: "Uppdatera",
+    reflect: "Reflektera",
     notYetAnswered: "Inte besvarad ännu",
     work: "Arbete/Karriär",
     relationships: "Relationer/Familj",
