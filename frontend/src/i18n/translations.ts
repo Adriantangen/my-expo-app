@@ -1114,9 +1114,9 @@ export const translations = {
     goalFlexibilityNote: "Remember: You can always adjust or pause your goal. Focus on progress, not perfection!",
     
     // Badges & Gamification
-    yourBadges: "Your badges",
-    earnedBadges: "Earned badges",
-    newBadge: "New badge!",
+    yourBadges: "Your Trophies",
+    earnedBadges: "Earned Trophies",
+    newBadge: "New Trophy!",
     
     // Learning Games
     learningGames: "Learn & Play",
