@@ -658,6 +658,68 @@ export const translations = {
     journalSummary: "Your journal",
     reflections: "Reflections",
     goalsCompleted: "Goals completed",
+    
+    // Goal categories (matching Life areas)
+    work: "Work/Career",
+    relationships: "Relationships",
+    health: "Health",
+    finances: "Finances",
+    social: "Social",
+    hobbies: "Hobbies/Leisure",
+    spirituality: "Spiritual growth",
+    personalGrowth: "Personal growth",
+    
+    // Suggested goals section
+    suggestedGoals: "Suggested goals",
+    selectSuggestion: "Select a suggestion",
+    
+    // Work goals
+    workGoal1: "Complete an important project",
+    workGoal2: "Learn a new skill",
+    workGoal3: "Improve time management",
+    workGoal4: "Apply for new job/promotion",
+    
+    // Relationships goals
+    relationshipsGoal1: "Spend more quality time with partner",
+    relationshipsGoal2: "Call family more often",
+    relationshipsGoal3: "Resolve a conflict",
+    relationshipsGoal4: "Plan a romantic date",
+    
+    // Health goals
+    healthGoal1: "Exercise 3 times a week",
+    healthGoal2: "Eat healthier",
+    healthGoal3: "Sleep 8 hours every night",
+    healthGoal4: "Walk 10,000 steps daily",
+    
+    // Finances goals
+    financesGoal1: "Save X amount per month",
+    financesGoal2: "Create a budget",
+    financesGoal3: "Pay off debt",
+    financesGoal4: "Invest in the future",
+    
+    // Social goals
+    socialGoal1: "Meet friends weekly",
+    socialGoal2: "Join a social activity",
+    socialGoal3: "Join a club/group",
+    socialGoal4: "Plan a gathering",
+    
+    // Hobbies goals
+    hobbiesGoal1: "Start a new hobby",
+    hobbiesGoal2: "Read a book per month",
+    hobbiesGoal3: "Learn to play an instrument",
+    hobbiesGoal4: "Complete a creative project",
+    
+    // Spirituality goals
+    spiritualityGoal1: "Meditate daily",
+    spiritualityGoal2: "Practice gratitude",
+    spiritualityGoal3: "Spend time in nature",
+    spiritualityGoal4: "Journal reflections",
+    
+    // Personal growth goals
+    personalGrowthGoal1: "Read self-improvement books",
+    personalGrowthGoal2: "Take an online course",
+    personalGrowthGoal3: "Overcome a fear",
+    personalGrowthGoal4: "Set and achieve a big goal",
     thisWeek: "This week",
     
     // Life section extra
