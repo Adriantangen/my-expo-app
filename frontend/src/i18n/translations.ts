@@ -1384,6 +1384,8 @@ export const translations = {
     lifeAreas: "Áreas de vida",
     updateLifeArea: "Actualizar área",
     lastUpdated: "Última actualización",
+    update: "Actualizar",
+    reflect: "Reflexionar",
     notYetAnswered: "Aún no respondido",
     work: "Trabajo/Carrera",
     relationships: "Relaciones/Familia",
