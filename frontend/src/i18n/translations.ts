@@ -3,6 +3,14 @@ export const translations = {
     // App
     appName: "Terapidagboken",
     
+    // Avatar selector
+    chooseAvatar: "Velg avatar",
+    choose: "Velg",
+    selectAvatarBelow: "Velg en avatar nedenfor",
+    female: "Kvinne",
+    male: "Mann",
+    neutral: "Nøytral",
+    
     // Diary
     diary: "Dagbok",
     allYourReflections: "Alle dine refleksjoner",
