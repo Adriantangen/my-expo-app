@@ -84,11 +84,27 @@ export default function GoalsScreen() {
 
   useEffect(() => {
     fetchGoals();
-    // Simulate earned badges (would come from backend)
-    setEarnedBadges([
-      { id: 'first_goal', earned_at: new Date().toISOString() },
-    ]);
+    fetchBadges();
   }, []);
+
+  const fetchBadges = async () => {
+    try {
+      const response = await fetch(`${BACKEND_URL}/api/badges`, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+      if (response.ok) {
+        const data = await response.json();
+        setEarnedBadges(data.badges?.map((b: any) => ({
+          id: b.badge_type,
+          earned_at: b.earned_at,
+        })) || []);
+      }
+    } catch (e) {
+      console.log('Failed to fetch badges:', e);
+    }
+  };
 
   const fetchGoals = async () => {
     setIsLoading(true);
