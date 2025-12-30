@@ -17,13 +17,23 @@ import { useFocusEffect } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
-import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
+import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
 interface LifeArea {
   id: string;
   key: string;
+  icon: string;
+  color: string;
+}
+
+interface BadgeData {
+  badge_id: string;
+  badge_type: string;
+  earned_at: string;
+  title: string;
+  description: string;
   icon: string;
   color: string;
 }
