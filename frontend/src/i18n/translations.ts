@@ -2016,6 +2016,21 @@ export const translations = {
     faq: "Często zadawane pytania",
     contactUs: "Skontaktuj się",
     version: "Wersja",
+    
+    // Dynamic home screen content
+    howIsYourDayGoing: "Jak mija Ci dzień?",
+    howWasYourDay: "Jak minął Ci dzień?",
+    timeToRelax: "Czas na odpoczynek i refleksję",
+    dailyQuote1: "Każdy dzień to nowa okazja, by zadbać o siebie.",
+    dailyQuote2: "Jesteś silniejszy niż myślisz i zasługujesz na opiekę.",
+    dailyQuote3: "Małe kroki do przodu to wciąż postęp.",
+    dailyQuote4: "Odważne jest być wrażliwym i prosić o pomoc.",
+    dailyQuote5: "Twoje uczucia są ważne i dobrze jest je czuć.",
+    dailyQuote6: "Znajdź czas, żeby oddychać. Świetnie sobie radzisz.",
+    dailyQuote7: "Bądź dla siebie tak dobry, jak byłbyś dla dobrego przyjaciela.",
+    dailyQuote8: "Każda refleksja to krok ku samopoznaniu.",
+    dailyQuote9: "Jest siła w uznaniu tego, co naprawdę czujesz.",
+    dailyQuote10: "Nie musisz mieć wszystkich odpowiedzi dzisiaj.",
   },
 
   sv: {
