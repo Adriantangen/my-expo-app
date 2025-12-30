@@ -521,8 +521,8 @@ export const relationshipsQuestions: GameQuestion[] = [
   { question: 'Hva kjennetegner en god unnskyldning?', options: ['Å bare si "unnskyld"', 'Anerkjenner konkret skade, tar ansvar, uttrykker empati, tilbyr endring', 'Å forklare hvorfor du gjorde det', 'Å snu skylden'], correct: 1, explanation: 'En god unnskyldning anerkjenner spesifikt hva du gjorde galt, uttrykker empati og inkluderer intensjon om endring.' },
 ];
 
-// Update GAME_CATEGORIES to include new categories
-export const GAME_CATEGORIES_EXTENDED: GameCategory[] = [
+// Combine all categories (defined after all questions arrays)
+export const GAME_CATEGORIES: GameCategory[] = [
   {
     id: 'concepts',
     title: 'Begreper',
