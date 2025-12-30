@@ -553,6 +553,7 @@ const styles = StyleSheet.create({
   greeting: {
     fontSize: typography.sizes['2xl'],
     fontWeight: typography.weights.bold,
+    fontFamily: fontFamilies.heading,
   },
   greetingSub: {
     fontSize: typography.sizes.sm,
