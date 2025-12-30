@@ -12,50 +12,56 @@ import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../theme';
 import { useTranslation } from 'react-i18next';
 
-// Avatar data - organized by gender, hair color, and skin tone
-// Main categories: Female, Male, then Neutral at the bottom
+// Avatar data - diverse avatars without categories
+// Includes: light skin, dark skin, younger, older
 const AVATAR_STYLES = [
-  // === FEMALES ===
-  // Blonde females
-  { id: 'f_blonde_1', seed: 'anna', style: 'adventurer', category: 'female', hair: 'blonde' },
-  { id: 'f_blonde_2', seed: 'emma', style: 'adventurer', category: 'female', hair: 'blonde' },
-  { id: 'f_blonde_3', seed: 'sophia', style: 'lorelei', category: 'female', hair: 'blonde' },
-  { id: 'f_blonde_4', seed: 'claire', style: 'lorelei', category: 'female', hair: 'blonde' },
-  // Brown hair females
-  { id: 'f_brown_1', seed: 'lisa', style: 'adventurer', category: 'female', hair: 'brown' },
-  { id: 'f_brown_2', seed: 'maria', style: 'adventurer', category: 'female', hair: 'brown' },
-  { id: 'f_brown_3', seed: 'julia', style: 'lorelei', category: 'female', hair: 'brown' },
-  { id: 'f_brown_4', seed: 'nina', style: 'lorelei', category: 'female', hair: 'brown' },
-  // Black hair females
-  { id: 'f_black_1', seed: 'sara', style: 'adventurer', category: 'female', hair: 'black' },
-  { id: 'f_black_2', seed: 'mia', style: 'adventurer', category: 'female', hair: 'black' },
-  { id: 'f_black_3', seed: 'luna', style: 'lorelei', category: 'female', hair: 'black' },
-  { id: 'f_black_4', seed: 'rosa', style: 'lorelei', category: 'female', hair: 'black' },
+  // Light skin - younger
+  { id: 'ls_y_1', seed: 'sophia', style: 'adventurer' },
+  { id: 'ls_y_2', seed: 'emma', style: 'adventurer' },
+  { id: 'ls_y_3', seed: 'oliver', style: 'adventurer' },
+  { id: 'ls_y_4', seed: 'felix', style: 'adventurer' },
+  { id: 'ls_y_5', seed: 'julia', style: 'lorelei' },
+  { id: 'ls_y_6', seed: 'anna', style: 'lorelei' },
+  { id: 'ls_y_7', seed: 'max', style: 'lorelei' },
+  { id: 'ls_y_8', seed: 'erik', style: 'lorelei' },
+  { id: 'ls_y_9', seed: 'claire', style: 'adventurer' },
+  { id: 'ls_y_10', seed: 'lisa', style: 'adventurer' },
   
-  // === MALES ===
-  // Blonde males
-  { id: 'm_blonde_1', seed: 'felix', style: 'adventurer', category: 'male', hair: 'blonde' },
-  { id: 'm_blonde_2', seed: 'oliver', style: 'adventurer', category: 'male', hair: 'blonde' },
-  { id: 'm_blonde_3', seed: 'erik', style: 'lorelei', category: 'male', hair: 'blonde' },
-  { id: 'm_blonde_4', seed: 'adam', style: 'lorelei', category: 'male', hair: 'blonde' },
-  // Brown hair males
-  { id: 'm_brown_1', seed: 'william', style: 'adventurer', category: 'male', hair: 'brown' },
-  { id: 'm_brown_2', seed: 'james', style: 'adventurer', category: 'male', hair: 'brown' },
-  { id: 'm_brown_3', seed: 'max', style: 'lorelei', category: 'male', hair: 'brown' },
-  { id: 'm_brown_4', seed: 'leo', style: 'lorelei', category: 'male', hair: 'brown' },
-  // Black hair males
-  { id: 'm_black_1', seed: 'mike', style: 'adventurer', category: 'male', hair: 'black' },
-  { id: 'm_black_2', seed: 'david', style: 'adventurer', category: 'male', hair: 'black' },
-  { id: 'm_black_3', seed: 'alex', style: 'lorelei', category: 'male', hair: 'black' },
-  { id: 'm_black_4', seed: 'noah', style: 'lorelei', category: 'male', hair: 'black' },
+  // Light skin - older
+  { id: 'ls_o_1', seed: 'margaret', style: 'adventurer' },
+  { id: 'ls_o_2', seed: 'elizabeth', style: 'adventurer' },
+  { id: 'ls_o_3', seed: 'robert', style: 'adventurer' },
+  { id: 'ls_o_4', seed: 'william', style: 'adventurer' },
+  { id: 'ls_o_5', seed: 'helen', style: 'lorelei' },
+  { id: 'ls_o_6', seed: 'dorothy', style: 'lorelei' },
+  { id: 'ls_o_7', seed: 'george', style: 'lorelei' },
+  { id: 'ls_o_8', seed: 'edward', style: 'lorelei' },
+  { id: 'ls_o_9', seed: 'ruth', style: 'adventurer' },
+  { id: 'ls_o_10', seed: 'harold', style: 'adventurer' },
   
-  // === NEUTRAL (at bottom) ===
-  { id: 'n_1', seed: 'neutral1', style: 'bottts', category: 'neutral', hair: 'none' },
-  { id: 'n_2', seed: 'neutral2', style: 'bottts', category: 'neutral', hair: 'none' },
-  { id: 'n_3', seed: 'neutral3', style: 'shapes', category: 'neutral', hair: 'none' },
-  { id: 'n_4', seed: 'neutral4', style: 'shapes', category: 'neutral', hair: 'none' },
-  { id: 'n_5', seed: 'abstract1', style: 'identicon', category: 'neutral', hair: 'none' },
-  { id: 'n_6', seed: 'abstract2', style: 'identicon', category: 'neutral', hair: 'none' },
+  // Dark skin - younger
+  { id: 'ds_y_1', seed: 'amara', style: 'adventurer' },
+  { id: 'ds_y_2', seed: 'zara', style: 'adventurer' },
+  { id: 'ds_y_3', seed: 'malik', style: 'adventurer' },
+  { id: 'ds_y_4', seed: 'jaylen', style: 'adventurer' },
+  { id: 'ds_y_5', seed: 'aisha', style: 'lorelei' },
+  { id: 'ds_y_6', seed: 'nadia', style: 'lorelei' },
+  { id: 'ds_y_7', seed: 'devon', style: 'lorelei' },
+  { id: 'ds_y_8', seed: 'kwame', style: 'lorelei' },
+  { id: 'ds_y_9', seed: 'aaliyah', style: 'adventurer' },
+  { id: 'ds_y_10', seed: 'rashid', style: 'adventurer' },
+  
+  // Dark skin - older
+  { id: 'ds_o_1', seed: 'beatrice', style: 'adventurer' },
+  { id: 'ds_o_2', seed: 'esther', style: 'adventurer' },
+  { id: 'ds_o_3', seed: 'moses', style: 'adventurer' },
+  { id: 'ds_o_4', seed: 'solomon', style: 'adventurer' },
+  { id: 'ds_o_5', seed: 'grace', style: 'lorelei' },
+  { id: 'ds_o_6', seed: 'faith', style: 'lorelei' },
+  { id: 'ds_o_7', seed: 'charles', style: 'lorelei' },
+  { id: 'ds_o_8', seed: 'james', style: 'lorelei' },
+  { id: 'ds_o_9', seed: 'pearl', style: 'adventurer' },
+  { id: 'ds_o_10', seed: 'samuel', style: 'adventurer' },
 ];
 
 const getAvatarUrl = (seed: string, style: string, size: number = 128) => {
@@ -77,12 +83,6 @@ export default function AvatarSelector({
 }: AvatarSelectorProps) {
   const { t } = useTranslation();
   const [selectedId, setSelectedId] = useState<string | null>(currentAvatarId || null);
-  const [loadingStates, setLoadingStates] = useState<Record<string, boolean>>({});
-
-  // Group avatars by category
-  const femaleAvatars = AVATAR_STYLES.filter(a => a.category === 'female');
-  const maleAvatars = AVATAR_STYLES.filter(a => a.category === 'male');
-  const neutralAvatars = AVATAR_STYLES.filter(a => a.category === 'neutral');
 
   const handleSelect = (avatar: typeof AVATAR_STYLES[0]) => {
     setSelectedId(avatar.id);
@@ -98,31 +98,6 @@ export default function AvatarSelector({
     }
     onClose();
   };
-
-  const renderAvatarGrid = (avatars: typeof AVATAR_STYLES) => (
-    <View style={styles.avatarGrid}>
-      {avatars.map((avatar) => (
-        <TouchableOpacity
-          key={avatar.id}
-          style={[
-            styles.avatarItem,
-            selectedId === avatar.id && styles.avatarItemSelected,
-          ]}
-          onPress={() => handleSelect(avatar)}
-        >
-          <Image
-            source={{ uri: getAvatarUrl(avatar.seed, avatar.style, 100) }}
-            style={styles.avatarImage}
-          />
-          {selectedId === avatar.id && (
-            <View style={styles.checkmark}>
-              <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
-            </View>
-          )}
-        </TouchableOpacity>
-      ))}
-    </View>
-  );
 
   return (
     <Modal
@@ -169,23 +144,34 @@ export default function AvatarSelector({
           )}
         </View>
 
-        {/* Avatar Grid with Categories */}
+        {/* Avatar Grid - No Categories */}
         <ScrollView 
           style={styles.scrollView}
           contentContainerStyle={styles.grid}
           showsVerticalScrollIndicator={false}
         >
-          {/* Female Avatars */}
-          <Text style={styles.categoryTitle}>👩 {t('female') || 'Kvinne'}</Text>
-          {renderAvatarGrid(femaleAvatars)}
-          
-          {/* Male Avatars */}
-          <Text style={styles.categoryTitle}>👨 {t('male') || 'Mann'}</Text>
-          {renderAvatarGrid(maleAvatars)}
-          
-          {/* Neutral Avatars - at bottom */}
-          <Text style={styles.categoryTitle}>🔲 {t('neutral') || 'Nøytral'}</Text>
-          {renderAvatarGrid(neutralAvatars)}
+          <View style={styles.avatarGrid}>
+            {AVATAR_STYLES.map((avatar) => (
+              <TouchableOpacity
+                key={avatar.id}
+                style={[
+                  styles.avatarItem,
+                  selectedId === avatar.id && styles.avatarItemSelected,
+                ]}
+                onPress={() => handleSelect(avatar)}
+              >
+                <Image
+                  source={{ uri: getAvatarUrl(avatar.seed, avatar.style, 100) }}
+                  style={styles.avatarImage}
+                />
+                {selectedId === avatar.id && (
+                  <View style={styles.checkmark}>
+                    <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
+                  </View>
+                )}
+              </TouchableOpacity>
+            ))}
+          </View>
         </ScrollView>
       </View>
     </Modal>
@@ -278,31 +264,11 @@ const styles = StyleSheet.create({
     padding: spacing.lg,
     paddingBottom: spacing['3xl'],
   },
-  categoryTitle: {
-    fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
-    fontFamily: fontFamilies.headingMedium,
-    color: colors.text.primary,
-    marginBottom: spacing.md,
-    marginTop: spacing.lg,
-  },
   avatarGrid: {
     flexDirection: 'row',
     flexWrap: 'wrap',
-    justifyContent: 'space-between',
+    justifyContent: 'flex-start',
     gap: spacing.md,
-  },
-  sectionTitle: {
-    fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.semibold,
-    color: colors.text.secondary,
-    marginBottom: spacing.md,
-    marginTop: spacing.base,
-  },
-  row: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    marginBottom: spacing.md,
   },
   avatarItem: {
     width: 72,
