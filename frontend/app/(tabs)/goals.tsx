@@ -97,6 +97,7 @@ export default function GoalsScreen() {
   const [earnedBadges, setEarnedBadges] = useState<Badge[]>([]);
   const [showCelebration, setShowCelebration] = useState(false);
   const [celebrationBadge, setCelebrationBadge] = useState<typeof BADGES[0] | null>(null);
+  const [showSuggestions, setShowSuggestions] = useState(false);
 
   useEffect(() => {
     fetchGoals();
