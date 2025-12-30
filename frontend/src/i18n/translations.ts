@@ -2406,6 +2406,21 @@ export const translations = {
     faq: "Ofte stillede spørgsmål",
     contactUs: "Kontakt os",
     version: "Version",
+    
+    // Dynamic home screen content
+    howIsYourDayGoing: "Hvordan går din dag?",
+    howWasYourDay: "Hvordan har din dag været?",
+    timeToRelax: "Tid til lidt ro og refleksion",
+    dailyQuote1: "Hver dag er en ny mulighed for at passe på dig selv.",
+    dailyQuote2: "Du er stærkere end du tror, og du fortjener omsorg.",
+    dailyQuote3: "Små skridt fremad er stadig fremskridt.",
+    dailyQuote4: "Det er modigt at være sårbar og bede om hjælp.",
+    dailyQuote5: "Dine følelser er gyldige, og det er ok at mærke dem.",
+    dailyQuote6: "Tag dig tid til at trække vejret. Du klarer dig godt.",
+    dailyQuote7: "Vær lige så venlig mod dig selv som du ville være mod en god ven.",
+    dailyQuote8: "Hver refleksion er et skridt mod selvforståelse.",
+    dailyQuote9: "Der er styrke i at anerkende, hvordan du virkelig har det.",
+    dailyQuote10: "Du behøver ikke have alle svarene i dag.",
   },
 
   it: {
