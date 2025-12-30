@@ -1661,6 +1661,7 @@ export const translations = {
     myGoals: "أهدافي",
     myBadges: "شاراتي",
     understanding: "فهم",
+    learnShort: "تعلم",
     myNotes: "ملاحظاتي",
     settings: "الإعدادات",
     hi: "مرحباً",
