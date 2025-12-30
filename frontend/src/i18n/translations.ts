@@ -1551,10 +1551,14 @@ export const translations = {
 
   ar: {
     appName: "يوميات العلاج",
+    // Navigation
     home: "الرئيسية",
     today: "اليوم",
     life: "الحياة",
     chat: "محادثة",
+    diary: "يوميات",
+    goals: "أهداف",
+    understanding: "فهم",
     myNotes: "ملاحظاتي",
     settings: "الإعدادات",
     hi: "مرحباً",
