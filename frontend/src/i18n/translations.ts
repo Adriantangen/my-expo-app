@@ -2445,6 +2445,7 @@ export const translations = {
     myGoals: "I miei obiettivi",
     myBadges: "I miei badge",
     understanding: "Comprensione",
+    learnShort: "Info",
     myNotes: "Le mie note",
     settings: "Impostazioni",
     hi: "Ciao",
