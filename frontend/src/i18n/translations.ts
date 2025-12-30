@@ -279,6 +279,68 @@ export const translations = {
     journalSummary: "Din journal",
     reflections: "Refleksjoner",
     goalsCompleted: "Mål fullført",
+    
+    // Goal categories (matching Life areas)
+    work: "Jobb/Karriere",
+    relationships: "Relasjoner",
+    health: "Helse",
+    finances: "Økonomi",
+    social: "Sosialt",
+    hobbies: "Hobbyer/Fritid",
+    spirituality: "Åndelig vekst",
+    personalGrowth: "Personlig utvikling",
+    
+    // Suggested goals section
+    suggestedGoals: "Forslag til mål",
+    selectSuggestion: "Velg et forslag",
+    
+    // Work goals
+    workGoal1: "Fullføre et viktig prosjekt",
+    workGoal2: "Lære en ny ferdighet",
+    workGoal3: "Forbedre tidsstyring",
+    workGoal4: "Søke ny jobb/forfremmelse",
+    
+    // Relationships goals
+    relationshipsGoal1: "Tilbringe mer kvalitetstid med partner",
+    relationshipsGoal2: "Ringe familie oftere",
+    relationshipsGoal3: "Løse en konflikt",
+    relationshipsGoal4: "Planlegge en romantisk date",
+    
+    // Health goals
+    healthGoal1: "Trene 3 ganger i uken",
+    healthGoal2: "Spise sunnere",
+    healthGoal3: "Sove 8 timer hver natt",
+    healthGoal4: "Gå 10.000 skritt daglig",
+    
+    // Finances goals
+    financesGoal1: "Spare X kr per måned",
+    financesGoal2: "Lage budsjett",
+    financesGoal3: "Betale ned gjeld",
+    financesGoal4: "Investere i fremtiden",
+    
+    // Social goals
+    socialGoal1: "Møte venner ukentlig",
+    socialGoal2: "Delta i en sosial aktivitet",
+    socialGoal3: "Bli med i en klubb/gruppe",
+    socialGoal4: "Planlegge en sammenkomst",
+    
+    // Hobbies goals
+    hobbiesGoal1: "Starte en ny hobby",
+    hobbiesGoal2: "Lese en bok i måneden",
+    hobbiesGoal3: "Lære å spille et instrument",
+    hobbiesGoal4: "Fullføre et kreativt prosjekt",
+    
+    // Spirituality goals
+    spiritualityGoal1: "Meditere daglig",
+    spiritualityGoal2: "Praktisere takknemlighet",
+    spiritualityGoal3: "Tilbringe tid i naturen",
+    spiritualityGoal4: "Journalføre refleksjoner",
+    
+    // Personal growth goals
+    personalGrowthGoal1: "Lese selvutviklingsbøker",
+    personalGrowthGoal2: "Ta et online-kurs",
+    personalGrowthGoal3: "Overvinne en frykt",
+    personalGrowthGoal4: "Sette og nå et stort mål",
     thisWeek: "Denne uken",
     dailyEncouragement: "Husk at hver dag er en ny mulighet til å ta vare på deg selv. Du gjør en fantastisk jobb ved å reflektere over dine tanker og følelser.",
     todaysMood: "Dagens humør",
