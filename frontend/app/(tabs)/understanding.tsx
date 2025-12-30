@@ -10,7 +10,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
-import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
+import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
 
 interface Topic {
   id: string;
@@ -26,84 +26,35 @@ interface Topic {
   };
 }
 
+// Rekkefølge: Selvfølelse → Mestring → Tankemønstre → Stress → Angst → Depresjon
 const TOPICS: Topic[] = [
   {
-    id: 'depression',
-    key: 'depression',
-    icon: 'rainy',
-    color: '#6B8E9F',
+    id: 'selfEsteem',
+    key: 'selfEsteem',
+    icon: 'star',
+    color: '#F5B041',
     content: {
-      title: 'Depresjon',
+      title: 'Selvfølelse',
       sections: [
         {
-          heading: 'Hva er depresjon?',
-          text: 'Depresjon er en vanlig psykisk lidelse som påvirker humør, tanker og daglig funksjon. Det er mer enn bare å være trist - det er en vedvarende tilstand som kan vare i uker, måneder eller år.',
+          heading: 'Hva er selvfølelse?',
+          text: 'Selvfølelse handler om den grunnleggende følelsen du har om deg selv - om du føler deg verdifull og god nok som menneske. Det er ikke det samme som selvtillit.\n\nSelvfølelse er den dype følelsen av å være verdt noe, uavhengig av hva du gjør eller presterer. Den handler om hvem du ER, ikke hva du GJØR.',
         },
         {
-          heading: 'Vanlige symptomer',
-          text: '• Vedvarende tristhet eller tomhetsfølelse\n• Tap av interesse for aktiviteter du pleide å like\n• Søvnproblemer (for mye eller for lite)\n• Energimangel og tretthet\n• Konsentrasjonsvansker\n• Endringer i appetitt\n• Følelse av verdiløshet eller skyld',
+          heading: 'Forskjellen på selvfølelse og selvtillit',
+          text: '🔹 SELVFØLELSE handler om din indre verdi:\n• "Jeg er god nok som menneske"\n• "Jeg fortjener kjærlighet og respekt"\n• Er stabil og uavhengig av prestasjoner\n\n🔹 SELVTILLIT handler om dine evner:\n• "Jeg klarer å holde denne presentasjonen"\n• "Jeg er flink til å tegne"\n• Varierer fra situasjon til situasjon\n\n💡 Eksempel: Du kan ha god selvtillit på jobb (tro på at du gjør jobben bra), men likevel slite med selvfølelsen (føle deg uviktig som person).',
         },
         {
-          heading: 'Viktig å vite',
-          text: 'Depresjon er behandlingsbar. Med riktig støtte og behandling kan de fleste bli bedre. Det er ingen skam å søke hjelp - det er et tegn på styrke.',
+          heading: 'Tegn på lav selvfølelse',
+          text: '• Du er konstant kritisk til deg selv\n• Du har vanskelig for å ta imot komplimenter\n• Du sammenligner deg negativt med andre\n• Du unngår utfordringer av frykt for å mislykkes\n• Du setter alltid andres behov foran dine egne\n• Du føler deg uverdig eller "ikke god nok"',
         },
         {
-          heading: 'Hva kan hjelpe?',
-          text: '• Snakk med noen du stoler på\n• Oppretthold rutiner\n• Fysisk aktivitet, selv bare en kort tur\n• Nok søvn\n• Unngå alkohol\n• Profesjonell hjelp ved behov',
-        },
-      ],
-    },
-  },
-  {
-    id: 'anxiety',
-    key: 'anxiety',
-    icon: 'pulse',
-    color: '#C97B84',
-    content: {
-      title: 'Angst',
-      sections: [
-        {
-          heading: 'Hva er angst?',
-          text: 'Angst er kroppens naturlige respons på stress eller fare. Det blir et problem når det oppstår uten reell trussel, er overdrevent sterkt, eller hindrer daglig funksjon.',
+          heading: 'Slik kan du bygge selvfølelse',
+          text: '1. Snakk til deg selv som du ville snakket til en god venn\n2. Anerkjenn dine prestasjoner - også de små\n3. Aksepter at du har både styrker og svakheter\n4. Omgi deg med mennesker som heier på deg\n5. Lær av feil i stedet for å dømme deg selv\n6. Øv på å si "jeg er god nok" - selv når det føles rart',
         },
         {
-          heading: 'Vanlige symptomer',
-          text: '• Overdreven bekymring\n• Uro og rastløshet\n• Hjertebank\n• Svetting\n• Skjelving\n• Pustevansker\n• Unngåelsesadferd\n• Søvnproblemer',
-        },
-        {
-          heading: 'Typer angst',
-          text: '• Generalisert angstlidelse\n• Sosial angst\n• Panikklidelse\n• Spesifikke fobier\n• Helseangst',
-        },
-        {
-          heading: 'Mestringsstrategier',
-          text: '• Pusteøvelser (4-7-8 teknikken)\n• Grounding-teknikker\n• Gradvis eksponering\n• Utfordre katastrofetanker\n• Fysisk aktivitet\n• Mindfulness',
-        },
-      ],
-    },
-  },
-  {
-    id: 'thoughtPatterns',
-    key: 'thoughtPatterns',
-    icon: 'git-branch',
-    color: '#9B7EBD',
-    content: {
-      title: 'Tankemønstre',
-      sections: [
-        {
-          heading: 'Hva er tankemønstre?',
-          text: 'Tankemønstre er automatiske måter vi tolker situasjoner på. Noen mønstre kan være uheldige og forsterke negative følelser.',
-        },
-        {
-          heading: 'Vanlige tankefeller',
-          text: '• Svart-hvitt tenkning: Alt er enten perfekt eller katastrofe\n• Katastrofetenkning: Forestille seg verste utfall\n• Tankelesning: Anta hva andre tenker\n• Personalisering: Ta skylden for alt\n• Filtrering: Kun fokusere på det negative\n• "Bør"-tanker: Strenge krav til seg selv',
-        },
-        {
-          heading: 'Hvordan utfordre tanker',
-          text: '1. Identifiser tanken\n2. Spør deg selv: Er dette fakta eller tolkning?\n3. Hva er bevisene for og imot?\n4. Hva ville du sagt til en venn?\n5. Er det en mer balansert måte å se dette på?',
-        },
-        {
-          heading: 'Tips',
-          text: 'Det tar tid å endre tankemønstre. Vær tålmodig med deg selv. Skriv ned tankene dine - det gjør dem lettere å jobbe med.',
+          heading: 'Husk dette',
+          text: 'Din verdi som menneske er ikke avhengig av prestasjoner, utseende eller andres mening om deg. Du er verdifull akkurat som du er - med alle dine styrker og svakheter. Å jobbe med selvfølelsen tar tid, og det er helt normalt å ha dager der det er vanskelig.',
         },
       ],
     },
@@ -118,46 +69,50 @@ const TOPICS: Topic[] = [
       sections: [
         {
           heading: 'Hva er mestring?',
-          text: 'Mestring handler om hvordan vi håndterer stress, utfordringer og vanskelige følelser. Gode mestringsstrategier kan styrke mental helse.',
+          text: 'Mestring handler om hvordan du håndterer stress, utfordringer og vanskelige følelser i hverdagen. Alle mestrer på sin måte, og det finnes ingen "riktig" måte å gjøre det på.\n\nGode mestringsstrategier er verktøy du kan bruke når livet blir vanskelig. Jo flere verktøy du har, desto bedre rustet er du.',
         },
         {
           heading: 'Sunne mestringsstrategier',
-          text: '• Snakke med noen\n• Fysisk aktivitet\n• Kreative uttrykk (kunst, musikk, skriving)\n• Naturopplevelser\n• Pusteteknikker\n• Problemløsning\n• Sette grenser\n• Be om hjelp',
+          text: '💚 Sosial støtte:\n• Snakk med noen du stoler på\n• Be om hjelp når du trenger det\n• Del både gleder og sorger\n\n💚 Fysisk aktivitet:\n• En kort tur kan gjøre underverker\n• Bevegelse frigjør endorfiner\n• Trening trenger ikke være intens\n\n💚 Kreative uttrykk:\n• Skriving, tegning, musikk\n• Du trenger ikke være "flink"\n• Det handler om å uttrykke deg\n\n💚 Selvpleie:\n• Pusteteknikker og mindfulness\n• Tid i naturen\n• Aktiviteter som gir deg energi',
         },
         {
           heading: 'Usunne mestringsstrategier',
-          text: 'Noen strategier føles bra i øyeblikket, men gjør ting verre over tid:\n• Unngåelse\n• Rusmidler\n• Overspising\n• Isolasjon\n• Selvskading',
+          text: 'Noen strategier føles bra i øyeblikket, men gjør ting verre over tid:\n\n⚠️ Unngåelse - å ikke ta tak i problemet\n⚠️ Rusmidler - alkohol, medikamenter\n⚠️ Overspising eller underspising\n⚠️ Isolering fra andre mennesker\n⚠️ Selvskading\n\nHvis du kjenner deg igjen i noen av disse, er det viktig å søke hjelp. Du fortjener støtte.',
         },
         {
-          heading: 'Bygg din verktøykasse',
-          text: 'Lag en liste over aktiviteter som hjelper deg. Ha den tilgjengelig for vanskelige øyeblikk. Prøv nye strategier - ulike ting fungerer for ulike mennesker.',
+          heading: 'Bygg din egen verktøykasse',
+          text: 'Lag en personlig liste over ting som hjelper deg når du har det vanskelig:\n\n📝 Skriv ned 5 aktiviteter som gjør deg roligere\n📝 Hvem kan du ringe når du trenger å snakke?\n📝 Hva gir deg energi?\n📝 Hvilke steder føler du deg trygg?\n\nHa listen tilgjengelig - på telefonen eller et sted du lett finner den.',
         },
       ],
     },
   },
   {
-    id: 'selfEsteem',
-    key: 'selfEsteem',
-    icon: 'star',
-    color: '#F5B041',
+    id: 'thoughtPatterns',
+    key: 'thoughtPatterns',
+    icon: 'git-branch',
+    color: '#9B7EBD',
     content: {
-      title: 'Selvfølelse',
+      title: 'Tankemønstre',
       sections: [
         {
-          heading: 'Hva er selvfølelse?',
-          text: 'Selvfølelse handler om hvordan du verdsetter og oppfatter deg selv. Sunn selvfølelse betyr ikke perfeksjon - det betyr å akseptere deg selv med styrker og svakheter.',
+          heading: 'Hva er tankemønstre?',
+          text: 'Tankemønstre er automatiske måter du tolker det som skjer rundt deg på. Vi tenker tusenvis av tanker hver dag, og mange av dem skjer helt automatisk uten at vi er klar over det.\n\nNoen tankemønstre er hjelpsomme, mens andre kan være "tankefeller" som forsterker vonde følelser.',
         },
         {
-          heading: 'Tegn på lav selvfølelse',
-          text: '• Konstant selvkritikk\n• Vanskelig å ta imot komplimenter\n• Sammenligner seg negativt med andre\n• Unngår utfordringer av frykt for å mislykkes\n• Prioriterer alltid andres behov\n• Føler seg uverdig',
+          heading: 'Vanlige tankefeller',
+          text: '🔴 Svart-hvitt tenkning\n"Hvis jeg ikke er perfekt, er jeg mislykket"\n\n🔴 Katastrofetenkning\n"Dette kommer garantert til å gå galt"\n\n🔴 Tankelesning\n"Hun smilte ikke - hun liker meg nok ikke"\n\n🔴 Personalisering\n"Det er min feil at stemningen ble dårlig"\n\n🔴 Filtrering\n Kun fokusere på det negative, ignorere det positive\n\n🔴 "Bør"-tanker\n"Jeg burde klare dette uten hjelp"',
         },
         {
-          heading: 'Bygge selvfølelse',
-          text: '• Snakk til deg selv som til en god venn\n• Anerkjenn dine prestasjoner, store og små\n• Sett realistiske mål\n• Omgi deg med støttende mennesker\n• Lær av feil i stedet for å dømme deg selv\n• Praktiser selvmedfølelse',
+          heading: 'Hvordan utfordre tankene dine',
+          text: '1️⃣ Identifiser tanken\nHva tenker du akkurat nå?\n\n2️⃣ Still spørsmål\n• Er dette fakta eller min tolkning?\n• Hva er bevisene for og imot?\n• Ville jeg sagt dette til en venn?\n\n3️⃣ Finn en mer balansert tanke\nHva er en mer rettferdig måte å se situasjonen på?',
         },
         {
-          heading: 'Husk',
-          text: 'Din verdi som menneske er ikke avhengig av prestasjoner eller andres mening. Du er verdifull akkurat som du er.',
+          heading: 'Et eksempel',
+          text: '❌ Automatisk tanke: "Jeg dummet meg ut på møtet. Alle synes jeg er inkompetent."\n\n✅ Mer balansert tanke: "Jeg svarte kanskje ikke perfekt på det spørsmålet, men jeg bidro også med gode ideer. De fleste tenker nok ikke så mye over det som jeg gjør."',
+        },
+        {
+          heading: 'Tips',
+          text: 'Det tar tid å endre tankemønstre - vær tålmodig med deg selv! Skriv ned tankene dine. Det gjør dem lettere å jobbe med og gir deg litt avstand til dem.',
         },
       ],
     },
@@ -172,19 +127,77 @@ const TOPICS: Topic[] = [
       sections: [
         {
           heading: 'Hva er stress?',
-          text: 'Stress er kroppens respons på krav og press. Litt stress kan være motiverende, men for mye over tid kan skade helsen.',
+          text: 'Stress er kroppens naturlige respons på krav og press. Litt stress kan faktisk være bra - det hjelper deg å være skjerpet og fokusert.\n\nProblemet oppstår når stresset blir for stort eller varer for lenge. Da kan det gå ut over både kropp og sinn.',
         },
         {
           heading: 'Fysiske tegn på stress',
-          text: '• Hodepine\n• Muskelspenninger\n• Søvnproblemer\n• Tretthet\n• Mageproblemer\n• Svekket immunforsvar',
+          text: '• Hodepine og spenninger i nakke/skuldre\n• Muskelsmerter\n• Søvnproblemer\n• Konstant tretthet\n• Mageproblemer\n• Hyppigere forkjølelser\n• Hjertebank',
         },
         {
-          heading: 'Mentale tegn',
-          text: '• Irritabilitet\n• Konsentrasjonsvansker\n• Bekymring\n• Nedstemthet\n• Følelse av å miste kontroll',
+          heading: 'Mentale tegn på stress',
+          text: '• Irritabilitet og kort lunte\n• Vansker med å konsentrere deg\n• Konstant bekymring\n• Føler deg overveldet\n• Nedstemthet\n• Følelse av å miste kontroll\n• Unngår ting du må gjøre',
         },
         {
-          heading: 'Stresshåndtering',
-          text: '• Identifiser stressfaktorer\n• Prioriter og deleger oppgaver\n• Ta pauser\n• Fysisk aktivitet\n• Avslapningsteknikker\n• Nok søvn\n• Si nei når nødvendig\n• Søk støtte',
+          heading: 'Slik kan du håndtere stress',
+          text: '✓ Identifiser stressfaktorene dine\nHva trigger stresset? Kan noe endres?\n\n✓ Prioriter og deleger\nDu trenger ikke gjøre alt selv\n\n✓ Ta pauser\nKorte pauser gir ny energi\n\n✓ Beveg deg\nFysisk aktivitet reduserer stresshormoner\n\n✓ Pust dypt\nSlapp av med rolige pust\n\n✓ Si nei\nDet er lov å sette grenser\n\n✓ Søk støtte\nSnakk med noen om hvordan du har det',
+        },
+      ],
+    },
+  },
+  {
+    id: 'anxiety',
+    key: 'anxiety',
+    icon: 'pulse',
+    color: '#C97B84',
+    content: {
+      title: 'Angst',
+      sections: [
+        {
+          heading: 'Hva er angst?',
+          text: 'Angst er kroppens naturlige alarmsystem. Det har hjulpet mennesker å overleve i tusenvis av år ved å gjøre oss klare til å flykte fra fare.\n\nAngst blir et problem når:\n• Den oppstår uten reell trussel\n• Den er mye sterkere enn situasjonen tilsier\n• Den hindrer deg i daglige aktiviteter',
+        },
+        {
+          heading: 'Hvordan angst føles i kroppen',
+          text: 'Når angsten slår inn, gjør kroppen seg klar til "kamp eller flukt":\n\n• Hjertet slår fortere - pumper blod til musklene\n• Du puster raskere - får mer oksygen\n• Du svetter - kjøler ned kroppen\n• Magen blir urolig - fordøyelsen stopper\n• Du skjelver - musklene er spente\n\nDette er ubehagelig, men ikke farlig. Kroppen prøver å beskytte deg.',
+        },
+        {
+          heading: 'Ulike typer angst',
+          text: '• Generalisert angst - konstant bekymring om mange ting\n• Sosial angst - frykt for andres vurdering\n• Panikklidelse - plutselige, intense anfall\n• Spesifikke fobier - frykt for bestemte ting\n• Helseangst - overdreven bekymring for sykdom',
+        },
+        {
+          heading: 'Hva kan hjelpe?',
+          text: '🌬️ Pusteteknikk (4-7-8):\nPust inn i 4 sekunder\nHold pusten i 7 sekunder\nPust sakte ut i 8 sekunder\n\n🦶 Grounding (5-4-3-2-1):\nSe 5 ting, hør 4 ting, kjenn 3 ting, lukt 2 ting, smak 1 ting\n\n💪 Gradvis eksponering:\nMøt det du frykter i små steg\n\n🧠 Utfordre tanker:\n"Er dette virkelig så farlig?"\n\n🏃 Fysisk aktivitet:\nBrenner stresshormoner',
+        },
+      ],
+    },
+  },
+  {
+    id: 'depression',
+    key: 'depression',
+    icon: 'rainy',
+    color: '#6B8E9F',
+    content: {
+      title: 'Depresjon',
+      sections: [
+        {
+          heading: 'Hva er depresjon?',
+          text: 'Depresjon er mer enn å være trist eller ha en dårlig dag. Det er en tilstand som påvirker hvordan du tenker, føler og fungerer i hverdagen.\n\nDepresjon kan variere fra mild til alvorlig, og den kan vare i uker, måneder eller lengre hvis den ikke behandles.',
+        },
+        {
+          heading: 'Vanlige tegn på depresjon',
+          text: '• Vedvarende tristhet eller tomhetsfølelse\n• Du har mistet interessen for ting du pleide å like\n• Søvnen er forstyrret - sover for mye eller for lite\n• Du føler deg konstant sliten og energiløs\n• Det er vanskelig å konsentrere deg\n• Appetitten har endret seg\n• Du føler deg verdiløs eller skyldtynget\n• Tanker om at det ikke er vits i noe',
+        },
+        {
+          heading: 'Viktig å vite',
+          text: '💚 Depresjon er IKKE din feil\nDet er en sykdom, ikke en svakhet\n\n💚 Depresjon kan BEHANDLES\nMed riktig hjelp blir de fleste bedre\n\n💚 Du er IKKE alene\nMange opplever depresjon i løpet av livet\n\n💚 Det ER håp\nSelvom det ikke føles sånn akkurat nå',
+        },
+        {
+          heading: 'Hva kan hjelpe?',
+          text: '• Snakk med noen du stoler på om hvordan du har det\n• Prøv å opprettholde daglige rutiner, selv enkle\n• Kom deg ut - selv en kort tur hjelper\n• Vær snill mot deg selv - du gjør så godt du kan\n• Unngå alkohol - det forverrer symptomene\n• Søk profesjonell hjelp hvis du sliter',
+        },
+        {
+          heading: 'Når bør du søke hjelp?',
+          text: 'Ta kontakt med lege eller psykolog hvis:\n• Symptomene varer mer enn to uker\n• Du har vanskelig for å fungere i hverdagen\n• Du har tanker om å skade deg selv\n\nDet er MODIGE å be om hjelp. Du fortjener å få støtte.',
         },
       ],
     },
