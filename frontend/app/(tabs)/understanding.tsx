@@ -206,6 +206,7 @@ const TOPICS: Topic[] = [
 
 export default function UnderstandingScreen() {
   const { t } = useTranslation();
+  const router = useRouter();
   const [selectedTopic, setSelectedTopic] = useState<Topic | null>(null);
 
   return (
@@ -220,6 +221,22 @@ export default function UnderstandingScreen() {
           <Text style={styles.title}>{t('understanding')}</Text>
           <Text style={styles.subtitle}>{t('learnAboutMentalHealth')}</Text>
         </View>
+
+        {/* Games Banner */}
+        <TouchableOpacity 
+          style={styles.gamesBanner}
+          onPress={() => router.push('/games')}
+          activeOpacity={0.8}
+        >
+          <View style={styles.gamesIcon}>
+            <Text style={styles.gamesEmoji}>🎮</Text>
+          </View>
+          <View style={styles.gamesContent}>
+            <Text style={styles.gamesTitle}>{t('learningGames') || 'Lær og lek'}</Text>
+            <Text style={styles.gamesDescription}>{t('learningGamesDesc') || 'Test kunnskapen din med morsomme quizer!'}</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={24} color={colors.accent.primary} />
+        </TouchableOpacity>
 
         {/* Topics Grid */}
         <View style={styles.topicsGrid}>
