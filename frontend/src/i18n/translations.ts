@@ -369,6 +369,21 @@ export const translations = {
     newConversation: "Ny samtale",
     clearChat: "Tøm chat",
     chatHistory: "Chathistorikk",
+    
+    // Dynamic home screen content
+    howIsYourDayGoing: "Hvordan går dagen din?",
+    howWasYourDay: "Hvordan har dagen vært?",
+    timeToRelax: "Tid for litt ro og refleksjon",
+    dailyQuote1: "Hver dag er en ny mulighet til å ta vare på deg selv.",
+    dailyQuote2: "Du er sterkere enn du tror, og du fortjener omsorg.",
+    dailyQuote3: "Små skritt fremover er fortsatt fremgang.",
+    dailyQuote4: "Det er modig å være sårbar og å be om hjelp.",
+    dailyQuote5: "Dine følelser er gyldige, og det er ok å kjenne på dem.",
+    dailyQuote6: "Ta deg tid til å puste. Du gjør det bra.",
+    dailyQuote7: "Vær like snill mot deg selv som du ville vært mot en god venn.",
+    dailyQuote8: "Hver refleksjon er et skritt mot selvforståelse.",
+    dailyQuote9: "Det er styrke i å anerkjenne hvordan du egentlig har det.",
+    dailyQuote10: "Du trenger ikke å ha alle svarene i dag.",
   },
   
   en: {
