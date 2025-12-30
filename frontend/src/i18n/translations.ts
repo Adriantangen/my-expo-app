@@ -11,10 +11,26 @@ export const translations = {
     male: "Mann",
     neutral: "Nøytral",
     
-    // Diary
+    // Diary - redesigned
     diary: "Dagbok",
     allYourReflections: "Alle dine refleksjoner",
     noDiaryEntries: "Ingen innlegg ennå",
+    diarySubtitle: "Dine tanker og refleksjoner",
+    entries: "innlegg",
+    startWritingToday: "Begynn å skrive i dag",
+    writeNow: "Skriv nå",
+    howAreYouToday: "Hvordan har du det i dag?",
+    newEntry: "Nytt innlegg",
+    howDoYouFeel: "Hvordan føler du deg?",
+    writeYourThoughts: "Skriv dine tanker",
+    whatOnYourMind: "Hva tenker du på i dag?",
+    wantDeeper: "Ønsker du en dypere refleksjon?",
+    guidedSession: "Start en veiledet økt",
+    great: "Strålende",
+    good: "Bra",
+    okay: "Greit",
+    notGreat: "Ikke så bra",
+    difficult: "Vanskelig",
     
     // Navigation
     home: "Hjem",
