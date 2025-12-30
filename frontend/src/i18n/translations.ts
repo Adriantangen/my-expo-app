@@ -1187,10 +1187,14 @@ export const translations = {
 
   es: {
     appName: "Diario Terapéutico",
+    // Navigation
     home: "Inicio",
     today: "Hoy",
     life: "Vida",
     chat: "Chat",
+    diary: "Diario",
+    goals: "Metas",
+    understanding: "Comprensión",
     myNotes: "Mis notas",
     settings: "Ajustes",
     hi: "Hola",
