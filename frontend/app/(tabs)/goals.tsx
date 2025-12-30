@@ -1357,13 +1357,16 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     backgroundColor: colors.background.card,
     borderRadius: borderRadius.sm,
-    padding: spacing.base,
+    padding: spacing.md,
+    paddingVertical: spacing.sm,
     gap: spacing.sm,
+    marginBottom: spacing.xs,
   },
   suggestionText: {
     flex: 1,
     fontSize: typography.sizes.sm,
     color: colors.text.primary,
+    flexWrap: 'wrap',
   },
   // Trophy modal styles
   trophyStats: {
