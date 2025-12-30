@@ -2723,6 +2723,8 @@ export const translations = {
     lifeAreas: "Aree della vita",
     updateLifeArea: "Aggiorna",
     lastUpdated: "Ultimo aggiornamento",
+    update: "Aggiorna",
+    reflect: "Rifletti",
     notYetAnswered: "Non ancora risposto",
     work: "Lavoro/Carriera",
     relationships: "Relazioni/Famiglia",
