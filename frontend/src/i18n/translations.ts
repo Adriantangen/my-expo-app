@@ -2085,10 +2085,14 @@ export const translations = {
 
   da: {
     appName: "Terapidagbogen",
+    // Navigation
     home: "Hjem",
     today: "I dag",
     life: "Livet",
     chat: "Chat",
+    diary: "Dagbog",
+    goals: "Mål",
+    understanding: "Forståelse",
     myNotes: "Mine noter",
     settings: "Indstillinger",
     hi: "Hej",
