@@ -1261,6 +1261,7 @@ export const translations = {
     myGoals: "Mis Metas",
     myBadges: "Mis Insignias",
     understanding: "Comprensión",
+    learnShort: "Info",
     myNotes: "Mis notas",
     settings: "Ajustes",
     hi: "Hola",
