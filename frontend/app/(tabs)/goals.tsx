@@ -79,7 +79,7 @@ export default function GoalsScreen() {
   const [isLoading, setIsLoading] = useState(false);
   const [showAddModal, setShowAddModal] = useState(false);
   const [showBadgesModal, setShowBadgesModal] = useState(false);
-  const [selectedCategory, setSelectedCategory] = useState('personal');
+  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [newGoalTitle, setNewGoalTitle] = useState('');
   const [newGoalDescription, setNewGoalDescription] = useState('');
   const [newGoalDuration, setNewGoalDuration] = useState<string | null>(null);
