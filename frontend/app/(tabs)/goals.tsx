@@ -501,7 +501,7 @@ export default function GoalsScreen() {
         )}
       </ScrollView>
 
-      {/* Badges Modal */}
+      {/* Trophies Modal */}
       <Modal
         visible={showBadgesModal}
         animationType="slide"
@@ -513,38 +513,122 @@ export default function GoalsScreen() {
             <TouchableOpacity onPress={() => setShowBadgesModal(false)}>
               <Ionicons name="close" size={24} color={colors.text.primary} />
             </TouchableOpacity>
-            <Text style={styles.badgesModalTitle}>{t('yourBadges') || 'Dine badges'}</Text>
+            <Text style={styles.badgesModalTitle}>{t('yourTrophies')}</Text>
             <View style={{ width: 24 }} />
           </View>
           
+          {/* Trophy stats */}
+          <View style={styles.trophyStats}>
+            <View style={styles.trophyStat}>
+              <Text style={styles.trophyStatNumber}>{earnedBadges.length}</Text>
+              <Text style={styles.trophyStatLabel}>{t('earned')}</Text>
+            </View>
+            <View style={styles.trophyStatDivider} />
+            <View style={styles.trophyStat}>
+              <Text style={styles.trophyStatNumber}>{TROPHIES.length}</Text>
+              <Text style={styles.trophyStatLabel}>{t('total')}</Text>
+            </View>
+            <View style={styles.trophyStatDivider} />
+            <View style={styles.trophyStat}>
+              <Text style={styles.trophyStatNumber}>{Math.round((earnedBadges.length / TROPHIES.length) * 100)}%</Text>
+              <Text style={styles.trophyStatLabel}>{t('progress')}</Text>
+            </View>
+          </View>
+
+          {/* Category filter */}
+          <ScrollView 
+            horizontal 
+            showsHorizontalScrollIndicator={false}
+            style={styles.trophyCategoryScroll}
+            contentContainerStyle={styles.trophyCategoryContent}
+          >
+            <TouchableOpacity
+              style={[
+                styles.trophyCategoryChip,
+                !trophyFilter && styles.trophyCategoryChipActive,
+              ]}
+              onPress={() => setTrophyFilter(null)}
+            >
+              <Text style={[
+                styles.trophyCategoryChipText,
+                !trophyFilter && styles.trophyCategoryChipTextActive,
+              ]}>
+                {t('seeAll')}
+              </Text>
+            </TouchableOpacity>
+            {TROPHY_CATEGORIES.map((cat) => (
+              <TouchableOpacity
+                key={cat.id}
+                style={[
+                  styles.trophyCategoryChip,
+                  trophyFilter === cat.id && { backgroundColor: cat.color },
+                ]}
+                onPress={() => setTrophyFilter(trophyFilter === cat.id ? null : cat.id)}
+              >
+                <Ionicons 
+                  name={cat.icon as any} 
+                  size={14} 
+                  color={trophyFilter === cat.id ? '#FFF' : cat.color} 
+                />
+                <Text style={[
+                  styles.trophyCategoryChipText,
+                  trophyFilter === cat.id && styles.trophyCategoryChipTextActive,
+                ]}>
+                  {t(`trophyCategory_${cat.id}`)}
+                </Text>
+              </TouchableOpacity>
+            ))}
+          </ScrollView>
+          
           <ScrollView style={styles.badgesGrid}>
-            <Text style={styles.badgesSectionTitle}>{t('earnedBadges') || 'Opptjente badges'}</Text>
+            {/* Earned trophies section */}
+            {earnedBadges.length > 0 && (
+              <>
+                <Text style={styles.badgesSectionTitle}>{t('earnedTrophies')}</Text>
+                <View style={styles.badgesRow}>
+                  {TROPHIES
+                    .filter(trophy => !trophyFilter || trophy.category === trophyFilter)
+                    .filter(trophy => earnedBadges.find(b => b.id === trophy.id))
+                    .map((trophy) => (
+                      <View key={trophy.id} style={styles.badgeItem}>
+                        <View style={[styles.rarityBadge, { backgroundColor: RARITY_COLORS[trophy.rarity] }]}>
+                          <Text style={styles.rarityText}>{t(`rarity_${trophy.rarity}`)}</Text>
+                        </View>
+                        <View style={[styles.badgeIcon, { backgroundColor: trophy.color }]}>
+                          <Ionicons name={trophy.icon as any} size={28} color="#FFF" />
+                        </View>
+                        <Text style={styles.badgeTitle}>{t(`trophy_${trophy.id}_title`)}</Text>
+                        <Text style={styles.badgeDescription}>{t(`trophy_${trophy.id}_desc`)}</Text>
+                      </View>
+                    ))
+                  }
+                </View>
+              </>
+            )}
+
+            {/* Locked trophies section */}
+            <Text style={styles.badgesSectionTitle}>{t('lockedTrophies')}</Text>
             <View style={styles.badgesRow}>
-              {BADGES.map((badge) => {
-                const isEarned = earnedBadges.find(b => b.id === badge.id);
-                return (
-                  <View key={badge.id} style={styles.badgeItem}>
-                    <View style={[
-                      styles.badgeIcon,
-                      { backgroundColor: isEarned ? badge.color : colors.background.secondary },
-                      !isEarned && styles.badgeIconLocked,
-                    ]}>
-                      <Ionicons 
-                        name={isEarned ? badge.icon as any : 'lock-closed'} 
-                        size={28} 
-                        color={isEarned ? '#FFF' : colors.text.tertiary} 
-                      />
+              {TROPHIES
+                .filter(trophy => !trophyFilter || trophy.category === trophyFilter)
+                .filter(trophy => !earnedBadges.find(b => b.id === trophy.id))
+                .map((trophy) => (
+                  <View key={trophy.id} style={styles.badgeItem}>
+                    <View style={[styles.rarityBadge, { backgroundColor: RARITY_COLORS[trophy.rarity], opacity: 0.5 }]}>
+                      <Text style={styles.rarityText}>{t(`rarity_${trophy.rarity}`)}</Text>
                     </View>
-                    <Text style={[
-                      styles.badgeTitle,
-                      !isEarned && styles.badgeTitleLocked,
-                    ]}>
-                      {badge.title}
-                    </Text>
-                    <Text style={styles.badgeDescription}>{badge.description}</Text>
+                    <View style={[styles.badgeIcon, styles.badgeIconLocked]}>
+                      <Ionicons name="lock-closed" size={28} color={colors.text.tertiary} />
+                    </View>
+                    <Text style={[styles.badgeTitle, styles.badgeTitleLocked]}>{t(`trophy_${trophy.id}_title`)}</Text>
+                    <Text style={styles.badgeDescription}>{t(`trophy_${trophy.id}_desc`)}</Text>
+                    <View style={styles.howToEarnBox}>
+                      <Ionicons name="bulb-outline" size={12} color={colors.accent.primary} />
+                      <Text style={styles.howToEarnText}>{t(`trophy_${trophy.id}_howTo`)}</Text>
+                    </View>
                   </View>
-                );
-              })}
+                ))
+              }
             </View>
           </ScrollView>
         </SafeAreaView>
