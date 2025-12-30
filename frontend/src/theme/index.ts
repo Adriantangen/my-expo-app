@@ -1,6 +1,13 @@
 // Terapidagboken - Professional Therapy App Theme
 // Warm, vibrant colors designed for mental wellness with stronger contrast
 
+// Custom font family for headings
+export const fontFamilies = {
+  heading: 'Poppins_700Bold',
+  headingMedium: 'Poppins_600SemiBold',
+  body: 'System',
+};
+
 export const colors = {
   // Primary backgrounds - warm, soft tones
   background: {
