@@ -412,7 +412,7 @@ export default function GoalsScreen() {
                 styles.categoryChipText,
                 filter === category.id && styles.categoryChipTextActive,
               ]}>
-                {t(category.id + 'Goals')}
+                {t(category.key)}
               </Text>
             </TouchableOpacity>
           ))}
