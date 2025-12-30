@@ -470,6 +470,8 @@ export const translations = {
     lifeAreas: "Life Areas",
     updateLifeArea: "Update area",
     lastUpdated: "Last updated",
+    update: "Update",
+    reflect: "Reflect",
     notYetAnswered: "Not yet answered",
     work: "Work/Career",
     relationships: "Relationships/Family",
