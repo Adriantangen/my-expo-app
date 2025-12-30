@@ -226,7 +226,9 @@ export default function LifeScreen() {
                   <View style={[styles.badgeIcon, { backgroundColor: badge.color }]}>
                     <Ionicons name={badge.icon as any} size={22} color="#FFF" />
                   </View>
-                  <Text style={styles.badgeTitle} numberOfLines={1}>{badge.title}</Text>
+                  <Text style={styles.badgeTitle} numberOfLines={1}>
+                    {t(`badge_${badge.badge_type}`) || badge.title}
+                  </Text>
                 </View>
               ))}
             </ScrollView>
