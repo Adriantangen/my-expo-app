@@ -210,31 +210,6 @@ export default function LifeScreen() {
           </Text>
         </View>
 
-        {/* Badges Section */}
-        {badges.length > 0 && (
-          <View style={styles.badgesSection}>
-            <View style={styles.badgesSectionHeader}>
-              <View style={styles.badgesTitleRow}>
-                <Ionicons name="trophy" size={20} color={colors.accent.warm} />
-                <Text style={styles.badgesSectionTitle}>{t('myBadges') || 'Mine badges'}</Text>
-              </View>
-              <Text style={styles.badgesCount}>{badges.length}</Text>
-            </View>
-            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.badgesScroll}>
-              {badges.map((badge) => (
-                <View key={badge.badge_id} style={styles.badgeItem}>
-                  <View style={[styles.badgeIcon, { backgroundColor: badge.color }]}>
-                    <Ionicons name={badge.icon as any} size={22} color="#FFF" />
-                  </View>
-                  <Text style={styles.badgeTitle} numberOfLines={1}>
-                    {t(`badge_${badge.badge_type}`) || badge.title}
-                  </Text>
-                </View>
-              ))}
-            </ScrollView>
-          </View>
-        )}
-
         {/* Life Areas Grid */}
         <View style={styles.areasGrid}>
           {LIFE_AREAS.map((area) => {
