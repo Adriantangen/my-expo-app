@@ -1149,6 +1149,130 @@ async def delete_goal(goal_id: str, current_user: User = Depends(require_auth)):
         raise HTTPException(status_code=404, detail="Goal not found")
     return {"success": True, "message": "Goal deleted"}
 
+# ==================== GAME PROGRESS ENDPOINTS ====================
+
+class GameProgressUpdate(BaseModel):
+    category_id: str
+    question_ids_answered: List[str]
+    correct_count: int
+    total_count: int
+
+class GameProgress(BaseModel):
+    user_id: str
+    category_id: str
+    question_ids_answered: List[str]
+    total_correct: int
+    total_answered: int
+    best_score: int
+    best_score_total: int
+    sessions_played: int
+    last_played: datetime
+    created_at: datetime
+
+@api_router.get("/game/progress")
+async def get_game_progress(current_user: User = Depends(require_auth)):
+    """Get all game progress for the current user"""
+    progress_list = await db.game_progress.find(
+        {"user_id": current_user.user_id},
+        {"_id": 0}
+    ).to_list(100)
+    return {"progress": progress_list}
+
+@api_router.get("/game/progress/{category_id}")
+async def get_category_progress(category_id: str, current_user: User = Depends(require_auth)):
+    """Get game progress for a specific category"""
+    progress = await db.game_progress.find_one(
+        {"user_id": current_user.user_id, "category_id": category_id},
+        {"_id": 0}
+    )
+    if not progress:
+        return {
+            "category_id": category_id,
+            "question_ids_answered": [],
+            "total_correct": 0,
+            "total_answered": 0,
+            "best_score": 0,
+            "best_score_total": 0,
+            "sessions_played": 0
+        }
+    return progress
+
+@api_router.post("/game/progress")
+async def update_game_progress(data: GameProgressUpdate, current_user: User = Depends(require_auth)):
+    """Update game progress after completing a session"""
+    now = datetime.now(timezone.utc)
+    
+    # Check if progress exists
+    existing = await db.game_progress.find_one(
+        {"user_id": current_user.user_id, "category_id": data.category_id},
+        {"_id": 0}
+    )
+    
+    if existing:
+        # Merge answered questions (avoid duplicates)
+        existing_answered = set(existing.get("question_ids_answered", []))
+        new_answered = set(data.question_ids_answered)
+        all_answered = list(existing_answered.union(new_answered))
+        
+        # Calculate new best score
+        current_best = existing.get("best_score", 0)
+        current_best_total = existing.get("best_score_total", 0)
+        new_best = current_best
+        new_best_total = current_best_total
+        
+        # Update best score if this session was better (percentage-wise)
+        if data.total_count > 0:
+            current_pct = (current_best / current_best_total * 100) if current_best_total > 0 else 0
+            new_pct = (data.correct_count / data.total_count * 100)
+            if new_pct > current_pct or (new_pct == current_pct and data.correct_count > current_best):
+                new_best = data.correct_count
+                new_best_total = data.total_count
+        
+        await db.game_progress.update_one(
+            {"user_id": current_user.user_id, "category_id": data.category_id},
+            {
+                "$set": {
+                    "question_ids_answered": all_answered,
+                    "total_correct": existing.get("total_correct", 0) + data.correct_count,
+                    "total_answered": existing.get("total_answered", 0) + data.total_count,
+                    "best_score": new_best,
+                    "best_score_total": new_best_total,
+                    "sessions_played": existing.get("sessions_played", 0) + 1,
+                    "last_played": now
+                }
+            }
+        )
+    else:
+        # Create new progress
+        progress_doc = {
+            "user_id": current_user.user_id,
+            "category_id": data.category_id,
+            "question_ids_answered": data.question_ids_answered,
+            "total_correct": data.correct_count,
+            "total_answered": data.total_count,
+            "best_score": data.correct_count,
+            "best_score_total": data.total_count,
+            "sessions_played": 1,
+            "last_played": now,
+            "created_at": now
+        }
+        await db.game_progress.insert_one(progress_doc)
+    
+    # Return updated progress
+    updated = await db.game_progress.find_one(
+        {"user_id": current_user.user_id, "category_id": data.category_id},
+        {"_id": 0}
+    )
+    return updated
+
+@api_router.delete("/game/progress/{category_id}")
+async def reset_category_progress(category_id: str, current_user: User = Depends(require_auth)):
+    """Reset progress for a specific category"""
+    await db.game_progress.delete_one(
+        {"user_id": current_user.user_id, "category_id": category_id}
+    )
+    return {"success": True, "message": "Progress reset"}
+
 # ==================== SUBSCRIPTION/PAYMENT ENDPOINTS ====================
 
 class CreateSubscriptionRequest(BaseModel):
