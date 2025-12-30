@@ -2005,6 +2005,7 @@ export const translations = {
     // Navigation
     home: "Strona główna",
     today: "Dziś",
+    totalReflections: "Refleksje łącznie",
     life: "Życie",
     chat: "Czat",
     diary: "Dziennik",
