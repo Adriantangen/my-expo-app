@@ -353,17 +353,73 @@ const styles = StyleSheet.create({
     paddingBottom: spacing['3xl'],
   },
   header: {
-    marginBottom: spacing.xl,
+    marginBottom: spacing.lg,
   },
   title: {
     fontSize: typography.sizes['2xl'],
     fontWeight: typography.weights.bold,
+    fontFamily: fontFamilies.heading,
     color: colors.text.primary,
     marginBottom: spacing.xs,
   },
   subtitle: {
     fontSize: typography.sizes.base,
     color: colors.text.secondary,
+  },
+  // Badges section
+  badgesSection: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.base,
+    marginBottom: spacing.xl,
+    ...shadows.sm,
+  },
+  badgesSectionHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: spacing.md,
+  },
+  badgesTitleRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+  },
+  badgesSectionTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+  },
+  badgesCount: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
+    color: colors.accent.warm,
+    backgroundColor: '#FEF0E6',
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: borderRadius.full,
+  },
+  badgesScroll: {
+    marginHorizontal: -spacing.xs,
+  },
+  badgeItem: {
+    alignItems: 'center',
+    marginHorizontal: spacing.sm,
+    width: 70,
+  },
+  badgeIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.xs,
+  },
+  badgeTitle: {
+    fontSize: typography.sizes.xs,
+    fontWeight: typography.weights.medium,
+    color: colors.text.secondary,
+    textAlign: 'center',
   },
   areasGrid: {
     flexDirection: 'row',
