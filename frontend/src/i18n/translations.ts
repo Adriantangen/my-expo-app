@@ -94,8 +94,8 @@ export const translations = {
     // Goals
     goals: "Mål",
     myGoals: "Mine mål",
-    myBadges: "Mine badges",
-    // Badge titles
+    myBadges: "Mine trofeer",
+    // Badge titles - OLD (keeping for backwards compatibility)
     badge_first_goal: "Første steg",
     badge_streak_7: "7-dagers streak",
     badge_five_goals: "Målbevisst",
@@ -108,6 +108,264 @@ export const translations = {
     badge_mental_health_pro: "Psykisk helse-ekspert",
     badge_diary_starter: "Dagbok-start",
     badge_reflection_master: "Refleksjonsmester",
+    
+    // Trophy system - NEW
+    yourTrophies: "Dine trofeer",
+    earnedTrophies: "Opptjente trofeer",
+    lockedTrophies: "Låste trofeer",
+    earned: "Opptjent",
+    total: "Totalt",
+    progress: "Fremgang",
+    
+    // Trophy categories
+    trophyCategory_goals: "Mål",
+    trophyCategory_streaks: "Streaks",
+    trophyCategory_reflections: "Refleksjoner",
+    trophyCategory_learning: "Læring",
+    trophyCategory_wellness: "Velvære",
+    trophyCategory_social: "Sosialt",
+    trophyCategory_milestones: "Milepæler",
+    trophyCategory_special: "Spesielle",
+    
+    // Rarity levels
+    rarity_common: "Vanlig",
+    rarity_uncommon: "Uvanlig",
+    rarity_rare: "Sjelden",
+    rarity_epic: "Episk",
+    rarity_legendary: "Legendarisk",
+    
+    // Goals trophies (10)
+    trophy_first_goal_title: "Første steg",
+    trophy_first_goal_desc: "Du satte ditt første mål!",
+    trophy_first_goal_howTo: "Opprett ditt aller første mål",
+    
+    trophy_five_goals_title: "Målbevisst",
+    trophy_five_goals_desc: "Fullført 5 mål",
+    trophy_five_goals_howTo: "Fullfør 5 mål",
+    
+    trophy_ten_goals_title: "Tidobbelt",
+    trophy_ten_goals_desc: "Fullført 10 mål",
+    trophy_ten_goals_howTo: "Fullfør 10 mål",
+    
+    trophy_twenty_goals_title: "Mesteren",
+    trophy_twenty_goals_desc: "Fullført 20 mål",
+    trophy_twenty_goals_howTo: "Fullfør 20 mål",
+    
+    trophy_fifty_goals_title: "Målkonge",
+    trophy_fifty_goals_desc: "Fullført 50 mål",
+    trophy_fifty_goals_howTo: "Fullfør 50 mål",
+    
+    trophy_hundred_goals_title: "Legenden",
+    trophy_hundred_goals_desc: "Fullført 100 mål",
+    trophy_hundred_goals_howTo: "Fullfør 100 mål",
+    
+    trophy_speed_demon_title: "Lynrask",
+    trophy_speed_demon_desc: "Fullført et mål på under en dag",
+    trophy_speed_demon_howTo: "Fullfør et mål innen 24 timer",
+    
+    trophy_early_bird_title: "Morgenfugl",
+    trophy_early_bird_desc: "Fullført et mål før kl. 08:00",
+    trophy_early_bird_howTo: "Fullfør et mål tidlig på morgenen",
+    
+    trophy_night_owl_title: "Nattugla",
+    trophy_night_owl_desc: "Fullført et mål etter midnatt",
+    trophy_night_owl_howTo: "Fullfør et mål sent på kvelden",
+    
+    trophy_perfectionist_title: "Perfeksjonist",
+    trophy_perfectionist_desc: "Fullført alle mål i en måned",
+    trophy_perfectionist_howTo: "Fullfør alle dine aktive mål i en kalendermåned",
+    
+    // Streaks trophies (8)
+    trophy_streak_3_title: "God start",
+    trophy_streak_3_desc: "3 dager på rad",
+    trophy_streak_3_howTo: "Logg aktivitet 3 dager på rad",
+    
+    trophy_streak_7_title: "En uke!",
+    trophy_streak_7_desc: "7 dager på rad",
+    trophy_streak_7_howTo: "Logg aktivitet 7 dager på rad",
+    
+    trophy_streak_14_title: "To uker!",
+    trophy_streak_14_desc: "14 dager på rad",
+    trophy_streak_14_howTo: "Logg aktivitet 14 dager på rad",
+    
+    trophy_streak_30_title: "En måned!",
+    trophy_streak_30_desc: "30 dager på rad",
+    trophy_streak_30_howTo: "Logg aktivitet 30 dager på rad",
+    
+    trophy_streak_60_title: "To måneder!",
+    trophy_streak_60_desc: "60 dager på rad",
+    trophy_streak_60_howTo: "Logg aktivitet 60 dager på rad",
+    
+    trophy_streak_90_title: "Kvartalmester",
+    trophy_streak_90_desc: "90 dager på rad",
+    trophy_streak_90_howTo: "Logg aktivitet 90 dager på rad",
+    
+    trophy_streak_180_title: "Halvårshelt",
+    trophy_streak_180_desc: "180 dager på rad",
+    trophy_streak_180_howTo: "Logg aktivitet 180 dager på rad",
+    
+    trophy_streak_365_title: "Årsmester",
+    trophy_streak_365_desc: "365 dager på rad!",
+    trophy_streak_365_howTo: "Logg aktivitet hver dag i et helt år",
+    
+    // Reflections trophies (8)
+    trophy_diary_starter_title: "Dagbok-start",
+    trophy_diary_starter_desc: "Skrev din første refleksjon",
+    trophy_diary_starter_howTo: "Skriv din første dagbokinnlegg",
+    
+    trophy_reflection_10_title: "Reflektert",
+    trophy_reflection_10_desc: "10 refleksjoner skrevet",
+    trophy_reflection_10_howTo: "Skriv 10 dagbokinnlegg",
+    
+    trophy_reflection_50_title: "Dagbokforfatter",
+    trophy_reflection_50_desc: "50 refleksjoner skrevet",
+    trophy_reflection_50_howTo: "Skriv 50 dagbokinnlegg",
+    
+    trophy_reflection_100_title: "Memoarmester",
+    trophy_reflection_100_desc: "100 refleksjoner skrevet",
+    trophy_reflection_100_howTo: "Skriv 100 dagbokinnlegg",
+    
+    trophy_deep_thinker_title: "Dyp tenker",
+    trophy_deep_thinker_desc: "Skrev en refleksjon på over 500 ord",
+    trophy_deep_thinker_howTo: "Skriv et langt og detaljert dagbokinnlegg",
+    
+    trophy_emotion_explorer_title: "Følelsesforsker",
+    trophy_emotion_explorer_desc: "Utforsket alle følelseskategorier",
+    trophy_emotion_explorer_howTo: "Logg refleksjoner med alle tilgjengelige følelser",
+    
+    trophy_storyteller_title: "Historieforteller",
+    trophy_storyteller_desc: "Delte 10 meningsfulle opplevelser",
+    trophy_storyteller_howTo: "Skriv detaljerte refleksjoner om dine opplevelser",
+    
+    trophy_self_aware_title: "Selvbevisst",
+    trophy_self_aware_desc: "Identifiserte egne vekstområder",
+    trophy_self_aware_howTo: "Reflekter over personlig vekst i flere innlegg",
+    
+    // Learning trophies (8)
+    trophy_quiz_beginner_title: "Quiz-nybegynner",
+    trophy_quiz_beginner_desc: "Fullført din første quiz",
+    trophy_quiz_beginner_howTo: "Ta din første quiz i læringsspillet",
+    
+    trophy_quiz_10_title: "Quiz-entusiast",
+    trophy_quiz_10_desc: "Fullført 10 quizer",
+    trophy_quiz_10_howTo: "Fullfør 10 quizer",
+    
+    trophy_quiz_50_title: "Quiz-veteran",
+    trophy_quiz_50_desc: "Fullført 50 quizer",
+    trophy_quiz_50_howTo: "Fullfør 50 quizer",
+    
+    trophy_quiz_master_title: "Quiz-mester",
+    trophy_quiz_master_desc: "Mestret alle quiz-kategorier",
+    trophy_quiz_master_howTo: "Oppnå høy score i alle kategorier",
+    
+    trophy_perfect_score_title: "Perfekt score",
+    trophy_perfect_score_desc: "Fikk 100% på en quiz",
+    trophy_perfect_score_howTo: "Svar riktig på alle spørsmål i en quiz",
+    
+    trophy_knowledge_seeker_title: "Kunnskapssøker",
+    trophy_knowledge_seeker_desc: "Utforsket alle læringskategorier",
+    trophy_knowledge_seeker_howTo: "Ta quizer i alle tilgjengelige kategorier",
+    
+    trophy_category_master_title: "Kategorimester",
+    trophy_category_master_desc: "Mestret en kategori fullstendig",
+    trophy_category_master_howTo: "Oppnå 100% i alle spørsmål i en kategori",
+    
+    trophy_scholar_title: "Lærd",
+    trophy_scholar_desc: "Fullført 100 quizer med god score",
+    trophy_scholar_howTo: "Fullfør 100 quizer med minst 80% riktige svar",
+    
+    // Wellness trophies (8)
+    trophy_health_starter_title: "Helsefokus",
+    trophy_health_starter_desc: "Satte ditt første helsemål",
+    trophy_health_starter_howTo: "Opprett ditt første mål i helsekategorien",
+    
+    trophy_health_hero_title: "Helsehelt",
+    trophy_health_hero_desc: "Fullført 3 helsemål",
+    trophy_health_hero_howTo: "Fullfør 3 mål i helsekategorien",
+    
+    trophy_mindful_moment_title: "Mindful øyeblikk",
+    trophy_mindful_moment_desc: "Praktiserte mindfulness",
+    trophy_mindful_moment_howTo: "Logg en mindfulness- eller meditasjonsøkt",
+    
+    trophy_zen_master_title: "Zen-mester",
+    trophy_zen_master_desc: "30 dager med mindfulness",
+    trophy_zen_master_howTo: "Praktiser mindfulness i 30 dager",
+    
+    trophy_sleep_champion_title: "Søvnmester",
+    trophy_sleep_champion_desc: "Forbedret søvnrutiner",
+    trophy_sleep_champion_howTo: "Oppnå gode søvnvaner over tid",
+    
+    trophy_energy_boost_title: "Energiboost",
+    trophy_energy_boost_desc: "Økt energinivå",
+    trophy_energy_boost_howTo: "Logg forbedret energi over tid",
+    
+    trophy_balance_keeper_title: "Balansevokter",
+    trophy_balance_keeper_desc: "Opprettholdt god balanse",
+    trophy_balance_keeper_howTo: "Ha aktive mål i flere livskategorier",
+    
+    trophy_wellness_warrior_title: "Velværekriger",
+    trophy_wellness_warrior_desc: "Dedikert til helhetlig velvære",
+    trophy_wellness_warrior_howTo: "Fullfør 10 helserelaterte mål",
+    
+    // Social trophies (6)
+    trophy_social_butterfly_title: "Sosial sommerfugl",
+    trophy_social_butterfly_desc: "Aktiv i sosiale mål",
+    trophy_social_butterfly_howTo: "Fullfør 3 sosiale mål",
+    
+    trophy_relationship_builder_title: "Relasjonsbygger",
+    trophy_relationship_builder_desc: "Styrket viktige relasjoner",
+    trophy_relationship_builder_howTo: "Fullfør 5 relasjonsmål",
+    
+    trophy_family_first_title: "Familie først",
+    trophy_family_first_desc: "Prioriterte familie",
+    trophy_family_first_howTo: "Fullfør familieorienterte mål",
+    
+    trophy_friend_maker_title: "Vennskapsbygger",
+    trophy_friend_maker_desc: "Utviklet nye vennskap",
+    trophy_friend_maker_howTo: "Sett og fullfør mål om vennskap",
+    
+    trophy_communicator_title: "Kommunikator",
+    trophy_communicator_desc: "Forbedret kommunikasjon",
+    trophy_communicator_howTo: "Jobb med kommunikasjonsmål",
+    
+    trophy_empathy_expert_title: "Empatiekspert",
+    trophy_empathy_expert_desc: "Viste stor empati",
+    trophy_empathy_expert_howTo: "Reflekter over empati i dagboken din",
+    
+    // Milestone trophies (5)
+    trophy_one_week_title: "En uke med appen",
+    trophy_one_week_desc: "Brukt appen i en uke",
+    trophy_one_week_howTo: "Bruk appen aktivt i 7 dager",
+    
+    trophy_one_month_title: "En måned med appen",
+    trophy_one_month_desc: "Brukt appen i en måned",
+    trophy_one_month_howTo: "Bruk appen aktivt i 30 dager",
+    
+    trophy_three_months_title: "Tre måneder",
+    trophy_three_months_desc: "Brukt appen i tre måneder",
+    trophy_three_months_howTo: "Bruk appen aktivt i 90 dager",
+    
+    trophy_six_months_title: "Seks måneder",
+    trophy_six_months_desc: "Brukt appen i seks måneder",
+    trophy_six_months_howTo: "Bruk appen aktivt i 180 dager",
+    
+    trophy_one_year_title: "Ett år!",
+    trophy_one_year_desc: "Brukt appen i et helt år",
+    trophy_one_year_howTo: "Bruk appen aktivt i 365 dager",
+    
+    // Special trophies (3)
+    trophy_first_steps_title: "Første skritt",
+    trophy_first_steps_desc: "Startet reisen",
+    trophy_first_steps_howTo: "Fullfør den første opplæringen",
+    
+    trophy_comeback_kid_title: "Comeback",
+    trophy_comeback_kid_desc: "Kom tilbake etter en pause",
+    trophy_comeback_kid_howTo: "Kom tilbake til appen etter 14 dager",
+    
+    trophy_all_rounder_title: "Allsidig",
+    trophy_all_rounder_desc: "Mestret alle områder",
+    trophy_all_rounder_howTo: "Oppnå minst ett trofé i hver kategori",
+    
     setGoals: "Sett dine mål",
     addGoal: "Legg til mål",
     noGoalsYet: "Ingen mål ennå",
