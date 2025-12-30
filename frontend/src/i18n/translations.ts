@@ -1382,6 +1382,8 @@ export const translations = {
     chat: "Чат",
     diary: "Дневник",
     goals: "Цели",
+    myGoals: "Мои цели",
+    myBadges: "Мои значки",
     understanding: "Понимание",
     myNotes: "Мои записи",
     settings: "Настройки",
