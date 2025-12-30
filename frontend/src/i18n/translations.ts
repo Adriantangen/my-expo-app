@@ -2263,10 +2263,14 @@ export const translations = {
 
   it: {
     appName: "Diario Terapeutico",
+    // Navigation
     home: "Home",
     today: "Oggi",
     life: "Vita",
     chat: "Chat",
+    diary: "Diario",
+    goals: "Obiettivi",
+    understanding: "Comprensione",
     myNotes: "Le mie note",
     settings: "Impostazioni",
     hi: "Ciao",
