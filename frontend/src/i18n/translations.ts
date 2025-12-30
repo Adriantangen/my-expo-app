@@ -1541,6 +1541,7 @@ export const translations = {
     // Navigation
     home: "Главная",
     today: "Сегодня",
+    totalReflections: "Всего размышлений",
     life: "Жизнь",
     chat: "Чат",
     diary: "Дневник",
