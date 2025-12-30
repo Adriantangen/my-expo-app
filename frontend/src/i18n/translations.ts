@@ -1381,6 +1381,7 @@ export const translations = {
     entrySaved: "¡Entrada guardada!",
     summary: "Resumen",
     lifeOverview: "Vista de vida",
+    reflectOnLifeAreas: "Reflexiona sobre diferentes áreas de tu vida",
     lifeAreas: "Áreas de vida",
     updateLifeArea: "Actualizar área",
     lastUpdated: "Última actualización",
