@@ -47,15 +47,27 @@ export default function SettingsScreen() {
   // Load saved avatar on mount
   useEffect(() => {
     loadAvatar();
-  }, []);
+  }, [user]);
 
   const loadAvatar = async () => {
+    if (!user?.user_id) return;
     try {
-      const savedAvatarId = await AsyncStorage.getItem('user_avatar_id');
-      const savedAvatarUrl = await AsyncStorage.getItem('user_avatar_url');
-      if (savedAvatarId && savedAvatarUrl) {
-        setAvatarId(savedAvatarId);
-        setAvatarUrl(savedAvatarUrl);
+      // Try to load from backend first via user profile
+      if (user.picture) {
+        setAvatarUrl(user.picture);
+        // Try to extract avatar ID from URL
+        const savedAvatarId = await AsyncStorage.getItem(`avatar_id_${user.user_id}`);
+        if (savedAvatarId) {
+          setAvatarId(savedAvatarId);
+        }
+      } else {
+        // Fallback to local storage with user-specific key
+        const savedAvatarId = await AsyncStorage.getItem(`avatar_id_${user.user_id}`);
+        const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.user_id}`);
+        if (savedAvatarId && savedAvatarUrl) {
+          setAvatarId(savedAvatarId);
+          setAvatarUrl(savedAvatarUrl);
+        }
       }
     } catch (e) {
       console.log('Failed to load avatar:', e);
@@ -63,11 +75,23 @@ export default function SettingsScreen() {
   };
 
   const handleAvatarSelect = async (newAvatarId: string, newAvatarUrl: string) => {
+    if (!user?.user_id) return;
     setAvatarId(newAvatarId);
     setAvatarUrl(newAvatarUrl);
     try {
-      await AsyncStorage.setItem('user_avatar_id', newAvatarId);
-      await AsyncStorage.setItem('user_avatar_url', newAvatarUrl);
+      // Save locally with user-specific key
+      await AsyncStorage.setItem(`avatar_id_${user.user_id}`, newAvatarId);
+      await AsyncStorage.setItem(`avatar_url_${user.user_id}`, newAvatarUrl);
+      
+      // Save to backend
+      await fetch(`${BACKEND_URL}/api/user/avatar`, {
+        method: 'PUT',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${token}`,
+        },
+        body: JSON.stringify({ avatar_url: newAvatarUrl }),
+      });
     } catch (e) {
       console.log('Failed to save avatar:', e);
     }
