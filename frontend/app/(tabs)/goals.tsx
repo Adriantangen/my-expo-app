@@ -604,11 +604,45 @@ export default function GoalsScreen() {
                       styles.categorySelectorText,
                       selectedCategory === category.id && { color: category.color, fontWeight: typography.weights.semibold },
                     ]}>
-                      {t(category.id + 'Goals')}
+                      {t(category.key)}
                     </Text>
                   </TouchableOpacity>
                 ))}
               </View>
+
+              {/* Suggested Goals */}
+              <TouchableOpacity 
+                style={styles.suggestionsToggle}
+                onPress={() => setShowSuggestions(!showSuggestions)}
+              >
+                <View style={styles.suggestionsToggleLeft}>
+                  <Ionicons name="bulb-outline" size={20} color={colors.accent.primary} />
+                  <Text style={styles.suggestionsToggleText}>{t('suggestedGoals')}</Text>
+                </View>
+                <Ionicons 
+                  name={showSuggestions ? "chevron-up" : "chevron-down"} 
+                  size={20} 
+                  color={colors.text.secondary} 
+                />
+              </TouchableOpacity>
+              
+              {showSuggestions && (
+                <View style={styles.suggestionsBox}>
+                  {SUGGESTED_GOALS[selectedCategory]?.map((goalKey, index) => (
+                    <TouchableOpacity
+                      key={index}
+                      style={styles.suggestionItem}
+                      onPress={() => {
+                        setNewGoalTitle(t(goalKey));
+                        setShowSuggestions(false);
+                      }}
+                    >
+                      <Ionicons name="add-circle-outline" size={18} color={colors.accent.primary} />
+                      <Text style={styles.suggestionText}>{t(goalKey)}</Text>
+                    </TouchableOpacity>
+                  ))}
+                </View>
+              )}
 
               {/* Goal Title */}
               <Text style={styles.inputLabel}>{t('goalTitle')}</Text>
