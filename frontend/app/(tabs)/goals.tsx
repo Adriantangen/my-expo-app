@@ -199,13 +199,15 @@ export default function GoalsScreen() {
         const updatedGoals = [newGoal, ...goals];
         setGoals(updatedGoals);
         
-        // Check for first goal badge
+        // Check for first goal trophy
         if (goals.length === 0 && !earnedBadges.find(b => b.id === 'first_goal')) {
-          const badge = BADGES.find(b => b.id === 'first_goal')!;
-          setEarnedBadges([...earnedBadges, { id: 'first_goal', earned_at: new Date().toISOString() }]);
-          setCelebrationBadge(badge);
-          setShowCelebration(true);
-          setTimeout(() => setShowCelebration(false), 3000);
+          const trophy = TROPHIES.find(t => t.id === 'first_goal');
+          if (trophy) {
+            setEarnedBadges([...earnedBadges, { id: 'first_goal', earned_at: new Date().toISOString() }]);
+            setCelebrationBadge(trophy);
+            setShowCelebration(true);
+            setTimeout(() => setShowCelebration(false), 3000);
+          }
         }
         
         resetModalState();
@@ -217,7 +219,7 @@ export default function GoalsScreen() {
         id: Date.now().toString(),
         title: newGoalTitle.trim(),
         description: newGoalDescription.trim() || undefined,
-        category: selectedCategory,
+        category: selectedCategory || 'personal',
         completed: false,
         created_at: new Date().toISOString(),
         duration_days: durationDays,
