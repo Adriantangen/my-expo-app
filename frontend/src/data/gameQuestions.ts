@@ -692,6 +692,13 @@ export const copingQuestions: GameQuestion[] = [
   { question: 'Hva er "cognitive load management"?', options: ['Lastebæringsteknikk', 'Strategier for å redusere mental overbelastning', 'Minnetrening', 'Tidsstyring'], correct: 1, explanation: 'Å håndtere kognitiv belastning handler om å ikke overbelaste hjernen med for mange oppgaver samtidig.' },
   { question: 'Kan det å se på ild være beroligende?', options: ['Nei, ild er farlig', 'Ja, mennesker har alltid funnet ro ved bål', 'Bare utendørs', 'Bare ved peiser'], correct: 1, explanation: 'Å se på ild (bål, stearinlys) har en primitiv beroligende effekt på mennesker.' },
   { question: 'Hva er viktigst for langsiktig mestring?', options: ['Én perfekt strategi', 'En verktøykasse med ulike strategier for ulike situasjoner', 'Å unngå stress', 'Medisiner'], correct: 1, explanation: 'Effektiv mestring krever fleksibilitet - ulike situasjoner krever ulike strategier.' },
+  
+  // Siste 5 mestrings-spørsmål for å nå 120
+  { question: 'Hva er "crisis survival skills"?', options: ['Overlevelseskurs', 'Teknikker for å komme gjennom akutte kriser uten å gjøre ting verre', 'Førstehjelp', 'Katastrofeberedskap'], correct: 1, explanation: 'Crisis survival skills er teknikker fra DBT for å overleve intense øyeblikk uten skadelige handlinger.' },
+  { question: 'Hva er "ACCEPTS" i DBT?', options: ['Å akseptere alt', 'Distraksjonsteknikker: Activities, Contributing, Comparisons, Emotions, Push away, Thoughts, Sensations', 'Akseptmetode', 'En diagnose'], correct: 1, explanation: 'ACCEPTS er et akronym for distraksjonsteknikker som hjelper i krisesituasjoner.' },
+  { question: 'Kan det å hjelpe andre være en kriseferdighet?', options: ['Nei, fokuser på deg selv', 'Ja, "Contributing" kan ta fokus bort fra egen smerte', 'Bare for profesjonelle', 'Det er avledning'], correct: 1, explanation: 'Å bidra til andre kan gi perspektiv og mening, og er en anerkjent kriseferdighet i DBT.' },
+  { question: 'Hva er "pros and cons" som mestringsstrategi?', options: ['En liste', 'Å veie fordeler og ulemper ved å handle vs ikke handle på en impuls', 'Beslutningstaking', 'Planlegging'], correct: 1, explanation: 'Pros and cons i DBT hjelper med å stoppe opp og vurdere konsekvensene før impulsive handlinger.' },
+  { question: 'Hva er "improve the moment"?', options: ['Å bli bedre', 'Teknikker for å gjøre øyeblikket mer tålelig: Imagery, Meaning, Prayer, Relaxation, One thing, Vacation, Encouragement', 'Selvforbedring', 'Perfeksjonisme'], correct: 1, explanation: 'IMPROVE er DBT-teknikker for å gjøre vanskelige øyeblikk mer tålelige gjennom ulike strategier.' },
 ];
 
 // ============================================
