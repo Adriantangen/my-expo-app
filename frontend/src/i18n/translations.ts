@@ -1907,10 +1907,14 @@ export const translations = {
 
   sv: {
     appName: "Terapidagboken",
+    // Navigation
     home: "Hem",
     today: "Idag",
     life: "Livet",
     chat: "Chatt",
+    diary: "Dagbok",
+    goals: "Mål",
+    understanding: "Förståelse",
     myNotes: "Mina anteckningar",
     settings: "Inställningar",
     hi: "Hej",
