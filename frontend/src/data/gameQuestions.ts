@@ -160,6 +160,12 @@ export const conceptsQuestions: GameQuestion[] = [
   { question: 'Hva er "vicarious stress"?', options: ['Stress fra å se på andre', 'Stress man opplever ved å høre om andres stress', 'Indirekte stress', 'En type terapi'], correct: 1, explanation: 'Vicarious stress (stedfortredende stress) er stress vi opplever ved å se eller høre om andres stressende opplevelser.' },
   { question: 'Hvordan påvirker stress beslutningsevnen?', options: ['Forbedrer den', 'Kan svekke evnen til å ta gode beslutninger', 'Ingen effekt', 'Bare ved kronisk stress'], correct: 1, explanation: 'Stress kan svekke beslutningsevnen ved å påvirke prefrontal cortex og gjøre oss mer impulsive.' },
   { question: 'Hva er "burnout" ifølge WHO?', options: ['En psykisk lidelse', 'Et yrkesrelatert fenomen karakterisert av utmattelse, kynisme og redusert effektivitet', 'Det samme som depresjon', 'En type angst'], correct: 1, explanation: 'WHO definerer utbrenthet som et yrkesrelatert fenomen med tre dimensjoner: utmattelse, kynisme og redusert profesjonell effektivitet.' },
+  
+  // Siste 4 konsept-spørsmål for å nå 120
+  { question: 'Hva er "psychological flexibility"?', options: ['Mental gymnastikk', 'Evnen til å tilpasse seg situasjoner og handle i tråd med verdier', 'Å endre mening ofte', 'Ustabilitet'], correct: 1, explanation: 'Psykologisk fleksibilitet er evnen til å tilpasse seg, være tilstede, og handle i tråd med verdiene dine.' },
+  { question: 'Hva er sammenhengen mellom kropp og sinn?', options: ['Ingen sammenheng', 'Kropp og sinn påvirker hverandre gjensidig', 'Sinnet styrer alt', 'Kroppen styrer alt'], correct: 1, explanation: 'Kropp og sinn er tett forbundet - fysisk helse påvirker mental helse og omvendt.' },
+  { question: 'Hva er "mental health continuum"?', options: ['En skala', 'Ideen om at mental helse varierer langs et spektrum', 'En diagnose', 'Konstant tilstand'], correct: 1, explanation: 'Mental helse er et kontinuum - alle beveger seg langs dette spekteret gjennom livet.' },
+  { question: 'Hva er "salutogenesis"?', options: ['En sykdom', 'Fokus på hva som skaper helse fremfor sykdom', 'En behandling', 'Arvelighet'], correct: 1, explanation: 'Salutogenesis fokuserer på faktorer som fremmer helse og velvære, ikke bare på sykdomsfaktorer.' },
 ];
 
 // ============================================
