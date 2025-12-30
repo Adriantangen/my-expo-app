@@ -101,11 +101,11 @@ export default function TabLayout() {
           tabBarActiveTintColor: TAB_COLORS.diary,
         }}
       />
-      {/* 5. Forståelse */}
+      {/* 5. Forståelse - using shorter label */}
       <Tabs.Screen
         name="understanding"
         options={{
-          title: t('understanding'),
+          title: t('learnShort'),
           tabBarIcon: ({ focused }) => (
             <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.understanding }]}>
               <Ionicons name={focused ? "book" : "book-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.understanding} />
