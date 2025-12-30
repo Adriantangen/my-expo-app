@@ -20,82 +20,30 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
 // Daily inspirational quotes
-const DAILY_QUOTES = [
-  "Hver dag er en ny mulighet til å ta vare på deg selv.",
-  "Du er sterkere enn du tror, og du fortjener omsorg.",
-  "Små skritt fremover er fortsatt fremgang.",
-  "Det er modig å være sårbar og å be om hjelp.",
-  "Dine følelser er gyldige, og det er ok å kjenne på dem.",
-  "Ta deg tid til å puste. Du gjør det bra.",
-  "Vær like snill mot deg selv som du ville vært mot en god venn.",
-  "Hver refleksjon er et skritt mot selvforståelse.",
-  "Det er styrke i å anerkjenne hvordan du egentlig har det.",
-  "Du trenger ikke å ha alle svarene i dag.",
-  "Gi deg selv tillatelse til å ta en pause når du trenger det.",
-  "Ditt mentale helse er like viktig som din fysiske helse.",
-  "Det er ingen skam i å slite. Det er menneskelig.",
-  "Dagen i dag handler om å gjøre ditt beste, uansett hva det er.",
-  "Du er verdig kjærlighet og omsorg, inkludert fra deg selv.",
-  "Små øyeblikk av glede teller også.",
-  "La tankene komme og gå som skyer på himmelen.",
-  "Du er på din egen reise, og det er helt ok.",
-  "Husk at vanskelige følelser er midlertidige.",
-  "Å ta vare på seg selv er ikke egoistisk, det er nødvendig.",
-  "Hver dag du reflekterer, lærer du noe nytt om deg selv.",
-  "Det er ok å ikke være ok noen ganger.",
-  "Din innsats for å forstå deg selv er beundringsverdig.",
-  "Feir de små seirene i dag.",
-  "Du fortjener ro og fred i sinnet.",
-  "Gi deg selv kreditt for å komme så langt.",
-  "Selvmedfølelse er en gave du kan gi deg selv hver dag.",
-  "Det finnes lys selv på de mørkeste dagene.",
-  "Din verdi er ikke basert på produktivitet eller prestasjoner.",
-  "Ta én ting av gangen. Det er nok.",
-  "Du gjør en fantastisk jobb bare ved å prøve.",
-];
-
-// Friendly greetings based on time of day
-const getGreeting = (name: string): { main: string; sub: string; color: string } => {
+// Friendly greetings based on time of day - now uses translation keys
+const getGreeting = (name: string, t: (key: string) => string): { main: string; sub: string; color: string } => {
   const hour = new Date().getHours();
   const firstName = name?.split(' ')[0] || '';
   
   if (hour >= 5 && hour < 12) {
-    const mornings = [
-      { main: `God morgen, ${firstName}!`, sub: "Håper du får en fin start på dagen", color: "#F5B041" },
-      { main: `Hei, ${firstName}!`, sub: "Klar for en ny dag?", color: "#E59866" },
-      { main: `God morgen!`, sub: `Så fint å se deg, ${firstName}`, color: "#F4D03F" },
-    ];
-    return mornings[Math.floor(Math.random() * mornings.length)];
+    return { main: `${t('hi')}, ${firstName}!`, sub: t('howIsYourDayGoing') || t('howAreYou'), color: "#F5B041" };
   } else if (hour >= 12 && hour < 17) {
-    const afternoons = [
-      { main: `Hei, ${firstName}!`, sub: "Hvordan går dagen din?", color: "#5DADE2" },
-      { main: `God ettermiddag!`, sub: `Fint å se deg, ${firstName}`, color: "#AF7AC5" },
-      { main: `Hei der, ${firstName}!`, sub: "Håper dagen har vært god", color: "#F1948A" },
-    ];
-    return afternoons[Math.floor(Math.random() * afternoons.length)];
+    return { main: `${t('hi')}, ${firstName}!`, sub: t('howIsYourDayGoing') || t('howAreYou'), color: "#5DADE2" };
   } else if (hour >= 17 && hour < 21) {
-    const evenings = [
-      { main: `God kveld, ${firstName}!`, sub: "Tid for å lande litt?", color: "#85C1E9" },
-      { main: `Hei, ${firstName}!`, sub: "Hvordan har dagen vært?", color: "#E59866" },
-      { main: `God kveld!`, sub: `Godt å se deg, ${firstName}`, color: "#D7BDE2" },
-    ];
-    return evenings[Math.floor(Math.random() * evenings.length)];
+    return { main: `${t('hi')}, ${firstName}!`, sub: t('howWasYourDay') || t('howAreYou'), color: "#85C1E9" };
   } else {
-    const nights = [
-      { main: `God kveld, ${firstName}!`, sub: "Tid for litt ro og refleksjon?", color: "#7FB3D5" },
-      { main: `Hei, ${firstName}!`, sub: "Slapper du av litt?", color: "#BB8FCE" },
-      { main: `God natt snart!`, sub: `Fint at du tar deg tid, ${firstName}`, color: "#F9E79F" },
-    ];
-    return nights[Math.floor(Math.random() * nights.length)];
+    return { main: `${t('hi')}, ${firstName}!`, sub: t('timeToRelax') || t('howAreYou'), color: "#7FB3D5" };
   }
 };
 
-const getDailyQuote = (): string => {
+const getDailyQuoteKey = (): string => {
   const today = new Date();
   const dayOfYear = Math.floor(
     (today.getTime() - new Date(today.getFullYear(), 0, 0).getTime()) / (1000 * 60 * 60 * 24)
   );
-  return DAILY_QUOTES[dayOfYear % DAILY_QUOTES.length];
+  // Use quote index 1-10 for translation keys
+  const quoteIndex = (dayOfYear % 10) + 1;
+  return `dailyQuote${quoteIndex}`;
 };
 
 interface DiaryEntry {
