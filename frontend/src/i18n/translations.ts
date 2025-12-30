@@ -1857,6 +1857,7 @@ export const translations = {
     myGoals: "Moje cele",
     myBadges: "Moje odznaki",
     understanding: "Zrozumienie",
+    learnShort: "Ucz się",
     myNotes: "Moje notatki",
     settings: "Ustawienia",
     hi: "Cześć",
