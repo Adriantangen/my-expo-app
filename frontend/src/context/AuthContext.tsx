@@ -100,24 +100,36 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   };
 
   const register = async (email: string, password: string, name: string, language: string) => {
-    const response = await fetch(`${BACKEND_URL}/api/auth/register`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({ email, password, name, preferred_language: language }),
-    });
+    console.log('Registering user:', { email, name, language });
+    console.log('Backend URL:', BACKEND_URL);
+    
+    try {
+      const response = await fetch(`${BACKEND_URL}/api/auth/register`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ email, password, name, preferred_language: language }),
+      });
 
-    if (!response.ok) {
-      const error = await response.json();
-      throw new Error(error.detail || 'Registration failed');
+      console.log('Register response status:', response.status);
+      
+      if (!response.ok) {
+        const error = await response.json();
+        console.log('Register error:', error);
+        throw new Error(error.detail || 'Registration failed');
+      }
+
+      const data = await response.json();
+      console.log('Register success:', data);
+      await AsyncStorage.setItem('session_token', data.access_token);
+      await AsyncStorage.setItem('user', JSON.stringify(data.user));
+      setToken(data.access_token);
+      setUser(data.user);
+    } catch (e: any) {
+      console.error('Register exception:', e);
+      throw e;
     }
-
-    const data = await response.json();
-    await AsyncStorage.setItem('session_token', data.access_token);
-    await AsyncStorage.setItem('user', JSON.stringify(data.user));
-    setToken(data.access_token);
-    setUser(data.user);
   };
 
   const loginWithGoogle = async () => {
