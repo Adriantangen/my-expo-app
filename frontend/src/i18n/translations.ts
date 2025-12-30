@@ -2211,6 +2211,21 @@ export const translations = {
     faq: "Vanliga frågor",
     contactUs: "Kontakta oss",
     version: "Version",
+    
+    // Dynamic home screen content
+    howIsYourDayGoing: "Hur går din dag?",
+    howWasYourDay: "Hur har din dag varit?",
+    timeToRelax: "Dags för lite lugn och reflektion",
+    dailyQuote1: "Varje dag är en ny möjlighet att ta hand om dig själv.",
+    dailyQuote2: "Du är starkare än du tror och förtjänar omsorg.",
+    dailyQuote3: "Små steg framåt är fortfarande framsteg.",
+    dailyQuote4: "Det är modigt att vara sårbar och be om hjälp.",
+    dailyQuote5: "Dina känslor är giltiga, och det är ok att känna dem.",
+    dailyQuote6: "Ta dig tid att andas. Du gör det bra.",
+    dailyQuote7: "Var lika snäll mot dig själv som du skulle vara mot en god vän.",
+    dailyQuote8: "Varje reflektion är ett steg mot självförståelse.",
+    dailyQuote9: "Det finns styrka i att erkänna hur du verkligen mår.",
+    dailyQuote10: "Du behöver inte ha alla svar idag.",
   },
 
   da: {
