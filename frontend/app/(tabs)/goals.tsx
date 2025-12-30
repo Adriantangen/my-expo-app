@@ -187,7 +187,7 @@ export default function GoalsScreen() {
         body: JSON.stringify({
           title: newGoalTitle.trim(),
           description: newGoalDescription.trim() || null,
-          category: selectedCategory,
+          category: selectedCategory || 'personal',
           duration_days: durationDays,
           target_date: targetDate,
           frequency: newGoalFrequency,
