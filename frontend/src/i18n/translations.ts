@@ -1194,6 +1194,8 @@ export const translations = {
     chat: "Chat",
     diary: "Diario",
     goals: "Metas",
+    myGoals: "Mis Metas",
+    myBadges: "Mis Insignias",
     understanding: "Comprensión",
     myNotes: "Mis notas",
     settings: "Ajustes",
