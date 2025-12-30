@@ -449,58 +449,6 @@ export const selfcareQuestions: GameQuestion[] = [
   { question: 'Er det å sette mål en form for selvpleie?', options: ['Nei, mål skaper stress', 'Ja, meningsfulle mål gir retning og motivasjon', 'Bare karrieremål', 'Mål er unødvendige'], correct: 1, explanation: 'Å sette meningsfulle, oppnåelige mål gir retning, mening og mestringsfølelse - viktig for velvære.' },
 ];
 
-// Combine all categories
-export const GAME_CATEGORIES: GameCategory[] = [
-  {
-    id: 'concepts',
-    title: 'Begreper',
-    description: 'Lær om viktige begreper innen psykisk helse',
-    icon: 'book',
-    color: '#5DADE2',
-    questions: conceptsQuestions,
-  },
-  {
-    id: 'patterns',
-    title: 'Tankemønstre',
-    description: 'Gjenkjenn og utfordre uhjelpsomme tankemønstre',
-    icon: 'git-branch',
-    color: '#9B7EBD',
-    questions: patternsQuestions,
-  },
-  {
-    id: 'feelings',
-    title: 'Tanker og følelser',
-    description: 'Forstå sammenhengen mellom tanker, følelser og handlinger',
-    icon: 'heart',
-    color: '#E07B67',
-    questions: feelingsQuestions,
-  },
-  {
-    id: 'selfcare',
-    title: 'Selvpleie',
-    description: 'Lær om hvordan du kan ta vare på deg selv',
-    icon: 'fitness',
-    color: '#7B9E87',
-    questions: selfcareQuestions,
-  },
-  {
-    id: 'coping',
-    title: 'Mestring',
-    description: 'Strategier for å håndtere utfordringer og stress',
-    icon: 'shield-checkmark',
-    color: '#5E9EB5',
-    questions: copingQuestions,
-  },
-  {
-    id: 'relationships',
-    title: 'Relasjoner',
-    description: 'Forstå og forbedre dine relasjoner',
-    icon: 'people',
-    color: '#FF8FAB',
-    questions: relationshipsQuestions,
-  },
-];
-
 // ============================================
 // CATEGORY 5: MESTRING (COPING) - 60 questions
 // ============================================
