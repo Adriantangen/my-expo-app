@@ -278,6 +278,14 @@ const styles = StyleSheet.create({
     padding: spacing.lg,
     paddingBottom: spacing['3xl'],
   },
+  categoryTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    fontFamily: fontFamilies.headingMedium,
+    color: colors.text.primary,
+    marginBottom: spacing.md,
+    marginTop: spacing.lg,
+  },
   avatarGrid: {
     flexDirection: 'row',
     flexWrap: 'wrap',
