@@ -1329,6 +1329,26 @@ const styles = StyleSheet.create({
     padding: spacing.sm,
     marginTop: spacing.sm,
     gap: spacing.xs,
+    maxHeight: 350,
+  },
+  suggestionCategoryHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.xs,
+    marginTop: spacing.sm,
+  },
+  suggestionCategoryIcon: {
+    width: 24,
+    height: 24,
+    borderRadius: 6,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  suggestionCategoryTitle: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold as any,
   },
   suggestionItem: {
     flexDirection: 'row',
