@@ -288,6 +288,30 @@ backend:
         - agent: "main"
         - comment: "Norwegian, English, German, French, Spanish, Russian, Arabic, Polish, Swedish, Danish, Italian prompts configured"
 
+  - task: "Game progress tracking endpoints"
+    implemented: true
+    working: "NA"
+    file: "server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+        - agent: "main"
+        - comment: "NEW: Added GET /api/game/progress, GET /api/game/progress/{category_id}, POST /api/game/progress, DELETE /api/game/progress/{category_id} endpoints. These store user's quiz progress with question IDs answered, total correct/answered, best scores, and sessions played. Progress persists across sessions and prioritizes unanswered questions."
+
+  - task: "User avatar persistence"
+    implemented: true
+    working: true
+    file: "server.py"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: false
+    status_history:
+        - working: true
+        - agent: "main"
+        - comment: "PUT /api/user/avatar endpoint saves avatar URL to user profile in database. Avatar persists across login sessions."
+
 frontend:
   - task: "Login screen"
     implemented: true
