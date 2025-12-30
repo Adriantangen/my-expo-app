@@ -28,16 +28,6 @@ interface LifeArea {
   color: string;
 }
 
-interface BadgeData {
-  badge_id: string;
-  badge_type: string;
-  earned_at: string;
-  title: string;
-  description: string;
-  icon: string;
-  color: string;
-}
-
 const LIFE_AREAS: LifeArea[] = [
   { id: 'work', key: 'work', icon: 'briefcase-outline', color: colors.accent.primary },
   { id: 'relationships', key: 'relationships', icon: 'heart-outline', color: colors.feelings.anxious },
