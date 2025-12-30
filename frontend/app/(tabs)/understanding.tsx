@@ -344,6 +344,41 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.base,
     color: colors.text.secondary,
   },
+  gamesBanner: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#E8F6FF',
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    marginBottom: spacing.xl,
+    borderWidth: 1,
+    borderColor: '#B3E0FF',
+  },
+  gamesIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: borderRadius.md,
+    backgroundColor: '#B3E0FF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.md,
+  },
+  gamesEmoji: {
+    fontSize: 24,
+  },
+  gamesContent: {
+    flex: 1,
+  },
+  gamesTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+    marginBottom: spacing.xs,
+  },
+  gamesDescription: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+  },
   topicsGrid: {
     flexDirection: 'row',
     flexWrap: 'wrap',
