@@ -2499,6 +2499,8 @@ export const translations = {
     lifeAreas: "Livsområder",
     updateLifeArea: "Opdater",
     lastUpdated: "Sidst opdateret",
+    update: "Opdater",
+    reflect: "Reflekter",
     notYetAnswered: "Ikke besvaret endnu",
     work: "Arbejde/Karriere",
     relationships: "Relationer/Familie",
