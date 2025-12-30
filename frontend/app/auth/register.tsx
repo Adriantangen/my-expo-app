@@ -483,13 +483,14 @@ const styles = StyleSheet.create({
     marginLeft: 12,
   },
   termsContainer: {
-    marginBottom: 16,
-    marginTop: 8,
+    marginBottom: 20,
+    marginTop: 12,
+    paddingHorizontal: 4,
   },
   checkboxRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginBottom: 12,
+    marginBottom: 14,
     flexWrap: 'wrap',
   },
   checkboxTouchable: {
@@ -497,12 +498,12 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   checkbox: {
-    width: 22,
-    height: 22,
+    width: 24,
+    height: 24,
     borderRadius: 6,
     borderWidth: 2,
     borderColor: '#8b9dc3',
-    marginRight: 12,
+    marginRight: 10,
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -511,7 +512,6 @@ const styles = StyleSheet.create({
     borderColor: '#7c9a92',
   },
   checkboxLabel: {
-    flex: 1,
     color: '#8b9dc3',
     fontSize: 14,
     lineHeight: 20,
@@ -520,6 +520,7 @@ const styles = StyleSheet.create({
     color: '#7c9a92',
     fontWeight: '600',
     textDecorationLine: 'underline',
+    fontSize: 14,
   },
   appleButton: {
     width: '100%',
