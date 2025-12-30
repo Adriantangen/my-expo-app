@@ -2289,6 +2289,7 @@ export const translations = {
     entrySaved: "Inlägg sparat!",
     summary: "Sammanfattning",
     lifeOverview: "Livsöversikt",
+    reflectOnLifeAreas: "Reflektera över olika områden i ditt liv",
     lifeAreas: "Livsområden",
     updateLifeArea: "Uppdatera",
     lastUpdated: "Senast uppdaterad",
