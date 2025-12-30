@@ -483,6 +483,22 @@ export const GAME_CATEGORIES: GameCategory[] = [
     color: '#7B9E87',
     questions: selfcareQuestions,
   },
+  {
+    id: 'coping',
+    title: 'Mestring',
+    description: 'Strategier for å håndtere utfordringer og stress',
+    icon: 'shield-checkmark',
+    color: '#5E9EB5',
+    questions: copingQuestions,
+  },
+  {
+    id: 'relationships',
+    title: 'Relasjoner',
+    description: 'Forstå og forbedre dine relasjoner',
+    icon: 'people',
+    color: '#FF8FAB',
+    questions: relationshipsQuestions,
+  },
 ];
 
 // ============================================
