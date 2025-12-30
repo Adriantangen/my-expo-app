@@ -41,9 +41,11 @@ export default function TabLayout() {
         tabBarActiveTintColor: colors.text.primary,
         tabBarInactiveTintColor: '#6B8A73',
         tabBarLabelStyle: {
-          fontSize: 10,
+          fontSize: 9,
           fontWeight: typography.weights.semibold,
           marginTop: 4,
+          maxWidth: 60,
+          textAlign: 'center',
         },
       }}
     >
