@@ -83,8 +83,9 @@ export default function HomeScreen() {
     longestStreak: 0,
   });
   const [isRefreshing, setIsRefreshing] = useState(false);
-  const [dailyQuote] = useState(getDailyQuote());
-  const [greeting] = useState(() => getGreeting(user?.name || ''));
+  const dailyQuoteKey = getDailyQuoteKey();
+  const dailyQuote = t(dailyQuoteKey) || t('dailyQuote1');
+  const greeting = getGreeting(user?.name || '', t);
 
   useEffect(() => {
     fetchEntries();
