@@ -318,6 +318,7 @@ const styles = StyleSheet.create({
   title: {
     fontSize: typography.sizes['2xl'],
     fontWeight: typography.weights.bold,
+    fontFamily: fontFamilies.heading,
     color: colors.text.primary,
     marginBottom: spacing.xs,
   },
