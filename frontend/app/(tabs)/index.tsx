@@ -142,13 +142,20 @@ export default function HomeScreen() {
     fetchEntries();
     fetchJournalStats();
     loadAvatar();
-  }, []);
+  }, [user]);
 
   const loadAvatar = async () => {
+    if (!user?.user_id) return;
     try {
-      const savedAvatarUrl = await AsyncStorage.getItem('user_avatar_url');
-      if (savedAvatarUrl) {
-        setAvatarUrl(savedAvatarUrl);
+      // First check if user has avatar from backend (in user.picture)
+      if (user.picture) {
+        setAvatarUrl(user.picture);
+      } else {
+        // Fallback to local storage with user-specific key
+        const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.user_id}`);
+        if (savedAvatarUrl) {
+          setAvatarUrl(savedAvatarUrl);
+        }
       }
     } catch (e) {
       console.log('Failed to load avatar:', e);
