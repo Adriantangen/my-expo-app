@@ -638,6 +638,55 @@ const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
   },
+  // Celebration overlay
+  celebrationOverlay: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: 'rgba(0,0,0,0.7)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    zIndex: 100,
+  },
+  celebrationCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.xl,
+    alignItems: 'center',
+    margin: spacing.xl,
+    ...shadows.lg,
+  },
+  celebrationEmoji: {
+    fontSize: 48,
+    marginBottom: spacing.md,
+  },
+  celebrationBadge: {
+    width: 80,
+    height: 80,
+    borderRadius: 40,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.md,
+  },
+  celebrationTitle: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginBottom: spacing.xs,
+  },
+  celebrationBadgeName: {
+    fontSize: typography.sizes.xl,
+    fontWeight: typography.weights.bold,
+    fontFamily: fontFamilies.heading,
+    color: colors.text.primary,
+    marginBottom: spacing.sm,
+  },
+  celebrationDescription: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    textAlign: 'center',
+  },
   header: {
     flexDirection: 'row',
     justifyContent: 'space-between',
@@ -646,9 +695,29 @@ const styles = StyleSheet.create({
     paddingTop: spacing.base,
     paddingBottom: spacing.md,
   },
+  headerButtons: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+  },
+  badgeButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#FEF0E6',
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.full,
+    gap: spacing.xs,
+  },
+  badgeCount: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
+    color: colors.accent.warm,
+  },
   title: {
     fontSize: typography.sizes['2xl'],
     fontWeight: typography.weights.bold,
+    fontFamily: fontFamilies.heading,
     color: colors.text.primary,
   },
   addButton: {
@@ -659,6 +728,137 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     ...shadows.md,
+  },
+  // Badges Modal
+  badgesModalContainer: {
+    flex: 1,
+    backgroundColor: colors.background.primary,
+  },
+  badgesModalHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    padding: spacing.lg,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.ui.border,
+  },
+  badgesModalTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    fontFamily: fontFamilies.headingMedium,
+    color: colors.text.primary,
+  },
+  badgesGrid: {
+    flex: 1,
+    padding: spacing.lg,
+  },
+  badgesSectionTitle: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.secondary,
+    marginBottom: spacing.md,
+    textTransform: 'uppercase',
+    letterSpacing: 0.5,
+  },
+  badgesRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.md,
+  },
+  badgeItem: {
+    width: '30%',
+    alignItems: 'center',
+    marginBottom: spacing.lg,
+  },
+  badgeIcon: {
+    width: 64,
+    height: 64,
+    borderRadius: 32,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.sm,
+  },
+  badgeIconLocked: {
+    opacity: 0.5,
+  },
+  badgeTitle: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+    textAlign: 'center',
+    marginBottom: spacing.xs,
+  },
+  badgeTitleLocked: {
+    color: colors.text.tertiary,
+  },
+  badgeDescription: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    textAlign: 'center',
+  },
+  // Time badge for goals
+  timeBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: borderRadius.full,
+    backgroundColor: colors.background.secondary,
+    gap: spacing.xs,
+    marginLeft: spacing.sm,
+  },
+  timeBadgeUrgent: {
+    backgroundColor: '#FEE8E5',
+  },
+  timeBadgeText: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+  },
+  timeBadgeTextUrgent: {
+    color: '#E07B67',
+    fontWeight: typography.weights.medium,
+  },
+  // Duration selector
+  durationSelector: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.sm,
+  },
+  durationOption: {
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.md,
+    backgroundColor: colors.background.card,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+  },
+  durationOptionActive: {
+    backgroundColor: colors.accent.tertiary,
+    borderColor: colors.accent.primary,
+  },
+  durationOptionText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+  },
+  durationOptionTextActive: {
+    color: colors.accent.primary,
+    fontWeight: typography.weights.semibold,
+  },
+  // Flexibility note
+  flexibilityNote: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    backgroundColor: colors.accent.tertiary,
+    borderRadius: borderRadius.md,
+    padding: spacing.base,
+    marginTop: spacing.xl,
+    gap: spacing.sm,
+  },
+  flexibilityNoteText: {
+    flex: 1,
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
   progressCard: {
     marginHorizontal: spacing.lg,
