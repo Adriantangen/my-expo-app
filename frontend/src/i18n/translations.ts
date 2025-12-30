@@ -1614,6 +1614,7 @@ export const translations = {
     entrySaved: "Запись сохранена!",
     summary: "Итог",
     lifeOverview: "Обзор жизни",
+    reflectOnLifeAreas: "Размышляйте о разных сферах вашей жизни",
     lifeAreas: "Сферы жизни",
     updateLifeArea: "Обновить",
     lastUpdated: "Последнее обновление",
