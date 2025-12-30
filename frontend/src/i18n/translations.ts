@@ -2053,6 +2053,7 @@ export const translations = {
     myGoals: "Mina mål",
     myBadges: "Mina märken",
     understanding: "Förståelse",
+    learnShort: "Lär",
     myNotes: "Mina anteckningar",
     settings: "Inställningar",
     hi: "Hej",
