@@ -16,7 +16,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
-import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
+import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
@@ -28,6 +28,24 @@ const GOAL_CATEGORIES = [
   { id: 'relationships', icon: 'people', color: '#FF8FAB' },
 ];
 
+// Duration options for goals
+const DURATION_OPTIONS = [
+  { id: 'week', days: 7, label: '1 uke' },
+  { id: 'month', days: 30, label: '1 måned' },
+  { id: 'quarter', days: 90, label: '3 måneder' },
+  { id: 'halfyear', days: 180, label: '6 måneder' },
+];
+
+// Badge types
+const BADGES = [
+  { id: 'first_goal', icon: 'flag', color: '#F5B041', title: 'Første steg', description: 'Du satte ditt første mål!' },
+  { id: 'streak_7', icon: 'flame', color: '#FF6B35', title: '7-dagers streak', description: '7 dager på rad med fremgang' },
+  { id: 'five_goals', icon: 'ribbon', color: '#9B8AC4', title: 'Målbevisst', description: 'Fullført 5 mål' },
+  { id: 'ten_goals', icon: 'trophy', color: '#F5B041', title: 'Mesteren', description: 'Fullført 10 mål' },
+  { id: 'health_hero', icon: 'heart', color: '#E07B67', title: 'Helsehelt', description: '3 helsemål fullført' },
+  { id: 'consistency', icon: 'star', color: '#5E9EB5', title: 'Konsistent', description: 'Logget fremgang 30 dager' },
+];
+
 interface Goal {
   id: string;
   title: string;
@@ -35,6 +53,16 @@ interface Goal {
   category: string;
   completed: boolean;
   created_at: string;
+  duration_days?: number;
+  target_date?: string;
+  progress_logs?: string[];
+  frequency?: string;
+  frequency_target?: number;
+}
+
+interface Badge {
+  id: string;
+  earned_at: string;
 }
 
 export default function GoalsScreen() {
@@ -43,13 +71,23 @@ export default function GoalsScreen() {
   const [goals, setGoals] = useState<Goal[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [showAddModal, setShowAddModal] = useState(false);
+  const [showBadgesModal, setShowBadgesModal] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState('personal');
   const [newGoalTitle, setNewGoalTitle] = useState('');
   const [newGoalDescription, setNewGoalDescription] = useState('');
+  const [newGoalDuration, setNewGoalDuration] = useState<string | null>(null);
+  const [newGoalFrequency, setNewGoalFrequency] = useState<string | null>(null);
   const [filter, setFilter] = useState<string | null>(null);
+  const [earnedBadges, setEarnedBadges] = useState<Badge[]>([]);
+  const [showCelebration, setShowCelebration] = useState(false);
+  const [celebrationBadge, setCelebrationBadge] = useState<typeof BADGES[0] | null>(null);
 
   useEffect(() => {
     fetchGoals();
+    // Simulate earned badges (would come from backend)
+    setEarnedBadges([
+      { id: 'first_goal', earned_at: new Date().toISOString() },
+    ]);
   }, []);
 
   const fetchGoals = async () => {
@@ -71,8 +109,41 @@ export default function GoalsScreen() {
     }
   };
 
+  const checkAndAwardBadges = (updatedGoals: Goal[]) => {
+    const completedCount = updatedGoals.filter(g => g.completed).length;
+    const newBadges: Badge[] = [...earnedBadges];
+    
+    // Check for "5 goals" badge
+    if (completedCount >= 5 && !earnedBadges.find(b => b.id === 'five_goals')) {
+      const badge = BADGES.find(b => b.id === 'five_goals')!;
+      newBadges.push({ id: 'five_goals', earned_at: new Date().toISOString() });
+      setCelebrationBadge(badge);
+      setShowCelebration(true);
+      setTimeout(() => setShowCelebration(false), 3000);
+    }
+    
+    // Check for "10 goals" badge
+    if (completedCount >= 10 && !earnedBadges.find(b => b.id === 'ten_goals')) {
+      const badge = BADGES.find(b => b.id === 'ten_goals')!;
+      newBadges.push({ id: 'ten_goals', earned_at: new Date().toISOString() });
+      setCelebrationBadge(badge);
+      setShowCelebration(true);
+      setTimeout(() => setShowCelebration(false), 3000);
+    }
+    
+    setEarnedBadges(newBadges);
+  };
+
   const addGoal = async () => {
     if (!newGoalTitle.trim()) return;
+
+    const durationDays = newGoalDuration 
+      ? DURATION_OPTIONS.find(d => d.id === newGoalDuration)?.days 
+      : undefined;
+    
+    const targetDate = durationDays 
+      ? new Date(Date.now() + durationDays * 24 * 60 * 60 * 1000).toISOString()
+      : undefined;
 
     try {
       const response = await fetch(`${BACKEND_URL}/api/goals`, {
@@ -85,16 +156,27 @@ export default function GoalsScreen() {
           title: newGoalTitle.trim(),
           description: newGoalDescription.trim() || null,
           category: selectedCategory,
+          duration_days: durationDays,
+          target_date: targetDate,
+          frequency: newGoalFrequency,
         }),
       });
 
       if (response.ok) {
         const newGoal = await response.json();
-        setGoals([newGoal, ...goals]);
-        setShowAddModal(false);
-        setNewGoalTitle('');
-        setNewGoalDescription('');
-        setSelectedCategory('personal');
+        const updatedGoals = [newGoal, ...goals];
+        setGoals(updatedGoals);
+        
+        // Check for first goal badge
+        if (goals.length === 0 && !earnedBadges.find(b => b.id === 'first_goal')) {
+          const badge = BADGES.find(b => b.id === 'first_goal')!;
+          setEarnedBadges([...earnedBadges, { id: 'first_goal', earned_at: new Date().toISOString() }]);
+          setCelebrationBadge(badge);
+          setShowCelebration(true);
+          setTimeout(() => setShowCelebration(false), 3000);
+        }
+        
+        resetModalState();
       }
     } catch (e) {
       console.log('Failed to add goal:', e);
@@ -106,13 +188,21 @@ export default function GoalsScreen() {
         category: selectedCategory,
         completed: false,
         created_at: new Date().toISOString(),
+        duration_days: durationDays,
+        target_date: targetDate,
       };
       setGoals([localGoal, ...goals]);
-      setShowAddModal(false);
-      setNewGoalTitle('');
-      setNewGoalDescription('');
-      setSelectedCategory('personal');
+      resetModalState();
     }
+  };
+
+  const resetModalState = () => {
+    setShowAddModal(false);
+    setNewGoalTitle('');
+    setNewGoalDescription('');
+    setSelectedCategory('personal');
+    setNewGoalDuration(null);
+    setNewGoalFrequency(null);
   };
 
   const toggleGoalComplete = async (goalId: string) => {
@@ -123,6 +213,11 @@ export default function GoalsScreen() {
       g.id === goalId ? { ...g, completed: !g.completed } : g
     );
     setGoals(updatedGoals);
+    
+    // Check for new badges when completing a goal
+    if (!goal.completed) {
+      checkAndAwardBadges(updatedGoals);
+    }
 
     try {
       await fetch(`${BACKEND_URL}/api/goals/${goalId}`, {
@@ -165,6 +260,14 @@ export default function GoalsScreen() {
     );
   };
 
+  const getDaysRemaining = (targetDate?: string) => {
+    if (!targetDate) return null;
+    const target = new Date(targetDate);
+    const now = new Date();
+    const diff = Math.ceil((target.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
+    return diff;
+  };
+
   const filteredGoals = filter
     ? goals.filter(g => g.category === filter)
     : goals;
@@ -178,16 +281,40 @@ export default function GoalsScreen() {
 
   return (
     <SafeAreaView style={styles.container}>
+      {/* Celebration Overlay */}
+      {showCelebration && celebrationBadge && (
+        <View style={styles.celebrationOverlay}>
+          <View style={styles.celebrationCard}>
+            <Text style={styles.celebrationEmoji}>🎉</Text>
+            <View style={[styles.celebrationBadge, { backgroundColor: celebrationBadge.color }]}>
+              <Ionicons name={celebrationBadge.icon as any} size={40} color="#FFF" />
+            </View>
+            <Text style={styles.celebrationTitle}>{t('newBadge') || 'Ny badge!'}</Text>
+            <Text style={styles.celebrationBadgeName}>{celebrationBadge.title}</Text>
+            <Text style={styles.celebrationDescription}>{celebrationBadge.description}</Text>
+          </View>
+        </View>
+      )}
+
       <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
         {/* Header */}
         <View style={styles.header}>
           <Text style={styles.title}>{t('goals')}</Text>
-          <TouchableOpacity
-            style={styles.addButton}
-            onPress={() => setShowAddModal(true)}
-          >
-            <Ionicons name="add" size={24} color={colors.text.inverse} />
-          </TouchableOpacity>
+          <View style={styles.headerButtons}>
+            <TouchableOpacity
+              style={styles.badgeButton}
+              onPress={() => setShowBadgesModal(true)}
+            >
+              <Ionicons name="trophy" size={20} color={colors.accent.warm} />
+              <Text style={styles.badgeCount}>{earnedBadges.length}</Text>
+            </TouchableOpacity>
+            <TouchableOpacity
+              style={styles.addButton}
+              onPress={() => setShowAddModal(true)}
+            >
+              <Ionicons name="add" size={24} color={colors.text.inverse} />
+            </TouchableOpacity>
+          </View>
         </View>
 
         {/* Progress Card */}
@@ -275,6 +402,7 @@ export default function GoalsScreen() {
           <View style={styles.goalsList}>
             {filteredGoals.map((goal) => {
               const categoryInfo = getCategoryInfo(goal.category);
+              const daysRemaining = getDaysRemaining(goal.target_date);
               return (
                 <TouchableOpacity
                   key={goal.id}
@@ -314,6 +442,24 @@ export default function GoalsScreen() {
                           {t(goal.category + 'Goals')}
                         </Text>
                       </View>
+                      {daysRemaining !== null && !goal.completed && (
+                        <View style={[
+                          styles.timeBadge,
+                          daysRemaining <= 7 && styles.timeBadgeUrgent,
+                        ]}>
+                          <Ionicons 
+                            name="time-outline" 
+                            size={12} 
+                            color={daysRemaining <= 7 ? '#E07B67' : colors.text.tertiary} 
+                          />
+                          <Text style={[
+                            styles.timeBadgeText,
+                            daysRemaining <= 7 && styles.timeBadgeTextUrgent,
+                          ]}>
+                            {daysRemaining > 0 ? `${daysRemaining}d` : t('today')}
+                          </Text>
+                        </View>
+                      )}
                     </View>
                   </View>
                 </TouchableOpacity>
@@ -322,6 +468,55 @@ export default function GoalsScreen() {
           </View>
         )}
       </ScrollView>
+
+      {/* Badges Modal */}
+      <Modal
+        visible={showBadgesModal}
+        animationType="slide"
+        presentationStyle="pageSheet"
+        onRequestClose={() => setShowBadgesModal(false)}
+      >
+        <SafeAreaView style={styles.badgesModalContainer}>
+          <View style={styles.badgesModalHeader}>
+            <TouchableOpacity onPress={() => setShowBadgesModal(false)}>
+              <Ionicons name="close" size={24} color={colors.text.primary} />
+            </TouchableOpacity>
+            <Text style={styles.badgesModalTitle}>{t('yourBadges') || 'Dine badges'}</Text>
+            <View style={{ width: 24 }} />
+          </View>
+          
+          <ScrollView style={styles.badgesGrid}>
+            <Text style={styles.badgesSectionTitle}>{t('earnedBadges') || 'Opptjente badges'}</Text>
+            <View style={styles.badgesRow}>
+              {BADGES.map((badge) => {
+                const isEarned = earnedBadges.find(b => b.id === badge.id);
+                return (
+                  <View key={badge.id} style={styles.badgeItem}>
+                    <View style={[
+                      styles.badgeIcon,
+                      { backgroundColor: isEarned ? badge.color : colors.background.secondary },
+                      !isEarned && styles.badgeIconLocked,
+                    ]}>
+                      <Ionicons 
+                        name={isEarned ? badge.icon as any : 'lock-closed'} 
+                        size={28} 
+                        color={isEarned ? '#FFF' : colors.text.tertiary} 
+                      />
+                    </View>
+                    <Text style={[
+                      styles.badgeTitle,
+                      !isEarned && styles.badgeTitleLocked,
+                    ]}>
+                      {badge.title}
+                    </Text>
+                    <Text style={styles.badgeDescription}>{badge.description}</Text>
+                  </View>
+                );
+              })}
+            </View>
+          </ScrollView>
+        </SafeAreaView>
+      </Modal>
 
       {/* Add Goal Modal */}
       <Modal
@@ -397,6 +592,36 @@ export default function GoalsScreen() {
                 numberOfLines={4}
                 textAlignVertical="top"
               />
+
+              {/* Duration Selection */}
+              <Text style={styles.inputLabel}>{t('goalDuration') || 'Varighet (valgfritt)'}</Text>
+              <View style={styles.durationSelector}>
+                {DURATION_OPTIONS.map((option) => (
+                  <TouchableOpacity
+                    key={option.id}
+                    style={[
+                      styles.durationOption,
+                      newGoalDuration === option.id && styles.durationOptionActive,
+                    ]}
+                    onPress={() => setNewGoalDuration(newGoalDuration === option.id ? null : option.id)}
+                  >
+                    <Text style={[
+                      styles.durationOptionText,
+                      newGoalDuration === option.id && styles.durationOptionTextActive,
+                    ]}>
+                      {option.label}
+                    </Text>
+                  </TouchableOpacity>
+                ))}
+              </View>
+
+              {/* Flexibility note */}
+              <View style={styles.flexibilityNote}>
+                <Ionicons name="information-circle-outline" size={18} color={colors.accent.primary} />
+                <Text style={styles.flexibilityNoteText}>
+                  {t('goalFlexibilityNote') || 'Husk: Du kan alltid justere eller pause målet ditt. Fokuser på fremgang, ikke perfeksjon!'}
+                </Text>
+              </View>
             </ScrollView>
           </SafeAreaView>
         </KeyboardAvoidingView>
