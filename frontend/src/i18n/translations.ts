@@ -1839,6 +1839,7 @@ export const translations = {
     entrySaved: "تم حفظ الإدخال!",
     summary: "ملخص",
     lifeOverview: "نظرة على الحياة",
+    reflectOnLifeAreas: "فكر في مختلف مجالات حياتك",
     lifeAreas: "مجالات الحياة",
     updateLifeArea: "تحديث المجال",
     lastUpdated: "آخر تحديث",
