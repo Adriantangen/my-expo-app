@@ -1773,6 +1773,7 @@ export const translations = {
     // Navigation
     home: "الرئيسية",
     today: "اليوم",
+    totalReflections: "إجمالي التأملات",
     life: "الحياة",
     chat: "محادثة",
     diary: "يوميات",
