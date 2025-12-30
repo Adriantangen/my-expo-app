@@ -517,6 +517,18 @@ async def update_profile(update_data: UserUpdate, current_user: User = Depends(r
     user_doc = await db.users.find_one({"user_id": current_user.user_id}, {"_id": 0})
     return User(**user_doc)
 
+class AvatarUpdate(BaseModel):
+    avatar_url: str
+
+@api_router.put("/user/avatar")
+async def update_avatar(avatar_data: AvatarUpdate, current_user: User = Depends(require_auth)):
+    """Update user's avatar URL"""
+    await db.users.update_one(
+        {"user_id": current_user.user_id},
+        {"$set": {"picture": avatar_data.avatar_url}}
+    )
+    return {"success": True, "avatar_url": avatar_data.avatar_url}
+
 # ==================== DIARY ENDPOINTS ====================
 
 @api_router.post("/diary", response_model=DiaryEntry)
