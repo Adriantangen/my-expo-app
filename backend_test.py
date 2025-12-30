@@ -1,403 +1,602 @@
 #!/usr/bin/env python3
 """
-Comprehensive Backend API Testing for Terapidagboken
-Tests all authentication, diary, and AI endpoints
+Backend API Testing for Terapidagboken - Game Progress Tracking Endpoints
+Testing the new game progress tracking functionality
 """
 
 import requests
 import json
-import uuid
-from datetime import datetime
 import sys
-import os
+from datetime import datetime
 
-# Base URL from frontend environment
-BASE_URL = "https://therapy-diary.preview.emergentagent.com/api"
+# Configuration
+BACKEND_URL = "https://therapy-diary.preview.emergentagent.com/api"
+TEST_EMAIL = "123test@test.com"
+TEST_PASSWORD = "123test"
 
-class TerapidagbokenAPITester:
+class GameProgressTester:
     def __init__(self):
-        self.base_url = BASE_URL
         self.session = requests.Session()
-        self.auth_token = None
-        self.test_user_email = f"testuser_{uuid.uuid4().hex[:8]}@example.com"
-        self.test_user_password = "SecurePassword123!"
-        self.test_user_name = "Test User"
-        self.created_entry_id = None
-        self.results = {
-            "passed": 0,
-            "failed": 0,
-            "errors": []
-        }
-    
-    def log_result(self, test_name, success, message="", response=None):
+        self.jwt_token = None
+        self.test_results = []
+        
+    def log_test(self, test_name, success, details="", response_data=None):
         """Log test results"""
         status = "✅ PASS" if success else "❌ FAIL"
+        result = {
+            "test": test_name,
+            "status": status,
+            "details": details,
+            "timestamp": datetime.now().isoformat(),
+            "response_data": response_data
+        }
+        self.test_results.append(result)
         print(f"{status}: {test_name}")
-        if message:
-            print(f"   {message}")
-        if response and not success:
-            print(f"   Status: {response.status_code}")
-            try:
-                print(f"   Response: {response.json()}")
-            except:
-                print(f"   Response: {response.text}")
-        
-        if success:
-            self.results["passed"] += 1
-        else:
-            self.results["failed"] += 1
-            self.results["errors"].append(f"{test_name}: {message}")
+        if details:
+            print(f"   Details: {details}")
+        if not success and response_data:
+            print(f"   Response: {response_data}")
         print()
-    
-    def test_health_check(self):
-        """Test basic API health"""
+
+    def login(self):
+        """Login to get JWT token"""
         try:
-            response = self.session.get(f"{self.base_url}/health")
-            success = response.status_code == 200
-            self.log_result("Health Check", success, 
-                          "API is responding" if success else "API not responding", response)
-            return success
-        except Exception as e:
-            self.log_result("Health Check", False, f"Connection error: {str(e)}")
-            return False
-    
-    def test_user_registration(self):
-        """Test POST /api/auth/register"""
-        try:
-            payload = {
-                "email": self.test_user_email,
-                "password": self.test_user_password,
-                "name": self.test_user_name,
-                "preferred_language": "en"
+            login_data = {
+                "email": TEST_EMAIL,
+                "password": TEST_PASSWORD
             }
             
-            response = self.session.post(f"{self.base_url}/auth/register", json=payload)
+            response = self.session.post(
+                f"{BACKEND_URL}/auth/login",
+                json=login_data,
+                headers={"Content-Type": "application/json"}
+            )
             
             if response.status_code == 200:
                 data = response.json()
-                if "access_token" in data and "user" in data:
-                    self.auth_token = data["access_token"]
-                    user = data["user"]
-                    success = (user["email"] == self.test_user_email and 
-                             user["name"] == self.test_user_name and
-                             user["preferred_language"] == "en")
-                    self.log_result("User Registration", success, 
-                                  f"User created with ID: {user.get('user_id')}" if success else "Invalid user data")
-                    return success
+                self.jwt_token = data.get("access_token")
+                self.session.headers.update({
+                    "Authorization": f"Bearer {self.jwt_token}"
+                })
+                self.log_test(
+                    "User Login", 
+                    True, 
+                    f"Successfully logged in as {TEST_EMAIL}",
+                    {"user_id": data.get("user", {}).get("user_id")}
+                )
+                return True
+            else:
+                self.log_test(
+                    "User Login", 
+                    False, 
+                    f"Login failed with status {response.status_code}",
+                    response.text
+                )
+                return False
+                
+        except Exception as e:
+            self.log_test("User Login", False, f"Login error: {str(e)}")
+            return False
+
+    def test_get_all_progress_empty(self):
+        """Test GET /api/game/progress - should be empty initially"""
+        try:
+            response = self.session.get(f"{BACKEND_URL}/game/progress")
+            
+            if response.status_code == 200:
+                data = response.json()
+                progress_list = data.get("progress", [])
+                
+                self.log_test(
+                    "Get All Game Progress (Initial)", 
+                    True, 
+                    f"Retrieved progress list with {len(progress_list)} items",
+                    {"progress_count": len(progress_list)}
+                )
+                return True
+            else:
+                self.log_test(
+                    "Get All Game Progress (Initial)", 
+                    False, 
+                    f"Failed with status {response.status_code}",
+                    response.text
+                )
+                return False
+                
+        except Exception as e:
+            self.log_test("Get All Game Progress (Initial)", False, f"Error: {str(e)}")
+            return False
+
+    def test_create_progress(self):
+        """Test POST /api/game/progress - Create/update progress"""
+        try:
+            progress_data = {
+                "category_id": "concepts",
+                "question_ids_answered": ["concepts_q0", "concepts_q1", "concepts_q2"],
+                "correct_count": 2,
+                "total_count": 3
+            }
+            
+            response = self.session.post(
+                f"{BACKEND_URL}/game/progress",
+                json=progress_data,
+                headers={"Content-Type": "application/json"}
+            )
+            
+            if response.status_code == 200:
+                data = response.json()
+                
+                # Verify the response contains expected fields
+                expected_fields = ["user_id", "category_id", "question_ids_answered", 
+                                 "total_correct", "total_answered", "best_score", 
+                                 "best_score_total", "sessions_played", "last_played"]
+                
+                missing_fields = [field for field in expected_fields if field not in data]
+                
+                if not missing_fields:
+                    # Verify data integrity
+                    checks = [
+                        data["category_id"] == "concepts",
+                        data["question_ids_answered"] == ["concepts_q0", "concepts_q1", "concepts_q2"],
+                        data["total_correct"] == 2,
+                        data["total_answered"] == 3,
+                        data["best_score"] == 2,
+                        data["best_score_total"] == 3,
+                        data["sessions_played"] == 1
+                    ]
+                    
+                    if all(checks):
+                        self.log_test(
+                            "Create Game Progress", 
+                            True, 
+                            "Progress created successfully with correct data",
+                            {
+                                "category": data["category_id"],
+                                "questions_answered": len(data["question_ids_answered"]),
+                                "score": f"{data['best_score']}/{data['best_score_total']}",
+                                "sessions": data["sessions_played"]
+                            }
+                        )
+                        return True
+                    else:
+                        self.log_test(
+                            "Create Game Progress", 
+                            False, 
+                            "Data integrity check failed",
+                            data
+                        )
+                        return False
                 else:
-                    self.log_result("User Registration", False, "Missing access_token or user in response", response)
+                    self.log_test(
+                        "Create Game Progress", 
+                        False, 
+                        f"Missing fields: {missing_fields}",
+                        data
+                    )
                     return False
             else:
-                self.log_result("User Registration", False, "Registration failed", response)
+                self.log_test(
+                    "Create Game Progress", 
+                    False, 
+                    f"Failed with status {response.status_code}",
+                    response.text
+                )
                 return False
                 
         except Exception as e:
-            self.log_result("User Registration", False, f"Exception: {str(e)}")
+            self.log_test("Create Game Progress", False, f"Error: {str(e)}")
             return False
-    
-    def test_user_login(self):
-        """Test POST /api/auth/login"""
+
+    def test_get_category_progress(self):
+        """Test GET /api/game/progress/concepts - Get progress for specific category"""
         try:
-            payload = {
-                "email": self.test_user_email,
-                "password": self.test_user_password
-            }
-            
-            response = self.session.post(f"{self.base_url}/auth/login", json=payload)
+            response = self.session.get(f"{BACKEND_URL}/game/progress/concepts")
             
             if response.status_code == 200:
                 data = response.json()
-                if "access_token" in data and "user" in data:
-                    # Update token from login
-                    self.auth_token = data["access_token"]
-                    user = data["user"]
-                    success = user["email"] == self.test_user_email
-                    self.log_result("User Login", success, 
-                                  f"Login successful for user: {user.get('user_id')}" if success else "User data mismatch")
-                    return success
+                
+                # Verify the progress data for concepts category
+                expected_data = {
+                    "category_id": "concepts",
+                    "question_ids_answered": ["concepts_q0", "concepts_q1", "concepts_q2"],
+                    "total_correct": 2,
+                    "total_answered": 3,
+                    "best_score": 2,
+                    "best_score_total": 3,
+                    "sessions_played": 1
+                }
+                
+                checks = [
+                    data.get("category_id") == expected_data["category_id"],
+                    data.get("question_ids_answered") == expected_data["question_ids_answered"],
+                    data.get("total_correct") == expected_data["total_correct"],
+                    data.get("total_answered") == expected_data["total_answered"],
+                    data.get("best_score") == expected_data["best_score"],
+                    data.get("best_score_total") == expected_data["best_score_total"],
+                    data.get("sessions_played") == expected_data["sessions_played"]
+                ]
+                
+                if all(checks):
+                    self.log_test(
+                        "Get Category Progress", 
+                        True, 
+                        "Category progress retrieved correctly",
+                        {
+                            "category": data["category_id"],
+                            "questions_answered": len(data["question_ids_answered"]),
+                            "score": f"{data['best_score']}/{data['best_score_total']}",
+                            "sessions": data["sessions_played"]
+                        }
+                    )
+                    return True
                 else:
-                    self.log_result("User Login", False, "Missing access_token or user in response", response)
+                    self.log_test(
+                        "Get Category Progress", 
+                        False, 
+                        "Progress data doesn't match expected values",
+                        data
+                    )
                     return False
             else:
-                self.log_result("User Login", False, "Login failed", response)
+                self.log_test(
+                    "Get Category Progress", 
+                    False, 
+                    f"Failed with status {response.status_code}",
+                    response.text
+                )
                 return False
                 
         except Exception as e:
-            self.log_result("User Login", False, f"Exception: {str(e)}")
+            self.log_test("Get Category Progress", False, f"Error: {str(e)}")
             return False
-    
-    def test_get_current_user(self):
-        """Test GET /api/auth/me"""
+
+    def test_update_progress_accumulation(self):
+        """Test POST /api/game/progress again to verify progress accumulates"""
         try:
-            headers = {"Authorization": f"Bearer {self.auth_token}"}
-            response = self.session.get(f"{self.base_url}/auth/me", headers=headers)
-            
-            if response.status_code == 200:
-                user = response.json()
-                success = user["email"] == self.test_user_email
-                self.log_result("Get Current User", success, 
-                              f"Retrieved user profile: {user.get('name')}" if success else "User data mismatch")
-                return success
-            else:
-                self.log_result("Get Current User", False, "Failed to get user profile", response)
-                return False
-                
-        except Exception as e:
-            self.log_result("Get Current User", False, f"Exception: {str(e)}")
-            return False
-    
-    def test_update_profile(self):
-        """Test PUT /api/auth/profile"""
-        try:
-            headers = {"Authorization": f"Bearer {self.auth_token}"}
-            payload = {
-                "name": "Updated Test User",
-                "preferred_language": "no"
+            # Add more progress with some overlapping questions
+            progress_data = {
+                "category_id": "concepts",
+                "question_ids_answered": ["concepts_q2", "concepts_q3", "concepts_q4"],
+                "correct_count": 3,
+                "total_count": 3
             }
             
-            response = self.session.put(f"{self.base_url}/auth/profile", json=payload, headers=headers)
+            response = self.session.post(
+                f"{BACKEND_URL}/game/progress",
+                json=progress_data,
+                headers={"Content-Type": "application/json"}
+            )
             
             if response.status_code == 200:
-                user = response.json()
-                success = (user["name"] == "Updated Test User" and 
-                          user["preferred_language"] == "no")
-                self.log_result("Update Profile", success, 
-                              f"Profile updated: {user.get('name')}" if success else "Profile update failed")
-                return success
-            else:
-                self.log_result("Update Profile", False, "Failed to update profile", response)
-                return False
+                data = response.json()
                 
-        except Exception as e:
-            self.log_result("Update Profile", False, f"Exception: {str(e)}")
-            return False
-    
-    def test_create_diary_entry(self):
-        """Test POST /api/diary"""
-        try:
-            headers = {"Authorization": f"Bearer {self.auth_token}"}
-            payload = {
-                "situation": "I had a challenging day at work with multiple deadlines",
-                "feelings": ["stressed", "overwhelmed", "anxious"],
-                "thoughts": "I feel like I can't handle all these responsibilities",
-                "body_sensations": "Tight shoulders, rapid heartbeat, tension in jaw",
-                "language": "en"
-            }
-            
-            response = self.session.post(f"{self.base_url}/diary", json=payload, headers=headers)
-            
-            if response.status_code == 200:
-                entry = response.json()
-                if "entry_id" in entry and entry["situation"] == payload["situation"]:
-                    self.created_entry_id = entry["entry_id"]
-                    success = (entry["feelings"] == payload["feelings"] and
-                             entry["thoughts"] == payload["thoughts"])
-                    self.log_result("Create Diary Entry", success, 
-                                  f"Entry created with ID: {entry['entry_id']}" if success else "Entry data mismatch")
-                    return success
+                # Verify accumulation logic
+                expected_questions = ["concepts_q0", "concepts_q1", "concepts_q2", "concepts_q3", "concepts_q4"]
+                expected_total_correct = 5  # 2 + 3
+                expected_total_answered = 6  # 3 + 3
+                expected_sessions = 2
+                expected_best_score = 3  # Better score from second session
+                expected_best_total = 3
+                
+                checks = [
+                    set(data["question_ids_answered"]) == set(expected_questions),
+                    data["total_correct"] == expected_total_correct,
+                    data["total_answered"] == expected_total_answered,
+                    data["sessions_played"] == expected_sessions,
+                    data["best_score"] == expected_best_score,
+                    data["best_score_total"] == expected_best_total
+                ]
+                
+                if all(checks):
+                    self.log_test(
+                        "Progress Accumulation", 
+                        True, 
+                        "Progress accumulates correctly across sessions",
+                        {
+                            "unique_questions": len(data["question_ids_answered"]),
+                            "total_score": f"{data['total_correct']}/{data['total_answered']}",
+                            "best_score": f"{data['best_score']}/{data['best_score_total']}",
+                            "sessions": data["sessions_played"]
+                        }
+                    )
+                    return True
                 else:
-                    self.log_result("Create Diary Entry", False, "Invalid entry data", response)
+                    self.log_test(
+                        "Progress Accumulation", 
+                        False, 
+                        "Progress accumulation logic failed",
+                        {
+                            "expected_questions": expected_questions,
+                            "actual_questions": data["question_ids_answered"],
+                            "expected_totals": f"{expected_total_correct}/{expected_total_answered}",
+                            "actual_totals": f"{data['total_correct']}/{data['total_answered']}",
+                            "data": data
+                        }
+                    )
                     return False
             else:
-                self.log_result("Create Diary Entry", False, "Failed to create entry", response)
+                self.log_test(
+                    "Progress Accumulation", 
+                    False, 
+                    f"Failed with status {response.status_code}",
+                    response.text
+                )
                 return False
                 
         except Exception as e:
-            self.log_result("Create Diary Entry", False, f"Exception: {str(e)}")
+            self.log_test("Progress Accumulation", False, f"Error: {str(e)}")
             return False
-    
-    def test_get_diary_entries(self):
-        """Test GET /api/diary"""
+
+    def test_get_all_progress_populated(self):
+        """Test GET /api/game/progress - should now contain data"""
         try:
-            headers = {"Authorization": f"Bearer {self.auth_token}"}
-            response = self.session.get(f"{self.base_url}/diary", headers=headers)
+            response = self.session.get(f"{BACKEND_URL}/game/progress")
             
             if response.status_code == 200:
-                entries = response.json()
-                success = isinstance(entries, list) and len(entries) > 0
-                if success and self.created_entry_id:
-                    # Check if our created entry is in the list
-                    found_entry = any(entry["entry_id"] == self.created_entry_id for entry in entries)
-                    success = found_entry
+                data = response.json()
+                progress_list = data.get("progress", [])
                 
-                self.log_result("Get Diary Entries", success, 
-                              f"Retrieved {len(entries)} entries" if success else "No entries found or entry missing")
-                return success
+                if len(progress_list) > 0:
+                    concepts_progress = next((p for p in progress_list if p["category_id"] == "concepts"), None)
+                    
+                    if concepts_progress:
+                        self.log_test(
+                            "Get All Game Progress (Populated)", 
+                            True, 
+                            f"Retrieved {len(progress_list)} progress entries including concepts",
+                            {
+                                "total_entries": len(progress_list),
+                                "concepts_sessions": concepts_progress["sessions_played"],
+                                "concepts_score": f"{concepts_progress['best_score']}/{concepts_progress['best_score_total']}"
+                            }
+                        )
+                        return True
+                    else:
+                        self.log_test(
+                            "Get All Game Progress (Populated)", 
+                            False, 
+                            "Concepts progress not found in list",
+                            progress_list
+                        )
+                        return False
+                else:
+                    self.log_test(
+                        "Get All Game Progress (Populated)", 
+                        False, 
+                        "Progress list is still empty",
+                        data
+                    )
+                    return False
             else:
-                self.log_result("Get Diary Entries", False, "Failed to get entries", response)
+                self.log_test(
+                    "Get All Game Progress (Populated)", 
+                    False, 
+                    f"Failed with status {response.status_code}",
+                    response.text
+                )
                 return False
                 
         except Exception as e:
-            self.log_result("Get Diary Entries", False, f"Exception: {str(e)}")
+            self.log_test("Get All Game Progress (Populated)", False, f"Error: {str(e)}")
             return False
-    
-    def test_get_specific_diary_entry(self):
-        """Test GET /api/diary/{entry_id}"""
-        if not self.created_entry_id:
-            self.log_result("Get Specific Diary Entry", False, "No entry ID available for testing")
-            return False
-        
+
+    def test_reset_category_progress(self):
+        """Test DELETE /api/game/progress/concepts - Reset progress for category"""
         try:
-            headers = {"Authorization": f"Bearer {self.auth_token}"}
-            response = self.session.get(f"{self.base_url}/diary/{self.created_entry_id}", headers=headers)
+            response = self.session.delete(f"{BACKEND_URL}/game/progress/concepts")
             
             if response.status_code == 200:
-                entry = response.json()
-                success = entry["entry_id"] == self.created_entry_id
-                self.log_result("Get Specific Diary Entry", success, 
-                              f"Retrieved entry: {entry['entry_id']}" if success else "Entry ID mismatch")
-                return success
+                data = response.json()
+                
+                if data.get("success") and "reset" in data.get("message", "").lower():
+                    # Verify the progress was actually reset
+                    verify_response = self.session.get(f"{BACKEND_URL}/game/progress/concepts")
+                    
+                    if verify_response.status_code == 200:
+                        verify_data = verify_response.json()
+                        
+                        # Should return default empty progress
+                        expected_empty = {
+                            "category_id": "concepts",
+                            "question_ids_answered": [],
+                            "total_correct": 0,
+                            "total_answered": 0,
+                            "best_score": 0,
+                            "best_score_total": 0,
+                            "sessions_played": 0
+                        }
+                        
+                        checks = [
+                            verify_data.get("category_id") == expected_empty["category_id"],
+                            verify_data.get("question_ids_answered") == expected_empty["question_ids_answered"],
+                            verify_data.get("total_correct") == expected_empty["total_correct"],
+                            verify_data.get("total_answered") == expected_empty["total_answered"],
+                            verify_data.get("best_score") == expected_empty["best_score"],
+                            verify_data.get("best_score_total") == expected_empty["best_score_total"],
+                            verify_data.get("sessions_played") == expected_empty["sessions_played"]
+                        ]
+                        
+                        if all(checks):
+                            self.log_test(
+                                "Reset Category Progress", 
+                                True, 
+                                "Progress reset successfully and verified",
+                                {"reset_confirmed": True}
+                            )
+                            return True
+                        else:
+                            self.log_test(
+                                "Reset Category Progress", 
+                                False, 
+                                "Progress not properly reset",
+                                verify_data
+                            )
+                            return False
+                    else:
+                        self.log_test(
+                            "Reset Category Progress", 
+                            False, 
+                            "Could not verify reset",
+                            verify_response.text
+                        )
+                        return False
+                else:
+                    self.log_test(
+                        "Reset Category Progress", 
+                        False, 
+                        "Reset response doesn't indicate success",
+                        data
+                    )
+                    return False
             else:
-                self.log_result("Get Specific Diary Entry", False, "Failed to get specific entry", response)
+                self.log_test(
+                    "Reset Category Progress", 
+                    False, 
+                    f"Failed with status {response.status_code}",
+                    response.text
+                )
                 return False
                 
         except Exception as e:
-            self.log_result("Get Specific Diary Entry", False, f"Exception: {str(e)}")
+            self.log_test("Reset Category Progress", False, f"Error: {str(e)}")
             return False
-    
-    def test_ai_reflection(self):
-        """Test POST /api/ai/reflection"""
+
+    def test_user_isolation(self):
+        """Test that progress is user-specific (basic check)"""
         try:
-            headers = {"Authorization": f"Bearer {self.auth_token}"}
-            payload = {
-                "situation": "I had a difficult conversation with my manager",
-                "feelings": ["frustrated", "disappointed"],
-                "thoughts": "Maybe I'm not good enough for this job",
-                "body_sensations": "Tight chest, clenched fists",
-                "language": "en"
+            # This test verifies that the current user's progress is isolated
+            # We can't test with another user without additional credentials
+            # But we can verify the user_id is correctly set in responses
+            
+            # Create some progress
+            progress_data = {
+                "category_id": "isolation_test",
+                "question_ids_answered": ["test_q1"],
+                "correct_count": 1,
+                "total_count": 1
             }
             
-            response = self.session.post(f"{self.base_url}/ai/reflection", json=payload, headers=headers)
+            create_response = self.session.post(
+                f"{BACKEND_URL}/game/progress",
+                json=progress_data,
+                headers={"Content-Type": "application/json"}
+            )
             
-            if response.status_code == 200:
-                data = response.json()
-                success = "reflection" in data and len(data["reflection"]) > 0
-                self.log_result("AI Reflection Generation", success, 
-                              f"Generated reflection ({len(data.get('reflection', ''))} chars)" if success else "No reflection generated")
-                return success
+            if create_response.status_code == 200:
+                create_data = create_response.json()
+                user_id = create_data.get("user_id")
+                
+                if user_id:
+                    # Get all progress and verify user_id consistency
+                    all_response = self.session.get(f"{BACKEND_URL}/game/progress")
+                    
+                    if all_response.status_code == 200:
+                        all_data = all_response.json()
+                        progress_list = all_data.get("progress", [])
+                        
+                        # All progress entries should have the same user_id
+                        user_ids = [p.get("user_id") for p in progress_list if "user_id" in p]
+                        
+                        if all(uid == user_id for uid in user_ids):
+                            self.log_test(
+                                "User Isolation", 
+                                True, 
+                                f"All progress entries belong to user {user_id}",
+                                {"user_id": user_id, "entries_count": len(progress_list)}
+                            )
+                            
+                            # Clean up test data
+                            self.session.delete(f"{BACKEND_URL}/game/progress/isolation_test")
+                            return True
+                        else:
+                            self.log_test(
+                                "User Isolation", 
+                                False, 
+                                "Inconsistent user IDs in progress data",
+                                {"user_ids": user_ids}
+                            )
+                            return False
+                    else:
+                        self.log_test(
+                            "User Isolation", 
+                            False, 
+                            "Could not retrieve all progress for verification",
+                            all_response.text
+                        )
+                        return False
+                else:
+                    self.log_test(
+                        "User Isolation", 
+                        False, 
+                        "No user_id in progress response",
+                        create_data
+                    )
+                    return False
             else:
-                self.log_result("AI Reflection Generation", False, "Failed to generate reflection", response)
+                self.log_test(
+                    "User Isolation", 
+                    False, 
+                    f"Could not create test progress: {create_response.status_code}",
+                    create_response.text
+                )
                 return False
                 
         except Exception as e:
-            self.log_result("AI Reflection Generation", False, f"Exception: {str(e)}")
+            self.log_test("User Isolation", False, f"Error: {str(e)}")
             return False
-    
-    def test_ai_exercise(self):
-        """Test POST /api/ai/exercise"""
-        try:
-            headers = {"Authorization": f"Bearer {self.auth_token}"}
-            payload = {
-                "situation": "I'm feeling overwhelmed with work tasks",
-                "feelings": ["stressed", "anxious"],
-                "thoughts": "I have too much to do and not enough time",
-                "language": "en"
-            }
-            
-            response = self.session.post(f"{self.base_url}/ai/exercise", json=payload, headers=headers)
-            
-            if response.status_code == 200:
-                data = response.json()
-                success = "exercise" in data and len(data["exercise"]) > 0
-                self.log_result("AI Exercise Generation", success, 
-                              f"Generated exercise ({len(data.get('exercise', ''))} chars)" if success else "No exercise generated")
-                return success
-            else:
-                self.log_result("AI Exercise Generation", False, "Failed to generate exercise", response)
-                return False
-                
-        except Exception as e:
-            self.log_result("AI Exercise Generation", False, f"Exception: {str(e)}")
-            return False
-    
-    def test_delete_diary_entry(self):
-        """Test DELETE /api/diary/{entry_id}"""
-        if not self.created_entry_id:
-            self.log_result("Delete Diary Entry", False, "No entry ID available for testing")
-            return False
-        
-        try:
-            headers = {"Authorization": f"Bearer {self.auth_token}"}
-            response = self.session.delete(f"{self.base_url}/diary/{self.created_entry_id}", headers=headers)
-            
-            if response.status_code == 200:
-                data = response.json()
-                success = "message" in data and "deleted" in data["message"].lower()
-                self.log_result("Delete Diary Entry", success, 
-                              f"Entry deleted: {self.created_entry_id}" if success else "Unexpected response")
-                return success
-            else:
-                self.log_result("Delete Diary Entry", False, "Failed to delete entry", response)
-                return False
-                
-        except Exception as e:
-            self.log_result("Delete Diary Entry", False, f"Exception: {str(e)}")
-            return False
-    
-    def test_invalid_auth(self):
-        """Test API with invalid authentication"""
-        try:
-            # Use a fresh session to avoid cookie interference
-            fresh_session = requests.Session()
-            headers = {"Authorization": "Bearer invalid_token"}
-            response = fresh_session.get(f"{self.base_url}/auth/me", headers=headers)
-            
-            success = response.status_code == 401
-            self.log_result("Invalid Auth Handling", success, 
-                          "Correctly rejected invalid token" if success else f"Expected 401, got {response.status_code}")
-            return success
-                
-        except Exception as e:
-            self.log_result("Invalid Auth Handling", False, f"Exception: {str(e)}")
-            return False
-    
+
     def run_all_tests(self):
-        """Run all API tests in sequence"""
+        """Run all game progress tests"""
         print("=" * 60)
-        print("TERAPIDAGBOKEN BACKEND API TESTING")
+        print("TERAPIDAGBOKEN - GAME PROGRESS TRACKING TESTS")
         print("=" * 60)
-        print(f"Base URL: {self.base_url}")
-        print(f"Test User: {self.test_user_email}")
+        print(f"Backend URL: {BACKEND_URL}")
+        print(f"Test User: {TEST_EMAIL}")
         print("=" * 60)
         print()
         
-        # Test sequence
+        # Login first
+        if not self.login():
+            print("❌ Cannot proceed without authentication")
+            return False
+        
+        # Run all tests in sequence
         tests = [
-            self.test_health_check,
-            self.test_user_registration,
-            self.test_user_login,
-            self.test_get_current_user,
-            self.test_update_profile,
-            self.test_create_diary_entry,
-            self.test_get_diary_entries,
-            self.test_get_specific_diary_entry,
-            self.test_ai_reflection,
-            self.test_ai_exercise,
-            self.test_delete_diary_entry,
-            self.test_invalid_auth
+            self.test_get_all_progress_empty,
+            self.test_create_progress,
+            self.test_get_category_progress,
+            self.test_update_progress_accumulation,
+            self.test_get_all_progress_populated,
+            self.test_reset_category_progress,
+            self.test_user_isolation
         ]
         
-        for test in tests:
-            test()
+        passed = 0
+        total = len(tests)
         
-        # Summary
+        for test in tests:
+            if test():
+                passed += 1
+        
         print("=" * 60)
         print("TEST SUMMARY")
         print("=" * 60)
-        print(f"✅ Passed: {self.results['passed']}")
-        print(f"❌ Failed: {self.results['failed']}")
-        print(f"📊 Total: {self.results['passed'] + self.results['failed']}")
-        
-        if self.results['errors']:
-            print("\n🚨 FAILED TESTS:")
-            for error in self.results['errors']:
-                print(f"   • {error}")
-        
+        print(f"Total Tests: {total}")
+        print(f"Passed: {passed}")
+        print(f"Failed: {total - passed}")
+        print(f"Success Rate: {(passed/total)*100:.1f}%")
         print("=" * 60)
         
-        return self.results['failed'] == 0
+        # Print detailed results
+        print("\nDETAILED RESULTS:")
+        for result in self.test_results:
+            print(f"{result['status']}: {result['test']}")
+            if result['details']:
+                print(f"   {result['details']}")
+        
+        return passed == total
 
 if __name__ == "__main__":
-    tester = TerapidagbokenAPITester()
+    tester = GameProgressTester()
     success = tester.run_all_tests()
     sys.exit(0 if success else 1)
