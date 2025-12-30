@@ -1729,10 +1729,14 @@ export const translations = {
 
   pl: {
     appName: "Dziennik Terapeutyczny",
+    // Navigation
     home: "Strona główna",
     today: "Dziś",
     life: "Życie",
     chat: "Czat",
+    diary: "Dziennik",
+    goals: "Cele",
+    understanding: "Zrozumienie",
     myNotes: "Moje notatki",
     settings: "Ustawienia",
     hi: "Cześć",
