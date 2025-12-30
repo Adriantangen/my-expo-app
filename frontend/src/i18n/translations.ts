@@ -817,8 +817,8 @@ export const translations = {
     // Goals
     goals: "Goals",
     myGoals: "My Goals",
-    myBadges: "My Badges",
-    // Badge titles
+    myBadges: "My Trophies",
+    // Badge titles - OLD (keeping for backwards compatibility)
     badge_first_goal: "First Step",
     badge_streak_7: "7-Day Streak",
     badge_five_goals: "Goal Getter",
@@ -831,6 +831,264 @@ export const translations = {
     badge_mental_health_pro: "Mental Health Pro",
     badge_diary_starter: "Diary Starter",
     badge_reflection_master: "Reflection Master",
+    
+    // Trophy system - NEW
+    yourTrophies: "Your Trophies",
+    earnedTrophies: "Earned Trophies",
+    lockedTrophies: "Locked Trophies",
+    earned: "Earned",
+    total: "Total",
+    progress: "Progress",
+    
+    // Trophy categories
+    trophyCategory_goals: "Goals",
+    trophyCategory_streaks: "Streaks",
+    trophyCategory_reflections: "Reflections",
+    trophyCategory_learning: "Learning",
+    trophyCategory_wellness: "Wellness",
+    trophyCategory_social: "Social",
+    trophyCategory_milestones: "Milestones",
+    trophyCategory_special: "Special",
+    
+    // Rarity levels
+    rarity_common: "Common",
+    rarity_uncommon: "Uncommon",
+    rarity_rare: "Rare",
+    rarity_epic: "Epic",
+    rarity_legendary: "Legendary",
+    
+    // Goals trophies
+    trophy_first_goal_title: "First Step",
+    trophy_first_goal_desc: "You set your first goal!",
+    trophy_first_goal_howTo: "Create your very first goal",
+    
+    trophy_five_goals_title: "Goal Getter",
+    trophy_five_goals_desc: "Completed 5 goals",
+    trophy_five_goals_howTo: "Complete 5 goals",
+    
+    trophy_ten_goals_title: "Ten Times",
+    trophy_ten_goals_desc: "Completed 10 goals",
+    trophy_ten_goals_howTo: "Complete 10 goals",
+    
+    trophy_twenty_goals_title: "The Master",
+    trophy_twenty_goals_desc: "Completed 20 goals",
+    trophy_twenty_goals_howTo: "Complete 20 goals",
+    
+    trophy_fifty_goals_title: "Goal King",
+    trophy_fifty_goals_desc: "Completed 50 goals",
+    trophy_fifty_goals_howTo: "Complete 50 goals",
+    
+    trophy_hundred_goals_title: "The Legend",
+    trophy_hundred_goals_desc: "Completed 100 goals",
+    trophy_hundred_goals_howTo: "Complete 100 goals",
+    
+    trophy_speed_demon_title: "Speed Demon",
+    trophy_speed_demon_desc: "Completed a goal in under a day",
+    trophy_speed_demon_howTo: "Complete a goal within 24 hours",
+    
+    trophy_early_bird_title: "Early Bird",
+    trophy_early_bird_desc: "Completed a goal before 8 AM",
+    trophy_early_bird_howTo: "Complete a goal early in the morning",
+    
+    trophy_night_owl_title: "Night Owl",
+    trophy_night_owl_desc: "Completed a goal after midnight",
+    trophy_night_owl_howTo: "Complete a goal late at night",
+    
+    trophy_perfectionist_title: "Perfectionist",
+    trophy_perfectionist_desc: "Completed all goals in a month",
+    trophy_perfectionist_howTo: "Complete all your active goals in a calendar month",
+    
+    // Streaks trophies
+    trophy_streak_3_title: "Good Start",
+    trophy_streak_3_desc: "3 days in a row",
+    trophy_streak_3_howTo: "Log activity for 3 consecutive days",
+    
+    trophy_streak_7_title: "One Week!",
+    trophy_streak_7_desc: "7 days in a row",
+    trophy_streak_7_howTo: "Log activity for 7 consecutive days",
+    
+    trophy_streak_14_title: "Two Weeks!",
+    trophy_streak_14_desc: "14 days in a row",
+    trophy_streak_14_howTo: "Log activity for 14 consecutive days",
+    
+    trophy_streak_30_title: "One Month!",
+    trophy_streak_30_desc: "30 days in a row",
+    trophy_streak_30_howTo: "Log activity for 30 consecutive days",
+    
+    trophy_streak_60_title: "Two Months!",
+    trophy_streak_60_desc: "60 days in a row",
+    trophy_streak_60_howTo: "Log activity for 60 consecutive days",
+    
+    trophy_streak_90_title: "Quarter Master",
+    trophy_streak_90_desc: "90 days in a row",
+    trophy_streak_90_howTo: "Log activity for 90 consecutive days",
+    
+    trophy_streak_180_title: "Half Year Hero",
+    trophy_streak_180_desc: "180 days in a row",
+    trophy_streak_180_howTo: "Log activity for 180 consecutive days",
+    
+    trophy_streak_365_title: "Year Master",
+    trophy_streak_365_desc: "365 days in a row!",
+    trophy_streak_365_howTo: "Log activity every day for a full year",
+    
+    // Reflections trophies
+    trophy_diary_starter_title: "Diary Starter",
+    trophy_diary_starter_desc: "Wrote your first reflection",
+    trophy_diary_starter_howTo: "Write your first diary entry",
+    
+    trophy_reflection_10_title: "Reflective",
+    trophy_reflection_10_desc: "10 reflections written",
+    trophy_reflection_10_howTo: "Write 10 diary entries",
+    
+    trophy_reflection_50_title: "Diary Author",
+    trophy_reflection_50_desc: "50 reflections written",
+    trophy_reflection_50_howTo: "Write 50 diary entries",
+    
+    trophy_reflection_100_title: "Memoir Master",
+    trophy_reflection_100_desc: "100 reflections written",
+    trophy_reflection_100_howTo: "Write 100 diary entries",
+    
+    trophy_deep_thinker_title: "Deep Thinker",
+    trophy_deep_thinker_desc: "Wrote a reflection over 500 words",
+    trophy_deep_thinker_howTo: "Write a long and detailed diary entry",
+    
+    trophy_emotion_explorer_title: "Emotion Explorer",
+    trophy_emotion_explorer_desc: "Explored all emotion categories",
+    trophy_emotion_explorer_howTo: "Log reflections with all available emotions",
+    
+    trophy_storyteller_title: "Storyteller",
+    trophy_storyteller_desc: "Shared 10 meaningful experiences",
+    trophy_storyteller_howTo: "Write detailed reflections about your experiences",
+    
+    trophy_self_aware_title: "Self Aware",
+    trophy_self_aware_desc: "Identified own growth areas",
+    trophy_self_aware_howTo: "Reflect on personal growth in multiple entries",
+    
+    // Learning trophies
+    trophy_quiz_beginner_title: "Quiz Beginner",
+    trophy_quiz_beginner_desc: "Completed your first quiz",
+    trophy_quiz_beginner_howTo: "Take your first quiz in the learning game",
+    
+    trophy_quiz_10_title: "Quiz Enthusiast",
+    trophy_quiz_10_desc: "Completed 10 quizzes",
+    trophy_quiz_10_howTo: "Complete 10 quizzes",
+    
+    trophy_quiz_50_title: "Quiz Veteran",
+    trophy_quiz_50_desc: "Completed 50 quizzes",
+    trophy_quiz_50_howTo: "Complete 50 quizzes",
+    
+    trophy_quiz_master_title: "Quiz Master",
+    trophy_quiz_master_desc: "Mastered all quiz categories",
+    trophy_quiz_master_howTo: "Achieve high scores in all categories",
+    
+    trophy_perfect_score_title: "Perfect Score",
+    trophy_perfect_score_desc: "Got 100% on a quiz",
+    trophy_perfect_score_howTo: "Answer all questions correctly in a quiz",
+    
+    trophy_knowledge_seeker_title: "Knowledge Seeker",
+    trophy_knowledge_seeker_desc: "Explored all learning categories",
+    trophy_knowledge_seeker_howTo: "Take quizzes in all available categories",
+    
+    trophy_category_master_title: "Category Master",
+    trophy_category_master_desc: "Fully mastered a category",
+    trophy_category_master_howTo: "Achieve 100% in all questions of a category",
+    
+    trophy_scholar_title: "Scholar",
+    trophy_scholar_desc: "Completed 100 quizzes with good scores",
+    trophy_scholar_howTo: "Complete 100 quizzes with at least 80% correct answers",
+    
+    // Wellness trophies
+    trophy_health_starter_title: "Health Focus",
+    trophy_health_starter_desc: "Set your first health goal",
+    trophy_health_starter_howTo: "Create your first goal in the health category",
+    
+    trophy_health_hero_title: "Health Hero",
+    trophy_health_hero_desc: "Completed 3 health goals",
+    trophy_health_hero_howTo: "Complete 3 goals in the health category",
+    
+    trophy_mindful_moment_title: "Mindful Moment",
+    trophy_mindful_moment_desc: "Practiced mindfulness",
+    trophy_mindful_moment_howTo: "Log a mindfulness or meditation session",
+    
+    trophy_zen_master_title: "Zen Master",
+    trophy_zen_master_desc: "30 days of mindfulness",
+    trophy_zen_master_howTo: "Practice mindfulness for 30 days",
+    
+    trophy_sleep_champion_title: "Sleep Champion",
+    trophy_sleep_champion_desc: "Improved sleep routines",
+    trophy_sleep_champion_howTo: "Achieve good sleep habits over time",
+    
+    trophy_energy_boost_title: "Energy Boost",
+    trophy_energy_boost_desc: "Increased energy levels",
+    trophy_energy_boost_howTo: "Log improved energy over time",
+    
+    trophy_balance_keeper_title: "Balance Keeper",
+    trophy_balance_keeper_desc: "Maintained good balance",
+    trophy_balance_keeper_howTo: "Have active goals in multiple life categories",
+    
+    trophy_wellness_warrior_title: "Wellness Warrior",
+    trophy_wellness_warrior_desc: "Dedicated to holistic wellness",
+    trophy_wellness_warrior_howTo: "Complete 10 health-related goals",
+    
+    // Social trophies
+    trophy_social_butterfly_title: "Social Butterfly",
+    trophy_social_butterfly_desc: "Active in social goals",
+    trophy_social_butterfly_howTo: "Complete 3 social goals",
+    
+    trophy_relationship_builder_title: "Relationship Builder",
+    trophy_relationship_builder_desc: "Strengthened important relationships",
+    trophy_relationship_builder_howTo: "Complete 5 relationship goals",
+    
+    trophy_family_first_title: "Family First",
+    trophy_family_first_desc: "Prioritized family",
+    trophy_family_first_howTo: "Complete family-oriented goals",
+    
+    trophy_friend_maker_title: "Friend Maker",
+    trophy_friend_maker_desc: "Developed new friendships",
+    trophy_friend_maker_howTo: "Set and complete friendship goals",
+    
+    trophy_communicator_title: "Communicator",
+    trophy_communicator_desc: "Improved communication",
+    trophy_communicator_howTo: "Work on communication goals",
+    
+    trophy_empathy_expert_title: "Empathy Expert",
+    trophy_empathy_expert_desc: "Showed great empathy",
+    trophy_empathy_expert_howTo: "Reflect on empathy in your diary",
+    
+    // Milestone trophies
+    trophy_one_week_title: "One Week",
+    trophy_one_week_desc: "Used the app for one week",
+    trophy_one_week_howTo: "Use the app actively for 7 days",
+    
+    trophy_one_month_title: "One Month",
+    trophy_one_month_desc: "Used the app for one month",
+    trophy_one_month_howTo: "Use the app actively for 30 days",
+    
+    trophy_three_months_title: "Three Months",
+    trophy_three_months_desc: "Used the app for three months",
+    trophy_three_months_howTo: "Use the app actively for 90 days",
+    
+    trophy_six_months_title: "Six Months",
+    trophy_six_months_desc: "Used the app for six months",
+    trophy_six_months_howTo: "Use the app actively for 180 days",
+    
+    trophy_one_year_title: "One Year!",
+    trophy_one_year_desc: "Used the app for a full year",
+    trophy_one_year_howTo: "Use the app actively for 365 days",
+    
+    // Special trophies
+    trophy_first_steps_title: "First Steps",
+    trophy_first_steps_desc: "Started the journey",
+    trophy_first_steps_howTo: "Complete the initial onboarding",
+    
+    trophy_comeback_kid_title: "Comeback Kid",
+    trophy_comeback_kid_desc: "Came back after a break",
+    trophy_comeback_kid_howTo: "Return to the app after 14 days",
+    
+    trophy_all_rounder_title: "All Rounder",
+    trophy_all_rounder_desc: "Mastered all areas",
+    trophy_all_rounder_howTo: "Earn at least one trophy in each category",
+    
     setGoals: "Set your goals",
     addGoal: "Add goal",
     noGoalsYet: "No goals yet",
