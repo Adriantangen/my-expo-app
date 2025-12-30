@@ -1194,4 +1194,46 @@ const styles = StyleSheet.create({
     minHeight: 100,
     textAlignVertical: 'top',
   },
+  // Suggestions styles
+  suggestionsToggle: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.md,
+    padding: spacing.base,
+    marginTop: spacing.lg,
+    borderWidth: 1,
+    borderColor: colors.accent.tertiary,
+  },
+  suggestionsToggleLeft: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+  },
+  suggestionsToggleText: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    color: colors.accent.primary,
+  },
+  suggestionsBox: {
+    backgroundColor: colors.background.secondary,
+    borderRadius: borderRadius.md,
+    padding: spacing.sm,
+    marginTop: spacing.sm,
+    gap: spacing.xs,
+  },
+  suggestionItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.sm,
+    padding: spacing.base,
+    gap: spacing.sm,
+  },
+  suggestionText: {
+    flex: 1,
+    fontSize: typography.sizes.sm,
+    color: colors.text.primary,
+  },
 });
