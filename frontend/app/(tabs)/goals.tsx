@@ -1312,4 +1312,92 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     color: colors.text.primary,
   },
+  // Trophy modal styles
+  trophyStats: {
+    flexDirection: 'row',
+    justifyContent: 'space-around',
+    alignItems: 'center',
+    backgroundColor: colors.background.card,
+    marginHorizontal: spacing.lg,
+    marginVertical: spacing.md,
+    padding: spacing.lg,
+    borderRadius: borderRadius.lg,
+  },
+  trophyStat: {
+    alignItems: 'center',
+  },
+  trophyStatNumber: {
+    fontSize: typography.sizes['2xl'],
+    fontWeight: typography.weights.bold as any,
+    color: colors.accent.primary,
+  },
+  trophyStatLabel: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.secondary,
+    marginTop: spacing.xs,
+  },
+  trophyStatDivider: {
+    width: 1,
+    height: 40,
+    backgroundColor: colors.ui.border,
+  },
+  trophyCategoryScroll: {
+    maxHeight: 50,
+    marginBottom: spacing.md,
+  },
+  trophyCategoryContent: {
+    paddingHorizontal: spacing.lg,
+    gap: spacing.sm,
+  },
+  trophyCategoryChip: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.full,
+    backgroundColor: colors.background.card,
+    gap: spacing.xs,
+    marginRight: spacing.sm,
+  },
+  trophyCategoryChipActive: {
+    backgroundColor: colors.accent.primary,
+  },
+  trophyCategoryChipText: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.secondary,
+    fontWeight: typography.weights.medium as any,
+  },
+  trophyCategoryChipTextActive: {
+    color: colors.text.inverse,
+  },
+  rarityBadge: {
+    position: 'absolute',
+    top: 0,
+    right: 0,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: 2,
+    borderRadius: borderRadius.sm,
+    zIndex: 1,
+  },
+  rarityText: {
+    fontSize: 9,
+    fontWeight: typography.weights.bold as any,
+    color: '#FFF',
+    textTransform: 'uppercase',
+  },
+  howToEarnBox: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    backgroundColor: colors.accent.tertiary,
+    borderRadius: borderRadius.sm,
+    padding: spacing.sm,
+    marginTop: spacing.sm,
+    gap: spacing.xs,
+  },
+  howToEarnText: {
+    flex: 1,
+    fontSize: typography.sizes.xs,
+    color: colors.accent.primary,
+    fontStyle: 'italic',
+  },
 });
