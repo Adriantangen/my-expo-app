@@ -54,6 +54,7 @@ export default function LifeScreen() {
   const { token } = useAuth();
   
   const [lifeEntries, setLifeEntries] = useState<Record<string, { entry: string; updated_at: string }>>({});
+  const [badges, setBadges] = useState<BadgeData[]>([]);
   const [selectedArea, setSelectedArea] = useState<LifeArea | null>(null);
   const [modalVisible, setModalVisible] = useState(false);
   const [entryText, setEntryText] = useState('');
@@ -82,21 +83,51 @@ export default function LifeScreen() {
       }
     } catch (error) {
       console.log('Failed to fetch life entries:', error);
-    } finally {
-      setLoading(false);
-      setRefreshing(false);
     }
+  };
+
+  const fetchBadges = async () => {
+    try {
+      // First check and award any new badges
+      await fetch(`${BACKEND_URL}/api/badges/check-and-award`, {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+      
+      // Then fetch all badges
+      const response = await fetch(`${BACKEND_URL}/api/badges`, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+      
+      if (response.ok) {
+        const data = await response.json();
+        setBadges(data.badges || []);
+      }
+    } catch (error) {
+      console.log('Failed to fetch badges:', error);
+    }
+  };
+
+  const fetchAll = async () => {
+    setLoading(true);
+    await Promise.all([fetchLifeEntries(), fetchBadges()]);
+    setLoading(false);
+    setRefreshing(false);
   };
 
   useFocusEffect(
     useCallback(() => {
-      fetchLifeEntries();
+      fetchAll();
     }, [token])
   );
 
   const onRefresh = () => {
     setRefreshing(true);
-    fetchLifeEntries();
+    fetchAll();
   };
 
   const openAreaModal = (area: LifeArea) => {
