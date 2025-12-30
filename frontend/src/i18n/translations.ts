@@ -2726,6 +2726,7 @@ export const translations = {
     entrySaved: "Voce salvata!",
     summary: "Riepilogo",
     lifeOverview: "Panoramica vita",
+    reflectOnLifeAreas: "Rifletti su diverse aree della tua vita",
     lifeAreas: "Aree della vita",
     updateLifeArea: "Aggiorna",
     lastUpdated: "Ultimo aggiornamento",
