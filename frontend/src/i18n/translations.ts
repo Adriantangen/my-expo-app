@@ -162,6 +162,8 @@ export const translations = {
     lifeAreas: "Livsområder",
     updateLifeArea: "Oppdater område",
     lastUpdated: "Sist oppdatert",
+    update: "Oppdater",
+    reflect: "Reflekter",
     notYetAnswered: "Ikke besvart ennå",
     work: "Jobb/Karriere",
     relationships: "Forhold/Familie",
