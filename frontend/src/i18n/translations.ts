@@ -2501,6 +2501,7 @@ export const translations = {
     entrySaved: "Indlæg gemt!",
     summary: "Opsummering",
     lifeOverview: "Livsoversigt",
+    reflectOnLifeAreas: "Reflekter over forskellige områder af dit liv",
     lifeAreas: "Livsområder",
     updateLifeArea: "Opdater",
     lastUpdated: "Sidst opdateret",
