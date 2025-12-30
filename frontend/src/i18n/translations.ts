@@ -2456,6 +2456,7 @@ export const translations = {
     // Navigation
     home: "Hjem",
     today: "I dag",
+    totalReflections: "Refleksioner i alt",
     life: "Livet",
     chat: "Chat",
     diary: "Dagbog",
