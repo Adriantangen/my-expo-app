@@ -686,7 +686,7 @@ export default function GoalsScreen() {
                 ))}
               </View>
 
-              {/* Suggested Goals */}
+              {/* Suggested Goals - Now shows all categories when none selected */}
               <TouchableOpacity 
                 style={styles.suggestionsToggle}
                 onPress={() => setShowSuggestions(!showSuggestions)}
@@ -704,19 +704,50 @@ export default function GoalsScreen() {
               
               {showSuggestions && (
                 <View style={styles.suggestionsBox}>
-                  {SUGGESTED_GOALS[selectedCategory]?.map((goalKey, index) => (
-                    <TouchableOpacity
-                      key={index}
-                      style={styles.suggestionItem}
-                      onPress={() => {
-                        setNewGoalTitle(t(goalKey));
-                        setShowSuggestions(false);
-                      }}
-                    >
-                      <Ionicons name="add-circle-outline" size={18} color={colors.accent.primary} />
-                      <Text style={styles.suggestionText}>{t(goalKey)}</Text>
-                    </TouchableOpacity>
-                  ))}
+                  {selectedCategory ? (
+                    // Show suggestions for selected category
+                    SUGGESTED_GOALS[selectedCategory]?.map((goalKey, index) => (
+                      <TouchableOpacity
+                        key={index}
+                        style={styles.suggestionItem}
+                        onPress={() => {
+                          setNewGoalTitle(t(goalKey));
+                          setShowSuggestions(false);
+                        }}
+                      >
+                        <Ionicons name="add-circle-outline" size={18} color={colors.accent.primary} />
+                        <Text style={styles.suggestionText}>{t(goalKey)}</Text>
+                      </TouchableOpacity>
+                    ))
+                  ) : (
+                    // Show suggestions from all categories when none selected
+                    GOAL_CATEGORIES.map((category) => (
+                      <View key={category.id}>
+                        <View style={styles.suggestionCategoryHeader}>
+                          <View style={[styles.suggestionCategoryIcon, { backgroundColor: category.color }]}>
+                            <Ionicons name={category.icon as any} size={14} color="#FFF" />
+                          </View>
+                          <Text style={[styles.suggestionCategoryTitle, { color: category.color }]}>
+                            {t(category.key)}
+                          </Text>
+                        </View>
+                        {SUGGESTED_GOALS[category.id]?.slice(0, 2).map((goalKey, index) => (
+                          <TouchableOpacity
+                            key={`${category.id}-${index}`}
+                            style={styles.suggestionItem}
+                            onPress={() => {
+                              setSelectedCategory(category.id);
+                              setNewGoalTitle(t(goalKey));
+                              setShowSuggestions(false);
+                            }}
+                          >
+                            <Ionicons name="add-circle-outline" size={18} color={category.color} />
+                            <Text style={styles.suggestionText}>{t(goalKey)}</Text>
+                          </TouchableOpacity>
+                        ))}
+                      </View>
+                    ))
+                  )}
                 </View>
               )}
 
