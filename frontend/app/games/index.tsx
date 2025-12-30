@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import {
   View,
   Text,
@@ -6,30 +6,148 @@ import {
   ScrollView,
   TouchableOpacity,
   Modal,
-  Animated,
+  ActivityIndicator,
+  Alert,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
-import { GAME_CATEGORIES, getRandomQuestions, GameQuestion, GameCategory } from '../../src/data/gameQuestions';
+import { GAME_CATEGORIES, getRandomQuestions, GameQuestion, GameCategory, shuffleArray } from '../../src/data/gameQuestions';
+import { useAuth } from '../../src/context/AuthContext';
+import Constants from 'expo-constants';
+
+const EXPO_BACKEND_URL = Constants.expoConfig?.extra?.EXPO_PUBLIC_BACKEND_URL || process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
 // Number of questions per game session
 const QUESTIONS_PER_SESSION = 10;
 
+interface GameProgressData {
+  category_id: string;
+  question_ids_answered: string[];
+  total_correct: number;
+  total_answered: number;
+  best_score: number;
+  best_score_total: number;
+  sessions_played: number;
+}
+
 export default function GamesScreen() {
   const { t } = useTranslation();
   const router = useRouter();
+  const { token } = useAuth();
+  
   const [selectedCategory, setSelectedCategory] = useState<typeof GAME_CATEGORIES[0] | null>(null);
+  const [sessionQuestions, setSessionQuestions] = useState<(GameQuestion & { id: string })[]>([]);
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [showExplanation, setShowExplanation] = useState(false);
   const [score, setScore] = useState(0);
   const [gameComplete, setGameComplete] = useState(false);
+  const [progressData, setProgressData] = useState<Record<string, GameProgressData>>({});
+  const [loadingProgress, setLoadingProgress] = useState(true);
+  const [savingProgress, setSavingProgress] = useState(false);
+
+  // Fetch user progress on mount
+  useEffect(() => {
+    fetchAllProgress();
+  }, [token]);
+
+  const fetchAllProgress = async () => {
+    if (!token) {
+      setLoadingProgress(false);
+      return;
+    }
+    
+    try {
+      const response = await fetch(`${EXPO_BACKEND_URL}/api/game/progress`, {
+        headers: {
+          'Authorization': `Bearer ${token}`,
+        },
+      });
+      
+      if (response.ok) {
+        const data = await response.json();
+        const progressMap: Record<string, GameProgressData> = {};
+        (data.progress || []).forEach((p: GameProgressData) => {
+          progressMap[p.category_id] = p;
+        });
+        setProgressData(progressMap);
+      }
+    } catch (error) {
+      console.error('Failed to fetch progress:', error);
+    } finally {
+      setLoadingProgress(false);
+    }
+  };
+
+  const saveProgress = async (categoryId: string, answeredIds: string[], correct: number, total: number) => {
+    if (!token) return;
+    
+    setSavingProgress(true);
+    try {
+      const response = await fetch(`${EXPO_BACKEND_URL}/api/game/progress`, {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${token}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          category_id: categoryId,
+          question_ids_answered: answeredIds,
+          correct_count: correct,
+          total_count: total,
+        }),
+      });
+      
+      if (response.ok) {
+        const updated = await response.json();
+        setProgressData(prev => ({
+          ...prev,
+          [categoryId]: updated,
+        }));
+      }
+    } catch (error) {
+      console.error('Failed to save progress:', error);
+    } finally {
+      setSavingProgress(false);
+    }
+  };
 
   const startGame = (category: typeof GAME_CATEGORIES[0]) => {
+    const categoryProgress = progressData[category.id];
+    const answeredIds = new Set(categoryProgress?.question_ids_answered || []);
+    
+    // Add IDs to questions for tracking
+    const questionsWithIds = category.questions.map((q, i) => ({
+      ...q,
+      id: `${category.id}_q${i}`,
+    }));
+    
+    // Separate unanswered and answered questions
+    const unanswered = questionsWithIds.filter(q => !answeredIds.has(q.id));
+    const answered = questionsWithIds.filter(q => answeredIds.has(q.id));
+    
+    // Shuffle both arrays
+    const shuffledUnanswered = shuffleArray(unanswered);
+    const shuffledAnswered = shuffleArray(answered);
+    
+    // Prioritize unanswered, then fill with answered if needed
+    let selectedQuestions: (GameQuestion & { id: string })[];
+    if (shuffledUnanswered.length >= QUESTIONS_PER_SESSION) {
+      selectedQuestions = shuffledUnanswered.slice(0, QUESTIONS_PER_SESSION);
+    } else {
+      // Take all unanswered + some answered to fill
+      const needed = QUESTIONS_PER_SESSION - shuffledUnanswered.length;
+      selectedQuestions = [...shuffledUnanswered, ...shuffledAnswered.slice(0, needed)];
+    }
+    
+    // Final shuffle for variety
+    selectedQuestions = shuffleArray(selectedQuestions);
+    
     setSelectedCategory(category);
+    setSessionQuestions(selectedQuestions);
     setCurrentQuestion(0);
     setSelectedAnswer(null);
     setShowExplanation(false);
@@ -41,27 +159,40 @@ export default function GamesScreen() {
     if (selectedAnswer !== null) return;
     setSelectedAnswer(answerIndex);
     
-    if (selectedCategory && answerIndex === selectedCategory.questions[currentQuestion].correct) {
+    if (sessionQuestions[currentQuestion] && answerIndex === sessionQuestions[currentQuestion].correct) {
       setScore(score + 1);
     }
     
     setShowExplanation(true);
   };
 
-  const nextQuestion = () => {
+  const nextQuestion = async () => {
     if (!selectedCategory) return;
     
-    if (currentQuestion < selectedCategory.questions.length - 1) {
+    if (currentQuestion < sessionQuestions.length - 1) {
       setCurrentQuestion(currentQuestion + 1);
       setSelectedAnswer(null);
       setShowExplanation(false);
     } else {
+      // Game complete - save progress
+      const answeredIds = sessionQuestions.map(q => q.id);
+      const finalScore = selectedAnswer === sessionQuestions[currentQuestion].correct ? score + 1 : score;
+      
+      await saveProgress(
+        selectedCategory.id,
+        answeredIds,
+        selectedAnswer === sessionQuestions[currentQuestion].correct ? score + 1 : score,
+        sessionQuestions.length
+      );
+      
+      setScore(finalScore);
       setGameComplete(true);
     }
   };
 
   const closeGame = () => {
     setSelectedCategory(null);
+    setSessionQuestions([]);
     setCurrentQuestion(0);
     setSelectedAnswer(null);
     setShowExplanation(false);
@@ -70,13 +201,40 @@ export default function GamesScreen() {
   };
 
   const getScoreEmoji = () => {
-    if (!selectedCategory) return '🎯';
-    const percentage = (score / selectedCategory.questions.length) * 100;
+    if (sessionQuestions.length === 0) return '🎯';
+    const percentage = (score / sessionQuestions.length) * 100;
     if (percentage === 100) return '🏆';
-    if (percentage >= 66) return '⭐';
-    if (percentage >= 33) return '👍';
+    if (percentage >= 80) return '🌟';
+    if (percentage >= 60) return '⭐';
+    if (percentage >= 40) return '👍';
     return '💪';
   };
+
+  const getProgressPercentage = (categoryId: string) => {
+    const category = GAME_CATEGORIES.find(c => c.id === categoryId);
+    const progress = progressData[categoryId];
+    if (!category || !progress) return 0;
+    return Math.round((progress.question_ids_answered.length / category.questions.length) * 100);
+  };
+
+  const getProgressText = (categoryId: string) => {
+    const category = GAME_CATEGORIES.find(c => c.id === categoryId);
+    const progress = progressData[categoryId];
+    if (!category) return '';
+    const answered = progress?.question_ids_answered?.length || 0;
+    return `${answered}/${category.questions.length} fullført`;
+  };
+
+  if (loadingProgress) {
+    return (
+      <SafeAreaView style={styles.container}>
+        <View style={styles.loadingContainer}>
+          <ActivityIndicator size="large" color={colors.accent.primary} />
+          <Text style={styles.loadingText}>Laster fremgang...</Text>
+        </View>
+      </SafeAreaView>
+    );
+  }
 
   return (
     <SafeAreaView style={styles.container}>
@@ -93,35 +251,61 @@ export default function GamesScreen() {
         {/* Intro */}
         <View style={styles.introCard}>
           <Text style={styles.introText}>
-            🎮 Lær om psykisk helse gjennom morsomme quizer! Velg en kategori og test kunnskapen din.
+            🎮 Lær om psykisk helse gjennom morsomme quizer! Velg en kategori og test kunnskapen din. Progresjonen din lagres automatisk.
           </Text>
         </View>
 
         {/* Game Categories */}
         <View style={styles.categoriesSection}>
-          {GAME_CATEGORIES.map((category) => (
-            <TouchableOpacity
-              key={category.id}
-              style={styles.categoryCard}
-              onPress={() => startGame(category)}
-              activeOpacity={0.8}
-            >
-              <View style={[styles.categoryIcon, { backgroundColor: category.color }]}>
-                <Ionicons name={category.icon as any} size={28} color="#FFF" />
-              </View>
-              <View style={styles.categoryContent}>
-                <Text style={styles.categoryTitle}>{category.title}</Text>
-                <Text style={styles.categoryDescription}>{category.description}</Text>
-                <View style={styles.categoryMeta}>
-                  <Ionicons name="help-circle-outline" size={14} color={colors.text.tertiary} />
-                  <Text style={styles.categoryQuestionCount}>
-                    {category.questions.length} spørsmål
-                  </Text>
+          {GAME_CATEGORIES.map((category) => {
+            const progressPct = getProgressPercentage(category.id);
+            const progressText = getProgressText(category.id);
+            const progress = progressData[category.id];
+            
+            return (
+              <TouchableOpacity
+                key={category.id}
+                style={styles.categoryCard}
+                onPress={() => startGame(category)}
+                activeOpacity={0.8}
+              >
+                <View style={[styles.categoryIcon, { backgroundColor: category.color }]}>
+                  <Ionicons name={category.icon as any} size={28} color="#FFF" />
                 </View>
-              </View>
-              <Ionicons name="play-circle" size={32} color={category.color} />
-            </TouchableOpacity>
-          ))}
+                <View style={styles.categoryContent}>
+                  <Text style={styles.categoryTitle}>{category.title}</Text>
+                  <Text style={styles.categoryDescription}>{category.description}</Text>
+                  
+                  {/* Progress bar */}
+                  <View style={styles.progressBarContainer}>
+                    <View style={styles.progressBarBg}>
+                      <View 
+                        style={[
+                          styles.progressBarFill, 
+                          { 
+                            width: `${progressPct}%`,
+                            backgroundColor: category.color,
+                          }
+                        ]} 
+                      />
+                    </View>
+                    <Text style={styles.progressText}>{progressText}</Text>
+                  </View>
+                  
+                  {/* Best score */}
+                  {progress && progress.best_score > 0 && (
+                    <View style={styles.bestScoreContainer}>
+                      <Ionicons name="trophy" size={12} color={colors.accent.warm} />
+                      <Text style={styles.bestScoreText}>
+                        Beste: {progress.best_score}/{progress.best_score_total}
+                      </Text>
+                    </View>
+                  )}
+                </View>
+                <Ionicons name="play-circle" size={32} color={category.color} />
+              </TouchableOpacity>
+            );
+          })}
         </View>
 
         {/* Tips section */}
@@ -129,7 +313,7 @@ export default function GamesScreen() {
           <Text style={styles.tipsSectionTitle}>💡 Visste du at...</Text>
           <Text style={styles.tipsText}>
             Å lære om psykisk helse gjør det lettere å forstå både deg selv og andre. 
-            Du trenger ikke huske alt - det viktigste er å være nysgjerrig!
+            Spillet prioriterer spørsmål du ikke har svart på enda!
           </Text>
         </View>
       </ScrollView>
@@ -142,7 +326,7 @@ export default function GamesScreen() {
         onRequestClose={closeGame}
       >
         <SafeAreaView style={styles.gameContainer}>
-          {selectedCategory && !gameComplete && (
+          {selectedCategory && !gameComplete && sessionQuestions.length > 0 && (
             <>
               {/* Game Header */}
               <View style={styles.gameHeader}>
@@ -150,15 +334,15 @@ export default function GamesScreen() {
                   <Ionicons name="close" size={24} color={colors.text.primary} />
                 </TouchableOpacity>
                 <View style={styles.progressIndicator}>
-                  <Text style={styles.progressText}>
-                    {currentQuestion + 1} / {selectedCategory.questions.length}
+                  <Text style={styles.progressTextGame}>
+                    {currentQuestion + 1} / {sessionQuestions.length}
                   </Text>
                   <View style={styles.progressBar}>
                     <View 
                       style={[
                         styles.progressFill, 
                         { 
-                          width: `${((currentQuestion + 1) / selectedCategory.questions.length) * 100}%`,
+                          width: `${((currentQuestion + 1) / sessionQuestions.length) * 100}%`,
                           backgroundColor: selectedCategory.color,
                         }
                       ]} 
@@ -175,15 +359,15 @@ export default function GamesScreen() {
               <ScrollView style={styles.questionScroll} contentContainerStyle={styles.questionContent}>
                 <View style={[styles.questionCard, { borderTopColor: selectedCategory.color }]}>
                   <Text style={styles.questionText}>
-                    {selectedCategory.questions[currentQuestion].question}
+                    {sessionQuestions[currentQuestion].question}
                   </Text>
                 </View>
 
                 {/* Options */}
                 <View style={styles.optionsContainer}>
-                  {selectedCategory.questions[currentQuestion].options.map((option, index) => {
+                  {sessionQuestions[currentQuestion].options.map((option, index) => {
                     const isSelected = selectedAnswer === index;
-                    const isCorrect = index === selectedCategory.questions[currentQuestion].correct;
+                    const isCorrect = index === sessionQuestions[currentQuestion].correct;
                     const showResult = selectedAnswer !== null;
                     
                     let optionStyle = styles.optionButton;
@@ -225,20 +409,20 @@ export default function GamesScreen() {
                   <View style={styles.explanationCard}>
                     <View style={styles.explanationHeader}>
                       <Ionicons 
-                        name={selectedAnswer === selectedCategory.questions[currentQuestion].correct ? "checkmark-circle" : "information-circle"} 
+                        name={selectedAnswer === sessionQuestions[currentQuestion].correct ? "checkmark-circle" : "information-circle"} 
                         size={24} 
-                        color={selectedAnswer === selectedCategory.questions[currentQuestion].correct ? "#4CAF50" : "#5DADE2"} 
+                        color={selectedAnswer === sessionQuestions[currentQuestion].correct ? "#4CAF50" : "#5DADE2"} 
                       />
                       <Text style={styles.explanationTitle}>
-                        {selectedAnswer === selectedCategory.questions[currentQuestion].correct ? "Riktig!" : "Lær mer"}
+                        {selectedAnswer === sessionQuestions[currentQuestion].correct ? "Riktig!" : "Lær mer"}
                       </Text>
                     </View>
                     <Text style={styles.explanationText}>
-                      {selectedCategory.questions[currentQuestion].explanation}
+                      {sessionQuestions[currentQuestion].explanation}
                     </Text>
                     <TouchableOpacity style={styles.nextButton} onPress={nextQuestion}>
                       <Text style={styles.nextButtonText}>
-                        {currentQuestion < selectedCategory.questions.length - 1 ? "Neste spørsmål" : "Se resultat"}
+                        {currentQuestion < sessionQuestions.length - 1 ? "Neste spørsmål" : "Se resultat"}
                       </Text>
                       <Ionicons name="arrow-forward" size={20} color="#FFF" />
                     </TouchableOpacity>
@@ -251,33 +435,46 @@ export default function GamesScreen() {
           {/* Game Complete */}
           {gameComplete && selectedCategory && (
             <View style={styles.completeContainer}>
+              {savingProgress && (
+                <ActivityIndicator size="small" color={colors.accent.primary} style={{ marginBottom: spacing.md }} />
+              )}
               <Text style={styles.completeEmoji}>{getScoreEmoji()}</Text>
               <Text style={styles.completeTitle}>Quiz fullført!</Text>
               <Text style={styles.completeScore}>
-                Du fikk {score} av {selectedCategory.questions.length} riktige
+                Du fikk {score} av {sessionQuestions.length} riktige
               </Text>
               <View style={styles.completeScoreBar}>
                 <View 
                   style={[
                     styles.completeScoreFill,
-                    { width: `${(score / selectedCategory.questions.length) * 100}%` }
+                    { width: `${(score / sessionQuestions.length) * 100}%` }
                   ]} 
                 />
               </View>
               <Text style={styles.completeMessage}>
-                {score === selectedCategory.questions.length 
+                {score === sessionQuestions.length 
                   ? "Fantastisk! Du mestrer dette temaet! 🌟"
-                  : score >= selectedCategory.questions.length / 2
-                    ? "Bra jobbet! Du er på god vei! 💪"
-                    : "Øvelse gjør mester! Prøv gjerne igjen 📚"}
+                  : score >= sessionQuestions.length * 0.8
+                    ? "Imponerende! Du har god kunnskap! 🎯"
+                    : score >= sessionQuestions.length * 0.5
+                      ? "Bra jobbet! Du er på god vei! 💪"
+                      : "Øvelse gjør mester! Prøv gjerne igjen 📚"}
               </Text>
+              
+              {/* Progress summary */}
+              <View style={styles.progressSummary}>
+                <Text style={styles.progressSummaryText}>
+                  Total fremgang: {getProgressText(selectedCategory.id)}
+                </Text>
+              </View>
+              
               <View style={styles.completeButtons}>
                 <TouchableOpacity 
                   style={styles.retryButton}
                   onPress={() => startGame(selectedCategory)}
                 >
                   <Ionicons name="refresh" size={20} color={colors.accent.primary} />
-                  <Text style={styles.retryButtonText}>Prøv igjen</Text>
+                  <Text style={styles.retryButtonText}>Spill igjen</Text>
                 </TouchableOpacity>
                 <TouchableOpacity 
                   style={styles.doneButton}
@@ -298,6 +495,16 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: colors.background.primary,
+  },
+  loadingContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  loadingText: {
+    marginTop: spacing.md,
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
   },
   scrollView: {
     flex: 1,
@@ -364,16 +571,35 @@ const styles = StyleSheet.create({
   categoryDescription: {
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
+    marginBottom: spacing.sm,
+  },
+  progressBarContainer: {
     marginBottom: spacing.xs,
   },
-  categoryMeta: {
+  progressBarBg: {
+    height: 6,
+    backgroundColor: colors.background.secondary,
+    borderRadius: 3,
+    overflow: 'hidden',
+    marginBottom: spacing.xs,
+  },
+  progressBarFill: {
+    height: '100%',
+    borderRadius: 3,
+  },
+  progressText: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+  },
+  bestScoreContainer: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: spacing.xs,
   },
-  categoryQuestionCount: {
+  bestScoreText: {
     fontSize: typography.sizes.xs,
-    color: colors.text.tertiary,
+    color: colors.accent.warm,
+    fontWeight: typography.weights.medium,
   },
   tipsSection: {
     marginHorizontal: spacing.lg,
@@ -412,7 +638,7 @@ const styles = StyleSheet.create({
     flex: 1,
     marginHorizontal: spacing.md,
   },
-  progressText: {
+  progressTextGame: {
     fontSize: typography.sizes.xs,
     color: colors.text.tertiary,
     textAlign: 'center',
@@ -573,7 +799,19 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.base,
     color: colors.text.secondary,
     textAlign: 'center',
+    marginBottom: spacing.md,
+  },
+  progressSummary: {
+    backgroundColor: colors.accent.tertiary,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.md,
     marginBottom: spacing.xl,
+  },
+  progressSummaryText: {
+    fontSize: typography.sizes.sm,
+    color: colors.accent.primary,
+    fontWeight: typography.weights.medium,
   },
   completeButtons: {
     flexDirection: 'row',
