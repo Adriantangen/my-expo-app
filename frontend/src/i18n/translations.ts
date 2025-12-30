@@ -2601,6 +2601,21 @@ export const translations = {
     faq: "Domande frequenti",
     contactUs: "Contattaci",
     version: "Versione",
+    
+    // Dynamic home screen content
+    howIsYourDayGoing: "Come sta andando la tua giornata?",
+    howWasYourDay: "Com'è stata la tua giornata?",
+    timeToRelax: "È il momento di rilassarsi e riflettere",
+    dailyQuote1: "Ogni giorno è una nuova opportunità per prenderti cura di te.",
+    dailyQuote2: "Sei più forte di quanto pensi e meriti cure.",
+    dailyQuote3: "Piccoli passi avanti sono comunque progressi.",
+    dailyQuote4: "È coraggioso essere vulnerabili e chiedere aiuto.",
+    dailyQuote5: "I tuoi sentimenti sono validi, ed è ok provarli.",
+    dailyQuote6: "Prenditi del tempo per respirare. Stai andando alla grande.",
+    dailyQuote7: "Sii gentile con te stesso come lo saresti con un buon amico.",
+    dailyQuote8: "Ogni riflessione è un passo verso la comprensione di sé.",
+    dailyQuote9: "C'è forza nel riconoscere come ti senti davvero.",
+    dailyQuote10: "Non hai bisogno di avere tutte le risposte oggi.",
   },
 };
 
