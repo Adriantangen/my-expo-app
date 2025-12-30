@@ -1840,6 +1840,8 @@ export const translations = {
     lifeAreas: "مجالات الحياة",
     updateLifeArea: "تحديث المجال",
     lastUpdated: "آخر تحديث",
+    update: "تحديث",
+    reflect: "تأمل",
     notYetAnswered: "لم يتم الرد بعد",
     work: "العمل/المهنة",
     relationships: "العلاقات/العائلة",
