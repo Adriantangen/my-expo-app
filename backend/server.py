@@ -976,28 +976,60 @@ async def send_chat_message(data: ChatMessage, current_user: User = Depends(requ
     if online_therapist:
         # Route to therapist - for now, we'll simulate a response
         # In production, this would create a notification for the therapist
+        therapist_messages = {
+            "no": "En terapeut er tilgjengelig og vil svare deg snart. Vennligst vent.",
+            "en": "A therapist is available and will respond to you soon. Please wait.",
+            "de": "Ein Therapeut ist verfügbar und wird Ihnen bald antworten. Bitte warten Sie.",
+            "fr": "Un thérapeute est disponible et vous répondra bientôt. Veuillez patienter.",
+            "es": "Un terapeuta está disponible y te responderá pronto. Por favor espera.",
+            "ru": "Терапевт доступен и скоро ответит вам. Пожалуйста, подождите.",
+            "ar": "معالج متاح وسيرد عليك قريباً. يرجى الانتظار.",
+            "pl": "Terapeuta jest dostępny i wkrótce ci odpowie. Proszę czekać.",
+            "sv": "En terapeut är tillgänglig och kommer att svara dig snart. Vänta.",
+            "da": "En terapeut er tilgængelig og vil svare dig snart. Vent venligst.",
+            "it": "Un terapeuta è disponibile e ti risponderà presto. Attendere prego."
+        }
         return ChatResponse(
-            response="En terapeut er tilgjengelig og vil svare deg snart. Vennligst vent.",
+            response=therapist_messages.get(data.language, therapist_messages["en"]),
             from_therapist=True,
             therapist_name=online_therapist.get("name", "Terapeut")
         )
     else:
-        # Use AI to respond
-        system_prompt = """Du er en empatisk og støttende AI-assistent i en terapidagbok-app.
-        Din rolle er å:
-        - Lytte aktivt og vise forståelse
-        - Stille åpne spørsmål for å hjelpe brukeren å reflektere
-        - Gi støtte uten å gi medisinske råd
-        - Oppmuntre til profesjonell hjelp når det trengs
-        - Være varm og ikke-dømmende
+        # Use AI to respond with language-specific prompt
+        prompts = get_language_prompts(data.language)
         
-        Svar alltid på norsk. Hold svarene korte og fokuserte (2-3 setninger).
-        Avslutt gjerne med et spørsmål for å oppmuntre til videre refleksjon."""
+        system_prompt = f"""{prompts['system_prompt']}
+
+Din rolle er å:
+- Lytte aktivt og vise forståelse
+- Stille åpne spørsmål for å hjelpe brukeren å reflektere
+- Gi støtte uten å gi medisinske råd
+- Oppmuntre til profesjonell hjelp når det trengs
+- Være varm og ikke-dømmende
+
+{prompts['response_instruction']}
+Hold svarene korte og fokuserte (2-3 setninger).
+Avslutt gjerne med et spørsmål for å oppmuntre til videre refleksjon."""
         
         ai_response = await call_ai_with_emergent(system_prompt, data.message, max_tokens=200)
         
+        # Fallback messages per language
+        fallback_messages = {
+            "no": "Takk for at du deler dette med meg. Det høres ut som noe viktig for deg. Kan du fortelle meg mer om hvordan dette påvirker deg?",
+            "en": "Thank you for sharing this with me. It sounds like something important to you. Can you tell me more about how this affects you?",
+            "de": "Danke, dass du das mit mir teilst. Es klingt wichtig für dich. Kannst du mir mehr darüber erzählen, wie es dich beeinflusst?",
+            "fr": "Merci de partager cela avec moi. Cela semble important pour toi. Peux-tu m'en dire plus sur comment cela t'affecte?",
+            "es": "Gracias por compartir esto conmigo. Parece algo importante para ti. ¿Puedes contarme más sobre cómo te afecta?",
+            "ru": "Спасибо, что поделились этим со мной. Похоже, это важно для вас. Можете рассказать подробнее, как это на вас влияет?",
+            "ar": "شكراً لمشاركة هذا معي. يبدو أنه شيء مهم بالنسبة لك. هل يمكنك إخباري المزيد عن كيفية تأثير هذا عليك؟",
+            "pl": "Dziękuję za podzielenie się tym ze mną. Brzmi to jak coś ważnego dla ciebie. Czy możesz mi powiedzieć więcej o tym, jak to na ciebie wpływa?",
+            "sv": "Tack för att du delar detta med mig. Det låter som något viktigt för dig. Kan du berätta mer om hur detta påverkar dig?",
+            "da": "Tak fordi du deler dette med mig. Det lyder som noget vigtigt for dig. Kan du fortælle mig mere om, hvordan dette påvirker dig?",
+            "it": "Grazie per aver condiviso questo con me. Sembra qualcosa di importante per te. Puoi dirmi di più su come questo ti influenza?"
+        }
+        
         if not ai_response:
-            ai_response = "Takk for at du deler dette med meg. Det høres ut som noe viktig for deg. Kan du fortelle meg mer om hvordan dette påvirker deg?"
+            ai_response = fallback_messages.get(data.language, fallback_messages["en"])
         
         # Save AI response
         ai_message_doc = {
