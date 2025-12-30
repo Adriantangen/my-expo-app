@@ -75,8 +75,14 @@ export default function AvatarSelector({
   onSelectAvatar, 
   currentAvatarId 
 }: AvatarSelectorProps) {
+  const { t } = useTranslation();
   const [selectedId, setSelectedId] = useState<string | null>(currentAvatarId || null);
   const [loadingStates, setLoadingStates] = useState<Record<string, boolean>>({});
+
+  // Group avatars by category
+  const femaleAvatars = AVATAR_STYLES.filter(a => a.category === 'female');
+  const maleAvatars = AVATAR_STYLES.filter(a => a.category === 'male');
+  const neutralAvatars = AVATAR_STYLES.filter(a => a.category === 'neutral');
 
   const handleSelect = (avatar: typeof AVATAR_STYLES[0]) => {
     setSelectedId(avatar.id);
@@ -93,6 +99,31 @@ export default function AvatarSelector({
     onClose();
   };
 
+  const renderAvatarGrid = (avatars: typeof AVATAR_STYLES) => (
+    <View style={styles.avatarGrid}>
+      {avatars.map((avatar) => (
+        <TouchableOpacity
+          key={avatar.id}
+          style={[
+            styles.avatarItem,
+            selectedId === avatar.id && styles.avatarItemSelected,
+          ]}
+          onPress={() => handleSelect(avatar)}
+        >
+          <Image
+            source={{ uri: getAvatarUrl(avatar.seed, avatar.style, 100) }}
+            style={styles.avatarImage}
+          />
+          {selectedId === avatar.id && (
+            <View style={styles.checkmark}>
+              <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
+            </View>
+          )}
+        </TouchableOpacity>
+      ))}
+    </View>
+  );
+
   return (
     <Modal
       visible={visible}
@@ -105,14 +136,14 @@ export default function AvatarSelector({
           <TouchableOpacity onPress={onClose} style={styles.closeButton}>
             <Ionicons name="close" size={24} color={colors.text.primary} />
           </TouchableOpacity>
-          <Text style={styles.title}>Velg avatar</Text>
+          <Text style={styles.title}>{t('chooseAvatar') || 'Velg avatar'}</Text>
           <TouchableOpacity 
             onPress={handleConfirm} 
             style={[styles.confirmButton, !selectedId && styles.confirmButtonDisabled]}
             disabled={!selectedId}
           >
             <Text style={[styles.confirmText, !selectedId && styles.confirmTextDisabled]}>
-              Velg
+              {t('choose') || 'Velg'}
             </Text>
           </TouchableOpacity>
         </View>
@@ -133,39 +164,28 @@ export default function AvatarSelector({
           ) : (
             <View style={styles.previewPlaceholder}>
               <Ionicons name="person-outline" size={64} color={colors.text.tertiary} />
-              <Text style={styles.previewText}>Velg en avatar nedenfor</Text>
+              <Text style={styles.previewText}>{t('selectAvatarBelow') || 'Velg en avatar nedenfor'}</Text>
             </View>
           )}
         </View>
 
-        {/* Avatar Grid - Simple flat grid without categories */}
+        {/* Avatar Grid with Categories */}
         <ScrollView 
           style={styles.scrollView}
           contentContainerStyle={styles.grid}
           showsVerticalScrollIndicator={false}
         >
-          <View style={styles.avatarGrid}>
-            {AVATAR_STYLES.map((avatar) => (
-              <TouchableOpacity
-                key={avatar.id}
-                style={[
-                  styles.avatarItem,
-                  selectedId === avatar.id && styles.avatarItemSelected,
-                ]}
-                onPress={() => handleSelect(avatar)}
-              >
-                <Image
-                  source={{ uri: getAvatarUrl(avatar.seed, avatar.style, 100) }}
-                  style={styles.avatarImage}
-                />
-                {selectedId === avatar.id && (
-                  <View style={styles.checkmark}>
-                    <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
-                  </View>
-                )}
-              </TouchableOpacity>
-            ))}
-          </View>
+          {/* Female Avatars */}
+          <Text style={styles.categoryTitle}>👩 {t('female') || 'Kvinne'}</Text>
+          {renderAvatarGrid(femaleAvatars)}
+          
+          {/* Male Avatars */}
+          <Text style={styles.categoryTitle}>👨 {t('male') || 'Mann'}</Text>
+          {renderAvatarGrid(maleAvatars)}
+          
+          {/* Neutral Avatars - at bottom */}
+          <Text style={styles.categoryTitle}>🔲 {t('neutral') || 'Nøytral'}</Text>
+          {renderAvatarGrid(neutralAvatars)}
         </ScrollView>
       </View>
     </Modal>
