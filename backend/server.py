@@ -1149,6 +1149,262 @@ async def delete_goal(goal_id: str, current_user: User = Depends(require_auth)):
         raise HTTPException(status_code=404, detail="Goal not found")
     return {"success": True, "message": "Goal deleted"}
 
+# ==================== BADGES ENDPOINTS ====================
+
+class Badge(BaseModel):
+    badge_id: str
+    user_id: str
+    badge_type: str  # e.g., 'first_goal', 'five_goals', 'streak_7', etc.
+    earned_at: datetime
+    metadata: Optional[dict] = None
+
+class BadgeAwardRequest(BaseModel):
+    badge_type: str
+    metadata: Optional[dict] = None
+
+# Badge definitions
+BADGE_DEFINITIONS = {
+    "first_goal": {"title": "Første steg", "description": "Du satte ditt første mål!", "icon": "flag", "color": "#F5B041"},
+    "streak_7": {"title": "7-dagers streak", "description": "7 dager på rad med fremgang", "icon": "flame", "color": "#FF6B35"},
+    "five_goals": {"title": "Målbevisst", "description": "Fullført 5 mål", "icon": "ribbon", "color": "#9B8AC4"},
+    "ten_goals": {"title": "Mesteren", "description": "Fullført 10 mål", "icon": "trophy", "color": "#F5B041"},
+    "health_hero": {"title": "Helsehelt", "description": "3 helsemål fullført", "icon": "heart", "color": "#E07B67"},
+    "consistency": {"title": "Konsistent", "description": "Logget fremgang 30 dager", "icon": "star", "color": "#5E9EB5"},
+    "quiz_beginner": {"title": "Quiz-nybegynner", "description": "Fullførte første quiz", "icon": "school", "color": "#5DADE2"},
+    "quiz_master": {"title": "Quiz-mester", "description": "100% på en quiz", "icon": "medal", "color": "#FFD700"},
+    "knowledge_seeker": {"title": "Kunnskapssøker", "description": "Svart på 50 spørsmål", "icon": "bulb", "color": "#9B7EBD"},
+    "mental_health_pro": {"title": "Psykisk helse-ekspert", "description": "Fullført alle quiz-kategorier", "icon": "brain", "color": "#7B9E87"},
+    "diary_starter": {"title": "Dagbok-start", "description": "Skrev første dagbokinnlegg", "icon": "book", "color": "#E07B67"},
+    "reflection_master": {"title": "Refleksjonsmester", "description": "10 dagbokinnlegg med AI-refleksjon", "icon": "sparkles", "color": "#9B8AC4"},
+}
+
+@api_router.get("/badges")
+async def get_user_badges(current_user: User = Depends(require_auth)):
+    """Get all badges earned by the user"""
+    badges = await db.badges.find(
+        {"user_id": current_user.user_id},
+        {"_id": 0}
+    ).to_list(100)
+    
+    # Enrich with badge definitions
+    enriched_badges = []
+    for badge in badges:
+        badge_def = BADGE_DEFINITIONS.get(badge["badge_type"], {})
+        enriched_badges.append({
+            **badge,
+            "title": badge_def.get("title", badge["badge_type"]),
+            "description": badge_def.get("description", ""),
+            "icon": badge_def.get("icon", "medal"),
+            "color": badge_def.get("color", "#F5B041"),
+        })
+    
+    return {"badges": enriched_badges, "total": len(enriched_badges)}
+
+@api_router.get("/badges/definitions")
+async def get_badge_definitions():
+    """Get all available badge definitions"""
+    return {"badges": BADGE_DEFINITIONS}
+
+@api_router.post("/badges/award")
+async def award_badge(data: BadgeAwardRequest, current_user: User = Depends(require_auth)):
+    """Award a badge to the current user (idempotent - won't duplicate)"""
+    # Check if badge already exists
+    existing = await db.badges.find_one(
+        {"user_id": current_user.user_id, "badge_type": data.badge_type}
+    )
+    
+    if existing:
+        return {"awarded": False, "message": "Badge already earned", "badge": existing}
+    
+    # Award the badge
+    badge_doc = {
+        "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+        "user_id": current_user.user_id,
+        "badge_type": data.badge_type,
+        "earned_at": datetime.now(timezone.utc),
+        "metadata": data.metadata or {}
+    }
+    
+    await db.badges.insert_one(badge_doc)
+    
+    # Get badge definition for response
+    badge_def = BADGE_DEFINITIONS.get(data.badge_type, {})
+    
+    return {
+        "awarded": True,
+        "message": "Badge earned!",
+        "badge": {
+            **badge_doc,
+            "title": badge_def.get("title", data.badge_type),
+            "description": badge_def.get("description", ""),
+            "icon": badge_def.get("icon", "medal"),
+            "color": badge_def.get("color", "#F5B041"),
+        }
+    }
+
+@api_router.post("/badges/check-and-award")
+async def check_and_award_badges(current_user: User = Depends(require_auth)):
+    """Check user's progress and award any earned badges"""
+    awarded_badges = []
+    
+    # Get existing badges
+    existing_badges = await db.badges.find(
+        {"user_id": current_user.user_id},
+        {"badge_type": 1}
+    ).to_list(100)
+    existing_types = {b["badge_type"] for b in existing_badges}
+    
+    # Check goals progress
+    goals = await db.goals.find(
+        {"user_id": current_user.user_id}
+    ).to_list(1000)
+    
+    completed_goals = [g for g in goals if g.get("completed")]
+    health_goals = [g for g in completed_goals if g.get("category") == "health"]
+    
+    # First goal badge
+    if len(goals) >= 1 and "first_goal" not in existing_types:
+        badge_doc = {
+            "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "badge_type": "first_goal",
+            "earned_at": datetime.now(timezone.utc),
+            "metadata": {}
+        }
+        await db.badges.insert_one(badge_doc)
+        awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["first_goal"]})
+    
+    # Five goals badge
+    if len(completed_goals) >= 5 and "five_goals" not in existing_types:
+        badge_doc = {
+            "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "badge_type": "five_goals",
+            "earned_at": datetime.now(timezone.utc),
+            "metadata": {"goals_completed": len(completed_goals)}
+        }
+        await db.badges.insert_one(badge_doc)
+        awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["five_goals"]})
+    
+    # Ten goals badge
+    if len(completed_goals) >= 10 and "ten_goals" not in existing_types:
+        badge_doc = {
+            "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "badge_type": "ten_goals",
+            "earned_at": datetime.now(timezone.utc),
+            "metadata": {"goals_completed": len(completed_goals)}
+        }
+        await db.badges.insert_one(badge_doc)
+        awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["ten_goals"]})
+    
+    # Health hero badge
+    if len(health_goals) >= 3 and "health_hero" not in existing_types:
+        badge_doc = {
+            "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "badge_type": "health_hero",
+            "earned_at": datetime.now(timezone.utc),
+            "metadata": {"health_goals_completed": len(health_goals)}
+        }
+        await db.badges.insert_one(badge_doc)
+        awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["health_hero"]})
+    
+    # Check diary entries
+    diary_entries = await db.diary_entries.find(
+        {"user_id": current_user.user_id}
+    ).to_list(1000)
+    
+    # Diary starter badge
+    if len(diary_entries) >= 1 and "diary_starter" not in existing_types:
+        badge_doc = {
+            "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "badge_type": "diary_starter",
+            "earned_at": datetime.now(timezone.utc),
+            "metadata": {}
+        }
+        await db.badges.insert_one(badge_doc)
+        awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["diary_starter"]})
+    
+    # Reflection master badge
+    entries_with_reflection = [e for e in diary_entries if e.get("ai_reflection")]
+    if len(entries_with_reflection) >= 10 and "reflection_master" not in existing_types:
+        badge_doc = {
+            "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "badge_type": "reflection_master",
+            "earned_at": datetime.now(timezone.utc),
+            "metadata": {"reflections": len(entries_with_reflection)}
+        }
+        await db.badges.insert_one(badge_doc)
+        awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["reflection_master"]})
+    
+    # Check game progress
+    game_progress = await db.game_progress.find(
+        {"user_id": current_user.user_id}
+    ).to_list(100)
+    
+    total_answered = sum(p.get("total_answered", 0) for p in game_progress)
+    
+    # Quiz beginner badge
+    if total_answered >= 1 and "quiz_beginner" not in existing_types:
+        badge_doc = {
+            "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "badge_type": "quiz_beginner",
+            "earned_at": datetime.now(timezone.utc),
+            "metadata": {}
+        }
+        await db.badges.insert_one(badge_doc)
+        awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["quiz_beginner"]})
+    
+    # Knowledge seeker badge (50 questions)
+    if total_answered >= 50 and "knowledge_seeker" not in existing_types:
+        badge_doc = {
+            "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "badge_type": "knowledge_seeker",
+            "earned_at": datetime.now(timezone.utc),
+            "metadata": {"questions_answered": total_answered}
+        }
+        await db.badges.insert_one(badge_doc)
+        awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["knowledge_seeker"]})
+    
+    # Quiz master badge (100% on any quiz)
+    for progress in game_progress:
+        if progress.get("best_score", 0) == progress.get("best_score_total", 0) > 0:
+            if "quiz_master" not in existing_types:
+                badge_doc = {
+                    "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+                    "user_id": current_user.user_id,
+                    "badge_type": "quiz_master",
+                    "earned_at": datetime.now(timezone.utc),
+                    "metadata": {"category": progress.get("category_id")}
+                }
+                await db.badges.insert_one(badge_doc)
+                awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["quiz_master"]})
+                break
+    
+    # Mental health pro badge (all 4 categories played)
+    categories_played = {p.get("category_id") for p in game_progress if p.get("total_answered", 0) > 0}
+    if len(categories_played) >= 4 and "mental_health_pro" not in existing_types:
+        badge_doc = {
+            "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
+            "user_id": current_user.user_id,
+            "badge_type": "mental_health_pro",
+            "earned_at": datetime.now(timezone.utc),
+            "metadata": {"categories": list(categories_played)}
+        }
+        await db.badges.insert_one(badge_doc)
+        awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["mental_health_pro"]})
+    
+    return {
+        "checked": True,
+        "awarded_badges": awarded_badges,
+        "total_badges": len(existing_types) + len(awarded_badges)
+    }
+
 # ==================== GAME PROGRESS ENDPOINTS ====================
 
 class GameProgressUpdate(BaseModel):
