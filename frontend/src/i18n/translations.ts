@@ -1616,6 +1616,8 @@ export const translations = {
     lifeAreas: "Сферы жизни",
     updateLifeArea: "Обновить",
     lastUpdated: "Последнее обновление",
+    update: "Обновить",
+    reflect: "Размышлять",
     notYetAnswered: "Ещё не отвечено",
     work: "Работа/Карьера",
     relationships: "Отношения/Семья",
