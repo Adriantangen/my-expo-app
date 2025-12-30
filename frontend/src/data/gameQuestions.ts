@@ -824,6 +824,11 @@ export const relationshipsQuestions: GameQuestion[] = [
   { question: 'Kan terapi redde alle forhold?', options: ['Ja, alltid', 'Nei, det krever vilje og arbeid fra begge', 'Aldri', 'Bare unge forhold'], correct: 1, explanation: 'Parterapi kan hjelpe mange, men begge må være villige til å jobbe og endre seg.' },
   { question: 'Når bør man vurdere parterapi?', options: ['Bare ved krise', 'Før problemene blir kroniske - tidlig er bedre', 'Aldri', 'Bare ved utroskap'], correct: 1, explanation: 'Tidlig intervensjon er bedre - mange venter for lenge før de søker hjelp.' },
   { question: 'Hva er "maintenance behaviors"?', options: ['Vedlikeholdsarbeid', 'Daglige handlinger som opprettholder relasjonens kvalitet', 'Husarbeid', 'Reparasjoner'], correct: 1, explanation: 'Maintenance behaviors er små daglige handlinger som holder forholdet sunt over tid.' },
+  
+  // Siste 3 relasjonsspørsmål for å nå 120
+  { question: 'Hva er "quality time" som kjærlighetsspråk?', options: ['Tid sammen', 'Å gi udelt oppmerksomhet til partneren', 'Effektiv tid', 'TV-tid sammen'], correct: 1, explanation: 'Quality time handler om å gi partneren din fulle, udelte oppmerksomhet - ikke bare å være i samme rom.' },
+  { question: 'Hva er de fem kjærlighetsspråkene?', options: ['Fem språk', 'Words of affirmation, quality time, gifts, acts of service, physical touch', 'Kommunikasjonstyper', 'Personlighetstyper'], correct: 1, explanation: 'De fem kjærlighetsspråkene av Gary Chapman beskriver ulike måter folk gir og mottar kjærlighet på.' },
+  { question: 'Hvorfor er det viktig å kjenne partnerens kjærlighetsspråk?', options: ['Det er ikke viktig', 'For å uttrykke kjærlighet på en måte som resonerer med dem', 'Bare i begynnelsen', 'For å manipulere'], correct: 1, explanation: 'Å forstå partnerens kjærlighetsspråk hjelper deg med å uttrykke kjærlighet på en måte de faktisk opplever.' },
 ];
 
 // Combine all categories (defined after all questions arrays)
