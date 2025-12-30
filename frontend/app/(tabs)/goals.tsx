@@ -705,7 +705,7 @@ export default function GoalsScreen() {
               </TouchableOpacity>
               
               {showSuggestions && (
-                <View style={styles.suggestionsBox}>
+                <ScrollView style={styles.suggestionsBox} nestedScrollEnabled={true} showsVerticalScrollIndicator={true}>
                   {selectedCategory ? (
                     // Show suggestions for selected category
                     SUGGESTED_GOALS[selectedCategory]?.map((goalKey, index) => (
@@ -750,7 +750,7 @@ export default function GoalsScreen() {
                       </View>
                     ))
                   )}
-                </View>
+                </ScrollView>
               )}
 
               {/* Goal Title */}
