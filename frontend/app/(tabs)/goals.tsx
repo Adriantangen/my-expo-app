@@ -20,13 +20,29 @@ import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
-// Goal categories with icons and colors
+// Goal categories matching Life areas with icons and colors
 const GOAL_CATEGORIES = [
-  { id: 'health', icon: 'heart', color: '#E07B67' },
-  { id: 'personal', icon: 'person', color: '#9B8AC4' },
-  { id: 'work', icon: 'briefcase', color: '#5E9EB5' },
-  { id: 'relationships', icon: 'people', color: '#FF8FAB' },
+  { id: 'work', key: 'work', icon: 'briefcase-outline', color: '#4A7C59' },
+  { id: 'relationships', key: 'relationships', icon: 'heart-outline', color: '#E07B67' },
+  { id: 'health', key: 'health', icon: 'fitness-outline', color: '#7CB342' },
+  { id: 'finances', key: 'finances', icon: 'wallet-outline', color: '#D47F4A' },
+  { id: 'social', key: 'social', icon: 'people-outline', color: '#9B8AC4' },
+  { id: 'hobbies', key: 'hobbies', icon: 'game-controller-outline', color: '#5E9EB5' },
+  { id: 'spirituality', key: 'spirituality', icon: 'leaf-outline', color: '#66BB6A' },
+  { id: 'personalGrowth', key: 'personalGrowth', icon: 'trending-up-outline', color: '#FF8FAB' },
 ];
+
+// Suggested goals for each category - these will be translated
+const SUGGESTED_GOALS: Record<string, string[]> = {
+  work: ['workGoal1', 'workGoal2', 'workGoal3', 'workGoal4'],
+  relationships: ['relationshipsGoal1', 'relationshipsGoal2', 'relationshipsGoal3', 'relationshipsGoal4'],
+  health: ['healthGoal1', 'healthGoal2', 'healthGoal3', 'healthGoal4'],
+  finances: ['financesGoal1', 'financesGoal2', 'financesGoal3', 'financesGoal4'],
+  social: ['socialGoal1', 'socialGoal2', 'socialGoal3', 'socialGoal4'],
+  hobbies: ['hobbiesGoal1', 'hobbiesGoal2', 'hobbiesGoal3', 'hobbiesGoal4'],
+  spirituality: ['spiritualityGoal1', 'spiritualityGoal2', 'spiritualityGoal3', 'spiritualityGoal4'],
+  personalGrowth: ['personalGrowthGoal1', 'personalGrowthGoal2', 'personalGrowthGoal3', 'personalGrowthGoal4'],
+};
 
 // Duration options for goals
 const DURATION_OPTIONS = [
