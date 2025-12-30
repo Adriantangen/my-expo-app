@@ -1149,6 +1149,7 @@ export const translations = {
     chatWelcomeAI: "Bonjour! Je suis là pour vous écouter et vous soutenir.",
     typing: "Écrit...",
     understanding: "Comprendre",
+    learnShort: "Savoir",
     learnAboutMentalHealth: "En savoir plus sur la santé mentale",
     depression: "Dépression",
     anxiety: "Anxiété",
