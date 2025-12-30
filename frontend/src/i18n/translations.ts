@@ -1562,6 +1562,8 @@ export const translations = {
     chat: "محادثة",
     diary: "يوميات",
     goals: "أهداف",
+    myGoals: "أهدافي",
+    myBadges: "شاراتي",
     understanding: "فهم",
     myNotes: "ملاحظاتي",
     settings: "الإعدادات",
