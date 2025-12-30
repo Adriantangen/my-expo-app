@@ -886,6 +886,7 @@ export const translations = {
     chatWelcomeAI: "Hallo! Ich bin hier, um dir zuzuhören und dich mit Reflexion zu unterstützen.",
     typing: "Schreibt...",
     understanding: "Verstehen",
+    learnShort: "Lernen",
     learnAboutMentalHealth: "Erfahre mehr über psychische Gesundheit",
     depression: "Depression",
     anxiety: "Angst",
