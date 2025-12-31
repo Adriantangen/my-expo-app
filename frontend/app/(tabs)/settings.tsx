@@ -64,8 +64,8 @@ export default function SettingsScreen() {
 
   const loadProfileData = () => {
     if (user) {
-      setGender((user as any).gender || null);
-      setAge((user as any).age?.toString() || '');
+      setGender(user.gender || null);
+      setAge(user.age?.toString() || '');
     }
   };
 
