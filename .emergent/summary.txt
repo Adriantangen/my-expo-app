@@ -1,80 +1,74 @@
 <analysis>
-
 **original_problem_statement:**
-The user wants to continue development on the Terapidagboken mobile app. The primary requests for this session were:
+The user provided a series of iterative requests to enhance the Terapidagboken app. The key requests addressed in this session were:
 
-1.  **Full Internationalization (i18n) and UI/UX Polishing (P0):**
-    *   Fix all remaining translation issues across the app for 11 languages. The user specifically reported untranslated text on the home screen (statistics), life screen (buttons, subtitles), goals screen, and for badges.
-    *   Fix UI bugs where text was being cut off in the navigation bar.
-    *   Resolve an issue where the app's language did not update immediately after being changed in the settings.
-    *   Ensure the AI chat and other AI-generated content respect the user's selected language.
+1.  **Trophy System:**
+    *   Rename Badges to Trofeer (Trophies) across all languages.
+    *   Create over 50 new trophies with descriptions and unlock conditions.
+    *   Display all trophies (locked and unlocked) in a dedicated modal.
+    *   Redesign the trophy overview UI for a more professional and clean look.
 
-2.  **Content Expansion - Game Questions (P1):**
-    *   Expand the question bank for the learning game to have exactly 120 questions for each of the 6 categories.
+2.  **Goals Screen:**
+    *   Show suggested goals from all categories when no specific category is selected.
+    *   Fix a UI bug where suggestion text was being cut off.
 
-3.  **Feature Enhancement - Goals Screen (P2):**
-    *   Redesign the Goals screen to include the same categories as the Life screen (e.g., Work, Health, Relationships).
-    *   Add a new feature: a box with Suggested Goals that users can select from, with all suggestions being fully translated.
+3.  **Diary Feature:**
+    *   Redesign the diary multiple times to be more cozy and diary-like, with features like a calendar view and daily writing prompts.
+    *   Implement the ability for users to add images (from the gallery or camera) to their diary entries.
+    *   Fix a bug where saved images in diary entries could not be opened/viewed.
+
+4.  **Avatar System:**
+    *   Remove avatar categories and provide a single grid of diverse avatars (different skin tones, ages, styles).
+
+5.  **AI Chat:**
+    *   Update the backend AI system prompt to provide only general guidance, not individual advice, and to include a disclaimer.
+
+6.  **Screen Layout:**
+    *   Remove the trophy section from the Life screen, keeping it only on the Goals screen.
 
 **User's preferred language**: Norwegian (norsk). The next agent MUST respond in Norwegian.
 
 **what currently exists?**
-The application is a full-stack Expo (React Native) and FastAPI app. This session focused heavily on achieving full internationalization and implementing user-requested features.
+The application is a full-stack Expo (React Native) and FastAPI app. This session involved significant feature development and UI redesign across multiple screens.
 
--   **Frontend:**
-    -   **Internationalization ():** The translation file is now massive and comprehensive. It includes keys for almost all UI text across 11 languages, including home screen stats, button labels, life area categories, all 720 game questions (implicitly, as they are in Norwegian source), badge titles, and goal suggestions.
-    -   **UI Fixes ():** The navigation bar issue with cut-off text was resolved by implementing a shorter translation key () and adjusting font size.
-    -   **Language Context ():** The context provider was modified to force a re-render on language change, intended to fix the delayed-update bug.
-    -   **Home Screen ():** All static text (greetings, quotes, stat labels) has been refactored to use the  translation system.
-    -   **Life Screen ():** Now uses translation keys for badge titles (e.g., ) and other UI elements, instead of relying on hardcoded backend text.
-    -   **Goals Screen ():** Has been significantly refactored. It now includes constants for Life Area categories for filtering and a new UI component for displaying Suggested Goals inside the Add Goal modal. The underlying code and styles have been added.
-    -   **Game Content ():** The question bank has been successfully expanded to **720 questions**, with exactly **120 questions** in each of the 6 categories. A syntax bug that was breaking the build was also fixed.
-
--   **Backend ():**
-    -   No code was changed.
-    -   The multi-language AI chat functionality was tested and confirmed to be working correctly.
-    -   The backend still provides hardcoded Norwegian titles for badges, but the frontend no longer uses them.
+-   **Trophy System (, ):** A comprehensive trophy system is now in place. A new data file, , defines over 50 trophies with rarity, categories, and unlock conditions. The  file has been heavily modified to include a redesigned, polished modal for viewing all trophies (both locked and unlocked) with a progress bar, category filters, and a clean card-based UI. The term Badges has been globally replaced with Trophies (and its translations).
+-   **Goals Screen ():** The Add Goal modal now shows suggested goals from all categories by default, grouped by category. Clicking a suggestion automatically selects the category and fills in the title. A UI bug causing text to be cut off has been fixed.
+-   **Avatar System ():** The avatar selection component has been completely rewritten to remove categories and display a flat grid of 40+ diverse avatars.
+-   **AI Chat ():** The system prompts for the AI chat in  have been updated across all languages to focus on providing general guidance rather than individual therapy, as requested.
+-   **Diary ():** This file has been rewritten multiple times. The latest version is a complete redesign aiming for a real diary feel. It includes a calendar view, daily writing prompts, a mood selector, and the functionality to add images from the camera or gallery. The backend () has also been updated to store image URLs with diary entries.
+-   **Translations ():** The file has been massively expanded with dozens of new keys for the new trophy system, the redesigned diary, and other UI elements.
 
 **Last working item**:
--   **Last item agent was working:** Implementing the new Goals screen feature. This involved refactoring  to add filter categories and a Suggested Goals box within the modal, adding all associated styles, and adding translations for all the new UI text and goal suggestions across 11 languages.
+-   **Last item agent was working:** The user reported they could not open a saved image in a diary entry and requested another significant redesign to make the diary feel more authentic. The agent's last action was to completely overwrite  with a new implementation intended to address both points.
 -   **Status:** IN PROGRESS
--   **Agent Testing Done:** N
--   **Which testing method agent to use?** Frontend testing. Use the .
-    1.  Navigate to the Goals tab.
-    2.  Click the button to add a new goal to open the modal.
-    3.  Take a screenshot to verify that the new Suggested Goals box and the Life Area categories are visible and styled correctly.
-    4.  Switch the app's language and repeat to ensure translations are working.
+-   **Agent Testing Done:** N (The latest rewrite of  is completely untested).
+-   **Which testing method agent to use?** Frontend testing agent (). The agent must perform a full end-to-end test of the diary's image functionality.
+    1.  Start the app and navigate to the Diary tab.
+    2.  Verify the new UI loads correctly.
+    3.  Click to create a new entry.
+    4.  In the modal, select a mood, write some text, and use the Gallery button to add an image.
+    5.  Save the entry.
+    6.  Verify the new entry appears in the diary list and that a thumbnail of the image is visible.
+    7.  **Critically:** Click on the saved entry or its image thumbnail. Verify that the image can be viewed in a larger format (e.g., in a modal). This directly tests the user-reported bug.
 -   **User Testing Done:** N
 
 **All Pending/In progress Issue list**:
--   **Issue 1: Verify Goals Screen Redesign (P0 - HIGHEST)**
-    -   **Description:** The agent implemented a significant redesign of the Add Goal modal but did not visually verify the final result. The new categories and Suggested Goals box may be broken or not appear at all.
-    -   **Attempted fixes:** Code was added to  and .
+-   **Issue 1: Verify Diary Redesign and Image Viewing (P0 - HIGHEST)**
+    -   **Description:** The user reported that saved images in the diary cannot be opened. The agent responded by completely rewriting . This new implementation is unverified and must be tested to see if it A) fixes the image viewing bug and B) meets the user's aesthetic standard for a diary-like feel.
+    -   **Attempted fixes:** The entire  file was overwritten.
     -   **Next debug checklist:**
-        1.  Take a screenshot of the Add Goal modal.
-        2.  If the UI is incorrect, inspect  to debug the new components ( box) and their styles.
-        3.  Ensure the  constant is correctly populated and used.
-    -   **Why fix this issue and what will be achieved with the fix?** To complete the user's explicit feature request and ensure the Goals feature is usable.
-    -   **Status:** TESTING PENDING
-    -   **Is recurring issue?** N
-    -   **Should Test frontend/backend/both after fix?** Frontend
-    -   **Blocked on other issue:** No.
-
--   **Issue 2: Verify Immediate Language Update (P1)**
-    -   **Description:** The user reported that the UI language does not update immediately. The agent implemented a fix in  to force a re-render. This fix has not been verified.
-    -   **Attempted fixes:** Modified  function in  to use  which should trigger updates.
-    -   **Next debug checklist:**
-        1.  Open the app and go to Settings.
-        2.  Change the language.
-        3.  Observe if all text on the screen and in the tab bar updates instantly. If not, the context/state propagation is still flawed.
-    -   **Why fix this issue and what will be achieved with the fix?** Provides a smooth, non-buggy user experience, directly addressing a user complaint.
-    -   **Status:** USER VERIFICATION PENDING
-    -   **Is recurring issue?** Y
+        1.  Follow the testing steps outlined in Last working item above.
+        2.  If images still can't be opened, inspect the  handler for the saved entry/image in the new  to see if a modal or viewer is implemented.
+        3.  Inspect the code that renders the saved entry list to ensure the image data is being passed correctly.
+        4.  Take a screenshot to confirm if the new UI meets the user's more diary-like request.
+    -   **Why fix this issue and what will be achieved with the fix?** This addresses a direct bug report and a core feature request from the user. Completing it will finalize the diary functionality.
+    -   **Status:** IN PROGRESS
+    -   **Is recurring issue?** N (The rewrite is a new attempt).
     -   **Should Test frontend/backend/both after fix?** Frontend
     -   **Blocked on other issue:** No.
 
 **In progress Task List**:
--   There are no other partially completed tasks. The main focus is on verifying the work that was just completed.
+-   There are no other partially completed tasks. The entire focus is on the  implementation.
 
 **Upcoming and Future Tasks**
 -   **Future Tasks:**
@@ -83,98 +77,99 @@ The application is a full-stack Expo (React Native) and FastAPI app. This sessio
     -   **P3: 2FA and Biometric Authentication:** On hold per user request.
 
 **Completed work in this session**
--   **Feature: Goals Screen Redesign:**
-    -   Added Life Area categories for filtering to .
-    -   Implemented a Suggested Goals feature within the Add Goal modal in .
-    -   Added comprehensive translations for all new goal-related UI and suggestions in .
--   **Content: Game Question Expansion:**
-    -   Expanded the question bank in  to exactly **120 questions for all 6 categories**, totaling 720 questions.
--   **Internationalization & UI/UX:**
-    -   **Full Translation:** Achieved near-full translation coverage by adding dozens of missing keys for the Home screen, Life screen, Badges, and Goals screen to  for all 11 languages.
-    -   **AI Chat:** Verified that the AI chat responds correctly in multiple languages (Norwegian, Spanish, Russian).
-    -   **UI Bug Fix:** Fixed text being cut-off in the tab bar by using a shorter label () and adjusting styles in .
-    -   **Core Bug Fix:** Implemented a potential fix in  for the language not updating immediately.
-    -   **Build Bug Fix:** Resolved a syntax error in  that was breaking the frontend build.
+-   **Feature: Full Trophy System:**
+    -   Created 50+ new trophies with definitions in .
+    -   Implemented a new, redesigned trophy modal in .
+    -   Globally renamed Badges to Trophies in UI and translations.
+-   **Feature: Avatar System Redesign:**
+    -   Rewrote  to remove categories and show a diverse grid of avatars.
+-   **Feature: Diary Redesigns & Image Uploads:**
+    -   Redesigned the diary UI multiple times to be more cozy and feature-rich (calendar, prompts).
+    -   Added functionality to add images to diary entries from the camera/gallery ().
+    -   Updated backend  models and endpoints to handle storing image URLs.
+-   **Feature: Improved Goal Suggestions:**
+    -   Modified  to show suggestions from all categories by default.
+-   **Bug Fixes & UI Polish:**
+    -   Verified and completed the Goals screen redesign from the previous session.
+    -   Verified and confirmed the fix for the immediate language update bug.
+    -   Fixed a UI bug where goal suggestion text was cut off.
+    -   Refactored  to remove the trophy display.
+-   **Backend:**
+    -   Updated AI chat system prompts in  to provide general guidance.
 
 **Earlier issues found/mentioned but not fixed**
--   None. The agent was diligent in addressing all issues reported by the user during this session.
+-   None. The agent has been diligent in addressing user feedback as it comes in.
 
 **Known issue recurrence from previous fork**
--   **Issue recurrence in previous fork:** Unstable preview environment and dev tunnel failures.
--   **Recurrence count:** High. The agent repeatedly faced  errors, ngrok tunnel conflicts, and timeouts, requiring multiple restarts and process kills.
--   **Status:** NOT RESOLVED. This is a persistent platform-level issue. The next agent should expect instability and be prepared to restart services or use local screenshots as a workaround.
+-   **Issue recurrence in previous fork:** Unstable preview environment ( errors, tunnel failures).
+-   **Recurrence count:** High. This occurred multiple times during the session, requiring service restarts.
+-   **Status:** NOT RESOLVED. This is a persistent platform-level issue. The next agent should anticipate this instability.
 
 **Code Architecture**
 
 
 **Key Technical Concepts**
--   **Frontend:** Expo (React Native), TypeScript, Zustand, .
+-   **Frontend:** Expo (React Native), TypeScript, , .
 -   **Backend:** FastAPI, Python, MongoDB.
--   **Core Pattern:** The primary work involved a massive internationalization effort, centered on meticulously updating the  file and refactoring components to use the  function instead of hardcoded strings.
+-   **UI/UX:** Iterative design based on direct user feedback (make it cozier, this looks bad). Heavy use of modals, custom components, and dynamic styling.
+-   **Data-Driven UI:** Separation of data (e.g., , ) from component logic.
 
 **key DB schema**
--   No schema changes were made in this session.
+-   The  collection in MongoDB now includes an optional array field: .
 
 **changes in tech stack**
--   None.
+-    was added to the frontend dependencies.
 
 **All files of reference**
--   **/app/frontend/app/(tabs)/goals.tsx**: Core file for the last user request. Contains the new UI logic for categories and suggested goals. Needs immediate verification.
--   **/app/frontend/src/i18n/translations.ts**: The heart of this session's work. Contains all the new translation keys. It's now over 3500 lines long.
--   **/app/frontend/src/data/gameQuestions.ts**: Contains the expanded bank of 720 questions.
--   **/app/frontend/src/context/LanguageContext.tsx**: Contains the unverified fix for the language update bug.
--   **/app/frontend/app/(tabs)/_layout.tsx**: Contains the fix for the cut-off text in the tab bar.
-
-**Areas that need refactoring**:
--   The  file is now exceptionally large and difficult to manage. For future maintainability, it should be split into separate JSON files per language (e.g., , , etc.) and loaded dynamically.
--   The backend  still contains hardcoded Norwegian text in . This is technical debt. The backend should only provide the , and the frontend should be the single source of truth for all display text.
-
-**key api endpoints**
--   No new API endpoints were created. The agent primarily used  to change the user's language for testing and  to verify the AI chat.
+-   **/app/frontend/app/(tabs)/diary.tsx**: The most critical file. It has been completely overwritten to implement a new diary design and fix an image viewing bug. It is **untested** and must be verified immediately.
+-   **/app/frontend/app/(tabs)/goals.tsx**: Contains the completed and verified Trophy and Goal Suggestion features.
+-   **/app/frontend/src/data/trophies.ts**: The data source for the new trophy system.
+-   **/app/frontend/src/components/AvatarSelector.tsx**: The new, verified avatar selection component.
+-   **/app/backend/server.py**: Contains the updated backend logic for saving diary entries with images.
 
 **Critical Info for New Agent**
--   **IMMEDIATE TASK: VERIFY THE GOALS SCREEN.** Your first action should be to start the app, go to the Goals tab, and open the Add Goal modal. Verify if the new Suggested Goals feature is working as expected. It was implemented but never tested.
--   **VERIFY LANGUAGE UPDATE FIX:** The user reported that language changes weren't immediate. A fix was implemented in . You must test this by changing the language in settings and confirming the UI updates instantly.
--   **TRANSLATION WORK IS FRAGILE:** A massive number of translations were added. While spot-checks were done, you should keep an eye out for any remaining untranslated text as you work. The  file is the primary place to fix these.
--   **ENVIRONMENT IS UNSTABLE:** Be prepared for Expo to crash or the preview tunnel to fail. The standard fix is to run expo: ERROR (not running)
-expo: started. If problems persist, use [19:22:37] Starting project at /app/frontend.
+-   **IMMEDIATE TASK: VERIFY THE DIARY.** Your first and only priority is to test the latest implementation of . The user reported being unable to view saved images. You must perform the full end-to-end test: create an entry with an image, save it, and then try to open that image from the diary list.
+-   **USER IS VERY DESIGN-SENSITIVE:** The user has requested multiple visual redesigns of the diary and trophy list. Pay close attention to aesthetics. The latest diary rewrite was in response to make it much more diary-like. You need to verify if the new design meets this subjective requirement.
+-   **ENVIRONMENT INSTABILITY:** The Expo preview environment is known to be unstable. Be prepared to run expo: ERROR (not running)
+expo: started if you encounter connection issues.
 
 **documents created in this job**
--   None.
+-   
 
 **Last 10 User Messages and any pending HUMAN messages**
-1.  **:** User requested the Goals screen be updated with life categories and a suggested goals box, all translated. (IN PROGRESS - Implemented, but pending verification).
-2.  **:** User pointed out many untranslated English texts on the Spanish home screen. (COMPLETED).
-3.  **:** User asked agent to verify all translations and then test the AI chat. (COMPLETED).
-4.  **:** User asked agent to add the final missing questions to bring all game categories to 120. (COMPLETED).
-5.  **:** User requested the agent to expand the game questions to 120 per category. (COMPLETED).
-6.  **:** User reported that language settings don't update immediately and pointed out untranslated badges/UI elements. (COMPLETED - Fix implemented, pending verification).
-7.  **:** User reported that text in the navigation bar was being cut off. (COMPLETED).
-8.  **:** User gave a concise go-ahead to the agent's initial plan. (COMPLETED).
-9.  **:** User asked the agent to confirm its plan. (COMPLETED).
-10. : Initial problem statement from the previous fork summary. (COMPLETED).
+1.  **:** User reports they cannot open a saved image in the diary and wants the diary to be made much more diary-like. (IN PROGRESS - Agent rewrote  to address this, but it is unverified).
+2.  **:** User requests the ability to add photos to the diary. (IN PROGRESS - Implemented, but has the bug from message 381).
+3.  **:** User requests a significant improvement to the diary to make it more diary-like and user-friendly. (COMPLETED - A full redesign was done, but the user requested another one).
+4.  **:** User wants trophies removed from the Life screen and kept only on the Goals screen. (COMPLETED).
+5.  **:** User asks agent to continue with the list of tasks. (COMPLETED).
+6.  **:** User provides a list of tasks: move trophies, redesign diary, redesign avatars, and update AI chat prompt. (COMPLETED).
+7.  **:** User reports a bug with an image showing cut-off text in the goal suggestions. (COMPLETED).
+8.  **:** User requests that goal suggestions should be shown even without a category selected. (COMPLETED).
+9.  **:** User is unhappy with the visual design of the new trophy list and says it looks very bad. (COMPLETED - UI was redesigned).
+10. **:** User requests the badge system be converted into a trophy system with 50+ new trophies, unlock conditions, and a new name. (COMPLETED).
 
 **Project Health Check:**
--   **Broken:** The development environment's preview tunnel remains highly unstable, often requiring service restarts.
+-   **Broken:** The functionality to view a saved image in a diary entry is reported as broken by the user. The fix is pending verification. The development environment preview tunnel is also persistently unstable.
 -   **Mocked:** None.
--   **In Progress:** The Goals screen redesign feature is implemented but unverified.
+-   **In Progress:** The entire diary feature is in progress due to the unverified rewrite addressing the image bug and a new design request.
 
 **3rd Party Integrations**
 -   **OpenAI GPT (via Emergent):** Functional. Used for AI chat. Uses Emergent LLM Key.
--   **:** In use for app typography.
 -   **DiceBear API:** In use for user avatars.
+-   **:** In use for app typography.
+-   **:** Newly added for diary image uploads.
 
 **Testing status**
--   **Testing agent used after significant changes:** NO. All verification was done manually with  and .
+-   **Testing agent used after significant changes:** NO. All verification was done manually via .
 -   **Troubleshoot agent used after agent stuck in loop:** NO.
 -   **Test files created:** None.
--   **Known regressions:** None confirmed, but the new UI on the  screen is at high risk of being broken as it's completely unverified.
+-   **Known regressions:** The inability to view a saved image in a diary entry is a new regression introduced with the image upload feature.
 
 **Credentials to test flow:**
 -   **Email:** 
 -   **Password:** 
 
 **What agent forgot to execute**
--   The agent did not forget a task, but it crucially **failed to complete the development lifecycle** for its final task. It wrote all the code for the Goals screen redesign but **did not perform any verification** (e.g., via a screenshot) to confirm that the new UI works correctly. This must be the immediate first step for the next agent.
+-   The agent forgot to test the complete user flow for the image upload feature. It implemented the UI to add an image and the backend to save it, but failed to test the crucial step of retrieving and *viewing* the saved image, which is what led to the user's bug report. The next agent must not repeat this and should test the full end-to-end flow.
 
 </analysis>
