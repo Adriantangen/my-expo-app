@@ -536,8 +536,8 @@ export default function DiaryScreen() {
               </View>
               <TouchableOpacity 
                 onPress={saveEntry}
-                disabled={!diaryText.trim() || saving}
-                style={[styles.saveButton, (!diaryText.trim() || saving) && styles.saveButtonDisabled]}
+                disabled={(!diaryText.trim() && selectedImages.length === 0) || saving}
+                style={[styles.saveButton, ((!diaryText.trim() && selectedImages.length === 0) || saving) && styles.saveButtonDisabled]}
               >
                 {saving ? (
                   <ActivityIndicator size="small" color="#FFF" />
@@ -565,6 +565,42 @@ export default function DiaryScreen() {
                     </TouchableOpacity>
                   ))}
                 </View>
+              </View>
+
+              {/* Image Section */}
+              <View style={styles.imageSection}>
+                <Text style={styles.moodLabel}>{t('addPhotos') || 'Legg til bilder'}</Text>
+                <View style={styles.imageActions}>
+                  <TouchableOpacity style={styles.imageButton} onPress={pickImage}>
+                    <Ionicons name="images-outline" size={22} color="#8B7355" />
+                    <Text style={styles.imageButtonText}>{t('gallery') || 'Galleri'}</Text>
+                  </TouchableOpacity>
+                  <TouchableOpacity style={styles.imageButton} onPress={takePhoto}>
+                    <Ionicons name="camera-outline" size={22} color="#8B7355" />
+                    <Text style={styles.imageButtonText}>{t('camera') || 'Kamera'}</Text>
+                  </TouchableOpacity>
+                </View>
+                
+                {selectedImages.length > 0 && (
+                  <View style={styles.imagePreviewContainer}>
+                    {selectedImages.map((image, index) => (
+                      <View key={index} style={styles.imagePreviewWrapper}>
+                        <Image source={{ uri: image }} style={styles.imagePreview} />
+                        <TouchableOpacity 
+                          style={styles.removeImageButton}
+                          onPress={() => removeImage(index)}
+                        >
+                          <Ionicons name="close-circle" size={24} color="#E74C3C" />
+                        </TouchableOpacity>
+                      </View>
+                    ))}
+                    {selectedImages.length < 4 && (
+                      <TouchableOpacity style={styles.addMoreImageButton} onPress={pickImage}>
+                        <Ionicons name="add" size={28} color="#8B7355" />
+                      </TouchableOpacity>
+                    )}
+                  </View>
+                )}
               </View>
 
               {/* Writing Area */}
