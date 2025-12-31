@@ -151,7 +151,7 @@ export default function LifeScreen() {
   const [lifeEntries, setLifeEntries] = useState<Record<string, { entry: string; updated_at: string }>>({});
   const [selectedArea, setSelectedArea] = useState<LifeArea | null>(null);
   const [modalVisible, setModalVisible] = useState(false);
-  const [entryText, setEntryText] = useState('');
+  const [selectedOptions, setSelectedOptions] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
