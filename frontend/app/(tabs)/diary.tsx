@@ -891,7 +891,7 @@ const styles = StyleSheet.create({
   },
   entryCard: {
     flexDirection: 'row',
-    alignItems: 'center',
+    alignItems: 'flex-start',
     backgroundColor: '#FFF',
     borderRadius: 16,
     padding: 16,
@@ -900,6 +900,7 @@ const styles = StyleSheet.create({
   },
   entryCardLeft: {
     marginRight: 14,
+    marginTop: 4,
   },
   entryMood: {
     fontSize: 28,
@@ -916,6 +917,30 @@ const styles = StyleSheet.create({
     fontSize: 15,
     color: '#5D4E37',
     lineHeight: 22,
+  },
+  entryImagesRow: {
+    flexDirection: 'row',
+    marginTop: 10,
+    gap: 6,
+  },
+  entryImageThumb: {
+    width: 48,
+    height: 48,
+    borderRadius: 8,
+    backgroundColor: '#E8DFD5',
+  },
+  moreImagesIndicator: {
+    width: 48,
+    height: 48,
+    borderRadius: 8,
+    backgroundColor: '#E8DFD5',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  moreImagesText: {
+    fontSize: 14,
+    fontWeight: '600',
+    color: '#8B7355',
   },
   // Recent Section
   recentSection: {
