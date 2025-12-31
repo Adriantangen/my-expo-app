@@ -89,16 +89,16 @@ const AVATAR_STYLES = [
   { id: 'ds_o_20', seed: 'leroy', style: 'adventurer' },
   
   // Black & White avatars (at the bottom)
-  { id: 'bw_1', seed: 'person1', style: 'notionists-neutral' },
-  { id: 'bw_2', seed: 'person2', style: 'notionists-neutral' },
-  { id: 'bw_3', seed: 'person3', style: 'notionists-neutral' },
-  { id: 'bw_4', seed: 'person4', style: 'notionists-neutral' },
-  { id: 'bw_5', seed: 'person5', style: 'notionists-neutral' },
-  { id: 'bw_6', seed: 'person6', style: 'notionists-neutral' },
-  { id: 'bw_7', seed: 'person7', style: 'notionists-neutral' },
-  { id: 'bw_8', seed: 'person8', style: 'notionists-neutral' },
-  { id: 'bw_9', seed: 'person9', style: 'notionists-neutral' },
-  { id: 'bw_10', seed: 'person10', style: 'notionists-neutral' },
+  { id: 'bw_1', seed: 'person1', style: 'notionists' },
+  { id: 'bw_2', seed: 'person2', style: 'notionists' },
+  { id: 'bw_3', seed: 'person3', style: 'notionists' },
+  { id: 'bw_4', seed: 'person4', style: 'notionists' },
+  { id: 'bw_5', seed: 'person5', style: 'notionists' },
+  { id: 'bw_6', seed: 'person6', style: 'notionists' },
+  { id: 'bw_7', seed: 'person7', style: 'notionists' },
+  { id: 'bw_8', seed: 'person8', style: 'notionists' },
+  { id: 'bw_9', seed: 'person9', style: 'notionists' },
+  { id: 'bw_10', seed: 'person10', style: 'notionists' },
 ];
 
 const getAvatarUrl = (seed: string, style: string, size: number = 128) => {
