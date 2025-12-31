@@ -92,11 +92,23 @@ export default function GoalsScreen() {
   const [celebrationBadge, setCelebrationBadge] = useState<Trophy | null>(null);
   const [showSuggestions, setShowSuggestions] = useState(false);
   const [trophyFilter, setTrophyFilter] = useState<string | null>(null);
+  const [refreshing, setRefreshing] = useState(false);
 
-  useEffect(() => {
+  // Use useFocusEffect to refetch when screen gains focus or token changes
+  useFocusEffect(
+    useCallback(() => {
+      if (token) {
+        fetchGoals();
+        fetchBadges();
+      }
+    }, [token])
+  );
+
+  const onRefresh = () => {
+    setRefreshing(true);
     fetchGoals();
     fetchBadges();
-  }, []);
+  };
 
   const fetchBadges = async () => {
     try {
