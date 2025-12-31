@@ -120,7 +120,7 @@ export default function SettingsScreen() {
   const handleSelectGender = async (selectedGender: string) => {
     setGender(selectedGender);
     setShowGenderPicker(false);
-    await saveProfileToBackend({ gender: selectedGender });
+    await saveProfileField({ gender: selectedGender });
   };
 
   const handleSaveAge = async () => {
@@ -130,23 +130,13 @@ export default function SettingsScreen() {
       return;
     }
     setShowAgeInput(false);
-    await saveProfileToBackend({ age: ageNum });
+    await saveProfileField({ age: ageNum });
   };
 
-  const saveProfileToBackend = async (data: { gender?: string; age?: number }) => {
+  const saveProfileField = async (data: { gender?: string; age?: number }) => {
     setSavingProfile(true);
     try {
-      const response = await fetch(`${BACKEND_URL}/api/auth/profile`, {
-        method: 'PUT',
-        headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${token}`,
-        },
-        body: JSON.stringify(data),
-      });
-      if (response.ok && refreshUser) {
-        await refreshUser();
-      }
+      await updateProfile(data as any);
     } catch (e) {
       console.log('Failed to save profile:', e);
     } finally {
