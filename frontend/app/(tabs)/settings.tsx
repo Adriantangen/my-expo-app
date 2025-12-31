@@ -354,6 +354,65 @@ export default function SettingsScreen() {
           </TouchableOpacity>
         </View>
 
+        {/* Premium & Promo Code Section */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>{t('subscription')}</Text>
+          
+          {/* Premium Status */}
+          <View style={styles.premiumStatusCard}>
+            <View style={styles.premiumStatusHeader}>
+              <Ionicons 
+                name={premiumStatus?.is_premium ? "star" : "star-outline"} 
+                size={24} 
+                color={premiumStatus?.is_premium ? "#FFD700" : colors.text.tertiary} 
+              />
+              <Text style={styles.premiumStatusTitle}>
+                {premiumStatus?.is_premium ? t('premiumActive') : t('notPremium')}
+              </Text>
+            </View>
+            {premiumStatus?.is_premium && premiumStatus.premium_expires_at && (
+              <Text style={styles.premiumExpiryText}>
+                {t('premiumExpires')}: {formatExpiryDate(premiumStatus.premium_expires_at)}
+              </Text>
+            )}
+          </View>
+
+          <View style={{ height: spacing.md }} />
+          
+          {/* Promo Code Button */}
+          <TouchableOpacity
+            style={styles.settingRow}
+            onPress={() => setShowPromoCodeModal(true)}
+          >
+            <View style={styles.settingLeft}>
+              <View style={[styles.settingIcon, { backgroundColor: '#F5E6FE' }]}>
+                <Ionicons name="gift" size={20} color="#9B59B6" />
+              </View>
+              <Text style={styles.settingLabel}>{t('promoCode')}</Text>
+            </View>
+            <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+          </TouchableOpacity>
+
+          {/* Admin Panel Link (only for admins) */}
+          {premiumStatus?.is_admin && (
+            <>
+              <View style={{ height: spacing.sm }} />
+              <TouchableOpacity
+                style={styles.settingRow}
+                onPress={() => router.push('/admin/promo-codes')}
+              >
+                <View style={styles.settingLeft}>
+                  <View style={[styles.settingIcon, { backgroundColor: '#FCE6E6' }]}>
+                    <Ionicons name="settings" size={20} color="#E74C3C" />
+                  </View>
+                  <Text style={styles.settingLabel}>{t('adminPanel')}</Text>
+                </View>
+                <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+              </TouchableOpacity>
+            </>
+          )}
+        </View>
+
         {/* Notifications Section */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>{t('notifications')}</Text>
