@@ -685,16 +685,4 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     fontWeight: typography.weights.semibold,
   },
-  entryInput: {
-    flex: 1,
-    backgroundColor: colors.background.secondary,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    fontSize: typography.sizes.base,
-    color: colors.text.primary,
-    borderWidth: 1,
-    borderColor: colors.ui.border,
-    textAlignVertical: 'top',
-    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
-  },
 });
