@@ -176,6 +176,35 @@ class BiometricLoginRequest(BaseModel):
     email: EmailStr
     biometric_token: str  # A token stored securely on device after initial login
 
+# Promo Code Models
+class PromoCode(BaseModel):
+    code: str
+    description: str
+    type: str  # "free_period" or "lifetime_free"
+    duration_days: Optional[int] = None  # Only for free_period type
+    max_uses: Optional[int] = None  # None = unlimited
+    current_uses: int = 0
+    is_active: bool = True
+    created_at: datetime
+    expires_at: Optional[datetime] = None
+    created_by: str  # admin user_id
+
+class PromoCodeCreate(BaseModel):
+    code: str
+    description: str
+    type: str  # "free_period" or "lifetime_free"
+    duration_days: Optional[int] = None
+    max_uses: Optional[int] = None
+    expires_at: Optional[datetime] = None
+
+class PromoCodeRedeem(BaseModel):
+    code: str
+
+class PromoCodeResponse(BaseModel):
+    success: bool
+    message: str
+    premium_expires_at: Optional[datetime] = None
+
 class TokenResponse(BaseModel):
     access_token: str
     token_type: str = "bearer"
