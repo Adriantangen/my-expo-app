@@ -14,6 +14,8 @@ interface User {
   picture?: string;
   preferred_language: string;
   created_at: string;
+  gender?: string;
+  age?: number;
 }
 
 interface AuthContextType {
