@@ -56,10 +56,18 @@ export default function SettingsScreen() {
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
 
-  // Load saved avatar on mount
+  // Load saved avatar and profile data on mount
   useEffect(() => {
     loadAvatar();
+    loadProfileData();
   }, [user]);
+
+  const loadProfileData = () => {
+    if (user) {
+      setGender((user as any).gender || null);
+      setAge((user as any).age?.toString() || '');
+    }
+  };
 
   const loadAvatar = async () => {
     if (!user?.user_id) return;
