@@ -1101,6 +1101,10 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: '#FDF8F3',
   },
+  modalBackdrop: {
+    flex: 1,
+    backgroundColor: '#FDF8F3',
+  },
   entryDetailHeader: {
     flexDirection: 'row',
     alignItems: 'center',
