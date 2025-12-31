@@ -163,6 +163,51 @@ export default function GoalsScreen() {
     }
   };
 
+  const fetchGoalReminders = async () => {
+    try {
+      const response = await fetch(`${BACKEND_URL}/api/goals/reminders`, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+      if (response.ok) {
+        const data = await response.json();
+        setGoalReminders(data);
+        // Show first reminder if any
+        if (data.length > 0) {
+          setCurrentReminder(data[0]);
+          setShowReminderModal(true);
+        }
+      }
+    } catch (e) {
+      console.log('Failed to fetch goal reminders:', e);
+    }
+  };
+
+  const dismissReminder = async (goalId: string) => {
+    try {
+      await fetch(`${BACKEND_URL}/api/goals/${goalId}/dismiss-reminder`, {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+      
+      // Remove from list and show next if any
+      const remaining = goalReminders.filter(r => r.id !== goalId);
+      setGoalReminders(remaining);
+      
+      if (remaining.length > 0) {
+        setCurrentReminder(remaining[0]);
+      } else {
+        setShowReminderModal(false);
+        setCurrentReminder(null);
+      }
+    } catch (e) {
+      console.log('Failed to dismiss reminder:', e);
+    }
+  };
+
   const checkAndAwardBadges = async (updatedGoals: Goal[]) => {
     try {
       // Call backend to check and award badges
