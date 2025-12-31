@@ -1460,6 +1460,11 @@ export const translations = {
     expiresAt: "Expires",
     noExpiry: "No expiry",
     
+    // Admin mode
+    adminMode: "Admin mode",
+    adminModeOnHint: "You see the app as administrator",
+    adminModeOffHint: "You see the app as regular user",
+    
     login: "Log in",
     register: "Register",
     email: "Email",
