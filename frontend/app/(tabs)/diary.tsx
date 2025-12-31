@@ -12,11 +12,14 @@ import {
   KeyboardAvoidingView,
   Platform,
   Dimensions,
+  Image,
+  Alert,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useFocusEffect } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
+import * as ImagePicker from 'expo-image-picker';
 import { useAuth } from '../../src/context/AuthContext';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
 
@@ -28,6 +31,7 @@ interface DiaryEntry {
   situation: string;
   feelings: string[];
   thoughts: string;
+  images?: string[];
   ai_reflection?: string;
   ai_exercise?: string;
   created_at: string;
