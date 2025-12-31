@@ -345,7 +345,13 @@ export default function GoalsScreen() {
         </View>
       )}
 
-      <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
+      <ScrollView 
+        style={styles.scrollView} 
+        showsVerticalScrollIndicator={false}
+        refreshControl={
+          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={colors.accent.primary} />
+        }
+      >
         {/* Header */}
         <View style={styles.header}>
           <Text style={styles.title}>{t('goals')}</Text>
