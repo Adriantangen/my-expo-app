@@ -547,6 +547,7 @@ async def create_diary_entry(entry_data: DiaryEntryCreate, current_user: User = 
         "body_sensations": entry_data.body_sensations,
         "ai_reflection": None,
         "ai_exercise": None,
+        "images": entry_data.images or [],
         "language": entry_data.language,
         "created_at": now,
         "updated_at": now
