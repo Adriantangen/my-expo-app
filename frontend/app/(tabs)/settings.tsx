@@ -63,6 +63,7 @@ export default function SettingsScreen() {
   const [promoCode, setPromoCode] = useState('');
   const [redeemingCode, setRedeemingCode] = useState(false);
   const [premiumStatus, setPremiumStatus] = useState<PremiumStatus | null>(null);
+  const [adminModeEnabled, setAdminModeEnabled] = useState(true);
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
 
@@ -71,7 +72,29 @@ export default function SettingsScreen() {
     loadAvatar();
     loadProfileData();
     loadPremiumStatus();
+    loadAdminMode();
   }, [user]);
+
+  const loadAdminMode = async () => {
+    try {
+      const savedMode = await AsyncStorage.getItem('adminModeEnabled');
+      if (savedMode !== null) {
+        setAdminModeEnabled(savedMode === 'true');
+      }
+    } catch (e) {
+      console.log('Failed to load admin mode:', e);
+    }
+  };
+
+  const toggleAdminMode = async () => {
+    const newValue = !adminModeEnabled;
+    setAdminModeEnabled(newValue);
+    try {
+      await AsyncStorage.setItem('adminModeEnabled', newValue.toString());
+    } catch (e) {
+      console.log('Failed to save admin mode:', e);
+    }
+  };
 
   const loadPremiumStatus = async () => {
     if (!token) return;
