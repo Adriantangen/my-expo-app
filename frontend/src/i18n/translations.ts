@@ -749,6 +749,14 @@ export const translations = {
     available: "Tilgjengelig",
     unavailable: "Ikke tilgjengelig",
     
+    // Goal Reminders
+    goalReminder: "Påminnelse",
+    goalReminderTitle: "Gratulerer med fullført mål!",
+    goalReminderMessage: "Det er 3 måneder siden du fullførte dette målet. Hvordan går det nå?",
+    stillMaintaining: "Holder det fortsatt",
+    needsWork: "Trenger litt arbeid",
+    dismiss: "Lukk",
+    
     // Disclaimer
     disclaimer: "Denne appen erstatter ikke profesjonell terapi. Søk hjelp hvis du trenger det.",
     
