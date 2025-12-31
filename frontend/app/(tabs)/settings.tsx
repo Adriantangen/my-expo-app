@@ -416,8 +416,8 @@ export default function SettingsScreen() {
             <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
           </TouchableOpacity>
 
-          {/* Admin Panel Link (only for admins) */}
-          {premiumStatus?.is_admin && (
+          {/* Admin Panel Link (only for admins when admin mode is enabled) */}
+          {premiumStatus?.is_admin && adminModeEnabled && (
             <>
               <View style={{ height: spacing.sm }} />
               <TouchableOpacity
@@ -432,6 +432,38 @@ export default function SettingsScreen() {
                 </View>
                 <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
               </TouchableOpacity>
+            </>
+          )}
+
+          {/* Admin Mode Toggle (only for admins) */}
+          {premiumStatus?.is_admin && (
+            <>
+              <View style={{ height: spacing.sm }} />
+              <View style={styles.adminModeContainer}>
+                <View style={styles.settingRow}>
+                  <View style={styles.settingLeft}>
+                    <View style={[styles.settingIcon, { backgroundColor: adminModeEnabled ? '#E8F5E9' : '#F5F5F5' }]}>
+                      <Ionicons 
+                        name={adminModeEnabled ? "eye" : "eye-off"} 
+                        size={20} 
+                        color={adminModeEnabled ? "#4CAF50" : "#9E9E9E"} 
+                      />
+                    </View>
+                    <View>
+                      <Text style={styles.settingLabel}>{t('adminMode')}</Text>
+                      <Text style={styles.adminModeHint}>
+                        {adminModeEnabled ? t('adminModeOnHint') : t('adminModeOffHint')}
+                      </Text>
+                    </View>
+                  </View>
+                  <Switch
+                    value={adminModeEnabled}
+                    onValueChange={toggleAdminMode}
+                    trackColor={{ false: colors.ui.border, true: '#4CAF50' }}
+                    thumbColor={colors.background.card}
+                  />
+                </View>
+              </View>
             </>
           )}
         </View>
