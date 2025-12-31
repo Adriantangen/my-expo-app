@@ -136,6 +136,10 @@ class User(BaseModel):
     # Profile fields
     gender: Optional[str] = None
     age: Optional[int] = None
+    # Subscription fields
+    is_premium: bool = False
+    premium_expires_at: Optional[datetime] = None
+    is_admin: bool = False
     # 2FA fields
     two_fa_enabled: bool = False
     two_fa_methods: List[str] = []  # ["sms", "email", "authenticator"]
