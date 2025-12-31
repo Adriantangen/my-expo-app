@@ -595,6 +595,7 @@ export default function DiaryScreen() {
             </ScrollView>
           )}
         </SafeAreaView>
+        </View>
       </Modal>
 
       {/* Full Screen Image Viewer */}
