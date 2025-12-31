@@ -513,18 +513,19 @@ export default function DiaryScreen() {
         presentationStyle="fullScreen" 
         onRequestClose={() => setShowEntryModal(false)}
       >
-        <SafeAreaView style={styles.entryDetailContainer} edges={['top', 'bottom']}>
-          {/* Header */}
-          <View style={styles.entryDetailHeader}>
-            <TouchableOpacity 
-              onPress={() => setShowEntryModal(false)}
-              style={styles.entryDetailCloseBtn}
-            >
-              <Ionicons name="chevron-down" size={28} color="#5D4E37" />
-            </TouchableOpacity>
-            <Text style={styles.entryDetailIcon}>📖</Text>
-            <View style={{ width: 40 }} />
-          </View>
+        <View style={styles.modalBackdrop}>
+          <SafeAreaView style={styles.entryDetailContainer} edges={['top', 'bottom']}>
+            {/* Header */}
+            <View style={styles.entryDetailHeader}>
+              <TouchableOpacity 
+                onPress={() => setShowEntryModal(false)}
+                style={styles.entryDetailCloseBtn}
+              >
+                <Ionicons name="chevron-down" size={28} color="#5D4E37" />
+              </TouchableOpacity>
+              <Text style={styles.entryDetailIcon}>📖</Text>
+              <View style={{ width: 40 }} />
+            </View>
 
           {selectedEntry && (
             <ScrollView 
