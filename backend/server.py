@@ -1050,10 +1050,76 @@ async def send_chat_message(data: ChatMessage, current_user: User = Depends(requ
             therapist_name=online_therapist.get("name", "Terapeut")
         )
     else:
+        # Check if the message is asking for practical tips/information that would benefit from web search
+        search_keywords = [
+            'tips', 'øvelser', 'trening', 'exercises', 'workout', 'how to', 'hvordan',
+            'anbefaler', 'recommend', 'beste', 'best', 'råd', 'advice', 'hjelp med',
+            'help with', 'eksempler', 'examples', 'oppskrift', 'recipe', 'teknikk',
+            'technique', 'metode', 'method', 'stretching', 'tøying', 'yoga', 'meditasjon',
+            'meditation', 'søvn', 'sleep', 'kosthold', 'diet', 'ernæring', 'nutrition',
+            'stress', 'avslapning', 'relaxation', 'pust', 'breathing', 'mindfulness'
+        ]
+        
+        message_lower = data.message.lower()
+        should_search = any(keyword in message_lower for keyword in search_keywords)
+        
+        web_search_results = ""
+        search_performed = False
+        
+        # Perform web search if relevant keywords found and Tavily is configured
+        if should_search and tavily_client:
+            try:
+                # Create a search query based on user message
+                search_query = data.message
+                if data.language == "no":
+                    # Add context for Norwegian searches
+                    search_query = f"{data.message} tips guide"
+                
+                search_response = tavily_client.search(
+                    query=search_query,
+                    search_depth="basic",
+                    max_results=3,
+                    include_answer=True
+                )
+                
+                if search_response and "results" in search_response:
+                    search_performed = True
+                    web_search_results = "\n\nRelevant informasjon fra internett:\n"
+                    
+                    # Include the AI answer if available
+                    if search_response.get("answer"):
+                        web_search_results += f"\nOppsummering: {search_response['answer']}\n"
+                    
+                    for i, result in enumerate(search_response["results"][:3], 1):
+                        title = result.get("title", "")
+                        content = result.get("content", "")[:300]
+                        web_search_results += f"\n{i}. {title}\n   {content}\n"
+                    
+            except Exception as e:
+                logging.error(f"Web search failed: {str(e)}")
+                # Continue without search results
+        
         # Use AI to respond with language-specific prompt
         prompts = get_language_prompts(data.language)
         
-        system_prompt = f"""{prompts['system_prompt']}
+        # Build system prompt with web search context if available
+        if search_performed and web_search_results:
+            system_prompt = f"""{prompts['system_prompt']}
+
+Du har tilgang til oppdatert informasjon fra internett. Bruk denne informasjonen til å gi praktiske og nyttige råd.
+
+{web_search_results}
+
+Din rolle er å:
+- Gi konkrete, praktiske tips basert på informasjonen fra internett
+- Presentere informasjonen på en vennlig og lettfattelig måte
+- Nevne at dette er generelle tips og at de bør tilpasses individuelle behov
+- Oppmuntre til å konsultere fagpersoner ved behov
+
+{prompts['response_instruction']}
+Gi et informativt svar med 2-4 konkrete tips eller anbefalinger."""
+        else:
+            system_prompt = f"""{prompts['system_prompt']}
 
 Din rolle er å:
 - Lytte aktivt og vise forståelse
@@ -1066,7 +1132,7 @@ Din rolle er å:
 Hold svarene korte og fokuserte (2-3 setninger).
 Avslutt gjerne med et spørsmål for å oppmuntre til videre refleksjon."""
         
-        ai_response = await call_ai_with_emergent(system_prompt, data.message, max_tokens=200)
+        ai_response = await call_ai_with_emergent(system_prompt, data.message, max_tokens=400 if search_performed else 200)
         
         # Fallback messages per language
         fallback_messages = {
