@@ -549,6 +549,18 @@ export const translations = {
     privacyNote: "All data lagres sikkert og privat",
     logout: "Logg ut",
     subscription: "Abonnement",
+    gender: "Kjønn",
+    age: "Alder",
+    selectGender: "Velg kjønn",
+    enterAge: "Skriv inn alder",
+    male: "Mann",
+    female: "Kvinne",
+    other: "Annet",
+    preferNotToSay: "Vil ikke si",
+    years: "år",
+    profileInfo: "Profilinformasjon",
+    editProfile: "Rediger profil",
+    saveProfile: "Lagre",
     
     // Auth
     login: "Logg inn",
