@@ -63,9 +63,20 @@ export const translations = {
     addPhotos: "Legg til bilder",
     gallery: "Galleri",
     camera: "Kamera",
+    photos: "Bilder",
     permissionRequired: "Tillatelse kreves",
     photoPermissionMessage: "Vi trenger tilgang til bildene dine for å legge til bilder i dagboken.",
     cameraPermissionMessage: "Vi trenger tilgang til kameraet for å ta bilder.",
+    // New Diary translations
+    writeToday: "Skriv i dag",
+    captureYourThoughts: "Fang tankene dine...",
+    emptyDiary: "Din dagbok venter",
+    startWriting: "Begynn å skrive og start din reise",
+    dearDiary: "Kjære dagbok...",
+    writtenAt: "Skrevet kl.",
+    save: "Lagre",
+    cancel: "Avbryt",
+    tapToViewImage: "Trykk på bildet for å se det",
     
     // Navigation
     home: "Hjem",
