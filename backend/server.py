@@ -1970,6 +1970,191 @@ async def stripe_webhook(request: Request):
     
     return {"received": True}
 
+# ==================== PROMO CODE ENDPOINTS ====================
+
+# Admin emails that have admin access
+ADMIN_EMAILS = ["123test@test.com", "admin@terapidagboken.no"]
+
+async def require_admin(current_user: User = Depends(require_auth)) -> User:
+    """Require admin privileges"""
+    user_doc = await db.users.find_one({"user_id": current_user.user_id})
+    is_admin = user_doc.get("is_admin", False) if user_doc else False
+    
+    # Also check if email is in admin list
+    if current_user.email in ADMIN_EMAILS:
+        is_admin = True
+        # Update user to be admin
+        await db.users.update_one(
+            {"user_id": current_user.user_id},
+            {"$set": {"is_admin": True}}
+        )
+    
+    if not is_admin:
+        raise HTTPException(status_code=403, detail="Admin access required")
+    return current_user
+
+@api_router.post("/admin/promo-codes", response_model=PromoCode)
+async def create_promo_code(promo_data: PromoCodeCreate, admin_user: User = Depends(require_admin)):
+    """Create a new promo code (admin only)"""
+    # Check if code already exists
+    existing = await db.promo_codes.find_one({"code": promo_data.code.upper()})
+    if existing:
+        raise HTTPException(status_code=400, detail="Promo code already exists")
+    
+    promo_doc = {
+        "code": promo_data.code.upper(),
+        "description": promo_data.description,
+        "type": promo_data.type,
+        "duration_days": promo_data.duration_days,
+        "max_uses": promo_data.max_uses,
+        "current_uses": 0,
+        "is_active": True,
+        "created_at": datetime.now(timezone.utc),
+        "expires_at": promo_data.expires_at,
+        "created_by": admin_user.user_id
+    }
+    
+    await db.promo_codes.insert_one(promo_doc)
+    return PromoCode(**promo_doc)
+
+@api_router.get("/admin/promo-codes")
+async def list_promo_codes(admin_user: User = Depends(require_admin)):
+    """List all promo codes (admin only)"""
+    codes = await db.promo_codes.find({}).to_list(length=100)
+    for code in codes:
+        code.pop("_id", None)
+    return codes
+
+@api_router.put("/admin/promo-codes/{code}")
+async def update_promo_code(code: str, is_active: bool, admin_user: User = Depends(require_admin)):
+    """Activate/deactivate a promo code (admin only)"""
+    result = await db.promo_codes.update_one(
+        {"code": code.upper()},
+        {"$set": {"is_active": is_active}}
+    )
+    if result.matched_count == 0:
+        raise HTTPException(status_code=404, detail="Promo code not found")
+    return {"success": True, "is_active": is_active}
+
+@api_router.delete("/admin/promo-codes/{code}")
+async def delete_promo_code(code: str, admin_user: User = Depends(require_admin)):
+    """Delete a promo code (admin only)"""
+    result = await db.promo_codes.delete_one({"code": code.upper()})
+    if result.deleted_count == 0:
+        raise HTTPException(status_code=404, detail="Promo code not found")
+    return {"success": True, "message": "Promo code deleted"}
+
+@api_router.post("/promo-codes/redeem", response_model=PromoCodeResponse)
+async def redeem_promo_code(redeem_data: PromoCodeRedeem, current_user: User = Depends(require_auth)):
+    """Redeem a promo code"""
+    code = redeem_data.code.upper().strip()
+    
+    # Find the promo code
+    promo = await db.promo_codes.find_one({"code": code})
+    if not promo:
+        return PromoCodeResponse(success=False, message="Ugyldig promokode")
+    
+    # Check if active
+    if not promo.get("is_active", False):
+        return PromoCodeResponse(success=False, message="Denne promokoden er ikke lenger aktiv")
+    
+    # Check if expired
+    if promo.get("expires_at") and promo["expires_at"] < datetime.now(timezone.utc):
+        return PromoCodeResponse(success=False, message="Denne promokoden har utløpt")
+    
+    # Check max uses
+    if promo.get("max_uses") and promo.get("current_uses", 0) >= promo["max_uses"]:
+        return PromoCodeResponse(success=False, message="Denne promokoden er brukt opp")
+    
+    # Check if user already used this code
+    existing_use = await db.promo_code_uses.find_one({
+        "user_id": current_user.user_id,
+        "code": code
+    })
+    if existing_use:
+        return PromoCodeResponse(success=False, message="Du har allerede brukt denne promokoden")
+    
+    # Apply the promo code
+    now = datetime.now(timezone.utc)
+    
+    if promo["type"] == "lifetime_free":
+        # Lifetime free access
+        premium_expires_at = datetime(2099, 12, 31, tzinfo=timezone.utc)
+        await db.users.update_one(
+            {"user_id": current_user.user_id},
+            {"$set": {
+                "is_premium": True,
+                "premium_expires_at": premium_expires_at
+            }}
+        )
+    elif promo["type"] == "free_period":
+        # Free period
+        duration_days = promo.get("duration_days", 30)
+        # Get current premium expiry or now
+        user_doc = await db.users.find_one({"user_id": current_user.user_id})
+        current_expiry = user_doc.get("premium_expires_at")
+        
+        if current_expiry and current_expiry > now:
+            # Extend from current expiry
+            premium_expires_at = current_expiry + timedelta(days=duration_days)
+        else:
+            # Start from now
+            premium_expires_at = now + timedelta(days=duration_days)
+        
+        await db.users.update_one(
+            {"user_id": current_user.user_id},
+            {"$set": {
+                "is_premium": True,
+                "premium_expires_at": premium_expires_at
+            }}
+        )
+    else:
+        return PromoCodeResponse(success=False, message="Ukjent promokode-type")
+    
+    # Record the use
+    await db.promo_code_uses.insert_one({
+        "user_id": current_user.user_id,
+        "code": code,
+        "used_at": now
+    })
+    
+    # Increment usage count
+    await db.promo_codes.update_one(
+        {"code": code},
+        {"$inc": {"current_uses": 1}}
+    )
+    
+    return PromoCodeResponse(
+        success=True,
+        message="Promokoden er aktivert! Du har nå premium-tilgang.",
+        premium_expires_at=premium_expires_at
+    )
+
+@api_router.get("/user/premium-status")
+async def get_premium_status(current_user: User = Depends(require_auth)):
+    """Get user's premium status"""
+    user_doc = await db.users.find_one({"user_id": current_user.user_id})
+    if not user_doc:
+        raise HTTPException(status_code=404, detail="User not found")
+    
+    is_premium = user_doc.get("is_premium", False)
+    premium_expires_at = user_doc.get("premium_expires_at")
+    
+    # Check if premium has expired
+    if is_premium and premium_expires_at:
+        if premium_expires_at < datetime.now(timezone.utc):
+            is_premium = False
+            await db.users.update_one(
+                {"user_id": current_user.user_id},
+                {"$set": {"is_premium": False}}
+            )
+    
+    return {
+        "is_premium": is_premium,
+        "premium_expires_at": premium_expires_at.isoformat() if premium_expires_at else None,
+        "is_admin": user_doc.get("is_admin", False) or current_user.email in ADMIN_EMAILS
+    }
+
 # ==================== ROOT ====================
 
 @api_router.get("/")
