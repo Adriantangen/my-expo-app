@@ -590,7 +590,36 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.lg,
     fontWeight: typography.weights.medium,
     color: colors.text.primary,
+    marginBottom: spacing.sm,
+  },
+  suggestionsContainer: {
     marginBottom: spacing.base,
+  },
+  suggestionsTitle: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginBottom: spacing.sm,
+  },
+  suggestionsList: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: spacing.xs,
+  },
+  suggestionChip: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: colors.background.secondary,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: borderRadius.full,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+    gap: 4,
+    marginBottom: spacing.xs,
+  },
+  suggestionText: {
+    fontSize: typography.sizes.xs,
+    fontWeight: typography.weights.medium,
   },
   entryInput: {
     flex: 1,
