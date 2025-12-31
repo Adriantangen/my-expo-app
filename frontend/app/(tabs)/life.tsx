@@ -173,6 +173,7 @@ export default function LifeScreen() {
         <View style={styles.areasGrid}>
           {LIFE_AREAS.map((area) => {
             const hasEntry = !!lifeEntries[area.id];
+            const entryText = hasEntry ? lifeEntries[area.id].content : null;
             return (
               <TouchableOpacity
                 key={area.id}
@@ -185,15 +186,20 @@ export default function LifeScreen() {
                 </View>
                 <Text style={styles.areaName}>{t(area.key)}</Text>
                 {hasEntry ? (
-                  <Text style={styles.lastUpdated}>
-                    {t('lastUpdated')}: {formatDate(lifeEntries[area.id].updated_at)}
-                  </Text>
+                  <>
+                    <Text style={styles.entryPreview} numberOfLines={2}>
+                      {entryText}
+                    </Text>
+                    <Text style={styles.lastUpdated}>
+                      {formatDate(lifeEntries[area.id].updated_at)}
+                    </Text>
+                  </>
                 ) : (
                   <Text style={styles.notAnswered}>{t('notYetAnswered')}</Text>
                 )}
                 <View style={styles.updateButton}>
                   <Text style={[styles.updateButtonText, { color: area.color }]}>
-                    {hasEntry ? t('update') : t('reflect')}
+                    {hasEntry ? t('edit') : t('add')}
                   </Text>
                   <Ionicons name="chevron-forward" size={14} color={area.color} />
                 </View>
