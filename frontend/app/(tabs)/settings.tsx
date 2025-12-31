@@ -28,19 +28,31 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
+const GENDER_OPTIONS = [
+  { value: 'male', labelKey: 'male' },
+  { value: 'female', labelKey: 'female' },
+  { value: 'other', labelKey: 'other' },
+  { value: 'prefer_not_to_say', labelKey: 'preferNotToSay' },
+];
+
 export default function SettingsScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { user, token, logout } = useAuth();
+  const { user, token, logout, refreshUser } = useAuth();
   const { language, setLanguage } = useLanguage();
   const [showLanguagePicker, setShowLanguagePicker] = useState(false);
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
   const [showAvatarPicker, setShowAvatarPicker] = useState(false);
+  const [showGenderPicker, setShowGenderPicker] = useState(false);
+  const [showAgeInput, setShowAgeInput] = useState(false);
   const [avatarId, setAvatarId] = useState<string | null>(null);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const [notificationsEnabled, setNotificationsEnabled] = useState(false);
   const [feedbackText, setFeedbackText] = useState('');
   const [sendingFeedback, setSendingFeedback] = useState(false);
+  const [gender, setGender] = useState<string | null>(null);
+  const [age, setAge] = useState<string>('');
+  const [savingProfile, setSavingProfile] = useState(false);
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
 
