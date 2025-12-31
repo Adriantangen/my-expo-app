@@ -979,6 +979,20 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginTop: spacing.md,
   },
+  centeredModalOverlay: {
+    flex: 1,
+    backgroundColor: colors.ui.overlay,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: spacing.lg,
+  },
+  centeredAgeModalContent: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.lg,
+    width: 300,
+    maxWidth: '100%',
+  },
   premiumStatusCard: {
     backgroundColor: colors.background.card,
     borderRadius: borderRadius.lg,
