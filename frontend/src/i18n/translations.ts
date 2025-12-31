@@ -811,7 +811,7 @@ export const translations = {
     
     // Dynamic home screen content
     howIsYourDayGoing: "Hvordan går dagen din?",
-    howWasYourDay: "Hvordan har dagen vært?",
+    howWasYourDay: "Så fint å se deg igjen!",
     timeToRelax: "Tid for litt ro og refleksjon",
     dailyQuote1: "Hver dag er en ny mulighet til å ta vare på deg selv.",
     dailyQuote2: "Du er sterkere enn du tror, og du fortjener omsorg.",
