@@ -70,7 +70,23 @@ export default function SettingsScreen() {
   useEffect(() => {
     loadAvatar();
     loadProfileData();
+    loadPremiumStatus();
   }, [user]);
+
+  const loadPremiumStatus = async () => {
+    if (!token) return;
+    try {
+      const response = await fetch(`${BACKEND_URL}/api/user/premium-status`, {
+        headers: { 'Authorization': `Bearer ${token}` },
+      });
+      if (response.ok) {
+        const data = await response.json();
+        setPremiumStatus(data);
+      }
+    } catch (e) {
+      console.log('Failed to load premium status:', e);
+    }
+  };
 
   const loadProfileData = () => {
     if (user) {
