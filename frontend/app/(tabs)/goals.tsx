@@ -145,6 +145,7 @@ export default function GoalsScreen() {
       console.log('Failed to fetch goals:', e);
     } finally {
       setIsLoading(false);
+      setRefreshing(false);
     }
   };
 
