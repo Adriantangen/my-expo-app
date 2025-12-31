@@ -1273,6 +1273,8 @@ class Goal(BaseModel):
     completed: bool
     created_at: datetime
     updated_at: datetime
+    completed_at: Optional[datetime] = None
+    reminder_sent_3_months: bool = False
 
 @api_router.get("/goals", response_model=List[Goal])
 async def get_goals(current_user: User = Depends(require_auth)):
