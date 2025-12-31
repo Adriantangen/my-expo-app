@@ -1098,12 +1098,6 @@ const styles = StyleSheet.create({
   entryDetailContainer: {
     flex: 1,
     backgroundColor: '#FDF8F3',
-    zIndex: 1000,
-    position: 'absolute' as const,
-    top: 0,
-    left: 0,
-    right: 0,
-    bottom: 0,
   },
   entryDetailHeader: {
     flexDirection: 'row',
