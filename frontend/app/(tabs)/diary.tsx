@@ -506,14 +506,9 @@ export default function DiaryScreen() {
         </KeyboardAvoidingView>
       </Modal>
 
-      {/* Entry Detail Modal */}
-      <Modal 
-        visible={showEntryModal} 
-        animationType="slide" 
-        presentationStyle="fullScreen" 
-        onRequestClose={() => setShowEntryModal(false)}
-      >
-        <View style={styles.modalBackdrop}>
+      {/* Entry Detail Overlay - Using View instead of Modal for better web compatibility */}
+      {showEntryModal && selectedEntry && (
+        <View style={styles.entryDetailOverlay}>
           <SafeAreaView style={styles.entryDetailContainer} edges={['top', 'bottom']}>
             {/* Header */}
             <View style={styles.entryDetailHeader}>
@@ -527,7 +522,6 @@ export default function DiaryScreen() {
               <View style={{ width: 40 }} />
             </View>
 
-          {selectedEntry && (
             <ScrollView 
               style={styles.entryDetailScroll} 
               showsVerticalScrollIndicator={false}
@@ -593,10 +587,9 @@ export default function DiaryScreen() {
                 </Text>
               </View>
             </ScrollView>
-          )}
-        </SafeAreaView>
+          </SafeAreaView>
         </View>
-      </Modal>
+      )}
 
       {/* Full Screen Image Viewer */}
       <Modal 
