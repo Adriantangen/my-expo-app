@@ -1106,6 +1106,7 @@ const styles = StyleSheet.create({
     bottom: 0,
     backgroundColor: '#FDF8F3',
     zIndex: 9999,
+    elevation: 9999,
   },
   entryDetailHeader: {
     flexDirection: 'row',
