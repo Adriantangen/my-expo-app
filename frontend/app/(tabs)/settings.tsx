@@ -653,6 +653,51 @@ export default function SettingsScreen() {
         </KeyboardAvoidingView>
       </Modal>
 
+      {/* Promo Code Modal */}
+      <Modal
+        visible={showPromoCodeModal}
+        transparent
+        animationType="slide"
+        onRequestClose={() => setShowPromoCodeModal(false)}
+      >
+        <KeyboardAvoidingView
+          behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+          style={styles.modalOverlay}
+        >
+          <View style={styles.promoModalContent}>
+            <View style={styles.modalHeader}>
+              <Text style={styles.modalTitle}>{t('promoCode')}</Text>
+              <TouchableOpacity onPress={() => setShowPromoCodeModal(false)}>
+                <Ionicons name="close" size={24} color={colors.text.primary} />
+              </TouchableOpacity>
+            </View>
+            <Text style={styles.promoDescription}>
+              {t('enterPromoCode')}
+            </Text>
+            <TextInput
+              style={styles.promoInput}
+              placeholder={t('promoCodePlaceholder')}
+              placeholderTextColor={colors.text.tertiary}
+              value={promoCode}
+              onChangeText={setPromoCode}
+              autoCapitalize="characters"
+              autoCorrect={false}
+            />
+            <TouchableOpacity
+              style={[styles.redeemButton, !promoCode.trim() && styles.sendButtonDisabled]}
+              onPress={handleRedeemPromoCode}
+              disabled={!promoCode.trim() || redeemingCode}
+            >
+              {redeemingCode ? (
+                <ActivityIndicator size="small" color={colors.text.inverse} />
+              ) : (
+                <Text style={styles.redeemButtonText}>{t('redeemCode')}</Text>
+              )}
+            </TouchableOpacity>
+          </View>
+        </KeyboardAvoidingView>
+      </Modal>
+
       {/* Avatar Selector Modal */}
       <AvatarSelector
         visible={showAvatarPicker}
