@@ -176,6 +176,7 @@ class DiaryEntry(BaseModel):
     body_sensations: Optional[str] = None
     ai_reflection: Optional[str] = None
     ai_exercise: Optional[str] = None
+    images: Optional[List[str]] = None
     language: str = "no"
     created_at: datetime
     updated_at: datetime
@@ -185,6 +186,7 @@ class DiaryEntryCreate(BaseModel):
     feelings: List[str]
     thoughts: str
     body_sensations: Optional[str] = None
+    images: Optional[List[str]] = None
     language: str = "no"
 
 class AIReflectionRequest(BaseModel):
