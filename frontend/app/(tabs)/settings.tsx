@@ -35,6 +35,12 @@ const GENDER_OPTIONS = [
   { value: 'prefer_not_to_say', labelKey: 'preferNotToSay' },
 ];
 
+interface PremiumStatus {
+  is_premium: boolean;
+  premium_expires_at: string | null;
+  is_admin: boolean;
+}
+
 export default function SettingsScreen() {
   const { t } = useTranslation();
   const router = useRouter();
@@ -45,6 +51,7 @@ export default function SettingsScreen() {
   const [showAvatarPicker, setShowAvatarPicker] = useState(false);
   const [showGenderPicker, setShowGenderPicker] = useState(false);
   const [showAgeInput, setShowAgeInput] = useState(false);
+  const [showPromoCodeModal, setShowPromoCodeModal] = useState(false);
   const [avatarId, setAvatarId] = useState<string | null>(null);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const [notificationsEnabled, setNotificationsEnabled] = useState(false);
@@ -53,6 +60,9 @@ export default function SettingsScreen() {
   const [gender, setGender] = useState<string | null>(null);
   const [age, setAge] = useState<string>('');
   const [savingProfile, setSavingProfile] = useState(false);
+  const [promoCode, setPromoCode] = useState('');
+  const [redeemingCode, setRedeemingCode] = useState(false);
+  const [premiumStatus, setPremiumStatus] = useState<PremiumStatus | null>(null);
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
 
