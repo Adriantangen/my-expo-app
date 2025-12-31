@@ -1,4 +1,4 @@
-import React, { useState, useCallback } from 'react';
+import React, { useState, useCallback, useMemo } from 'react';
 import {
   View,
   Text,
@@ -8,12 +8,12 @@ import {
   RefreshControl,
   ActivityIndicator,
   TextInput,
-  Modal,
   KeyboardAvoidingView,
   Platform,
   Dimensions,
   Image,
   Alert,
+  Animated,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from 'expo-router';
@@ -21,10 +21,9 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import * as ImagePicker from 'expo-image-picker';
 import { useAuth } from '../../src/context/AuthContext';
-import { fontFamilies } from '../../src/theme';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
-const { width: SCREEN_WIDTH } = Dimensions.get('window');
+const { width: SCREEN_WIDTH, height: SCREEN_HEIGHT } = Dimensions.get('window');
 
 interface DiaryEntry {
   entry_id: string;
@@ -34,30 +33,33 @@ interface DiaryEntry {
   ai_reflection?: string;
   ai_exercise?: string;
   images?: string[];
+  background_color?: string;
   created_at: string;
 }
 
-// Mood options with warm colors
-const MOODS = [
-  { id: 'amazing', emoji: '🌟', label: 'Fantastisk', color: '#FFD700' },
-  { id: 'happy', emoji: '😊', label: 'Glad', color: '#F9C74F' },
-  { id: 'good', emoji: '🙂', label: 'Bra', color: '#90BE6D' },
-  { id: 'okay', emoji: '😐', label: 'Greit', color: '#ADB5BD' },
-  { id: 'sad', emoji: '😔', label: 'Trist', color: '#577590' },
-  { id: 'anxious', emoji: '😰', label: 'Urolig', color: '#9D8189' },
+// Background colors for entries
+const ENTRY_COLORS = [
+  { id: 'cream', color: '#FFFEF9', name: 'Krem' },
+  { id: 'rose', color: '#FFF0F3', name: 'Rosa' },
+  { id: 'lavender', color: '#F3F0FF', name: 'Lavendel' },
+  { id: 'mint', color: '#F0FFF4', name: 'Mynte' },
+  { id: 'peach', color: '#FFF5EB', name: 'Fersken' },
+  { id: 'sky', color: '#F0F8FF', name: 'Himmel' },
+  { id: 'butter', color: '#FFFDE7', name: 'Smør' },
+  { id: 'blush', color: '#FCE4EC', name: 'Blush' },
 ];
 
-// Daily writing prompts
-const PROMPTS = [
-  "Hva er du takknemlig for i dag?",
-  "Hva var det beste som skjedde i dag?",
-  "Hvordan føler du deg akkurat nå?",
-  "Hva ønsker du å oppnå denne uken?",
-  "Hva har du lært om deg selv nylig?",
-  "Hvilke tanker har du på hjertet?",
-  "Hva drømte du om i natt?",
-  "Hva ville gjort dagen din bedre?",
+// Mood options
+const MOODS = [
+  { id: 'amazing', emoji: '🌟', label: 'Fantastisk' },
+  { id: 'happy', emoji: '😊', label: 'Glad' },
+  { id: 'good', emoji: '🙂', label: 'Bra' },
+  { id: 'okay', emoji: '😐', label: 'Greit' },
+  { id: 'sad', emoji: '😔', label: 'Trist' },
+  { id: 'anxious', emoji: '😰', label: 'Urolig' },
 ];
+
+type ViewState = 'cover' | 'calendar' | 'write' | 'view';
 
 export default function DiaryScreen() {
   const { t, i18n } = useTranslation();
@@ -66,18 +68,23 @@ export default function DiaryScreen() {
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
-  const [showWriteModal, setShowWriteModal] = useState(false);
-  const [showEntryModal, setShowEntryModal] = useState(false);
+  
+  // View state
+  const [currentView, setCurrentView] = useState<ViewState>('cover');
+  const [selectedDate, setSelectedDate] = useState<Date>(new Date());
   const [selectedEntry, setSelectedEntry] = useState<DiaryEntry | null>(null);
   const [showImageViewer, setShowImageViewer] = useState(false);
   const [viewingImage, setViewingImage] = useState<string | null>(null);
+  
+  // Write state
   const [diaryText, setDiaryText] = useState('');
   const [selectedMood, setSelectedMood] = useState<string | null>(null);
+  const [selectedColor, setSelectedColor] = useState(ENTRY_COLORS[0].color);
   const [selectedImages, setSelectedImages] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
 
-  // Get a random daily prompt
-  const dailyPrompt = PROMPTS[new Date().getDate() % PROMPTS.length];
+  // Calendar state
+  const [calendarMonth, setCalendarMonth] = useState(new Date());
 
   const fetchEntries = async () => {
     try {
@@ -121,27 +128,60 @@ export default function DiaryScreen() {
       year: date.getFullYear(),
       time: date.toLocaleTimeString(getLocale(), { hour: '2-digit', minute: '2-digit' }),
       full: date.toLocaleDateString(getLocale(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }),
+      dateOnly: `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`,
     };
   };
 
   const getMoodEmoji = (feelings: string[]) => {
     const mood = MOODS.find(m => feelings.includes(m.id));
     if (mood) return mood.emoji;
-    if (feelings.includes('grateful') || feelings.includes('excited')) return '🌟';
-    if (feelings.includes('calm') || feelings.includes('peaceful') || feelings.includes('content')) return '😌';
-    if (feelings.includes('lonely')) return '😔';
-    if (feelings.includes('stressed') || feelings.includes('overwhelmed')) return '😰';
-    if (feelings.includes('angry') || feelings.includes('frustrated')) return '😤';
     return '📝';
+  };
+
+  // Calendar helpers
+  const getCalendarDays = () => {
+    const year = calendarMonth.getFullYear();
+    const month = calendarMonth.getMonth();
+    
+    const firstDay = new Date(year, month, 1);
+    const lastDay = new Date(year, month + 1, 0);
+    const daysInMonth = lastDay.getDate();
+    const startDayOfWeek = (firstDay.getDay() + 6) % 7; // Monday = 0
+    
+    const days: (number | null)[] = [];
+    
+    // Empty cells before first day
+    for (let i = 0; i < startDayOfWeek; i++) {
+      days.push(null);
+    }
+    
+    // Days of month
+    for (let i = 1; i <= daysInMonth; i++) {
+      days.push(i);
+    }
+    
+    return days;
+  };
+
+  const getEntriesForDate = (day: number) => {
+    const year = calendarMonth.getFullYear();
+    const month = calendarMonth.getMonth();
+    const dateStr = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+    
+    return entries.filter(entry => {
+      const entryDate = formatDate(entry.created_at).dateOnly;
+      return entryDate === dateStr;
+    });
+  };
+
+  const hasEntriesOnDate = (day: number) => {
+    return getEntriesForDate(day).length > 0;
   };
 
   const pickImage = async () => {
     const { status } = await ImagePicker.requestMediaLibraryPermissionsAsync();
     if (status !== 'granted') {
-      Alert.alert(
-        t('permissionRequired') || 'Tillatelse kreves', 
-        t('photoPermissionMessage') || 'Vi trenger tilgang til bildene dine.'
-      );
+      Alert.alert('Tillatelse kreves', 'Vi trenger tilgang til bildene dine.');
       return;
     }
 
@@ -164,10 +204,7 @@ export default function DiaryScreen() {
   const takePhoto = async () => {
     const { status } = await ImagePicker.requestCameraPermissionsAsync();
     if (status !== 'granted') {
-      Alert.alert(
-        t('permissionRequired') || 'Tillatelse kreves', 
-        t('cameraPermissionMessage') || 'Vi trenger tilgang til kameraet.'
-      );
+      Alert.alert('Tillatelse kreves', 'Vi trenger tilgang til kameraet.');
       return;
     }
 
@@ -196,15 +233,16 @@ export default function DiaryScreen() {
         body: JSON.stringify({
           situation: diaryText.trim(),
           feelings: selectedMood ? [selectedMood] : ['content'],
-          thoughts: '',
+          thoughts: selectedColor,
           body_sensations: '',
           images: selectedImages,
         }),
       });
       
       if (response.ok) {
-        resetWriteModal();
+        resetWriteState();
         fetchEntries();
+        setCurrentView('calendar');
       }
     } catch (error) {
       console.log('Failed to save entry:', error);
@@ -213,16 +251,16 @@ export default function DiaryScreen() {
     }
   };
 
-  const resetWriteModal = () => {
+  const resetWriteState = () => {
     setDiaryText('');
     setSelectedMood(null);
+    setSelectedColor(ENTRY_COLORS[0].color);
     setSelectedImages([]);
-    setShowWriteModal(false);
   };
 
   const openEntry = (entry: DiaryEntry) => {
     setSelectedEntry(entry);
-    setShowEntryModal(true);
+    setCurrentView('view');
   };
 
   const openImage = (imageUri: string) => {
@@ -230,1036 +268,956 @@ export default function DiaryScreen() {
     setShowImageViewer(true);
   };
 
-  const todayStr = new Date().toLocaleDateString(getLocale(), { 
-    weekday: 'long', 
-    day: 'numeric', 
-    month: 'long' 
-  });
+  const goToWrite = () => {
+    resetWriteState();
+    setCurrentView('write');
+  };
+
+  const handleDatePress = (day: number) => {
+    const entriesOnDay = getEntriesForDate(day);
+    if (entriesOnDay.length > 0) {
+      if (entriesOnDay.length === 1) {
+        openEntry(entriesOnDay[0]);
+      } else {
+        // Show first entry, could be expanded to show list
+        openEntry(entriesOnDay[0]);
+      }
+    }
+  };
+
+  const prevMonth = () => {
+    setCalendarMonth(new Date(calendarMonth.getFullYear(), calendarMonth.getMonth() - 1));
+  };
+
+  const nextMonth = () => {
+    setCalendarMonth(new Date(calendarMonth.getFullYear(), calendarMonth.getMonth() + 1));
+  };
+
+  const weekDays = ['Ma', 'Ti', 'On', 'To', 'Fr', 'Lø', 'Sø'];
+  const today = new Date();
+  const isToday = (day: number) => {
+    return day === today.getDate() && 
+           calendarMonth.getMonth() === today.getMonth() && 
+           calendarMonth.getFullYear() === today.getFullYear();
+  };
 
   if (loading) {
     return (
       <SafeAreaView style={styles.container}>
         <View style={styles.loadingContainer}>
-          <ActivityIndicator size="large" color="#B8860B" />
+          <ActivityIndicator size="large" color="#8B4513" />
         </View>
       </SafeAreaView>
     );
   }
 
-  return (
-    <SafeAreaView style={styles.container} edges={['top']}>
-      {/* Beautiful Header */}
-      <View style={styles.header}>
-        <View style={styles.headerContent}>
-          <Text style={styles.diaryIcon}>📔</Text>
-          <View>
-            <Text style={styles.headerTitle}>{t('myDiary') || 'Min dagbok'}</Text>
-            <Text style={styles.headerDate}>{todayStr}</Text>
-          </View>
-        </View>
-      </View>
-
-      <ScrollView
-        style={styles.scrollView}
-        contentContainerStyle={styles.scrollContent}
-        showsVerticalScrollIndicator={false}
-        refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor="#B8860B" />
-        }
-      >
-        {/* Write Card - Main CTA */}
-        <TouchableOpacity 
-          style={styles.writeCard} 
-          onPress={() => setShowWriteModal(true)} 
-          activeOpacity={0.9}
-        >
-          <View style={styles.writeCardInner}>
-            <View style={styles.writeCardLeft}>
-              <View style={styles.penCircle}>
-                <Text style={styles.penEmoji}>✍️</Text>
+  // ============ COVER VIEW ============
+  if (currentView === 'cover') {
+    return (
+      <SafeAreaView style={styles.container} edges={['top']}>
+        <View style={styles.coverContainer}>
+          {/* Book Cover */}
+          <TouchableOpacity 
+            style={styles.bookCover} 
+            onPress={() => setCurrentView('calendar')}
+            activeOpacity={0.9}
+          >
+            {/* Decorative border */}
+            <View style={styles.coverBorder}>
+              {/* Decorative corners */}
+              <View style={[styles.coverCorner, styles.cornerTopLeft]} />
+              <View style={[styles.coverCorner, styles.cornerTopRight]} />
+              <View style={[styles.coverCorner, styles.cornerBottomLeft]} />
+              <View style={[styles.coverCorner, styles.cornerBottomRight]} />
+              
+              {/* Title */}
+              <View style={styles.coverTitleArea}>
+                <Text style={styles.coverTitle}>Dagbok</Text>
+                <View style={styles.coverLine} />
+                <Text style={styles.coverYear}>{new Date().getFullYear()}</Text>
+              </View>
+              
+              {/* Decorative element */}
+              <View style={styles.coverDecoration}>
+                <Text style={styles.coverDecorationText}>✿</Text>
               </View>
             </View>
-            <View style={styles.writeCardContent}>
-              <Text style={styles.writeCardTitle}>{t('writeToday') || 'Skriv i dag'}</Text>
-              <Text style={styles.writeCardPrompt}>{dailyPrompt}</Text>
-            </View>
-            <View style={styles.writeCardArrow}>
-              <Ionicons name="arrow-forward-circle" size={32} color="#D4A574" />
-            </View>
-          </View>
-        </TouchableOpacity>
+            
+            {/* Book spine effect */}
+            <View style={styles.bookSpine} />
+          </TouchableOpacity>
+          
+          {/* Hint text */}
+          <Text style={styles.coverHint}>Trykk for å åpne</Text>
+        </View>
+      </SafeAreaView>
+    );
+  }
 
-        {/* Diary Entries */}
-        {entries.length === 0 ? (
-          <View style={styles.emptyState}>
-            <View style={styles.emptyBook}>
-              <Text style={styles.emptyEmoji}>📖</Text>
-            </View>
-            <Text style={styles.emptyTitle}>{t('emptyDiary') || 'Din dagbok venter'}</Text>
-            <Text style={styles.emptySubtitle}>
-              {t('startWriting') || 'Begynn å skrive og start din reise'}
-            </Text>
-            <TouchableOpacity 
-              style={styles.emptyButton} 
-              onPress={() => setShowWriteModal(true)}
-            >
-              <Text style={styles.emptyButtonText}>Skriv ditt første innlegg</Text>
+  // ============ CALENDAR VIEW ============
+  if (currentView === 'calendar') {
+    return (
+      <SafeAreaView style={styles.container} edges={['top']}>
+        <View style={styles.diaryPage}>
+          {/* Page header with back button */}
+          <View style={styles.pageHeader}>
+            <TouchableOpacity onPress={() => setCurrentView('cover')} style={styles.backButton}>
+              <Ionicons name="book-outline" size={24} color="#5D4037" />
             </TouchableOpacity>
+            <Text style={styles.pageTitle}>Min Dagbok</Text>
+            <View style={{ width: 40 }} />
           </View>
-        ) : (
-          <View style={styles.entriesSection}>
-            <Text style={styles.sectionTitle}>Dine innlegg</Text>
-            <View style={styles.entriesList}>
-              {entries.map((entry, index) => {
-                const dateInfo = formatDate(entry.created_at);
-                const hasImages = entry.images && entry.images.length > 0;
-                
-                return (
+
+          <ScrollView 
+            style={styles.pageContent}
+            contentContainerStyle={styles.pageContentInner}
+            showsVerticalScrollIndicator={false}
+            refreshControl={
+              <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor="#8B4513" />
+            }
+          >
+            {/* Calendar Card */}
+            <View style={styles.calendarCard}>
+              {/* Month navigation */}
+              <View style={styles.monthNav}>
+                <TouchableOpacity onPress={prevMonth} style={styles.monthNavBtn}>
+                  <Ionicons name="chevron-back" size={24} color="#5D4037" />
+                </TouchableOpacity>
+                <Text style={styles.monthTitle}>
+                  {calendarMonth.toLocaleDateString(getLocale(), { month: 'long', year: 'numeric' })}
+                </Text>
+                <TouchableOpacity onPress={nextMonth} style={styles.monthNavBtn}>
+                  <Ionicons name="chevron-forward" size={24} color="#5D4037" />
+                </TouchableOpacity>
+              </View>
+
+              {/* Weekday headers */}
+              <View style={styles.weekdayRow}>
+                {weekDays.map((day, idx) => (
+                  <Text key={idx} style={styles.weekdayText}>{day}</Text>
+                ))}
+              </View>
+
+              {/* Calendar grid */}
+              <View style={styles.calendarGrid}>
+                {getCalendarDays().map((day, idx) => (
                   <TouchableOpacity
-                    key={entry.entry_id}
-                    style={styles.entryCard}
-                    onPress={() => openEntry(entry)}
-                    activeOpacity={0.85}
+                    key={idx}
+                    style={[
+                      styles.calendarDay,
+                      day === null && styles.calendarDayEmpty,
+                      day !== null && isToday(day) && styles.calendarDayToday,
+                      day !== null && hasEntriesOnDate(day) && styles.calendarDayHasEntry,
+                    ]}
+                    onPress={() => day !== null && hasEntriesOnDate(day) && handleDatePress(day)}
+                    disabled={day === null || !hasEntriesOnDate(day)}
                   >
-                    {/* Date Badge */}
-                    <View style={styles.entryDateBadge}>
-                      <Text style={styles.entryDateDay}>{dateInfo.day}</Text>
-                      <Text style={styles.entryDateMonth}>{dateInfo.month.slice(0, 3)}</Text>
-                    </View>
-                    
-                    {/* Content */}
-                    <View style={styles.entryContent}>
-                      <View style={styles.entryHeader}>
-                        <Text style={styles.entryWeekday}>{dateInfo.weekday}</Text>
-                        <Text style={styles.entryMood}>{getMoodEmoji(entry.feelings)}</Text>
+                    {day !== null && (
+                      <>
+                        <Text style={[
+                          styles.calendarDayText,
+                          isToday(day) && styles.calendarDayTextToday,
+                          hasEntriesOnDate(day) && styles.calendarDayTextHasEntry,
+                        ]}>
+                          {day}
+                        </Text>
+                        {hasEntriesOnDate(day) && (
+                          <View style={styles.entryDot} />
+                        )}
+                      </>
+                    )}
+                  </TouchableOpacity>
+                ))}
+              </View>
+            </View>
+
+            {/* Write button */}
+            <TouchableOpacity style={styles.writeButton} onPress={goToWrite}>
+              <Ionicons name="pencil" size={22} color="#FFF" />
+              <Text style={styles.writeButtonText}>Skriv nytt innlegg</Text>
+            </TouchableOpacity>
+
+            {/* Recent entries preview */}
+            {entries.length > 0 && (
+              <View style={styles.recentSection}>
+                <Text style={styles.recentTitle}>Siste innlegg</Text>
+                {entries.slice(0, 3).map((entry) => {
+                  const dateInfo = formatDate(entry.created_at);
+                  const bgColor = entry.thoughts && entry.thoughts.startsWith('#') ? entry.thoughts : ENTRY_COLORS[0].color;
+                  return (
+                    <TouchableOpacity
+                      key={entry.entry_id}
+                      style={[styles.recentEntry, { backgroundColor: bgColor }]}
+                      onPress={() => openEntry(entry)}
+                    >
+                      <View style={styles.recentEntryHeader}>
+                        <Text style={styles.recentEntryDate}>{dateInfo.day}. {dateInfo.month}</Text>
+                        <Text style={styles.recentEntryMood}>{getMoodEmoji(entry.feelings)}</Text>
                       </View>
-                      
-                      <Text style={styles.entryText} numberOfLines={3}>
+                      <Text style={styles.recentEntryText} numberOfLines={2}>
                         {entry.situation}
                       </Text>
-                      
-                      {/* Images Preview */}
-                      {hasImages && (
-                        <View style={styles.entryImagesRow}>
-                          {entry.images!.slice(0, 3).map((img, idx) => (
-                            <View key={idx} style={styles.entryImageThumb}>
-                              <Image source={{ uri: img }} style={styles.entryThumbImage} />
-                            </View>
-                          ))}
-                          {entry.images!.length > 3 && (
-                            <View style={styles.entryImageMore}>
-                              <Text style={styles.entryImageMoreText}>+{entry.images!.length - 3}</Text>
-                            </View>
-                          )}
-                          <View style={styles.imageIndicator}>
-                            <Ionicons name="images" size={14} color="#B8860B" />
-                          </View>
-                        </View>
-                      )}
-                      
-                      <Text style={styles.entryTime}>kl. {dateInfo.time}</Text>
-                    </View>
-                  </TouchableOpacity>
-                );
-              })}
-            </View>
+                    </TouchableOpacity>
+                  );
+                })}
+              </View>
+            )}
+          </ScrollView>
+
+          {/* Page number decoration */}
+          <View style={styles.pageNumber}>
+            <Text style={styles.pageNumberText}>1</Text>
           </View>
-        )}
+        </View>
+      </SafeAreaView>
+    );
+  }
 
-        <View style={{ height: 100 }} />
-      </ScrollView>
-
-      {/* Floating Write Button */}
-      <TouchableOpacity 
-        style={styles.fab} 
-        onPress={() => setShowWriteModal(true)} 
-        activeOpacity={0.9}
-      >
-        <Ionicons name="pencil" size={26} color="#FFF" />
-      </TouchableOpacity>
-
-      {/* Write Modal - Cozy Notebook Style */}
-      <Modal 
-        visible={showWriteModal} 
-        animationType="slide" 
-        presentationStyle="fullScreen" 
-        onRequestClose={resetWriteModal}
-      >
+  // ============ WRITE VIEW ============
+  if (currentView === 'write') {
+    return (
+      <SafeAreaView style={styles.container} edges={['top']}>
         <KeyboardAvoidingView 
           behavior={Platform.OS === 'ios' ? 'padding' : 'height'} 
-          style={styles.writeModalContainer}
+          style={styles.diaryPage}
         >
-          <SafeAreaView style={styles.writeModalContent}>
-            {/* Modal Header */}
-            <View style={styles.writeModalHeader}>
-              <TouchableOpacity onPress={resetWriteModal} style={styles.modalCloseBtn}>
-                <Ionicons name="close" size={24} color="#8B7355" />
-              </TouchableOpacity>
-              <View style={styles.modalTitleArea}>
-                <Text style={styles.modalTitle}>📝 Nytt innlegg</Text>
-                <Text style={styles.modalSubtitle}>{todayStr}</Text>
+          {/* Header */}
+          <View style={styles.pageHeader}>
+            <TouchableOpacity onPress={() => setCurrentView('calendar')} style={styles.backButton}>
+              <Ionicons name="chevron-back" size={24} color="#5D4037" />
+            </TouchableOpacity>
+            <Text style={styles.pageTitle}>Nytt innlegg</Text>
+            <TouchableOpacity 
+              onPress={saveEntry}
+              disabled={(!diaryText.trim() && selectedImages.length === 0) || saving}
+              style={[styles.saveButton, ((!diaryText.trim() && selectedImages.length === 0) || saving) && styles.saveButtonDisabled]}
+            >
+              {saving ? (
+                <ActivityIndicator size="small" color="#FFF" />
+              ) : (
+                <Text style={styles.saveButtonText}>Lagre</Text>
+              )}
+            </TouchableOpacity>
+          </View>
+
+          <ScrollView 
+            style={[styles.writePageContent, { backgroundColor: selectedColor }]}
+            contentContainerStyle={styles.writePageInner}
+            keyboardShouldPersistTaps="handled"
+            showsVerticalScrollIndicator={false}
+          >
+            {/* Date */}
+            <Text style={styles.writeDate}>
+              {new Date().toLocaleDateString(getLocale(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+            </Text>
+
+            {/* Mood selection */}
+            <View style={styles.moodSection}>
+              <Text style={styles.sectionLabel}>Hvordan har du det?</Text>
+              <View style={styles.moodRow}>
+                {MOODS.map((mood) => (
+                  <TouchableOpacity
+                    key={mood.id}
+                    style={[styles.moodChip, selectedMood === mood.id && styles.moodChipSelected]}
+                    onPress={() => setSelectedMood(selectedMood === mood.id ? null : mood.id)}
+                  >
+                    <Text style={styles.moodEmoji}>{mood.emoji}</Text>
+                  </TouchableOpacity>
+                ))}
               </View>
-              <TouchableOpacity 
-                onPress={saveEntry}
-                disabled={(!diaryText.trim() && selectedImages.length === 0) || saving}
-                style={[
-                  styles.saveBtn, 
-                  ((!diaryText.trim() && selectedImages.length === 0) || saving) && styles.saveBtnDisabled
-                ]}
-              >
-                {saving ? (
-                  <ActivityIndicator size="small" color="#FFF" />
-                ) : (
-                  <Text style={styles.saveBtnText}>{t('save') || 'Lagre'}</Text>
-                )}
-              </TouchableOpacity>
             </View>
 
-            <ScrollView 
-              style={styles.writeScrollView} 
-              keyboardShouldPersistTaps="handled"
-              showsVerticalScrollIndicator={false}
-            >
-              {/* Mood Selection */}
-              <View style={styles.moodSection}>
-                <Text style={styles.moodLabel}>Hvordan føler du deg?</Text>
-                <ScrollView 
-                  horizontal 
-                  showsHorizontalScrollIndicator={false}
-                  contentContainerStyle={styles.moodList}
-                >
-                  {MOODS.map((mood) => (
+            {/* Color selection */}
+            <View style={styles.colorSection}>
+              <Text style={styles.sectionLabel}>Velg bakgrunnsfarge</Text>
+              <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+                <View style={styles.colorRow}>
+                  {ENTRY_COLORS.map((colorOption) => (
                     <TouchableOpacity
-                      key={mood.id}
+                      key={colorOption.id}
                       style={[
-                        styles.moodOption,
-                        selectedMood === mood.id && styles.moodOptionSelected,
-                        selectedMood === mood.id && { borderColor: mood.color }
+                        styles.colorChip,
+                        { backgroundColor: colorOption.color },
+                        selectedColor === colorOption.color && styles.colorChipSelected,
                       ]}
-                      onPress={() => setSelectedMood(selectedMood === mood.id ? null : mood.id)}
+                      onPress={() => setSelectedColor(colorOption.color)}
                     >
-                      <Text style={styles.moodEmoji}>{mood.emoji}</Text>
-                      <Text style={[
-                        styles.moodText,
-                        selectedMood === mood.id && styles.moodTextSelected
-                      ]}>{mood.label}</Text>
+                      {selectedColor === colorOption.color && (
+                        <Ionicons name="checkmark" size={18} color="#5D4037" />
+                      )}
                     </TouchableOpacity>
                   ))}
-                </ScrollView>
-              </View>
-
-              {/* Writing Prompt */}
-              <View style={styles.promptBanner}>
-                <Ionicons name="bulb-outline" size={18} color="#B8860B" />
-                <Text style={styles.promptText}>{dailyPrompt}</Text>
-              </View>
-
-              {/* Writing Area - Beautiful notebook style */}
-              <View style={styles.notebookContainer}>
-                <View style={styles.notebookBinding} />
-                <View style={styles.notebookPage}>
-                  <TextInput
-                    style={styles.notebookTextInput}
-                    placeholder={t('dearDiary') || 'Kjære dagbok...'}
-                    placeholderTextColor="#C4B896"
-                    multiline
-                    value={diaryText}
-                    onChangeText={setDiaryText}
-                    textAlignVertical="top"
-                  />
                 </View>
-              </View>
-
-              {/* Photo Section */}
-              <View style={styles.photoSection}>
-                <Text style={styles.photoLabel}>Legg til minner</Text>
-                <View style={styles.photoButtons}>
-                  <TouchableOpacity style={styles.photoBtn} onPress={pickImage}>
-                    <Ionicons name="images-outline" size={22} color="#8B7355" />
-                    <Text style={styles.photoBtnText}>{t('gallery') || 'Galleri'}</Text>
-                  </TouchableOpacity>
-                  <TouchableOpacity style={styles.photoBtn} onPress={takePhoto}>
-                    <Ionicons name="camera-outline" size={22} color="#8B7355" />
-                    <Text style={styles.photoBtnText}>{t('camera') || 'Kamera'}</Text>
-                  </TouchableOpacity>
-                </View>
-
-                {/* Selected Images */}
-                {selectedImages.length > 0 && (
-                  <View style={styles.selectedImagesContainer}>
-                    {selectedImages.map((img, idx) => (
-                      <View key={idx} style={styles.selectedImageItem}>
-                        <Image source={{ uri: img }} style={styles.selectedImagePreview} />
-                        <TouchableOpacity 
-                          style={styles.removeImageButton} 
-                          onPress={() => setSelectedImages(prev => prev.filter((_, i) => i !== idx))}
-                        >
-                          <Ionicons name="close-circle" size={24} color="#E74C3C" />
-                        </TouchableOpacity>
-                      </View>
-                    ))}
-                  </View>
-                )}
-              </View>
-            </ScrollView>
-          </SafeAreaView>
-        </KeyboardAvoidingView>
-      </Modal>
-
-      {/* Entry Detail Overlay - Using View instead of Modal for better web compatibility */}
-      {showEntryModal && selectedEntry && (
-        <View style={styles.entryDetailOverlay}>
-          <SafeAreaView style={styles.entryDetailContainer} edges={['top', 'bottom']}>
-            {/* Header */}
-            <View style={styles.entryDetailHeader}>
-              <TouchableOpacity 
-                onPress={() => setShowEntryModal(false)}
-                style={styles.entryDetailCloseBtn}
-              >
-                <Ionicons name="chevron-down" size={28} color="#5D4E37" />
-              </TouchableOpacity>
-              <Text style={styles.entryDetailIcon}>📖</Text>
-              <View style={{ width: 40 }} />
+              </ScrollView>
             </View>
 
-            <ScrollView 
-              style={styles.entryDetailScroll} 
-              showsVerticalScrollIndicator={false}
-              contentContainerStyle={styles.entryDetailScrollContent}
-            >
-              {/* Date & Mood Header */}
-              <View style={styles.entryDetailDateSection}>
-                <Text style={styles.entryDetailDate}>
-                  {formatDate(selectedEntry.created_at).full}
-                </Text>
-                <View style={styles.entryDetailMoodBadge}>
-                  <Text style={styles.entryDetailMoodEmoji}>
-                    {getMoodEmoji(selectedEntry.feelings)}
-                  </Text>
-                </View>
+            {/* Writing area */}
+            <View style={styles.writeArea}>
+              <TextInput
+                style={styles.writeInput}
+                placeholder="Kjære dagbok..."
+                placeholderTextColor="#A1887F"
+                multiline
+                value={diaryText}
+                onChangeText={setDiaryText}
+                textAlignVertical="top"
+              />
+            </View>
+
+            {/* Image section */}
+            <View style={styles.imageSection}>
+              <Text style={styles.sectionLabel}>Legg til bilder</Text>
+              <View style={styles.imageButtons}>
+                <TouchableOpacity style={styles.imageBtn} onPress={pickImage}>
+                  <Ionicons name="images-outline" size={20} color="#5D4037" />
+                  <Text style={styles.imageBtnText}>Galleri</Text>
+                </TouchableOpacity>
+                <TouchableOpacity style={styles.imageBtn} onPress={takePhoto}>
+                  <Ionicons name="camera-outline" size={20} color="#5D4037" />
+                  <Text style={styles.imageBtnText}>Kamera</Text>
+                </TouchableOpacity>
               </View>
 
-              {/* Entry Content - Beautiful paper style */}
-              <View style={styles.entryDetailPaper}>
-                <View style={styles.entryDetailPaperLine} />
-                <Text style={styles.entryDetailText}>
-                  {selectedEntry.situation}
-                </Text>
-              </View>
-
-              {/* Images Section */}
-              {selectedEntry.images && selectedEntry.images.length > 0 && (
-                <View style={styles.entryDetailImages}>
-                  <View style={styles.entryDetailImagesHeader}>
-                    <Ionicons name="images" size={18} color="#B8860B" />
-                    <Text style={styles.entryDetailImagesTitle}>
-                      {t('photos') || 'Bilder'} ({selectedEntry.images.length})
-                    </Text>
-                  </View>
-                  <Text style={styles.tapToView}>Trykk på et bilde for å forstørre</Text>
-                  <View style={styles.entryDetailImagesGrid}>
-                    {selectedEntry.images.map((img, idx) => (
+              {selectedImages.length > 0 && (
+                <View style={styles.selectedImagesRow}>
+                  {selectedImages.map((img, idx) => (
+                    <View key={idx} style={styles.selectedImageItem}>
+                      <Image source={{ uri: img }} style={styles.selectedImage} />
                       <TouchableOpacity 
-                        key={idx} 
-                        style={styles.entryDetailImageCard}
-                        onPress={() => openImage(img)}
-                        activeOpacity={0.9}
+                        style={styles.removeImageBtn} 
+                        onPress={() => setSelectedImages(prev => prev.filter((_, i) => i !== idx))}
                       >
-                        <Image 
-                          source={{ uri: img }} 
-                          style={styles.entryDetailImage}
-                          resizeMode="cover"
-                        />
-                        <View style={styles.imageOverlay}>
-                          <Ionicons name="expand-outline" size={20} color="#FFF" />
-                        </View>
+                        <Ionicons name="close-circle" size={22} color="#D32F2F" />
                       </TouchableOpacity>
-                    ))}
-                  </View>
+                    </View>
+                  ))}
                 </View>
               )}
+            </View>
+          </ScrollView>
+        </KeyboardAvoidingView>
+      </SafeAreaView>
+    );
+  }
 
-              {/* Time Footer */}
-              <View style={styles.entryDetailFooter}>
-                <Ionicons name="time-outline" size={14} color="#B8A88A" />
-                <Text style={styles.entryDetailTime}>
-                  {t('writtenAt') || 'Skrevet kl.'} {formatDate(selectedEntry.created_at).time}
-                </Text>
-              </View>
-            </ScrollView>
-          </SafeAreaView>
-        </View>
-      )}
+  // ============ VIEW ENTRY ============
+  if (currentView === 'view' && selectedEntry) {
+    const dateInfo = formatDate(selectedEntry.created_at);
+    const bgColor = selectedEntry.thoughts && selectedEntry.thoughts.startsWith('#') ? selectedEntry.thoughts : ENTRY_COLORS[0].color;
+    
+    return (
+      <SafeAreaView style={styles.container} edges={['top']}>
+        <View style={styles.diaryPage}>
+          {/* Header */}
+          <View style={styles.pageHeader}>
+            <TouchableOpacity onPress={() => setCurrentView('calendar')} style={styles.backButton}>
+              <Ionicons name="chevron-back" size={24} color="#5D4037" />
+            </TouchableOpacity>
+            <Text style={styles.pageTitle}>{dateInfo.day}. {dateInfo.month}</Text>
+            <View style={{ width: 40 }} />
+          </View>
 
-      {/* Full Screen Image Viewer */}
-      <Modal 
-        visible={showImageViewer} 
-        animationType="fade" 
-        transparent 
-        onRequestClose={() => setShowImageViewer(false)}
-      >
-        <View style={styles.imageViewerOverlay}>
-          <TouchableOpacity 
-            style={styles.imageViewerCloseBtn} 
-            onPress={() => setShowImageViewer(false)}
+          <ScrollView 
+            style={[styles.viewPageContent, { backgroundColor: bgColor }]}
+            contentContainerStyle={styles.viewPageInner}
+            showsVerticalScrollIndicator={false}
           >
-            <Ionicons name="close-circle" size={40} color="#FFF" />
-          </TouchableOpacity>
-          {viewingImage && (
+            {/* Date header */}
+            <View style={styles.viewDateHeader}>
+              <Text style={styles.viewDateFull}>{dateInfo.full}</Text>
+              <Text style={styles.viewMood}>{getMoodEmoji(selectedEntry.feelings)}</Text>
+            </View>
+
+            {/* Entry text */}
+            <View style={styles.viewTextArea}>
+              <Text style={styles.viewText}>{selectedEntry.situation}</Text>
+            </View>
+
+            {/* Images */}
+            {selectedEntry.images && selectedEntry.images.length > 0 && (
+              <View style={styles.viewImagesSection}>
+                <Text style={styles.viewImagesTitle}>Bilder</Text>
+                <View style={styles.viewImagesGrid}>
+                  {selectedEntry.images.map((img, idx) => (
+                    <TouchableOpacity 
+                      key={idx} 
+                      style={styles.viewImageCard}
+                      onPress={() => openImage(img)}
+                    >
+                      <Image source={{ uri: img }} style={styles.viewImage} resizeMode="cover" />
+                      <View style={styles.viewImageOverlay}>
+                        <Ionicons name="expand-outline" size={18} color="#FFF" />
+                      </View>
+                    </TouchableOpacity>
+                  ))}
+                </View>
+              </View>
+            )}
+
+            {/* Time */}
+            <Text style={styles.viewTime}>Skrevet kl. {dateInfo.time}</Text>
+          </ScrollView>
+        </View>
+
+        {/* Image Viewer */}
+        {showImageViewer && viewingImage && (
+          <View style={styles.imageViewerOverlay}>
+            <TouchableOpacity 
+              style={styles.imageViewerClose} 
+              onPress={() => setShowImageViewer(false)}
+            >
+              <Ionicons name="close-circle" size={40} color="#FFF" />
+            </TouchableOpacity>
             <Image 
               source={{ uri: viewingImage }} 
-              style={styles.imageViewerFullImage} 
+              style={styles.imageViewerImage} 
               resizeMode="contain" 
             />
-          )}
-          <Text style={styles.imageViewerHint}>Trykk på X for å lukke</Text>
-        </View>
-      </Modal>
-    </SafeAreaView>
-  );
+          </View>
+        )}
+      </SafeAreaView>
+    );
+  }
+
+  return null;
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#FDF8F3',
+    backgroundColor: '#D7CCC8',
   },
   loadingContainer: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
   },
-  
-  // Header
-  header: {
-    backgroundColor: '#F5EBE0',
-    paddingHorizontal: 20,
-    paddingVertical: 16,
-    borderBottomLeftRadius: 24,
-    borderBottomRightRadius: 24,
-  },
-  headerContent: {
-    flexDirection: 'row',
-    alignItems: 'center',
-  },
-  diaryIcon: {
-    fontSize: 36,
-    marginRight: 14,
-  },
-  headerTitle: {
-    fontSize: 26,
-    fontWeight: '700',
-    color: '#5D4E37',
-    fontFamily: fontFamilies.headingBold,
-  },
-  headerDate: {
-    fontSize: 14,
-    color: '#8B7355',
-    marginTop: 2,
-    textTransform: 'capitalize',
-  },
-  
-  // Scroll
-  scrollView: {
+
+  // ============ COVER STYLES ============
+  coverContainer: {
     flex: 1,
-  },
-  scrollContent: {
-    paddingHorizontal: 16,
-    paddingTop: 20,
-  },
-  
-  // Write Card
-  writeCard: {
-    backgroundColor: '#FFF',
-    borderRadius: 20,
-    marginBottom: 24,
-    shadowColor: '#8B7355',
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.1,
-    shadowRadius: 12,
-    elevation: 4,
-  },
-  writeCardInner: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    padding: 18,
-  },
-  writeCardLeft: {
-    marginRight: 14,
-  },
-  penCircle: {
-    width: 52,
-    height: 52,
-    borderRadius: 26,
-    backgroundColor: '#FEF3E2',
     justifyContent: 'center',
     alignItems: 'center',
+    padding: 30,
   },
-  penEmoji: {
-    fontSize: 26,
-  },
-  writeCardContent: {
-    flex: 1,
-  },
-  writeCardTitle: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#5D4E37',
-    marginBottom: 4,
-  },
-  writeCardPrompt: {
-    fontSize: 14,
-    color: '#8B7355',
-    lineHeight: 20,
-  },
-  writeCardArrow: {
-    marginLeft: 8,
-  },
-  
-  // Empty State
-  emptyState: {
-    alignItems: 'center',
-    paddingVertical: 50,
-    paddingHorizontal: 30,
-  },
-  emptyBook: {
-    width: 100,
-    height: 100,
-    borderRadius: 50,
-    backgroundColor: '#FEF3E2',
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginBottom: 20,
-  },
-  emptyEmoji: {
-    fontSize: 50,
-  },
-  emptyTitle: {
-    fontSize: 22,
-    fontWeight: '600',
-    color: '#5D4E37',
-    marginBottom: 10,
-    textAlign: 'center',
-  },
-  emptySubtitle: {
-    fontSize: 15,
-    color: '#8B7355',
-    textAlign: 'center',
-    lineHeight: 22,
-    marginBottom: 24,
-  },
-  emptyButton: {
-    backgroundColor: '#D4A574',
-    paddingHorizontal: 28,
-    paddingVertical: 14,
-    borderRadius: 25,
-  },
-  emptyButtonText: {
-    color: '#FFF',
-    fontSize: 16,
-    fontWeight: '600',
-  },
-  
-  // Entries Section
-  entriesSection: {
-    flex: 1,
-  },
-  sectionTitle: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#5D4E37',
-    marginBottom: 16,
-    paddingLeft: 4,
-  },
-  entriesList: {
-    gap: 14,
-  },
-  
-  // Entry Card
-  entryCard: {
-    backgroundColor: '#FFF',
-    borderRadius: 16,
-    flexDirection: 'row',
-    overflow: 'hidden',
-    shadowColor: '#8B7355',
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.08,
-    shadowRadius: 8,
-    elevation: 2,
-  },
-  entryDateBadge: {
-    width: 60,
-    backgroundColor: '#F5EBE0',
-    justifyContent: 'center',
-    alignItems: 'center',
-    paddingVertical: 16,
-  },
-  entryDateDay: {
-    fontSize: 24,
-    fontWeight: '700',
-    color: '#5D4E37',
-  },
-  entryDateMonth: {
-    fontSize: 12,
-    color: '#8B7355',
-    textTransform: 'uppercase',
-    fontWeight: '500',
-  },
-  entryContent: {
-    flex: 1,
-    padding: 14,
-  },
-  entryHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: 8,
-  },
-  entryWeekday: {
-    fontSize: 14,
-    color: '#8B7355',
-    fontWeight: '500',
-    textTransform: 'capitalize',
-  },
-  entryMood: {
-    fontSize: 22,
-  },
-  entryText: {
-    fontSize: 15,
-    color: '#5D4E37',
-    lineHeight: 22,
-    marginBottom: 10,
-  },
-  entryImagesRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginBottom: 8,
-    gap: 6,
-  },
-  entryImageThumb: {
-    width: 40,
-    height: 40,
+  bookCover: {
+    width: SCREEN_WIDTH - 60,
+    height: SCREEN_HEIGHT * 0.6,
+    backgroundColor: '#8B4513',
     borderRadius: 8,
-    overflow: 'hidden',
-  },
-  entryThumbImage: {
-    width: '100%',
-    height: '100%',
-  },
-  entryImageMore: {
-    width: 40,
-    height: 40,
-    borderRadius: 8,
-    backgroundColor: '#F5EBE0',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  entryImageMoreText: {
-    fontSize: 12,
-    fontWeight: '600',
-    color: '#8B7355',
-  },
-  imageIndicator: {
-    marginLeft: 'auto',
-  },
-  entryTime: {
-    fontSize: 12,
-    color: '#B8A88A',
-  },
-  
-  // FAB
-  fab: {
-    position: 'absolute',
-    bottom: 24,
-    right: 20,
-    width: 60,
-    height: 60,
-    borderRadius: 30,
-    backgroundColor: '#D4A574',
-    justifyContent: 'center',
-    alignItems: 'center',
-    shadowColor: '#000',
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.2,
-    shadowRadius: 8,
-    elevation: 6,
-  },
-  
-  // Write Modal
-  writeModalContainer: {
-    flex: 1,
-    backgroundColor: '#FDF8F3',
-  },
-  writeModalContent: {
-    flex: 1,
-  },
-  writeModalHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingHorizontal: 16,
-    paddingVertical: 14,
-    borderBottomWidth: 1,
-    borderBottomColor: '#F0E6DC',
-  },
-  modalCloseBtn: {
-    width: 40,
-    height: 40,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  modalTitleArea: {
-    alignItems: 'center',
-  },
-  modalTitle: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#5D4E37',
-  },
-  modalSubtitle: {
-    fontSize: 13,
-    color: '#8B7355',
-    marginTop: 2,
-    textTransform: 'capitalize',
-  },
-  saveBtn: {
-    backgroundColor: '#D4A574',
-    paddingHorizontal: 20,
-    paddingVertical: 10,
-    borderRadius: 20,
-    minWidth: 80,
-    alignItems: 'center',
-  },
-  saveBtnDisabled: {
-    opacity: 0.5,
-  },
-  saveBtnText: {
-    color: '#FFF',
-    fontWeight: '600',
-    fontSize: 15,
-  },
-  writeScrollView: {
-    flex: 1,
-  },
-  
-  // Mood Section
-  moodSection: {
-    paddingTop: 20,
-    paddingHorizontal: 16,
-  },
-  moodLabel: {
-    fontSize: 15,
-    fontWeight: '600',
-    color: '#5D4E37',
-    marginBottom: 14,
-  },
-  moodList: {
-    paddingRight: 16,
-  },
-  moodOption: {
-    alignItems: 'center',
-    paddingVertical: 12,
-    paddingHorizontal: 14,
-    marginRight: 10,
-    borderRadius: 16,
-    backgroundColor: '#FFF',
-    borderWidth: 2,
-    borderColor: '#F0E6DC',
-    minWidth: 70,
-  },
-  moodOptionSelected: {
-    backgroundColor: '#FEF3E2',
-    borderWidth: 2,
-  },
-  moodEmoji: {
-    fontSize: 28,
-    marginBottom: 4,
-  },
-  moodText: {
-    fontSize: 12,
-    color: '#8B7355',
-  },
-  moodTextSelected: {
-    color: '#5D4E37',
-    fontWeight: '600',
-  },
-  
-  // Prompt Banner
-  promptBanner: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: '#FEF3E2',
-    marginHorizontal: 16,
-    marginTop: 20,
-    paddingHorizontal: 16,
-    paddingVertical: 12,
-    borderRadius: 12,
-    gap: 10,
-  },
-  promptText: {
-    flex: 1,
-    fontSize: 14,
-    color: '#8B7355',
-    fontStyle: 'italic',
-  },
-  
-  // Notebook
-  notebookContainer: {
-    flexDirection: 'row',
-    marginHorizontal: 16,
-    marginTop: 20,
-    minHeight: 200,
-  },
-  notebookBinding: {
-    width: 8,
-    backgroundColor: '#D4A574',
-    borderTopLeftRadius: 4,
-    borderBottomLeftRadius: 4,
-  },
-  notebookPage: {
-    flex: 1,
-    backgroundColor: '#FFFEF9',
-    borderWidth: 1,
-    borderLeftWidth: 0,
-    borderColor: '#E8DED3',
     borderTopRightRadius: 4,
     borderBottomRightRadius: 4,
-    padding: 16,
+    shadowColor: '#000',
+    shadowOffset: { width: 4, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+    elevation: 8,
+    overflow: 'hidden',
   },
-  notebookTextInput: {
+  coverBorder: {
     flex: 1,
-    fontSize: 16,
-    color: '#5D4E37',
-    lineHeight: 28,
-    minHeight: 160,
-    fontFamily: fontFamilies.bodyRegular,
+    margin: 16,
+    borderWidth: 2,
+    borderColor: '#D4A574',
+    borderRadius: 4,
+    justifyContent: 'center',
+    alignItems: 'center',
+    position: 'relative',
   },
-  
-  // Photo Section
-  photoSection: {
-    paddingHorizontal: 16,
-    paddingVertical: 20,
+  coverCorner: {
+    position: 'absolute',
+    width: 20,
+    height: 20,
+    borderColor: '#D4A574',
   },
-  photoLabel: {
-    fontSize: 15,
+  cornerTopLeft: {
+    top: -2,
+    left: -2,
+    borderTopWidth: 3,
+    borderLeftWidth: 3,
+  },
+  cornerTopRight: {
+    top: -2,
+    right: -2,
+    borderTopWidth: 3,
+    borderRightWidth: 3,
+  },
+  cornerBottomLeft: {
+    bottom: -2,
+    left: -2,
+    borderBottomWidth: 3,
+    borderLeftWidth: 3,
+  },
+  cornerBottomRight: {
+    bottom: -2,
+    right: -2,
+    borderBottomWidth: 3,
+    borderRightWidth: 3,
+  },
+  coverTitleArea: {
+    alignItems: 'center',
+  },
+  coverTitle: {
+    fontSize: 42,
+    fontWeight: '300',
+    color: '#D4A574',
+    fontStyle: 'italic',
+    letterSpacing: 4,
+  },
+  coverLine: {
+    width: 100,
+    height: 1,
+    backgroundColor: '#D4A574',
+    marginVertical: 16,
+  },
+  coverYear: {
+    fontSize: 18,
+    color: '#D4A574',
+    letterSpacing: 2,
+  },
+  coverDecoration: {
+    position: 'absolute',
+    bottom: 30,
+  },
+  coverDecorationText: {
+    fontSize: 24,
+    color: '#D4A574',
+  },
+  bookSpine: {
+    position: 'absolute',
+    left: 0,
+    top: 0,
+    bottom: 0,
+    width: 12,
+    backgroundColor: '#6D3A1A',
+    borderTopLeftRadius: 8,
+    borderBottomLeftRadius: 8,
+  },
+  coverHint: {
+    marginTop: 24,
+    fontSize: 14,
+    color: '#6D4C41',
+    fontStyle: 'italic',
+  },
+
+  // ============ DIARY PAGE STYLES ============
+  diaryPage: {
+    flex: 1,
+    backgroundColor: '#FFF9F0',
+    margin: 8,
+    borderRadius: 4,
+    shadowColor: '#000',
+    shadowOffset: { width: 2, height: 2 },
+    shadowOpacity: 0.15,
+    shadowRadius: 4,
+    elevation: 4,
+  },
+  pageHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 12,
+    paddingVertical: 14,
+    borderBottomWidth: 1,
+    borderBottomColor: '#E8E0D8',
+  },
+  backButton: {
+    width: 40,
+    height: 40,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  pageTitle: {
+    fontSize: 18,
     fontWeight: '600',
-    color: '#5D4E37',
-    marginBottom: 14,
+    color: '#5D4037',
   },
-  photoButtons: {
+  pageContent: {
+    flex: 1,
+  },
+  pageContentInner: {
+    padding: 16,
+    paddingBottom: 60,
+  },
+  pageNumber: {
+    position: 'absolute',
+    bottom: 12,
+    right: 16,
+  },
+  pageNumberText: {
+    fontSize: 14,
+    color: '#A1887F',
+    fontStyle: 'italic',
+  },
+
+  // ============ CALENDAR STYLES ============
+  calendarCard: {
+    backgroundColor: '#FFF',
+    borderRadius: 12,
+    padding: 16,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.08,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+  monthNav: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: 16,
+  },
+  monthNavBtn: {
+    width: 40,
+    height: 40,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  monthTitle: {
+    fontSize: 18,
+    fontWeight: '600',
+    color: '#5D4037',
+    textTransform: 'capitalize',
+  },
+  weekdayRow: {
+    flexDirection: 'row',
+    marginBottom: 8,
+  },
+  weekdayText: {
+    flex: 1,
+    textAlign: 'center',
+    fontSize: 12,
+    fontWeight: '600',
+    color: '#8D6E63',
+  },
+  calendarGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+  },
+  calendarDay: {
+    width: `${100/7}%`,
+    aspectRatio: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 4,
+  },
+  calendarDayEmpty: {
+    opacity: 0,
+  },
+  calendarDayToday: {
+    backgroundColor: '#EFEBE9',
+    borderRadius: 20,
+  },
+  calendarDayHasEntry: {
+    backgroundColor: '#D7CCC8',
+    borderRadius: 20,
+  },
+  calendarDayText: {
+    fontSize: 14,
+    color: '#5D4037',
+  },
+  calendarDayTextToday: {
+    fontWeight: '700',
+  },
+  calendarDayTextHasEntry: {
+    fontWeight: '600',
+    color: '#4E342E',
+  },
+  entryDot: {
+    width: 4,
+    height: 4,
+    borderRadius: 2,
+    backgroundColor: '#8B4513',
+    marginTop: 2,
+  },
+
+  // ============ WRITE BUTTON ============
+  writeButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: '#8B4513',
+    borderRadius: 25,
+    paddingVertical: 14,
+    paddingHorizontal: 24,
+    marginTop: 20,
+    gap: 10,
+  },
+  writeButtonText: {
+    color: '#FFF',
+    fontSize: 16,
+    fontWeight: '600',
+  },
+
+  // ============ RECENT ENTRIES ============
+  recentSection: {
+    marginTop: 24,
+  },
+  recentTitle: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#5D4037',
+    marginBottom: 12,
+  },
+  recentEntry: {
+    borderRadius: 10,
+    padding: 14,
+    marginBottom: 10,
+    borderLeftWidth: 3,
+    borderLeftColor: '#8B4513',
+  },
+  recentEntryHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 6,
+  },
+  recentEntryDate: {
+    fontSize: 13,
+    color: '#6D4C41',
+    fontWeight: '500',
+  },
+  recentEntryMood: {
+    fontSize: 18,
+  },
+  recentEntryText: {
+    fontSize: 14,
+    color: '#5D4037',
+    lineHeight: 20,
+  },
+
+  // ============ WRITE PAGE ============
+  writePageContent: {
+    flex: 1,
+  },
+  writePageInner: {
+    padding: 16,
+    paddingBottom: 40,
+  },
+  writeDate: {
+    fontSize: 16,
+    color: '#6D4C41',
+    textAlign: 'center',
+    marginBottom: 20,
+    textTransform: 'capitalize',
+    fontStyle: 'italic',
+  },
+  sectionLabel: {
+    fontSize: 14,
+    fontWeight: '600',
+    color: '#5D4037',
+    marginBottom: 10,
+  },
+  moodSection: {
+    marginBottom: 20,
+  },
+  moodRow: {
+    flexDirection: 'row',
+    gap: 10,
+  },
+  moodChip: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: '#FFF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderWidth: 2,
+    borderColor: 'transparent',
+  },
+  moodChipSelected: {
+    borderColor: '#8B4513',
+    backgroundColor: '#EFEBE9',
+  },
+  moodEmoji: {
+    fontSize: 22,
+  },
+  colorSection: {
+    marginBottom: 20,
+  },
+  colorRow: {
+    flexDirection: 'row',
+    gap: 10,
+  },
+  colorChip: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderWidth: 2,
+    borderColor: '#E0E0E0',
+  },
+  colorChipSelected: {
+    borderColor: '#5D4037',
+    borderWidth: 3,
+  },
+  writeArea: {
+    backgroundColor: 'rgba(255,255,255,0.5)',
+    borderRadius: 8,
+    padding: 12,
+    minHeight: 200,
+    marginBottom: 20,
+  },
+  writeInput: {
+    fontSize: 16,
+    color: '#4E342E',
+    lineHeight: 26,
+    minHeight: 180,
+  },
+  imageSection: {
+    marginBottom: 20,
+  },
+  imageButtons: {
     flexDirection: 'row',
     gap: 12,
   },
-  photoBtn: {
+  imageBtn: {
     flex: 1,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: '#FFF',
-    borderRadius: 14,
-    paddingVertical: 14,
+    borderRadius: 10,
+    paddingVertical: 12,
     gap: 8,
     borderWidth: 1,
-    borderColor: '#E8DED3',
+    borderColor: '#D7CCC8',
   },
-  photoBtnText: {
-    fontSize: 15,
-    color: '#5D4E37',
+  imageBtnText: {
+    fontSize: 14,
+    color: '#5D4037',
     fontWeight: '500',
   },
-  selectedImagesContainer: {
+  selectedImagesRow: {
     flexDirection: 'row',
     flexWrap: 'wrap',
-    gap: 12,
-    marginTop: 16,
+    gap: 10,
+    marginTop: 14,
   },
   selectedImageItem: {
     position: 'relative',
   },
-  selectedImagePreview: {
-    width: 80,
-    height: 80,
-    borderRadius: 12,
+  selectedImage: {
+    width: 70,
+    height: 70,
+    borderRadius: 8,
   },
-  removeImageButton: {
+  removeImageBtn: {
     position: 'absolute',
     top: -8,
     right: -8,
     backgroundColor: '#FFF',
-    borderRadius: 12,
+    borderRadius: 11,
   },
-  
-  // Entry Detail Modal
-  entryDetailContainer: {
+  saveButton: {
+    backgroundColor: '#8B4513',
+    paddingHorizontal: 18,
+    paddingVertical: 8,
+    borderRadius: 18,
+  },
+  saveButtonDisabled: {
+    opacity: 0.5,
+  },
+  saveButtonText: {
+    color: '#FFF',
+    fontSize: 14,
+    fontWeight: '600',
+  },
+
+  // ============ VIEW PAGE ============
+  viewPageContent: {
     flex: 1,
-    backgroundColor: '#FDF8F3',
   },
-  modalBackdrop: {
-    flex: 1,
-    backgroundColor: '#FDF8F3',
+  viewPageInner: {
+    padding: 20,
+    paddingBottom: 40,
   },
-  entryDetailOverlay: {
+  viewDateHeader: {
+    alignItems: 'center',
+    marginBottom: 24,
+    paddingBottom: 16,
+    borderBottomWidth: 1,
+    borderBottomColor: 'rgba(93,64,55,0.2)',
+  },
+  viewDateFull: {
+    fontSize: 16,
+    color: '#5D4037',
+    textTransform: 'capitalize',
+    marginBottom: 8,
+  },
+  viewMood: {
+    fontSize: 36,
+  },
+  viewTextArea: {
+    marginBottom: 24,
+  },
+  viewText: {
+    fontSize: 17,
+    color: '#4E342E',
+    lineHeight: 28,
+  },
+  viewImagesSection: {
+    marginBottom: 24,
+  },
+  viewImagesTitle: {
+    fontSize: 14,
+    fontWeight: '600',
+    color: '#5D4037',
+    marginBottom: 12,
+  },
+  viewImagesGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 10,
+  },
+  viewImageCard: {
+    borderRadius: 10,
+    overflow: 'hidden',
+    position: 'relative',
+  },
+  viewImage: {
+    width: (SCREEN_WIDTH - 80) / 2,
+    height: (SCREEN_WIDTH - 80) / 2,
+  },
+  viewImageOverlay: {
+    position: 'absolute',
+    bottom: 6,
+    right: 6,
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    backgroundColor: 'rgba(0,0,0,0.5)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  viewTime: {
+    fontSize: 13,
+    color: '#8D6E63',
+    textAlign: 'center',
+    fontStyle: 'italic',
+  },
+
+  // ============ IMAGE VIEWER ============
+  imageViewerOverlay: {
     position: 'absolute',
     top: 0,
     left: 0,
     right: 0,
     bottom: 0,
-    backgroundColor: '#FDF8F3',
-    zIndex: 9999,
-    elevation: 9999,
-  },
-  entryDetailHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingHorizontal: 16,
-    paddingVertical: 12,
-  },
-  entryDetailCloseBtn: {
-    width: 40,
-    height: 40,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  entryDetailIcon: {
-    fontSize: 28,
-  },
-  entryDetailScroll: {
-    flex: 1,
-  },
-  entryDetailScrollContent: {
-    paddingHorizontal: 16,
-    paddingBottom: 40,
-  },
-  entryDetailDateSection: {
-    alignItems: 'center',
-    paddingVertical: 20,
-  },
-  entryDetailDate: {
-    fontSize: 18,
-    fontWeight: '600',
-    color: '#5D4E37',
-    textTransform: 'capitalize',
-    marginBottom: 12,
-  },
-  entryDetailMoodBadge: {
-    width: 60,
-    height: 60,
-    borderRadius: 30,
-    backgroundColor: '#FEF3E2',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  entryDetailMoodEmoji: {
-    fontSize: 36,
-  },
-  
-  // Entry Detail Paper
-  entryDetailPaper: {
-    backgroundColor: '#FFFEF9',
-    borderRadius: 12,
-    padding: 20,
-    marginTop: 16,
-    borderLeftWidth: 4,
-    borderLeftColor: '#D4A574',
-    shadowColor: '#8B7355',
-    shadowOffset: { width: 0, height: 2 },
-    shadowOpacity: 0.08,
-    shadowRadius: 8,
-    elevation: 2,
-  },
-  entryDetailPaperLine: {
-    height: 1,
-    backgroundColor: '#F0E6DC',
-    marginBottom: 16,
-  },
-  entryDetailText: {
-    fontSize: 17,
-    color: '#5D4E37',
-    lineHeight: 30,
-    fontFamily: fontFamilies.bodyRegular,
-  },
-  
-  // Entry Detail Images
-  entryDetailImages: {
-    marginTop: 24,
-  },
-  entryDetailImagesHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-    marginBottom: 8,
-  },
-  entryDetailImagesTitle: {
-    fontSize: 15,
-    fontWeight: '600',
-    color: '#5D4E37',
-  },
-  tapToView: {
-    fontSize: 13,
-    color: '#8B7355',
-    marginBottom: 14,
-  },
-  entryDetailImagesGrid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 12,
-  },
-  entryDetailImageCard: {
-    borderRadius: 14,
-    overflow: 'hidden',
-    position: 'relative',
-  },
-  entryDetailImage: {
-    width: (SCREEN_WIDTH - 56) / 2,
-    height: (SCREEN_WIDTH - 56) / 2,
-  },
-  imageOverlay: {
-    position: 'absolute',
-    bottom: 8,
-    right: 8,
-    width: 32,
-    height: 32,
-    borderRadius: 16,
-    backgroundColor: 'rgba(0,0,0,0.5)',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  
-  // Entry Detail Footer
-  entryDetailFooter: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginTop: 30,
-    gap: 6,
-  },
-  entryDetailTime: {
-    fontSize: 14,
-    color: '#B8A88A',
-  },
-  
-  // Image Viewer
-  imageViewerOverlay: {
-    flex: 1,
     backgroundColor: 'rgba(0,0,0,0.95)',
     justifyContent: 'center',
     alignItems: 'center',
+    zIndex: 9999,
   },
-  imageViewerCloseBtn: {
+  imageViewerClose: {
     position: 'absolute',
     top: 50,
     right: 20,
     zIndex: 10,
   },
-  imageViewerFullImage: {
+  imageViewerImage: {
     width: SCREEN_WIDTH - 40,
     height: SCREEN_WIDTH - 40,
-  },
-  imageViewerHint: {
-    position: 'absolute',
-    bottom: 50,
-    color: 'rgba(255,255,255,0.6)',
-    fontSize: 14,
   },
 });
