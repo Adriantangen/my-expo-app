@@ -26,17 +26,106 @@ interface LifeArea {
   key: string;
   icon: string;
   color: string;
+  suggestions: string[];
 }
 
 const LIFE_AREAS: LifeArea[] = [
-  { id: 'work', key: 'work', icon: 'briefcase-outline', color: colors.accent.primary },
-  { id: 'relationships', key: 'relationships', icon: 'heart-outline', color: colors.feelings.anxious },
-  { id: 'health', key: 'health', icon: 'fitness-outline', color: colors.feelings.grateful },
-  { id: 'finances', key: 'finances', icon: 'wallet-outline', color: colors.accent.warm },
-  { id: 'social', key: 'social', icon: 'people-outline', color: colors.feelings.overwhelmed },
-  { id: 'hobbies', key: 'hobbies', icon: 'game-controller-outline', color: colors.feelings.happy },
-  { id: 'spirituality', key: 'spirituality', icon: 'leaf-outline', color: colors.feelings.content },
-  { id: 'personalGrowth', key: 'personalGrowth', icon: 'trending-up-outline', color: colors.feelings.sad },
+  { 
+    id: 'work', 
+    key: 'work', 
+    icon: 'briefcase-outline', 
+    color: colors.accent.primary,
+    suggestions: [
+      'Hvordan trives du på jobb akkurat nå?',
+      'Hva er dine karrieremål?',
+      'Hva gir deg energi i jobben din?',
+      'Er det noe du ønsker å endre på jobb?',
+    ]
+  },
+  { 
+    id: 'relationships', 
+    key: 'relationships', 
+    icon: 'heart-outline', 
+    color: colors.feelings.anxious,
+    suggestions: [
+      'Hvordan er forholdet til familie og partner?',
+      'Hvem er viktige mennesker i livet ditt?',
+      'Er det relasjoner du ønsker å styrke?',
+      'Hva setter du mest pris på hos dine nærmeste?',
+    ]
+  },
+  { 
+    id: 'health', 
+    key: 'health', 
+    icon: 'fitness-outline', 
+    color: colors.feelings.grateful,
+    suggestions: [
+      'Hvordan er den fysiske helsen din?',
+      'Hva gjør du for å ta vare på kroppen?',
+      'Hvordan sover du om natten?',
+      'Er det noen helsemål du jobber mot?',
+    ]
+  },
+  { 
+    id: 'finances', 
+    key: 'finances', 
+    icon: 'wallet-outline', 
+    color: colors.accent.warm,
+    suggestions: [
+      'Hvordan føler du deg rundt økonomien din?',
+      'Har du noen sparemål?',
+      'Hva er viktig for deg når det gjelder penger?',
+      'Er det økonomiske vaner du vil endre?',
+    ]
+  },
+  { 
+    id: 'social', 
+    key: 'social', 
+    icon: 'people-outline', 
+    color: colors.feelings.overwhelmed,
+    suggestions: [
+      'Hvordan er det sosiale livet ditt?',
+      'Tilbringer du nok tid med venner?',
+      'Er det noen du savner kontakt med?',
+      'Hva liker du å gjøre sosialt?',
+    ]
+  },
+  { 
+    id: 'hobbies', 
+    key: 'hobbies', 
+    icon: 'game-controller-outline', 
+    color: colors.feelings.happy,
+    suggestions: [
+      'Hva liker du å gjøre på fritiden?',
+      'Er det noen nye hobbyer du vil prøve?',
+      'Hva gir deg glede og avkobling?',
+      'Bruker du nok tid på ting du elsker?',
+    ]
+  },
+  { 
+    id: 'spirituality', 
+    key: 'spirituality', 
+    icon: 'leaf-outline', 
+    color: colors.feelings.content,
+    suggestions: [
+      'Hva gir livet ditt mening?',
+      'Har du noen åndelige praksiser?',
+      'Hva er du takknemlig for?',
+      'Hva er dine verdier i livet?',
+    ]
+  },
+  { 
+    id: 'personalGrowth', 
+    key: 'personalGrowth', 
+    icon: 'trending-up-outline', 
+    color: colors.feelings.sad,
+    suggestions: [
+      'Hva ønsker du å lære eller utvikle?',
+      'Hvilke personlige mål har du?',
+      'Hva har du lært om deg selv nylig?',
+      'Hvordan vil du vokse som person?',
+    ]
+  },
 ];
 
 export default function LifeScreen() {
