@@ -451,6 +451,18 @@ export default function DiaryScreen() {
                   <Text style={styles.entryText} numberOfLines={3}>
                     {entry.situation}
                   </Text>
+                  {entry.images && entry.images.length > 0 && (
+                    <View style={styles.entryImagesRow}>
+                      {entry.images.slice(0, 3).map((img, idx) => (
+                        <Image key={idx} source={{ uri: img }} style={styles.entryImageThumb} />
+                      ))}
+                      {entry.images.length > 3 && (
+                        <View style={styles.moreImagesIndicator}>
+                          <Text style={styles.moreImagesText}>+{entry.images.length - 3}</Text>
+                        </View>
+                      )}
+                    </View>
+                  )}
                 </View>
                 <Ionicons name="chevron-forward" size={18} color="#C4A77D" />
               </TouchableOpacity>
