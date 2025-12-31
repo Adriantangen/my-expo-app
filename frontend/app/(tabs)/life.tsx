@@ -423,7 +423,7 @@ export default function LifeScreen() {
               </ScrollView>
             )}
           </SafeAreaView>
-        </KeyboardAvoidingView>
+        </View>
       </Modal>
     </SafeAreaView>
   );
