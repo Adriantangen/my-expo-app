@@ -367,19 +367,17 @@ export default function LifeScreen() {
             {/* Suggestions */}
             {selectedArea && (
               <View style={styles.suggestionsContainer}>
-                <Text style={styles.suggestionsTitle}>Forslag til hva du kan skrive:</Text>
+                <Text style={styles.suggestionsTitle}>Trykk for å legge til:</Text>
                 <View style={styles.suggestionsList}>
                   {selectedArea.suggestions.map((suggestion, index) => (
                     <TouchableOpacity
                       key={index}
                       style={styles.suggestionChip}
                       onPress={() => {
-                        if (!entryText.includes(suggestion)) {
-                          setEntryText(prev => prev ? `${prev}\n\n${suggestion}` : suggestion);
-                        }
+                        setEntryText(prev => prev ? `${prev}\n${suggestion}` : suggestion);
                       }}
                     >
-                      <Ionicons name="bulb-outline" size={14} color={selectedArea.color} />
+                      <Ionicons name="add-circle-outline" size={14} color={selectedArea.color} />
                       <Text style={[styles.suggestionText, { color: selectedArea.color }]}>
                         {suggestion}
                       </Text>
