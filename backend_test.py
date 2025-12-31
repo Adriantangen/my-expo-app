@@ -10,7 +10,7 @@ import sys
 from datetime import datetime
 
 # Configuration
-BACKEND_URL = "https://wellbeing-diary-5.preview.emergentagent.com/api"
+BACKEND_URL = "https://synced-journal.preview.emergentagent.com/api"
 TEST_EMAIL = "123test@test.com"
 TEST_PASSWORD = "123test"
 
