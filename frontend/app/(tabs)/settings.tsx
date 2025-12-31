@@ -239,6 +239,43 @@ export default function SettingsScreen() {
               <Ionicons name="pencil" size={12} color={colors.text.inverse} />
             </View>
           </TouchableOpacity>
+
+          {/* Gender and Age */}
+          <View style={{ height: spacing.md }} />
+          <TouchableOpacity
+            style={styles.settingRow}
+            onPress={() => setShowGenderPicker(true)}
+          >
+            <View style={styles.settingLeft}>
+              <View style={[styles.settingIcon, { backgroundColor: '#F0E8F5' }]}>
+                <Ionicons name="person" size={20} color="#9B8AC4" />
+              </View>
+              <Text style={styles.settingLabel}>{t('gender')}</Text>
+            </View>
+            <View style={styles.settingRight}>
+              <Text style={styles.settingValue}>{getGenderLabel(gender)}</Text>
+              <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+            </View>
+          </TouchableOpacity>
+
+          <View style={{ height: spacing.sm }} />
+          <TouchableOpacity
+            style={styles.settingRow}
+            onPress={() => setShowAgeInput(true)}
+          >
+            <View style={styles.settingLeft}>
+              <View style={[styles.settingIcon, { backgroundColor: '#E6F0FE' }]}>
+                <Ionicons name="calendar" size={20} color="#5DADE2" />
+              </View>
+              <Text style={styles.settingLabel}>{t('age')}</Text>
+            </View>
+            <View style={styles.settingRight}>
+              <Text style={styles.settingValue}>
+                {age ? `${age} ${t('years')}` : t('enterAge')}
+              </Text>
+              <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+            </View>
+          </TouchableOpacity>
         </View>
 
         {/* Language Section */}
