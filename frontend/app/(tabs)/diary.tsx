@@ -1098,6 +1098,15 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: '#FDF8F3',
   },
+  entryDetailOverlay: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: '#FDF8F3',
+    zIndex: 9999,
+  },
   entryDetailHeader: {
     flexDirection: 'row',
     alignItems: 'center',
