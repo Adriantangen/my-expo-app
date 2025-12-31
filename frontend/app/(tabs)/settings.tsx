@@ -176,6 +176,44 @@ export default function SettingsScreen() {
     return option ? t(option.labelKey) : genderValue;
   };
 
+  const handleRedeemPromoCode = async () => {
+    if (!promoCode.trim()) return;
+    
+    setRedeemingCode(true);
+    try {
+      const response = await fetch(`${BACKEND_URL}/api/promo-codes/redeem`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${token}`,
+        },
+        body: JSON.stringify({ code: promoCode.trim() }),
+      });
+      
+      const data = await response.json();
+      
+      if (data.success) {
+        Alert.alert(t('promoCodeSuccess'), data.message);
+        setPromoCode('');
+        setShowPromoCodeModal(false);
+        loadPremiumStatus();
+      } else {
+        Alert.alert(t('promoCodeError'), data.message);
+      }
+    } catch (e) {
+      Alert.alert(t('error'), t('promoCodeError'));
+    } finally {
+      setRedeemingCode(false);
+    }
+  };
+
+  const formatExpiryDate = (dateStr: string | null) => {
+    if (!dateStr) return t('noExpiry');
+    const date = new Date(dateStr);
+    if (date.getFullYear() >= 2099) return 'Livstid';
+    return date.toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' });
+  };
+
   const handleLogout = () => {
     Alert.alert(
       t('logout'),
