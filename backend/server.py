@@ -1349,6 +1349,32 @@ async def delete_goal(goal_id: str, current_user: User = Depends(require_auth)):
         raise HTTPException(status_code=404, detail="Goal not found")
     return {"success": True, "message": "Goal deleted"}
 
+@api_router.get("/goals/reminders")
+async def get_goal_reminders(current_user: User = Depends(require_auth)):
+    """Get goals that were completed 3+ months ago and haven't been reminded yet"""
+    three_months_ago = datetime.now(timezone.utc) - timedelta(days=90)
+    
+    # Find goals completed more than 3 months ago that haven't been reminded
+    reminders = await db.goals.find({
+        "user_id": current_user.user_id,
+        "completed": True,
+        "completed_at": {"$lte": three_months_ago},
+        "reminder_sent_3_months": {"$ne": True}
+    }, {"_id": 0}).to_list(100)
+    
+    return reminders
+
+@api_router.post("/goals/{goal_id}/dismiss-reminder")
+async def dismiss_goal_reminder(goal_id: str, current_user: User = Depends(require_auth)):
+    """Mark a goal reminder as dismissed"""
+    result = await db.goals.update_one(
+        {"id": goal_id, "user_id": current_user.user_id},
+        {"$set": {"reminder_sent_3_months": True}}
+    )
+    if result.matched_count == 0:
+        raise HTTPException(status_code=404, detail="Goal not found")
+    return {"success": True}
+
 # ==================== BADGES ENDPOINTS ====================
 
 class Badge(BaseModel):
