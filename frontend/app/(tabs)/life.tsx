@@ -377,42 +377,57 @@ export default function LifeScreen() {
             </View>
 
             {/* Question */}
-            <Text style={styles.questionText}>{t('howIsThisArea')}</Text>
+            <Text style={styles.questionText}>Velg det som passer for deg:</Text>
 
-            {/* Suggestions */}
+            {/* Selectable Options */}
             {selectedArea && (
-              <View style={styles.suggestionsContainer}>
-                <Text style={styles.suggestionsTitle}>Trykk for å legge til:</Text>
-                <View style={styles.suggestionsList}>
-                  {selectedArea.suggestions.map((suggestion, index) => (
+              <ScrollView 
+                style={styles.optionsScrollView}
+                contentContainerStyle={styles.optionsContainer}
+                showsVerticalScrollIndicator={false}
+              >
+                <Text style={styles.optionsHint}>Du kan velge flere alternativer</Text>
+                {selectedArea.suggestions.map((option, index) => {
+                  const isSelected = selectedOptions.includes(option);
+                  return (
                     <TouchableOpacity
                       key={index}
-                      style={styles.suggestionChip}
-                      onPress={() => {
-                        setEntryText(prev => prev ? `${prev}\n${suggestion}` : suggestion);
-                      }}
+                      style={[
+                        styles.optionCard,
+                        isSelected && { borderColor: selectedArea.color, backgroundColor: `${selectedArea.color}15` }
+                      ]}
+                      onPress={() => toggleOption(option)}
+                      activeOpacity={0.7}
                     >
-                      <Ionicons name="add-circle-outline" size={14} color={selectedArea.color} />
-                      <Text style={[styles.suggestionText, { color: selectedArea.color }]}>
-                        {suggestion}
+                      <View style={[
+                        styles.optionCheckbox,
+                        isSelected && { backgroundColor: selectedArea.color, borderColor: selectedArea.color }
+                      ]}>
+                        {isSelected && (
+                          <Ionicons name="checkmark" size={16} color="#FFF" />
+                        )}
+                      </View>
+                      <Text style={[
+                        styles.optionText,
+                        isSelected && { color: selectedArea.color, fontWeight: '600' }
+                      ]}>
+                        {option}
                       </Text>
                     </TouchableOpacity>
-                  ))}
-                </View>
-              </View>
+                  );
+                })}
+                
+                {/* Selected count */}
+                {selectedOptions.length > 0 && (
+                  <View style={styles.selectedCount}>
+                    <Ionicons name="checkmark-circle" size={18} color={selectedArea.color} />
+                    <Text style={[styles.selectedCountText, { color: selectedArea.color }]}>
+                      {selectedOptions.length} valgt
+                    </Text>
+                  </View>
+                )}
+              </ScrollView>
             )}
-
-            {/* Text Input */}
-            <TextInput
-              style={styles.entryInput}
-              placeholder={t('writeFreely')}
-              placeholderTextColor={colors.text.tertiary}
-              value={entryText}
-              onChangeText={setEntryText}
-              multiline
-              textAlignVertical="top"
-              autoFocus
-            />
           </SafeAreaView>
         </KeyboardAvoidingView>
       </Modal>
