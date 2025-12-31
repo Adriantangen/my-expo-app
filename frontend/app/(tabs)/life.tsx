@@ -255,8 +255,6 @@ export default function LifeScreen() {
     }
   };
 
-  const hasAnswers = Object.values(answers).some(v => v && v.trim());
-
   const renderQuestion = (question: LifeAreaQuestion) => {
     // Check if this question depends on another
     if (question.dependsOn) {
