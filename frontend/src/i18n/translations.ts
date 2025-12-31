@@ -1540,7 +1540,7 @@ export const translations = {
     
     // Dynamic home screen content
     howIsYourDayGoing: "How is your day going?",
-    howWasYourDay: "How was your day?",
+    howWasYourDay: "So nice to see you again!",
     timeToRelax: "Time for some peace and reflection",
     dailyQuote1: "Every day is a new opportunity to take care of yourself.",
     dailyQuote2: "You are stronger than you think, and you deserve care.",
