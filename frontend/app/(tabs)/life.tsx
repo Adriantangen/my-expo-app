@@ -199,7 +199,7 @@ export default function LifeScreen() {
                 )}
                 <View style={styles.updateButton}>
                   <Text style={[styles.updateButtonText, { color: area.color }]}>
-                    {hasEntry ? t('edit') : t('add')}
+                    {t('edit')}
                   </Text>
                   <Ionicons name="chevron-forward" size={14} color={area.color} />
                 </View>
