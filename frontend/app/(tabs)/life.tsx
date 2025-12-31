@@ -8,22 +8,33 @@ import {
   Modal,
   RefreshControl,
   ActivityIndicator,
+  TextInput,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
-import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
+import { colors, typography, spacing, borderRadius } from '../../src/theme';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
+
+interface LifeAreaQuestion {
+  id: string;
+  type: 'select' | 'text' | 'yesno' | 'conditional-text';
+  label: string;
+  options?: string[];
+  placeholder?: string;
+  dependsOn?: string; // For conditional questions
+  dependsOnValue?: string;
+}
 
 interface LifeArea {
   id: string;
   key: string;
   icon: string;
   color: string;
-  suggestions: string[];
+  questions: LifeAreaQuestion[];
 }
 
 const LIFE_AREAS: LifeArea[] = [
@@ -32,13 +43,11 @@ const LIFE_AREAS: LifeArea[] = [
     key: 'work', 
     icon: 'briefcase-outline', 
     color: colors.accent.primary,
-    suggestions: [
-      'Jeg trives godt på jobb for tiden',
-      'Jeg jobber mot en forfremmelse',
-      'Jeg ønsker bedre balanse mellom jobb og fritid',
-      'Jeg vurderer å bytte jobb',
-      'Jeg har et godt forhold til kollegene mine',
-      'Jeg føler meg stresset på jobb',
+    questions: [
+      { id: 'status', type: 'select', label: 'Status', options: ['Fast ansatt', 'Deltidsansatt', 'Frilanser', 'Student', 'Arbeidssøkende', 'Permittert', 'Pensjonist', 'Annet'] },
+      { id: 'workplace', type: 'text', label: 'Hvor jobber du?', placeholder: 'Skriv arbeidssted...' },
+      { id: 'satisfied', type: 'yesno', label: 'Er du fornøyd med din karrieresituasjon?' },
+      { id: 'goals', type: 'conditional-text', label: 'Har du ambisjoner eller mål for dette området? Hvis ja, hvilke?', placeholder: 'Skriv dine mål...', dependsOn: 'satisfied' },
     ]
   },
   { 
@@ -46,13 +55,11 @@ const LIFE_AREAS: LifeArea[] = [
     key: 'relationships', 
     icon: 'heart-outline', 
     color: colors.feelings.anxious,
-    suggestions: [
-      'Forholdet mitt er stabilt og godt',
-      'Jeg har nære bånd til familien min',
-      'Jeg ønsker å tilbringe mer tid med mine nærmeste',
-      'Jeg jobber med å forbedre kommunikasjonen',
-      'Jeg savner noen som står meg nær',
-      'Jeg er takknemlig for menneskene i livet mitt',
+    questions: [
+      { id: 'status', type: 'select', label: 'Samlivsstatus', options: ['Singel', 'I et forhold', 'Samboer', 'Gift', 'Forlovet', 'Skilt', 'Enke/Enkemann', 'Det er komplisert'] },
+      { id: 'living', type: 'select', label: 'Bosituasjon', options: ['Bor alene', 'Bor med partner', 'Bor med familie', 'Bor med venner', 'Bor med foreldre', 'Annet'] },
+      { id: 'satisfied', type: 'yesno', label: 'Er du fornøyd med dine nære relasjoner?' },
+      { id: 'goals', type: 'conditional-text', label: 'Er det noe du ønsker å forbedre i dine relasjoner?', placeholder: 'Skriv her...', dependsOn: 'satisfied' },
     ]
   },
   { 
@@ -60,13 +67,11 @@ const LIFE_AREAS: LifeArea[] = [
     key: 'health', 
     icon: 'fitness-outline', 
     color: colors.feelings.grateful,
-    suggestions: [
-      'Jeg trener regelmessig',
-      'Jeg sover godt om natten',
-      'Jeg prøver å spise sunnere',
-      'Jeg har mer energi enn før',
-      'Jeg ønsker å komme i bedre form',
-      'Jeg prioriterer min mentale helse',
+    questions: [
+      { id: 'physical', type: 'select', label: 'Fysisk helse', options: ['Veldig god', 'God', 'Middels', 'Kunne vært bedre', 'Sliter'] },
+      { id: 'exercise', type: 'select', label: 'Treningsvaner', options: ['Trener daglig', 'Trener flere ganger i uken', 'Trener ukentlig', 'Trener av og til', 'Trener sjelden', 'Trener ikke'] },
+      { id: 'sleep', type: 'select', label: 'Søvnkvalitet', options: ['Sover veldig godt', 'Sover godt', 'Sover ok', 'Sover dårlig', 'Sliter med søvn'] },
+      { id: 'goals', type: 'text', label: 'Har du noen helsemål?', placeholder: 'F.eks. gå ned i vekt, trene mer...' },
     ]
   },
   { 
@@ -74,13 +79,11 @@ const LIFE_AREAS: LifeArea[] = [
     key: 'finances', 
     icon: 'wallet-outline', 
     color: colors.accent.warm,
-    suggestions: [
-      'Økonomien min er under kontroll',
-      'Jeg sparer til fremtiden',
-      'Jeg jobber med å betale ned gjeld',
-      'Jeg har laget et budsjett',
-      'Jeg ønsker bedre oversikt over utgiftene',
-      'Jeg investerer i meg selv',
+    questions: [
+      { id: 'situation', type: 'select', label: 'Økonomisk situasjon', options: ['Veldig god', 'God', 'Stabil', 'Stramt', 'Vanskelig'] },
+      { id: 'saving', type: 'yesno', label: 'Sparer du penger regelmessig?' },
+      { id: 'debt', type: 'select', label: 'Gjeldssituasjon', options: ['Ingen gjeld', 'Kun boliglån', 'Har noe gjeld', 'Jobber med å betale ned', 'Sliter med gjeld'] },
+      { id: 'goals', type: 'text', label: 'Økonomiske mål', placeholder: 'F.eks. spare til ferie, nedbetale gjeld...' },
     ]
   },
   { 
@@ -88,13 +91,11 @@ const LIFE_AREAS: LifeArea[] = [
     key: 'social', 
     icon: 'people-outline', 
     color: colors.feelings.overwhelmed,
-    suggestions: [
-      'Jeg har gode venner rundt meg',
-      'Jeg prøver å være mer sosial',
-      'Jeg trives med å møte nye mennesker',
-      'Jeg savner mer sosial kontakt',
-      'Jeg prioriterer kvalitetstid med venner',
-      'Jeg er komfortabel med meg selv',
+    questions: [
+      { id: 'frequency', type: 'select', label: 'Hvor ofte møter du venner?', options: ['Flere ganger i uken', 'Ukentlig', 'Et par ganger i måneden', 'Månedlig', 'Sjelden'] },
+      { id: 'quality', type: 'select', label: 'Kvalitet på vennskap', options: ['Har mange nære venner', 'Har noen gode venner', 'Har få men gode venner', 'Ønsker flere venner', 'Føler meg ensom'] },
+      { id: 'satisfied', type: 'yesno', label: 'Er du fornøyd med ditt sosiale liv?' },
+      { id: 'goals', type: 'conditional-text', label: 'Hva ønsker du å endre?', placeholder: 'Skriv her...', dependsOn: 'satisfied' },
     ]
   },
   { 
@@ -102,13 +103,11 @@ const LIFE_AREAS: LifeArea[] = [
     key: 'hobbies', 
     icon: 'game-controller-outline', 
     color: colors.feelings.happy,
-    suggestions: [
-      'Jeg bruker tid på hobbyer jeg elsker',
-      'Jeg vil prøve noe nytt',
-      'Jeg leser mer enn før',
-      'Jeg liker å være kreativ',
-      'Jeg tilbringer tid i naturen',
-      'Jeg ønsker mer fritid',
+    questions: [
+      { id: 'time', type: 'select', label: 'Tid til hobbyer', options: ['Masse tid', 'Nok tid', 'Kunne hatt mer tid', 'Lite tid', 'Ingen tid'] },
+      { id: 'activities', type: 'text', label: 'Hva liker du å gjøre på fritiden?', placeholder: 'F.eks. lese, trene, spille...' },
+      { id: 'satisfied', type: 'yesno', label: 'Bruker du nok tid på ting du liker?' },
+      { id: 'goals', type: 'text', label: 'Er det noen nye hobbyer du vil prøve?', placeholder: 'Skriv her...' },
     ]
   },
   { 
@@ -116,13 +115,11 @@ const LIFE_AREAS: LifeArea[] = [
     key: 'spirituality', 
     icon: 'leaf-outline', 
     color: colors.feelings.content,
-    suggestions: [
-      'Jeg føler meg i balanse',
-      'Jeg praktiserer mindfulness',
-      'Jeg er takknemlig for det jeg har',
-      'Jeg søker mening i hverdagen',
-      'Jeg mediterer regelmessig',
-      'Jeg føler meg koblet til noe større',
+    questions: [
+      { id: 'practice', type: 'select', label: 'Åndelig/meningsfull praksis', options: ['Meditasjon', 'Religion/tro', 'Yoga', 'Naturen', 'Kunst/kreativitet', 'Ingen spesiell', 'Annet'] },
+      { id: 'frequency', type: 'select', label: 'Hvor ofte?', options: ['Daglig', 'Flere ganger i uken', 'Ukentlig', 'Av og til', 'Sjelden'] },
+      { id: 'meaning', type: 'yesno', label: 'Føler du at livet har mening?' },
+      { id: 'grateful', type: 'text', label: 'Hva er du takknemlig for?', placeholder: 'Skriv her...' },
     ]
   },
   { 
@@ -130,13 +127,11 @@ const LIFE_AREAS: LifeArea[] = [
     key: 'personalGrowth', 
     icon: 'trending-up-outline', 
     color: colors.feelings.sad,
-    suggestions: [
-      'Jeg jobber med personlig utvikling',
-      'Jeg leser selvhjelpsbøker',
-      'Jeg går i terapi',
-      'Jeg lærer nye ferdigheter',
-      'Jeg utfordrer meg selv',
-      'Jeg blir bedre kjent med meg selv',
+    questions: [
+      { id: 'learning', type: 'select', label: 'Lærer du nye ting?', options: ['Ja, hele tiden', 'Ja, ofte', 'Av og til', 'Sjelden', 'Nei'] },
+      { id: 'therapy', type: 'yesno', label: 'Går du i terapi eller coaching?' },
+      { id: 'reading', type: 'select', label: 'Leser du bøker/artikler for selvutvikling?', options: ['Ja, regelmessig', 'Ja, av og til', 'Sjelden', 'Nei'] },
+      { id: 'goals', type: 'text', label: 'Hva ønsker du å utvikle hos deg selv?', placeholder: 'Skriv her...' },
     ]
   },
 ];
@@ -148,10 +143,16 @@ export default function LifeScreen() {
   const [lifeEntries, setLifeEntries] = useState<Record<string, { entry: string; updated_at: string }>>({});
   const [selectedArea, setSelectedArea] = useState<LifeArea | null>(null);
   const [modalVisible, setModalVisible] = useState(false);
-  const [selectedOptions, setSelectedOptions] = useState<string[]>([]);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
+
+  useFocusEffect(
+    useCallback(() => {
+      fetchLifeEntries();
+    }, [token])
+  );
 
   const fetchLifeEntries = async () => {
     try {
@@ -164,11 +165,8 @@ export default function LifeScreen() {
       if (response.ok) {
         const data = await response.json();
         const entriesMap: Record<string, { entry: string; updated_at: string }> = {};
-        data.forEach((item: any) => {
-          entriesMap[item.area_id] = {
-            entry: item.entry,
-            updated_at: item.updated_at,
-          };
+        data.forEach((item: { area: string; entry: string; updated_at: string }) => {
+          entriesMap[item.area] = { entry: item.entry, updated_at: item.updated_at };
         });
         setLifeEntries(entriesMap);
       }
@@ -180,12 +178,6 @@ export default function LifeScreen() {
     }
   };
 
-  useFocusEffect(
-    useCallback(() => {
-      fetchLifeEntries();
-    }, [token])
-  );
-
   const onRefresh = () => {
     setRefreshing(true);
     fetchLifeEntries();
@@ -193,27 +185,25 @@ export default function LifeScreen() {
 
   const openAreaModal = (area: LifeArea) => {
     setSelectedArea(area);
-    // Parse existing entry to get selected options
+    // Parse existing entry to get answers
     const existingEntry = lifeEntries[area.id]?.entry || '';
-    const existingOptions = existingEntry ? existingEntry.split('\n').filter(o => o.trim()) : [];
-    setSelectedOptions(existingOptions);
+    try {
+      const parsed = JSON.parse(existingEntry);
+      setAnswers(parsed);
+    } catch {
+      setAnswers({});
+    }
     setModalVisible(true);
   };
 
-  const toggleOption = (option: string) => {
-    setSelectedOptions(prev => {
-      if (prev.includes(option)) {
-        return prev.filter(o => o !== option);
-      } else {
-        return [...prev, option];
-      }
-    });
+  const updateAnswer = (questionId: string, value: string) => {
+    setAnswers(prev => ({ ...prev, [questionId]: value }));
   };
 
   const saveEntry = async () => {
-    if (!selectedArea || selectedOptions.length === 0) return;
+    if (!selectedArea) return;
     
-    const entryText = selectedOptions.join('\n');
+    const entryText = JSON.stringify(answers);
     
     setSaving(true);
     try {
@@ -248,10 +238,137 @@ export default function LifeScreen() {
 
   const formatDate = (dateString: string) => {
     const date = new Date(dateString);
-    return date.toLocaleDateString('no-NO', {
-      day: 'numeric',
-      month: 'short',
-    });
+    return date.toLocaleDateString('nb-NO', { day: 'numeric', month: 'short' });
+  };
+
+  const getEntrySummary = (areaId: string) => {
+    const entry = lifeEntries[areaId]?.entry;
+    if (!entry) return null;
+    
+    try {
+      const parsed = JSON.parse(entry);
+      // Get first non-empty answer for summary
+      const firstAnswer = Object.values(parsed).find(v => v && typeof v === 'string') as string;
+      return firstAnswer || null;
+    } catch {
+      return entry.substring(0, 50);
+    }
+  };
+
+  const hasAnswers = Object.values(answers).some(v => v && v.trim());
+
+  const renderQuestion = (question: LifeAreaQuestion) => {
+    // Check if this question depends on another
+    if (question.dependsOn) {
+      const dependentValue = answers[question.dependsOn];
+      if (dependentValue !== 'Nei' && question.dependsOnValue !== dependentValue) {
+        // Only show conditional text when parent is "Nei" (not satisfied)
+        if (question.type === 'conditional-text' && dependentValue !== 'Nei') {
+          return null;
+        }
+      }
+    }
+
+    switch (question.type) {
+      case 'select':
+        return (
+          <View key={question.id} style={styles.questionContainer}>
+            <Text style={styles.questionLabel}>{question.label}</Text>
+            <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+              <View style={styles.optionsRow}>
+                {question.options?.map((option) => (
+                  <TouchableOpacity
+                    key={option}
+                    style={[
+                      styles.optionButton,
+                      answers[question.id] === option && { 
+                        backgroundColor: selectedArea?.color,
+                        borderColor: selectedArea?.color,
+                      }
+                    ]}
+                    onPress={() => updateAnswer(question.id, option)}
+                  >
+                    <Text style={[
+                      styles.optionText,
+                      answers[question.id] === option && styles.optionTextSelected
+                    ]}>
+                      {option}
+                    </Text>
+                  </TouchableOpacity>
+                ))}
+              </View>
+            </ScrollView>
+          </View>
+        );
+
+      case 'yesno':
+        return (
+          <View key={question.id} style={styles.questionContainer}>
+            <Text style={styles.questionLabel}>{question.label}</Text>
+            <View style={styles.yesNoRow}>
+              <TouchableOpacity
+                style={[
+                  styles.yesNoButton,
+                  answers[question.id] === 'Ja' && { 
+                    backgroundColor: '#4CAF50',
+                    borderColor: '#4CAF50',
+                  }
+                ]}
+                onPress={() => updateAnswer(question.id, 'Ja')}
+              >
+                <Ionicons 
+                  name="checkmark" 
+                  size={20} 
+                  color={answers[question.id] === 'Ja' ? '#FFF' : '#666'} 
+                />
+                <Text style={[
+                  styles.yesNoText,
+                  answers[question.id] === 'Ja' && styles.yesNoTextSelected
+                ]}>Ja</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                style={[
+                  styles.yesNoButton,
+                  answers[question.id] === 'Nei' && { 
+                    backgroundColor: '#F44336',
+                    borderColor: '#F44336',
+                  }
+                ]}
+                onPress={() => updateAnswer(question.id, 'Nei')}
+              >
+                <Ionicons 
+                  name="close" 
+                  size={20} 
+                  color={answers[question.id] === 'Nei' ? '#FFF' : '#666'} 
+                />
+                <Text style={[
+                  styles.yesNoText,
+                  answers[question.id] === 'Nei' && styles.yesNoTextSelected
+                ]}>Nei</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        );
+
+      case 'text':
+      case 'conditional-text':
+        return (
+          <View key={question.id} style={styles.questionContainer}>
+            <Text style={styles.questionLabel}>{question.label}</Text>
+            <TextInput
+              style={styles.textInput}
+              placeholder={question.placeholder}
+              placeholderTextColor="#999"
+              value={answers[question.id] || ''}
+              onChangeText={(text) => updateAnswer(question.id, text)}
+              multiline
+            />
+          </View>
+        );
+
+      default:
+        return null;
+    }
   };
 
   if (loading) {
@@ -265,32 +382,26 @@ export default function LifeScreen() {
   }
 
   return (
-    <SafeAreaView style={styles.container}>
+    <SafeAreaView style={styles.container} edges={['top']}>
       <ScrollView
         style={styles.scrollView}
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
         refreshControl={
-          <RefreshControl
-            refreshing={refreshing}
-            onRefresh={onRefresh}
-            tintColor={colors.accent.primary}
-          />
+          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={colors.accent.primary} />
         }
       >
         {/* Header */}
         <View style={styles.header}>
           <Text style={styles.title}>{t('lifeOverview')}</Text>
-          <Text style={styles.subtitle}>
-            {t('lifeSubtitle')}
-          </Text>
+          <Text style={styles.subtitle}>{t('lifeSubtitle')}</Text>
         </View>
 
         {/* Life Areas Grid */}
         <View style={styles.areasGrid}>
           {LIFE_AREAS.map((area) => {
             const hasEntry = !!lifeEntries[area.id];
-            const entryText = hasEntry ? lifeEntries[area.id].entry : null;
+            const summary = getEntrySummary(area.id);
             return (
               <TouchableOpacity
                 key={area.id}
@@ -304,9 +415,11 @@ export default function LifeScreen() {
                 <Text style={styles.areaName}>{t(area.key)}</Text>
                 {hasEntry ? (
                   <>
-                    <Text style={styles.entryPreview} numberOfLines={2}>
-                      {entryText}
-                    </Text>
+                    {summary && (
+                      <Text style={styles.entrySummary} numberOfLines={1}>
+                        {summary}
+                      </Text>
+                    )}
                     <Text style={styles.lastUpdated}>
                       {formatDate(lifeEntries[area.id].updated_at)}
                     </Text>
@@ -326,7 +439,7 @@ export default function LifeScreen() {
         </View>
       </ScrollView>
 
-      {/* Entry Modal */}
+      {/* Modal */}
       <Modal
         visible={modalVisible}
         animationType="slide"
@@ -358,9 +471,9 @@ export default function LifeScreen() {
                 </Text>
               </View>
               <TouchableOpacity
-                style={[styles.saveButton, (saving || selectedOptions.length === 0) && styles.saveButtonDisabled]}
+                style={[styles.saveButton, (!hasAnswers || saving) && styles.saveButtonDisabled]}
                 onPress={saveEntry}
-                disabled={saving || selectedOptions.length === 0}
+                disabled={!hasAnswers || saving}
               >
                 {saving ? (
                   <ActivityIndicator size="small" color={colors.text.inverse} />
@@ -370,58 +483,14 @@ export default function LifeScreen() {
               </TouchableOpacity>
             </View>
 
-            {/* Question */}
-            <Text style={styles.questionText}>Velg det som passer for deg:</Text>
-
-            {/* Selectable Options */}
-            {selectedArea && (
-              <ScrollView 
-                style={styles.optionsScrollView}
-                contentContainerStyle={styles.optionsContainer}
-                showsVerticalScrollIndicator={false}
-              >
-                <Text style={styles.optionsHint}>Du kan velge flere alternativer</Text>
-                {selectedArea.suggestions.map((option, index) => {
-                  const isSelected = selectedOptions.includes(option);
-                  return (
-                    <TouchableOpacity
-                      key={index}
-                      style={[
-                        styles.optionCard,
-                        isSelected && { borderColor: selectedArea.color, backgroundColor: `${selectedArea.color}15` }
-                      ]}
-                      onPress={() => toggleOption(option)}
-                      activeOpacity={0.7}
-                    >
-                      <View style={[
-                        styles.optionCheckbox,
-                        isSelected && { backgroundColor: selectedArea.color, borderColor: selectedArea.color }
-                      ]}>
-                        {isSelected && (
-                          <Ionicons name="checkmark" size={16} color="#FFF" />
-                        )}
-                      </View>
-                      <Text style={[
-                        styles.optionText,
-                        isSelected && { color: selectedArea.color, fontWeight: '600' }
-                      ]}>
-                        {option}
-                      </Text>
-                    </TouchableOpacity>
-                  );
-                })}
-                
-                {/* Selected count */}
-                {selectedOptions.length > 0 && (
-                  <View style={styles.selectedCount}>
-                    <Ionicons name="checkmark-circle" size={18} color={selectedArea.color} />
-                    <Text style={[styles.selectedCountText, { color: selectedArea.color }]}>
-                      {selectedOptions.length} valgt
-                    </Text>
-                  </View>
-                )}
-              </ScrollView>
-            )}
+            {/* Questions */}
+            <ScrollView 
+              style={styles.questionsScroll}
+              contentContainerStyle={styles.questionsContent}
+              showsVerticalScrollIndicator={false}
+            >
+              {selectedArea?.questions.map(renderQuestion)}
+            </ScrollView>
           </SafeAreaView>
         </View>
       </Modal>
@@ -443,77 +512,21 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   scrollContent: {
-    padding: spacing.lg,
-    paddingBottom: spacing['3xl'],
+    padding: spacing.base,
+    paddingBottom: 100,
   },
   header: {
     marginBottom: spacing.lg,
   },
   title: {
-    fontSize: typography.sizes['2xl'],
+    fontSize: typography.sizes.xxl,
     fontWeight: typography.weights.bold,
-    fontFamily: fontFamilies.heading,
     color: colors.text.primary,
     marginBottom: spacing.xs,
   },
   subtitle: {
     fontSize: typography.sizes.base,
     color: colors.text.secondary,
-  },
-  // Badges section
-  badgesSection: {
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.xl,
-    padding: spacing.base,
-    marginBottom: spacing.xl,
-    ...shadows.sm,
-  },
-  badgesSectionHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: spacing.md,
-  },
-  badgesTitleRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.sm,
-  },
-  badgesSectionTitle: {
-    fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
-    color: colors.text.primary,
-  },
-  badgesCount: {
-    fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.semibold,
-    color: colors.accent.warm,
-    backgroundColor: '#FEF0E6',
-    paddingHorizontal: spacing.sm,
-    paddingVertical: spacing.xs,
-    borderRadius: borderRadius.full,
-  },
-  badgesScroll: {
-    marginHorizontal: -spacing.xs,
-  },
-  badgeItem: {
-    alignItems: 'center',
-    marginHorizontal: spacing.sm,
-    width: 70,
-  },
-  badgeIcon: {
-    width: 48,
-    height: 48,
-    borderRadius: 24,
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginBottom: spacing.xs,
-  },
-  badgeTitle: {
-    fontSize: typography.sizes.xs,
-    fontWeight: typography.weights.medium,
-    color: colors.text.secondary,
-    textAlign: 'center',
   },
   areasGrid: {
     flexDirection: 'row',
@@ -522,23 +535,24 @@ const styles = StyleSheet.create({
   },
   areaCard: {
     width: '48%',
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.xl,
+    backgroundColor: colors.background.secondary,
+    borderRadius: borderRadius.lg,
     padding: spacing.base,
-    marginBottom: spacing.md,
-    ...shadows.sm,
+    marginBottom: spacing.sm,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
   },
   areaCardActive: {
+    borderColor: colors.accent.primary,
     borderWidth: 2,
-    borderColor: colors.accent.tertiary,
   },
   areaIcon: {
-    width: 52,
-    height: 52,
-    borderRadius: borderRadius.lg,
+    width: 48,
+    height: 48,
+    borderRadius: 24,
     justifyContent: 'center',
     alignItems: 'center',
-    marginBottom: spacing.md,
+    marginBottom: spacing.sm,
   },
   areaName: {
     fontSize: typography.sizes.base,
@@ -546,12 +560,10 @@ const styles = StyleSheet.create({
     color: colors.text.primary,
     marginBottom: spacing.xs,
   },
-  entryPreview: {
+  entrySummary: {
     fontSize: typography.sizes.sm,
-    color: colors.text.primary,
-    lineHeight: 20,
-    marginTop: spacing.xs,
-    marginBottom: spacing.sm,
+    color: colors.text.secondary,
+    marginBottom: spacing.xs,
   },
   lastUpdated: {
     fontSize: typography.sizes.xs,
@@ -559,7 +571,7 @@ const styles = StyleSheet.create({
     marginBottom: spacing.md,
   },
   notAnswered: {
-    fontSize: typography.sizes.xs,
+    fontSize: typography.sizes.sm,
     color: colors.text.tertiary,
     marginBottom: spacing.md,
   },
@@ -571,37 +583,41 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     fontWeight: typography.weights.medium,
   },
+  
+  // Modal styles
   modalContainer: {
     flex: 1,
     backgroundColor: colors.background.primary,
   },
   modalContent: {
     flex: 1,
-    padding: spacing.lg,
   },
   modalHeader: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: spacing.xl,
+    paddingHorizontal: spacing.base,
+    paddingVertical: spacing.sm,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.ui.border,
   },
   closeButton: {
-    width: 44,
-    height: 44,
+    width: 40,
+    height: 40,
     justifyContent: 'center',
     alignItems: 'center',
   },
   modalTitleContainer: {
     flexDirection: 'row',
     alignItems: 'center',
+    gap: spacing.sm,
   },
   modalIcon: {
     width: 36,
     height: 36,
-    borderRadius: borderRadius.md,
+    borderRadius: 18,
     justifyContent: 'center',
     alignItems: 'center',
-    marginRight: spacing.sm,
   },
   modalTitle: {
     fontSize: typography.sizes.lg,
@@ -613,70 +629,85 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.base,
     paddingVertical: spacing.sm,
     borderRadius: borderRadius.md,
-    minWidth: 70,
-    alignItems: 'center',
   },
   saveButtonDisabled: {
-    opacity: 0.7,
+    opacity: 0.5,
   },
   saveButtonText: {
     color: colors.text.inverse,
-    fontSize: typography.sizes.sm,
     fontWeight: typography.weights.semibold,
   },
-  questionText: {
-    fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
-    color: colors.text.primary,
-    marginBottom: spacing.sm,
-  },
-  optionsScrollView: {
+  
+  // Questions
+  questionsScroll: {
     flex: 1,
   },
-  optionsContainer: {
+  questionsContent: {
+    padding: spacing.base,
     paddingBottom: spacing.xl,
   },
-  optionsHint: {
-    fontSize: typography.sizes.sm,
-    color: colors.text.tertiary,
-    marginBottom: spacing.base,
-    textAlign: 'center',
+  questionContainer: {
+    marginBottom: spacing.lg,
   },
-  optionCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: colors.background.secondary,
-    padding: spacing.base,
-    borderRadius: borderRadius.lg,
-    marginBottom: spacing.sm,
-    borderWidth: 2,
-    borderColor: 'transparent',
-  },
-  optionCheckbox: {
-    width: 24,
-    height: 24,
-    borderRadius: borderRadius.sm,
-    borderWidth: 2,
-    borderColor: colors.ui.border,
-    marginRight: spacing.sm,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  optionText: {
-    flex: 1,
+  questionLabel: {
     fontSize: typography.sizes.base,
+    fontWeight: typography.weights.medium,
     color: colors.text.primary,
-    lineHeight: 22,
+    marginBottom: spacing.sm,
   },
-  selectedCount: {
+  optionsRow: {
     flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginTop: spacing.base,
     gap: spacing.xs,
   },
-  selectedCountText: {
+  optionButton: {
+    paddingHorizontal: spacing.base,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.full,
+    borderWidth: 1.5,
+    borderColor: colors.ui.border,
+    backgroundColor: colors.background.secondary,
+  },
+  optionText: {
     fontSize: typography.sizes.sm,
+    color: colors.text.primary,
+  },
+  optionTextSelected: {
+    color: '#FFF',
     fontWeight: typography.weights.semibold,
+  },
+  yesNoRow: {
+    flexDirection: 'row',
+    gap: spacing.sm,
+  },
+  yesNoButton: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: spacing.base,
+    borderRadius: borderRadius.md,
+    borderWidth: 2,
+    borderColor: colors.ui.border,
+    backgroundColor: colors.background.secondary,
+    gap: spacing.xs,
+  },
+  yesNoText: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.secondary,
+  },
+  yesNoTextSelected: {
+    color: '#FFF',
+  },
+  textInput: {
+    backgroundColor: colors.background.secondary,
+    borderRadius: borderRadius.md,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+    padding: spacing.base,
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
+    minHeight: 80,
+    textAlignVertical: 'top',
   },
 });
