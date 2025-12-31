@@ -510,10 +510,10 @@ export default function DiaryScreen() {
       <Modal 
         visible={showEntryModal} 
         animationType="slide" 
-        presentationStyle="pageSheet" 
+        presentationStyle="fullScreen" 
         onRequestClose={() => setShowEntryModal(false)}
       >
-        <SafeAreaView style={styles.entryDetailContainer}>
+        <SafeAreaView style={styles.entryDetailContainer} edges={['top', 'bottom']}>
           {/* Header */}
           <View style={styles.entryDetailHeader}>
             <TouchableOpacity 
