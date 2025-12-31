@@ -1321,6 +1321,12 @@ async def update_goal(goal_id: str, data: GoalUpdate, current_user: User = Depen
         update_data["category"] = data.category
     if data.completed is not None:
         update_data["completed"] = data.completed
+        # Set completed_at when goal is marked as completed
+        if data.completed and not goal.get("completed"):
+            update_data["completed_at"] = datetime.now(timezone.utc)
+        elif not data.completed:
+            update_data["completed_at"] = None
+            update_data["reminder_sent_3_months"] = False
     
     await db.goals.update_one(
         {"id": goal_id, "user_id": current_user.user_id},
