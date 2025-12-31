@@ -165,7 +165,7 @@ export default function LifeScreen() {
         <View style={styles.header}>
           <Text style={styles.title}>{t('lifeOverview')}</Text>
           <Text style={styles.subtitle}>
-            {t('reflectOnLifeAreas')}
+            {t('lifeSubtitle')}
           </Text>
         </View>
 
