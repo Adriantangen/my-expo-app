@@ -889,6 +889,50 @@ export default function GoalsScreen() {
           </SafeAreaView>
         </KeyboardAvoidingView>
       </Modal>
+
+      {/* Goal Reminder Modal */}
+      <Modal
+        visible={showReminderModal}
+        transparent
+        animationType="fade"
+        onRequestClose={() => dismissReminder(currentReminder?.id || '')}
+      >
+        <View style={styles.reminderOverlay}>
+          <View style={styles.reminderCard}>
+            <View style={styles.reminderIconContainer}>
+              <Ionicons name="trophy" size={40} color="#FFD700" />
+            </View>
+            <Text style={styles.reminderTitle}>{t('goalReminderTitle')}</Text>
+            <Text style={styles.reminderGoalTitle}>{currentReminder?.title}</Text>
+            <Text style={styles.reminderMessage}>{t('goalReminderMessage')}</Text>
+            
+            <View style={styles.reminderButtons}>
+              <TouchableOpacity
+                style={styles.reminderButtonPositive}
+                onPress={() => dismissReminder(currentReminder?.id || '')}
+              >
+                <Ionicons name="checkmark-circle" size={20} color={colors.text.inverse} />
+                <Text style={styles.reminderButtonText}>{t('stillMaintaining')}</Text>
+              </TouchableOpacity>
+              
+              <TouchableOpacity
+                style={styles.reminderButtonNeutral}
+                onPress={() => dismissReminder(currentReminder?.id || '')}
+              >
+                <Ionicons name="refresh" size={20} color={colors.accent.primary} />
+                <Text style={styles.reminderButtonTextNeutral}>{t('needsWork')}</Text>
+              </TouchableOpacity>
+            </View>
+            
+            <TouchableOpacity
+              style={styles.reminderDismiss}
+              onPress={() => dismissReminder(currentReminder?.id || '')}
+            >
+              <Text style={styles.reminderDismissText}>{t('dismiss')}</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      </Modal>
     </SafeAreaView>
   );
 }
