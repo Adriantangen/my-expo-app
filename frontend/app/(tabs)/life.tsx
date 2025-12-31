@@ -538,7 +538,7 @@ const styles = StyleSheet.create({
     marginBottom: spacing.lg,
   },
   title: {
-    fontSize: 32,
+    fontSize: 38,
     fontWeight: typography.weights.bold,
     color: colors.text.primary,
     marginBottom: spacing.xs,
