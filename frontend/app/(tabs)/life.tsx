@@ -632,38 +632,58 @@ const styles = StyleSheet.create({
   },
   questionText: {
     fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.medium,
+    fontWeight: typography.weights.semibold,
     color: colors.text.primary,
     marginBottom: spacing.sm,
   },
-  suggestionsContainer: {
-    marginBottom: spacing.base,
+  optionsScrollView: {
+    flex: 1,
   },
-  suggestionsTitle: {
+  optionsContainer: {
+    paddingBottom: spacing.xl,
+  },
+  optionsHint: {
     fontSize: typography.sizes.sm,
-    color: colors.text.secondary,
-    marginBottom: spacing.sm,
+    color: colors.text.tertiary,
+    marginBottom: spacing.base,
+    textAlign: 'center',
   },
-  suggestionsList: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: spacing.xs,
-  },
-  suggestionChip: {
+  optionCard: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: colors.background.secondary,
-    paddingHorizontal: spacing.sm,
-    paddingVertical: spacing.xs,
-    borderRadius: borderRadius.full,
-    borderWidth: 1,
-    borderColor: colors.ui.border,
-    gap: 4,
-    marginBottom: spacing.xs,
+    padding: spacing.base,
+    borderRadius: borderRadius.lg,
+    marginBottom: spacing.sm,
+    borderWidth: 2,
+    borderColor: 'transparent',
   },
-  suggestionText: {
-    fontSize: typography.sizes.xs,
-    fontWeight: typography.weights.medium,
+  optionCheckbox: {
+    width: 24,
+    height: 24,
+    borderRadius: borderRadius.sm,
+    borderWidth: 2,
+    borderColor: colors.ui.border,
+    marginRight: spacing.sm,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  optionText: {
+    flex: 1,
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
+    lineHeight: 22,
+  },
+  selectedCount: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: spacing.base,
+    gap: spacing.xs,
+  },
+  selectedCountText: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
   },
   entryInput: {
     flex: 1,
