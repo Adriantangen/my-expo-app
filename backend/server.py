@@ -133,6 +133,9 @@ class User(BaseModel):
     picture: Optional[str] = None
     preferred_language: str = "no"
     created_at: datetime
+    # Profile fields
+    gender: Optional[str] = None
+    age: Optional[int] = None
     # 2FA fields
     two_fa_enabled: bool = False
     two_fa_methods: List[str] = []  # ["sms", "email", "authenticator"]
@@ -145,6 +148,8 @@ class UserUpdate(BaseModel):
     preferred_language: Optional[str] = None
     picture: Optional[str] = None
     phone_number: Optional[str] = None
+    gender: Optional[str] = None
+    age: Optional[int] = None
     two_fa_enabled: Optional[bool] = None
     two_fa_methods: Optional[List[str]] = None
     biometric_enabled: Optional[bool] = None
