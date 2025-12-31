@@ -1071,6 +1071,18 @@ const styles = StyleSheet.create({
     marginTop: spacing.xs,
     marginLeft: 32,
   },
+  adminModeContainer: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+    borderStyle: 'dashed',
+  },
+  adminModeHint: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: 2,
+  },
   promoModalContent: {
     backgroundColor: colors.background.card,
     borderTopLeftRadius: borderRadius.xl,
