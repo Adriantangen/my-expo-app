@@ -15,6 +15,7 @@ from jose import jwt, JWTError
 import httpx
 from emergentintegrations.llm.chat import LlmChat, UserMessage
 import stripe
+from tavily import TavilyClient
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
@@ -23,6 +24,10 @@ load_dotenv(ROOT_DIR / '.env')
 mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
+
+# Tavily API for web search
+TAVILY_API_KEY = os.environ.get('TAVILY_API_KEY', '')
+tavily_client = TavilyClient(api_key=TAVILY_API_KEY) if TAVILY_API_KEY else None
 
 # JWT Configuration
 JWT_SECRET_KEY = os.environ.get('JWT_SECRET_KEY', 'default_secret_key')
