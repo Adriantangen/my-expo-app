@@ -863,6 +863,9 @@ const styles = StyleSheet.create({
     backgroundColor: colors.ui.overlay,
     justifyContent: 'flex-end',
   },
+  modalDismissArea: {
+    flex: 1,
+  },
   modalContent: {
     backgroundColor: colors.background.card,
     borderTopLeftRadius: borderRadius.xl,
