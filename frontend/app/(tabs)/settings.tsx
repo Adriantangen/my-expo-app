@@ -617,7 +617,13 @@ export default function SettingsScreen() {
         <KeyboardAvoidingView
           behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
           style={styles.modalOverlay}
+          keyboardVerticalOffset={Platform.OS === 'ios' ? 0 : 0}
         >
+          <TouchableOpacity 
+            style={styles.modalDismissArea} 
+            activeOpacity={1} 
+            onPress={() => setShowAgeInput(false)}
+          />
           <View style={styles.ageModalContent}>
             <View style={styles.modalHeader}>
               <Text style={styles.modalTitle}>{t('age')}</Text>
