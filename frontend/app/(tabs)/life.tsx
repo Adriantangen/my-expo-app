@@ -394,9 +394,15 @@ const styles = StyleSheet.create({
     color: colors.text.primary,
     marginBottom: spacing.xs,
   },
+  entryPreview: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    lineHeight: 18,
+    marginBottom: spacing.xs,
+  },
   lastUpdated: {
     fontSize: typography.sizes.xs,
-    color: colors.text.secondary,
+    color: colors.text.tertiary,
     marginBottom: spacing.md,
   },
   notAnswered: {
