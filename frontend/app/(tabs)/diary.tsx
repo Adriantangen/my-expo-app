@@ -3,7 +3,7 @@ import {
   View,
   Text,
   StyleSheet,
-  FlatList,
+  ScrollView,
   TouchableOpacity,
   RefreshControl,
   ActivityIndicator,
@@ -11,7 +11,7 @@ import {
   Modal,
   KeyboardAvoidingView,
   Platform,
-  ScrollView,
+  Dimensions,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useFocusEffect } from 'expo-router';
@@ -21,6 +21,7 @@ import { useAuth } from '../../src/context/AuthContext';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
+const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 interface DiaryEntry {
   entry_id: string;
@@ -32,24 +33,28 @@ interface DiaryEntry {
   created_at: string;
 }
 
-// Cozy mood icons with warm colors
-const MOOD_OPTIONS = [
-  { id: 'great', emoji: '😊', color: '#98D8AA', label: 'great' },
-  { id: 'good', emoji: '🙂', color: '#A8D8EA', label: 'good' },
-  { id: 'okay', emoji: '😐', color: '#F9E79F', label: 'okay' },
-  { id: 'notGreat', emoji: '😔', color: '#D4A5A5', label: 'notGreat' },
-  { id: 'difficult', emoji: '😢', color: '#B8B8D1', label: 'difficult' },
+// Writing prompts to inspire
+const WRITING_PROMPTS = [
+  'writingPrompt1',
+  'writingPrompt2', 
+  'writingPrompt3',
+  'writingPrompt4',
+  'writingPrompt5',
+  'writingPrompt6',
+  'writingPrompt7',
+  'writingPrompt8',
 ];
 
-const FEELING_COLORS: Record<string, string> = {
-  happy: '#FFD93D', sad: '#6B8E9F', anxious: '#C97B84', angry: '#E85D5D',
-  calm: '#7c9a92', frustrated: '#D4A574', grateful: '#98D8AA', lonely: '#A394B8',
-  hopeful: '#F9C784', overwhelmed: '#9B7EBD', content: '#88C9A1', confused: '#B4A5C9',
-  excited: '#FFB347', proud: '#DDA0DD', loved: '#FFB6C1', relieved: '#98FB98',
-  peaceful: '#B0E0E6', afraid: '#DEB887', guilty: '#BC8F8F', ashamed: '#C9A0DC',
-  tired: '#A9A9A9', stressed: '#CD853F', bored: '#D3D3D3', restless: '#DAA520',
-  numb: '#B0B0B0', uncertain: '#C0C0C0',
-};
+// Mood options with emojis
+const MOODS = [
+  { id: 'amazing', emoji: '🌟', color: '#FFD700' },
+  { id: 'happy', emoji: '😊', color: '#98D8AA' },
+  { id: 'good', emoji: '🙂', color: '#A8D8EA' },
+  { id: 'okay', emoji: '😐', color: '#F9E79F' },
+  { id: 'sad', emoji: '😔', color: '#D4A5A5' },
+  { id: 'anxious', emoji: '😰', color: '#C9B1FF' },
+  { id: 'angry', emoji: '😤', color: '#FFB4B4' },
+];
 
 export default function DiaryScreen() {
   const { t, i18n } = useTranslation();
@@ -59,10 +64,12 @@ export default function DiaryScreen() {
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
-  const [showQuickEntry, setShowQuickEntry] = useState(false);
-  const [quickText, setQuickText] = useState('');
+  const [selectedDate, setSelectedDate] = useState(new Date());
+  const [showWriteModal, setShowWriteModal] = useState(false);
+  const [diaryText, setDiaryText] = useState('');
   const [selectedMood, setSelectedMood] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
+  const [currentPromptIndex, setCurrentPromptIndex] = useState(0);
 
   const fetchEntries = async () => {
     try {
@@ -84,6 +91,8 @@ export default function DiaryScreen() {
   useFocusEffect(
     useCallback(() => {
       fetchEntries();
+      // Random prompt each time
+      setCurrentPromptIndex(Math.floor(Math.random() * WRITING_PROMPTS.length));
     }, [token])
   );
 
@@ -92,34 +101,71 @@ export default function DiaryScreen() {
     fetchEntries();
   };
 
-  const formatDate = (dateString: string) => {
-    const date = new Date(dateString);
+  const getLocale = () => {
     const lang = i18n.language || 'no';
-    const locale = lang === 'no' ? 'no-NO' : lang;
+    return lang === 'no' ? 'nb-NO' : lang;
+  };
+
+  const formatDate = (date: Date) => {
     return {
+      dayName: date.toLocaleDateString(getLocale(), { weekday: 'long' }),
       day: date.getDate(),
-      weekday: date.toLocaleDateString(locale, { weekday: 'short' }),
-      month: date.toLocaleDateString(locale, { month: 'short' }),
+      month: date.toLocaleDateString(getLocale(), { month: 'long' }),
       year: date.getFullYear(),
-      time: date.toLocaleTimeString(locale, { hour: '2-digit', minute: '2-digit' }),
-      full: date.toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long' }),
     };
   };
 
-  const getMoodEmoji = (feelings: string[]) => {
-    if (feelings.includes('happy') || feelings.includes('excited') || feelings.includes('grateful')) return '😊';
-    if (feelings.includes('calm') || feelings.includes('content') || feelings.includes('peaceful')) return '🙂';
-    if (feelings.includes('sad') || feelings.includes('lonely')) return '😔';
-    if (feelings.includes('anxious') || feelings.includes('stressed') || feelings.includes('overwhelmed')) return '😰';
-    if (feelings.includes('angry') || feelings.includes('frustrated')) return '😤';
-    return '📝';
+  const getEntriesForDate = (date: Date) => {
+    return entries.filter(entry => {
+      const entryDate = new Date(entry.created_at);
+      return entryDate.toDateString() === date.toDateString();
+    });
   };
 
-  const saveQuickEntry = async () => {
-    if (!quickText.trim()) return;
+  const getCalendarDays = () => {
+    const year = selectedDate.getFullYear();
+    const month = selectedDate.getMonth();
+    const firstDay = new Date(year, month, 1);
+    const lastDay = new Date(year, month + 1, 0);
+    const daysInMonth = lastDay.getDate();
+    const startingDay = firstDay.getDay();
+    
+    const days = [];
+    // Add empty days for padding
+    for (let i = 0; i < (startingDay === 0 ? 6 : startingDay - 1); i++) {
+      days.push(null);
+    }
+    // Add actual days
+    for (let i = 1; i <= daysInMonth; i++) {
+      days.push(new Date(year, month, i));
+    }
+    return days;
+  };
+
+  const hasEntryOnDate = (date: Date | null) => {
+    if (!date) return false;
+    return entries.some(entry => {
+      const entryDate = new Date(entry.created_at);
+      return entryDate.toDateString() === date.toDateString();
+    });
+  };
+
+  const isToday = (date: Date | null) => {
+    if (!date) return false;
+    return date.toDateString() === new Date().toDateString();
+  };
+
+  const isSelected = (date: Date | null) => {
+    if (!date) return false;
+    return date.toDateString() === selectedDate.toDateString();
+  };
+
+  const saveEntry = async () => {
+    if (!diaryText.trim()) return;
     
     setSaving(true);
     try {
+      const feelings = selectedMood ? [selectedMood] : ['content'];
       const response = await fetch(`${BACKEND_URL}/api/diary`, {
         method: 'POST',
         headers: {
@@ -127,17 +173,17 @@ export default function DiaryScreen() {
           Authorization: `Bearer ${token}`,
         },
         body: JSON.stringify({
-          situation: quickText.trim(),
-          feelings: selectedMood ? [selectedMood] : ['content'],
+          situation: diaryText.trim(),
+          feelings: feelings,
           thoughts: '',
           body_sensations: '',
         }),
       });
       
       if (response.ok) {
-        setQuickText('');
+        setDiaryText('');
         setSelectedMood(null);
-        setShowQuickEntry(false);
+        setShowWriteModal(false);
         fetchEntries();
       }
     } catch (error) {
@@ -147,162 +193,270 @@ export default function DiaryScreen() {
     }
   };
 
-  const groupEntriesByMonth = () => {
-    const groups: { [key: string]: DiaryEntry[] } = {};
-    entries.forEach((entry) => {
-      const date = new Date(entry.created_at);
-      const monthKey = `${date.getFullYear()}-${date.getMonth()}`;
-      if (!groups[monthKey]) groups[monthKey] = [];
-      groups[monthKey].push(entry);
-    });
-    return Object.entries(groups).map(([key, items]) => {
-      const date = new Date(items[0].created_at);
-      const lang = i18n.language || 'no';
-      const locale = lang === 'no' ? 'no-NO' : lang;
-      return {
-        key,
-        monthName: date.toLocaleDateString(locale, { month: 'long', year: 'numeric' }),
-        entries: items,
-      };
-    });
+  const navigateMonth = (direction: number) => {
+    const newDate = new Date(selectedDate);
+    newDate.setMonth(newDate.getMonth() + direction);
+    setSelectedDate(newDate);
   };
 
-  const renderEntry = ({ item }: { item: DiaryEntry }) => {
-    const dateInfo = formatDate(item.created_at);
-    const moodEmoji = getMoodEmoji(item.feelings);
-    
-    return (
-      <TouchableOpacity
-        style={styles.entryCard}
-        onPress={() => router.push(`/entry/${item.entry_id}`)}
-        activeOpacity={0.7}
-      >
-        {/* Date ribbon */}
-        <View style={styles.dateRibbon}>
-          <Text style={styles.dateRibbonDay}>{dateInfo.day}</Text>
-          <Text style={styles.dateRibbonWeekday}>{dateInfo.weekday}</Text>
-        </View>
-        
-        {/* Entry content */}
-        <View style={styles.entryBody}>
-          <View style={styles.entryHeader}>
-            <Text style={styles.moodEmoji}>{moodEmoji}</Text>
-            <Text style={styles.entryTime}>{dateInfo.time}</Text>
-            {item.ai_reflection && (
-              <View style={styles.aiIndicator}>
-                <Ionicons name="sparkles" size={12} color={colors.accent.warm} />
-              </View>
-            )}
-          </View>
-          
-          <Text style={styles.entryText} numberOfLines={3}>
-            {item.situation}
-          </Text>
-          
-          {item.feelings.length > 0 && (
-            <View style={styles.feelingsPreview}>
-              {item.feelings.slice(0, 3).map((feeling, index) => (
-                <View
-                  key={index}
-                  style={[styles.feelingDot, { backgroundColor: FEELING_COLORS[feeling] || colors.accent.secondary }]}
-                />
-              ))}
-            </View>
-          )}
-        </View>
-        
-        <View style={styles.entryArrow}>
-          <Ionicons name="chevron-forward" size={18} color={colors.text.tertiary} />
-        </View>
-      </TouchableOpacity>
-    );
+  const getMoodEmoji = (feelings: string[]) => {
+    const mood = MOODS.find(m => feelings.includes(m.id));
+    if (mood) return mood.emoji;
+    if (feelings.includes('grateful') || feelings.includes('excited')) return '🌟';
+    if (feelings.includes('calm') || feelings.includes('peaceful')) return '😌';
+    if (feelings.includes('lonely')) return '😔';
+    if (feelings.includes('stressed') || feelings.includes('overwhelmed')) return '😰';
+    return '📝';
   };
+
+  const todaysEntries = getEntriesForDate(new Date());
+  const selectedDateEntries = getEntriesForDate(selectedDate);
+  const dateInfo = formatDate(selectedDate);
+  const totalEntries = entries.length;
+  const streakDays = calculateStreak();
+
+  function calculateStreak() {
+    let streak = 0;
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    
+    for (let i = 0; i < 365; i++) {
+      const checkDate = new Date(today);
+      checkDate.setDate(checkDate.getDate() - i);
+      if (hasEntryOnDate(checkDate)) {
+        streak++;
+      } else if (i > 0) {
+        break;
+      }
+    }
+    return streak;
+  }
 
   if (loading) {
     return (
       <SafeAreaView style={styles.container}>
         <View style={styles.loadingContainer}>
-          <ActivityIndicator size="large" color={colors.accent.primary} />
+          <ActivityIndicator size="large" color="#8B7355" />
         </View>
       </SafeAreaView>
     );
   }
 
-  const groupedEntries = groupEntriesByMonth();
-
   return (
     <SafeAreaView style={styles.container}>
-      {/* Cozy Header */}
-      <View style={styles.header}>
-        <View style={styles.headerTop}>
-          <View>
-            <Text style={styles.title}>📔 {t('diary')}</Text>
-            <Text style={styles.subtitle}>{t('diarySubtitle') || 'Dine tanker og refleksjoner'}</Text>
-          </View>
-          <View style={styles.headerStats}>
-            <Text style={styles.statsNumber}>{entries.length}</Text>
-            <Text style={styles.statsLabel}>{t('entries') || 'innlegg'}</Text>
+      <ScrollView
+        style={styles.scrollView}
+        contentContainerStyle={styles.scrollContent}
+        showsVerticalScrollIndicator={false}
+        refreshControl={
+          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor="#8B7355" />
+        }
+      >
+        {/* Header */}
+        <View style={styles.header}>
+          <View style={styles.headerLeft}>
+            <Text style={styles.diaryIcon}>📔</Text>
+            <View>
+              <Text style={styles.title}>{t('myDiary') || 'Min dagbok'}</Text>
+              <Text style={styles.subtitle}>{t('diaryWelcome') || 'Dine tanker, dine øyeblikk'}</Text>
+            </View>
           </View>
         </View>
-      </View>
 
-      {entries.length === 0 ? (
-        <View style={styles.emptyState}>
-          <View style={styles.emptyIcon}>
-            <Text style={styles.emptyEmoji}>📖</Text>
+        {/* Stats Row */}
+        <View style={styles.statsRow}>
+          <View style={styles.statItem}>
+            <Text style={styles.statEmoji}>📖</Text>
+            <Text style={styles.statNumber}>{totalEntries}</Text>
+            <Text style={styles.statLabel}>{t('entries') || 'innlegg'}</Text>
           </View>
-          <Text style={styles.emptyTitle}>{t('noDiaryEntries')}</Text>
-          <Text style={styles.emptySubtitle}>{t('startWritingToday') || 'Begynn å skrive i dag'}</Text>
-          <TouchableOpacity
-            style={styles.startButton}
-            onPress={() => setShowQuickEntry(true)}
-          >
-            <Ionicons name="pencil" size={20} color={colors.text.inverse} />
-            <Text style={styles.startButtonText}>{t('writeNow') || 'Skriv nå'}</Text>
-          </TouchableOpacity>
+          <View style={styles.statDivider} />
+          <View style={styles.statItem}>
+            <Text style={styles.statEmoji}>🔥</Text>
+            <Text style={styles.statNumber}>{streakDays}</Text>
+            <Text style={styles.statLabel}>{t('dayStreak') || 'dager på rad'}</Text>
+          </View>
         </View>
-      ) : (
-        <FlatList
-          data={entries}
-          keyExtractor={(item) => item.entry_id}
-          renderItem={renderEntry}
-          contentContainerStyle={styles.listContent}
-          showsVerticalScrollIndicator={false}
-          refreshControl={
-            <RefreshControl
-              refreshing={refreshing}
-              onRefresh={onRefresh}
-              tintColor={colors.accent.primary}
-            />
-          }
-          ListHeaderComponent={
-            <TouchableOpacity
-              style={styles.quickWritePrompt}
-              onPress={() => setShowQuickEntry(true)}
-            >
-              <Text style={styles.quickWriteEmoji}>✨</Text>
-              <Text style={styles.quickWriteText}>{t('howAreYouToday') || 'Hvordan har du det i dag?'}</Text>
-              <Ionicons name="chevron-forward" size={18} color={colors.accent.primary} />
+
+        {/* Today's Writing Card */}
+        <TouchableOpacity 
+          style={styles.writeCard}
+          onPress={() => setShowWriteModal(true)}
+          activeOpacity={0.9}
+        >
+          <View style={styles.writeCardHeader}>
+            <Text style={styles.writeCardDate}>
+              {new Date().toLocaleDateString(getLocale(), { weekday: 'long', day: 'numeric', month: 'long' })}
+            </Text>
+            {todaysEntries.length > 0 && (
+              <View style={styles.writtenBadge}>
+                <Ionicons name="checkmark" size={12} color="#FFF" />
+                <Text style={styles.writtenBadgeText}>{t('written') || 'Skrevet'}</Text>
+              </View>
+            )}
+          </View>
+          
+          <Text style={styles.writePrompt}>
+            {t(WRITING_PROMPTS[currentPromptIndex]) || 'Hva tenker du på i dag?'}
+          </Text>
+          
+          <View style={styles.writeCardFooter}>
+            <Ionicons name="pencil" size={18} color="#8B7355" />
+            <Text style={styles.writeCardAction}>
+              {todaysEntries.length > 0 
+                ? (t('writeMore') || 'Skriv mer...') 
+                : (t('startWriting') || 'Begynn å skrive...')}
+            </Text>
+          </View>
+        </TouchableOpacity>
+
+        {/* Mini Calendar */}
+        <View style={styles.calendarSection}>
+          <View style={styles.calendarHeader}>
+            <TouchableOpacity onPress={() => navigateMonth(-1)} style={styles.calendarNav}>
+              <Ionicons name="chevron-back" size={20} color="#8B7355" />
             </TouchableOpacity>
-          }
-        />
-      )}
+            <Text style={styles.calendarMonth}>
+              {selectedDate.toLocaleDateString(getLocale(), { month: 'long', year: 'numeric' })}
+            </Text>
+            <TouchableOpacity onPress={() => navigateMonth(1)} style={styles.calendarNav}>
+              <Ionicons name="chevron-forward" size={20} color="#8B7355" />
+            </TouchableOpacity>
+          </View>
+          
+          <View style={styles.calendarWeekdays}>
+            {['M', 'T', 'O', 'T', 'F', 'L', 'S'].map((day, i) => (
+              <Text key={i} style={styles.calendarWeekday}>{day}</Text>
+            ))}
+          </View>
+          
+          <View style={styles.calendarGrid}>
+            {getCalendarDays().map((date, index) => (
+              <TouchableOpacity
+                key={index}
+                style={[
+                  styles.calendarDay,
+                  isToday(date) && styles.calendarDayToday,
+                  isSelected(date) && styles.calendarDaySelected,
+                ]}
+                onPress={() => date && setSelectedDate(date)}
+                disabled={!date}
+              >
+                {date && (
+                  <>
+                    <Text style={[
+                      styles.calendarDayText,
+                      isToday(date) && styles.calendarDayTextToday,
+                      isSelected(date) && styles.calendarDayTextSelected,
+                    ]}>
+                      {date.getDate()}
+                    </Text>
+                    {hasEntryOnDate(date) && (
+                      <View style={[
+                        styles.calendarDot,
+                        isSelected(date) && styles.calendarDotSelected,
+                      ]} />
+                    )}
+                  </>
+                )}
+              </TouchableOpacity>
+            ))}
+          </View>
+        </View>
 
-      {/* FAB */}
+        {/* Selected Date Entries */}
+        {selectedDateEntries.length > 0 && (
+          <View style={styles.entriesSection}>
+            <Text style={styles.entriesSectionTitle}>
+              {isToday(selectedDate) 
+                ? (t('todaysEntries') || 'Dagens innlegg')
+                : dateInfo.dayName + ' ' + dateInfo.day + '. ' + dateInfo.month
+              }
+            </Text>
+            {selectedDateEntries.map((entry) => (
+              <TouchableOpacity
+                key={entry.entry_id}
+                style={styles.entryCard}
+                onPress={() => router.push(`/entry/${entry.entry_id}`)}
+                activeOpacity={0.8}
+              >
+                <View style={styles.entryCardLeft}>
+                  <Text style={styles.entryMood}>{getMoodEmoji(entry.feelings)}</Text>
+                </View>
+                <View style={styles.entryCardContent}>
+                  <Text style={styles.entryTime}>
+                    {new Date(entry.created_at).toLocaleTimeString(getLocale(), { hour: '2-digit', minute: '2-digit' })}
+                  </Text>
+                  <Text style={styles.entryText} numberOfLines={3}>
+                    {entry.situation}
+                  </Text>
+                </View>
+                <Ionicons name="chevron-forward" size={18} color="#C4A77D" />
+              </TouchableOpacity>
+            ))}
+          </View>
+        )}
+
+        {/* Recent Entries */}
+        {entries.length > 0 && (
+          <View style={styles.recentSection}>
+            <Text style={styles.recentTitle}>{t('recentEntries') || 'Nylige innlegg'}</Text>
+            {entries.slice(0, 5).map((entry) => {
+              const entryDate = new Date(entry.created_at);
+              return (
+                <TouchableOpacity
+                  key={entry.entry_id}
+                  style={styles.recentEntry}
+                  onPress={() => router.push(`/entry/${entry.entry_id}`)}
+                  activeOpacity={0.8}
+                >
+                  <View style={styles.recentEntryDate}>
+                    <Text style={styles.recentEntryDay}>{entryDate.getDate()}</Text>
+                    <Text style={styles.recentEntryMonth}>
+                      {entryDate.toLocaleDateString(getLocale(), { month: 'short' })}
+                    </Text>
+                  </View>
+                  <View style={styles.recentEntryContent}>
+                    <Text style={styles.recentEntryText} numberOfLines={2}>
+                      {entry.situation}
+                    </Text>
+                  </View>
+                  <Text style={styles.recentEntryMood}>{getMoodEmoji(entry.feelings)}</Text>
+                </TouchableOpacity>
+              );
+            })}
+          </View>
+        )}
+
+        {/* Empty state */}
+        {entries.length === 0 && (
+          <View style={styles.emptyState}>
+            <Text style={styles.emptyEmoji}>✨</Text>
+            <Text style={styles.emptyTitle}>{t('startYourJourney') || 'Start din reise'}</Text>
+            <Text style={styles.emptySubtitle}>
+              {t('firstEntryMessage') || 'Skriv ditt første innlegg og begynn å dokumentere dine tanker'}
+            </Text>
+          </View>
+        )}
+
+        <View style={{ height: 100 }} />
+      </ScrollView>
+
+      {/* Floating Write Button */}
       <TouchableOpacity
         style={styles.fab}
-        onPress={() => setShowQuickEntry(true)}
+        onPress={() => setShowWriteModal(true)}
         activeOpacity={0.9}
       >
-        <Ionicons name="pencil" size={24} color={colors.text.inverse} />
+        <Ionicons name="pencil" size={24} color="#FFF" />
       </TouchableOpacity>
 
-      {/* Quick Entry Modal */}
+      {/* Write Modal */}
       <Modal
-        visible={showQuickEntry}
+        visible={showWriteModal}
         animationType="slide"
         presentationStyle="pageSheet"
-        onRequestClose={() => setShowQuickEntry(false)}
+        onRequestClose={() => setShowWriteModal(false)}
       >
         <KeyboardAvoidingView
           behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
@@ -311,87 +465,97 @@ export default function DiaryScreen() {
           <SafeAreaView style={styles.modalContent}>
             {/* Modal Header */}
             <View style={styles.modalHeader}>
-              <TouchableOpacity onPress={() => setShowQuickEntry(false)}>
-                <Ionicons name="close" size={24} color={colors.text.primary} />
+              <TouchableOpacity onPress={() => setShowWriteModal(false)} style={styles.modalClose}>
+                <Ionicons name="close" size={24} color="#5D4E37" />
               </TouchableOpacity>
-              <Text style={styles.modalTitle}>{t('newEntry') || 'Nytt innlegg'}</Text>
+              <View style={styles.modalTitleContainer}>
+                <Text style={styles.modalDate}>
+                  {new Date().toLocaleDateString(getLocale(), { weekday: 'long', day: 'numeric', month: 'long' })}
+                </Text>
+              </View>
               <TouchableOpacity 
-                onPress={saveQuickEntry}
-                disabled={!quickText.trim() || saving}
-                style={[styles.saveButton, (!quickText.trim() || saving) && styles.saveButtonDisabled]}
+                onPress={saveEntry}
+                disabled={!diaryText.trim() || saving}
+                style={[styles.saveButton, (!diaryText.trim() || saving) && styles.saveButtonDisabled]}
               >
                 {saving ? (
-                  <ActivityIndicator size="small" color={colors.text.inverse} />
+                  <ActivityIndicator size="small" color="#FFF" />
                 ) : (
                   <Text style={styles.saveButtonText}>{t('save') || 'Lagre'}</Text>
                 )}
               </TouchableOpacity>
             </View>
 
-            <ScrollView style={styles.modalScroll} showsVerticalScrollIndicator={false}>
-              {/* Date display */}
-              <View style={styles.todayHeader}>
-                <Text style={styles.todayEmoji}>📅</Text>
-                <Text style={styles.todayText}>
-                  {new Date().toLocaleDateString(i18n.language === 'no' ? 'no-NO' : i18n.language, { 
-                    weekday: 'long', 
-                    day: 'numeric', 
-                    month: 'long' 
-                  })}
-                </Text>
+            <ScrollView style={styles.modalScroll} keyboardShouldPersistTaps="handled">
+              {/* Mood Selection */}
+              <View style={styles.moodSection}>
+                <Text style={styles.moodLabel}>{t('howDoYouFeel') || 'Hvordan føler du deg?'}</Text>
+                <View style={styles.moodRow}>
+                  {MOODS.map((mood) => (
+                    <TouchableOpacity
+                      key={mood.id}
+                      style={[
+                        styles.moodButton,
+                        selectedMood === mood.id && { backgroundColor: mood.color + '40', borderColor: mood.color },
+                      ]}
+                      onPress={() => setSelectedMood(selectedMood === mood.id ? null : mood.id)}
+                    >
+                      <Text style={styles.moodEmoji}>{mood.emoji}</Text>
+                    </TouchableOpacity>
+                  ))}
+                </View>
               </View>
 
-              {/* Mood selector */}
-              <Text style={styles.sectionLabel}>{t('howDoYouFeel') || 'Hvordan føler du deg?'}</Text>
-              <View style={styles.moodSelector}>
-                {MOOD_OPTIONS.map((mood) => (
-                  <TouchableOpacity
-                    key={mood.id}
-                    style={[
-                      styles.moodOption,
-                      selectedMood === mood.id && { backgroundColor: mood.color },
-                    ]}
-                    onPress={() => setSelectedMood(selectedMood === mood.id ? null : mood.id)}
-                  >
-                    <Text style={styles.moodEmoji}>{mood.emoji}</Text>
-                    <Text style={[
-                      styles.moodLabel,
-                      selectedMood === mood.id && styles.moodLabelSelected,
-                    ]}>
-                      {t(mood.label) || mood.label}
-                    </Text>
-                  </TouchableOpacity>
-                ))}
-              </View>
-
-              {/* Text input */}
-              <Text style={styles.sectionLabel}>{t('writeYourThoughts') || 'Skriv dine tanker'}</Text>
-              <View style={styles.textInputContainer}>
+              {/* Writing Area */}
+              <View style={styles.writeSection}>
                 <TextInput
-                  style={styles.diaryInput}
-                  placeholder={t('whatOnYourMind') || 'Hva tenker du på i dag?'}
-                  placeholderTextColor={colors.text.tertiary}
+                  style={styles.textArea}
+                  placeholder={t('writeHere') || 'Skriv her...'}
+                  placeholderTextColor="#B8A88A"
                   multiline
-                  value={quickText}
-                  onChangeText={setQuickText}
+                  value={diaryText}
+                  onChangeText={setDiaryText}
                   textAlignVertical="top"
+                  autoFocus
                 />
               </View>
 
-              {/* Deep reflection option */}
+              {/* Prompt Suggestions */}
+              <View style={styles.promptsSection}>
+                <Text style={styles.promptsLabel}>{t('needInspiration') || 'Trenger du inspirasjon?'}</Text>
+                <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+                  {WRITING_PROMPTS.slice(0, 4).map((prompt, index) => (
+                    <TouchableOpacity
+                      key={index}
+                      style={styles.promptChip}
+                      onPress={() => setDiaryText(t(prompt) + '\n\n')}
+                    >
+                      <Text style={styles.promptChipText}>{t(prompt)}</Text>
+                    </TouchableOpacity>
+                  ))}
+                </ScrollView>
+              </View>
+
+              {/* Deep Reflection Option */}
               <TouchableOpacity
-                style={styles.deepReflectionButton}
+                style={styles.deepReflectionCard}
                 onPress={() => {
-                  setShowQuickEntry(false);
+                  setShowWriteModal(false);
                   router.push('/(tabs)/session');
                 }}
               >
-                <Ionicons name="sparkles-outline" size={20} color={colors.accent.primary} />
-                <View style={styles.deepReflectionText}>
-                  <Text style={styles.deepReflectionTitle}>{t('wantDeeper') || 'Ønsker du en dypere refleksjon?'}</Text>
-                  <Text style={styles.deepReflectionSubtitle}>{t('guidedSession') || 'Start en veiledet økt'}</Text>
+                <View style={styles.deepReflectionIcon}>
+                  <Ionicons name="sparkles" size={24} color="#C4A77D" />
                 </View>
-                <Ionicons name="chevron-forward" size={18} color={colors.text.tertiary} />
+                <View style={styles.deepReflectionContent}>
+                  <Text style={styles.deepReflectionTitle}>
+                    {t('guidedReflection') || 'Veiledet refleksjon'}
+                  </Text>
+                  <Text style={styles.deepReflectionSubtitle}>
+                    {t('guidedReflectionDesc') || 'Få hjelp til å utforske tankene dine dypere'}
+                  </Text>
+                </View>
+                <Ionicons name="chevron-forward" size={18} color="#C4A77D" />
               </TouchableOpacity>
             </ScrollView>
           </SafeAreaView>
@@ -404,203 +568,331 @@ export default function DiaryScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#FDF8F3', // Warm paper-like background
+    backgroundColor: '#FAF6F1',
   },
   loadingContainer: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
   },
-  header: {
-    paddingHorizontal: spacing.lg,
-    paddingTop: spacing.base,
-    paddingBottom: spacing.md,
-    backgroundColor: '#FDF8F3',
+  scrollView: {
+    flex: 1,
   },
-  headerTop: {
+  scrollContent: {
+    paddingHorizontal: 20,
+  },
+  // Header
+  header: {
     flexDirection: 'row',
     justifyContent: 'space-between',
-    alignItems: 'flex-start',
-  },
-  title: {
-    fontSize: typography.sizes['2xl'],
-    fontWeight: typography.weights.bold as any,
-    fontFamily: fontFamilies.headingBold,
-    color: '#5D4E37', // Warm brown
-    marginBottom: spacing.xs,
-  },
-  subtitle: {
-    fontSize: typography.sizes.sm,
-    color: '#8B7355',
-    fontFamily: fontFamilies.bodyRegular,
-  },
-  headerStats: {
     alignItems: 'center',
-    backgroundColor: '#F5EDE4',
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm,
-    borderRadius: borderRadius.lg,
+    paddingTop: 16,
+    paddingBottom: 8,
   },
-  statsNumber: {
-    fontSize: typography.sizes.xl,
-    fontWeight: typography.weights.bold as any,
-    color: '#5D4E37',
-  },
-  statsLabel: {
-    fontSize: typography.sizes.xs,
-    color: '#8B7355',
-  },
-  listContent: {
-    paddingHorizontal: spacing.lg,
-    paddingBottom: 100,
-  },
-  quickWritePrompt: {
+  headerLeft: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#FFF9F0',
-    borderRadius: borderRadius.xl,
-    padding: spacing.md,
-    marginBottom: spacing.lg,
-    borderWidth: 1,
+    gap: 12,
+  },
+  diaryIcon: {
+    fontSize: 36,
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: '700',
+    color: '#5D4E37',
+    fontFamily: fontFamilies.headingBold,
+  },
+  subtitle: {
+    fontSize: 14,
+    color: '#8B7355',
+    marginTop: 2,
+  },
+  // Stats
+  statsRow: {
+    flexDirection: 'row',
+    backgroundColor: '#FFF',
+    borderRadius: 16,
+    padding: 16,
+    marginTop: 16,
+    alignItems: 'center',
+    justifyContent: 'center',
+    ...shadows.sm,
+  },
+  statItem: {
+    flex: 1,
+    alignItems: 'center',
+  },
+  statEmoji: {
+    fontSize: 24,
+    marginBottom: 4,
+  },
+  statNumber: {
+    fontSize: 28,
+    fontWeight: '700',
+    color: '#5D4E37',
+  },
+  statLabel: {
+    fontSize: 12,
+    color: '#8B7355',
+    marginTop: 2,
+  },
+  statDivider: {
+    width: 1,
+    height: 50,
+    backgroundColor: '#E8DFD5',
+    marginHorizontal: 20,
+  },
+  // Write Card
+  writeCard: {
+    backgroundColor: '#FFF',
+    borderRadius: 20,
+    padding: 20,
+    marginTop: 20,
+    borderWidth: 2,
     borderColor: '#E8DFD5',
     borderStyle: 'dashed',
   },
-  quickWriteEmoji: {
-    fontSize: 24,
-    marginRight: spacing.sm,
+  writeCardHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 12,
   },
-  quickWriteText: {
-    flex: 1,
-    fontSize: typography.sizes.base,
+  writeCardDate: {
+    fontSize: 14,
     color: '#8B7355',
+    fontWeight: '500',
+    textTransform: 'capitalize',
+  },
+  writtenBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#98D8AA',
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 12,
+    gap: 4,
+  },
+  writtenBadgeText: {
+    fontSize: 12,
+    color: '#FFF',
+    fontWeight: '600',
+  },
+  writePrompt: {
+    fontSize: 18,
+    color: '#5D4E37',
+    fontWeight: '500',
+    lineHeight: 26,
+    marginBottom: 16,
     fontStyle: 'italic',
+  },
+  writeCardFooter: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+  },
+  writeCardAction: {
+    fontSize: 15,
+    color: '#8B7355',
+  },
+  // Calendar
+  calendarSection: {
+    backgroundColor: '#FFF',
+    borderRadius: 20,
+    padding: 16,
+    marginTop: 20,
+    ...shadows.sm,
+  },
+  calendarHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 16,
+  },
+  calendarNav: {
+    padding: 8,
+  },
+  calendarMonth: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#5D4E37',
+    textTransform: 'capitalize',
+  },
+  calendarWeekdays: {
+    flexDirection: 'row',
+    marginBottom: 8,
+  },
+  calendarWeekday: {
+    flex: 1,
+    textAlign: 'center',
+    fontSize: 12,
+    color: '#8B7355',
+    fontWeight: '500',
+  },
+  calendarGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+  },
+  calendarDay: {
+    width: (SCREEN_WIDTH - 72) / 7,
+    height: 40,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderRadius: 20,
+  },
+  calendarDayToday: {
+    backgroundColor: '#F5EDE4',
+  },
+  calendarDaySelected: {
+    backgroundColor: '#C4A77D',
+  },
+  calendarDayText: {
+    fontSize: 14,
+    color: '#5D4E37',
+  },
+  calendarDayTextToday: {
+    fontWeight: '700',
+  },
+  calendarDayTextSelected: {
+    color: '#FFF',
+    fontWeight: '600',
+  },
+  calendarDot: {
+    width: 5,
+    height: 5,
+    borderRadius: 2.5,
+    backgroundColor: '#C4A77D',
+    position: 'absolute',
+    bottom: 6,
+  },
+  calendarDotSelected: {
+    backgroundColor: '#FFF',
+  },
+  // Entries Section
+  entriesSection: {
+    marginTop: 24,
+  },
+  entriesSectionTitle: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#5D4E37',
+    marginBottom: 12,
+    textTransform: 'capitalize',
   },
   entryCard: {
     flexDirection: 'row',
-    backgroundColor: '#FFFDFB',
-    borderRadius: borderRadius.lg,
-    marginBottom: spacing.md,
-    overflow: 'hidden',
-    borderWidth: 1,
-    borderColor: '#F0E6DC',
+    alignItems: 'center',
+    backgroundColor: '#FFF',
+    borderRadius: 16,
+    padding: 16,
+    marginBottom: 10,
     ...shadows.sm,
   },
-  dateRibbon: {
-    width: 50,
-    backgroundColor: '#E8DFD5',
-    justifyContent: 'center',
-    alignItems: 'center',
-    paddingVertical: spacing.md,
+  entryCardLeft: {
+    marginRight: 14,
   },
-  dateRibbonDay: {
-    fontSize: typography.sizes.xl,
-    fontWeight: typography.weights.bold as any,
+  entryMood: {
+    fontSize: 28,
+  },
+  entryCardContent: {
+    flex: 1,
+  },
+  entryTime: {
+    fontSize: 12,
+    color: '#8B7355',
+    marginBottom: 4,
+  },
+  entryText: {
+    fontSize: 15,
+    color: '#5D4E37',
+    lineHeight: 22,
+  },
+  // Recent Section
+  recentSection: {
+    marginTop: 24,
+  },
+  recentTitle: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#5D4E37',
+    marginBottom: 12,
+  },
+  recentEntry: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#FFF',
+    borderRadius: 14,
+    padding: 14,
+    marginBottom: 8,
+    ...shadows.sm,
+  },
+  recentEntryDate: {
+    width: 44,
+    alignItems: 'center',
+    marginRight: 12,
+  },
+  recentEntryDay: {
+    fontSize: 20,
+    fontWeight: '700',
     color: '#5D4E37',
   },
-  dateRibbonWeekday: {
-    fontSize: typography.sizes.xs,
+  recentEntryMonth: {
+    fontSize: 11,
     color: '#8B7355',
     textTransform: 'uppercase',
   },
-  entryBody: {
-    flex: 1,
-    padding: spacing.md,
-  },
-  entryHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginBottom: spacing.sm,
-  },
-  moodEmoji: {
-    fontSize: 18,
-    marginRight: spacing.sm,
-  },
-  entryTime: {
-    fontSize: typography.sizes.xs,
-    color: '#8B7355',
+  recentEntryContent: {
     flex: 1,
   },
-  aiIndicator: {
-    backgroundColor: '#FFF3E0',
-    padding: spacing.xs,
-    borderRadius: borderRadius.full,
-  },
-  entryText: {
-    fontSize: typography.sizes.sm,
+  recentEntryText: {
+    fontSize: 14,
     color: '#5D4E37',
     lineHeight: 20,
-    fontFamily: fontFamilies.bodyRegular,
   },
-  feelingsPreview: {
-    flexDirection: 'row',
-    marginTop: spacing.sm,
-    gap: spacing.xs,
+  recentEntryMood: {
+    fontSize: 20,
+    marginLeft: 8,
   },
-  feelingDot: {
-    width: 8,
-    height: 8,
-    borderRadius: 4,
-  },
-  entryArrow: {
-    justifyContent: 'center',
-    paddingRight: spacing.md,
-  },
+  // Empty State
   emptyState: {
-    flex: 1,
-    justifyContent: 'center',
     alignItems: 'center',
-    padding: spacing.xl,
-  },
-  emptyIcon: {
-    marginBottom: spacing.lg,
+    paddingVertical: 60,
   },
   emptyEmoji: {
-    fontSize: 64,
+    fontSize: 56,
+    marginBottom: 16,
   },
   emptyTitle: {
-    fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold as any,
+    fontSize: 20,
+    fontWeight: '600',
     color: '#5D4E37',
-    marginBottom: spacing.sm,
-    textAlign: 'center',
+    marginBottom: 8,
   },
   emptySubtitle: {
-    fontSize: typography.sizes.sm,
+    fontSize: 15,
     color: '#8B7355',
     textAlign: 'center',
-    marginBottom: spacing.xl,
+    lineHeight: 22,
+    paddingHorizontal: 20,
   },
-  startButton: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: colors.accent.primary,
-    paddingHorizontal: spacing.xl,
-    paddingVertical: spacing.md,
-    borderRadius: borderRadius.full,
-    gap: spacing.sm,
-    ...shadows.md,
-  },
-  startButtonText: {
-    color: colors.text.inverse,
-    fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold as any,
-  },
+  // FAB
   fab: {
     position: 'absolute',
     bottom: 24,
     right: 24,
-    width: 56,
-    height: 56,
-    borderRadius: 28,
-    backgroundColor: '#C4A77D', // Warm golden brown
+    width: 60,
+    height: 60,
+    borderRadius: 30,
+    backgroundColor: '#C4A77D',
     justifyContent: 'center',
     alignItems: 'center',
     ...shadows.lg,
   },
-  // Modal styles
+  // Modal
   modalContainer: {
     flex: 1,
-    backgroundColor: '#FDF8F3',
+    backgroundColor: '#FAF6F1',
   },
   modalContent: {
     flex: 1,
@@ -609,113 +901,143 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingHorizontal: spacing.lg,
-    paddingVertical: spacing.md,
+    paddingHorizontal: 16,
+    paddingVertical: 12,
     borderBottomWidth: 1,
     borderBottomColor: '#E8DFD5',
   },
-  modalTitle: {
-    fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold as any,
+  modalClose: {
+    padding: 8,
+  },
+  modalTitleContainer: {
+    flex: 1,
+    alignItems: 'center',
+  },
+  modalDate: {
+    fontSize: 15,
+    fontWeight: '600',
     color: '#5D4E37',
+    textTransform: 'capitalize',
   },
   saveButton: {
-    backgroundColor: colors.accent.primary,
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm,
-    borderRadius: borderRadius.md,
-    minWidth: 70,
+    backgroundColor: '#C4A77D',
+    paddingHorizontal: 20,
+    paddingVertical: 10,
+    borderRadius: 20,
+    minWidth: 80,
     alignItems: 'center',
   },
   saveButtonDisabled: {
     opacity: 0.5,
   },
   saveButtonText: {
-    color: colors.text.inverse,
-    fontWeight: typography.weights.semibold as any,
-    fontSize: typography.sizes.sm,
+    color: '#FFF',
+    fontWeight: '600',
+    fontSize: 15,
   },
   modalScroll: {
     flex: 1,
-    paddingHorizontal: spacing.lg,
+    paddingHorizontal: 20,
   },
-  todayHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingVertical: spacing.lg,
-    gap: spacing.sm,
-  },
-  todayEmoji: {
-    fontSize: 24,
-  },
-  todayText: {
-    fontSize: typography.sizes.base,
-    color: '#5D4E37',
-    fontWeight: typography.weights.medium as any,
-    textTransform: 'capitalize',
-  },
-  sectionLabel: {
-    fontSize: typography.sizes.sm,
-    color: '#8B7355',
-    marginBottom: spacing.sm,
-    fontWeight: typography.weights.medium as any,
-  },
-  moodSelector: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    marginBottom: spacing.xl,
-    gap: spacing.sm,
-  },
-  moodOption: {
-    alignItems: 'center',
-    padding: spacing.sm,
-    borderRadius: borderRadius.lg,
-    backgroundColor: '#F5EDE4',
-    flex: 1,
+  // Mood Section
+  moodSection: {
+    paddingTop: 20,
+    paddingBottom: 16,
   },
   moodLabel: {
-    fontSize: typography.sizes.xs,
+    fontSize: 15,
     color: '#8B7355',
-    marginTop: spacing.xs,
+    marginBottom: 12,
+    fontWeight: '500',
   },
-  moodLabelSelected: {
-    color: '#5D4E37',
-    fontWeight: typography.weights.semibold as any,
+  moodRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
   },
-  textInputContainer: {
-    backgroundColor: '#FFFDFB',
-    borderRadius: borderRadius.lg,
+  moodButton: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: '#FFF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderWidth: 2,
+    borderColor: '#E8DFD5',
+  },
+  moodEmoji: {
+    fontSize: 22,
+  },
+  // Write Section
+  writeSection: {
+    backgroundColor: '#FFF',
+    borderRadius: 20,
+    minHeight: 200,
+    marginBottom: 20,
     borderWidth: 1,
     borderColor: '#E8DFD5',
-    marginBottom: spacing.xl,
   },
-  diaryInput: {
-    minHeight: 200,
-    padding: spacing.md,
-    fontSize: typography.sizes.base,
+  textArea: {
+    flex: 1,
+    padding: 20,
+    fontSize: 17,
     color: '#5D4E37',
-    fontFamily: fontFamilies.bodyRegular,
-    lineHeight: 24,
+    lineHeight: 26,
+    minHeight: 200,
   },
-  deepReflectionButton: {
+  // Prompts
+  promptsSection: {
+    marginBottom: 20,
+  },
+  promptsLabel: {
+    fontSize: 14,
+    color: '#8B7355',
+    marginBottom: 10,
+    fontWeight: '500',
+  },
+  promptChip: {
+    backgroundColor: '#FFF',
+    paddingHorizontal: 16,
+    paddingVertical: 10,
+    borderRadius: 20,
+    marginRight: 10,
+    borderWidth: 1,
+    borderColor: '#E8DFD5',
+  },
+  promptChipText: {
+    fontSize: 13,
+    color: '#5D4E37',
+  },
+  // Deep Reflection
+  deepReflectionCard: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: '#F5EDE4',
-    padding: spacing.md,
-    borderRadius: borderRadius.lg,
-    marginBottom: spacing.xl,
-    gap: spacing.sm,
+    backgroundColor: '#FFF9F0',
+    borderRadius: 16,
+    padding: 16,
+    marginBottom: 40,
+    borderWidth: 1,
+    borderColor: '#E8DFD5',
   },
-  deepReflectionText: {
+  deepReflectionIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    backgroundColor: '#FFF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: 14,
+  },
+  deepReflectionContent: {
     flex: 1,
   },
   deepReflectionTitle: {
-    fontSize: typography.sizes.sm,
+    fontSize: 15,
+    fontWeight: '600',
     color: '#5D4E37',
-    fontWeight: typography.weights.medium as any,
+    marginBottom: 2,
   },
   deepReflectionSubtitle: {
-    fontSize: typography.sizes.xs,
+    fontSize: 13,
     color: '#8B7355',
   },
 });
