@@ -382,7 +382,7 @@ export default function DiaryScreen() {
       <Modal 
         visible={showWriteModal} 
         animationType="slide" 
-        presentationStyle="pageSheet" 
+        presentationStyle="fullScreen" 
         onRequestClose={resetWriteModal}
       >
         <KeyboardAvoidingView 
