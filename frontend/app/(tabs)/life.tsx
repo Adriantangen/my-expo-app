@@ -196,12 +196,27 @@ export default function LifeScreen() {
 
   const openAreaModal = (area: LifeArea) => {
     setSelectedArea(area);
-    setEntryText(lifeEntries[area.id]?.entry || '');
+    // Parse existing entry to get selected options
+    const existingEntry = lifeEntries[area.id]?.entry || '';
+    const existingOptions = existingEntry ? existingEntry.split('\n').filter(o => o.trim()) : [];
+    setSelectedOptions(existingOptions);
     setModalVisible(true);
   };
 
+  const toggleOption = (option: string) => {
+    setSelectedOptions(prev => {
+      if (prev.includes(option)) {
+        return prev.filter(o => o !== option);
+      } else {
+        return [...prev, option];
+      }
+    });
+  };
+
   const saveEntry = async () => {
-    if (!selectedArea) return;
+    if (!selectedArea || selectedOptions.length === 0) return;
+    
+    const entryText = selectedOptions.join('\n');
     
     setSaving(true);
     try {
