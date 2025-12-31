@@ -220,7 +220,7 @@ export default function DiaryScreen() {
   };
 
   const saveEntry = async () => {
-    if (!diaryText.trim()) return;
+    if (!diaryText.trim() && selectedImages.length === 0) return;
     
     setSaving(true);
     try {
@@ -236,12 +236,14 @@ export default function DiaryScreen() {
           feelings: feelings,
           thoughts: '',
           body_sensations: '',
+          images: selectedImages,
         }),
       });
       
       if (response.ok) {
         setDiaryText('');
         setSelectedMood(null);
+        setSelectedImages([]);
         setShowWriteModal(false);
         fetchEntries();
       }
