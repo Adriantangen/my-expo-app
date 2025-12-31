@@ -120,8 +120,6 @@ const AVATAR_STYLES = [
   { id: 'bw_9', seed: 'sketch9', style: 'notionists' },
   { id: 'bw_10', seed: 'sketch10', style: 'notionists' },
 ];
-  { id: 'bw_10', seed: 'person10', style: 'notionists' },
-];
 
 const getAvatarUrl = (seed: string, style: string, size: number = 128) => {
   return `https://api.dicebear.com/7.x/${style}/png?seed=${seed}&size=${size}&backgroundColor=transparent`;
