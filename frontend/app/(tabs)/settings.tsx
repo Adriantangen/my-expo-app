@@ -776,4 +776,38 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     fontWeight: typography.weights.semibold,
   },
+  ageModalContent: {
+    backgroundColor: colors.background.card,
+    borderTopLeftRadius: borderRadius.xl,
+    borderTopRightRadius: borderRadius.xl,
+    padding: spacing.lg,
+  },
+  ageInputContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginVertical: spacing.xl,
+  },
+  ageInput: {
+    fontSize: typography.sizes['4xl'],
+    fontWeight: typography.weights.bold,
+    color: colors.text.primary,
+    textAlign: 'center',
+    minWidth: 80,
+    borderBottomWidth: 2,
+    borderBottomColor: colors.accent.primary,
+    paddingVertical: spacing.sm,
+  },
+  ageLabel: {
+    fontSize: typography.sizes.lg,
+    color: colors.text.secondary,
+    marginLeft: spacing.md,
+  },
+  saveAgeButton: {
+    backgroundColor: colors.accent.primary,
+    paddingVertical: spacing.base,
+    borderRadius: borderRadius.lg,
+    alignItems: 'center',
+    marginTop: spacing.md,
+  },
 });
