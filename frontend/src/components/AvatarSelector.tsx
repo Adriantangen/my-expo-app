@@ -14,6 +14,7 @@ import { useTranslation } from 'react-i18next';
 
 // Avatar data - diverse avatars without categories
 // Includes: light skin, dark skin, younger, older
+// Black/white avatars at the bottom
 const AVATAR_STYLES = [
   // Light skin - younger
   { id: 'ls_y_1', seed: 'sophia', style: 'adventurer' },
@@ -39,29 +40,65 @@ const AVATAR_STYLES = [
   { id: 'ls_o_9', seed: 'ruth', style: 'adventurer' },
   { id: 'ls_o_10', seed: 'harold', style: 'adventurer' },
   
-  // Dark skin - younger
+  // Dark skin - younger (women)
   { id: 'ds_y_1', seed: 'amara', style: 'adventurer' },
   { id: 'ds_y_2', seed: 'zara', style: 'adventurer' },
-  { id: 'ds_y_3', seed: 'malik', style: 'adventurer' },
-  { id: 'ds_y_4', seed: 'jaylen', style: 'adventurer' },
   { id: 'ds_y_5', seed: 'aisha', style: 'lorelei' },
   { id: 'ds_y_6', seed: 'nadia', style: 'lorelei' },
+  { id: 'ds_y_9', seed: 'aaliyah', style: 'adventurer' },
+  { id: 'ds_y_11', seed: 'fatima', style: 'adventurer' },
+  { id: 'ds_y_12', seed: 'keisha', style: 'lorelei' },
+  { id: 'ds_y_13', seed: 'imani', style: 'adventurer' },
+  { id: 'ds_y_14', seed: 'jasmine', style: 'lorelei' },
+  { id: 'ds_y_15', seed: 'ebony', style: 'adventurer' },
+  
+  // Dark skin - younger (men)
+  { id: 'ds_y_3', seed: 'malik', style: 'adventurer' },
+  { id: 'ds_y_4', seed: 'jaylen', style: 'adventurer' },
   { id: 'ds_y_7', seed: 'devon', style: 'lorelei' },
   { id: 'ds_y_8', seed: 'kwame', style: 'lorelei' },
-  { id: 'ds_y_9', seed: 'aaliyah', style: 'adventurer' },
   { id: 'ds_y_10', seed: 'rashid', style: 'adventurer' },
+  { id: 'ds_y_16', seed: 'darius', style: 'adventurer' },
+  { id: 'ds_y_17', seed: 'jamal', style: 'lorelei' },
+  { id: 'ds_y_18', seed: 'tyrone', style: 'adventurer' },
+  { id: 'ds_y_19', seed: 'marcus', style: 'lorelei' },
+  { id: 'ds_y_20', seed: 'kofi', style: 'adventurer' },
   
-  // Dark skin - older
+  // Dark skin - older (women)
   { id: 'ds_o_1', seed: 'beatrice', style: 'adventurer' },
   { id: 'ds_o_2', seed: 'esther', style: 'adventurer' },
-  { id: 'ds_o_3', seed: 'moses', style: 'adventurer' },
-  { id: 'ds_o_4', seed: 'solomon', style: 'adventurer' },
   { id: 'ds_o_5', seed: 'grace', style: 'lorelei' },
   { id: 'ds_o_6', seed: 'faith', style: 'lorelei' },
+  { id: 'ds_o_9', seed: 'pearl', style: 'adventurer' },
+  { id: 'ds_o_11', seed: 'gladys', style: 'adventurer' },
+  { id: 'ds_o_12', seed: 'mildred', style: 'lorelei' },
+  { id: 'ds_o_13', seed: 'constance', style: 'adventurer' },
+  { id: 'ds_o_14', seed: 'henrietta', style: 'lorelei' },
+  { id: 'ds_o_15', seed: 'ernestine', style: 'adventurer' },
+  
+  // Dark skin - older (men)
+  { id: 'ds_o_3', seed: 'moses', style: 'adventurer' },
+  { id: 'ds_o_4', seed: 'solomon', style: 'adventurer' },
   { id: 'ds_o_7', seed: 'charles', style: 'lorelei' },
   { id: 'ds_o_8', seed: 'james', style: 'lorelei' },
-  { id: 'ds_o_9', seed: 'pearl', style: 'adventurer' },
   { id: 'ds_o_10', seed: 'samuel', style: 'adventurer' },
+  { id: 'ds_o_16', seed: 'winston', style: 'adventurer' },
+  { id: 'ds_o_17', seed: 'clarence', style: 'lorelei' },
+  { id: 'ds_o_18', seed: 'theodore', style: 'adventurer' },
+  { id: 'ds_o_19', seed: 'reginald', style: 'lorelei' },
+  { id: 'ds_o_20', seed: 'leroy', style: 'adventurer' },
+  
+  // Black & White avatars (at the bottom)
+  { id: 'bw_1', seed: 'person1', style: 'notionists-neutral' },
+  { id: 'bw_2', seed: 'person2', style: 'notionists-neutral' },
+  { id: 'bw_3', seed: 'person3', style: 'notionists-neutral' },
+  { id: 'bw_4', seed: 'person4', style: 'notionists-neutral' },
+  { id: 'bw_5', seed: 'person5', style: 'notionists-neutral' },
+  { id: 'bw_6', seed: 'person6', style: 'notionists-neutral' },
+  { id: 'bw_7', seed: 'person7', style: 'notionists-neutral' },
+  { id: 'bw_8', seed: 'person8', style: 'notionists-neutral' },
+  { id: 'bw_9', seed: 'person9', style: 'notionists-neutral' },
+  { id: 'bw_10', seed: 'person10', style: 'notionists-neutral' },
 ];
 
 const getAvatarUrl = (seed: string, style: string, size: number = 128) => {
