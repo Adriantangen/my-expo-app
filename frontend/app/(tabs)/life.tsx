@@ -286,7 +286,14 @@ export default function LifeScreen() {
                         borderColor: selectedArea?.color,
                       }
                     ]}
-                    onPress={() => updateAnswer(question.id, option)}
+                    onPress={() => {
+                      // Toggle off if already selected, otherwise select
+                      if (answers[question.id] === option) {
+                        updateAnswer(question.id, '');
+                      } else {
+                        updateAnswer(question.id, option);
+                      }
+                    }}
                   >
                     <Text style={[
                       styles.optionText,
@@ -314,7 +321,14 @@ export default function LifeScreen() {
                     borderColor: '#4CAF50',
                   }
                 ]}
-                onPress={() => updateAnswer(question.id, 'Ja')}
+                onPress={() => {
+                  // Toggle off if already selected
+                  if (answers[question.id] === 'Ja') {
+                    updateAnswer(question.id, '');
+                  } else {
+                    updateAnswer(question.id, 'Ja');
+                  }
+                }}
               >
                 <Ionicons 
                   name="checkmark" 
@@ -334,7 +348,14 @@ export default function LifeScreen() {
                     borderColor: '#F44336',
                   }
                 ]}
-                onPress={() => updateAnswer(question.id, 'Nei')}
+                onPress={() => {
+                  // Toggle off if already selected
+                  if (answers[question.id] === 'Nei') {
+                    updateAnswer(question.id, '');
+                  } else {
+                    updateAnswer(question.id, 'Nei');
+                  }
+                }}
               >
                 <Ionicons 
                   name="close" 
