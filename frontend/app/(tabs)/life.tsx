@@ -333,10 +333,7 @@ export default function LifeScreen() {
         presentationStyle="pageSheet"
         onRequestClose={() => setModalVisible(false)}
       >
-        <KeyboardAvoidingView
-          behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-          style={styles.modalContainer}
-        >
+        <View style={styles.modalContainer}>
           <SafeAreaView style={styles.modalContent}>
             {/* Modal Header */}
             <View style={styles.modalHeader}>
@@ -361,9 +358,9 @@ export default function LifeScreen() {
                 </Text>
               </View>
               <TouchableOpacity
-                style={[styles.saveButton, saving && styles.saveButtonDisabled]}
+                style={[styles.saveButton, (saving || selectedOptions.length === 0) && styles.saveButtonDisabled]}
                 onPress={saveEntry}
-                disabled={saving}
+                disabled={saving || selectedOptions.length === 0}
               >
                 {saving ? (
                   <ActivityIndicator size="small" color={colors.text.inverse} />
