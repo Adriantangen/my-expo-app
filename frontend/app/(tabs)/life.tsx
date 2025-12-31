@@ -36,10 +36,12 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'briefcase-outline', 
     color: colors.accent.primary,
     suggestions: [
-      'Hvordan trives du på jobb akkurat nå?',
-      'Hva er dine karrieremål?',
-      'Hva gir deg energi i jobben din?',
-      'Er det noe du ønsker å endre på jobb?',
+      'Jeg trives godt på jobb for tiden',
+      'Jeg jobber mot en forfremmelse',
+      'Jeg ønsker bedre balanse mellom jobb og fritid',
+      'Jeg vurderer å bytte jobb',
+      'Jeg har et godt forhold til kollegene mine',
+      'Jeg føler meg stresset på jobb',
     ]
   },
   { 
@@ -48,10 +50,12 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'heart-outline', 
     color: colors.feelings.anxious,
     suggestions: [
-      'Hvordan er forholdet til familie og partner?',
-      'Hvem er viktige mennesker i livet ditt?',
-      'Er det relasjoner du ønsker å styrke?',
-      'Hva setter du mest pris på hos dine nærmeste?',
+      'Forholdet mitt er stabilt og godt',
+      'Jeg har nære bånd til familien min',
+      'Jeg ønsker å tilbringe mer tid med mine nærmeste',
+      'Jeg jobber med å forbedre kommunikasjonen',
+      'Jeg savner noen som står meg nær',
+      'Jeg er takknemlig for menneskene i livet mitt',
     ]
   },
   { 
@@ -60,10 +64,12 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'fitness-outline', 
     color: colors.feelings.grateful,
     suggestions: [
-      'Hvordan er den fysiske helsen din?',
-      'Hva gjør du for å ta vare på kroppen?',
-      'Hvordan sover du om natten?',
-      'Er det noen helsemål du jobber mot?',
+      'Jeg trener regelmessig',
+      'Jeg sover godt om natten',
+      'Jeg prøver å spise sunnere',
+      'Jeg har mer energi enn før',
+      'Jeg ønsker å komme i bedre form',
+      'Jeg prioriterer min mentale helse',
     ]
   },
   { 
@@ -72,10 +78,12 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'wallet-outline', 
     color: colors.accent.warm,
     suggestions: [
-      'Hvordan føler du deg rundt økonomien din?',
-      'Har du noen sparemål?',
-      'Hva er viktig for deg når det gjelder penger?',
-      'Er det økonomiske vaner du vil endre?',
+      'Økonomien min er under kontroll',
+      'Jeg sparer til fremtiden',
+      'Jeg jobber med å betale ned gjeld',
+      'Jeg har laget et budsjett',
+      'Jeg ønsker bedre oversikt over utgiftene',
+      'Jeg investerer i meg selv',
     ]
   },
   { 
@@ -84,10 +92,12 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'people-outline', 
     color: colors.feelings.overwhelmed,
     suggestions: [
-      'Hvordan er det sosiale livet ditt?',
-      'Tilbringer du nok tid med venner?',
-      'Er det noen du savner kontakt med?',
-      'Hva liker du å gjøre sosialt?',
+      'Jeg har gode venner rundt meg',
+      'Jeg prøver å være mer sosial',
+      'Jeg trives med å møte nye mennesker',
+      'Jeg savner mer sosial kontakt',
+      'Jeg prioriterer kvalitetstid med venner',
+      'Jeg er komfortabel med meg selv',
     ]
   },
   { 
@@ -96,10 +106,12 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'game-controller-outline', 
     color: colors.feelings.happy,
     suggestions: [
-      'Hva liker du å gjøre på fritiden?',
-      'Er det noen nye hobbyer du vil prøve?',
-      'Hva gir deg glede og avkobling?',
-      'Bruker du nok tid på ting du elsker?',
+      'Jeg bruker tid på hobbyer jeg elsker',
+      'Jeg vil prøve noe nytt',
+      'Jeg leser mer enn før',
+      'Jeg liker å være kreativ',
+      'Jeg tilbringer tid i naturen',
+      'Jeg ønsker mer fritid',
     ]
   },
   { 
@@ -108,10 +120,12 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'leaf-outline', 
     color: colors.feelings.content,
     suggestions: [
-      'Hva gir livet ditt mening?',
-      'Har du noen åndelige praksiser?',
-      'Hva er du takknemlig for?',
-      'Hva er dine verdier i livet?',
+      'Jeg føler meg i balanse',
+      'Jeg praktiserer mindfulness',
+      'Jeg er takknemlig for det jeg har',
+      'Jeg søker mening i hverdagen',
+      'Jeg mediterer regelmessig',
+      'Jeg føler meg koblet til noe større',
     ]
   },
   { 
@@ -120,10 +134,12 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'trending-up-outline', 
     color: colors.feelings.sad,
     suggestions: [
-      'Hva ønsker du å lære eller utvikle?',
-      'Hvilke personlige mål har du?',
-      'Hva har du lært om deg selv nylig?',
-      'Hvordan vil du vokse som person?',
+      'Jeg jobber med personlig utvikling',
+      'Jeg leser selvhjelpsbøker',
+      'Jeg går i terapi',
+      'Jeg lærer nye ferdigheter',
+      'Jeg utfordrer meg selv',
+      'Jeg blir bedre kjent med meg selv',
     ]
   },
 ];
