@@ -492,9 +492,9 @@ export default function LifeScreen() {
                 </Text>
               </View>
               <TouchableOpacity
-                style={[styles.saveButton, (!hasAnswers || saving) && styles.saveButtonDisabled]}
+                style={[styles.saveButton, saving && styles.saveButtonDisabled]}
                 onPress={saveEntry}
-                disabled={!hasAnswers || saving}
+                disabled={saving}
               >
                 {saving ? (
                   <ActivityIndicator size="small" color={colors.text.inverse} />
