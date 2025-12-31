@@ -588,6 +588,11 @@ export const translations = {
     expiresAt: "Utløper",
     noExpiry: "Ingen utløp",
     
+    // Admin mode
+    adminMode: "Admin-modus",
+    adminModeOnHint: "Du ser appen som administrator",
+    adminModeOffHint: "Du ser appen som vanlig bruker",
+    
     // Auth
     login: "Logg inn",
     register: "Registrer",
