@@ -74,6 +74,61 @@ export default function DiaryScreen() {
   const [selectedMood, setSelectedMood] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const [currentPromptIndex, setCurrentPromptIndex] = useState(0);
+  const [selectedImages, setSelectedImages] = useState<string[]>([]);
+
+  const pickImage = async () => {
+    const { status } = await ImagePicker.requestMediaLibraryPermissionsAsync();
+    
+    if (status !== 'granted') {
+      Alert.alert(
+        t('permissionRequired') || 'Tillatelse kreves',
+        t('photoPermissionMessage') || 'Vi trenger tilgang til bildene dine for å legge til bilder i dagboken.'
+      );
+      return;
+    }
+
+    const result = await ImagePicker.launchImageLibraryAsync({
+      mediaTypes: ImagePicker.MediaTypeOptions.Images,
+      allowsMultipleSelection: true,
+      selectionLimit: 4,
+      quality: 0.7,
+      base64: true,
+    });
+
+    if (!result.canceled && result.assets) {
+      const newImages = result.assets
+        .filter(asset => asset.base64)
+        .map(asset => `data:image/jpeg;base64,${asset.base64}`);
+      
+      setSelectedImages(prev => [...prev, ...newImages].slice(0, 4));
+    }
+  };
+
+  const takePhoto = async () => {
+    const { status } = await ImagePicker.requestCameraPermissionsAsync();
+    
+    if (status !== 'granted') {
+      Alert.alert(
+        t('permissionRequired') || 'Tillatelse kreves',
+        t('cameraPermissionMessage') || 'Vi trenger tilgang til kameraet for å ta bilder.'
+      );
+      return;
+    }
+
+    const result = await ImagePicker.launchCameraAsync({
+      quality: 0.7,
+      base64: true,
+    });
+
+    if (!result.canceled && result.assets[0]?.base64) {
+      const newImage = `data:image/jpeg;base64,${result.assets[0].base64}`;
+      setSelectedImages(prev => [...prev, newImage].slice(0, 4));
+    }
+  };
+
+  const removeImage = (index: number) => {
+    setSelectedImages(prev => prev.filter((_, i) => i !== index));
+  };
 
   const fetchEntries = async () => {
     try {
