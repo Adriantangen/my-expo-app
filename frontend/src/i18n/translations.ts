@@ -59,6 +59,13 @@ export const translations = {
     happy: "Glad",
     anxious: "Engstelig",
     angry: "Sint",
+    // Photos
+    addPhotos: "Legg til bilder",
+    gallery: "Galleri",
+    camera: "Kamera",
+    permissionRequired: "Tillatelse kreves",
+    photoPermissionMessage: "Vi trenger tilgang til bildene dine for å legge til bilder i dagboken.",
+    cameraPermissionMessage: "Vi trenger tilgang til kameraet for å ta bilder.",
     
     // Navigation
     home: "Hjem",
