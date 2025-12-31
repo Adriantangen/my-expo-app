@@ -611,52 +611,54 @@ export default function SettingsScreen() {
       <Modal
         visible={showAgeInput}
         transparent
-        animationType="slide"
+        animationType="fade"
         onRequestClose={() => setShowAgeInput(false)}
       >
-        <KeyboardAvoidingView
-          behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-          style={styles.modalOverlay}
-          keyboardVerticalOffset={Platform.OS === 'ios' ? 0 : 0}
+        <TouchableOpacity 
+          style={styles.centeredModalOverlay} 
+          activeOpacity={1} 
+          onPress={() => setShowAgeInput(false)}
         >
-          <TouchableOpacity 
-            style={styles.modalDismissArea} 
-            activeOpacity={1} 
-            onPress={() => setShowAgeInput(false)}
-          />
-          <View style={styles.ageModalContent}>
-            <View style={styles.modalHeader}>
-              <Text style={styles.modalTitle}>{t('age')}</Text>
-              <TouchableOpacity onPress={() => setShowAgeInput(false)}>
-                <Ionicons name="close" size={24} color={colors.text.primary} />
-              </TouchableOpacity>
-            </View>
-            <View style={styles.ageInputContainer}>
-              <TextInput
-                style={styles.ageInput}
-                placeholder={t('enterAge')}
-                placeholderTextColor={colors.text.tertiary}
-                value={age}
-                onChangeText={setAge}
-                keyboardType="number-pad"
-                autoFocus
-                maxLength={3}
-              />
-              <Text style={styles.ageLabel}>{t('years')}</Text>
-            </View>
-            <TouchableOpacity
-              style={[styles.saveAgeButton, !age && styles.sendButtonDisabled]}
-              onPress={handleSaveAge}
-              disabled={!age || savingProfile}
-            >
-              {savingProfile ? (
-                <ActivityIndicator size="small" color={colors.text.inverse} />
-              ) : (
-                <Text style={styles.sendButtonText}>{t('saveProfile')}</Text>
-              )}
+          <KeyboardAvoidingView
+            behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+            keyboardVerticalOffset={Platform.OS === 'ios' ? 40 : 0}
+          >
+            <TouchableOpacity activeOpacity={1} onPress={(e) => e.stopPropagation()}>
+              <View style={styles.centeredAgeModalContent}>
+                <View style={styles.modalHeader}>
+                  <Text style={styles.modalTitle}>{t('age')}</Text>
+                  <TouchableOpacity onPress={() => setShowAgeInput(false)}>
+                    <Ionicons name="close" size={24} color={colors.text.primary} />
+                  </TouchableOpacity>
+                </View>
+                <View style={styles.ageInputContainer}>
+                  <TextInput
+                    style={styles.ageInput}
+                    placeholder={t('enterAge')}
+                    placeholderTextColor={colors.text.tertiary}
+                    value={age}
+                    onChangeText={setAge}
+                    keyboardType="number-pad"
+                    autoFocus
+                    maxLength={3}
+                  />
+                  <Text style={styles.ageLabel}>{t('years')}</Text>
+                </View>
+                <TouchableOpacity
+                  style={[styles.saveAgeButton, !age && styles.sendButtonDisabled]}
+                  onPress={handleSaveAge}
+                  disabled={!age || savingProfile}
+                >
+                  {savingProfile ? (
+                    <ActivityIndicator size="small" color={colors.text.inverse} />
+                  ) : (
+                    <Text style={styles.sendButtonText}>{t('saveProfile')}</Text>
+                  )}
+                </TouchableOpacity>
+              </View>
             </TouchableOpacity>
-          </View>
-        </KeyboardAvoidingView>
+          </KeyboardAvoidingView>
+        </TouchableOpacity>
       </Modal>
 
       {/* Promo Code Modal */}
