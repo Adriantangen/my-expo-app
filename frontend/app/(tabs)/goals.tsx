@@ -67,6 +67,15 @@ interface Goal {
   progress_logs?: string[];
   frequency?: string;
   frequency_target?: number;
+  completed_at?: string;
+  reminder_sent_3_months?: boolean;
+}
+
+interface GoalReminder {
+  id: string;
+  title: string;
+  category: string;
+  completed_at: string;
 }
 
 interface Badge {
@@ -81,6 +90,9 @@ export default function GoalsScreen() {
   const [isLoading, setIsLoading] = useState(false);
   const [showAddModal, setShowAddModal] = useState(false);
   const [showBadgesModal, setShowBadgesModal] = useState(false);
+  const [showReminderModal, setShowReminderModal] = useState(false);
+  const [goalReminders, setGoalReminders] = useState<GoalReminder[]>([]);
+  const [currentReminder, setCurrentReminder] = useState<GoalReminder | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [newGoalTitle, setNewGoalTitle] = useState('');
   const [newGoalDescription, setNewGoalDescription] = useState('');
@@ -100,6 +112,7 @@ export default function GoalsScreen() {
       if (token) {
         fetchGoals();
         fetchBadges();
+        fetchGoalReminders();
       }
     }, [token])
   );
@@ -108,6 +121,7 @@ export default function GoalsScreen() {
     setRefreshing(true);
     fetchGoals();
     fetchBadges();
+    fetchGoalReminders();
   };
 
   const fetchBadges = async () => {
