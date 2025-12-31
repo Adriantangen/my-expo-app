@@ -173,7 +173,7 @@ export default function LifeScreen() {
         <View style={styles.areasGrid}>
           {LIFE_AREAS.map((area) => {
             const hasEntry = !!lifeEntries[area.id];
-            const entryText = hasEntry ? lifeEntries[area.id].content : null;
+            const entryText = hasEntry ? lifeEntries[area.id].entry : null;
             return (
               <TouchableOpacity
                 key={area.id}
