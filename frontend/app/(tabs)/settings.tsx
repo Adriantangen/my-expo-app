@@ -38,7 +38,7 @@ const GENDER_OPTIONS = [
 export default function SettingsScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { user, token, logout, refreshUser } = useAuth();
+  const { user, token, logout, updateProfile } = useAuth();
   const { language, setLanguage } = useLanguage();
   const [showLanguagePicker, setShowLanguagePicker] = useState(false);
   const [showFeedbackModal, setShowFeedbackModal] = useState(false);
