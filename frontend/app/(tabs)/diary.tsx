@@ -67,8 +67,22 @@ const COVER_COLORS = [
   { id: 'charcoal', color: '#36454F', name: 'Kull' },
 ];
 
-// Cover styles/designs - 20 designs
-const COVER_STYLES = [
+// Cover designs - different visual layouts for the cover
+const COVER_DESIGNS = [
+  { id: 'classic', name: 'Klassisk', borderStyle: 'double', hasCorners: true, titlePosition: 'center' },
+  { id: 'modern', name: 'Moderne', borderStyle: 'none', hasCorners: false, titlePosition: 'top' },
+  { id: 'vintage', name: 'Vintage', borderStyle: 'ornate', hasCorners: true, titlePosition: 'center' },
+  { id: 'minimal', name: 'Minimalistisk', borderStyle: 'thin', hasCorners: false, titlePosition: 'bottom' },
+  { id: 'elegant', name: 'Elegant', borderStyle: 'gold', hasCorners: true, titlePosition: 'center' },
+  { id: 'romantic', name: 'Romantisk', borderStyle: 'hearts', hasCorners: false, titlePosition: 'center' },
+  { id: 'nature', name: 'Natur', borderStyle: 'leaves', hasCorners: false, titlePosition: 'center' },
+  { id: 'geometric', name: 'Geometrisk', borderStyle: 'geo', hasCorners: true, titlePosition: 'center' },
+  { id: 'stars', name: 'Stjerner', borderStyle: 'stars', hasCorners: false, titlePosition: 'center' },
+  { id: 'floral', name: 'Blomster', borderStyle: 'floral', hasCorners: true, titlePosition: 'center' },
+];
+
+// Decoration icons for the cover
+const COVER_DECORATIONS = [
   // Floral
   { id: 'classic', name: 'Klassisk', decoration: '✿' },
   { id: 'rose', name: 'Rose', decoration: '❀' },
