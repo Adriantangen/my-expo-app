@@ -104,6 +104,11 @@ export default function DiaryScreen() {
   const [showImageViewer, setShowImageViewer] = useState(false);
   const [viewingImage, setViewingImage] = useState<string | null>(null);
   
+  // Cover customization state
+  const [coverColor, setCoverColor] = useState(COVER_COLORS[3].color); // Default brown
+  const [coverStyle, setCoverStyle] = useState(COVER_STYLES[0].id); // Default classic
+  const [showCoverCustomize, setShowCoverCustomize] = useState(false);
+  
   // Write state
   const [diaryText, setDiaryText] = useState('');
   const [selectedMood, setSelectedMood] = useState<string | null>(null);
@@ -113,6 +118,71 @@ export default function DiaryScreen() {
 
   // Calendar state
   const [calendarMonth, setCalendarMonth] = useState(new Date());
+
+  // Load cover settings on mount
+  useEffect(() => {
+    loadCoverSettings();
+  }, [token]);
+
+  const loadCoverSettings = async () => {
+    try {
+      // First try to load from backend
+      if (token) {
+        const response = await fetch(`${BACKEND_URL}/api/user/diary-settings`, {
+          headers: { Authorization: `Bearer ${token}` },
+        });
+        if (response.ok) {
+          const data = await response.json();
+          if (data.cover_color) setCoverColor(data.cover_color);
+          if (data.cover_style) setCoverStyle(data.cover_style);
+          return;
+        }
+      }
+      // Fallback to local storage
+      const savedColor = await AsyncStorage.getItem('diaryCoverColor');
+      const savedStyle = await AsyncStorage.getItem('diaryCoverStyle');
+      if (savedColor) setCoverColor(savedColor);
+      if (savedStyle) setCoverStyle(savedStyle);
+    } catch (e) {
+      console.log('Failed to load cover settings:', e);
+    }
+  };
+
+  const saveCoverSettings = async (color: string, style: string) => {
+    try {
+      // Save to backend
+      if (token) {
+        await fetch(`${BACKEND_URL}/api/user/diary-settings`, {
+          method: 'PUT',
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${token}`,
+          },
+          body: JSON.stringify({ cover_color: color, cover_style: style }),
+        });
+      }
+      // Also save locally as backup
+      await AsyncStorage.setItem('diaryCoverColor', color);
+      await AsyncStorage.setItem('diaryCoverStyle', style);
+    } catch (e) {
+      console.log('Failed to save cover settings:', e);
+    }
+  };
+
+  const handleCoverColorChange = (color: string) => {
+    setCoverColor(color);
+    saveCoverSettings(color, coverStyle);
+  };
+
+  const handleCoverStyleChange = (style: string) => {
+    setCoverStyle(style);
+    saveCoverSettings(coverColor, style);
+  };
+
+  const getCoverDecoration = () => {
+    const style = COVER_STYLES.find(s => s.id === coverStyle);
+    return style ? style.decoration : '✿';
+  };
 
   const fetchEntries = async () => {
     try {
