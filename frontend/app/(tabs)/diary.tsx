@@ -186,15 +186,17 @@ export default function DiaryScreen() {
       }
       // Fallback to local storage
       const savedColor = await AsyncStorage.getItem('diaryCoverColor');
-      const savedStyle = await AsyncStorage.getItem('diaryCoverStyle');
+      const savedDesign = await AsyncStorage.getItem('diaryCoverDesign');
+      const savedDecoration = await AsyncStorage.getItem('diaryCoverDecoration');
       if (savedColor) setCoverColor(savedColor);
-      if (savedStyle) setCoverStyle(savedStyle);
+      if (savedDesign) setCoverDesign(savedDesign);
+      if (savedDecoration) setCoverDecoration(savedDecoration);
     } catch (e) {
       console.log('Failed to load cover settings:', e);
     }
   };
 
-  const saveCoverSettings = async (color: string, style: string) => {
+  const saveCoverSettings = async (color: string, design: string, decoration: string) => {
     try {
       // Save to backend
       if (token) {
@@ -204,12 +206,13 @@ export default function DiaryScreen() {
             'Content-Type': 'application/json',
             Authorization: `Bearer ${token}`,
           },
-          body: JSON.stringify({ cover_color: color, cover_style: style }),
+          body: JSON.stringify({ cover_color: color, cover_design: design, cover_decoration: decoration }),
         });
       }
       // Also save locally as backup
       await AsyncStorage.setItem('diaryCoverColor', color);
-      await AsyncStorage.setItem('diaryCoverStyle', style);
+      await AsyncStorage.setItem('diaryCoverDesign', design);
+      await AsyncStorage.setItem('diaryCoverDecoration', decoration);
     } catch (e) {
       console.log('Failed to save cover settings:', e);
     }
@@ -217,17 +220,26 @@ export default function DiaryScreen() {
 
   const handleCoverColorChange = (color: string) => {
     setCoverColor(color);
-    saveCoverSettings(color, coverStyle);
+    saveCoverSettings(color, coverDesign, coverDecoration);
   };
 
-  const handleCoverStyleChange = (style: string) => {
-    setCoverStyle(style);
-    saveCoverSettings(coverColor, style);
+  const handleCoverDesignChange = (design: string) => {
+    setCoverDesign(design);
+    saveCoverSettings(coverColor, design, coverDecoration);
+  };
+
+  const handleCoverDecorationChange = (decoration: string) => {
+    setCoverDecoration(decoration);
+    saveCoverSettings(coverColor, coverDesign, decoration);
   };
 
   const getCoverDecoration = () => {
-    const style = COVER_DECORATIONS.find(s => s.id === coverStyle);
-    return style ? style.decoration : '✿';
+    const dec = COVER_DECORATIONS.find(d => d.id === coverDecoration);
+    return dec ? dec.decoration : '✿';
+  };
+
+  const getCurrentDesign = () => {
+    return COVER_DESIGNS.find(d => d.id === coverDesign) || COVER_DESIGNS[0];
   };
 
   const fetchEntries = async () => {
