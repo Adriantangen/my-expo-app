@@ -150,7 +150,7 @@ export default function DiaryScreen() {
   
   // Cover customization state
   const [coverColor, setCoverColor] = useState(COVER_COLORS[3].color); // Default brown
-  const [coverStyle, setCoverStyle] = useState(COVER_STYLES[0].id); // Default classic
+  const [coverStyle, setCoverStyle] = useState(COVER_DECORATIONS[0].id); // Default classic
   const [showCoverCustomize, setShowCoverCustomize] = useState(false);
   
   // Write state
