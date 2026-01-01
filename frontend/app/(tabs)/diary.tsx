@@ -414,40 +414,119 @@ export default function DiaryScreen() {
     return (
       <SafeAreaView style={styles.container} edges={['top']}>
         <View style={styles.coverContainer}>
+          {/* Customize button */}
+          <TouchableOpacity 
+            style={styles.customizeButton}
+            onPress={() => setShowCoverCustomize(true)}
+          >
+            <Ionicons name="color-palette-outline" size={22} color="#666" />
+          </TouchableOpacity>
+
           {/* Book Cover */}
           <TouchableOpacity 
-            style={styles.bookCover} 
+            style={[styles.bookCover, { backgroundColor: coverColor }]} 
             onPress={() => setCurrentView('calendar')}
             activeOpacity={0.9}
           >
             {/* Decorative border */}
-            <View style={styles.coverBorder}>
+            <View style={[styles.coverBorder, { borderColor: 'rgba(255,255,255,0.3)' }]}>
               {/* Decorative corners */}
-              <View style={[styles.coverCorner, styles.cornerTopLeft]} />
-              <View style={[styles.coverCorner, styles.cornerTopRight]} />
-              <View style={[styles.coverCorner, styles.cornerBottomLeft]} />
-              <View style={[styles.coverCorner, styles.cornerBottomRight]} />
+              <View style={[styles.coverCorner, styles.cornerTopLeft, { borderColor: 'rgba(255,255,255,0.4)' }]} />
+              <View style={[styles.coverCorner, styles.cornerTopRight, { borderColor: 'rgba(255,255,255,0.4)' }]} />
+              <View style={[styles.coverCorner, styles.cornerBottomLeft, { borderColor: 'rgba(255,255,255,0.4)' }]} />
+              <View style={[styles.coverCorner, styles.cornerBottomRight, { borderColor: 'rgba(255,255,255,0.4)' }]} />
               
               {/* Title */}
               <View style={styles.coverTitleArea}>
-                <Text style={styles.coverTitle}>Dagbok</Text>
-                <View style={styles.coverLine} />
-                <Text style={styles.coverYear}>{new Date().getFullYear()}</Text>
+                <Text style={[styles.coverTitle, { color: 'rgba(255,255,255,0.95)' }]}>Dagbok</Text>
+                <View style={[styles.coverLine, { backgroundColor: 'rgba(255,255,255,0.4)' }]} />
+                <Text style={[styles.coverYear, { color: 'rgba(255,255,255,0.8)' }]}>{new Date().getFullYear()}</Text>
               </View>
               
               {/* Decorative element */}
               <View style={styles.coverDecoration}>
-                <Text style={styles.coverDecorationText}>✿</Text>
+                <Text style={[styles.coverDecorationText, { color: 'rgba(255,255,255,0.5)' }]}>{getCoverDecoration()}</Text>
               </View>
             </View>
             
             {/* Book spine effect */}
-            <View style={styles.bookSpine} />
+            <View style={[styles.bookSpine, { backgroundColor: 'rgba(0,0,0,0.2)' }]} />
           </TouchableOpacity>
           
           {/* Hint text */}
           <Text style={styles.coverHint}>Trykk for å åpne</Text>
         </View>
+
+        {/* Cover Customization Modal */}
+        <Modal
+          visible={showCoverCustomize}
+          transparent
+          animationType="slide"
+          onRequestClose={() => setShowCoverCustomize(false)}
+        >
+          <View style={styles.customizeOverlay}>
+            <View style={styles.customizeModal}>
+              <View style={styles.customizeHeader}>
+                <Text style={styles.customizeTitle}>Tilpass dagboken</Text>
+                <TouchableOpacity onPress={() => setShowCoverCustomize(false)}>
+                  <Ionicons name="close" size={24} color="#333" />
+                </TouchableOpacity>
+              </View>
+
+              <ScrollView showsVerticalScrollIndicator={false}>
+                {/* Color selection */}
+                <Text style={styles.customizeLabel}>Farge</Text>
+                <View style={styles.colorGrid}>
+                  {COVER_COLORS.map((c) => (
+                    <TouchableOpacity
+                      key={c.id}
+                      style={[
+                        styles.colorOption,
+                        { backgroundColor: c.color },
+                        coverColor === c.color && styles.colorOptionSelected,
+                      ]}
+                      onPress={() => handleCoverColorChange(c.color)}
+                    >
+                      {coverColor === c.color && (
+                        <Ionicons name="checkmark" size={20} color="#fff" />
+                      )}
+                    </TouchableOpacity>
+                  ))}
+                </View>
+
+                {/* Style selection */}
+                <Text style={styles.customizeLabel}>Stil</Text>
+                <View style={styles.styleGrid}>
+                  {COVER_STYLES.map((s) => (
+                    <TouchableOpacity
+                      key={s.id}
+                      style={[
+                        styles.styleOption,
+                        coverStyle === s.id && styles.styleOptionSelected,
+                      ]}
+                      onPress={() => handleCoverStyleChange(s.id)}
+                    >
+                      <Text style={styles.styleDecoration}>{s.decoration}</Text>
+                      <Text style={[
+                        styles.styleName,
+                        coverStyle === s.id && styles.styleNameSelected,
+                      ]}>{s.name}</Text>
+                    </TouchableOpacity>
+                  ))}
+                </View>
+
+                {/* Preview */}
+                <Text style={styles.customizeLabel}>Forhåndsvisning</Text>
+                <View style={styles.previewContainer}>
+                  <View style={[styles.previewBook, { backgroundColor: coverColor }]}>
+                    <Text style={styles.previewTitle}>Dagbok</Text>
+                    <Text style={styles.previewDecoration}>{getCoverDecoration()}</Text>
+                  </View>
+                </View>
+              </ScrollView>
+            </View>
+          </View>
+        </Modal>
       </SafeAreaView>
     );
   }
