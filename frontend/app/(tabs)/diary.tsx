@@ -541,7 +541,7 @@ export default function DiaryScreen() {
                 {/* Style selection */}
                 <Text style={styles.customizeLabel}>Stil</Text>
                 <View style={styles.styleGrid}>
-                  {COVER_STYLES.map((s) => (
+                  {COVER_DECORATIONS.map((s) => (
                     <TouchableOpacity
                       key={s.id}
                       style={[
