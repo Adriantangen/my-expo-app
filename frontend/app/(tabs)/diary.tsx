@@ -1,4 +1,4 @@
-import React, { useState, useCallback, useMemo } from 'react';
+import React, { useState, useCallback, useMemo, useEffect } from 'react';
 import {
   View,
   Text,
@@ -14,6 +14,7 @@ import {
   Image,
   Alert,
   Animated,
+  Modal,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from 'expo-router';
@@ -21,6 +22,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import * as ImagePicker from 'expo-image-picker';
 import { useAuth } from '../../src/context/AuthContext';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 const { width: SCREEN_WIDTH, height: SCREEN_HEIGHT } = Dimensions.get('window');
@@ -36,6 +38,32 @@ interface DiaryEntry {
   background_color?: string;
   created_at: string;
 }
+
+// Cover colors for the diary
+const COVER_COLORS = [
+  { id: 'burgundy', color: '#722F37', name: 'Burgunder' },
+  { id: 'forest', color: '#228B22', name: 'Skoggrønn' },
+  { id: 'navy', color: '#1C3A5F', name: 'Marine' },
+  { id: 'brown', color: '#5D4037', name: 'Brun' },
+  { id: 'purple', color: '#4A235A', name: 'Lilla' },
+  { id: 'teal', color: '#1A5F5A', name: 'Turkis' },
+  { id: 'rose', color: '#8B4557', name: 'Rosa' },
+  { id: 'midnight', color: '#191970', name: 'Midnatt' },
+  { id: 'olive', color: '#556B2F', name: 'Oliven' },
+  { id: 'rust', color: '#8B4513', name: 'Rust' },
+];
+
+// Cover styles/designs
+const COVER_STYLES = [
+  { id: 'classic', name: 'Klassisk', decoration: '✿' },
+  { id: 'elegant', name: 'Elegant', decoration: '❧' },
+  { id: 'heart', name: 'Hjerte', decoration: '♡' },
+  { id: 'star', name: 'Stjerne', decoration: '✦' },
+  { id: 'leaf', name: 'Blad', decoration: '❦' },
+  { id: 'diamond', name: 'Diamant', decoration: '◇' },
+  { id: 'simple', name: 'Enkel', decoration: '—' },
+  { id: 'sun', name: 'Sol', decoration: '☀' },
+];
 
 // Background colors for entries
 const ENTRY_COLORS = [
