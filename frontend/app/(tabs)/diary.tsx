@@ -1073,27 +1073,28 @@ const styles = StyleSheet.create({
   styleGrid: {
     flexDirection: 'row',
     flexWrap: 'wrap',
-    gap: 10,
+    gap: 8,
   },
   styleOption: {
-    paddingHorizontal: 16,
-    paddingVertical: 12,
+    width: '23%',
+    paddingVertical: 10,
     backgroundColor: '#f5f5f5',
-    borderRadius: 12,
+    borderRadius: 10,
     alignItems: 'center',
     borderWidth: 2,
     borderColor: 'transparent',
+    marginBottom: 4,
   },
   styleOptionSelected: {
     borderColor: '#5D4037',
     backgroundColor: '#FFF3E0',
   },
   styleDecoration: {
-    fontSize: 24,
-    marginBottom: 4,
+    fontSize: 22,
+    marginBottom: 2,
   },
   styleName: {
-    fontSize: 12,
+    fontSize: 10,
     color: '#666',
   },
   styleNameSelected: {
