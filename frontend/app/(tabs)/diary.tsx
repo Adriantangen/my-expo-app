@@ -224,7 +224,7 @@ export default function DiaryScreen() {
   };
 
   const getCoverDecoration = () => {
-    const style = COVER_STYLES.find(s => s.id === coverStyle);
+    const style = COVER_DECORATIONS.find(s => s.id === coverStyle);
     return style ? style.decoration : '✿';
   };
 
