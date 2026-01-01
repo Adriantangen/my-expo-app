@@ -150,7 +150,8 @@ export default function DiaryScreen() {
   
   // Cover customization state
   const [coverColor, setCoverColor] = useState(COVER_COLORS[3].color); // Default brown
-  const [coverStyle, setCoverStyle] = useState(COVER_DECORATIONS[0].id); // Default classic
+  const [coverDesign, setCoverDesign] = useState(COVER_DESIGNS[0].id); // Default classic design
+  const [coverDecoration, setCoverDecoration] = useState(COVER_DECORATIONS[0].id); // Default decoration
   const [showCoverCustomize, setShowCoverCustomize] = useState(false);
   
   // Write state
@@ -178,7 +179,8 @@ export default function DiaryScreen() {
         if (response.ok) {
           const data = await response.json();
           if (data.cover_color) setCoverColor(data.cover_color);
-          if (data.cover_style) setCoverStyle(data.cover_style);
+          if (data.cover_design) setCoverDesign(data.cover_design);
+          if (data.cover_decoration) setCoverDecoration(data.cover_decoration);
           return;
         }
       }
