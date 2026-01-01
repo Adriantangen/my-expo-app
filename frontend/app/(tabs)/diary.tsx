@@ -39,30 +39,60 @@ interface DiaryEntry {
   created_at: string;
 }
 
-// Cover colors for the diary
+// Cover colors for the diary - 20 colors
 const COVER_COLORS = [
+  // Classic colors
   { id: 'burgundy', color: '#722F37', name: 'Burgunder' },
-  { id: 'forest', color: '#228B22', name: 'Skoggrønn' },
   { id: 'navy', color: '#1C3A5F', name: 'Marine' },
   { id: 'brown', color: '#5D4037', name: 'Brun' },
+  { id: 'forest', color: '#228B22', name: 'Skoggrønn' },
+  { id: 'black', color: '#1A1A1A', name: 'Sort' },
+  // Rich colors
   { id: 'purple', color: '#4A235A', name: 'Lilla' },
   { id: 'teal', color: '#1A5F5A', name: 'Turkis' },
   { id: 'rose', color: '#8B4557', name: 'Rosa' },
   { id: 'midnight', color: '#191970', name: 'Midnatt' },
   { id: 'olive', color: '#556B2F', name: 'Oliven' },
+  // Warm colors
   { id: 'rust', color: '#8B4513', name: 'Rust' },
+  { id: 'terracotta', color: '#C35831', name: 'Terrakotta' },
+  { id: 'caramel', color: '#8B6914', name: 'Karamell' },
+  { id: 'wine', color: '#5E2750', name: 'Vin' },
+  { id: 'coral', color: '#CD5C5C', name: 'Korall' },
+  // Cool colors
+  { id: 'slate', color: '#4A5568', name: 'Skifergrå' },
+  { id: 'ocean', color: '#2E4A62', name: 'Hav' },
+  { id: 'plum', color: '#6B3A6B', name: 'Plomme' },
+  { id: 'sage', color: '#4A6741', name: 'Salvie' },
+  { id: 'charcoal', color: '#36454F', name: 'Kull' },
 ];
 
-// Cover styles/designs
+// Cover styles/designs - 20 designs
 const COVER_STYLES = [
+  // Floral
   { id: 'classic', name: 'Klassisk', decoration: '✿' },
-  { id: 'elegant', name: 'Elegant', decoration: '❧' },
-  { id: 'heart', name: 'Hjerte', decoration: '♡' },
-  { id: 'star', name: 'Stjerne', decoration: '✦' },
+  { id: 'rose', name: 'Rose', decoration: '❀' },
+  { id: 'tulip', name: 'Tulipan', decoration: '🌷' },
+  { id: 'lotus', name: 'Lotus', decoration: '❁' },
+  // Nature
   { id: 'leaf', name: 'Blad', decoration: '❦' },
-  { id: 'diamond', name: 'Diamant', decoration: '◇' },
-  { id: 'simple', name: 'Enkel', decoration: '—' },
+  { id: 'tree', name: 'Tre', decoration: '🌳' },
   { id: 'sun', name: 'Sol', decoration: '☀' },
+  { id: 'moon', name: 'Måne', decoration: '☾' },
+  { id: 'star', name: 'Stjerne', decoration: '✦' },
+  { id: 'snowflake', name: 'Snøfnugg', decoration: '❄' },
+  // Symbols
+  { id: 'heart', name: 'Hjerte', decoration: '♡' },
+  { id: 'diamond', name: 'Diamant', decoration: '◇' },
+  { id: 'crown', name: 'Krone', decoration: '♕' },
+  { id: 'butterfly', name: 'Sommerfugl', decoration: '🦋' },
+  { id: 'feather', name: 'Fjær', decoration: '🪶' },
+  // Elegant
+  { id: 'elegant', name: 'Elegant', decoration: '❧' },
+  { id: 'flourish', name: 'Dekor', decoration: '❈' },
+  { id: 'ornament', name: 'Ornament', decoration: '❋' },
+  { id: 'simple', name: 'Enkel', decoration: '—' },
+  { id: 'dots', name: 'Prikker', decoration: '⁂' },
 ];
 
 // Background colors for entries
