@@ -2193,7 +2193,8 @@ async def get_premium_status(current_user: User = Depends(require_auth)):
 
 class DiarySettings(BaseModel):
     cover_color: Optional[str] = None
-    cover_style: Optional[str] = None
+    cover_design: Optional[str] = None
+    cover_decoration: Optional[str] = None
 
 @api_router.get("/user/diary-settings")
 async def get_diary_settings(current_user: User = Depends(require_auth)):
@@ -2204,7 +2205,8 @@ async def get_diary_settings(current_user: User = Depends(require_auth)):
     
     return {
         "cover_color": user_doc.get("diary_cover_color"),
-        "cover_style": user_doc.get("diary_cover_style")
+        "cover_design": user_doc.get("diary_cover_design"),
+        "cover_decoration": user_doc.get("diary_cover_decoration")
     }
 
 @api_router.put("/user/diary-settings")
@@ -2213,8 +2215,10 @@ async def update_diary_settings(settings: DiarySettings, current_user: User = De
     update_data = {}
     if settings.cover_color is not None:
         update_data["diary_cover_color"] = settings.cover_color
-    if settings.cover_style is not None:
-        update_data["diary_cover_style"] = settings.cover_style
+    if settings.cover_design is not None:
+        update_data["diary_cover_design"] = settings.cover_design
+    if settings.cover_decoration is not None:
+        update_data["diary_cover_decoration"] = settings.cover_decoration
     
     if update_data:
         await db.users.update_one(
