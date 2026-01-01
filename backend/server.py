@@ -2189,6 +2189,41 @@ async def get_premium_status(current_user: User = Depends(require_auth)):
         "is_admin": user_doc.get("is_admin", False) or current_user.email in ADMIN_EMAILS
     }
 
+# ==================== DIARY SETTINGS ====================
+
+class DiarySettings(BaseModel):
+    cover_color: Optional[str] = None
+    cover_style: Optional[str] = None
+
+@api_router.get("/user/diary-settings")
+async def get_diary_settings(current_user: User = Depends(require_auth)):
+    """Get user's diary customization settings"""
+    user_doc = await db.users.find_one({"user_id": current_user.user_id})
+    if not user_doc:
+        raise HTTPException(status_code=404, detail="User not found")
+    
+    return {
+        "cover_color": user_doc.get("diary_cover_color"),
+        "cover_style": user_doc.get("diary_cover_style")
+    }
+
+@api_router.put("/user/diary-settings")
+async def update_diary_settings(settings: DiarySettings, current_user: User = Depends(require_auth)):
+    """Update user's diary customization settings"""
+    update_data = {}
+    if settings.cover_color is not None:
+        update_data["diary_cover_color"] = settings.cover_color
+    if settings.cover_style is not None:
+        update_data["diary_cover_style"] = settings.cover_style
+    
+    if update_data:
+        await db.users.update_one(
+            {"user_id": current_user.user_id},
+            {"$set": update_data}
+        )
+    
+    return {"success": True}
+
 # ==================== ROOT ====================
 
 @api_router.get("/")
