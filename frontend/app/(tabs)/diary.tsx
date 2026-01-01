@@ -1233,32 +1233,290 @@ const styles = StyleSheet.create({
     color: '#5D4037',
     fontWeight: '600',
   },
-  previewContainer: {
-    alignItems: 'center',
-    marginTop: 8,
-    marginBottom: 24,
+  // Design selection styles
+  designScroll: {
+    marginBottom: 8,
   },
-  previewBook: {
-    width: 100,
-    height: 140,
+  designOption: {
+    width: 70,
+    height: 90,
+    borderRadius: 6,
+    marginRight: 10,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderWidth: 3,
+    borderColor: 'transparent',
+  },
+  designOptionSelected: {
+    borderColor: '#FFD700',
+  },
+  designPreviewText: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: 'rgba(255,255,255,0.9)',
+    marginBottom: 4,
+  },
+  designName: {
+    fontSize: 9,
+    color: 'rgba(255,255,255,0.8)',
+    textAlign: 'center',
+  },
+  // Modern design styles
+  modernCoverContent: {
+    flex: 1,
+    justifyContent: 'flex-start',
+    alignItems: 'center',
+    paddingTop: 40,
+  },
+  modernTitle: {
+    fontSize: 28,
+    fontWeight: '300',
+    color: 'rgba(255,255,255,0.95)',
+    letterSpacing: 8,
+  },
+  modernLine: {
+    width: 60,
+    height: 1,
+    backgroundColor: 'rgba(255,255,255,0.4)',
+    marginVertical: 12,
+  },
+  modernYear: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.6)',
+    letterSpacing: 4,
+  },
+  modernDecoration: {
+    position: 'absolute',
+    bottom: 40,
+    fontSize: 40,
+    color: 'rgba(255,255,255,0.3)',
+  },
+  // Vintage design styles
+  vintageBorder: {
+    flex: 1,
+    margin: 15,
+    borderWidth: 2,
+    borderColor: 'rgba(255,255,255,0.3)',
+    borderRadius: 8,
+    padding: 8,
+  },
+  vintageInnerBorder: {
+    flex: 1,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.2)',
+    borderStyle: 'dashed',
     borderRadius: 4,
     justifyContent: 'center',
     alignItems: 'center',
-    shadowColor: '#000',
-    shadowOffset: { width: 2, height: 2 },
-    shadowOpacity: 0.2,
-    shadowRadius: 4,
-    elevation: 4,
   },
-  previewTitle: {
+  vintageTitle: {
+    fontSize: 22,
+    fontStyle: 'italic',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  vintageDecoration: {
+    fontSize: 30,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  vintageYear: {
     fontSize: 14,
+    color: 'rgba(255,255,255,0.6)',
+  },
+  // Minimal design styles
+  minimalContent: {
+    flex: 1,
+    justifyContent: 'space-between',
+  },
+  minimalTop: {
+    flex: 1,
+  },
+  minimalBottom: {
+    padding: 20,
+    alignItems: 'flex-start',
+  },
+  minimalTitle: {
+    fontSize: 18,
+    fontWeight: '300',
+    color: 'rgba(255,255,255,0.9)',
+    textTransform: 'lowercase',
+  },
+  minimalDecoration: {
+    fontSize: 20,
+    color: 'rgba(255,255,255,0.4)',
+    marginTop: 8,
+  },
+  // Elegant design styles
+  elegantBorder: {
+    flex: 1,
+    margin: 20,
+    borderWidth: 1,
+    borderColor: 'rgba(255,215,0,0.5)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    position: 'relative',
+  },
+  elegantCorner1: { position: 'absolute', top: -5, left: -5, width: 20, height: 20, borderTopWidth: 2, borderLeftWidth: 2, borderColor: 'rgba(255,215,0,0.6)' },
+  elegantCorner2: { position: 'absolute', top: -5, right: -5, width: 20, height: 20, borderTopWidth: 2, borderRightWidth: 2, borderColor: 'rgba(255,215,0,0.6)' },
+  elegantCorner3: { position: 'absolute', bottom: -5, left: -5, width: 20, height: 20, borderBottomWidth: 2, borderLeftWidth: 2, borderColor: 'rgba(255,215,0,0.6)' },
+  elegantCorner4: { position: 'absolute', bottom: -5, right: -5, width: 20, height: 20, borderBottomWidth: 2, borderRightWidth: 2, borderColor: 'rgba(255,215,0,0.6)' },
+  elegantTitle: {
+    fontSize: 24,
+    fontWeight: '600',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  elegantDecoration: {
+    fontSize: 28,
+    color: 'rgba(255,215,0,0.6)',
+    marginVertical: 10,
+  },
+  elegantYear: {
+    fontSize: 12,
+    color: 'rgba(255,255,255,0.6)',
+  },
+  // Romantic design styles
+  romanticContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  romanticDecoTop: {
+    fontSize: 16,
+    color: 'rgba(255,255,255,0.4)',
+    letterSpacing: 8,
+    marginBottom: 20,
+  },
+  romanticTitle: {
+    fontSize: 26,
+    fontStyle: 'italic',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  romanticDecoration: {
+    fontSize: 40,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 15,
+  },
+  romanticDecoBottom: {
+    fontSize: 16,
+    color: 'rgba(255,255,255,0.4)',
+    letterSpacing: 8,
+    marginTop: 20,
+  },
+  // Nature design styles
+  natureContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  natureDecoTop: {
+    fontSize: 18,
+    color: 'rgba(255,255,255,0.5)',
+    marginBottom: 15,
+  },
+  natureTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  natureDecoration: {
+    fontSize: 36,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  natureYear: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.6)',
+    marginTop: 10,
+  },
+  // Geometric design styles
+  geoBorder: {
+    flex: 1,
+    margin: 20,
+    borderWidth: 3,
+    borderColor: 'rgba(255,255,255,0.3)',
+  },
+  geoInner: {
+    flex: 1,
+    margin: 8,
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.2)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  geoTitle: {
+    fontSize: 20,
     fontWeight: '700',
     color: 'rgba(255,255,255,0.95)',
-    marginBottom: 8,
+    letterSpacing: 6,
   },
-  previewDecoration: {
-    fontSize: 20,
+  geoDecoration: {
+    fontSize: 30,
     color: 'rgba(255,255,255,0.5)',
+    marginVertical: 12,
+  },
+  geoYear: {
+    fontSize: 12,
+    color: 'rgba(255,255,255,0.6)',
+    letterSpacing: 4,
+  },
+  // Stars design styles
+  starsContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  starsTop: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.5)',
+    letterSpacing: 4,
+    marginBottom: 20,
+  },
+  starsTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  starsDecoration: {
+    fontSize: 40,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 15,
+  },
+  starsBottom: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.5)',
+    letterSpacing: 4,
+    marginTop: 20,
+  },
+  // Floral design styles
+  floralBorder: {
+    flex: 1,
+    margin: 15,
+    borderWidth: 2,
+    borderColor: 'rgba(255,255,255,0.3)',
+    borderRadius: 12,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  floralCorners: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.4)',
+    letterSpacing: 8,
+    marginBottom: 15,
+  },
+  floralTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  floralDecoration: {
+    fontSize: 36,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  floralYear: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.6)',
+    marginTop: 10,
   },
 
   // ============ DIARY PAGE STYLES ============
