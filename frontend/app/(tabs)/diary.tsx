@@ -469,6 +469,120 @@ export default function DiaryScreen() {
 
   // ============ COVER VIEW ============
   if (currentView === 'cover') {
+    const design = getCurrentDesign();
+    
+    // Render different cover designs
+    const renderCoverContent = () => {
+      switch (design.id) {
+        case 'modern':
+          return (
+            <>
+              <View style={styles.modernCoverContent}>
+                <Text style={styles.modernTitle}>DAGBOK</Text>
+                <View style={styles.modernLine} />
+                <Text style={styles.modernYear}>{new Date().getFullYear()}</Text>
+              </View>
+              <Text style={styles.modernDecoration}>{getCoverDecoration()}</Text>
+            </>
+          );
+        case 'vintage':
+          return (
+            <View style={styles.vintageBorder}>
+              <View style={styles.vintageInnerBorder}>
+                <Text style={styles.vintageTitle}>~ Dagbok ~</Text>
+                <Text style={styles.vintageDecoration}>{getCoverDecoration()}</Text>
+                <Text style={styles.vintageYear}>{new Date().getFullYear()}</Text>
+              </View>
+            </View>
+          );
+        case 'minimal':
+          return (
+            <View style={styles.minimalContent}>
+              <View style={styles.minimalTop} />
+              <View style={styles.minimalBottom}>
+                <Text style={styles.minimalTitle}>dagbok</Text>
+                <Text style={styles.minimalDecoration}>{getCoverDecoration()}</Text>
+              </View>
+            </View>
+          );
+        case 'elegant':
+          return (
+            <View style={styles.elegantBorder}>
+              <View style={styles.elegantCorner1} />
+              <View style={styles.elegantCorner2} />
+              <View style={styles.elegantCorner3} />
+              <View style={styles.elegantCorner4} />
+              <Text style={styles.elegantTitle}>Dagbok</Text>
+              <Text style={styles.elegantDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.elegantYear}>{new Date().getFullYear()}</Text>
+            </View>
+          );
+        case 'romantic':
+          return (
+            <View style={styles.romanticContent}>
+              <Text style={styles.romanticDecoTop}>♡ ♡ ♡</Text>
+              <Text style={styles.romanticTitle}>Dagbok</Text>
+              <Text style={styles.romanticDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.romanticDecoBottom}>♡ ♡ ♡</Text>
+            </View>
+          );
+        case 'nature':
+          return (
+            <View style={styles.natureContent}>
+              <Text style={styles.natureDecoTop}>🌿 ✿ 🌿</Text>
+              <Text style={styles.natureTitle}>Dagbok</Text>
+              <Text style={styles.natureDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.natureYear}>{new Date().getFullYear()}</Text>
+            </View>
+          );
+        case 'geometric':
+          return (
+            <View style={styles.geoBorder}>
+              <View style={styles.geoInner}>
+                <Text style={styles.geoTitle}>DAGBOK</Text>
+                <Text style={styles.geoDecoration}>{getCoverDecoration()}</Text>
+                <Text style={styles.geoYear}>{new Date().getFullYear()}</Text>
+              </View>
+            </View>
+          );
+        case 'stars':
+          return (
+            <View style={styles.starsContent}>
+              <Text style={styles.starsTop}>✦ ✧ ✦ ✧ ✦</Text>
+              <Text style={styles.starsTitle}>Dagbok</Text>
+              <Text style={styles.starsDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.starsBottom}>✦ ✧ ✦ ✧ ✦</Text>
+            </View>
+          );
+        case 'floral':
+          return (
+            <View style={styles.floralBorder}>
+              <Text style={styles.floralCorners}>❀ ❀ ❀ ❀</Text>
+              <Text style={styles.floralTitle}>Dagbok</Text>
+              <Text style={styles.floralDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.floralYear}>{new Date().getFullYear()}</Text>
+            </View>
+          );
+        default: // classic
+          return (
+            <View style={[styles.coverBorder, { borderColor: 'rgba(255,255,255,0.3)' }]}>
+              <View style={[styles.coverCorner, styles.cornerTopLeft, { borderColor: 'rgba(255,255,255,0.4)' }]} />
+              <View style={[styles.coverCorner, styles.cornerTopRight, { borderColor: 'rgba(255,255,255,0.4)' }]} />
+              <View style={[styles.coverCorner, styles.cornerBottomLeft, { borderColor: 'rgba(255,255,255,0.4)' }]} />
+              <View style={[styles.coverCorner, styles.cornerBottomRight, { borderColor: 'rgba(255,255,255,0.4)' }]} />
+              <View style={styles.coverTitleArea}>
+                <Text style={[styles.coverTitle, { color: 'rgba(255,255,255,0.95)' }]}>Dagbok</Text>
+                <View style={[styles.coverLine, { backgroundColor: 'rgba(255,255,255,0.4)' }]} />
+                <Text style={[styles.coverYear, { color: 'rgba(255,255,255,0.8)' }]}>{new Date().getFullYear()}</Text>
+              </View>
+              <View style={styles.coverDecoration}>
+                <Text style={[styles.coverDecorationText, { color: 'rgba(255,255,255,0.5)' }]}>{getCoverDecoration()}</Text>
+              </View>
+            </View>
+          );
+      }
+    };
+
     return (
       <SafeAreaView style={styles.container} edges={['top']}>
         <View style={styles.coverContainer}>
@@ -486,27 +600,7 @@ export default function DiaryScreen() {
             onPress={() => setCurrentView('calendar')}
             activeOpacity={0.9}
           >
-            {/* Decorative border */}
-            <View style={[styles.coverBorder, { borderColor: 'rgba(255,255,255,0.3)' }]}>
-              {/* Decorative corners */}
-              <View style={[styles.coverCorner, styles.cornerTopLeft, { borderColor: 'rgba(255,255,255,0.4)' }]} />
-              <View style={[styles.coverCorner, styles.cornerTopRight, { borderColor: 'rgba(255,255,255,0.4)' }]} />
-              <View style={[styles.coverCorner, styles.cornerBottomLeft, { borderColor: 'rgba(255,255,255,0.4)' }]} />
-              <View style={[styles.coverCorner, styles.cornerBottomRight, { borderColor: 'rgba(255,255,255,0.4)' }]} />
-              
-              {/* Title */}
-              <View style={styles.coverTitleArea}>
-                <Text style={[styles.coverTitle, { color: 'rgba(255,255,255,0.95)' }]}>Dagbok</Text>
-                <View style={[styles.coverLine, { backgroundColor: 'rgba(255,255,255,0.4)' }]} />
-                <Text style={[styles.coverYear, { color: 'rgba(255,255,255,0.8)' }]}>{new Date().getFullYear()}</Text>
-              </View>
-              
-              {/* Decorative element */}
-              <View style={styles.coverDecoration}>
-                <Text style={[styles.coverDecorationText, { color: 'rgba(255,255,255,0.5)' }]}>{getCoverDecoration()}</Text>
-              </View>
-            </View>
-            
+            {renderCoverContent()}
             {/* Book spine effect */}
             <View style={[styles.bookSpine, { backgroundColor: 'rgba(0,0,0,0.2)' }]} />
           </TouchableOpacity>
@@ -532,6 +626,25 @@ export default function DiaryScreen() {
               </View>
 
               <ScrollView showsVerticalScrollIndicator={false}>
+                {/* Design selection */}
+                <Text style={styles.customizeLabel}>Design</Text>
+                <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.designScroll}>
+                  {COVER_DESIGNS.map((d) => (
+                    <TouchableOpacity
+                      key={d.id}
+                      style={[
+                        styles.designOption,
+                        { backgroundColor: coverColor },
+                        coverDesign === d.id && styles.designOptionSelected,
+                      ]}
+                      onPress={() => handleCoverDesignChange(d.id)}
+                    >
+                      <Text style={styles.designPreviewText}>Aa</Text>
+                      <Text style={styles.designName}>{d.name}</Text>
+                    </TouchableOpacity>
+                  ))}
+                </ScrollView>
+
                 {/* Color selection */}
                 <Text style={styles.customizeLabel}>Farge</Text>
                 <View style={styles.colorGrid}>
@@ -552,34 +665,25 @@ export default function DiaryScreen() {
                   ))}
                 </View>
 
-                {/* Style selection */}
-                <Text style={styles.customizeLabel}>Stil</Text>
+                {/* Decoration selection */}
+                <Text style={styles.customizeLabel}>Dekorasjon</Text>
                 <View style={styles.styleGrid}>
                   {COVER_DECORATIONS.map((s) => (
                     <TouchableOpacity
                       key={s.id}
                       style={[
                         styles.styleOption,
-                        coverStyle === s.id && styles.styleOptionSelected,
+                        coverDecoration === s.id && styles.styleOptionSelected,
                       ]}
-                      onPress={() => handleCoverStyleChange(s.id)}
+                      onPress={() => handleCoverDecorationChange(s.id)}
                     >
                       <Text style={styles.styleDecoration}>{s.decoration}</Text>
                       <Text style={[
                         styles.styleName,
-                        coverStyle === s.id && styles.styleNameSelected,
+                        coverDecoration === s.id && styles.styleNameSelected,
                       ]}>{s.name}</Text>
                     </TouchableOpacity>
                   ))}
-                </View>
-
-                {/* Preview */}
-                <Text style={styles.customizeLabel}>Forhåndsvisning</Text>
-                <View style={styles.previewContainer}>
-                  <View style={[styles.previewBook, { backgroundColor: coverColor }]}>
-                    <Text style={styles.previewTitle}>Dagbok</Text>
-                    <Text style={styles.previewDecoration}>{getCoverDecoration()}</Text>
-                  </View>
                 </View>
               </ScrollView>
             </View>
