@@ -222,7 +222,7 @@ export default function GamesScreen() {
     const progress = progressData[categoryId];
     if (!category) return '';
     const answered = progress?.question_ids_answered?.length || 0;
-    return `${answered}/${category.questions.length} fullført`;
+    return `${answered}/${category.questions.length} ${t('completed') || 'fullført'}`;
   };
 
   if (loadingProgress) {
