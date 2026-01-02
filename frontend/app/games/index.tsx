@@ -314,10 +314,9 @@ export default function GamesScreen() {
 
         {/* Tips section */}
         <View style={styles.tipsSection}>
-          <Text style={styles.tipsSectionTitle}>💡 Visste du at...</Text>
+          <Text style={styles.tipsSectionTitle}>💡 {t('didYouKnow') || 'Visste du at...'}</Text>
           <Text style={styles.tipsText}>
-            Å lære om psykisk helse gjør det lettere å forstå både deg selv og andre. 
-            Spillet prioriterer spørsmål du ikke har svart på enda!
+            {t('gamesTip') || 'Å lære om psykisk helse gjør det lettere å forstå både deg selv og andre. Spillet prioriterer spørsmål du ikke har svart på enda!'}
           </Text>
         </View>
       </ScrollView>
