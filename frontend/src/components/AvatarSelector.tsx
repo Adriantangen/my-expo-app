@@ -154,7 +154,7 @@ export default function AvatarSelector({
     if (selectedId) {
       const avatar = AVATAR_STYLES.find(a => a.id === selectedId);
       if (avatar) {
-        const avatarUrl = getAvatarUrl(avatar.seed, avatar.style, 256);
+        const avatarUrl = getAvatarUrl({ ...avatar }, 256);
         onSelectAvatar(selectedId, avatarUrl);
       }
     }
