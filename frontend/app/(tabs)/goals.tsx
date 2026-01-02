@@ -1223,6 +1223,68 @@ const styles = StyleSheet.create({
     color: colors.accent.primary,
     fontWeight: typography.weights.semibold,
   },
+  // Duration toggle
+  durationToggle: {
+    flexDirection: 'row',
+    backgroundColor: colors.background.secondary,
+    borderRadius: borderRadius.md,
+    padding: 4,
+    marginBottom: spacing.md,
+  },
+  durationToggleOption: {
+    flex: 1,
+    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.md,
+    borderRadius: borderRadius.sm,
+    alignItems: 'center',
+  },
+  durationToggleOptionActive: {
+    backgroundColor: colors.background.card,
+    ...shadows.sm,
+  },
+  durationToggleText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.tertiary,
+  },
+  durationToggleTextActive: {
+    color: colors.accent.primary,
+    fontWeight: typography.weights.semibold,
+  },
+  // Custom duration
+  customDurationContainer: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.md,
+    padding: spacing.base,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+  },
+  customDurationInputRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.md,
+  },
+  customDurationInput: {
+    flex: 1,
+    backgroundColor: colors.background.primary,
+    borderRadius: borderRadius.md,
+    padding: spacing.base,
+    fontSize: typography.sizes.lg,
+    color: colors.text.primary,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+    textAlign: 'center',
+  },
+  customDurationLabel: {
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
+    fontWeight: typography.weights.medium,
+  },
+  customDurationHint: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: spacing.sm,
+    fontStyle: 'italic',
+  },
   // Flexibility note
   flexibilityNote: {
     flexDirection: 'row',
