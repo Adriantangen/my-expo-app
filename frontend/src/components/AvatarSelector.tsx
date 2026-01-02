@@ -117,8 +117,17 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'bw_10', seed: 'sketch10', style: 'notionists' },
 ];
 
-const getAvatarUrl = (seed: string, style: string, size: number = 128) => {
-  return `https://api.dicebear.com/7.x/${style}/png?seed=${seed}&size=${size}&backgroundColor=transparent`;
+const getAvatarUrl = (avatar: AvatarStyle, size: number = 128) => {
+  let url = `https://api.dicebear.com/7.x/${avatar.style}/png?seed=${avatar.seed}&size=${size}&backgroundColor=transparent`;
+  
+  if (avatar.skinColor) {
+    url += `&skinColor=${avatar.skinColor}`;
+  }
+  if (avatar.hairColor) {
+    url += `&hairColor=${avatar.hairColor}`;
+  }
+  
+  return url;
 };
 
 interface AvatarSelectorProps {
