@@ -321,6 +321,8 @@ export default function GoalsScreen() {
     setNewGoalDescription('');
     setSelectedCategory('personal');
     setNewGoalDuration(null);
+    setCustomDuration('');
+    setUseCustomDuration(false);
     setNewGoalFrequency(null);
   };
 
