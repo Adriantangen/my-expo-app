@@ -871,25 +871,84 @@ export default function GoalsScreen() {
 
               {/* Duration Selection */}
               <Text style={styles.inputLabel}>{t('goalDuration') || 'Varighet (valgfritt)'}</Text>
-              <View style={styles.durationSelector}>
-                {DURATION_OPTIONS.map((option) => (
-                  <TouchableOpacity
-                    key={option.id}
-                    style={[
-                      styles.durationOption,
-                      newGoalDuration === option.id && styles.durationOptionActive,
-                    ]}
-                    onPress={() => setNewGoalDuration(newGoalDuration === option.id ? null : option.id)}
-                  >
-                    <Text style={[
-                      styles.durationOptionText,
-                      newGoalDuration === option.id && styles.durationOptionTextActive,
-                    ]}>
-                      {option.label}
-                    </Text>
-                  </TouchableOpacity>
-                ))}
+              
+              {/* Toggle between quick options and custom */}
+              <View style={styles.durationToggle}>
+                <TouchableOpacity
+                  style={[
+                    styles.durationToggleOption,
+                    !useCustomDuration && styles.durationToggleOptionActive,
+                  ]}
+                  onPress={() => {
+                    setUseCustomDuration(false);
+                    setCustomDuration('');
+                  }}
+                >
+                  <Text style={[
+                    styles.durationToggleText,
+                    !useCustomDuration && styles.durationToggleTextActive,
+                  ]}>
+                    {t('quickOptions') || 'Hurtigvalg'}
+                  </Text>
+                </TouchableOpacity>
+                <TouchableOpacity
+                  style={[
+                    styles.durationToggleOption,
+                    useCustomDuration && styles.durationToggleOptionActive,
+                  ]}
+                  onPress={() => {
+                    setUseCustomDuration(true);
+                    setNewGoalDuration(null);
+                  }}
+                >
+                  <Text style={[
+                    styles.durationToggleText,
+                    useCustomDuration && styles.durationToggleTextActive,
+                  ]}>
+                    {t('customDuration') || 'Egendefinert'}
+                  </Text>
+                </TouchableOpacity>
               </View>
+
+              {!useCustomDuration ? (
+                <View style={styles.durationSelector}>
+                  {QUICK_DURATION_OPTIONS.map((option) => (
+                    <TouchableOpacity
+                      key={option.id}
+                      style={[
+                        styles.durationOption,
+                        newGoalDuration === option.id && styles.durationOptionActive,
+                      ]}
+                      onPress={() => setNewGoalDuration(newGoalDuration === option.id ? null : option.id)}
+                    >
+                      <Text style={[
+                        styles.durationOptionText,
+                        newGoalDuration === option.id && styles.durationOptionTextActive,
+                      ]}>
+                        {option.label}
+                      </Text>
+                    </TouchableOpacity>
+                  ))}
+                </View>
+              ) : (
+                <View style={styles.customDurationContainer}>
+                  <View style={styles.customDurationInputRow}>
+                    <TextInput
+                      style={styles.customDurationInput}
+                      placeholder={t('enterDays') || 'Antall dager'}
+                      placeholderTextColor={colors.text.tertiary}
+                      value={customDuration}
+                      onChangeText={setCustomDuration}
+                      keyboardType="numeric"
+                      maxLength={4}
+                    />
+                    <Text style={styles.customDurationLabel}>{t('days') || 'dager'}</Text>
+                  </View>
+                  <Text style={styles.customDurationHint}>
+                    {t('customDurationHint') || 'Skriv inn antall dager du ønsker å jobbe mot dette målet'}
+                  </Text>
+                </View>
+              )}
 
               {/* Flexibility note */}
               <View style={styles.flexibilityNote}>
