@@ -457,7 +457,7 @@ export const translations = {
     newBadge: "Nytt trofé!",
     
     // Learning Games
-    learningGames: "Lær og lek",
+    learningGames: "Lek og lær",
     learningGamesDesc: "Test kunnskapen din med morsomme quizer!",
     goalCompleted: "Mål fullført!",
     goalProgress: "Fremgang",
@@ -1256,7 +1256,7 @@ export const translations = {
     newBadge: "New Trophy!",
     
     // Learning Games
-    learningGames: "Learn & Play",
+    learningGames: "Play & Learn",
     learningGamesDesc: "Test your knowledge with fun quizzes!",
     
     // Avatar
