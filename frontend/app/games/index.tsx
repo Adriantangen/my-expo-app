@@ -442,9 +442,9 @@ export default function GamesScreen() {
                 <ActivityIndicator size="small" color={colors.accent.primary} style={{ marginBottom: spacing.md }} />
               )}
               <Text style={styles.completeEmoji}>{getScoreEmoji()}</Text>
-              <Text style={styles.completeTitle}>Quiz fullført!</Text>
+              <Text style={styles.completeTitle}>{t('quizComplete') || 'Quiz fullført!'}</Text>
               <Text style={styles.completeScore}>
-                Du fikk {score} av {sessionQuestions.length} riktige
+                {t('youGot') || 'Du fikk'} {score} {t('of') || 'av'} {sessionQuestions.length} {t('correctAnswers') || 'riktige'}
               </Text>
               <View style={styles.completeScoreBar}>
                 <View 
@@ -456,18 +456,18 @@ export default function GamesScreen() {
               </View>
               <Text style={styles.completeMessage}>
                 {score === sessionQuestions.length 
-                  ? "Fantastisk! Du mestrer dette temaet! 🌟"
+                  ? (t('perfectScore') || 'Fantastisk! Du mestrer dette temaet! 🌟')
                   : score >= sessionQuestions.length * 0.8
-                    ? "Imponerende! Du har god kunnskap! 🎯"
+                    ? (t('greatScore') || 'Imponerende! Du har god kunnskap! 🎯')
                     : score >= sessionQuestions.length * 0.5
-                      ? "Bra jobbet! Du er på god vei! 💪"
-                      : "Øvelse gjør mester! Prøv gjerne igjen 📚"}
+                      ? (t('goodScore') || 'Bra jobbet! Du er på god vei! 💪')
+                      : (t('keepTrying') || 'Øvelse gjør mester! Prøv gjerne igjen 📚')}
               </Text>
               
               {/* Progress summary */}
               <View style={styles.progressSummary}>
                 <Text style={styles.progressSummaryText}>
-                  Total fremgang: {getProgressText(selectedCategory.id)}
+                  {t('totalProgress') || 'Total fremgang'}: {getProgressText(selectedCategory.id)}
                 </Text>
               </View>
               
@@ -477,13 +477,13 @@ export default function GamesScreen() {
                   onPress={() => startGame(selectedCategory)}
                 >
                   <Ionicons name="refresh" size={20} color={colors.accent.primary} />
-                  <Text style={styles.retryButtonText}>Spill igjen</Text>
+                  <Text style={styles.retryButtonText}>{t('playAgain') || 'Spill igjen'}</Text>
                 </TouchableOpacity>
                 <TouchableOpacity 
                   style={styles.doneButton}
                   onPress={closeGame}
                 >
-                  <Text style={styles.doneButtonText}>Ferdig</Text>
+                  <Text style={styles.doneButtonText}>{t('done') || 'Ferdig'}</Text>
                 </TouchableOpacity>
               </View>
             </View>
