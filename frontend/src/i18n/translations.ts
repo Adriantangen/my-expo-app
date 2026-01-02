@@ -1254,6 +1254,11 @@ export const translations = {
     seeAll: "All",
     goalDuration: "Duration (optional)",
     goalFlexibilityNote: "Remember: You can always adjust or pause your goal. Focus on progress, not perfection!",
+    quickOptions: "Quick options",
+    customDuration: "Custom",
+    enterDays: "Number of days",
+    days: "days",
+    customDurationHint: "Enter the number of days you want to work towards this goal",
     
     // Badges & Gamification
     yourBadges: "Your Trophies",
