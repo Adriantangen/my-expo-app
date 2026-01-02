@@ -190,11 +190,10 @@ export default function AvatarSelector({
           {selectedId ? (
             <View style={styles.previewContainer}>
               <Image
-                source={{ uri: getAvatarUrl(
-                  AVATAR_STYLES.find(a => a.id === selectedId)?.seed || '',
-                  AVATAR_STYLES.find(a => a.id === selectedId)?.style || 'adventurer',
-                  200
-                )}}
+                source={{ uri: (() => {
+                  const avatar = AVATAR_STYLES.find(a => a.id === selectedId);
+                  return avatar ? getAvatarUrl({ ...avatar }, 200) : '';
+                })()}}
                 style={styles.previewImage}
               />
             </View>
