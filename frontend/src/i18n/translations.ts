@@ -450,6 +450,11 @@ export const translations = {
     seeAll: "Alle",
     goalDuration: "Varighet (valgfritt)",
     goalFlexibilityNote: "Husk: Du kan alltid justere eller pause målet ditt. Fokuser på fremgang, ikke perfeksjon!",
+    quickOptions: "Hurtigvalg",
+    customDuration: "Egendefinert",
+    enterDays: "Antall dager",
+    days: "dager",
+    customDurationHint: "Skriv inn antall dager du ønsker å jobbe mot dette målet",
     
     // Badges & Gamification
     yourBadges: "Dine trofeer",
