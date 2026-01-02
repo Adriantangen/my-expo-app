@@ -222,7 +222,7 @@ export default function AvatarSelector({
                 onPress={() => handleSelect(avatar)}
               >
                 <Image
-                  source={{ uri: getAvatarUrl(avatar.seed, avatar.style, 100) }}
+                  source={{ uri: getAvatarUrl(avatar, 100) }}
                   style={styles.avatarImage}
                 />
                 {selectedId === avatar.id && (
