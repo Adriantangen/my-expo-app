@@ -1333,8 +1333,8 @@ export const translations = {
     gameCategory_selfcare_desc: "Learn how to take care of yourself",
     gameCategory_coping_title: "Coping",
     gameCategory_coping_desc: "Strategies for handling challenges and stress",
-    gameCategory_communication_title: "Communication",
-    gameCategory_communication_desc: "Develop good communication skills",
+    gameCategory_relationships_title: "Relationships",
+    gameCategory_relationships_desc: "Understand and improve your relationships",
     
     // Avatar
     chooseAvatar: "Choose avatar",
