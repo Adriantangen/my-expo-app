@@ -1037,9 +1037,10 @@ const styles = StyleSheet.create({
   centeredModalOverlay: {
     flex: 1,
     backgroundColor: colors.ui.overlay,
-    justifyContent: 'center',
+    justifyContent: 'flex-start',
     alignItems: 'center',
-    padding: spacing.lg,
+    paddingTop: 120,
+    paddingHorizontal: spacing.lg,
   },
   centeredAgeModalContent: {
     backgroundColor: colors.background.card,
