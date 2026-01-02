@@ -47,8 +47,8 @@ const SUGGESTED_GOALS: Record<string, string[]> = {
   personalGrowth: ['personalGrowthGoal1', 'personalGrowthGoal2', 'personalGrowthGoal3', 'personalGrowthGoal4'],
 };
 
-// Duration options for goals
-const DURATION_OPTIONS = [
+// Quick duration options for goals
+const QUICK_DURATION_OPTIONS = [
   { id: 'week', days: 7, label: '1 uke' },
   { id: 'month', days: 30, label: '1 måned' },
   { id: 'quarter', days: 90, label: '3 måneder' },
