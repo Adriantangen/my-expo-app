@@ -251,7 +251,7 @@ export default function GamesScreen() {
         {/* Intro */}
         <View style={styles.introCard}>
           <Text style={styles.introText}>
-            🎮 Lær om psykisk helse gjennom morsomme quizer! Velg en kategori og test kunnskapen din. Progresjonen din lagres automatisk.
+            🎮 {t('gamesIntro') || 'Lær om psykisk helse gjennom morsomme quizer! Velg en kategori og test kunnskapen din. Progresjonen din lagres automatisk.'}
           </Text>
         </View>
 
@@ -261,6 +261,10 @@ export default function GamesScreen() {
             const progressPct = getProgressPercentage(category.id);
             const progressText = getProgressText(category.id);
             const progress = progressData[category.id];
+            
+            // Use translated title and description
+            const translatedTitle = t(`gameCategory_${category.id}_title`) || category.title;
+            const translatedDescription = t(`gameCategory_${category.id}_desc`) || category.description;
             
             return (
               <TouchableOpacity
@@ -273,8 +277,8 @@ export default function GamesScreen() {
                   <Ionicons name={category.icon as any} size={28} color="#FFF" />
                 </View>
                 <View style={styles.categoryContent}>
-                  <Text style={styles.categoryTitle}>{category.title}</Text>
-                  <Text style={styles.categoryDescription}>{category.description}</Text>
+                  <Text style={styles.categoryTitle}>{translatedTitle}</Text>
+                  <Text style={styles.categoryDescription}>{translatedDescription}</Text>
                   
                   {/* Progress bar */}
                   <View style={styles.progressBarContainer}>
