@@ -243,7 +243,7 @@ export default function AvatarSelector({
 export const getAvatarById = (avatarId: string): string | null => {
   const avatar = AVATAR_STYLES.find(a => a.id === avatarId);
   if (avatar) {
-    return getAvatarUrl(avatar.seed, avatar.style, 256);
+    return getAvatarUrl({ ...avatar }, 256);
   }
   return null;
 };
