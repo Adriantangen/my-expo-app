@@ -495,8 +495,8 @@ export const translations = {
     gameCategory_selfcare_desc: "Lær om hvordan du kan ta vare på deg selv",
     gameCategory_coping_title: "Mestring",
     gameCategory_coping_desc: "Strategier for å håndtere utfordringer og stress",
-    gameCategory_communication_title: "Kommunikasjon",
-    gameCategory_communication_desc: "Utvikle gode kommunikasjonsferdigheter",
+    gameCategory_relationships_title: "Relasjoner",
+    gameCategory_relationships_desc: "Forstå og forbedre dine relasjoner",
     
     goalCompleted: "Mål fullført!",
     goalProgress: "Fremgang",
