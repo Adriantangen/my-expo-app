@@ -417,7 +417,7 @@ export default function GamesScreen() {
                         color={selectedAnswer === sessionQuestions[currentQuestion].correct ? "#4CAF50" : "#5DADE2"} 
                       />
                       <Text style={styles.explanationTitle}>
-                        {selectedAnswer === sessionQuestions[currentQuestion].correct ? "Riktig!" : "Lær mer"}
+                        {selectedAnswer === sessionQuestions[currentQuestion].correct ? (t('correct') || 'Riktig!') : (t('learnMore') || 'Lær mer')}
                       </Text>
                     </View>
                     <Text style={styles.explanationText}>
@@ -425,7 +425,7 @@ export default function GamesScreen() {
                     </Text>
                     <TouchableOpacity style={styles.nextButton} onPress={nextQuestion}>
                       <Text style={styles.nextButtonText}>
-                        {currentQuestion < sessionQuestions.length - 1 ? "Neste spørsmål" : "Se resultat"}
+                        {currentQuestion < sessionQuestions.length - 1 ? (t('nextQuestion') || 'Neste spørsmål') : (t('seeResult') || 'Se resultat')}
                       </Text>
                       <Ionicons name="arrow-forward" size={20} color="#FFF" />
                     </TouchableOpacity>
