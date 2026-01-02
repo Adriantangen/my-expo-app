@@ -245,9 +245,18 @@ export default function GoalsScreen() {
   const addGoal = async () => {
     if (!newGoalTitle.trim()) return;
 
-    const durationDays = newGoalDuration 
-      ? DURATION_OPTIONS.find(d => d.id === newGoalDuration)?.days 
-      : undefined;
+    // Calculate duration days - either from quick option or custom input
+    let durationDays: number | undefined;
+    
+    if (useCustomDuration && customDuration.trim()) {
+      // Parse custom duration - user enters text like "2 uker", "45 dager", etc.
+      durationDays = parseInt(customDuration.trim(), 10);
+      if (isNaN(durationDays) || durationDays <= 0) {
+        durationDays = undefined;
+      }
+    } else if (newGoalDuration) {
+      durationDays = QUICK_DURATION_OPTIONS.find(d => d.id === newGoalDuration)?.days;
+    }
     
     const targetDate = durationDays 
       ? new Date(Date.now() + durationDays * 24 * 60 * 60 * 1000).toISOString()
