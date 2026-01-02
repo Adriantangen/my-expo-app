@@ -97,6 +97,8 @@ export default function GoalsScreen() {
   const [newGoalTitle, setNewGoalTitle] = useState('');
   const [newGoalDescription, setNewGoalDescription] = useState('');
   const [newGoalDuration, setNewGoalDuration] = useState<string | null>(null);
+  const [customDuration, setCustomDuration] = useState('');
+  const [useCustomDuration, setUseCustomDuration] = useState(false);
   const [newGoalFrequency, setNewGoalFrequency] = useState<string | null>(null);
   const [filter, setFilter] = useState<string | null>(null);
   const [earnedBadges, setEarnedBadges] = useState<Badge[]>([]);
