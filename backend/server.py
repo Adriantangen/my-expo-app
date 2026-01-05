@@ -1388,14 +1388,12 @@ class BadgeAwardRequest(BaseModel):
     badge_type: str
     metadata: Optional[dict] = None
 
-# Badge definitions
+# Badge definitions (streak badges removed)
 BADGE_DEFINITIONS = {
     "first_goal": {"title": "Første steg", "description": "Du satte ditt første mål!", "icon": "flag", "color": "#F5B041"},
-    "streak_7": {"title": "7-dagers streak", "description": "7 dager på rad med fremgang", "icon": "flame", "color": "#FF6B35"},
     "five_goals": {"title": "Målbevisst", "description": "Fullført 5 mål", "icon": "ribbon", "color": "#9B8AC4"},
     "ten_goals": {"title": "Mesteren", "description": "Fullført 10 mål", "icon": "trophy", "color": "#F5B041"},
     "health_hero": {"title": "Helsehelt", "description": "3 helsemål fullført", "icon": "heart", "color": "#E07B67"},
-    "consistency": {"title": "Konsistent", "description": "Logget fremgang 30 dager", "icon": "star", "color": "#5E9EB5"},
     "quiz_beginner": {"title": "Quiz-nybegynner", "description": "Fullførte første quiz", "icon": "school", "color": "#5DADE2"},
     "quiz_master": {"title": "Quiz-mester", "description": "100% på en quiz", "icon": "medal", "color": "#FFD700"},
     "knowledge_seeker": {"title": "Kunnskapssøker", "description": "Svart på 50 spørsmål", "icon": "bulb", "color": "#9B7EBD"},
