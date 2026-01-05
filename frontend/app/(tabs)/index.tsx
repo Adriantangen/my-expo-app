@@ -587,6 +587,15 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     ...shadows.sm,
   },
+  statIconContainer: {
+    width: 40,
+    height: 40,
+    borderRadius: borderRadius.md,
+    backgroundColor: '#E3F0E8',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.sm,
+  },
   statNumber: {
     fontSize: typography.sizes['2xl'],
     fontWeight: typography.weights.bold,
@@ -597,57 +606,35 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
   },
-  streakCard: {
-    backgroundColor: '#FFF5F0',
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
+  welcomeCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.xl,
     marginBottom: spacing.lg,
+    alignItems: 'center',
     borderWidth: 1,
-    borderColor: '#FFE4D6',
+    borderColor: colors.accent.tertiary,
   },
-  streakLeft: {
+  welcomeIconRow: {
     flexDirection: 'row',
-    alignItems: 'center',
+    gap: spacing.md,
+    marginBottom: spacing.md,
   },
-  streakIcon: {
-    width: 48,
-    height: 48,
-    borderRadius: borderRadius.md,
-    backgroundColor: '#FFE4D6',
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginRight: spacing.md,
+  welcomeEmoji: {
+    fontSize: 28,
   },
-  streakNumber: {
+  welcomeTitle: {
     fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.bold,
-    color: '#FF6B35',
-  },
-  streakLabel: {
-    fontSize: typography.sizes.xs,
-    color: colors.text.secondary,
-  },
-  streakRight: {
-    alignItems: 'flex-end',
-  },
-  streakMotivation: {
-    fontSize: typography.sizes.sm,
     fontWeight: typography.weights.semibold,
-    color: '#FF6B35',
+    color: colors.text.primary,
+    marginBottom: spacing.sm,
+    textAlign: 'center',
   },
-  streakHint: {
-    fontSize: typography.sizes.xs,
-    color: colors.text.tertiary,
-    maxWidth: 120,
-    textAlign: 'right',
-  },
-  longestStreak: {
-    fontSize: typography.sizes.xs,
-    color: colors.text.tertiary,
-    marginTop: spacing.xs,
+  welcomeText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    textAlign: 'center',
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
   encouragementCard: {
     backgroundColor: colors.accent.warmLight,
