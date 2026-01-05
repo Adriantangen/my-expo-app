@@ -18,14 +18,42 @@ interface Topic {
   key: string;
   icon: string;
   color: string;
-  content: {
-    title: string;
-    sections: {
-      heading: string;
-      text: string;
-    }[];
-  };
 }
+
+interface TopicContent {
+  title: string;
+  sections: {
+    heading: string;
+    text: string;
+  }[];
+}
+
+// Topic definitions (visual only - content comes from translations)
+const TOPICS: Topic[] = [
+  { id: 'selfEsteem', key: 'selfEsteem', icon: 'star', color: '#F5B041' },
+  { id: 'coping', key: 'coping', icon: 'shield-checkmark', color: '#7B9E87' },
+  { id: 'thoughtPatterns', key: 'thoughtPatterns', icon: 'git-branch', color: '#9B7EBD' },
+  { id: 'stress', key: 'stress', icon: 'flash', color: '#CD853F' },
+  { id: 'anxiety', key: 'anxiety', icon: 'pulse', color: '#C97B84' },
+  { id: 'depression', key: 'depression', icon: 'rainy', color: '#6B8E9F' },
+  { id: 'shame', key: 'shame', icon: 'eye-off', color: '#8B7355' },
+];
+
+// Function to get topic content from translations
+const getTopicContent = (topicId: string, t: any): TopicContent => {
+  const contentKey = `${topicId}Content`;
+  const content = t(contentKey, { returnObjects: true });
+  
+  // Fallback if translation not found
+  if (typeof content === 'string' || !content) {
+    return {
+      title: t(topicId),
+      sections: [{ heading: '', text: t(`${topicId}Desc`) || '' }]
+    };
+  }
+  
+  return content as TopicContent;
+};
 
 // Rekkefølge: Selvfølelse → Mestring → Tankemønstre → Stress → Angst → Depresjon
 const TOPICS: Topic[] = [
