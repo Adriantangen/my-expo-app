@@ -203,6 +203,49 @@ const TOPICS: Topic[] = [
       ],
     },
   },
+  {
+    id: 'shame',
+    key: 'shame',
+    icon: 'eye-off',
+    color: '#8B7355',
+    content: {
+      title: 'Skam',
+      sections: [
+        {
+          heading: 'Hva er skam?',
+          text: 'Skam er en av de mest smertefulle menneskelige følelsene. Mens skyld sier "jeg gjorde noe galt", sier skam "jeg ER galt".\n\nSkam handler om identitet - følelsen av å være fundamentalt feil, uverdig eller uakseptabel som menneske. Det er en følelse som får oss til å ville gjemme oss eller forsvinne.',
+        },
+        {
+          heading: 'Forskjellen på skam og skyld',
+          text: '🔴 SKYLD handler om handling:\n• "Jeg gjorde noe dumt"\n• "Jeg har oppført meg dårlig"\n• Kan repareres gjennom unnskyldning\n• Motiverer til å gjøre bedre\n\n🟤 SKAM handler om identitet:\n• "Jeg er dum"\n• "Det er noe galt med meg"\n• Føles som om hele selvet er defekt\n• Fører ofte til tilbaketrekning\n\n💡 Denne forskjellen er viktig: Skyld kan være konstruktiv, mens skam sjelden er det.',
+        },
+        {
+          heading: 'Hvor kommer skam fra?',
+          text: 'Skam utvikles ofte i barndommen gjennom:\n\n• Kritikk og nedverdigelse fra foreldre\n• Emosjonell neglekt - å bli oversett\n• Mobbing fra jevnaldrende\n• Å bli fortalt at du er "for mye" eller "ikke nok"\n• Traumer og overgrep\n• Kulturelle og religiøse budskap\n• Sammenligning med søsken eller andre\n\nBarn konkluderer ofte med at de er problemet, fordi de ikke kan forstå at voksne kan ta feil.',
+        },
+        {
+          heading: 'Tegn på dyp skam',
+          text: '• Du føler deg fundamentalt annerledes eller feil\n• Du unngår intimitet av frykt for å bli "avslørt"\n• Du strever med perfeksjonisme\n• Du har vanskelig for å ta imot ros\n• Du kritiserer deg selv konstant\n• Du føler deg uverdig til kjærlighet\n• Du isolerer deg fra andre\n• Du skammer deg over å føle skam',
+        },
+        {
+          heading: 'Hvordan skam påvirker oss',
+          text: '🔹 Relasjoner:\nSkam gjør det vanskelig å være sårbar og åpen\n\n🔹 Psykisk helse:\nSkam er knyttet til depresjon, angst og avhengighet\n\n🔹 Atferd:\nKan føre til perfeksjonisme, tilbaketrekning eller aggresjon\n\n🔹 Selvbilde:\nForsterker følelsen av å ikke være god nok\n\n🔹 Kropp:\nKan føre til kroppsskam og spiseforstyrrelser',
+        },
+        {
+          heading: 'Hvordan håndtere skam',
+          text: '1️⃣ Gjenkjenn skammen\nNavngi følelsen: "Dette er skam"\n\n2️⃣ Snakk om det\nSkam trives i hemmelighet - å dele reduserer dens makt\n\n3️⃣ Praktiser selvmedfølelse\nSnakk til deg selv som du ville snakket til en god venn\n\n4️⃣ Skill handling fra identitet\nÅ gjøre noe galt betyr ikke at DU er galt\n\n5️⃣ Søk støtte\nTermi med en trygg person kan være transformerende',
+        },
+        {
+          heading: 'Brené Browns forskning',
+          text: 'Forskeren Brené Brown har vist at:\n\n• Skam er universell - alle føler det\n• Skam trives i hemmelighet og taushet\n• Empati er motgiften mot skam\n• Sårbarhet er nøkkelen til tilhørighet\n\n"Skam kan ikke overleve å bli snakket om. Den kan ikke tåle å bli sett på med empati og forståelse." - Brené Brown',
+        },
+        {
+          heading: 'Husk dette',
+          text: 'Du er IKKE din skam. Følelsen av å være feil betyr ikke at du faktisk ER feil.\n\nSkam er en lært respons, og det som er lært kan avlæres. Med tid, støtte og arbeid kan skammens grep løsne.\n\nDet krever mot å konfrontere skam, men på den andre siden av skammen finnes frihet og autentisk tilhørighet.',
+        },
+      ],
+    },
+  },
 ];
 
 export default function UnderstandingScreen() {
