@@ -562,7 +562,7 @@ export const translations = {
     
     // Understanding section
     understanding: "Forståelse",
-    learnShort: "Lær",
+    learnShort: "Forståelse",
     learnAboutMentalHealth: "Lær mer om mental helse",
     depression: "Depresjon",
     anxiety: "Angst",
