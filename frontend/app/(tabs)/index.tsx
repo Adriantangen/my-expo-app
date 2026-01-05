@@ -275,33 +275,39 @@ export default function HomeScreen() {
           />
         }
       >
-        {/* Header */}
+        {/* Header - centered greeting */}
         <View style={styles.header}>
-          <View style={styles.greetingContainer}>
-            <Text style={styles.greeting}>{greeting.main}</Text>
-          </View>
           <TouchableOpacity 
-            style={styles.profileButton}
+            style={styles.profileButtonLeft}
             onPress={() => router.push('/(tabs)/settings')}
           >
-            <View style={[styles.profileAvatar, { borderColor: '#8B7355' }]}>
+            <View style={[styles.profileAvatar, { borderColor: '#C4A77D' }]}>
               {avatarUrl ? (
                 <Image source={{ uri: avatarUrl }} style={styles.profileAvatarImage} />
               ) : (
-                <Text style={[styles.profileAvatarText, { color: '#8B7355' }]}>
+                <Text style={[styles.profileAvatarText, { color: '#C4A77D' }]}>
                   {user?.name?.charAt(0).toUpperCase() || '👤'}
                 </Text>
               )}
             </View>
           </TouchableOpacity>
         </View>
+        
+        {/* Centered Greeting */}
+        <View style={styles.centeredGreeting}>
+          <Text style={styles.greeting}>{greeting.main}</Text>
+        </View>
 
-        {/* Today's Encouragement - moved up */}
-        <View style={styles.encouragementCard}>
-          <Text style={styles.encouragementLabel}>{t('dailyEncouragement') || 'Dagens oppmuntring'}</Text>
-          <Text style={styles.encouragementText}>
-            {dailyQuote}
-          </Text>
+        {/* Today's Encouragement - thought bubble style */}
+        <View style={styles.thoughtBubbleContainer}>
+          <View style={styles.thoughtBubble}>
+            <Text style={styles.encouragementText}>
+              {t('dailyEncouragement') || 'Dagens oppmuntring'}: {dailyQuote}
+            </Text>
+          </View>
+          <View style={styles.thoughtBubbleTail} />
+          <View style={styles.thoughtBubbleDot1} />
+          <View style={styles.thoughtBubbleDot2} />
         </View>
 
         {/* Main Action Card */}
