@@ -636,24 +636,6 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
-  encouragementCard: {
-    backgroundColor: colors.accent.warmLight,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    marginBottom: spacing.lg,
-  },
-  encouragementLabel: {
-    fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.semibold,
-    color: colors.accent.warm,
-    marginBottom: spacing.xs,
-  },
-  encouragementText: {
-    fontSize: typography.sizes.sm,
-    color: colors.text.primary,
-    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
-    fontStyle: 'italic',
-  },
   // Thought bubble styles
   thoughtBubbleContainer: {
     alignItems: 'center',
