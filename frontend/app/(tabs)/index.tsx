@@ -501,11 +501,8 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes['2xl'],
     fontWeight: typography.weights.bold,
     fontFamily: fontFamilies.heading,
-  },
-  greetingSub: {
-    fontSize: typography.sizes.sm,
-    color: colors.text.secondary,
-    marginTop: 2,
+    fontStyle: 'italic',
+    color: '#8B7355',
   },
   profileButton: {
     padding: spacing.xs,
