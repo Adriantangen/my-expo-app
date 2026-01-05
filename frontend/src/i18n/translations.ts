@@ -575,6 +575,77 @@ export const translations = {
     understandingDisclaimer: "Denne informasjonen er kun for generell kunnskap og erstatter ikke profesjonell rådgivning eller behandling.",
     seekHelpIfNeeded: "Hvis du sliter, ikke nøl med å søke profesjonell hjelp. Du fortjener støtte.",
     
+    // Topic Content - Norwegian
+    selfEsteemContent: {
+      title: "Selvfølelse",
+      sections: [
+        { heading: "Hva er selvfølelse?", text: "Selvfølelse handler om den grunnleggende følelsen du har om deg selv - om du føler deg verdifull og god nok som menneske. Det er ikke det samme som selvtillit.\n\nSelvfølelse er den dype følelsen av å være verdt noe, uavhengig av hva du gjør eller presterer. Den handler om hvem du ER, ikke hva du GJØR." },
+        { heading: "Forskjellen på selvfølelse og selvtillit", text: "🔹 SELVFØLELSE handler om din indre verdi:\n• \"Jeg er god nok som menneske\"\n• \"Jeg fortjener kjærlighet og respekt\"\n• Er stabil og uavhengig av prestasjoner\n\n🔹 SELVTILLIT handler om dine evner:\n• \"Jeg klarer å holde denne presentasjonen\"\n• \"Jeg er flink til å tegne\"\n• Varierer fra situasjon til situasjon" },
+        { heading: "Tegn på lav selvfølelse", text: "• Du er konstant kritisk til deg selv\n• Du har vanskelig for å ta imot komplimenter\n• Du sammenligner deg negativt med andre\n• Du unngår utfordringer av frykt for å mislykkes\n• Du setter alltid andres behov foran dine egne\n• Du føler deg uverdig eller \"ikke god nok\"" },
+        { heading: "Slik kan du bygge selvfølelse", text: "1. Snakk til deg selv som du ville snakket til en god venn\n2. Anerkjenn dine prestasjoner - også de små\n3. Aksepter at du har både styrker og svakheter\n4. Omgi deg med mennesker som heier på deg\n5. Lær av feil i stedet for å dømme deg selv\n6. Øv på å si \"jeg er god nok\" - selv når det føles rart" },
+        { heading: "Husk dette", text: "Din verdi som menneske er ikke avhengig av prestasjoner, utseende eller andres mening om deg. Du er verdifull akkurat som du er - med alle dine styrker og svakheter." }
+      ]
+    },
+    copingContent: {
+      title: "Mestring",
+      sections: [
+        { heading: "Hva er mestring?", text: "Mestring handler om hvordan du håndterer stress, utfordringer og vanskelige følelser i hverdagen. Alle mestrer på sin måte, og det finnes ingen \"riktig\" måte å gjøre det på.\n\nGode mestringsstrategier er verktøy du kan bruke når livet blir vanskelig." },
+        { heading: "Sunne mestringsstrategier", text: "💚 Sosial støtte:\n• Snakk med noen du stoler på\n• Be om hjelp når du trenger det\n\n💚 Fysisk aktivitet:\n• En kort tur kan gjøre underverker\n• Bevegelse frigjør endorfiner\n\n💚 Kreative uttrykk:\n• Skriving, tegning, musikk\n• Det handler om å uttrykke deg\n\n💚 Selvpleie:\n• Pusteteknikker og mindfulness\n• Tid i naturen" },
+        { heading: "Usunne mestringsstrategier", text: "Noen strategier føles bra i øyeblikket, men gjør ting verre over tid:\n\n⚠️ Unngåelse - å ikke ta tak i problemet\n⚠️ Rusmidler - alkohol, medikamenter\n⚠️ Overspising eller underspising\n⚠️ Isolering fra andre mennesker\n\nHvis du kjenner deg igjen, er det viktig å søke hjelp." },
+        { heading: "Bygg din egen verktøykasse", text: "Lag en personlig liste over ting som hjelper deg:\n\n📝 Skriv ned 5 aktiviteter som gjør deg roligere\n📝 Hvem kan du ringe når du trenger å snakke?\n📝 Hva gir deg energi?\n📝 Hvilke steder føler du deg trygg?" }
+      ]
+    },
+    thoughtPatternsContent: {
+      title: "Tankemønstre",
+      sections: [
+        { heading: "Hva er tankemønstre?", text: "Tankemønstre er automatiske måter du tolker det som skjer rundt deg på. Vi tenker tusenvis av tanker hver dag, og mange av dem skjer helt automatisk.\n\nNoen tankemønstre er hjelpsomme, mens andre kan være \"tankefeller\" som forsterker vonde følelser." },
+        { heading: "Vanlige tankefeller", text: "🔴 Svart-hvitt tenkning\n\"Hvis jeg ikke er perfekt, er jeg mislykket\"\n\n🔴 Katastrofetenkning\n\"Dette kommer garantert til å gå galt\"\n\n🔴 Tankelesning\n\"Hun smilte ikke - hun liker meg nok ikke\"\n\n🔴 Personalisering\n\"Det er min feil at stemningen ble dårlig\"\n\n🔴 \"Bør\"-tanker\n\"Jeg burde klare dette uten hjelp\"" },
+        { heading: "Hvordan utfordre tankene dine", text: "1️⃣ Identifiser tanken\nHva tenker du akkurat nå?\n\n2️⃣ Still spørsmål\n• Er dette fakta eller min tolkning?\n• Hva er bevisene for og imot?\n• Ville jeg sagt dette til en venn?\n\n3️⃣ Finn en mer balansert tanke\nHva er en mer rettferdig måte å se situasjonen på?" },
+        { heading: "Tips", text: "Det tar tid å endre tankemønstre - vær tålmodig med deg selv! Skriv ned tankene dine. Det gjør dem lettere å jobbe med." }
+      ]
+    },
+    stressContent: {
+      title: "Stress",
+      sections: [
+        { heading: "Hva er stress?", text: "Stress er kroppens naturlige respons på krav og press. Litt stress kan faktisk være bra - det hjelper deg å være skjerpet og fokusert.\n\nProblemet oppstår når stresset blir for stort eller varer for lenge." },
+        { heading: "Fysiske tegn på stress", text: "• Hodepine og spenninger i nakke/skuldre\n• Muskelsmerter\n• Søvnproblemer\n• Konstant tretthet\n• Mageproblemer\n• Hjertebank" },
+        { heading: "Mentale tegn på stress", text: "• Irritabilitet og kort lunte\n• Vansker med å konsentrere deg\n• Konstant bekymring\n• Føler deg overveldet\n• Nedstemthet\n• Følelse av å miste kontroll" },
+        { heading: "Slik kan du håndtere stress", text: "✓ Identifiser stressfaktorene dine\n✓ Prioriter og deleger\n✓ Ta pauser\n✓ Beveg deg\n✓ Pust dypt\n✓ Si nei - det er lov å sette grenser\n✓ Søk støtte" }
+      ]
+    },
+    anxietyContent: {
+      title: "Angst",
+      sections: [
+        { heading: "Hva er angst?", text: "Angst er kroppens naturlige alarmsystem. Det har hjulpet mennesker å overleve i tusenvis av år.\n\nAngst blir et problem når:\n• Den oppstår uten reell trussel\n• Den er mye sterkere enn situasjonen tilsier\n• Den hindrer deg i daglige aktiviteter" },
+        { heading: "Hvordan angst føles i kroppen", text: "Når angsten slår inn:\n\n• Hjertet slår fortere\n• Du puster raskere\n• Du svetter\n• Magen blir urolig\n• Du skjelver\n\nDette er ubehagelig, men ikke farlig. Kroppen prøver å beskytte deg." },
+        { heading: "Ulike typer angst", text: "• Generalisert angst - konstant bekymring\n• Sosial angst - frykt for andres vurdering\n• Panikklidelse - plutselige, intense anfall\n• Spesifikke fobier - frykt for bestemte ting\n• Helseangst - overdreven bekymring for sykdom" },
+        { heading: "Hva kan hjelpe?", text: "🌬️ Pusteteknikk (4-7-8):\nPust inn i 4 sekunder, hold i 7, pust ut i 8\n\n🦶 Forankring (5-4-3-2-1):\nSe 5 ting, hør 4, kjenn 3, lukt 2, smak 1\n\n💪 Gradvis eksponering:\nMøt det du frykter i små steg\n\n🏃 Fysisk aktivitet:\nBrenner stresshormoner" }
+      ]
+    },
+    depressionContent: {
+      title: "Depresjon",
+      sections: [
+        { heading: "Hva er depresjon?", text: "Depresjon er mer enn å være trist eller ha en dårlig dag. Det er en tilstand som påvirker hvordan du tenker, føler og fungerer.\n\nDepresjon kan variere fra mild til alvorlig, og kan behandles." },
+        { heading: "Vanlige tegn på depresjon", text: "• Vedvarende tristhet eller tomhetsfølelse\n• Mistet interesse for ting du pleide å like\n• Søvnproblemer\n• Konstant tretthet\n• Konsentrasjonsvansker\n• Endret appetitt\n• Følelse av verdiløshet\n• Tanker om at det ikke er vits" },
+        { heading: "Viktig å vite", text: "💚 Depresjon er IKKE din feil\nDet er en sykdom, ikke en svakhet\n\n💚 Depresjon kan BEHANDLES\nMed riktig hjelp blir de fleste bedre\n\n💚 Du er IKKE alene\nMange opplever depresjon\n\n💚 Det ER håp" },
+        { heading: "Hva kan hjelpe?", text: "• Snakk med noen du stoler på\n• Prøv å opprettholde rutiner\n• Kom deg ut - selv en kort tur hjelper\n• Vær snill mot deg selv\n• Unngå alkohol\n• Søk profesjonell hjelp" },
+        { heading: "Når bør du søke hjelp?", text: "Ta kontakt med lege eller psykolog hvis:\n• Symptomene varer mer enn to uker\n• Du har vanskelig for å fungere\n• Du har tanker om å skade deg selv\n\nDet er MODIGE å be om hjelp." }
+      ]
+    },
+    shameContent: {
+      title: "Skam",
+      sections: [
+        { heading: "Hva er skam?", text: "Skam er en av de mest smertefulle menneskelige følelsene. Mens skyld sier \"jeg gjorde noe galt\", sier skam \"jeg ER galt\".\n\nSkam handler om identitet - følelsen av å være fundamentalt feil, uverdig eller uakseptabel som menneske." },
+        { heading: "Forskjellen på skam og skyld", text: "🔴 SKYLD handler om handling:\n• \"Jeg gjorde noe dumt\"\n• Kan repareres gjennom unnskyldning\n• Motiverer til å gjøre bedre\n\n🟤 SKAM handler om identitet:\n• \"Jeg er dum\"\n• Føles som om hele selvet er defekt\n• Fører ofte til tilbaketrekning" },
+        { heading: "Hvor kommer skam fra?", text: "Skam utvikles ofte i barndommen gjennom:\n\n• Kritikk og nedverdigelse\n• Emosjonell neglekt\n• Mobbing fra jevnaldrende\n• Å bli fortalt at du er \"for mye\" eller \"ikke nok\"\n• Traumer og overgrep\n• Kulturelle og religiøse budskap" },
+        { heading: "Tegn på dyp skam", text: "• Du føler deg fundamentalt annerledes eller feil\n• Du unngår intimitet av frykt for å bli \"avslørt\"\n• Du strever med perfeksjonisme\n• Du kritiserer deg selv konstant\n• Du føler deg uverdig til kjærlighet\n• Du isolerer deg fra andre" },
+        { heading: "Hvordan skam påvirker oss", text: "🔹 Relasjoner: Vanskelig å være sårbar\n🔹 Psykisk helse: Knyttet til depresjon og angst\n🔹 Atferd: Perfeksjonisme eller tilbaketrekning\n🔹 Selvbilde: Forsterker \"ikke god nok\"-følelsen" },
+        { heading: "Hvordan håndtere skam", text: "1️⃣ Gjenkjenn skammen - Navngi følelsen\n2️⃣ Snakk om det - Skam trives i hemmelighet\n3️⃣ Praktiser selvmedfølelse\n4️⃣ Skill handling fra identitet\n5️⃣ Søk støtte - Terapi kan være transformerende" },
+        { heading: "Brené Browns forskning", text: "• Skam er universell - alle føler det\n• Skam trives i hemmelighet og taushet\n• Empati er motgiften mot skam\n• Sårbarhet er nøkkelen til tilhørighet\n\n\"Skam kan ikke overleve å bli snakket om.\" - Brené Brown" },
+        { heading: "Husk dette", text: "Du er IKKE din skam. Følelsen av å være feil betyr ikke at du faktisk ER feil.\n\nSkam er en lært respons, og det som er lært kan avlæres. Med tid og støtte kan skammens grep løsne." }
+      ]
+    },
+    
     send: "Send",
     
     // Notes
