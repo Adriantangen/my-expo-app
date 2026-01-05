@@ -1341,6 +1341,8 @@ export const translations = {
     gameCategory_coping_desc: "Strategies for handling challenges and stress",
     gameCategory_relationships_title: "Relationships",
     gameCategory_relationships_desc: "Understand and improve your relationships",
+    gameCategory_shame_title: "Shame",
+    gameCategory_shame_desc: "Understand and manage feelings of shame",
     
     // Avatar
     chooseAvatar: "Choose avatar",
