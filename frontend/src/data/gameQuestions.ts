@@ -939,4 +939,12 @@ export const GAME_CATEGORIES: GameCategory[] = [
     color: '#FF8FAB',
     questions: relationshipsQuestions,
   },
+  {
+    id: 'shame',
+    title: 'Skam',
+    description: 'Forstå og håndtere skamfølelser',
+    icon: 'eye-off',
+    color: '#8B7355',
+    questions: shameQuestions,
+  },
 ];
