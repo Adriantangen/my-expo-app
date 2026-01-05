@@ -278,23 +278,30 @@ export default function HomeScreen() {
         {/* Header */}
         <View style={styles.header}>
           <View style={styles.greetingContainer}>
-            <Text style={[styles.greeting, { color: greeting.color }]}>{greeting.main}</Text>
-            <Text style={styles.greetingSub}>{greeting.sub}</Text>
+            <Text style={styles.greeting}>{greeting.main}</Text>
           </View>
           <TouchableOpacity 
             style={styles.profileButton}
             onPress={() => router.push('/(tabs)/settings')}
           >
-            <View style={[styles.profileAvatar, { borderColor: greeting.color }]}>
+            <View style={[styles.profileAvatar, { borderColor: '#8B7355' }]}>
               {avatarUrl ? (
                 <Image source={{ uri: avatarUrl }} style={styles.profileAvatarImage} />
               ) : (
-                <Text style={[styles.profileAvatarText, { color: greeting.color }]}>
+                <Text style={[styles.profileAvatarText, { color: '#8B7355' }]}>
                   {user?.name?.charAt(0).toUpperCase() || '👤'}
                 </Text>
               )}
             </View>
           </TouchableOpacity>
+        </View>
+
+        {/* Today's Encouragement - moved up */}
+        <View style={styles.encouragementCard}>
+          <Text style={styles.encouragementLabel}>{t('dailyEncouragement') || 'Dagens oppmuntring'}</Text>
+          <Text style={styles.encouragementText}>
+            {dailyQuote}
+          </Text>
         </View>
 
         {/* Main Action Card */}
