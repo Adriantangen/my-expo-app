@@ -36,7 +36,6 @@ const TOPICS: Topic[] = [
   { id: 'stress', key: 'stress', icon: 'flash', color: '#CD853F' },
   { id: 'anxiety', key: 'anxiety', icon: 'pulse', color: '#C97B84' },
   { id: 'depression', key: 'depression', icon: 'rainy', color: '#6B8E9F' },
-  { id: 'shame', key: 'shame', icon: 'eye-off', color: '#8B7355' },
 ];
 
 export default function UnderstandingScreen() {
