@@ -361,27 +361,6 @@ export default function HomeScreen() {
           </View>
         </View>
 
-        {/* Welcome Card - More inviting */}
-        <View style={styles.welcomeCard}>
-          <View style={styles.welcomeIconRow}>
-            <Text style={styles.welcomeEmoji}>🌱</Text>
-            <Text style={styles.welcomeEmoji}>✨</Text>
-            <Text style={styles.welcomeEmoji}>💚</Text>
-          </View>
-          <Text style={styles.welcomeTitle}>{t('welcomeMessage') || 'Din reise starter her'}</Text>
-          <Text style={styles.welcomeText}>
-            {t('welcomeSubtext') || 'Hver refleksjon er et skritt mot bedre selvinnsikt. Ta deg tid til å kjenne etter hvordan du har det.'}
-          </Text>
-        </View>
-
-        {/* Today's Encouragement */}
-        <View style={styles.encouragementCard}>
-          <Ionicons name="sparkles" size={20} color={colors.accent.warm} />
-          <Text style={styles.encouragementText}>
-            {dailyQuote}
-          </Text>
-        </View>
-
         {/* Journal Summary */}
         <View style={styles.journalSummary}>
           <View style={styles.sectionHeader}>
