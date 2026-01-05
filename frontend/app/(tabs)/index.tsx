@@ -317,13 +317,19 @@ export default function HomeScreen() {
           </View>
         </TouchableOpacity>
 
-        {/* Quick Stats */}
+        {/* Quick Stats - Simplified */}
         <View style={styles.statsRow}>
           <View style={styles.statCard}>
+            <View style={styles.statIconContainer}>
+              <Ionicons name="book" size={20} color={colors.accent.primary} />
+            </View>
             <Text style={styles.statNumber}>{entries.length}</Text>
             <Text style={styles.statLabel}>{t('totalReflections')}</Text>
           </View>
           <View style={styles.statCard}>
+            <View style={[styles.statIconContainer, { backgroundColor: '#FEF0E6' }]}>
+              <Ionicons name="sunny" size={20} color={colors.accent.warm} />
+            </View>
             <Text style={styles.statNumber}>
               {entries.filter(e => {
                 const date = new Date(e.created_at);
@@ -335,31 +341,17 @@ export default function HomeScreen() {
           </View>
         </View>
 
-        {/* Streak Card */}
-        <View style={styles.streakCard}>
-          <View style={styles.streakLeft}>
-            <View style={styles.streakIcon}>
-              <Ionicons name="flame" size={28} color="#FF6B35" />
-            </View>
-            <View>
-              <Text style={styles.streakNumber}>
-                {journalStats.currentStreak} {journalStats.currentStreak === 1 ? t('day') : t('days')}
-              </Text>
-              <Text style={styles.streakLabel}>{t('currentStreak')}</Text>
-            </View>
+        {/* Welcome Card - More inviting */}
+        <View style={styles.welcomeCard}>
+          <View style={styles.welcomeIconRow}>
+            <Text style={styles.welcomeEmoji}>🌱</Text>
+            <Text style={styles.welcomeEmoji}>✨</Text>
+            <Text style={styles.welcomeEmoji}>💚</Text>
           </View>
-          <View style={styles.streakRight}>
-            {journalStats.currentStreak > 0 ? (
-              <Text style={styles.streakMotivation}>🔥 {t('keepItUp')}</Text>
-            ) : (
-              <Text style={styles.streakHint}>{t('startStreak')}</Text>
-            )}
-            {journalStats.longestStreak > 0 && (
-              <Text style={styles.longestStreak}>
-                {t('longestStreak')}: {journalStats.longestStreak} {t('days')}
-              </Text>
-            )}
-          </View>
+          <Text style={styles.welcomeTitle}>{t('welcomeMessage') || 'Din reise starter her'}</Text>
+          <Text style={styles.welcomeText}>
+            {t('welcomeSubtext') || 'Hver refleksjon er et skritt mot bedre selvinnsikt. Ta deg tid til å kjenne etter hvordan du har det.'}
+          </Text>
         </View>
 
         {/* Today's Encouragement */}
