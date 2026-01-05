@@ -1457,6 +1457,77 @@ export const translations = {
     understandingDisclaimer: "This information is for general knowledge only and does not replace professional advice or treatment.",
     seekHelpIfNeeded: "If you're struggling, don't hesitate to seek professional help. You deserve support.",
     
+    // Topic Content - English
+    selfEsteemContent: {
+      title: "Self-esteem",
+      sections: [
+        { heading: "What is self-esteem?", text: "Self-esteem is about the fundamental feeling you have about yourself - whether you feel valuable and good enough as a person. It's not the same as self-confidence.\n\nSelf-esteem is the deep feeling of being worthy, regardless of what you do or achieve." },
+        { heading: "The difference between self-esteem and self-confidence", text: "🔹 SELF-ESTEEM is about your inner worth:\n• \"I am good enough as a person\"\n• \"I deserve love and respect\"\n• Is stable and independent of performance\n\n🔹 SELF-CONFIDENCE is about your abilities:\n• \"I can handle this presentation\"\n• \"I'm good at drawing\"\n• Varies from situation to situation" },
+        { heading: "Signs of low self-esteem", text: "• You are constantly critical of yourself\n• You have difficulty accepting compliments\n• You compare yourself negatively to others\n• You avoid challenges for fear of failure\n• You always put others' needs before your own\n• You feel unworthy or \"not good enough\"" },
+        { heading: "How to build self-esteem", text: "1. Talk to yourself as you would to a good friend\n2. Acknowledge your achievements - even the small ones\n3. Accept that you have both strengths and weaknesses\n4. Surround yourself with supportive people\n5. Learn from mistakes instead of judging yourself\n6. Practice saying \"I am good enough\"" },
+        { heading: "Remember this", text: "Your worth as a person is not dependent on achievements, appearance, or others' opinions of you. You are valuable just as you are - with all your strengths and weaknesses." }
+      ]
+    },
+    copingContent: {
+      title: "Coping",
+      sections: [
+        { heading: "What is coping?", text: "Coping is about how you handle stress, challenges, and difficult emotions in everyday life. Everyone copes in their own way, and there's no \"right\" way to do it.\n\nGood coping strategies are tools you can use when life gets difficult." },
+        { heading: "Healthy coping strategies", text: "💚 Social support:\n• Talk to someone you trust\n• Ask for help when you need it\n\n💚 Physical activity:\n• A short walk can do wonders\n• Movement releases endorphins\n\n💚 Creative expression:\n• Writing, drawing, music\n• It's about expressing yourself\n\n💚 Self-care:\n• Breathing techniques and mindfulness\n• Time in nature" },
+        { heading: "Unhealthy coping strategies", text: "Some strategies feel good in the moment but make things worse over time:\n\n⚠️ Avoidance - not addressing the problem\n⚠️ Substances - alcohol, medications\n⚠️ Overeating or undereating\n⚠️ Isolating from others\n\nIf you recognize yourself, it's important to seek help." },
+        { heading: "Build your own toolkit", text: "Create a personal list of things that help you:\n\n📝 Write down 5 activities that calm you\n📝 Who can you call when you need to talk?\n📝 What gives you energy?\n📝 Which places make you feel safe?" }
+      ]
+    },
+    thoughtPatternsContent: {
+      title: "Thought Patterns",
+      sections: [
+        { heading: "What are thought patterns?", text: "Thought patterns are automatic ways you interpret what happens around you. We think thousands of thoughts every day, and many of them happen completely automatically.\n\nSome thought patterns are helpful, while others can be \"thought traps\" that reinforce painful emotions." },
+        { heading: "Common thought traps", text: "🔴 Black-and-white thinking\n\"If I'm not perfect, I'm a failure\"\n\n🔴 Catastrophizing\n\"This is definitely going to go wrong\"\n\n🔴 Mind reading\n\"She didn't smile - she probably doesn't like me\"\n\n🔴 Personalization\n\"It's my fault the mood got bad\"\n\n🔴 \"Should\" statements\n\"I should be able to do this without help\"" },
+        { heading: "How to challenge your thoughts", text: "1️⃣ Identify the thought\nWhat are you thinking right now?\n\n2️⃣ Ask questions\n• Is this fact or my interpretation?\n• What's the evidence for and against?\n• Would I say this to a friend?\n\n3️⃣ Find a more balanced thought\nWhat's a fairer way to see the situation?" },
+        { heading: "Tips", text: "It takes time to change thought patterns - be patient with yourself! Write down your thoughts. It makes them easier to work with." }
+      ]
+    },
+    stressContent: {
+      title: "Stress",
+      sections: [
+        { heading: "What is stress?", text: "Stress is the body's natural response to demands and pressure. A little stress can actually be good - it helps you stay alert and focused.\n\nThe problem arises when stress becomes too much or lasts too long." },
+        { heading: "Physical signs of stress", text: "• Headaches and tension in neck/shoulders\n• Muscle pain\n• Sleep problems\n• Constant fatigue\n• Stomach problems\n• Rapid heartbeat" },
+        { heading: "Mental signs of stress", text: "• Irritability and short temper\n• Difficulty concentrating\n• Constant worry\n• Feeling overwhelmed\n• Low mood\n• Feeling of losing control" },
+        { heading: "How to handle stress", text: "✓ Identify your stressors\n✓ Prioritize and delegate\n✓ Take breaks\n✓ Move your body\n✓ Breathe deeply\n✓ Say no - it's okay to set boundaries\n✓ Seek support" }
+      ]
+    },
+    anxietyContent: {
+      title: "Anxiety",
+      sections: [
+        { heading: "What is anxiety?", text: "Anxiety is the body's natural alarm system. It has helped humans survive for thousands of years.\n\nAnxiety becomes a problem when:\n• It occurs without real threat\n• It's much stronger than the situation warrants\n• It prevents you from daily activities" },
+        { heading: "How anxiety feels in the body", text: "When anxiety kicks in:\n\n• Heart beats faster\n• You breathe faster\n• You sweat\n• Stomach gets upset\n• You tremble\n\nThis is uncomfortable but not dangerous. The body is trying to protect you." },
+        { heading: "Different types of anxiety", text: "• Generalized anxiety - constant worry\n• Social anxiety - fear of others' judgment\n• Panic disorder - sudden, intense attacks\n• Specific phobias - fear of certain things\n• Health anxiety - excessive worry about illness" },
+        { heading: "What can help?", text: "🌬️ Breathing technique (4-7-8):\nBreathe in for 4 seconds, hold for 7, out for 8\n\n🦶 Grounding (5-4-3-2-1):\nSee 5 things, hear 4, feel 3, smell 2, taste 1\n\n💪 Gradual exposure:\nFace what you fear in small steps\n\n🏃 Physical activity:\nBurns stress hormones" }
+      ]
+    },
+    depressionContent: {
+      title: "Depression",
+      sections: [
+        { heading: "What is depression?", text: "Depression is more than being sad or having a bad day. It's a condition that affects how you think, feel, and function.\n\nDepression can range from mild to severe, and can be treated." },
+        { heading: "Common signs of depression", text: "• Persistent sadness or emptiness\n• Lost interest in things you used to enjoy\n• Sleep problems\n• Constant fatigue\n• Concentration difficulties\n• Changed appetite\n• Feelings of worthlessness\n• Thoughts that nothing matters" },
+        { heading: "Important to know", text: "💚 Depression is NOT your fault\nIt's an illness, not a weakness\n\n💚 Depression CAN be treated\nWith the right help, most people get better\n\n💚 You are NOT alone\nMany experience depression\n\n💚 There IS hope" },
+        { heading: "What can help?", text: "• Talk to someone you trust\n• Try to maintain routines\n• Get outside - even a short walk helps\n• Be kind to yourself\n• Avoid alcohol\n• Seek professional help" },
+        { heading: "When should you seek help?", text: "Contact a doctor or psychologist if:\n• Symptoms last more than two weeks\n• You have difficulty functioning\n• You have thoughts of harming yourself\n\nIt's BRAVE to ask for help." }
+      ]
+    },
+    shameContent: {
+      title: "Shame",
+      sections: [
+        { heading: "What is shame?", text: "Shame is one of the most painful human emotions. While guilt says \"I did something wrong,\" shame says \"I AM wrong.\"\n\nShame is about identity - the feeling of being fundamentally flawed, unworthy, or unacceptable as a person." },
+        { heading: "The difference between shame and guilt", text: "🔴 GUILT is about action:\n• \"I did something stupid\"\n• Can be repaired through apology\n• Motivates doing better\n\n🟤 SHAME is about identity:\n• \"I am stupid\"\n• Feels like the whole self is defective\n• Often leads to withdrawal" },
+        { heading: "Where does shame come from?", text: "Shame often develops in childhood through:\n\n• Criticism and humiliation\n• Emotional neglect\n• Bullying from peers\n• Being told you're \"too much\" or \"not enough\"\n• Trauma and abuse\n• Cultural and religious messages" },
+        { heading: "Signs of deep shame", text: "• You feel fundamentally different or wrong\n• You avoid intimacy for fear of being \"exposed\"\n• You struggle with perfectionism\n• You constantly criticize yourself\n• You feel unworthy of love\n• You isolate from others" },
+        { heading: "How shame affects us", text: "🔹 Relationships: Hard to be vulnerable\n🔹 Mental health: Linked to depression and anxiety\n🔹 Behavior: Perfectionism or withdrawal\n🔹 Self-image: Reinforces \"not good enough\" feeling" },
+        { heading: "How to handle shame", text: "1️⃣ Recognize the shame - Name the feeling\n2️⃣ Talk about it - Shame thrives in secrecy\n3️⃣ Practice self-compassion\n4️⃣ Separate action from identity\n5️⃣ Seek support - Therapy can be transformative" },
+        { heading: "Brené Brown's research", text: "• Shame is universal - everyone feels it\n• Shame thrives in secrecy and silence\n• Empathy is the antidote to shame\n• Vulnerability is the key to belonging\n\n\"Shame cannot survive being spoken.\" - Brené Brown" },
+        { heading: "Remember this", text: "You are NOT your shame. Feeling wrong doesn't mean you actually ARE wrong.\n\nShame is a learned response, and what is learned can be unlearned. With time and support, shame's grip can loosen." }
+      ]
+    },
+    
     // Home screen stats
     goodMorning: "Good morning",
     goodAfternoon: "Good afternoon",
