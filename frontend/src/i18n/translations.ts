@@ -11,6 +11,10 @@ export const translations = {
     male: "Mann",
     neutral: "Nøytral",
     
+    // Home - welcome
+    welcomeMessage: "Din reise starter her",
+    welcomeSubtext: "Hver refleksjon er et skritt mot bedre selvinnsikt. Ta deg tid til å kjenne etter hvordan du har det.",
+    
     // Diary - redesigned
     diary: "Dagbok",
     myDiary: "Min dagbok",
