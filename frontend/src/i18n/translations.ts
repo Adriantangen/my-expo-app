@@ -1381,6 +1381,7 @@ export const translations = {
     coping: "Coping",
     selfEsteem: "Self-esteem",
     stress: "Stress",
+    shame: "Shame",
     readMore: "Read more",
     understandingDisclaimer: "This information is for general knowledge only and does not replace professional advice or treatment.",
     seekHelpIfNeeded: "If you're struggling, don't hesitate to seek professional help. You deserve support.",
