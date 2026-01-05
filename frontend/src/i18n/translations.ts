@@ -501,6 +501,8 @@ export const translations = {
     gameCategory_coping_desc: "Strategier for å håndtere utfordringer og stress",
     gameCategory_relationships_title: "Relasjoner",
     gameCategory_relationships_desc: "Forstå og forbedre dine relasjoner",
+    gameCategory_shame_title: "Skam",
+    gameCategory_shame_desc: "Forstå og håndtere skamfølelser",
     
     goalCompleted: "Mål fullført!",
     goalProgress: "Fremgang",
