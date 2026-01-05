@@ -570,6 +570,7 @@ export const translations = {
     coping: "Mestring",
     selfEsteem: "Selvfølelse",
     stress: "Stress",
+    shame: "Skam",
     readMore: "Les mer",
     understandingDisclaimer: "Denne informasjonen er kun for generell kunnskap og erstatter ikke profesjonell rådgivning eller behandling.",
     seekHelpIfNeeded: "Hvis du sliter, ikke nøl med å søke profesjonell hjelp. Du fortjener støtte.",
