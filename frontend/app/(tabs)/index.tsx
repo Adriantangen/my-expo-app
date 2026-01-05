@@ -324,6 +324,19 @@ export default function HomeScreen() {
           </View>
         </TouchableOpacity>
 
+        {/* Welcome Card - More inviting (moved after main card) */}
+        <View style={styles.welcomeCard}>
+          <View style={styles.welcomeIconRow}>
+            <Text style={styles.welcomeEmoji}>🌱</Text>
+            <Text style={styles.welcomeEmoji}>✨</Text>
+            <Text style={styles.welcomeEmoji}>💚</Text>
+          </View>
+          <Text style={styles.welcomeTitle}>{t('welcomeMessage') || 'Din reise starter her'}</Text>
+          <Text style={styles.welcomeText}>
+            {t('welcomeSubtext') || 'Hver refleksjon er et skritt mot bedre selvinnsikt. Ta deg tid til å kjenne etter hvordan du har det.'}
+          </Text>
+        </View>
+
         {/* Quick Stats - Simplified */}
         <View style={styles.statsRow}>
           <View style={styles.statCard}>
