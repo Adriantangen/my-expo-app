@@ -275,9 +275,11 @@ export default function HomeScreen() {
           />
         }
       >
-        {/* Header with greeting and profile */}
+        {/* Header with greeting and profile in top right */}
         <View style={styles.header}>
-          <Text style={styles.greeting}>{greeting.main}</Text>
+          <View style={styles.greetingArea}>
+            <Text style={styles.greeting}>{greeting.main}</Text>
+          </View>
           <TouchableOpacity 
             style={styles.profileButton}
             onPress={() => router.push('/(tabs)/settings')}
@@ -314,10 +316,10 @@ export default function HomeScreen() {
           </View>
         </TouchableOpacity>
 
-        {/* Dagens oppmuntring - pill/rounded box */}
-        <View style={styles.encouragementPill}>
-          <Text style={styles.encouragementLabel}>{t('dailyEncouragement') || 'DAGENS OPPMUNTRING'}</Text>
-          <Text style={styles.encouragementText}>- {dailyQuote}</Text>
+        {/* Dagens oppmuntring - full width box */}
+        <View style={styles.encouragementBox}>
+          <Text style={styles.encouragementHeading}>{t('dailyEncouragement') || 'Dagens oppmuntring'}</Text>
+          <Text style={styles.encouragementText}>{dailyQuote}</Text>
         </View>
 
         {/* Din reise starter her */}
@@ -328,12 +330,9 @@ export default function HomeScreen() {
             <Text style={styles.welcomeEmoji}>💚</Text>
           </View>
           <Text style={styles.welcomeTitle}>{t('welcomeMessage') || 'Din reise starter her'}</Text>
-          <View style={styles.welcomeWaves}>
-            <Text style={styles.waveText}>〰️〰️〰️〰️〰️</Text>
-          </View>
         </View>
 
-        {/* Quick Stats - Two boxes at bottom */}
+        {/* Quick Stats */}
         <View style={styles.statsRow}>
           <View style={styles.statCard}>
             <View style={styles.statIconContainer}>
