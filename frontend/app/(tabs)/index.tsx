@@ -590,6 +590,27 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
   },
+  // Encouragement box - full width
+  encouragementBox: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    marginBottom: spacing.lg,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+  },
+  encouragementHeading: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.secondary,
+    marginBottom: spacing.sm,
+  },
+  encouragementText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.primary,
+    fontStyle: 'italic',
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
+  },
   welcomeCard: {
     backgroundColor: colors.background.card,
     borderRadius: borderRadius.xl,
