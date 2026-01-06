@@ -620,23 +620,20 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
-  // Encouragement pill style
-  encouragementPill: {
+  // Encouragement box - full width
+  encouragementBox: {
     backgroundColor: colors.background.card,
-    borderRadius: 25,
-    paddingVertical: spacing.md,
-    paddingHorizontal: spacing.lg,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
     marginBottom: spacing.lg,
     borderWidth: 1,
     borderColor: colors.ui.border,
   },
-  encouragementLabel: {
-    fontSize: typography.sizes.xs,
-    fontWeight: typography.weights.bold,
+  encouragementHeading: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
     color: colors.text.secondary,
-    textTransform: 'uppercase',
-    letterSpacing: 1,
-    marginBottom: spacing.xs,
+    marginBottom: spacing.sm,
   },
   encouragementText: {
     fontSize: typography.sizes.sm,
