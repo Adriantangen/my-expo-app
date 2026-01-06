@@ -641,31 +641,7 @@ const styles = StyleSheet.create({
     fontStyle: 'italic',
     lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
-  // Welcome card
-  welcomeCard: {
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.xl,
-    padding: spacing.lg,
-    marginBottom: spacing.lg,
-    alignItems: 'center',
-    borderWidth: 1,
-    borderColor: colors.ui.border,
-  },
-  welcomeIconRow: {
-    flexDirection: 'row',
-    gap: spacing.sm,
-    marginBottom: spacing.md,
-  },
-  welcomeEmoji: {
-    fontSize: 24,
-  },
-  welcomeTitle: {
-    fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
-    color: colors.text.primary,
-    marginBottom: spacing.sm,
-    textAlign: 'center',
-  },
+  // Welcome waves style
   welcomeWaves: {
     marginTop: spacing.xs,
   },
