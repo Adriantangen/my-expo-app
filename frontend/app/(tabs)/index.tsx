@@ -617,46 +617,62 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
-  // Thought bubble styles
-  thoughtBubbleContainer: {
-    alignItems: 'center',
-    marginBottom: spacing.xl,
-    paddingHorizontal: spacing.md,
-  },
-  thoughtBubble: {
+  // Encouragement pill style
+  encouragementPill: {
     backgroundColor: colors.background.card,
-    borderRadius: borderRadius.xl,
+    borderRadius: 25,
     paddingVertical: spacing.md,
     paddingHorizontal: spacing.lg,
-    maxWidth: '90%',
-    ...shadows.sm,
+    marginBottom: spacing.lg,
+    borderWidth: 1,
+    borderColor: colors.ui.border,
   },
-  thoughtBubbleTail: {
-    width: 20,
-    height: 20,
-    backgroundColor: colors.background.card,
-    borderRadius: 10,
-    marginTop: -8,
-    marginLeft: -40,
-    alignSelf: 'flex-start',
+  encouragementLabel: {
+    fontSize: typography.sizes.xs,
+    fontWeight: typography.weights.bold,
+    color: colors.text.secondary,
+    textTransform: 'uppercase',
+    letterSpacing: 1,
+    marginBottom: spacing.xs,
   },
-  thoughtBubbleDot1: {
-    width: 12,
-    height: 12,
-    backgroundColor: colors.background.card,
-    borderRadius: 6,
-    marginTop: 4,
-    marginLeft: -60,
-    alignSelf: 'flex-start',
+  encouragementText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.primary,
+    fontStyle: 'italic',
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
-  thoughtBubbleDot2: {
-    width: 8,
-    height: 8,
+  // Welcome card
+  welcomeCard: {
     backgroundColor: colors.background.card,
-    borderRadius: 4,
-    marginTop: 4,
-    marginLeft: -75,
-    alignSelf: 'flex-start',
+    borderRadius: borderRadius.xl,
+    padding: spacing.lg,
+    marginBottom: spacing.lg,
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: colors.ui.border,
+  },
+  welcomeIconRow: {
+    flexDirection: 'row',
+    gap: spacing.sm,
+    marginBottom: spacing.md,
+  },
+  welcomeEmoji: {
+    fontSize: 24,
+  },
+  welcomeTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+    marginBottom: spacing.sm,
+    textAlign: 'center',
+  },
+  welcomeWaves: {
+    marginTop: spacing.xs,
+  },
+  waveText: {
+    fontSize: 16,
+    color: colors.text.tertiary,
+    letterSpacing: -2,
   },
   journalSummary: {
     marginBottom: spacing.xl,
