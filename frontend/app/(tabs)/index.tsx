@@ -611,44 +611,7 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.lg,
     fontWeight: typography.weights.semibold,
     color: colors.text.primary,
-    marginBottom: spacing.sm,
     textAlign: 'center',
-  },
-  welcomeText: {
-    fontSize: typography.sizes.sm,
-    color: colors.text.secondary,
-    textAlign: 'center',
-    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
-  },
-  // Encouragement box - full width
-  encouragementBox: {
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    marginBottom: spacing.lg,
-    borderWidth: 1,
-    borderColor: colors.ui.border,
-  },
-  encouragementHeading: {
-    fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.semibold,
-    color: colors.text.secondary,
-    marginBottom: spacing.sm,
-  },
-  encouragementText: {
-    fontSize: typography.sizes.sm,
-    color: colors.text.primary,
-    fontStyle: 'italic',
-    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
-  },
-  // Welcome waves style
-  welcomeWaves: {
-    marginTop: spacing.xs,
-  },
-  waveText: {
-    fontSize: 16,
-    color: colors.text.tertiary,
-    letterSpacing: -2,
   },
   journalSummary: {
     marginBottom: spacing.xl,
