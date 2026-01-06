@@ -478,25 +478,16 @@ const styles = StyleSheet.create({
   },
   header: {
     flexDirection: 'row',
-    justifyContent: 'flex-start',
-    alignItems: 'center',
-    marginBottom: spacing.sm,
-  },
-  profileButtonLeft: {
-    padding: spacing.xs,
-  },
-  centeredGreeting: {
+    justifyContent: 'space-between',
     alignItems: 'center',
     marginBottom: spacing.lg,
-    paddingHorizontal: spacing.lg,
   },
   greeting: {
-    fontSize: typography.sizes['3xl'],
+    fontSize: typography.sizes['2xl'],
     fontWeight: typography.weights.bold,
     fontFamily: fontFamilies.heading,
     fontStyle: 'italic',
     color: '#C4A77D',
-    textAlign: 'center',
   },
   profileButton: {
     padding: spacing.xs,
