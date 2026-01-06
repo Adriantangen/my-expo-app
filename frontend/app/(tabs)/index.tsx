@@ -275,10 +275,11 @@ export default function HomeScreen() {
           />
         }
       >
-        {/* Header - centered greeting */}
+        {/* Header with greeting and profile */}
         <View style={styles.header}>
+          <Text style={styles.greeting}>{greeting.main}</Text>
           <TouchableOpacity 
-            style={styles.profileButtonLeft}
+            style={styles.profileButton}
             onPress={() => router.push('/(tabs)/settings')}
           >
             <View style={[styles.profileAvatar, { borderColor: '#C4A77D' }]}>
@@ -292,25 +293,8 @@ export default function HomeScreen() {
             </View>
           </TouchableOpacity>
         </View>
-        
-        {/* Centered Greeting */}
-        <View style={styles.centeredGreeting}>
-          <Text style={styles.greeting}>{greeting.main}</Text>
-        </View>
 
-        {/* Today's Encouragement - thought bubble style */}
-        <View style={styles.thoughtBubbleContainer}>
-          <View style={styles.thoughtBubble}>
-            <Text style={styles.encouragementText}>
-              {t('dailyEncouragement') || 'Dagens oppmuntring'}: {dailyQuote}
-            </Text>
-          </View>
-          <View style={styles.thoughtBubbleTail} />
-          <View style={styles.thoughtBubbleDot1} />
-          <View style={styles.thoughtBubbleDot2} />
-        </View>
-
-        {/* Main Action Card */}
+        {/* Main Action Card - "Hvordan har du det i dag?" */}
         <TouchableOpacity
           style={styles.mainCard}
           onPress={() => router.push('/(tabs)/session')}
@@ -318,7 +302,7 @@ export default function HomeScreen() {
         >
           <View style={styles.mainCardContent}>
             <View style={styles.mainCardIcon}>
-              <Ionicons name="leaf" size={32} color={colors.accent.primary} />
+              <Ionicons name="leaf" size={28} color={colors.accent.primary} />
             </View>
             <View style={styles.mainCardText}>
               <Text style={styles.mainCardTitle}>{t('howAreYouToday')}</Text>
@@ -330,7 +314,13 @@ export default function HomeScreen() {
           </View>
         </TouchableOpacity>
 
-        {/* Welcome Card - More inviting (moved after main card) */}
+        {/* Dagens oppmuntring - pill/rounded box */}
+        <View style={styles.encouragementPill}>
+          <Text style={styles.encouragementLabel}>{t('dailyEncouragement') || 'DAGENS OPPMUNTRING'}</Text>
+          <Text style={styles.encouragementText}>- {dailyQuote}</Text>
+        </View>
+
+        {/* Din reise starter her */}
         <View style={styles.welcomeCard}>
           <View style={styles.welcomeIconRow}>
             <Text style={styles.welcomeEmoji}>🌱</Text>
@@ -338,23 +328,23 @@ export default function HomeScreen() {
             <Text style={styles.welcomeEmoji}>💚</Text>
           </View>
           <Text style={styles.welcomeTitle}>{t('welcomeMessage') || 'Din reise starter her'}</Text>
-          <Text style={styles.welcomeText}>
-            {t('welcomeSubtext') || 'Hver refleksjon er et skritt mot bedre selvinnsikt. Ta deg tid til å kjenne etter hvordan du har det.'}
-          </Text>
+          <View style={styles.welcomeWaves}>
+            <Text style={styles.waveText}>〰️〰️〰️〰️〰️</Text>
+          </View>
         </View>
 
-        {/* Quick Stats - Simplified */}
+        {/* Quick Stats - Two boxes at bottom */}
         <View style={styles.statsRow}>
           <View style={styles.statCard}>
             <View style={styles.statIconContainer}>
-              <Ionicons name="book" size={20} color={colors.accent.primary} />
+              <Ionicons name="book-outline" size={24} color={colors.accent.primary} />
             </View>
             <Text style={styles.statNumber}>{entries.length}</Text>
-            <Text style={styles.statLabel}>{t('totalReflections')}</Text>
+            <Text style={styles.statLabel}>{t('reflectionsTotal') || 'Refleksjoner totalt'}</Text>
           </View>
           <View style={styles.statCard}>
             <View style={[styles.statIconContainer, { backgroundColor: '#FEF0E6' }]}>
-              <Ionicons name="sunny" size={20} color={colors.accent.warm} />
+              <Ionicons name="sunny-outline" size={24} color={colors.accent.warm} />
             </View>
             <Text style={styles.statNumber}>
               {entries.filter(e => {
@@ -363,7 +353,7 @@ export default function HomeScreen() {
                 return date.toDateString() === today.toDateString();
               }).length}
             </Text>
-            <Text style={styles.statLabel}>{t('today')}</Text>
+            <Text style={styles.statLabel}>{t('today') || 'I dag'}</Text>
           </View>
         </View>
 
