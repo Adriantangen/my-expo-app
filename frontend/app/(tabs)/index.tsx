@@ -483,20 +483,24 @@ const styles = StyleSheet.create({
   },
   header: {
     flexDirection: 'row',
-    justifyContent: 'space-between',
+    justifyContent: 'flex-end',
     alignItems: 'flex-start',
-    marginBottom: spacing.lg,
+    marginBottom: spacing.xs,
   },
-  greetingArea: {
+  headerSpacer: {
     flex: 1,
   },
+  greetingContainer: {
+    alignItems: 'center',
+    marginBottom: spacing.lg,
+  },
   greeting: {
-    fontSize: 32,
+    fontSize: 34,
     fontWeight: typography.weights.bold,
     fontFamily: fontFamilies.heading,
     fontStyle: 'italic',
-    color: '#B8956E',
-    letterSpacing: 0.5,
+    color: '#8B5A2B',
+    textAlign: 'center',
   },
   profileButton: {
     padding: spacing.xs,
