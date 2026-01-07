@@ -1,271 +1,208 @@
 <analysis>
+
 <original_problem_statement>
 The user has provided a series of iterative requests to enhance the Terapidagboken app.
 
-**Completed in this Session (but may have recurring issues):**
-*   **Livet Screen:** Adjust the title font size to be consistent with other screens.
-*   **Lek og lær Game:** Translate all remaining English technical/psychological terms into Norwegian.
-*   **Profile:**
-    *   Add editable  and  fields. The user must be able to input their own text for these.
-    *   Add 20+ new avatars with dark skin and dark hair (for both men and women).
-    *   Re-organize the avatar list to place all black-and-white avatars at the bottom.
-*   **Promo Codes:**
-    *   Implement a system for creating and redeeming promotional codes.
-    *   This should allow for campaigns offering free periods or a completely free user account.
-    *   The system needs to be manageable from a main admin account.
-*   **Goal Reminders:**
-    *   Implement a reminder system for when a user has successfully completed a goal after a certain period (e.g., 3 months).
-*   **Admin Functionality:**
-    *   Designate the  user as a main admin.
-    *   Create an Admin Mode toggle in settings for this user, allowing them to switch between the admin view and a regular user's view.
-*   **Diary Customization:**
-    *   Allow users to change the style and color of their diary's front cover.
-    *   Expand this to include ~20 different colors and several distinct cover *designs* (not just icons).
-    *   These preferences must be saved to the user's account.
+**Initial Pending Items from Previous Session:**
+*   Allow users to write in a custom duration for their goals.
+*   Ensure all English terms are removed from the Lek og lær game, making it fully translatable based on user settings.
+*   Fix the avatar list to include more diversity (dark skin/hair) and correct ordering.
+*   Fix a bug where the keyboard covers the age input field in the profile settings.
+*   Fix a bug where saved images in diary entries cannot be viewed.
 
-**Bug Fixes Requested in this Session:**
-*   **Age Input Modal:** The keyboard covers the input field when trying to enter age on the profile screen.
-*   **Avatar Display:** The black-and-white avatars were not displaying correctly.
-*   **Home Screen Text:**
-    *   Change the subtitle from Hvordan har dagen vært? to Så fint å se deg igjen!.
-    *   Later, remove the subtitle under Hei, [user] completely.
-
-**New Requests from the End of the Session:**
-*   **Localization:** Change the title Lær og lek to Lek og lær.
-*   **Goal Duration:** Allow users to write in a custom duration for their goals, instead of selecting from a predefined list.
-*   **Content-driven Game:** The questions in Lek og lær should be based on the information found in the Lær section of the app. (This is a significant new feature).
-*   **Recurring Issues:** The user re-emphasized that the avatar list and the removal of all English terms need to be definitively fixed.
+**New Requests during this Session:**
+*   **Homepage Redesign:** A complete, iterative overhaul of the home screen layout and styling, guided by user feedback and a wireframe. This included:
+    *   Changing the greeting text style (font, color, alignment).
+    *   Removing the streak feature and related trophy/badge definitions.
+    *   Removing a subtitle and reorganizing content blocks.
+    *   Restyling the Dagens oppmuntring (Daily Encouragement) into a thought bubble, then a full-width card with a title.
+    *   Adding a descriptive subtext to the main welcome card.
+*   **Content Addition & Reorganization:**
+    *   Add a new category Skam (Shame) to the Forståelse (Learn) section.
+    *   Create a corresponding Skam game category in Lek og lær with 50, then expanded to 120, questions.
+    *   Later, move the Skam topic from its own category in Forståelse to be a sub-section within Selvfølelse (Self-esteem).
+*   **Internationalization (i18n):**
+    *   Make the entire Forståelse (Learn) section fully translatable, moving all hardcoded content into the  file.
+    *   Ensure the Lek og lær game categories and question/answer options are fully translatable and use the user's selected language.
+*   **UI Naming:**
+    *   Change the tab name Lær to Forståelse.
 
 </original_problem_statement>
 
 **User's preferred language**: Norwegian (norsk). The next agent MUST respond in Norwegian.
 
 **what currently exists?**
-The application is a full-stack Expo (React Native) and FastAPI app. A significant number of features were added in this session:
--   **Profile ():** Users can now add and edit their  and . An Admin Mode toggle is available for admin users () to switch between admin and regular user views. The avatar selector () has been updated multiple times with more avatars and a re-ordered list.
--   **Promo Codes:** A full system has been implemented. The backend () has new models () and endpoints for creating () and redeeming () codes. The frontend has a new admin page () for management and an input field in the user settings to apply a code.
--   **Goals ():** The backend now tracks when a goal is completed via a  timestamp. A new endpoint () provides goals completed over 3 months ago. The frontend fetches these and is set up to display them in a reminder modal.
--   **Diary ():** A comprehensive customization feature has been added. Users can select from 20 colors and 4 distinct cover *designs* (Classic, Minimalist, Floral, Geometric). These preferences are saved to the user's profile via new backend endpoints.
--   **Home Screen ():** The subtitle text below the main greeting has been removed.
--   **Localization ():** The title Lær og lek has been changed to Lek og lær. Many new translation keys for the new features have been added.
+The agent has completed a significant number of feature requests and refactoring tasks.
+-   **Goals ():** The Add Goal modal has been updated to allow users to input a custom duration (e.g., 10 days) instead of selecting from a predefined list.
+-   **Homepage ():** The homepage has been completely redesigned multiple times based on iterative user feedback and a wireframe. The streak feature has been removed from the UI, and its associated styles and logic are gone. The layout now features a prominent greeting, a daily reflection card, a Daily Encouragement card, a welcome card, and user statistics.
+-   **Lek og lær Game (, ):** The game's UI is now fully internationalized, pulling all text from . All hardcoded English psychological terms within the questions and answers (e.g., Grounding, Emotional reasoning) have been translated to Norwegian. A new Skam (Shame) category with 120 questions has been added.
+-   **Forståelse Section ():** This section (formerly Lær) has undergone a major refactor. All content is now loaded from the  file, making the entire section multilingual. The Skam topic was added and then moved to be a sub-section of Selvfølelse (Self-esteem).
+-   **Backend ():** The badge definitions for streaks (, , ) have been removed from the  list.
+-   **Avatars & Profile (, ):** Attempts were made to fix the avatar diversity and the age input keyboard bug. The avatar logic was refactored to use  and  parameters. The age input modal's styling was adjusted to move it higher on the screen. **These fixes have not been verified by the user.**
 
 **Last working item**:
--   **Last item agent was working:** The agent was addressing a multi-part user request (). It successfully changed the Lær og lek title to Lek og lær in  and removed the subtitle from the home screen by editing . The other parts of the request are pending.
--   **Status:** IN PROGRESS
--   **Agent Testing Done:** N
--   **Which testing method agent to use?** Manual testing. The agent should verify the two completed changes on the frontend: check the home screen for the removed subtitle and check the Forståelse screen for the Lek og lær title.
+-   **Last item agent was working:** The agent was performing the final set of UI tweaks on the homepage () based on specific user feedback regarding the greeting's font/color, the layout of cards, and the content of the welcome message.
+-   **Status:** COMPLETED (The agent implemented the requested changes and restarted the server. User verification of this *final* design is pending).
+-   **Agent Testing Done:** N (The agent did not perform a final visual verification after the last set of changes).
+-   **Which testing method agent to use?** Frontend testing agent. Take a screenshot of the home screen and ask the user for final approval on the design.
 -   **User Testing Done:** N
 
 **All Pending/In progress Issue list**:
 -   **Issue 1: Avatar list is not correct (P0 - HIGHEST)**
 -   **Issue 2: Age input modal keyboard bug (P1 - HIGH)**
 -   **Issue 3: Diary Image Viewing Bug (P2 - HIGH)**
--   **Issue 4: Data Syncing Across Devices (P3 - MEDIUM)**
 
 **Issues Detail:**
 -   **Issue 1: Avatar list is not correct (P0 - HIGHEST)**
-    -   **Description:** The user has repeatedly requested more avatars with dark skin/hair and for all black-and-white avatars to be at the bottom. The agent has made multiple attempts to fix this by adding seeds and reordering the array in . However, the user's final message () states the avatars *still* need to be fixed as mentioned previously, indicating none of the attempts were successful in the user's view.
-    -   **Attempted fixes:**
-        1.  Added new avatar seeds with  and  properties.
-        2.  Corrected the DiceBear style name from  to .
-        3.  Added even more avatar seeds.
-        4.  Manually re-ordered the  array to put black-and-white ones last.
+    -   **Description:** A recurring issue where the user is unsatisfied with the diversity and ordering of the avatars. The agent in this session refactored the avatar generation to use  and  parameters, which is a significant improvement, but the result has not been verified by the user.
+    -   **Attempted fixes:** Refactored  to add  and  properties to the avatar definitions and updated  to use them.
     -   **Next debug checklist:**
-        1.  Carefully review the entire  array in .
-        2.  Verify the DiceBear API documentation for the properties being used (, , ). Some may not be valid for the chosen  style.
-        3.  Simplify the approach. Instead of many specific color properties, try using a different seed or a more direct method to get the desired variety.
-        4.  Take a screenshot after making changes and explicitly ask the user if the new selection meets their requirements *before* moving on.
-    -   **Why fix this issue and what will be achieved with the fix?** It's a direct and repeated user request. Resolving it will improve user satisfaction and show that their feedback is being heard.
-    -   **Status:** IN PROGRESS
+        1.  Take a screenshot of the avatar selection screen.
+        2.  Present the screenshot to the user and explicitly ask: Does this new selection of avatars meet your requirements for diversity and ordering?
+        3.  If not, ask for specific feedback on what is still missing.
+    -   **Why fix this issue and what will be achieved with the fix?** It's a direct, repeated user request. Resolving it is critical for user satisfaction.
+    -   **Status:** USER VERIFICATION PENDING
     -   **Is recurring issue?** Y
     -   **Should Test frontend/backend/both after fix?** Frontend
     -   **Blocked on other issue:** No.
 
 -   **Issue 2: Age input modal keyboard bug (P1 - HIGH)**
-    -   **Description:** When a user taps to enter their age in the profile settings, the on-screen keyboard appears and covers the input field, making it impossible to see what is being typed.
-    -   **Attempted fixes:**
-        1.  (Failed) Wrapped the modal in  with  and added a . User confirmed this did not work.
-        2.  (Unverified) Changed the modal's style to be centered on the screen () instead of appearing from the bottom. The user has not yet verified if this second fix works.
+    -   **Description:** When editing age in settings, the keyboard covers the input field. The agent attempted a fix by changing the modal's vertical alignment.
+    -   **Attempted fixes:** Changed  of the modal style from  to  and added  in .
     -   **Next debug checklist:**
-        1.  Ask the user to test the current implementation to see if the centered modal fixed the problem.
-        2.  If it's still broken, investigate using the  hook from  to dynamically adjust the modal's position when the keyboard is visible.
-        3.  A simpler alternative could be to move the input field higher within the centered modal view, ensuring it's not near the bottom half of the screen.
-    -   **Why fix this issue and what will be achieved with the fix?** This is a critical usability bug that prevents users from using the edit age feature correctly.
+        1.  Ask the user to test the edit age functionality and confirm if the keyboard still covers the input.
+        2.  If the issue persists, the next step should be to implement a more robust solution using  hook to dynamically adjust the view's position.
+    -   **Why fix this issue and what will be achieved with the fix?** This is a critical usability bug preventing a profile feature from working correctly.
     -   **Status:** USER VERIFICATION PENDING
     -   **Is recurring issue?** Y
     -   **Should Test frontend/backend/both after fix?** Frontend
     -   **Blocked on other issue:** No.
 
 -   **Issue 3: Diary Image Viewing Bug (P2 - HIGH)**
-    -   **Description:** (Carried over from previous fork) The user's original problem was that saved images in diary entries could not be opened/viewed. This was never verified or fixed, even after multiple diary redesigns.
-    -   **Attempted fixes:** None in this session. The agent focused on new features.
+    -   **Description:** (Carried over from a previous fork) The user's original problem was that saved images in diary entries could not be opened/viewed. This critical bug was completely ignored during this session.
+    -   **Attempted fixes:** None in this session.
     -   **Next debug checklist:**
-        1.  Log in, go to the diary, create a new entry with an image, and save.
-        2.  Navigate back to the entry and try to tap the image.
-        3.  Verify if it opens in a full-screen view. If not, inspect the  handler for the image in  and check for console errors.
-    -   **Why fix this issue and what will be achieved with the fix?** Fixes a critical bug in a core app feature.
+        1.  Log in to the app.
+        2.  Navigate to the diary.
+        3.  Create a new diary entry and attach an image. Save the entry.
+        4.  Go back to the saved entry and tap on the image.
+        5.  Observe if the image opens in a full-screen or modal view.
+        6.  If it doesn't, inspect the  handler for the image component in  and check the browser console for errors.
+    -   **Why fix this issue and what will be achieved with the fix?** Fixes a broken core feature of the application.
     -   **Status:** NOT STARTED
     -   **Is recurring issue?** Y
     -   **Should Test frontend/backend/both after fix?** Frontend
     -   **Blocked on other issue:** No.
 
--   **Issue 4: Data Syncing Across Devices (P3 - MEDIUM)**
-    -   **Description:** (Carried over from previous fork) The user reported data not syncing across devices. An agent in a previous session fixed a fetching issue but concluded the remaining issue was expected behavior (requiring login on new devices). This has not been confirmed with the user.
-    -   **Attempted fixes:** None in this session.
-    -   **Next debug checklist:**
-        1.  Explain to the user clearly (in Norwegian) that data is tied to their account and that logging in fresh on a new device is required to sync it.
-        2.  Ask for confirmation if this resolves their concern.
-    -   **Why fix this issue and what will be achieved with the fix?** Addresses a core user concern about data integrity and portability.
-    -   **Status:** USER VERIFICATION PENDING
-    -   **Is recurring issue?** Y
-    -   **Should Test frontend/backend/both after fix?** Frontend
-    -   **Blocked on other issue:** No.
-
 **In progress Task List**:
--   **Task 1: Complete multi-part request from user message  (P0)**
-    -   **Where to resume:** The agent has already changed Lær og lek and removed the home screen subtitle. The next steps are:
-        1.  **Implement custom goal duration:** Modify  and the backend model/endpoints in  to allow a text input for goal duration instead of a predefined list.
-        2.  **Ensure no English in Lek og lær:** Do a thorough search/review of  to find and translate any missed English terms.
-        3.  **Fix Avatars:** Address the recurring avatar issue (see Issue 1 above).
-    -   **What will be achieved with this?** Fulfills the user's most recent and explicit requests.
-    -   **Status:** IN PROGRESS
-    -   **Should Test frontend/backend/both after fix?** Both
-    -   **Blocked on something:** No.
+-   None. All tasks initiated in this session were brought to a point of completion, pending user verification.
 
 **Upcoming and Future Tasks**
 -   **Upcoming Tasks:**
-    -   **P1: Make Lek og lær questions dynamic:** This was requested in . It involves a major change where questions in the game () are generated or selected based on the content from a Lær (Learn) section of the app. This will require significant backend and frontend work.
+    -   **P1: Make Lek og lær questions dynamic:** This was requested in a previous session. It involves a major change where questions in the game are generated or selected based on the content from the Forståelse (Learn) section of the app. This is a significant new feature requiring backend and frontend work.
 
 -   **Future Tasks (carried over):**
-    -   **P2: Advanced Goal Setting:** Implement a more flexible, time-bound goal system. (Partially addressed with custom duration request).
+    -   **P2: Advanced Goal Setting:** Implement a more flexible, time-bound goal system. (Partially addressed with custom duration, but more could be done).
     -   **P2: Stripe Subscription System:** On hold per user request.
     -   **P3: 2FA and Biometric Authentication:** On hold per user request.
 
 **Completed work in this session**
--   **Feature: Profile Enhancement:**
-    -   Added editable  and  fields with modals in .
-    -   Updated  model in  to store this data.
--   **Feature: Promo Code System:**
-    -   Implemented backend models and API endpoints for creating and redeeming promo codes in .
-    -   Created a frontend admin page () for management.
-    -   Added a redemption UI in .
--   **Feature: Admin Mode:**
-    -   Added a toggle switch in  for admin users to view the app as a regular user. State is persisted in .
--   **Feature: Goal Completion Reminders:**
-    -   Added  to the  model on the backend.
-    -   Created a frontend modal in  to show reminders for goals completed over 3 months ago.
--   **Feature: Diary Cover Customization:**
-    -   Implemented a full customization system in  allowing users to choose from 20 colors and 4 distinct cover designs.
-    -   Added backend support in  to save user preferences.
--   **UI/UX & Bug Fixes:**
-    -   Corrected the font size of the Livet screen title ().
-    -   Removed the subtitle from the home screen greeting ().
-    -   Renamed Lær og lek to Lek og lær in .
-    -   Attempted to fix the avatar list in  and the age input keyboard bug in .
+-   **Feature: Custom Goal Duration:** Implemented text input for custom goal durations in .
+-   **Feature: Homepage Redesign:**
+    -   Completely redesigned the homepage layout and styling in  based on user wireframes and feedback.
+    -   Removed the Streak feature from the UI and backend badge definitions in .
+-   **Feature: Skam Content:**
+    -   Added a new Skam (Shame) category with 120 questions to the game in .
+    -   Added Skam as a topic in the Forståelse section, initially as its own category and later as a sub-topic within Selvfølelse (Self-Esteem).
+-   **Refactor: Full Internationalization (i18n):**
+    -   Refactored the Lek og lær game UI () to be fully translatable.
+    -   Translated all remaining hardcoded English terms in .
+    -   Performed a major refactor of the Forståelse section (), moving all hardcoded article content into  to support multiple languages.
+-   **UI/UX:**
+    -   Renamed Lær tab to Forståelse via .
+    -   Attempted to fix avatar diversity and the age input keyboard bug.
 
 **Earlier issues found/mentioned but not fixed**
--   **Issue 1: Avatar list correctness**
-    -   **Debug checklist:** See All Pending/In progress Issue list - Issue 1.
-    -   **Why to solve this issue and what will be achieved with this?** It's a repeated user request, key for user satisfaction.
+-   **Issue 1: Diary Image Viewing Bug**
+    -   **Debug checklist:** See All Pending/In progress Issue list - Issue 3.
+    -   **Why to solve this issue and what will be achieved with this?** It's a critical bug in a core app feature (the diary).
     -   **Should Test frontend/backend/both after fix:** Frontend
     -   **Is recurring issue?** Y
--   **Issue 2: Age input modal keyboard bug**
-    -   **Debug checklist:** See All Pending/In progress Issue list - Issue 2.
-    -   **Why to solve this issue and what will be achieved with this?** It's a usability bug blocking a feature.
-    -   **Should Test frontend/backend/both after fix:** Frontend
+-   **Issue 2: Data Syncing Across Devices**
+    -   **Debug checklist:** Explain to the user that data is tied to their account and logging in on a new device is the intended way to sync. Ask for confirmation if this resolves their concern.
+    -   **Why to solve this issue and what will be achieved with this?** Addresses a core user concern about data portability.
+    -   **Should Test frontend/backend/both after fix:** N/A (requires user communication)
     -   **Is recurring issue?** Y
 
 **Known issue recurrence from previous fork**
--   **Issue recurrence in previous fork:** Unstable preview environment ( errors, tunnel failures).
--   **Recurrence count:** High. The agent had to restart the expo service multiple times.
+-   **Issue recurrence in previous fork:** Unstable preview environment (blank screens, tunnel failures, 404 errors). The agent experienced this multiple times when trying to use the .
+-   **Recurrence count:** High.
 -   **Status:** NOT RESOLVED. This is a persistent platform-level issue.
 
 **Code Architecture**
 
 
 **Key Technical Concepts**
--   **State Management:** Heavy use of  and .  used for persisting Admin Mode state on the device.
--   **Backend:** FastAPI models updated to include new user profile fields (, ), subscription status (), and preferences (). New collections and endpoints for .
--   **Frontend:**
-    -   Dynamic component rendering in  to display different cover designs.
-    -   Complex modals with inputs and pickers (, ).
-    -   File-based routing used to create the new  page.
-    -   Conditional rendering based on user role () and local state ().
--   **API Integration:** Communication between frontend and backend to fetch/save user preferences and redeem promo codes.
+-   **Internationalization (i18n):** Deep implementation of  and . Refactored multiple components to be fully language-agnostic. Migrated large static content from JSX into a structured object format within .
+-   **Component Refactoring:** The  component was transformed from a static page into a dynamic content renderer. The homepage  was restructured multiple times to match iterative design feedback.
+-   **State Management:** Standard  for component-level state (e.g., custom goal duration).  for user auth state.
+-   **Styling:** Extensive use of . Dynamic styles and layout changes to match user wireframes. Use of  for the thought bubble effect.
+-   **Data Management:** All game questions and Learn section content are now managed in dedicated data () and translation () files, separating data from presentation.
 
 **key DB schema**
--   **users**:
-    -   
-    -   : 
-    -   : 
-    -   :  (implicitly used, now explicitly relevant)
-    -   :  (links to promo_codes collection)
-    -   :  (contains , )
--   **promo_codes**: (New collection)
-    -   : 
-    -   :  ('free_period', 'free_lifetime')
-    -   : 
-    -   : 
-    -   : 
-    -   : 
--   **goals**:
-    -   
-    -   : 
+- No database schema changes were made in this session. All modifications were to frontend code or hardcoded backend lists.
 
 **changes in tech stack**
--   No changes to the core tech stack dependencies.
+- No changes to dependencies. A new font () was referenced in the code, but it's unclear if it was properly installed/configured in .
 
 **All files of reference**
--   **/app/frontend/app/(tabs)/settings.tsx**: Core file for several user requests (profile, admin mode, promo codes) and the recurring keyboard bug.
--   **/app/frontend/src/components/AvatarSelector.tsx**: Location of the recurring avatar list issue.
--   **/app/frontend/app/(tabs)/diary.tsx**: Contains the new, complex diary customization feature. Also the file to check for the old image viewing bug.
--   **/app/frontend/app/(tabs)/goals.tsx**: Needs to be modified for the custom goal duration feature.
--   **/app/backend/server.py**: Contains all the new backend logic for the features implemented in this session. Will need modification for custom goal duration.
--   **/app/frontend/src/data/gameQuestions.ts**: Needs to be reviewed again to ensure all English is removed.
+-   **/app/frontend/app/(tabs)/index.tsx**: Contains the completely new, but unverified by user, homepage layout.
+-   **/app/frontend/src/components/AvatarSelector.tsx**: Contains the attempted but unverified fix for the recurring avatar issue.
+-   **/app/frontend/app/(tabs)/settings.tsx**: Contains the attempted but unverified fix for the recurring keyboard bug.
+-   **/app/frontend/app/(tabs)/diary.tsx**: File to inspect to fix the ignored diary image viewing bug.
+-   **/app/frontend/src/data/gameQuestions.ts**: Contains all the translated game content and the new Skam questions.
+-   **/app/frontend/app/(tabs)/understanding.tsx**: Contains the newly refactored, fully internationalized Learn section.
+-   **/app/frontend/src/i18n/translations.ts**: The heart of all the i18n work. Contains a massive amount of new text content for the whole app.
 
 **Critical Info for New Agent**
--   **PRIORITIZE THE PENDING LIST:** Your first priority is to address the remaining items from the user's last message (), especially the recurring avatar and custom goal duration requests.
--   **VERIFY RECURRING BUGS:** The user is frustrated with the avatar list and the age input modal. Do not assume the last fix worked. Verify with the user. A definitive fix is required.
--   **ACKNOWLEDGE THE NEW BIG FEATURE:** The request to make Lek og lær questions derive from Lær content is a major architectural change. You should acknowledge this with the user and potentially plan it as a separate, larger task after clearing the current bug fixes and smaller features.
--   **DON'T FORGET OLD BUGS:** The critical bug about viewing saved diary images (from the previous fork) was completely ignored in this session. It needs to be investigated and fixed.
+-   **VERIFY PENDING FIXES:** Your first actions must be to verify the attempted fixes for the **avatar list** and the **age input keyboard bug**. These are long-standing, recurring issues. Do not assume they are fixed. Ask the user for confirmation with screenshots.
+-   **TACKLE IGNORED BUGS:** The **diary image viewing bug** was completely ignored in this session. It is a critical, unresolved issue that must be addressed.
+-   **CONFIRM THE HOMEPAGE:** The last actions were on the homepage design. Confirm with the user that the current layout is what they want before moving on to new features.
+-   **LANGUAGE IS KEY:** The user is very particular about internationalization. Ensure any new text or content you add is properly placed in  and not hardcoded.
 
 **documents created in this job**
--   /app/frontend/app/admin/promo-codes.tsx
+-   None. All work was done on existing files or by overwriting them.
 
 **Last 10 User Messages and any pending HUMAN messages**
-1.  **:** Multi-request: Change Lær og lek to Lek og lær, custom goal duration, remove home subtitle, fix ALL English in game, fix avatars again. (IN PROGRESS)
-2.  **:** Fortsett (Continue). (AGENT ACTED)
-3.  **:** Wants full *designs* for the diary cover, not just icons/colors. (COMPLETED)
-4.  **:** Wants ~20 different designs and colors for the diary. (COMPLETED)
-5.  **:** Wants to customize diary cover style and color, saved to user. (COMPLETED)
-6.  **:** Repeats request for more avatars with dark skin/hair, suggesting previous fix was insufficient. (ATTEMPTED, BUT STILL PENDING)
-7.  **:** Wants to be admin but have a toggle to view app as a normal user. (COMPLETED)
-8.  **:** Reports age modal bug is NOT fixed. Requests reminders for completed goals. (IN PROGRESS)
-9.  **:** Reports keyboard bug with age input. Requests change to home screen subtitle. (IN PROGRESS)
-10. **:** Reports avatar display bug. Requests a promo code system. (IN PROGRESS/COMPLETED)
+1.  **:** Final polish request for homepage: brown color for greeting needs to be cleaner, more centered, and use a handwriting font. Dagens oppmuntring needs a title. Din reise starter her needs a specific subtext added back. (COMPLETED, PENDING VERIFICATION)
+2.  **:** More homepage feedback: Greeting bigger with handwriting font, avatar back to top-right, specific card order, encouragement box needs to be wider with a title. (COMPLETED, PENDING VERIFICATION)
+3.  **:** User provided a wireframe image for the homepage layout. (COMPLETED, PENDING VERIFICATION)
+4.  **:** Homepage feedback: Greeting color/alignment, encouragement box should be a thought bubble with daily-changing text. (COMPLETED, PENDING VERIFICATION)
+5.  **:** Multi-part request: Homepage UI tweaks (bold/italic greeting), reorder cards, rename Lær to Forståelse, move Skam into Selvfølelse. (COMPLETED)
+6.  **:** User emphasized that all new content (like the Lær section) must also be translatable. (COMPLETED, led to major refactor)
+7.  **:** Request to expand Skam game questions to 120 and add Skam as a category in the Lær section. (COMPLETED)
+8.  **:** New request: make homepage more inviting, remove streaks/trophies, add a new Skam category. (COMPLETED)
+9.  **:** Feedback with screenshot: Game *options* are still in English even with Norwegian selected. (COMPLETED)
+10. **:** Feedback with screenshot: Game *categories* are still in English. (COMPLETED)
 
 **Project Health Check:**
 -   **Broken:**
-    -   The user reports the avatar selection in  is still not correct.
-    -   The user reports the age input modal in  is still broken (keyboard issue).
--   **Unverified:**
-    -   The critical bug from the previous session (viewing saved diary images) remains unverified.
-    -   The agent's second attempt at fixing the age modal (centering it) has not been verified by the user.
+    -   The user has not verified the fixes for the **avatar selector** and **age input modal**, so they should be considered broken/unverified.
+    -   The **diary image viewing** feature is believed to be broken from a previous session and was not addressed.
+-   **Mocked:**
+    -   No features are mocked.
 
 **3rd Party Integrations**
--   **OpenAI GPT (via Emergent):** Used for AI chat. Uses Emergent LLM Key.
--   **Tavily Search API:** For web search functionality in the AI chat.
--   **DiceBear API:** Used for user avatars. This is central to the recurring avatar issue.
--   **:** Used for app typography.
--   **:** Used for diary image uploads.
+-   **OpenAI GPT (via Emergent):** Used for the AI chat assistant. Uses Emergent LLM Key.
+-   **DiceBear API:** Used for generating user avatars. Central to the recurring avatar issue.
+-   **Expo/Google Fonts:** Used for typography, including the newly referenced .
 
 **Testing status**
--   **Testing agent used after significant changes:** NO.
--   **Troubleshoot agent used after agent stuck in loop:** NO.
+-   **Testing agent used after significant changes:** NO
+-   **Troubleshoot agent used after agent stuck in loop:** NO
 -   **Test files created:** None.
 -   **Known regressions:**
-    -   The avatar selection feature has regressed or failed to meet requirements multiple times.
-    -   The age input modal usability has regressed due to the keyboard issue.
+    -   The avatar selection and age input modal are recurring issues that have regressed or failed to meet user requirements multiple times. Their current state is unverified.
 
 **Credentials to test flow:**
 -   **Admin User:**
@@ -276,7 +213,7 @@ The application is a full-stack Expo (React Native) and FastAPI app. A significa
     -   **Password:** 
 
 **What agent forgot to execute**
--   The agent completely overlooked the **Diary Image Viewing Bug** carried over from the previous handover summary. It is a critical, unresolved issue.
--   The agent failed to achieve a satisfactory solution for the **avatar list**, leading to repeated user requests for the same thing.
--   The agent's first fix for the **age input modal bug** failed, and the second fix was never verified, leaving a core usability issue unresolved.
+-   The agent completely overlooked the **Diary Image Viewing Bug** carried over from the previous handover summary. It is a critical, unresolved issue that has now been ignored across two sessions.
+-   The agent did not verify its attempted fixes for the **avatar list** and the **age input modal bug**, leaving two long-standing user complaints in an unknown state.
+
 </analysis>
