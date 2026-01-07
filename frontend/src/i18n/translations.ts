@@ -827,7 +827,7 @@ export const translations = {
     personalGrowthGoal3: "Overvinne en frykt",
     personalGrowthGoal4: "Sette og nå et stort mål",
     thisWeek: "Denne uken",
-    dailyEncouragement: "Husk at hver dag er en ny mulighet til å ta vare på deg selv. Du gjør en fantastisk jobb ved å reflektere over dine tanker og følelser.",
+    dailyEncouragement: "Dagens oppmuntring",
     todaysMood: "Dagens humør",
     
     // Life section extra
