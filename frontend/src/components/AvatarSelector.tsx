@@ -104,6 +104,31 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'ds_m19', seed: 'javon', style: 'lorelei', skinColor: 'a0522d', hairColor: '1c1008' },
   { id: 'ds_m20', seed: 'kareem', style: 'adventurer', skinColor: '704214', hairColor: '1a1a1a' },
   
+  // Elderly/older avatars with gray/white hair (20 avatars)
+  // Light skin elderly
+  { id: 'elder_1', seed: 'grandma_marie', style: 'adventurer', skinColor: 'f8d9c0', hairColor: 'c0c0c0' },
+  { id: 'elder_2', seed: 'grandpa_john', style: 'adventurer', skinColor: 'fce0c4', hairColor: 'd3d3d3' },
+  { id: 'elder_3', seed: 'elder_helen', style: 'lorelei', skinColor: 'f5d4b8', hairColor: 'silver' },
+  { id: 'elder_4', seed: 'elder_george', style: 'lorelei', skinColor: 'fce5cd', hairColor: 'e8e8e8' },
+  { id: 'elder_5', seed: 'senior_ruth', style: 'adventurer', skinColor: 'f8d9c0', hairColor: 'ffffff' },
+  { id: 'elder_6', seed: 'senior_walter', style: 'adventurer', skinColor: 'fce0c4', hairColor: 'c0c0c0' },
+  { id: 'elder_7', seed: 'elderly_martha', style: 'lorelei', skinColor: 'f5d4b8', hairColor: 'd3d3d3' },
+  { id: 'elder_8', seed: 'elderly_frank', style: 'lorelei', skinColor: 'fce5cd', hairColor: 'silver' },
+  // Medium skin elderly
+  { id: 'elder_9', seed: 'grandma_rosa', style: 'adventurer', skinColor: 'd4a574', hairColor: 'c0c0c0' },
+  { id: 'elder_10', seed: 'grandpa_jose', style: 'adventurer', skinColor: 'c9a57a', hairColor: 'd3d3d3' },
+  { id: 'elder_11', seed: 'elder_carmen', style: 'lorelei', skinColor: 'deb887', hairColor: 'e8e8e8' },
+  { id: 'elder_12', seed: 'elder_pedro', style: 'lorelei', skinColor: 'd2b48c', hairColor: 'ffffff' },
+  // Dark skin elderly
+  { id: 'elder_13', seed: 'grandma_grace', style: 'adventurer', skinColor: '8d5524', hairColor: 'c0c0c0' },
+  { id: 'elder_14', seed: 'grandpa_james', style: 'adventurer', skinColor: '6f4e37', hairColor: 'd3d3d3' },
+  { id: 'elder_15', seed: 'elder_dorothy', style: 'lorelei', skinColor: '8b4513', hairColor: 'e8e8e8' },
+  { id: 'elder_16', seed: 'elder_samuel', style: 'lorelei', skinColor: 'a0522d', hairColor: 'ffffff' },
+  { id: 'elder_17', seed: 'senior_bessie', style: 'adventurer', skinColor: '704214', hairColor: 'silver' },
+  { id: 'elder_18', seed: 'senior_willie', style: 'adventurer', skinColor: '8d5524', hairColor: 'c0c0c0' },
+  { id: 'elder_19', seed: 'elderly_ethel', style: 'lorelei', skinColor: '6f4e37', hairColor: 'd3d3d3' },
+  { id: 'elder_20', seed: 'elderly_clarence', style: 'lorelei', skinColor: '8b4513', hairColor: 'e8e8e8' },
+  
   // Black & White avatars (at the bottom) - 10 avatars
   { id: 'bw_1', seed: 'sketch1', style: 'notionists' },
   { id: 'bw_2', seed: 'sketch2', style: 'notionists' },
