@@ -5,12 +5,14 @@ import { View, ActivityIndicator, StyleSheet } from 'react-native';
 import { AuthProvider } from '../src/context/AuthContext';
 import { LanguageProvider } from '../src/context/LanguageContext';
 import { useFonts, Poppins_600SemiBold, Poppins_700Bold } from '@expo-google-fonts/poppins';
+import { DancingScript_700Bold } from '@expo-google-fonts/dancing-script';
 import '../src/i18n';
 
 export default function RootLayout() {
   const [fontsLoaded] = useFonts({
     Poppins_600SemiBold,
     Poppins_700Bold,
+    DancingScript_700Bold,
   });
 
   if (!fontsLoaded) {
