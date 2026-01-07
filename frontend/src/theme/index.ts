@@ -5,6 +5,7 @@
 export const fontFamilies = {
   heading: 'Poppins_700Bold',
   headingMedium: 'Poppins_600SemiBold',
+  handwriting: 'DancingScript_700Bold',
   body: 'System',
 };
 
