@@ -891,7 +891,6 @@ export default function DiaryScreen() {
 
             {/* Mood selection */}
             <View style={styles.moodSection}>
-              <Text style={styles.sectionLabel}>Hvordan har du det?</Text>
               <View style={styles.moodRow}>
                 {MOODS.map((mood) => (
                   <TouchableOpacity
