@@ -319,10 +319,10 @@ export default function HomeScreen() {
           </View>
         </TouchableOpacity>
 
-        {/* Dagens oppmuntring - full width box */}
-        <View style={styles.encouragementBox}>
-          <Text style={styles.encouragementHeading}>{t('dailyEncouragement') || 'Dagens oppmuntring'}</Text>
-          <Text style={styles.encouragementText}>{dailyQuote}</Text>
+        {/* Dagens oppmuntring - simple card with title */}
+        <View style={styles.encouragementCard}>
+          <Text style={styles.encouragementTitle}>{t('dailyEncouragement') || 'Dagens oppmuntring'}</Text>
+          <Text style={styles.encouragementQuote}>{dailyQuote}</Text>
         </View>
 
         {/* Din reise starter her */}
@@ -600,26 +600,27 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
   },
-  // Encouragement box - full width
-  encouragementBox: {
+  // Dagens oppmuntring - simple card
+  encouragementCard: {
     backgroundColor: colors.background.card,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
+    borderRadius: borderRadius.xl,
+    padding: spacing.lg,
     marginBottom: spacing.lg,
-    borderWidth: 1,
-    borderColor: colors.ui.border,
+    ...shadows.sm,
   },
-  encouragementHeading: {
-    fontSize: typography.sizes.sm,
+  encouragementTitle: {
+    fontSize: typography.sizes.base,
     fontWeight: typography.weights.semibold,
-    color: colors.text.secondary,
-    marginBottom: spacing.sm,
-  },
-  encouragementText: {
-    fontSize: typography.sizes.sm,
     color: colors.text.primary,
+    marginBottom: spacing.sm,
+    textAlign: 'center',
+  },
+  encouragementQuote: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
     fontStyle: 'italic',
     lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
+    textAlign: 'center',
   },
   welcomeCard: {
     backgroundColor: colors.background.card,
