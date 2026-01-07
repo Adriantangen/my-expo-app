@@ -13,7 +13,7 @@ export const translations = {
     
     // Home - welcome
     welcomeMessage: "Din reise starter her",
-    welcomeSubtext: "Hver refleksjon er et skritt mot bedre selvinnsikt. Ta deg tid til å kjenne etter hvordan du har det.",
+    welcomeSubtext: "Husk at hver dag er en ny mulighet til å ta vare på deg selv. Du gjør en fantastisk jobb ved å reflektere over dine tanker og følelser.",
     dailyEncouragement: "Dagens oppmuntring",
     
     // Diary - redesigned
