@@ -1371,6 +1371,19 @@ export const translations = {
     delete: "Delete",
     save: "Save",
     seeAll: "All",
+    
+    // Photo permissions
+    addPhotos: "Add photos",
+    gallery: "Gallery",
+    camera: "Camera",
+    photos: "Photos",
+    permissionRequired: "Permission required",
+    photoPermissionNeeded: "We need access to your photo library to add images to your diary.",
+    photoPermissionDenied: "Photo library access is denied. Go to settings to enable access.",
+    cameraPermissionNeeded: "We need camera access to take photos for your diary.",
+    cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
+    openSettings: "Open Settings",
+    
     goalDuration: "Duration (optional)",
     goalFlexibilityNote: "Remember: You can always adjust or pause your goal. Focus on progress, not perfection!",
     quickOptions: "Quick options",
