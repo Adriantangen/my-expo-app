@@ -319,10 +319,9 @@ export default function HomeScreen() {
           </View>
         </TouchableOpacity>
 
-        {/* Dagens oppmuntring - simple card with title */}
+        {/* Dagens oppmuntring - just the title */}
         <View style={styles.encouragementCard}>
           <Text style={styles.encouragementTitle}>{t('dailyEncouragement') || 'Dagens oppmuntring'}</Text>
-          <Text style={styles.encouragementQuote}>{dailyQuote}</Text>
         </View>
 
         {/* Din reise starter her */}
