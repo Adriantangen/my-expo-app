@@ -72,6 +72,11 @@ export const translations = {
     permissionRequired: "Tillatelse kreves",
     photoPermissionMessage: "Vi trenger tilgang til bildene dine for å legge til bilder i dagboken.",
     cameraPermissionMessage: "Vi trenger tilgang til kameraet for å ta bilder.",
+    photoPermissionNeeded: "Vi trenger tilgang til bildegalleriet ditt for å legge til bilder i dagboken.",
+    photoPermissionDenied: "Tilgang til bildegalleriet er avslått. Gå til innstillinger for å aktivere tilgang.",
+    cameraPermissionNeeded: "Vi trenger tilgang til kameraet for å ta bilder til dagboken.",
+    cameraPermissionDenied: "Tilgang til kameraet er avslått. Gå til innstillinger for å aktivere tilgang.",
+    openSettings: "Åpne innstillinger",
     // New Diary translations
     writeToday: "Skriv i dag",
     captureYourThoughts: "Fang tankene dine...",
