@@ -643,6 +643,13 @@ const styles = StyleSheet.create({
     fontWeight: typography.weights.semibold,
     color: colors.text.primary,
     textAlign: 'center',
+    marginBottom: spacing.sm,
+  },
+  welcomeSubtext: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    textAlign: 'center',
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
   journalSummary: {
     marginBottom: spacing.xl,
