@@ -599,7 +599,7 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
   },
-  // Dagens oppmuntring - simple card
+  // Dagens oppmuntring - simple title card
   encouragementCard: {
     backgroundColor: colors.background.card,
     borderRadius: borderRadius.xl,
@@ -611,14 +611,6 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.base,
     fontWeight: typography.weights.semibold,
     color: colors.text.primary,
-    marginBottom: spacing.sm,
-    textAlign: 'center',
-  },
-  encouragementQuote: {
-    fontSize: typography.sizes.sm,
-    color: colors.text.secondary,
-    fontStyle: 'italic',
-    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
     textAlign: 'center',
   },
   welcomeCard: {
