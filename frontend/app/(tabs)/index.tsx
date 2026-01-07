@@ -333,6 +333,9 @@ export default function HomeScreen() {
             <Text style={styles.welcomeEmoji}>💚</Text>
           </View>
           <Text style={styles.welcomeTitle}>{t('welcomeMessage') || 'Din reise starter her'}</Text>
+          <Text style={styles.welcomeSubtext}>
+            {t('welcomeSubtext') || 'Husk at hver dag er en ny mulighet til å ta vare på deg selv. Du gjør en fantastisk jobb ved å reflektere over dine tanker og følelser.'}
+          </Text>
         </View>
 
         {/* Quick Stats */}
