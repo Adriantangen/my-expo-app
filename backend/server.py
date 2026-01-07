@@ -1390,7 +1390,7 @@ class BadgeAwardRequest(BaseModel):
 
 # Badge definitions (streak badges removed)
 BADGE_DEFINITIONS = {
-    "first_goal": {"title": "Første steg", "description": "Du satte ditt første mål!", "icon": "flag", "color": "#F5B041"},
+    "first_goal": {"title": "Første steg", "description": "Fullførte ditt første mål!", "icon": "flag", "color": "#F5B041"},
     "five_goals": {"title": "Målbevisst", "description": "Fullført 5 mål", "icon": "ribbon", "color": "#9B8AC4"},
     "ten_goals": {"title": "Mesteren", "description": "Fullført 10 mål", "icon": "trophy", "color": "#F5B041"},
     "health_hero": {"title": "Helsehelt", "description": "3 helsemål fullført", "icon": "heart", "color": "#E07B67"},
