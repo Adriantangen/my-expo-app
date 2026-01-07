@@ -275,25 +275,28 @@ export default function HomeScreen() {
           />
         }
       >
-        {/* Header with greeting and profile in top right */}
+        {/* Header with centered greeting and profile in corner */}
         <View style={styles.header}>
-          <View style={styles.greetingArea}>
-            <Text style={styles.greeting}>{greeting.main}</Text>
-          </View>
+          <View style={styles.headerSpacer} />
           <TouchableOpacity 
             style={styles.profileButton}
             onPress={() => router.push('/(tabs)/settings')}
           >
-            <View style={[styles.profileAvatar, { borderColor: '#C4A77D' }]}>
+            <View style={[styles.profileAvatar, { borderColor: '#A67C52' }]}>
               {avatarUrl ? (
                 <Image source={{ uri: avatarUrl }} style={styles.profileAvatarImage} />
               ) : (
-                <Text style={[styles.profileAvatarText, { color: '#C4A77D' }]}>
+                <Text style={[styles.profileAvatarText, { color: '#A67C52' }]}>
                   {user?.name?.charAt(0).toUpperCase() || '👤'}
                 </Text>
               )}
             </View>
           </TouchableOpacity>
+        </View>
+        
+        {/* Centered greeting */}
+        <View style={styles.greetingContainer}>
+          <Text style={styles.greeting}>{greeting.main}</Text>
         </View>
 
         {/* Main Action Card - "Hvordan har du det i dag?" */}
