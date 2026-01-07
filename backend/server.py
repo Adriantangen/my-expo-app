@@ -1486,14 +1486,14 @@ async def check_and_award_badges(current_user: User = Depends(require_auth)):
     completed_goals = [g for g in goals if g.get("completed")]
     health_goals = [g for g in completed_goals if g.get("category") == "health"]
     
-    # First goal badge
-    if len(goals) >= 1 and "first_goal" not in existing_types:
+    # First goal badge - only when first goal is COMPLETED
+    if len(completed_goals) >= 1 and "first_goal" not in existing_types:
         badge_doc = {
             "badge_id": f"badge_{uuid.uuid4().hex[:12]}",
             "user_id": current_user.user_id,
             "badge_type": "first_goal",
             "earned_at": datetime.now(timezone.utc),
-            "metadata": {}
+            "metadata": {"goals_completed": 1}
         }
         await db.badges.insert_one(badge_doc)
         awarded_badges.append({**badge_doc, **BADGE_DEFINITIONS["first_goal"]})
