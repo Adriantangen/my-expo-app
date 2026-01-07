@@ -669,10 +669,10 @@ export default function GoalsScreen() {
           </ScrollView>
           
           <ScrollView style={styles.badgesGrid} showsVerticalScrollIndicator={false}>
-            {/* Only show earned trophies - user requested to hide locked trophies */}
+            {/* Earned trophies section */}
             {TROPHIES
               .filter(trophy => !trophyFilter || trophy.category === trophyFilter)
-              .filter(trophy => earnedBadges.find(b => b.id === trophy.id)).length > 0 ? (
+              .filter(trophy => earnedBadges.find(b => b.id === trophy.id)).length > 0 && (
               <>
                 <Text style={styles.badgesSectionTitle}>{t('earnedTrophies')}</Text>
                 <View style={styles.trophyGrid}>
@@ -696,15 +696,39 @@ export default function GoalsScreen() {
                   }
                 </View>
               </>
-            ) : (
-              /* Empty state when no trophies earned */
-              <View style={styles.emptyTrophiesContainer}>
-                <View style={styles.emptyTrophiesIcon}>
-                  <Ionicons name="trophy-outline" size={64} color={colors.text.tertiary} />
+            )}
+
+            {/* Locked trophies section - visible so users can see what to work towards */}
+            {TROPHIES
+              .filter(trophy => !trophyFilter || trophy.category === trophyFilter)
+              .filter(trophy => !earnedBadges.find(b => b.id === trophy.id)).length > 0 && (
+              <>
+                <Text style={styles.badgesSectionTitle}>{t('lockedTrophies')}</Text>
+                <View style={styles.trophyGrid}>
+                  {TROPHIES
+                    .filter(trophy => !trophyFilter || trophy.category === trophyFilter)
+                    .filter(trophy => !earnedBadges.find(b => b.id === trophy.id))
+                    .map((trophy) => (
+                      <View key={trophy.id} style={[styles.trophyCard, styles.trophyCardLocked]}>
+                        <View style={[styles.trophyIconContainer, styles.trophyIconLocked]}>
+                          <Ionicons name={trophy.icon as any} size={32} color={colors.text.tertiary} />
+                        </View>
+                        <View style={styles.trophyCardContent}>
+                          <View style={styles.trophyCardHeader}>
+                            <Text style={[styles.trophyCardTitle, styles.trophyCardTitleLocked]} numberOfLines={1}>
+                              {t(`trophy_${trophy.id}_title`)}
+                            </Text>
+                            <View style={[styles.rarityDot, { backgroundColor: RARITY_COLORS[trophy.rarity], opacity: 0.5 }]} />
+                          </View>
+                          <Text style={styles.trophyCardHowTo} numberOfLines={2}>
+                            <Ionicons name="bulb-outline" size={11} color={colors.accent.primary} /> {t(`trophy_${trophy.id}_howTo`)}
+                          </Text>
+                        </View>
+                      </View>
+                    ))
+                  }
                 </View>
-                <Text style={styles.emptyTrophiesTitle}>{t('noTrophiesYet') || 'Ingen trofeer ennå'}</Text>
-                <Text style={styles.emptyTrophiesText}>{t('completGoalsToEarn') || 'Fullfør målene dine for å tjene trofeer!'}</Text>
-              </View>
+              </>
             )}
             <View style={{ height: 40 }} />
           </ScrollView>
