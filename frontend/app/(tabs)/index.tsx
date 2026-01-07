@@ -495,10 +495,8 @@ const styles = StyleSheet.create({
     marginBottom: spacing.lg,
   },
   greeting: {
-    fontSize: 34,
-    fontWeight: typography.weights.bold,
-    fontFamily: fontFamilies.heading,
-    fontStyle: 'italic',
+    fontSize: 38,
+    fontFamily: fontFamilies.handwriting,
     color: '#8B5A2B',
     textAlign: 'center',
   },
