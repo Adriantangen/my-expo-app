@@ -336,9 +336,28 @@ export default function DiaryScreen() {
   };
 
   const pickImage = async () => {
-    const { status } = await ImagePicker.requestMediaLibraryPermissionsAsync();
+    const { status, canAskAgain } = await ImagePicker.requestMediaLibraryPermissionsAsync();
+    
     if (status !== 'granted') {
-      Alert.alert('Tillatelse kreves', 'Vi trenger tilgang til bildene dine.');
+      if (!canAskAgain) {
+        // User has permanently denied, show settings option
+        Alert.alert(
+          t('permissionRequired') || 'Tillatelse kreves',
+          t('photoPermissionDenied') || 'Tilgang til bildegalleriet er avslått. Gå til innstillinger for å aktivere tilgang.',
+          [
+            { text: t('cancel') || 'Avbryt', style: 'cancel' },
+            { 
+              text: t('openSettings') || 'Åpne innstillinger', 
+              onPress: () => Linking.openSettings() 
+            },
+          ]
+        );
+      } else {
+        Alert.alert(
+          t('permissionRequired') || 'Tillatelse kreves',
+          t('photoPermissionNeeded') || 'Vi trenger tilgang til bildegalleriet ditt for å legge til bilder i dagboken.',
+        );
+      }
       return;
     }
 
@@ -359,9 +378,28 @@ export default function DiaryScreen() {
   };
 
   const takePhoto = async () => {
-    const { status } = await ImagePicker.requestCameraPermissionsAsync();
+    const { status, canAskAgain } = await ImagePicker.requestCameraPermissionsAsync();
+    
     if (status !== 'granted') {
-      Alert.alert('Tillatelse kreves', 'Vi trenger tilgang til kameraet.');
+      if (!canAskAgain) {
+        // User has permanently denied, show settings option
+        Alert.alert(
+          t('permissionRequired') || 'Tillatelse kreves',
+          t('cameraPermissionDenied') || 'Tilgang til kameraet er avslått. Gå til innstillinger for å aktivere tilgang.',
+          [
+            { text: t('cancel') || 'Avbryt', style: 'cancel' },
+            { 
+              text: t('openSettings') || 'Åpne innstillinger', 
+              onPress: () => Linking.openSettings() 
+            },
+          ]
+        );
+      } else {
+        Alert.alert(
+          t('permissionRequired') || 'Tillatelse kreves',
+          t('cameraPermissionNeeded') || 'Vi trenger tilgang til kameraet for å ta bilder til dagboken.',
+        );
+      }
       return;
     }
 
