@@ -344,6 +344,11 @@ export const thoughtPatternsQuestions: GameQuestion[] = [
   { question: 'Hva er "rumination" eller grubling?', options: ['Positiv refleksjon', 'Å dvele ved og gjenoppleve negative tanker gjentatte ganger', 'Problemløsning', 'Meditasjon'], correct: 1, explanation: 'Grubling er å dvele ved og gjenoppleve negative tanker om og om igjen uten å komme videre.' },
   { question: 'Er grubling nyttig?', options: ['Ja, det hjelper', 'Nei, det forsterker ofte negative følelser', 'Alltid produktivt', 'Bare noen ganger'], correct: 1, explanation: 'Grubling er sjelden nyttig - det forsterker ofte negative følelser uten å føre til løsninger.' },
   { question: 'Hva kan hjelpe mot grubling?', options: ['Å gruble mer', 'Aktivitet, distraksjon eller mindfulness', 'Å analysere mer', 'Å isolere seg'], correct: 1, explanation: 'Aktivitet, distraksjon eller mindfulness kan bryte grublesirkelen.' },
+  { question: 'Hva er metakognisjon?', options: ['En type tanke', 'Å tenke om sine egne tanker', 'En meditasjon', 'En terapi'], correct: 1, explanation: 'Metakognisjon er å tenke om sine egne tanker - å observere tankeprosessen.' },
+  { question: 'Hvorfor er metakognisjon nyttig?', options: ['Det er ikke nyttig', 'Det gir avstand til tankene og mulighet for endring', 'Det øker grubling', 'Bare for terapeuter'], correct: 1, explanation: 'Metakognisjon gir avstand til tankene og mulighet til å velge hvordan du responderer.' },
+  { question: 'Hva er "thought suppression"?', options: ['Å tenke mye', 'Å aktivt forsøke å undertrykke tanker', 'Å akseptere tanker', 'Positiv tenkning'], correct: 1, explanation: 'Thought suppression er å aktivt forsøke å undertrykke eller stoppe uønskede tanker.' },
+  { question: 'Fungerer thought suppression?', options: ['Ja, alltid', 'Nei, det kan føre til at tankene kommer sterkere tilbake', 'Det er den beste metoden', 'Bare for noen tanker'], correct: 1, explanation: 'Thought suppression fungerer ofte dårlig og kan føre til at tankene kommer sterkere tilbake.' },
+  { question: 'Hva er alternativet til thought suppression?', options: ['Å tenke mer', 'Aksept og å la tanken passere', 'Å analysere tanken', 'Ingenting'], correct: 1, explanation: 'Aksept og å la tanken passere uten å kjempe mot den er ofte mer effektivt.' },
 ];
 
 // ============================================
