@@ -243,6 +243,7 @@ export const copingQuestions: GameQuestion[] = [
   { question: 'Hva er peer support?', options: ['Profesjonell hjelp', 'Støtte fra andre som har lignende erfaringer', 'Venner', 'Familie'], correct: 1, explanation: 'Peer support er støtte fra andre som har lignende erfaringer og kan forstå hva du går gjennom.' },
   { question: 'Hvorfor kan peer support være verdifullt?', options: ['Det er ikke verdifullt', 'Andre med lignende erfaringer kan gi unik forståelse', 'Bare profesjonelle kan hjelpe', 'Det er farlig'], correct: 1, explanation: 'Peer support gir unik forståelse fordi personen har førstehåndserfaring med lignende utfordringer.' },
   { question: 'Hva er viktig å huske om mestring?', options: ['Det finnes én riktig måte', 'Det som fungerer for deg er det som er riktig', 'Alle mestrer likt', 'Mestring er unødvendig'], correct: 1, explanation: 'Det som fungerer for deg er det som er riktig - mestring er individuelt.' },
+  { question: 'Hva er emosjonell intelligens i mestring?', options: ['IQ', 'Evnen til å gjenkjenne og håndtere egne og andres følelser', 'Bare logikk', 'Matematiske evner'], correct: 1, explanation: 'Emosjonell intelligens handler om å gjenkjenne, forstå og håndtere følelser effektivt.' },
 ];
 
 // ============================================
