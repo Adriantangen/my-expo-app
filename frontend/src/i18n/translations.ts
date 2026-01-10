@@ -2167,6 +2167,20 @@ export const translations = {
     dailyQuote8: "Jede Reflexion ist ein Schritt zur Selbsterkenntnis.",
     dailyQuote9: "Es liegt Stärke darin, anzuerkennen, wie du dich wirklich fühlst.",
     dailyQuote10: "Du brauchst nicht alle Antworten heute zu haben.",
+    
+    // Game Categories
+    gameCategory_selfEsteem_title: "Selbstwertgefühl",
+    gameCategory_selfEsteem_desc: "Lerne über Selbstwertgefühl, Selbstvertrauen und Scham",
+    gameCategory_coping_title: "Bewältigung",
+    gameCategory_coping_desc: "Gesunde und ungesunde Bewältigungsstrategien",
+    gameCategory_thoughtPatterns_title: "Denkmuster",
+    gameCategory_thoughtPatterns_desc: "Verstehe und hinterfrage Denkfallen",
+    gameCategory_stress_title: "Stress",
+    gameCategory_stress_desc: "Verstehe und bewältige Stress",
+    gameCategory_anxiety_title: "Angst",
+    gameCategory_anxiety_desc: "Lerne über Angst und was helfen kann",
+    gameCategory_depression_title: "Depression",
+    gameCategory_depression_desc: "Verstehe Depression und den Weg zur Genesung",
   },
 
   fr: {
