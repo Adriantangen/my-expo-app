@@ -2506,6 +2506,20 @@ export const translations = {
     dailyQuote8: "Chaque réflexion est un pas vers la compréhension de soi.",
     dailyQuote9: "Il y a de la force à reconnaître comment tu te sens vraiment.",
     dailyQuote10: "Tu n'as pas besoin d'avoir toutes les réponses aujourd'hui.",
+    
+    // Game Categories
+    gameCategory_selfEsteem_title: "Estime de soi",
+    gameCategory_selfEsteem_desc: "Apprenez sur l'estime de soi, la confiance et la honte",
+    gameCategory_coping_title: "Adaptation",
+    gameCategory_coping_desc: "Stratégies d'adaptation saines et malsaines",
+    gameCategory_thoughtPatterns_title: "Schémas de pensée",
+    gameCategory_thoughtPatterns_desc: "Comprenez et remettez en question les pièges de pensée",
+    gameCategory_stress_title: "Stress",
+    gameCategory_stress_desc: "Comprenez et gérez le stress",
+    gameCategory_anxiety_title: "Anxiété",
+    gameCategory_anxiety_desc: "Apprenez sur l'anxiété et ce qui peut aider",
+    gameCategory_depression_title: "Dépression",
+    gameCategory_depression_desc: "Comprenez la dépression et le chemin vers le rétablissement",
   },
 
   es: {
