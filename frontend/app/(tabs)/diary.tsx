@@ -1036,8 +1036,13 @@ export default function DiaryScreen() {
           </ScrollView>
         </View>
 
-        {/* Image Viewer - Outside diaryPage for full screen coverage */}
-        {showImageViewer && viewingImage && (
+        {/* Image Viewer Modal - Full screen */}
+        <Modal
+          visible={showImageViewer && !!viewingImage}
+          transparent={true}
+          animationType="fade"
+          onRequestClose={() => setShowImageViewer(false)}
+        >
           <View style={styles.imageViewerOverlay}>
             <TouchableOpacity 
               style={styles.imageViewerClose} 
@@ -1046,12 +1051,12 @@ export default function DiaryScreen() {
               <Ionicons name="close-circle" size={40} color="#FFF" />
             </TouchableOpacity>
             <Image 
-              source={{ uri: viewingImage }} 
+              source={{ uri: viewingImage || '' }} 
               style={styles.imageViewerImage} 
               resizeMode="contain" 
             />
           </View>
-        )}
+        </Modal>
       </SafeAreaView>
     );
   }
