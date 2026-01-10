@@ -3377,6 +3377,20 @@ export const translations = {
     dailyQuote8: "كل تأمل هو خطوة نحو فهم الذات.",
     dailyQuote9: "هناك قوة في الاعتراف بما تشعر به حقًا.",
     dailyQuote10: "لا تحتاج إلى الحصول على كل الإجابات اليوم.",
+    
+    // Game Categories
+    gameCategory_selfEsteem_title: "تقدير الذات",
+    gameCategory_selfEsteem_desc: "تعلم عن تقدير الذات والثقة والعار",
+    gameCategory_coping_title: "التكيف",
+    gameCategory_coping_desc: "استراتيجيات التكيف الصحية وغير الصحية",
+    gameCategory_thoughtPatterns_title: "أنماط التفكير",
+    gameCategory_thoughtPatterns_desc: "افهم وتحدى فخاخ التفكير",
+    gameCategory_stress_title: "التوتر",
+    gameCategory_stress_desc: "افهم وتعامل مع التوتر",
+    gameCategory_anxiety_title: "القلق",
+    gameCategory_anxiety_desc: "تعلم عن القلق وما يمكن أن يساعد",
+    gameCategory_depression_title: "الاكتئاب",
+    gameCategory_depression_desc: "افهم الاكتئاب والطريق إلى التعافي",
   },
 
   pl: {
