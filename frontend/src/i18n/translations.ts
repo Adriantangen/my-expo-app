@@ -1446,6 +1446,17 @@ export const translations = {
     gameCategory_relationships_desc: "Understand and improve your relationships",
     gameCategory_shame_title: "Shame",
     gameCategory_shame_desc: "Understand and manage feelings of shame",
+    // New categories matching Understanding section
+    gameCategory_selfEsteem_title: "Self-Esteem",
+    gameCategory_selfEsteem_desc: "Learn about self-esteem, confidence and shame",
+    gameCategory_thoughtPatterns_title: "Thought Patterns",
+    gameCategory_thoughtPatterns_desc: "Understand and challenge thought traps",
+    gameCategory_stress_title: "Stress",
+    gameCategory_stress_desc: "Understand and manage stress",
+    gameCategory_anxiety_title: "Anxiety",
+    gameCategory_anxiety_desc: "Learn about anxiety and what can help",
+    gameCategory_depression_title: "Depression",
+    gameCategory_depression_desc: "Understand depression and the path to recovery",
     
     // Avatar
     chooseAvatar: "Choose avatar",
