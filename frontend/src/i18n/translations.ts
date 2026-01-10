@@ -3085,6 +3085,20 @@ export const translations = {
     dailyQuote8: "Каждая рефлексия — шаг к самопознанию.",
     dailyQuote9: "Есть сила в признании того, что ты действительно чувствуешь.",
     dailyQuote10: "Тебе не нужно иметь все ответы сегодня.",
+    
+    // Game Categories
+    gameCategory_selfEsteem_title: "Самооценка",
+    gameCategory_selfEsteem_desc: "Узнай о самооценке, уверенности и стыде",
+    gameCategory_coping_title: "Совладание",
+    gameCategory_coping_desc: "Здоровые и нездоровые стратегии совладания",
+    gameCategory_thoughtPatterns_title: "Модели мышления",
+    gameCategory_thoughtPatterns_desc: "Понимай и оспаривай ловушки мышления",
+    gameCategory_stress_title: "Стресс",
+    gameCategory_stress_desc: "Понимай и управляй стрессом",
+    gameCategory_anxiety_title: "Тревога",
+    gameCategory_anxiety_desc: "Узнай о тревоге и что может помочь",
+    gameCategory_depression_title: "Депрессия",
+    gameCategory_depression_desc: "Понимай депрессию и путь к выздоровлению",
   },
 
   ar: {
