@@ -509,6 +509,17 @@ export const translations = {
     gameCategory_relationships_desc: "Forstå og forbedre dine relasjoner",
     gameCategory_shame_title: "Skam",
     gameCategory_shame_desc: "Forstå og håndtere skamfølelser",
+    // New categories matching Forståelse
+    gameCategory_selfEsteem_title: "Selvfølelse",
+    gameCategory_selfEsteem_desc: "Lær om selvfølelse, selvtillit og skam",
+    gameCategory_thoughtPatterns_title: "Tankemønstre",
+    gameCategory_thoughtPatterns_desc: "Forstå og utfordre tankefeller",
+    gameCategory_stress_title: "Stress",
+    gameCategory_stress_desc: "Forstå og håndter stress",
+    gameCategory_anxiety_title: "Angst",
+    gameCategory_anxiety_desc: "Lær om angst og hva som kan hjelpe",
+    gameCategory_depression_title: "Depresjon",
+    gameCategory_depression_desc: "Forstå depresjon og veien til bedring",
     
     goalCompleted: "Mål fullført!",
     goalProgress: "Fremgang",
