@@ -3669,6 +3669,20 @@ export const translations = {
     dailyQuote8: "Każda refleksja to krok ku samopoznaniu.",
     dailyQuote9: "Jest siła w uznaniu tego, co naprawdę czujesz.",
     dailyQuote10: "Nie musisz mieć wszystkich odpowiedzi dzisiaj.",
+    
+    // Game Categories
+    gameCategory_selfEsteem_title: "Poczucie własnej wartości",
+    gameCategory_selfEsteem_desc: "Dowiedz się o samoocenie, pewności siebie i wstydzie",
+    gameCategory_coping_title: "Radzenie sobie",
+    gameCategory_coping_desc: "Zdrowe i niezdrowe strategie radzenia sobie",
+    gameCategory_thoughtPatterns_title: "Wzorce myślenia",
+    gameCategory_thoughtPatterns_desc: "Zrozum i kwestionuj pułapki myślenia",
+    gameCategory_stress_title: "Stres",
+    gameCategory_stress_desc: "Zrozum i zarządzaj stresem",
+    gameCategory_anxiety_title: "Lęk",
+    gameCategory_anxiety_desc: "Dowiedz się o lęku i co może pomóc",
+    gameCategory_depression_title: "Depresja",
+    gameCategory_depression_desc: "Zrozum depresję i drogę do wyzdrowienia",
   },
 
   sv: {
