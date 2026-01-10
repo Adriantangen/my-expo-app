@@ -3948,6 +3948,20 @@ export const translations = {
     dailyQuote8: "Varje reflektion är ett steg mot självförståelse.",
     dailyQuote9: "Det finns styrka i att erkänna hur du verkligen mår.",
     dailyQuote10: "Du behöver inte ha alla svar idag.",
+    
+    // Game Categories
+    gameCategory_selfEsteem_title: "Självkänsla",
+    gameCategory_selfEsteem_desc: "Lär dig om självkänsla, självförtroende och skam",
+    gameCategory_coping_title: "Hantering",
+    gameCategory_coping_desc: "Sunda och osunda hanteringsstrategier",
+    gameCategory_thoughtPatterns_title: "Tankemönster",
+    gameCategory_thoughtPatterns_desc: "Förstå och utmana tankefällor",
+    gameCategory_stress_title: "Stress",
+    gameCategory_stress_desc: "Förstå och hantera stress",
+    gameCategory_anxiety_title: "Ångest",
+    gameCategory_anxiety_desc: "Lär dig om ångest och vad som kan hjälpa",
+    gameCategory_depression_title: "Depression",
+    gameCategory_depression_desc: "Förstå depression och vägen till återhämtning",
   },
 
   da: {
