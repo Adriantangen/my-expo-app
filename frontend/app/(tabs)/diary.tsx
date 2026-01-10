@@ -1036,7 +1036,7 @@ export default function DiaryScreen() {
           </ScrollView>
         </View>
 
-        {/* Image Viewer */}
+        {/* Image Viewer - Outside diaryPage for full screen coverage */}
         {showImageViewer && viewingImage && (
           <View style={styles.imageViewerOverlay}>
             <TouchableOpacity 
