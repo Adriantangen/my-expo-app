@@ -2793,6 +2793,20 @@ export const translations = {
     dailyQuote8: "Cada reflexión es un paso hacia la autocomprensión.",
     dailyQuote9: "Hay fortaleza en reconocer cómo te sientes realmente.",
     dailyQuote10: "No necesitas tener todas las respuestas hoy.",
+    
+    // Game Categories
+    gameCategory_selfEsteem_title: "Autoestima",
+    gameCategory_selfEsteem_desc: "Aprende sobre autoestima, confianza y vergüenza",
+    gameCategory_coping_title: "Afrontamiento",
+    gameCategory_coping_desc: "Estrategias de afrontamiento saludables y no saludables",
+    gameCategory_thoughtPatterns_title: "Patrones de pensamiento",
+    gameCategory_thoughtPatterns_desc: "Entiende y desafía las trampas del pensamiento",
+    gameCategory_stress_title: "Estrés",
+    gameCategory_stress_desc: "Entiende y maneja el estrés",
+    gameCategory_anxiety_title: "Ansiedad",
+    gameCategory_anxiety_desc: "Aprende sobre la ansiedad y lo que puede ayudar",
+    gameCategory_depression_title: "Depresión",
+    gameCategory_depression_desc: "Entiende la depresión y el camino hacia la recuperación",
   },
 
   ru: {
