@@ -4240,6 +4240,20 @@ export const translations = {
     dailyQuote8: "Hver refleksion er et skridt mod selvforståelse.",
     dailyQuote9: "Der er styrke i at anerkende, hvordan du virkelig har det.",
     dailyQuote10: "Du behøver ikke have alle svarene i dag.",
+    
+    // Game Categories
+    gameCategory_selfEsteem_title: "Selvværd",
+    gameCategory_selfEsteem_desc: "Lær om selvværd, selvtillid og skam",
+    gameCategory_coping_title: "Mestring",
+    gameCategory_coping_desc: "Sunde og usunde mestringsstrategier",
+    gameCategory_thoughtPatterns_title: "Tankemønstre",
+    gameCategory_thoughtPatterns_desc: "Forstå og udfordr tankefælder",
+    gameCategory_stress_title: "Stress",
+    gameCategory_stress_desc: "Forstå og håndter stress",
+    gameCategory_anxiety_title: "Angst",
+    gameCategory_anxiety_desc: "Lær om angst og hvad der kan hjælpe",
+    gameCategory_depression_title: "Depression",
+    gameCategory_depression_desc: "Forstå depression og vejen til bedring",
   },
 
   it: {
