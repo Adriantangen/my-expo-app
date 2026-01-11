@@ -267,9 +267,9 @@ export default function GamesScreen() {
             const progressText = getProgressText(category.id);
             const progress = progressData[category.id];
             
-            // Use translated title and description
-            const translatedTitle = t(`gameCategory_${category.id}_title`) || category.title;
-            const translatedDescription = t(`gameCategory_${category.id}_desc`) || category.description;
+            // Use translated title and description from titleKey and descKey
+            const translatedTitle = t(category.titleKey);
+            const translatedDescription = t(category.descKey);
             
             return (
               <TouchableOpacity
