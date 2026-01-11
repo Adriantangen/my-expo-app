@@ -34,9 +34,11 @@ interface GameProgressData {
 }
 
 export default function GamesScreen() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const router = useRouter();
   const { token } = useAuth();
+  
+  const currentLanguage = i18n.language || 'no';
   
   const [selectedCategory, setSelectedCategory] = useState<typeof GAME_CATEGORIES[0] | null>(null);
   const [sessionQuestions, setSessionQuestions] = useState<(GameQuestion & { id: string })[]>([]);
