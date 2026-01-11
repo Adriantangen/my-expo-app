@@ -3453,6 +3453,21 @@ export const translations = {
     gameCategory_anxiety_desc: "تعلم عن القلق وما يمكن أن يساعد",
     gameCategory_depression_title: "الاكتئاب",
     gameCategory_depression_desc: "افهم الاكتئاب والطريق إلى التعافي",
+    
+    // Home screen
+    dailyEncouragement: "تشجيع اليوم",
+    welcomeMessage: "رحلتك تبدأ هنا",
+    welcomeSubtext: "تذكر أن كل يوم هو فرصة جديدة للاعتناء بنفسك. أنت تقوم بعمل رائع في التفكير في أفكارك ومشاعرك.",
+    recentReflections: "التأملات الأخيرة",
+    noReflectionsYet: "لا توجد تأملات بعد",
+    startFirstReflection: "ابدأ تأملك الأول",
+    reflectionsTotal: "إجمالي التأملات",
+    thisWeek: "هذا الأسبوع",
+    seeAll: "عرض الكل",
+    
+    // Feelings
+    peaceful: "مسالم",
+    afraid: "خائف",
   },
 
   pl: {
