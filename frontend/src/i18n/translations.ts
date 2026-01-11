@@ -4361,6 +4361,21 @@ export const translations = {
     gameCategory_anxiety_desc: "Lær om angst og hvad der kan hjælpe",
     gameCategory_depression_title: "Depression",
     gameCategory_depression_desc: "Forstå depression og vejen til bedring",
+    
+    // Home screen
+    dailyEncouragement: "Dagens opmuntring",
+    welcomeMessage: "Din rejse begynder her",
+    welcomeSubtext: "Husk, at hver dag er en ny mulighed for at tage hånd om dig selv. Du gør et fantastisk stykke arbejde ved at reflektere over dine tanker og følelser.",
+    recentReflections: "Seneste refleksioner",
+    noReflectionsYet: "Ingen refleksioner endnu",
+    startFirstReflection: "Start din første refleksion",
+    reflectionsTotal: "Refleksioner i alt",
+    thisWeek: "Denne uge",
+    seeAll: "Se alle",
+    
+    // Feelings
+    peaceful: "Fredfyldt",
+    afraid: "Bange",
   },
 
   it: {
