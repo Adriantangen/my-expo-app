@@ -645,7 +645,7 @@ export default function DiaryScreen() {
           </TouchableOpacity>
           
           {/* Hint text */}
-          <Text style={styles.coverHint}>Trykk for å åpne</Text>
+          <Text style={styles.coverHint}>{t('tapToOpen')}</Text>
         </View>
 
         {/* Cover Customization Modal */}
