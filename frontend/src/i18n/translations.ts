@@ -2522,6 +2522,21 @@ export const translations = {
     gameCategory_anxiety_desc: "Apprenez sur l'anxiété et ce qui peut aider",
     gameCategory_depression_title: "Dépression",
     gameCategory_depression_desc: "Comprenez la dépression et le chemin vers le rétablissement",
+    
+    // Home screen
+    dailyEncouragement: "Encouragement du jour",
+    welcomeMessage: "Votre voyage commence ici",
+    welcomeSubtext: "N'oubliez pas que chaque jour est une nouvelle opportunité de prendre soin de vous. Vous faites un travail fantastique en réfléchissant à vos pensées et sentiments.",
+    recentReflections: "Réflexions récentes",
+    noReflectionsYet: "Pas encore de réflexions",
+    startFirstReflection: "Commencez votre première réflexion",
+    reflectionsTotal: "Réflexions totales",
+    thisWeek: "Cette semaine",
+    seeAll: "Voir tout",
+    
+    // Feelings
+    peaceful: "Paisible",
+    afraid: "Effrayé",
   },
 
   es: {
