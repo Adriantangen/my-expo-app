@@ -478,6 +478,7 @@ export const translations = {
     learningGamesDesc: "Test kunnskapen din med morsomme quizer!",
     gamesIntro: "Lær om psykisk helse gjennom morsomme quizer! Velg en kategori og test kunnskapen din. Progresjonen din lagres automatisk.",
     completed: "fullført",
+    tapToOpen: "Trykk for å åpne",
     loadingProgress: "Laster fremgang...",
     didYouKnow: "Visste du at...",
     gamesTip: "Å lære om psykisk helse gjør det lettere å forstå både deg selv og andre. Spillet prioriterer spørsmål du ikke har svart på enda!",
