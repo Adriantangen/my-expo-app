@@ -4054,6 +4054,21 @@ export const translations = {
     gameCategory_anxiety_desc: "Lär dig om ångest och vad som kan hjälpa",
     gameCategory_depression_title: "Depression",
     gameCategory_depression_desc: "Förstå depression och vägen till återhämtning",
+    
+    // Home screen
+    dailyEncouragement: "Dagens uppmuntran",
+    welcomeMessage: "Din resa börjar här",
+    welcomeSubtext: "Kom ihåg att varje dag är en ny möjlighet att ta hand om dig själv. Du gör ett fantastiskt jobb genom att reflektera över dina tankar och känslor.",
+    recentReflections: "Senaste reflektioner",
+    noReflectionsYet: "Inga reflektioner ännu",
+    startFirstReflection: "Börja din första reflektion",
+    reflectionsTotal: "Reflektioner totalt",
+    thisWeek: "Denna vecka",
+    seeAll: "Se alla",
+    
+    // Feelings
+    peaceful: "Fridfull",
+    afraid: "Rädd",
   },
 
   da: {
