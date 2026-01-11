@@ -4464,6 +4464,13 @@ export const translations = {
     // Feelings
     peaceful: "Fredfyldt",
     afraid: "Bange",
+    goalProgress: "Fremskridt",
+    goalCompleted: "Fuldført",
+    tapToOpen: "Tryk for at åbne",
+    healthGoals: "Sundhed",
+    personalGoals: "Personligt",
+    workGoals: "Arbejde",
+    relationshipsGoals: "Relationer",
   },
 
   it: {
