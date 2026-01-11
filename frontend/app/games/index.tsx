@@ -219,15 +219,17 @@ export default function GamesScreen() {
     const category = GAME_CATEGORIES.find(c => c.id === categoryId);
     const progress = progressData[categoryId];
     if (!category || !progress) return 0;
-    return Math.round((progress.question_ids_answered.length / category.questions.length) * 100);
+    const questions = getQuestionsForLanguage(category.questions, currentLanguage);
+    return Math.round((progress.question_ids_answered.length / questions.length) * 100);
   };
 
   const getProgressText = (categoryId: string) => {
     const category = GAME_CATEGORIES.find(c => c.id === categoryId);
     const progress = progressData[categoryId];
     if (!category) return '';
+    const questions = getQuestionsForLanguage(category.questions, currentLanguage);
     const answered = progress?.question_ids_answered?.length || 0;
-    return `${answered}/${category.questions.length} ${t('completed') || 'fullført'}`;
+    return `${answered}/${questions.length} ${t('completed') || 'fullført'}`;
   };
 
   if (loadingProgress) {
