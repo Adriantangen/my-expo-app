@@ -3423,6 +3423,13 @@ export const translations = {
     
     // Additional missing keys for Arabic
     chooseAvatar: "اختر صورة رمزية",
+    goalProgress: "التقدم",
+    goalCompleted: "مكتمل",
+    tapToOpen: "اضغط للفتح",
+    healthGoals: "الصحة",
+    personalGoals: "شخصي",
+    workGoals: "العمل",
+    relationshipsGoals: "العلاقات",
     choose: "اختر",
     selectAvatarBelow: "اختر صورة رمزية أدناه",
     female: "أنثى",
