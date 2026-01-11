@@ -2371,6 +2371,8 @@ export const translations = {
     startSettingGoals: "Commencez à définir des objectifs",
     goalCompleted: "Objectif atteint!",
     goalProgress: "Progrès",
+    goalCompleted: "Terminé",
+    tapToOpen: "Appuyez pour ouvrir",
     healthGoals: "Santé",
     personalGoals: "Personnel",
     workGoals: "Travail",
