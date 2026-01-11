@@ -121,8 +121,11 @@ export default function GamesScreen() {
     const categoryProgress = progressData[category.id];
     const answeredIds = new Set(categoryProgress?.question_ids_answered || []);
     
+    // Get questions for current language
+    const languageQuestions = getQuestionsForLanguage(category.questions, currentLanguage);
+    
     // Add IDs to questions for tracking
-    const questionsWithIds = category.questions.map((q, i) => ({
+    const questionsWithIds = languageQuestions.map((q, i) => ({
       ...q,
       id: `${category.id}_q${i}`,
     }));
