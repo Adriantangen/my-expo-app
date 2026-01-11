@@ -3760,6 +3760,21 @@ export const translations = {
     gameCategory_anxiety_desc: "Dowiedz się o lęku i co może pomóc",
     gameCategory_depression_title: "Depresja",
     gameCategory_depression_desc: "Zrozum depresję i drogę do wyzdrowienia",
+    
+    // Home screen
+    dailyEncouragement: "Codzienne zachęty",
+    welcomeMessage: "Twoja podróż zaczyna się tutaj",
+    welcomeSubtext: "Pamiętaj, że każdy dzień to nowa okazja, by zadbać o siebie. Robisz fantastyczną robotę, zastanawiając się nad swoimi myślami i uczuciami.",
+    recentReflections: "Ostatnie refleksje",
+    noReflectionsYet: "Brak refleksji jeszcze",
+    startFirstReflection: "Rozpocznij swoją pierwszą refleksję",
+    reflectionsTotal: "Refleksje łącznie",
+    thisWeek: "W tym tygodniu",
+    seeAll: "Zobacz wszystko",
+    
+    // Feelings
+    peaceful: "Spokojny",
+    afraid: "Przestraszony",
   },
 
   sv: {
