@@ -2796,6 +2796,21 @@ export const translations = {
     dailyQuote9: "Hay fortaleza en reconocer cómo te sientes realmente.",
     dailyQuote10: "No necesitas tener todas las respuestas hoy.",
     
+    // Home screen
+    dailyEncouragement: "Ánimo del día",
+    welcomeMessage: "Tu viaje comienza aquí",
+    welcomeSubtext: "Recuerda que cada día es una nueva oportunidad para cuidarte. Estás haciendo un gran trabajo al reflexionar sobre tus pensamientos y sentimientos.",
+    recentReflections: "Reflexiones recientes",
+    noReflectionsYet: "Aún no hay reflexiones",
+    startFirstReflection: "Comienza tu primera reflexión",
+    reflectionsTotal: "Reflexiones totales",
+    thisWeek: "Esta semana",
+    seeAll: "Ver todo",
+    
+    // Feelings
+    peaceful: "Tranquilo",
+    afraid: "Asustado",
+    
     // Game Categories
     gameCategory_selfEsteem_title: "Autoestima",
     gameCategory_selfEsteem_desc: "Aprende sobre autoestima, confianza y vergüenza",
