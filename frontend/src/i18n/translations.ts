@@ -149,7 +149,7 @@ export const translations = {
     selectAllThatApply: "Velg alle som passer",
     whatThoughts: "Hvilke tanker har du?",
     whatThoughtsPlaceholder: "Hva tenker du på akkurat nå?",
-    bodyFeeling: "Hvordan kjentes det i kroppen?",
+    bodyFeeling: "Hvordan kjennes det i kroppen?",
     bodyFeelingPlaceholder: "Beskriv eventuelle fysiske fornemmelser (valgfritt)...",
     whyDoYouFeelThisWay: "Hvorfor tror du at du har det slik?",
     whyDoYouFeelPlaceholder: "Reflekter over hva som kan ligge bak disse følelsene...",
