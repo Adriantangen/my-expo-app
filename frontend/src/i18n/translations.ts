@@ -3146,6 +3146,21 @@ export const translations = {
     gameCategory_anxiety_desc: "Узнай о тревоге и что может помочь",
     gameCategory_depression_title: "Депрессия",
     gameCategory_depression_desc: "Понимай депрессию и путь к выздоровлению",
+    
+    // Home screen
+    dailyEncouragement: "Ежедневное ободрение",
+    welcomeMessage: "Твой путь начинается здесь",
+    welcomeSubtext: "Помни, что каждый день — это новая возможность позаботиться о себе. Ты делаешь фантастическую работу, размышляя о своих мыслях и чувствах.",
+    recentReflections: "Недавние размышления",
+    noReflectionsYet: "Размышлений пока нет",
+    startFirstReflection: "Начни своё первое размышление",
+    reflectionsTotal: "Всего размышлений",
+    thisWeek: "На этой неделе",
+    seeAll: "Смотреть все",
+    
+    // Feelings
+    peaceful: "Мирный",
+    afraid: "Испуганный",
   },
 
   ar: {
