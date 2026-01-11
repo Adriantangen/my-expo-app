@@ -2015,6 +2015,8 @@ export const translations = {
     startSettingGoals: "Setze Ziele, um deinen Fortschritt zu verfolgen",
     goalCompleted: "Ziel erreicht!",
     goalProgress: "Fortschritt",
+    goalCompleted: "Abgeschlossen",
+    tapToOpen: "Tippen zum Öffnen",
     healthGoals: "Gesundheit",
     personalGoals: "Persönlich",
     workGoals: "Arbeit",
