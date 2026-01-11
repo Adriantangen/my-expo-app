@@ -209,7 +209,7 @@ export default function SessionScreen() {
             text: 'OK',
             onPress: () => {
               resetForm();
-              router.replace('/(tabs)');
+              router.replace('/(tabs)/diary');
             },
           },
         ]);
