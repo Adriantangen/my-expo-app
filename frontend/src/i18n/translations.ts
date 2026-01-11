@@ -3103,6 +3103,13 @@ export const translations = {
     
     // Additional missing keys for Russian
     chooseAvatar: "Выбрать аватар",
+    goalProgress: "Прогресс",
+    goalCompleted: "Завершено",
+    tapToOpen: "Нажмите, чтобы открыть",
+    healthGoals: "Здоровье",
+    personalGoals: "Личное",
+    workGoals: "Работа",
+    relationshipsGoals: "Отношения",
     choose: "Выбрать",
     selectAvatarBelow: "Выберите аватар ниже",
     female: "Женский",
