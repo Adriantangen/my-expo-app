@@ -610,7 +610,7 @@ export default function DiaryScreen() {
               <View style={[styles.coverCorner, styles.cornerBottomLeft, { borderColor: 'rgba(255,255,255,0.4)' }]} />
               <View style={[styles.coverCorner, styles.cornerBottomRight, { borderColor: 'rgba(255,255,255,0.4)' }]} />
               <View style={styles.coverTitleArea}>
-                <Text style={[styles.coverTitle, { color: 'rgba(255,255,255,0.95)' }]}>Dagbok</Text>
+                <Text style={[styles.coverTitle, { color: 'rgba(255,255,255,0.95)' }]}>{t('diary')}</Text>
                 <View style={[styles.coverLine, { backgroundColor: 'rgba(255,255,255,0.4)' }]} />
                 <Text style={[styles.coverYear, { color: 'rgba(255,255,255,0.8)' }]}>{new Date().getFullYear()}</Text>
               </View>
