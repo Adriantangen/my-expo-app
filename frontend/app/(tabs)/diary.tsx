@@ -578,7 +578,7 @@ export default function DiaryScreen() {
           return (
             <View style={styles.geoBorder}>
               <View style={styles.geoInner}>
-                <Text style={styles.geoTitle}>DAGBOK</Text>
+                <Text style={styles.geoTitle}>{t('diary').toUpperCase()}</Text>
                 <Text style={styles.geoDecoration}>{getCoverDecoration()}</Text>
                 <Text style={styles.geoYear}>{new Date().getFullYear()}</Text>
               </View>
