@@ -382,3 +382,127 @@ const anxietyQuestions: Record<string, GameQuestion[]> = {
   ],
 };
 
+
+// ============================================
+// CATEGORY 6: DEPRESSION - 10 questions per language
+// ============================================
+
+const depressionQuestions: Record<string, GameQuestion[]> = {
+  no: [
+    { question: 'Hva er depresjon?', options: ['Vanlig tristhet', 'En alvorlig tilstand som påvirker tanker, følelser og funksjon', 'Bare å være lat', 'Midlertidig nedstemthet'], correct: 1, explanation: 'Depresjon er en alvorlig tilstand som påvirker tanker, følelser og daglig funksjon.' },
+    { question: 'Er depresjon det samme som tristhet?', options: ['Ja, helt likt', 'Nei, depresjon er mer vedvarende og omfattende', 'Tristhet er verre', 'De er synonymer'], correct: 1, explanation: 'Depresjon er mer vedvarende og omfattende enn normal tristhet.' },
+    { question: 'Kan depresjon behandles?', options: ['Nei, det er permanent', 'Ja, med terapi, medisin eller begge deler', 'Bare med medisin', 'Man må bare vente'], correct: 1, explanation: 'Depresjon kan behandles effektivt med terapi, medisin eller kombinasjon av begge.' },
+    { question: 'Hva er vanlige symptomer på depresjon?', options: ['Bare tristhet', 'Nedstemthet, tap av interesse, energiløshet', 'Bare tretthet', 'Ingen spesifikke symptomer'], correct: 1, explanation: 'Vanlige symptomer inkluderer nedstemthet, tap av interesse, energiløshet og søvnproblemer.' },
+    { question: 'Kan depresjon påvirke fysisk helse?', options: ['Nei, bare mental', 'Ja, det kan gi fysiske symptomer og påvirke kroppen', 'Bare ved alvorlig depresjon', 'Det er sjeldent'], correct: 1, explanation: 'Depresjon kan gi fysiske symptomer som smerter, tretthet og appetittendringer.' },
+    { question: 'Er det mulig å ha depresjon uten å føle seg trist?', options: ['Nei, tristhet er alltid til stede', 'Ja, man kan føle tomhet eller mangel på følelser', 'Aldri', 'Det er da ikke depresjon'], correct: 1, explanation: 'Depresjon kan manifestere seg som tomhet, nummenhet eller tap av interesse uten tradisjonell tristhet.' },
+    { question: 'Hva er kognitiv terapi for depresjon?', options: ['Hjerneoperasjon', 'Behandling som fokuserer på å endre negative tankemønstre', 'Hypnose', 'Medisinbehandling'], correct: 1, explanation: 'Kognitiv terapi hjelper med å identifisere og endre negative tankemønstre som bidrar til depresjon.' },
+    { question: 'Kan fysisk aktivitet hjelpe mot depresjon?', options: ['Nei', 'Ja, trening kan forbedre humør og energi', 'Bare for mild depresjon', 'Det gjør det verre'], correct: 1, explanation: 'Fysisk aktivitet kan frigjøre endorfiner og forbedre humør og energinivå.' },
+    { question: 'Er depresjon et tegn på svakhet?', options: ['Ja', 'Nei, det er en medisinsk tilstand', 'Til en viss grad', 'Bare for noen'], correct: 1, explanation: 'Depresjon er en medisinsk tilstand, ikke et tegn på svakhet eller karakterbrist.' },
+    { question: 'Hva bør du gjøre hvis du tror du har depresjon?', options: ['Ignorere det', 'Søke profesjonell hjelp', 'Bare vente', 'Skjule det for alle'], correct: 1, explanation: 'Det er viktig å søke profesjonell hjelp hvis du mistenker depresjon.' },
+  ],
+  en: [
+    { question: 'What is depression?', options: ['Normal sadness', 'A serious condition affecting thoughts, feelings, and functioning', 'Just being lazy', 'Temporary low mood'], correct: 1, explanation: 'Depression is a serious condition that affects thoughts, feelings, and daily functioning.' },
+    { question: 'Is depression the same as sadness?', options: ['Yes, exactly the same', 'No, depression is more persistent and comprehensive', 'Sadness is worse', 'They are synonyms'], correct: 1, explanation: 'Depression is more persistent and comprehensive than normal sadness.' },
+    { question: 'Can depression be treated?', options: ['No, it is permanent', 'Yes, with therapy, medication, or both', 'Only with medication', 'You just have to wait'], correct: 1, explanation: 'Depression can be effectively treated with therapy, medication, or a combination of both.' },
+    { question: 'What are common symptoms of depression?', options: ['Only sadness', 'Low mood, loss of interest, lack of energy', 'Only tiredness', 'No specific symptoms'], correct: 1, explanation: 'Common symptoms include low mood, loss of interest, lack of energy, and sleep problems.' },
+    { question: 'Can depression affect physical health?', options: ['No, only mental', 'Yes, it can cause physical symptoms and affect the body', 'Only in severe depression', 'It is rare'], correct: 1, explanation: 'Depression can cause physical symptoms like pain, fatigue, and appetite changes.' },
+    { question: 'Is it possible to have depression without feeling sad?', options: ['No, sadness is always present', 'Yes, one can feel emptiness or lack of feelings', 'Never', 'Then it is not depression'], correct: 1, explanation: 'Depression can manifest as emptiness, numbness, or loss of interest without traditional sadness.' },
+    { question: 'What is cognitive therapy for depression?', options: ['Brain surgery', 'Treatment focusing on changing negative thought patterns', 'Hypnosis', 'Medication treatment'], correct: 1, explanation: 'Cognitive therapy helps identify and change negative thought patterns that contribute to depression.' },
+    { question: 'Can physical activity help with depression?', options: ['No', 'Yes, exercise can improve mood and energy', 'Only for mild depression', 'It makes it worse'], correct: 1, explanation: 'Physical activity can release endorphins and improve mood and energy levels.' },
+    { question: 'Is depression a sign of weakness?', options: ['Yes', 'No, it is a medical condition', 'To some extent', 'Only for some people'], correct: 1, explanation: 'Depression is a medical condition, not a sign of weakness or character flaw.' },
+    { question: 'What should you do if you think you have depression?', options: ['Ignore it', 'Seek professional help', 'Just wait', 'Hide it from everyone'], correct: 1, explanation: 'It is important to seek professional help if you suspect depression.' },
+  ],
+  es: [
+    { question: '¿Qué es la depresión?', options: ['Tristeza normal', 'Una condición seria que afecta pensamientos, sentimientos y funcionamiento', 'Solo ser perezoso', 'Bajo ánimo temporal'], correct: 1, explanation: 'La depresión es una condición seria que afecta pensamientos, sentimientos y funcionamiento diario.' },
+    { question: '¿Es la depresión lo mismo que la tristeza?', options: ['Sí, exactamente igual', 'No, la depresión es más persistente y completa', 'La tristeza es peor', 'Son sinónimos'], correct: 1, explanation: 'La depresión es más persistente y completa que la tristeza normal.' },
+    { question: '¿Se puede tratar la depresión?', options: ['No, es permanente', 'Sí, con terapia, medicación, o ambos', 'Solo con medicación', 'Solo hay que esperar'], correct: 1, explanation: 'La depresión puede tratarse efectivamente con terapia, medicación, o una combinación de ambos.' },
+    { question: '¿Cuáles son los síntomas comunes de la depresión?', options: ['Solo tristeza', 'Bajo ánimo, pérdida de interés, falta de energía', 'Solo cansancio', 'Sin síntomas específicos'], correct: 1, explanation: 'Los síntomas comunes incluyen bajo ánimo, pérdida de interés, falta de energía y problemas de sueño.' },
+    { question: '¿Puede la depresión afectar la salud física?', options: ['No, solo mental', 'Sí, puede causar síntomas físicos y afectar el cuerpo', 'Solo en depresión severa', 'Es raro'], correct: 1, explanation: 'La depresión puede causar síntomas físicos como dolor, fatiga y cambios de apetito.' },
+    { question: '¿Es posible tener depresión sin sentirse triste?', options: ['No, la tristeza siempre está presente', 'Sí, uno puede sentir vacío o falta de sentimientos', 'Nunca', 'Entonces no es depresión'], correct: 1, explanation: 'La depresión puede manifestarse como vacío, adormecimiento o pérdida de interés sin tristeza tradicional.' },
+    { question: '¿Qué es la terapia cognitiva para la depresión?', options: ['Cirugía cerebral', 'Tratamiento enfocado en cambiar patrones de pensamiento negativos', 'Hipnosis', 'Tratamiento con medicación'], correct: 1, explanation: 'La terapia cognitiva ayuda a identificar y cambiar patrones de pensamiento negativos que contribuyen a la depresión.' },
+    { question: '¿Puede la actividad física ayudar con la depresión?', options: ['No', 'Sí, el ejercicio puede mejorar el ánimo y la energía', 'Solo para depresión leve', 'Lo empeora'], correct: 1, explanation: 'La actividad física puede liberar endorfinas y mejorar el ánimo y los niveles de energía.' },
+    { question: '¿Es la depresión un signo de debilidad?', options: ['Sí', 'No, es una condición médica', 'En cierta medida', 'Solo para algunas personas'], correct: 1, explanation: 'La depresión es una condición médica, no un signo de debilidad o defecto de carácter.' },
+    { question: '¿Qué debes hacer si crees que tienes depresión?', options: ['Ignorarlo', 'Buscar ayuda profesional', 'Solo esperar', 'Ocultarlo de todos'], correct: 1, explanation: 'Es importante buscar ayuda profesional si sospechas que tienes depresión.' },
+  ],
+  de: [
+    { question: 'Was ist Depression?', options: ['Normale Traurigkeit', 'Ein ernsthafter Zustand der Gedanken, Gefühle und Funktion beeinflusst', 'Nur faul sein', 'Vorübergehende Niedergeschlagenheit'], correct: 1, explanation: 'Depression ist ein ernsthafter Zustand der Gedanken, Gefühle und tägliche Funktion beeinflusst.' },
+    { question: 'Ist Depression dasselbe wie Traurigkeit?', options: ['Ja, genau gleich', 'Nein, Depression ist anhaltender und umfassender', 'Traurigkeit ist schlimmer', 'Sie sind Synonyme'], correct: 1, explanation: 'Depression ist anhaltender und umfassender als normale Traurigkeit.' },
+    { question: 'Kann Depression behandelt werden?', options: ['Nein, sie ist permanent', 'Ja, mit Therapie, Medikamenten oder beidem', 'Nur mit Medikamenten', 'Man muss einfach warten'], correct: 1, explanation: 'Depression kann effektiv mit Therapie, Medikamenten oder einer Kombination behandelt werden.' },
+    { question: 'Was sind häufige Symptome von Depression?', options: ['Nur Traurigkeit', 'Niedergeschlagenheit, Interessenverlust, Energiemangel', 'Nur Müdigkeit', 'Keine spezifischen Symptome'], correct: 1, explanation: 'Häufige Symptome sind Niedergeschlagenheit, Interessenverlust, Energiemangel und Schlafprobleme.' },
+    { question: 'Kann Depression die körperliche Gesundheit beeinflussen?', options: ['Nein, nur mental', 'Ja, sie kann körperliche Symptome verursachen', 'Nur bei schwerer Depression', 'Es ist selten'], correct: 1, explanation: 'Depression kann körperliche Symptome wie Schmerzen, Müdigkeit und Appetitveränderungen verursachen.' },
+    { question: 'Ist es möglich Depression zu haben ohne sich traurig zu fühlen?', options: ['Nein, Traurigkeit ist immer vorhanden', 'Ja, man kann Leere oder Gefühlsmangel empfinden', 'Nie', 'Dann ist es keine Depression'], correct: 1, explanation: 'Depression kann sich als Leere, Taubheit oder Interessenverlust ohne traditionelle Traurigkeit zeigen.' },
+    { question: 'Was ist kognitive Therapie bei Depression?', options: ['Gehirnoperation', 'Behandlung die sich auf das Ändern negativer Denkmuster konzentriert', 'Hypnose', 'Medikamentenbehandlung'], correct: 1, explanation: 'Kognitive Therapie hilft negative Denkmuster zu identifizieren und zu ändern die zur Depression beitragen.' },
+    { question: 'Kann körperliche Aktivität bei Depression helfen?', options: ['Nein', 'Ja, Bewegung kann Stimmung und Energie verbessern', 'Nur bei leichter Depression', 'Es macht es schlimmer'], correct: 1, explanation: 'Körperliche Aktivität kann Endorphine freisetzen und Stimmung sowie Energieniveau verbessern.' },
+    { question: 'Ist Depression ein Zeichen von Schwäche?', options: ['Ja', 'Nein, es ist ein medizinischer Zustand', 'Bis zu einem gewissen Grad', 'Nur für manche Menschen'], correct: 1, explanation: 'Depression ist ein medizinischer Zustand, kein Zeichen von Schwäche oder Charakterfehler.' },
+    { question: 'Was solltest du tun wenn du denkst du hast Depression?', options: ['Es ignorieren', 'Professionelle Hilfe suchen', 'Einfach warten', 'Es vor allen verstecken'], correct: 1, explanation: 'Es ist wichtig professionelle Hilfe zu suchen wenn du Depression vermutest.' },
+  ],
+  fr: [
+    { question: "Qu'est-ce que la dépression?", options: ['Tristesse normale', 'Une condition sérieuse affectant pensées, sentiments et fonctionnement', 'Juste être paresseux', 'Humeur basse temporaire'], correct: 1, explanation: 'La dépression est une condition sérieuse qui affecte les pensées, les sentiments et le fonctionnement quotidien.' },
+    { question: 'La dépression est-elle la même chose que la tristesse?', options: ['Oui, exactement pareil', 'Non, la dépression est plus persistante et complète', 'La tristesse est pire', 'Ce sont des synonymes'], correct: 1, explanation: 'La dépression est plus persistante et complète que la tristesse normale.' },
+    { question: 'La dépression peut-elle être traitée?', options: ['Non, elle est permanente', 'Oui, avec thérapie, médicaments, ou les deux', 'Seulement avec des médicaments', 'Il faut juste attendre'], correct: 1, explanation: 'La dépression peut être traitée efficacement avec thérapie, médicaments, ou une combinaison des deux.' },
+    { question: 'Quels sont les symptômes courants de la dépression?', options: ['Seulement tristesse', 'Humeur basse, perte d intérêt, manque d énergie', 'Seulement fatigue', 'Pas de symptômes spécifiques'], correct: 1, explanation: 'Les symptômes courants incluent humeur basse, perte d intérêt, manque d énergie et problèmes de sommeil.' },
+    { question: 'La dépression peut-elle affecter la santé physique?', options: ['Non, seulement mentale', 'Oui, elle peut causer des symptômes physiques', 'Seulement en dépression sévère', 'C est rare'], correct: 1, explanation: 'La dépression peut causer des symptômes physiques comme douleurs, fatigue et changements d appétit.' },
+    { question: 'Est-il possible d avoir une dépression sans se sentir triste?', options: ['Non, la tristesse est toujours présente', 'Oui, on peut ressentir du vide ou un manque de sentiments', 'Jamais', 'Alors ce n est pas une dépression'], correct: 1, explanation: 'La dépression peut se manifester par du vide, un engourdissement ou une perte d intérêt sans tristesse traditionnelle.' },
+    { question: "Qu'est-ce que la thérapie cognitive pour la dépression?", options: ['Chirurgie cérébrale', 'Traitement axé sur le changement des schémas de pensée négatifs', 'Hypnose', 'Traitement médicamenteux'], correct: 1, explanation: 'La thérapie cognitive aide à identifier et changer les schémas de pensée négatifs qui contribuent à la dépression.' },
+    { question: "L'activité physique peut-elle aider avec la dépression?", options: ['Non', 'Oui, l exercice peut améliorer l humeur et l énergie', 'Seulement pour la dépression légère', 'Ça empire'], correct: 1, explanation: "L'activité physique peut libérer des endorphines et améliorer l'humeur et les niveaux d'énergie." },
+    { question: 'La dépression est-elle un signe de faiblesse?', options: ['Oui', 'Non, c est une condition médicale', 'Dans une certaine mesure', 'Seulement pour certaines personnes'], correct: 1, explanation: 'La dépression est une condition médicale, pas un signe de faiblesse ou de défaut de caractère.' },
+    { question: 'Que dois-tu faire si tu penses avoir une dépression?', options: ['L ignorer', 'Chercher de l aide professionnelle', 'Juste attendre', 'Le cacher à tout le monde'], correct: 1, explanation: 'Il est important de chercher une aide professionnelle si tu suspectes une dépression.' },
+  ],
+};
+
+// ============================================
+// GAME CATEGORIES - matching Forståelse section
+// ============================================
+
+export const GAME_CATEGORIES: GameCategory[] = [
+  {
+    id: 'selfEsteem',
+    titleKey: 'gameCategory_selfEsteem_title',
+    descKey: 'gameCategory_selfEsteem_desc',
+    icon: 'heart',
+    color: '#E8B4B8',
+    questions: selfEsteemQuestions,
+  },
+  {
+    id: 'coping',
+    titleKey: 'gameCategory_coping_title',
+    descKey: 'gameCategory_coping_desc',
+    icon: 'shield-checkmark',
+    color: '#A8D5BA',
+    questions: copingQuestions,
+  },
+  {
+    id: 'thoughtPatterns',
+    titleKey: 'gameCategory_thoughtPatterns_title',
+    descKey: 'gameCategory_thoughtPatterns_desc',
+    icon: 'bulb',
+    color: '#B4C7E8',
+    questions: thoughtPatternsQuestions,
+  },
+  {
+    id: 'stress',
+    titleKey: 'gameCategory_stress_title',
+    descKey: 'gameCategory_stress_desc',
+    icon: 'flash',
+    color: '#F5D6BA',
+    questions: stressQuestions,
+  },
+  {
+    id: 'anxiety',
+    titleKey: 'gameCategory_anxiety_title',
+    descKey: 'gameCategory_anxiety_desc',
+    icon: 'cloud',
+    color: '#D4B8E8',
+    questions: anxietyQuestions,
+  },
+  {
+    id: 'depression',
+    titleKey: 'gameCategory_depression_title',
+    descKey: 'gameCategory_depression_desc',
+    icon: 'rainy',
+    color: '#B8D4E8',
+    questions: depressionQuestions,
+  },
+];
+
+export default GAME_CATEGORIES;
