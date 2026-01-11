@@ -1846,6 +1846,17 @@ export const translations = {
     dailyQuote8: "Every reflection is a step towards self-understanding.",
     dailyQuote9: "There is strength in acknowledging how you really feel.",
     dailyQuote10: "You don't need to have all the answers today.",
+    
+    // Home screen
+    dailyEncouragement: "Daily encouragement",
+    welcomeMessage: "Your journey starts here",
+    welcomeSubtext: "Remember that every day is a new opportunity to take care of yourself. You're doing a fantastic job reflecting on your thoughts and feelings.",
+    recentReflections: "Recent reflections",
+    noReflectionsYet: "No reflections yet",
+    startFirstReflection: "Start your first reflection",
+    reflectionsTotal: "Total reflections",
+    thisWeek: "This week",
+    seeAll: "See all",
   },
   
   de: {
