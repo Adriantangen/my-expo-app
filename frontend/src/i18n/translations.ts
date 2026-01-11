@@ -4503,7 +4503,7 @@ export const translations = {
     badge_diary_starter: "Inizio diario",
     badge_reflection_master: "Maestro della riflessione",
     understanding: "Comprensione",
-    learnShort: "Info",
+    learnShort: "Impara",
     myNotes: "Le mie note",
     settings: "Impostazioni",
     hi: "Ciao",
