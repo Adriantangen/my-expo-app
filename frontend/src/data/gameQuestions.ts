@@ -178,3 +178,71 @@ const copingQuestions: Record<string, GameQuestion[]> = {
   ],
 };
 
+
+// ============================================
+// CATEGORY 3: THOUGHT PATTERNS - 10 questions per language
+// ============================================
+
+const thoughtPatternsQuestions: Record<string, GameQuestion[]> = {
+  no: [
+    { question: 'Hva er tankefeller?', options: ['Positive tanker', 'Automatiske negative tenkemåter', 'Normale tanker', 'Kreative ideer'], correct: 1, explanation: 'Tankefeller er automatiske negative tenkemåter som kan forvrenge virkeligheten.' },
+    { question: 'Hva er svart-hvitt tenkning?', options: ['Å se nyanser', 'Å tenke i ekstremer - alt eller ingenting', 'Normal tenkning', 'Kreativ tenkning'], correct: 1, explanation: 'Svart-hvitt tenkning er å se ting i ekstremer uten nyanser.' },
+    { question: 'Hva er katastrofetenkning?', options: ['Realistisk planlegging', 'Å forvente det verste utfallet', 'Positiv tenkning', 'Problemløsning'], correct: 1, explanation: 'Katastrofetenkning er å automatisk forvente det verst tenkelige utfallet.' },
+    { question: 'Hva er personalisering som tankefelle?', options: ['Å tenke på seg selv', 'Å ta på seg skylden for ting utenfor din kontroll', 'Selvrefleksjon', 'Egoisme'], correct: 1, explanation: 'Personalisering er å ta på seg ansvaret for ting som ikke er din skyld.' },
+    { question: 'Kan tankemønstre endres?', options: ['Nei, de er permanente', 'Ja, med bevisst arbeid', 'Bare med medisin', 'Bare i terapi'], correct: 1, explanation: 'Tankemønstre kan endres gjennom bevisst arbeid og øvelse.' },
+    { question: 'Hva er tankelesing?', options: ['Telepatiske evner', 'Å anta hva andre tenker uten bevis', 'Empati', 'God kommunikasjon'], correct: 1, explanation: 'Tankelesing er å anta at du vet hva andre tenker uten faktisk bevis.' },
+    { question: 'Hva er følelsesbasert resonnering?', options: ['Logisk tenkning', 'Å tro at følelser er fakta', 'Emosjonell intelligens', 'Intuisjon'], correct: 1, explanation: 'Følelsesbasert resonnering er å tro at fordi du føler noe så må det være sant.' },
+    { question: 'Hva er mental filtrering?', options: ['God hukommelse', 'Å fokusere kun på det negative', 'Konsentrasjon', 'Analyse'], correct: 1, explanation: 'Mental filtrering er å fokusere bare på negative detaljer og ignorere det positive.' },
+    { question: 'Hva er overgeneralisering?', options: ['Grundig analyse', 'Å trekke brede konklusjoner fra én hendelse', 'God dømmekraft', 'Erfaring'], correct: 1, explanation: 'Overgeneralisering er å trekke brede negative konklusjoner fra én enkelt hendelse.' },
+    { question: 'Hvordan kan du utfordre tankefeller?', options: ['Ignorere dem', 'Stille spørsmål ved bevisene', 'Akseptere dem som sannhet', 'Tenke på noe annet'], correct: 1, explanation: 'Du kan utfordre tankefeller ved å stille spørsmål ved bevisene bak tankene.' },
+  ],
+  en: [
+    { question: 'What are thinking traps?', options: ['Positive thoughts', 'Automatic negative thinking patterns', 'Normal thoughts', 'Creative ideas'], correct: 1, explanation: 'Thinking traps are automatic negative thinking patterns that can distort reality.' },
+    { question: 'What is black-and-white thinking?', options: ['Seeing nuances', 'Thinking in extremes - all or nothing', 'Normal thinking', 'Creative thinking'], correct: 1, explanation: 'Black-and-white thinking is seeing things in extremes without nuances.' },
+    { question: 'What is catastrophizing?', options: ['Realistic planning', 'Expecting the worst outcome', 'Positive thinking', 'Problem solving'], correct: 1, explanation: 'Catastrophizing is automatically expecting the worst possible outcome.' },
+    { question: 'What is personalization as a thinking trap?', options: ['Thinking about yourself', 'Taking blame for things outside your control', 'Self-reflection', 'Selfishness'], correct: 1, explanation: 'Personalization is taking responsibility for things that are not your fault.' },
+    { question: 'Can thinking patterns be changed?', options: ['No, they are permanent', 'Yes, with conscious effort', 'Only with medication', 'Only in therapy'], correct: 1, explanation: 'Thinking patterns can be changed through conscious effort and practice.' },
+    { question: 'What is mind reading?', options: ['Telepathic abilities', 'Assuming what others think without evidence', 'Empathy', 'Good communication'], correct: 1, explanation: 'Mind reading is assuming you know what others think without actual evidence.' },
+    { question: 'What is emotional reasoning?', options: ['Logical thinking', 'Believing feelings are facts', 'Emotional intelligence', 'Intuition'], correct: 1, explanation: 'Emotional reasoning is believing that because you feel something it must be true.' },
+    { question: 'What is mental filtering?', options: ['Good memory', 'Focusing only on the negative', 'Concentration', 'Analysis'], correct: 1, explanation: 'Mental filtering is focusing only on negative details and ignoring the positive.' },
+    { question: 'What is overgeneralization?', options: ['Thorough analysis', 'Drawing broad conclusions from one event', 'Good judgment', 'Experience'], correct: 1, explanation: 'Overgeneralization is drawing broad negative conclusions from a single event.' },
+    { question: 'How can you challenge thinking traps?', options: ['Ignore them', 'Question the evidence', 'Accept them as truth', 'Think about something else'], correct: 1, explanation: 'You can challenge thinking traps by questioning the evidence behind the thoughts.' },
+  ],
+  es: [
+    { question: '¿Qué son las trampas del pensamiento?', options: ['Pensamientos positivos', 'Patrones de pensamiento negativos automáticos', 'Pensamientos normales', 'Ideas creativas'], correct: 1, explanation: 'Las trampas del pensamiento son patrones negativos automáticos que pueden distorsionar la realidad.' },
+    { question: '¿Qué es el pensamiento blanco y negro?', options: ['Ver matices', 'Pensar en extremos - todo o nada', 'Pensamiento normal', 'Pensamiento creativo'], correct: 1, explanation: 'El pensamiento blanco y negro es ver las cosas en extremos sin matices.' },
+    { question: '¿Qué es el catastrofismo?', options: ['Planificación realista', 'Esperar el peor resultado', 'Pensamiento positivo', 'Resolución de problemas'], correct: 1, explanation: 'El catastrofismo es esperar automáticamente el peor resultado posible.' },
+    { question: '¿Qué es la personalización como trampa del pensamiento?', options: ['Pensar en ti mismo', 'Culparse por cosas fuera de tu control', 'Autorreflexión', 'Egoísmo'], correct: 1, explanation: 'La personalización es asumir responsabilidad por cosas que no son tu culpa.' },
+    { question: '¿Se pueden cambiar los patrones de pensamiento?', options: ['No, son permanentes', 'Sí, con esfuerzo consciente', 'Solo con medicación', 'Solo en terapia'], correct: 1, explanation: 'Los patrones de pensamiento pueden cambiarse con esfuerzo consciente y práctica.' },
+    { question: '¿Qué es la lectura de mente?', options: ['Habilidades telepáticas', 'Asumir lo que otros piensan sin evidencia', 'Empatía', 'Buena comunicación'], correct: 1, explanation: 'La lectura de mente es asumir que sabes lo que otros piensan sin evidencia real.' },
+    { question: '¿Qué es el razonamiento emocional?', options: ['Pensamiento lógico', 'Creer que los sentimientos son hechos', 'Inteligencia emocional', 'Intuición'], correct: 1, explanation: 'El razonamiento emocional es creer que porque sientes algo debe ser verdad.' },
+    { question: '¿Qué es el filtro mental?', options: ['Buena memoria', 'Enfocarse solo en lo negativo', 'Concentración', 'Análisis'], correct: 1, explanation: 'El filtro mental es enfocarse solo en detalles negativos e ignorar lo positivo.' },
+    { question: '¿Qué es la sobregeneralización?', options: ['Análisis exhaustivo', 'Sacar conclusiones amplias de un evento', 'Buen juicio', 'Experiencia'], correct: 1, explanation: 'La sobregeneralización es sacar conclusiones negativas amplias de un solo evento.' },
+    { question: '¿Cómo puedes desafiar las trampas del pensamiento?', options: ['Ignorarlas', 'Cuestionar la evidencia', 'Aceptarlas como verdad', 'Pensar en otra cosa'], correct: 1, explanation: 'Puedes desafiar las trampas del pensamiento cuestionando la evidencia detrás de los pensamientos.' },
+  ],
+  de: [
+    { question: 'Was sind Denkfallen?', options: ['Positive Gedanken', 'Automatische negative Denkmuster', 'Normale Gedanken', 'Kreative Ideen'], correct: 1, explanation: 'Denkfallen sind automatische negative Denkmuster die die Realität verzerren können.' },
+    { question: 'Was ist Schwarz-Weiß-Denken?', options: ['Nuancen sehen', 'In Extremen denken - alles oder nichts', 'Normales Denken', 'Kreatives Denken'], correct: 1, explanation: 'Schwarz-Weiß-Denken bedeutet Dinge in Extremen ohne Nuancen zu sehen.' },
+    { question: 'Was ist Katastrophisieren?', options: ['Realistische Planung', 'Das schlimmste Ergebnis erwarten', 'Positives Denken', 'Problemlösung'], correct: 1, explanation: 'Katastrophisieren bedeutet automatisch das schlimmstmögliche Ergebnis zu erwarten.' },
+    { question: 'Was ist Personalisierung als Denkfalle?', options: ['An sich selbst denken', 'Sich für Dinge verantwortlich machen die außerhalb deiner Kontrolle liegen', 'Selbstreflexion', 'Egoismus'], correct: 1, explanation: 'Personalisierung bedeutet Verantwortung für Dinge zu übernehmen die nicht deine Schuld sind.' },
+    { question: 'Können Denkmuster verändert werden?', options: ['Nein, sie sind permanent', 'Ja, mit bewusster Anstrengung', 'Nur mit Medikamenten', 'Nur in Therapie'], correct: 1, explanation: 'Denkmuster können durch bewusste Anstrengung und Übung verändert werden.' },
+    { question: 'Was ist Gedankenlesen?', options: ['Telepathische Fähigkeiten', 'Annehmen was andere denken ohne Beweis', 'Empathie', 'Gute Kommunikation'], correct: 1, explanation: 'Gedankenlesen bedeutet anzunehmen dass du weißt was andere denken ohne tatsächlichen Beweis.' },
+    { question: 'Was ist emotionales Denken?', options: ['Logisches Denken', 'Glauben dass Gefühle Fakten sind', 'Emotionale Intelligenz', 'Intuition'], correct: 1, explanation: 'Emotionales Denken bedeutet zu glauben dass weil du etwas fühlst es wahr sein muss.' },
+    { question: 'Was ist mentale Filterung?', options: ['Gutes Gedächtnis', 'Sich nur auf das Negative konzentrieren', 'Konzentration', 'Analyse'], correct: 1, explanation: 'Mentale Filterung bedeutet sich nur auf negative Details zu konzentrieren und das Positive zu ignorieren.' },
+    { question: 'Was ist Übergeneralisierung?', options: ['Gründliche Analyse', 'Breite Schlussfolgerungen aus einem Ereignis ziehen', 'Gutes Urteilsvermögen', 'Erfahrung'], correct: 1, explanation: 'Übergeneralisierung bedeutet breite negative Schlussfolgerungen aus einem einzelnen Ereignis zu ziehen.' },
+    { question: 'Wie kannst du Denkfallen herausfordern?', options: ['Sie ignorieren', 'Die Beweise hinterfragen', 'Sie als Wahrheit akzeptieren', 'An etwas anderes denken'], correct: 1, explanation: 'Du kannst Denkfallen herausfordern indem du die Beweise hinter den Gedanken hinterfragst.' },
+  ],
+  fr: [
+    { question: 'Que sont les pièges de la pensée?', options: ['Pensées positives', 'Schémas de pensée négatifs automatiques', 'Pensées normales', 'Idées créatives'], correct: 1, explanation: 'Les pièges de la pensée sont des schémas négatifs automatiques qui peuvent déformer la réalité.' },
+    { question: "Qu'est-ce que la pensée noir et blanc?", options: ['Voir les nuances', 'Penser en extrêmes - tout ou rien', 'Pensée normale', 'Pensée créative'], correct: 1, explanation: 'La pensée noir et blanc consiste à voir les choses en extrêmes sans nuances.' },
+    { question: "Qu'est-ce que la catastrophisation?", options: ['Planification réaliste', 'Attendre le pire résultat', 'Pensée positive', 'Résolution de problèmes'], correct: 1, explanation: "La catastrophisation c'est attendre automatiquement le pire résultat possible." },
+    { question: "Qu'est-ce que la personnalisation comme piège de pensée?", options: ['Penser à soi-même', 'Se blâmer pour des choses hors de son contrôle', 'Autoréflexion', 'Égoïsme'], correct: 1, explanation: "La personnalisation c'est assumer la responsabilité de choses qui ne sont pas de ta faute." },
+    { question: 'Les schémas de pensée peuvent-ils être changés?', options: ['Non, ils sont permanents', 'Oui, avec un effort conscient', 'Seulement avec des médicaments', 'Seulement en thérapie'], correct: 1, explanation: 'Les schémas de pensée peuvent être changés par un effort conscient et de la pratique.' },
+    { question: "Qu'est-ce que la lecture de pensée?", options: ['Capacités télépathiques', 'Supposer ce que les autres pensent sans preuve', 'Empathie', 'Bonne communication'], correct: 1, explanation: 'La lecture de pensée consiste à supposer savoir ce que les autres pensent sans preuve réelle.' },
+    { question: "Qu'est-ce que le raisonnement émotionnel?", options: ['Pensée logique', 'Croire que les sentiments sont des faits', 'Intelligence émotionnelle', 'Intuition'], correct: 1, explanation: "Le raisonnement émotionnel c'est croire que parce que tu ressens quelque chose cela doit être vrai." },
+    { question: "Qu'est-ce que le filtrage mental?", options: ['Bonne mémoire', 'Se concentrer uniquement sur le négatif', 'Concentration', 'Analyse'], correct: 1, explanation: "Le filtrage mental c'est se concentrer uniquement sur les détails négatifs et ignorer le positif." },
+    { question: "Qu'est-ce que la surgénéralisation?", options: ['Analyse approfondie', 'Tirer des conclusions larges d un événement', 'Bon jugement', 'Expérience'], correct: 1, explanation: "La surgénéralisation c'est tirer des conclusions négatives larges d'un seul événement." },
+    { question: 'Comment peux-tu défier les pièges de la pensée?', options: ['Les ignorer', 'Questionner les preuves', 'Les accepter comme vérité', 'Penser à autre chose'], correct: 1, explanation: 'Tu peux défier les pièges de la pensée en questionnant les preuves derrière les pensées.' },
+  ],
+};
+
