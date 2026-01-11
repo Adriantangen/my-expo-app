@@ -2775,6 +2775,13 @@ export const translations = {
     
     // Additional missing keys for Spanish
     chooseAvatar: "Elegir avatar",
+    goalProgress: "Progreso",
+    goalCompleted: "Completado",
+    tapToOpen: "Toca para abrir",
+    healthGoals: "Salud",
+    personalGoals: "Personal",
+    workGoals: "Trabajo",
+    relationshipsGoals: "Relaciones",
     choose: "Elegir",
     selectAvatarBelow: "Selecciona un avatar abajo",
     female: "Mujer",
