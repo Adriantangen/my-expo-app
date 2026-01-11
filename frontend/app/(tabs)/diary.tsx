@@ -597,7 +597,7 @@ export default function DiaryScreen() {
           return (
             <View style={styles.floralBorder}>
               <Text style={styles.floralCorners}>❀ ❀ ❀ ❀</Text>
-              <Text style={styles.floralTitle}>Dagbok</Text>
+              <Text style={styles.floralTitle}>{t('diary')}</Text>
               <Text style={styles.floralDecoration}>{getCoverDecoration()}</Text>
               <Text style={styles.floralYear}>{new Date().getFullYear()}</Text>
             </View>
