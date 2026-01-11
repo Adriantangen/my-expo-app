@@ -1037,6 +1037,8 @@ export const translations = {
     restless: "Restless",
     numb: "Numb",
     uncertain: "Uncertain",
+    peaceful: "Peaceful",
+    afraid: "Afraid",
     step: "Step",
     of: "of",
     next: "Next",
