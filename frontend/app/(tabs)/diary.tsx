@@ -588,7 +588,7 @@ export default function DiaryScreen() {
           return (
             <View style={styles.starsContent}>
               <Text style={styles.starsTop}>✦ ✧ ✦ ✧ ✦</Text>
-              <Text style={styles.starsTitle}>Dagbok</Text>
+              <Text style={styles.starsTitle}>{t('diary')}</Text>
               <Text style={styles.starsDecoration}>{getCoverDecoration()}</Text>
               <Text style={styles.starsBottom}>✦ ✧ ✦ ✧ ✦</Text>
             </View>
