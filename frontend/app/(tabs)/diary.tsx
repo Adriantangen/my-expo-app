@@ -517,7 +517,7 @@ export default function DiaryScreen() {
           return (
             <>
               <View style={styles.modernCoverContent}>
-                <Text style={styles.modernTitle}>DAGBOK</Text>
+                <Text style={styles.modernTitle}>{t('diary').toUpperCase()}</Text>
                 <View style={styles.modernLine} />
                 <Text style={styles.modernYear}>{new Date().getFullYear()}</Text>
               </View>
