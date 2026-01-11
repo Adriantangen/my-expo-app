@@ -4117,6 +4117,13 @@ export const translations = {
     dailyQuote10: "Du behöver inte ha alla svar idag.",
     
     // Game Categories
+    goalProgress: "Framsteg",
+    goalCompleted: "Slutförd",
+    tapToOpen: "Tryck för att öppna",
+    healthGoals: "Hälsa",
+    personalGoals: "Personligt",
+    workGoals: "Arbete",
+    relationshipsGoals: "Relationer",
     gameCategory_selfEsteem_title: "Självkänsla",
     gameCategory_selfEsteem_desc: "Lär dig om självkänsla, självförtroende och skam",
     gameCategory_coping_title: "Hantering",
