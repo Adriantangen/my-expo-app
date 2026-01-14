@@ -1558,6 +1558,18 @@ const stressQuestions: Record<string, GameQuestion[]> = {
     { question: 'Er pauser vigtige for stresshåndtering?', options: ['Nej, det er spild af tid', 'Ja, pauser er essentielle for at forebygge udbrændthed', 'Kun i weekender', 'Pauser øger stress'], correct: 1, explanation: 'Regelmæssige pauser er vigtige for at forebygge udbrændthed og håndtere stress.' },
     { question: 'Hvad er udbrændthed?', options: ['Normal træthed', 'En tilstand af kronisk stress og udmattelse', 'Kun fysisk træthed', 'En myte'], correct: 1, explanation: 'Udbrændthed er en tilstand af kronisk stress der fører til fysisk og mental udmattelse.' },
   ],
+  ar: [
+    { question: 'ما هو التوتر؟', options: ['سلبي فقط', 'استجابة الجسم للتحديات', 'مرض', 'كسل'], correct: 1, explanation: 'التوتر هو استجابة الجسم الطبيعية للتحديات والمتطلبات.' },
+    { question: 'هل يوجد توتر إيجابي؟', options: ['لا، التوتر سلبي دائماً', 'نعم، الإجهاد الإيجابي يمكن أن يكون محفزاً', 'فقط للرياضيين', 'التوتر ليس جيداً أبداً'], correct: 1, explanation: 'الإجهاد الإيجابي هو توتر إيجابي يمكن أن يحفز ويحسن الأداء.' },
+    { question: 'ما هو التوتر المزمن؟', options: ['توتر قصير المدى', 'توتر طويل الأمد ومستمر', 'توتر العمل فقط', 'لا توتر'], correct: 1, explanation: 'التوتر المزمن هو توتر طويل الأمد يستمر لفترة طويلة.' },
+    { question: 'كيف يؤثر التوتر على الجسم؟', options: ['لا يؤثر', 'يمكن أن يؤثر على الصحة والنوم والمناعة', 'إيجابياً فقط', 'نفسياً فقط'], correct: 1, explanation: 'يمكن للتوتر أن يؤثر على الجسم كله بما في ذلك النوم والمناعة والصحة العامة.' },
+    { question: 'ما هي استجابة القتال أو الهروب؟', options: ['طريقة تدريب', 'استجابة الجسم الحادة للتوتر', 'تمرين ذهني', 'مرض'], correct: 1, explanation: 'استجابة القتال أو الهروب هي استجابة الجسم التلقائية للخطر المحتمل.' },
+    { question: 'هل يمكن للتوتر أن يؤثر على الذاكرة؟', options: ['لا', 'نعم، التوتر طويل الأمد يمكن أن يضعف الذاكرة', 'إيجابياً فقط', 'التوتر يحسن الذاكرة دائماً'], correct: 1, explanation: 'التوتر طويل الأمد يمكن أن يؤثر سلباً على الذاكرة والتركيز.' },
+    { question: 'ما هي هرمونات التوتر؟', options: ['فيتامينات', 'هرمونات مثل الكورتيزول والأدرينالين', 'مكملات غذائية', 'أدوية'], correct: 1, explanation: 'هرمونات التوتر مثل الكورتيزول والأدرينالين تُفرز كجزء من استجابة التوتر.' },
+    { question: 'كيف يمكنك تقليل التوتر؟', options: ['تجاهله', 'تمارين الاسترخاء والرياضة والنوم الجيد', 'العمل أكثر', 'العزلة'], correct: 1, explanation: 'تمارين الاسترخاء والنشاط البدني والنوم الجيد يمكن أن تساعد جميعها في تقليل التوتر.' },
+    { question: 'هل الاستراحات مهمة لإدارة التوتر؟', options: ['لا، مضيعة للوقت', 'نعم، الاستراحات ضرورية لمنع الإرهاق', 'فقط في عطلة نهاية الأسبوع', 'الاستراحات تزيد التوتر'], correct: 1, explanation: 'الاستراحات المنتظمة مهمة لمنع الإرهاق وإدارة التوتر.' },
+    { question: 'ما هو الإرهاق؟', options: ['تعب عادي', 'حالة من التوتر المزمن والإنهاك', 'تعب جسدي فقط', 'خرافة'], correct: 1, explanation: 'الإرهاق هو حالة من التوتر المزمن التي تؤدي إلى الإنهاك الجسدي والنفسي.' },
+  ],
 };
 
 
