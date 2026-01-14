@@ -10,7 +10,7 @@ import sys
 from datetime import datetime
 
 # Configuration
-BACKEND_URL = "https://reflect-heal-app.preview.emergentagent.com/api"
+BACKEND_URL = "https://mindquiz-3.preview.emergentagent.com/api"
 TEST_EMAIL = "123test@test.com"
 TEST_PASSWORD = "123test"
 
