@@ -287,7 +287,7 @@ export default function GamesScreen() {
                   <Text style={styles.categoryTitle}>{translatedTitle}</Text>
                   <Text style={styles.categoryDescription}>{translatedDescription}</Text>
                   
-                  {/* Progress bar */}
+                  {/* Progress bar - only show the bar, not the count */}
                   <View style={styles.progressBarContainer}>
                     <View style={styles.progressBarBg}>
                       <View 
@@ -300,7 +300,6 @@ export default function GamesScreen() {
                         ]} 
                       />
                     </View>
-                    <Text style={styles.progressText}>{progressText}</Text>
                   </View>
                   
                   {/* Best score */}
