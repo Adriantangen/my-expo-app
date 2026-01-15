@@ -403,9 +403,9 @@ export default function GamesScreen() {
 
                 {/* Options */}
                 <View style={styles.optionsContainer}>
-                  {sessionQuestions[currentQuestion].options.map((option, index) => {
+                  {sessionQuestions[currentQuestion].shuffledOptions.map((option, index) => {
                     const isSelected = selectedAnswer === index;
-                    const isCorrect = index === sessionQuestions[currentQuestion].correct;
+                    const isCorrect = index === sessionQuestions[currentQuestion].shuffledCorrect;
                     const showResult = selectedAnswer !== null;
                     
                     let optionStyle = styles.optionButton;
@@ -447,7 +447,7 @@ export default function GamesScreen() {
                   <View style={styles.explanationCard}>
                     <View style={styles.explanationHeader}>
                       <Ionicons 
-                        name={selectedAnswer === sessionQuestions[currentQuestion].correct ? "checkmark-circle" : "information-circle"} 
+                        name={selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? "checkmark-circle" : "information-circle"} 
                         size={24} 
                         color={selectedAnswer === sessionQuestions[currentQuestion].correct ? "#4CAF50" : "#5DADE2"} 
                       />
