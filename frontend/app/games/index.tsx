@@ -449,10 +449,10 @@ export default function GamesScreen() {
                       <Ionicons 
                         name={selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? "checkmark-circle" : "information-circle"} 
                         size={24} 
-                        color={selectedAnswer === sessionQuestions[currentQuestion].correct ? "#4CAF50" : "#5DADE2"} 
+                        color={selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? "#4CAF50" : "#5DADE2"} 
                       />
                       <Text style={styles.explanationTitle}>
-                        {selectedAnswer === sessionQuestions[currentQuestion].correct ? (t('correct') || 'Riktig!') : (t('learnMore') || 'Lær mer')}
+                        {selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? (t('correct') || 'Riktig!') : (t('learnMore') || 'Lær mer')}
                       </Text>
                     </View>
                     <Text style={styles.explanationText}>
