@@ -169,14 +169,25 @@ export default function GamesScreen() {
     // Final shuffle for variety
     selectedQuestions = shuffleArray(selectedQuestions);
     
+    // Shuffle answer options for each question so correct answer isn't always in same position
+    const questionsWithShuffledOptions = selectedQuestions.map(q => {
+      const { shuffledOptions, shuffledCorrect } = shuffleOptionsWithCorrect(q.options, q.correct);
+      return {
+        ...q,
+        shuffledOptions,
+        shuffledCorrect,
+      };
+    });
+    
     setSelectedCategory(category);
-    setSessionQuestions(selectedQuestions);
+    setSessionQuestions(questionsWithShuffledOptions);
     setCurrentQuestion(0);
     setSelectedAnswer(null);
     setShowExplanation(false);
     setScore(0);
     setGameComplete(false);
   };
+
 
   const handleAnswer = (answerIndex: number) => {
     if (selectedAnswer !== null) return;
