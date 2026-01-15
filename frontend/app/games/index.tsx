@@ -470,12 +470,7 @@ export default function GamesScreen() {
                       : (t('keepTrying') || 'Øvelse gjør mester! Prøv gjerne igjen 📚')}
               </Text>
               
-              {/* Progress summary */}
-              <View style={styles.progressSummary}>
-                <Text style={styles.progressSummaryText}>
-                  {t('totalProgress') || 'Total fremgang'}: {getProgressText(selectedCategory.id)}
-                </Text>
-              </View>
+              {/* Progress summary - removed detailed count */}
               
               <View style={styles.completeButtons}>
                 <TouchableOpacity 
