@@ -41,7 +41,7 @@ export default function GamesScreen() {
   const currentLanguage = i18n.language || 'no';
   
   const [selectedCategory, setSelectedCategory] = useState<typeof GAME_CATEGORIES[0] | null>(null);
-  const [sessionQuestions, setSessionQuestions] = useState<(GameQuestion & { id: string })[]>([]);
+  const [sessionQuestions, setSessionQuestions] = useState<(GameQuestion & { id: string; shuffledOptions: string[]; shuffledCorrect: number })[]>([]);
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [showExplanation, setShowExplanation] = useState(false);
@@ -50,6 +50,24 @@ export default function GamesScreen() {
   const [progressData, setProgressData] = useState<Record<string, GameProgressData>>({});
   const [loadingProgress, setLoadingProgress] = useState(true);
   const [savingProgress, setSavingProgress] = useState(false);
+
+  // Function to shuffle options and track the new correct answer index
+  const shuffleOptionsWithCorrect = (options: string[], correctIndex: number): { shuffledOptions: string[]; shuffledCorrect: number } => {
+    // Create array of option objects with original index
+    const optionObjects = options.map((opt, idx) => ({ text: opt, isCorrect: idx === correctIndex }));
+    
+    // Shuffle the options
+    for (let i = optionObjects.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [optionObjects[i], optionObjects[j]] = [optionObjects[j], optionObjects[i]];
+    }
+    
+    // Find new correct index
+    const shuffledCorrect = optionObjects.findIndex(opt => opt.isCorrect);
+    const shuffledOptions = optionObjects.map(opt => opt.text);
+    
+    return { shuffledOptions, shuffledCorrect };
+  };
 
   // Fetch user progress on mount
   useEffect(() => {
