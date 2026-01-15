@@ -193,7 +193,7 @@ export default function GamesScreen() {
     if (selectedAnswer !== null) return;
     setSelectedAnswer(answerIndex);
     
-    if (sessionQuestions[currentQuestion] && answerIndex === sessionQuestions[currentQuestion].correct) {
+    if (sessionQuestions[currentQuestion] && answerIndex === sessionQuestions[currentQuestion].shuffledCorrect) {
       setScore(score + 1);
     }
     
@@ -210,12 +210,12 @@ export default function GamesScreen() {
     } else {
       // Game complete - save progress
       const answeredIds = sessionQuestions.map(q => q.id);
-      const finalScore = selectedAnswer === sessionQuestions[currentQuestion].correct ? score + 1 : score;
+      const finalScore = selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? score + 1 : score;
       
       await saveProgress(
         selectedCategory.id,
         answeredIds,
-        selectedAnswer === sessionQuestions[currentQuestion].correct ? score + 1 : score,
+        selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? score + 1 : score,
         sessionQuestions.length
       );
       
