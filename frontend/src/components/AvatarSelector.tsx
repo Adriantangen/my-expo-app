@@ -420,4 +420,18 @@ const styles = StyleSheet.create({
     backgroundColor: colors.background.card,
     borderRadius: 10,
   },
+  loadMoreButton: {
+    backgroundColor: colors.accent.tertiary,
+    paddingVertical: spacing.md,
+    paddingHorizontal: spacing.lg,
+    borderRadius: borderRadius.md,
+    alignItems: 'center',
+    marginVertical: spacing.lg,
+    marginHorizontal: spacing.xl,
+  },
+  loadMoreText: {
+    color: colors.accent.primary,
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold,
+  },
 });
