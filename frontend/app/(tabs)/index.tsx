@@ -89,9 +89,9 @@ export default function HomeScreen() {
   const dailyQuote = t(dailyQuoteKey) || t('dailyQuote1');
   const greeting = getGreeting(user?.name || '', t);
 
-  // Load Caveat font (round handwriting style)
+  // Load Amatic SC font (handwritten style)
   const [fontsLoaded] = useFonts({
-    Caveat_700Bold,
+    AmaticSC_700Bold,
   });
 
   useEffect(() => {
