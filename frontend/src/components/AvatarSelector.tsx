@@ -102,38 +102,6 @@ const AVATAR_STYLES: AvatarStyle[] = [
 ];
 
 const getAvatarUrl = (avatar: AvatarStyle, size: number = 64) => {
-  { id: 'ds_m16', seed: 'kendrick', style: 'adventurer', skinColor: '8d5524', hairColor: '2c1810' },
-  { id: 'ds_m18', seed: 'trayvon', style: 'adventurer', skinColor: '8b4513', hairColor: '0a0a0a' },
-  
-  // Elderly/older avatars with gray/white hair (adventurer style only)
-  // Light skin elderly
-  { id: 'elder_1', seed: 'grandma_marie', style: 'adventurer', skinColor: 'f8d9c0', hairColor: 'c0c0c0' },
-  { id: 'elder_2', seed: 'grandpa_john', style: 'adventurer', skinColor: 'fce0c4', hairColor: 'd3d3d3' },
-  { id: 'elder_5', seed: 'senior_ruth', style: 'adventurer', skinColor: 'f8d9c0', hairColor: 'ffffff' },
-  { id: 'elder_6', seed: 'senior_walter', style: 'adventurer', skinColor: 'fce0c4', hairColor: 'c0c0c0' },
-  // Medium skin elderly
-  { id: 'elder_9', seed: 'grandma_rosa', style: 'adventurer', skinColor: 'd4a574', hairColor: 'c0c0c0' },
-  { id: 'elder_10', seed: 'grandpa_jose', style: 'adventurer', skinColor: 'c9a57a', hairColor: 'd3d3d3' },
-  // Dark skin elderly
-  { id: 'elder_13', seed: 'grandma_grace', style: 'adventurer', skinColor: '8d5524', hairColor: 'c0c0c0' },
-  { id: 'elder_14', seed: 'grandpa_james', style: 'adventurer', skinColor: '6f4e37', hairColor: 'd3d3d3' },
-  { id: 'elder_17', seed: 'senior_bessie', style: 'adventurer', skinColor: '704214', hairColor: 'silver' },
-  { id: 'elder_18', seed: 'senior_willie', style: 'adventurer', skinColor: '8d5524', hairColor: 'c0c0c0' },
-  
-  // Black & White avatars (at the bottom) - 10 avatars
-  { id: 'bw_1', seed: 'sketch1', style: 'notionists' },
-  { id: 'bw_2', seed: 'sketch2', style: 'notionists' },
-  { id: 'bw_3', seed: 'sketch3', style: 'notionists' },
-  { id: 'bw_4', seed: 'sketch4', style: 'notionists' },
-  { id: 'bw_5', seed: 'sketch5', style: 'notionists' },
-  { id: 'bw_6', seed: 'sketch6', style: 'notionists' },
-  { id: 'bw_7', seed: 'sketch7', style: 'notionists' },
-  { id: 'bw_8', seed: 'sketch8', style: 'notionists' },
-  { id: 'bw_9', seed: 'sketch9', style: 'notionists' },
-  { id: 'bw_10', seed: 'sketch10', style: 'notionists' },
-];
-
-const getAvatarUrl = (avatar: AvatarStyle, size: number = 64) => {
   // Use SVG format for much faster loading (smaller file size than PNG)
   let url = `https://api.dicebear.com/7.x/${avatar.style}/svg?seed=${avatar.seed}&size=${size}&backgroundColor=transparent`;
   
