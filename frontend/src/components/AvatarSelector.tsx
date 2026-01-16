@@ -171,7 +171,7 @@ export default function AvatarSelector({
 }: AvatarSelectorProps) {
   const { t } = useTranslation();
   const [selectedId, setSelectedId] = useState<string | null>(currentAvatarId || null);
-  const [visibleCount, setVisibleCount] = useState(30); // Start with 30 avatars
+  const [visibleCount, setVisibleCount] = useState(15); // Start with only 15 avatars for fast loading
   const [loadingMore, setLoadingMore] = useState(false);
 
   const handleSelect = (avatar: typeof AVATAR_STYLES[0]) => {
