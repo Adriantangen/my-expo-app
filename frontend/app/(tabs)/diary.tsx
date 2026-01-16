@@ -789,6 +789,42 @@ export default function DiaryScreen() {
                     </TouchableOpacity>
                   ))}
                 </View>
+
+                {/* Font selection for cover */}
+                <Text style={styles.customizeLabel}>Skrifttype</Text>
+                <ScrollView 
+                  horizontal 
+                  showsHorizontalScrollIndicator={false}
+                  contentContainerStyle={styles.coverFontScroll}
+                >
+                  {FONT_OPTIONS.map((fontOption) => (
+                    <TouchableOpacity
+                      key={fontOption.id}
+                      style={[
+                        styles.coverFontChip,
+                        coverFont === fontOption.id && styles.coverFontChipSelected,
+                      ]}
+                      onPress={() => handleCoverFontChange(fontOption.id)}
+                    >
+                      <Text style={[
+                        styles.coverFontChipText,
+                        { 
+                          fontFamily: fontOption.fontFamily, 
+                          fontStyle: fontOption.style as 'normal' | 'italic' 
+                        },
+                        coverFont === fontOption.id && styles.coverFontChipTextSelected,
+                      ]}>
+                        Aa
+                      </Text>
+                      <Text style={[
+                        styles.coverFontChipLabel,
+                        coverFont === fontOption.id && styles.coverFontChipLabelSelected,
+                      ]}>
+                        {fontOption.name}
+                      </Text>
+                    </TouchableOpacity>
+                  ))}
+                </ScrollView>
               </ScrollView>
             </View>
           </View>
