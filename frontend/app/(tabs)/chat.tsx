@@ -917,4 +917,166 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     color: colors.text.primary,
   },
+  // Chat History Modal Styles
+  historyModalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0, 0, 0, 0.5)',
+    justifyContent: 'flex-end',
+  },
+  historyModal: {
+    backgroundColor: colors.background.card,
+    borderTopLeftRadius: borderRadius.xl,
+    borderTopRightRadius: borderRadius.xl,
+    maxHeight: '85%',
+    minHeight: '60%',
+  },
+  historyHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.base,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.ui.border,
+  },
+  historyBackButton: {
+    padding: spacing.xs,
+    marginRight: spacing.sm,
+  },
+  historyTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold,
+    color: colors.text.primary,
+    flex: 1,
+  },
+  historyCloseButton: {
+    padding: spacing.xs,
+  },
+  historyLoading: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: spacing.xl,
+  },
+  sessionsList: {
+    flex: 1,
+    paddingHorizontal: spacing.lg,
+  },
+  noHistoryContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: spacing.xl,
+    marginTop: spacing.xl,
+  },
+  noHistoryText: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.medium,
+    color: colors.text.secondary,
+    marginTop: spacing.base,
+  },
+  noHistorySubtext: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.tertiary,
+    marginTop: spacing.xs,
+    textAlign: 'center',
+  },
+  sessionItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingVertical: spacing.base,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.ui.border,
+  },
+  sessionItemFirst: {
+    borderTopWidth: 0,
+  },
+  sessionIcon: {
+    width: 40,
+    height: 40,
+    borderRadius: borderRadius.md,
+    backgroundColor: colors.accent.primaryLight,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.md,
+  },
+  sessionInfo: {
+    flex: 1,
+  },
+  sessionDate: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.medium,
+    color: colors.text.primary,
+  },
+  sessionPreview: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginTop: 2,
+  },
+  sessionMeta: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.xs,
+  },
+  sessionBadge: {
+    backgroundColor: colors.accent.primaryLight,
+    borderRadius: borderRadius.full,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: 2,
+  },
+  sessionCount: {
+    fontSize: typography.sizes.xs,
+    fontWeight: typography.weights.semibold,
+    color: colors.accent.primary,
+  },
+  historyMessages: {
+    flex: 1,
+    padding: spacing.base,
+  },
+  historyMessageRow: {
+    flexDirection: 'row',
+    marginBottom: spacing.md,
+    alignItems: 'flex-end',
+  },
+  historyMessageRowUser: {
+    justifyContent: 'flex-end',
+  },
+  historyAiBadge: {
+    width: 24,
+    height: 24,
+    borderRadius: 12,
+    backgroundColor: '#5DADE2',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.sm,
+    marginBottom: spacing.xs,
+  },
+  historyMessageBubble: {
+    backgroundColor: colors.background.secondary,
+    borderRadius: borderRadius.lg,
+    borderBottomLeftRadius: 4,
+    padding: spacing.md,
+    maxWidth: '80%',
+  },
+  historyUserBubble: {
+    backgroundColor: colors.accent.primary,
+    borderBottomLeftRadius: borderRadius.lg,
+    borderBottomRightRadius: 4,
+  },
+  historyMessageText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.primary,
+    lineHeight: 20,
+  },
+  historyUserMessageText: {
+    color: colors.text.inverse,
+  },
+  historyMessageTime: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: spacing.xs,
+  },
+  historyUserMessageTime: {
+    color: 'rgba(255, 255, 255, 0.7)',
+  },
 });
