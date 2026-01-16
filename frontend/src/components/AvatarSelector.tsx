@@ -48,13 +48,13 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'ls_19', seed: 'ruth', style: 'adventurer', skinColor: 'f5d4b8' },
   { id: 'ls_20', seed: 'harold', style: 'adventurer', skinColor: 'fce5cd' },
   
-  // Light skin - Long blonde hair with makeup (2 avatars)
-  { id: 'ls_blonde1', seed: 'victoria_glamour', style: 'lorelei', skinColor: 'fce4d6', hairColor: 'f0d58c' },
-  { id: 'ls_blonde2', seed: 'scarlett_golden', style: 'lorelei', skinColor: 'f8d9c0', hairColor: 'daa520' },
+  // Scandinavian look - Long blonde hair (2 avatars)
+  { id: 'scand_blonde1', seed: 'astrid_nordic', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'f5deb3' },
+  { id: 'scand_blonde2', seed: 'freya_swedish', style: 'lorelei', skinColor: 'ffefd5', hairColor: 'daa520' },
 
-  // Light brown skin - Dark long hair with makeup (2 avatars)  
-  { id: 'lb_brunette1', seed: 'natalia_elegant', style: 'lorelei', skinColor: 'd4a574', hairColor: '1a1a1a' },
-  { id: 'lb_brunette2', seed: 'valentina_beauty', style: 'lorelei', skinColor: 'c9a57a', hairColor: '2c1810' },
+  // Scandinavian look - Light brown skin, dark long hair (2 avatars)  
+  { id: 'scand_brunette1', seed: 'ingrid_elegant', style: 'lorelei', skinColor: 'ffe4c4', hairColor: '2c1810' },
+  { id: 'scand_brunette2', seed: 'sigrid_beauty', style: 'lorelei', skinColor: 'ffdab9', hairColor: '1a1a1a' },
 
   // Medium/olive skin tones (10 avatars)
   { id: 'ms_1', seed: 'maria', style: 'adventurer', skinColor: 'd4a574', hairColor: '2c1810' },
