@@ -1091,9 +1091,6 @@ export default function DiaryScreen() {
                     </Text>
                   </TouchableOpacity>
                 ))}
-                    </TouchableOpacity>
-                  ))}
-                </View>
               </ScrollView>
             </View>
 
