@@ -40,9 +40,19 @@ const AVATAR_STYLES: AvatarStyle[] = [
   
   // Scandinavian brunette women - long dark hair, makeup
   { id: 'fem_scand_br1', seed: 'elin_elegant', style: 'lorelei', skinColor: 'ffe4c4', hairColor: '2c1810' },
-  { id: 'fem_scand_br2', seed: 'maren_model', style: 'lorelei', skinColor: 'ffdab9', hairColor: '1a1a1a' },
+  { id: 'fem_scand_br2', seed: 'freya_beautiful', style: 'lorelei', skinColor: 'ffdab9', hairColor: '1a1a1a' },
   { id: 'fem_scand_br3', seed: 'silje_stunning', style: 'lorelei', skinColor: 'fff5ee', hairColor: '3d2314' },
   { id: 'fem_scand_br4', seed: 'ida_icelandic', style: 'lorelei', skinColor: 'ffefd5', hairColor: '4a3728' },
+  
+  // Extra feminine avatars - various styles
+  { id: 'fem_extra1', seed: 'aurora_princess', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'ffd700' },
+  { id: 'fem_extra2', seed: 'bella_swan', style: 'lorelei', skinColor: 'ffefd5', hairColor: '3d2314' },
+  { id: 'fem_extra3', seed: 'clara_sunshine', style: 'lorelei', skinColor: 'fff0f5', hairColor: 'daa520' },
+  { id: 'fem_extra4', seed: 'diana_moon', style: 'lorelei', skinColor: 'fffafa', hairColor: '1a1a1a' },
+  { id: 'fem_extra5', seed: 'elena_rose', style: 'lorelei', skinColor: 'f8d9c0', hairColor: 'c9b075' },
+  { id: 'fem_extra6', seed: 'fiona_green', style: 'lorelei', skinColor: 'fce0c4', hairColor: '8b4513' },
+  { id: 'fem_extra7', seed: 'greta_nordic', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'f5deb3' },
+  { id: 'fem_extra8', seed: 'hannah_sweet', style: 'lorelei', skinColor: 'ffefd5', hairColor: '6a4e3a' },
 
   // Arabic/Middle Eastern women - long dark hair, makeup
   { id: 'fem_arab1', seed: 'layla_luxe', style: 'lorelei', skinColor: 'd4a574', hairColor: '0a0a0a' },
