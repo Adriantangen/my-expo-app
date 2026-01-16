@@ -202,7 +202,7 @@ export default function AvatarSelector({
   // Reset visible count when modal opens
   React.useEffect(() => {
     if (visible) {
-      setVisibleCount(30);
+      setVisibleCount(15);
     }
   }, [visible]);
 
