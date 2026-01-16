@@ -878,6 +878,70 @@ export default function DiaryScreen() {
             <Text style={styles.pageNumberText}>1</Text>
           </View>
         </View>
+
+        {/* All Entries Modal */}
+        <Modal
+          visible={showAllEntries}
+          transparent
+          animationType="slide"
+          onRequestClose={() => setShowAllEntries(false)}
+        >
+          <View style={styles.allEntriesOverlay}>
+            <View style={styles.allEntriesModal}>
+              <View style={styles.allEntriesHeader}>
+                <Text style={styles.allEntriesTitle}>Alle innlegg ({entries.length})</Text>
+                <TouchableOpacity onPress={() => setShowAllEntries(false)}>
+                  <Ionicons name="close" size={24} color="#333" />
+                </TouchableOpacity>
+              </View>
+
+              <ScrollView 
+                showsVerticalScrollIndicator={false}
+                contentContainerStyle={styles.allEntriesContent}
+              >
+                {entries.length === 0 ? (
+                  <View style={styles.emptyEntries}>
+                    <Ionicons name="book-outline" size={48} color="#A1887F" />
+                    <Text style={styles.emptyEntriesText}>Ingen innlegg ennå</Text>
+                    <Text style={styles.emptyEntriesSubtext}>Start å skrive i dagboken din!</Text>
+                  </View>
+                ) : (
+                  entries.map((entry) => {
+                    const dateInfo = formatDate(entry.created_at);
+                    const bgColor = entry.thoughts && entry.thoughts.startsWith('#') ? entry.thoughts : ENTRY_COLORS[0].color;
+                    return (
+                      <TouchableOpacity
+                        key={entry.entry_id}
+                        style={[styles.allEntriesItem, { backgroundColor: bgColor }]}
+                        onPress={() => {
+                          setShowAllEntries(false);
+                          openEntry(entry);
+                        }}
+                      >
+                        <View style={styles.allEntriesItemHeader}>
+                          <View>
+                            <Text style={styles.allEntriesItemDate}>{dateInfo.full}</Text>
+                            <Text style={styles.allEntriesItemTime}>kl. {dateInfo.time}</Text>
+                          </View>
+                          <Text style={styles.allEntriesItemMood}>{getMoodEmoji(entry.feelings)}</Text>
+                        </View>
+                        <Text style={styles.allEntriesItemText} numberOfLines={3}>
+                          {entry.situation}
+                        </Text>
+                        {entry.images && entry.images.length > 0 && (
+                          <View style={styles.allEntriesItemImages}>
+                            <Ionicons name="images-outline" size={14} color="#8D6E63" />
+                            <Text style={styles.allEntriesItemImagesText}>{entry.images.length} bilde{entry.images.length > 1 ? 'r' : ''}</Text>
+                          </View>
+                        )}
+                      </TouchableOpacity>
+                    );
+                  })
+                )}
+              </ScrollView>
+            </View>
+          </View>
+        </Modal>
       </SafeAreaView>
     );
   }
