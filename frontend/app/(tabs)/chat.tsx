@@ -77,6 +77,14 @@ export default function ChatScreen() {
   const [isLoading, setIsLoading] = useState(false);
   const [showCrisisModal, setShowCrisisModal] = useState(false);
   const [showSuggestions, setShowSuggestions] = useState(true);
+  
+  // Chat history states
+  const [showHistoryModal, setShowHistoryModal] = useState(false);
+  const [chatSessions, setChatSessions] = useState<ChatSession[]>([]);
+  const [loadingHistory, setLoadingHistory] = useState(false);
+  const [selectedSession, setSelectedSession] = useState<string | null>(null);
+  const [sessionMessages, setSessionMessages] = useState<Message[]>([]);
+  const [viewingHistory, setViewingHistory] = useState(false);
 
   // Chat suggestions
   const SUGGESTIONS = [
@@ -88,6 +96,86 @@ export default function ChatScreen() {
   const handleSuggestionPress = (suggestion: string) => {
     setInputText(suggestion);
     setShowSuggestions(false);
+  };
+
+  // Fetch chat sessions
+  const fetchChatSessions = async () => {
+    setLoadingHistory(true);
+    try {
+      const response = await fetch(`${BACKEND_URL}/api/chat/sessions`, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+      if (response.ok) {
+        const data = await response.json();
+        setChatSessions(data.sessions || []);
+      }
+    } catch (error) {
+      console.log('Failed to fetch chat sessions:', error);
+    } finally {
+      setLoadingHistory(false);
+    }
+  };
+
+  // Fetch messages for a specific session/date
+  const fetchSessionMessages = async (date: string) => {
+    setLoadingHistory(true);
+    try {
+      const response = await fetch(`${BACKEND_URL}/api/chat/history/${date}`, {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      });
+      if (response.ok) {
+        const data = await response.json();
+        const formattedMessages = (data.messages || []).map((msg: any) => ({
+          ...msg,
+          timestamp: new Date(msg.timestamp),
+        }));
+        setSessionMessages(formattedMessages);
+        setSelectedSession(date);
+        setViewingHistory(true);
+      }
+    } catch (error) {
+      console.log('Failed to fetch session messages:', error);
+    } finally {
+      setLoadingHistory(false);
+    }
+  };
+
+  // Format date for display
+  const formatSessionDate = (dateStr: string) => {
+    const date = new Date(dateStr);
+    const today = new Date();
+    const yesterday = new Date(today);
+    yesterday.setDate(yesterday.getDate() - 1);
+    
+    if (date.toDateString() === today.toDateString()) {
+      return t('today') || 'I dag';
+    } else if (date.toDateString() === yesterday.toDateString()) {
+      return t('yesterday') || 'I går';
+    } else {
+      return date.toLocaleDateString(language === 'no' ? 'nb-NO' : language, {
+        day: 'numeric',
+        month: 'short',
+        year: date.getFullYear() !== today.getFullYear() ? 'numeric' : undefined,
+      });
+    }
+  };
+
+  // Open history modal
+  const openHistoryModal = () => {
+    setShowHistoryModal(true);
+    fetchChatSessions();
+  };
+
+  // Close history view and return to current chat
+  const closeHistoryView = () => {
+    setViewingHistory(false);
+    setSelectedSession(null);
+    setSessionMessages([]);
+    setShowHistoryModal(false);
   };
 
   const clearChat = () => {
