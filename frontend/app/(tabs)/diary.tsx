@@ -950,6 +950,42 @@ export default function DiaryScreen() {
               </ScrollView>
             </View>
 
+            {/* Font selection */}
+            <View style={styles.fontSection}>
+              <Text style={styles.sectionLabel}>Velg skrifttype</Text>
+              <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+                <View style={styles.fontRow}>
+                  {FONT_OPTIONS.map((fontOption) => (
+                    <TouchableOpacity
+                      key={fontOption.id}
+                      style={[
+                        styles.fontChip,
+                        selectedFont === fontOption.id && styles.fontChipSelected,
+                      ]}
+                      onPress={() => setSelectedFont(fontOption.id)}
+                    >
+                      <Text style={[
+                        styles.fontChipText,
+                        { 
+                          fontFamily: fontOption.fontFamily, 
+                          fontStyle: fontOption.style as 'normal' | 'italic' 
+                        },
+                        selectedFont === fontOption.id && styles.fontChipTextSelected,
+                      ]}>
+                        Aa
+                      </Text>
+                      <Text style={[
+                        styles.fontChipLabel,
+                        selectedFont === fontOption.id && styles.fontChipLabelSelected,
+                      ]}>
+                        {fontOption.name}
+                      </Text>
+                    </TouchableOpacity>
+                  ))}
+                </View>
+              </ScrollView>
+            </View>
+
             {/* Writing area */}
             <View style={styles.writeArea}>
               <TextInput
