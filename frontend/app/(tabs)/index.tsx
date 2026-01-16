@@ -89,6 +89,11 @@ export default function HomeScreen() {
   const dailyQuote = t(dailyQuoteKey) || t('dailyQuote1');
   const greeting = getGreeting(user?.name || '', t);
 
+  // Load Bebas Neue font
+  const [fontsLoaded] = useFonts({
+    BebasNeue_400Regular,
+  });
+
   useEffect(() => {
     fetchEntries();
     fetchJournalStats();
