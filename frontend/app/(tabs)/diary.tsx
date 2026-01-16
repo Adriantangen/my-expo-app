@@ -270,12 +270,17 @@ export default function DiaryScreen() {
 
   const handleCoverDesignChange = (design: string) => {
     setCoverDesign(design);
-    saveCoverSettings(coverColor, design, coverDecoration);
+    saveCoverSettings(coverColor, design, coverDecoration, coverFont);
   };
 
   const handleCoverDecorationChange = (decoration: string) => {
     setCoverDecoration(decoration);
-    saveCoverSettings(coverColor, coverDesign, decoration);
+    saveCoverSettings(coverColor, coverDesign, decoration, coverFont);
+  };
+
+  const handleCoverFontChange = (font: string) => {
+    setCoverFont(font);
+    saveCoverSettings(coverColor, coverDesign, coverDecoration, font);
   };
 
   const getCoverDecoration = () => {
@@ -285,6 +290,14 @@ export default function DiaryScreen() {
 
   const getCurrentDesign = () => {
     return COVER_DESIGNS.find(d => d.id === coverDesign) || COVER_DESIGNS[0];
+  };
+
+  const getCoverFontStyle = () => {
+    const font = FONT_OPTIONS.find(f => f.id === coverFont) || FONT_OPTIONS[0];
+    return {
+      fontFamily: font.fontFamily,
+      fontStyle: font.style as 'normal' | 'italic',
+    };
   };
 
   const getSelectedFontStyle = () => {
