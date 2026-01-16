@@ -26,6 +26,16 @@ interface AvatarStyle {
 }
 
 const AVATAR_STYLES: AvatarStyle[] = [
+  // ===== ORIGINAL FUN AVATARS (adventurer style) =====
+  { id: 'fun_orig1', seed: 'Felix', style: 'adventurer' },
+  { id: 'fun_orig2', seed: 'Bella', style: 'adventurer' },
+  { id: 'fun_orig3', seed: 'Charlie', style: 'adventurer' },
+  { id: 'fun_orig4', seed: 'Luna', style: 'adventurer' },
+  { id: 'fun_orig5', seed: 'Max', style: 'adventurer' },
+  { id: 'fun_orig6', seed: 'Lily', style: 'adventurer' },
+  { id: 'fun_orig7', seed: 'Oscar', style: 'adventurer' },
+  { id: 'fun_orig8', seed: 'Chloe', style: 'adventurer' },
+
   // ===== FEMININE AVATARS WITH LONG HAIR (Lorelei style - makeup look) =====
   
   // Scandinavian blonde women - long hair, makeup
