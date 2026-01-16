@@ -695,8 +695,8 @@ const styles = StyleSheet.create({
     marginBottom: spacing.md,
   },
   sectionTitle: {
-    fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
+    fontSize: typography.sizes.xl,
+    fontWeight: typography.weights.bold,
     color: colors.text.primary,
   },
   seeAllText: {
