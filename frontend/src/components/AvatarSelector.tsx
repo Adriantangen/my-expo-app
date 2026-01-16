@@ -54,6 +54,20 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'scand_brunette1', seed: 'ingrid_elegant', style: 'lorelei', skinColor: 'ffe4c4', hairColor: '2c1810' },
   { id: 'scand_brunette2', seed: 'sigrid_beauty', style: 'lorelei', skinColor: 'ffdab9', hairColor: '1a1a1a' },
 
+  // NEW: More Scandinavian women with long hair (5 avatars)
+  { id: 'scand_w1', seed: 'elsa_winter', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'fffacd' },
+  { id: 'scand_w2', seed: 'saga_nordic', style: 'lorelei', skinColor: 'ffefd5', hairColor: 'f0e68c' },
+  { id: 'scand_w3', seed: 'liv_norwegian', style: 'lorelei', skinColor: 'fff0f5', hairColor: 'ffd700' },
+  { id: 'scand_w4', seed: 'maja_swedish', style: 'lorelei', skinColor: 'fffafa', hairColor: 'd2b48c' },
+  { id: 'scand_w5', seed: 'freja_danish', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'f4a460' },
+
+  // NEW: Arabic women with long hair (5 avatars, 1 with hijab style)
+  { id: 'arab_w1', seed: 'layla_beauty', style: 'lorelei', skinColor: 'd4a574', hairColor: '1a1a1a' },
+  { id: 'arab_w2', seed: 'fatima_elegant', style: 'lorelei', skinColor: 'deb887', hairColor: '0a0a0a' },
+  { id: 'arab_w3', seed: 'amira_princess', style: 'lorelei', skinColor: 'c9a57a', hairColor: '2c1810' },
+  { id: 'arab_w4', seed: 'yasmin_flower', style: 'lorelei', skinColor: 'd2b48c', hairColor: '1c1008' },
+  { id: 'arab_w5', seed: 'noor_hijabi', style: 'lorelei', skinColor: 'deb887', hairColor: '1a1a1a' },
+
   // Medium/olive skin - women
   { id: 'ms_1', seed: 'maria', style: 'adventurer', skinColor: 'd4a574', hairColor: '2c1810' },
   { id: 'ms_3', seed: 'sofia', style: 'lorelei', skinColor: 'deb887', hairColor: '2c1810' },
