@@ -517,24 +517,47 @@ export default function ChatScreen() {
         <View style={styles.modalOverlay}>
           <View style={styles.crisisModal}>
             <View style={styles.crisisModalHeader}>
-              <Ionicons name="heart" size={32} color="#E57373" />
+              <View style={styles.crisisIconContainer}>
+                <Ionicons name="heart" size={36} color="#FFF" />
+              </View>
               <Text style={styles.crisisModalTitle}>{t('weCarAboutYou')}</Text>
             </View>
+            
             <Text style={styles.crisisModalText}>{t('crisisModalText')}</Text>
             
-            {(CRISIS_HELPLINES[language] || CRISIS_HELPLINES['en']).map((line, index) => (
-              <TouchableOpacity
-                key={index}
-                style={styles.helplineButton}
-                onPress={() => line.phone && callHelpline(line.phone)}
-              >
-                <Ionicons name="call" size={20} color={colors.accent.primary} />
-                <View style={styles.helplineInfo}>
-                  <Text style={styles.helplineName}>{line.name}</Text>
-                  {line.phone && <Text style={styles.helplinePhone}>{line.phone}</Text>}
-                </View>
-              </TouchableOpacity>
-            ))}
+            <View style={styles.helplineList}>
+              {(CRISIS_HELPLINES[language] || CRISIS_HELPLINES['en']).map((line, index) => (
+                <TouchableOpacity
+                  key={index}
+                  style={styles.helplineButton}
+                  onPress={() => {
+                    if (line.phone && !line.phone.includes('Text')) {
+                      callHelpline(line.phone);
+                    } else if (line.website) {
+                      Linking.openURL(line.website);
+                    }
+                  }}
+                >
+                  <View style={styles.helplineIconContainer}>
+                    <Ionicons 
+                      name={line.phone?.includes('112') || line.phone?.includes('113') || line.phone?.includes('911') || line.phone?.includes('15') 
+                        ? "warning" 
+                        : "call"} 
+                      size={22} 
+                      color="#FFF" 
+                    />
+                  </View>
+                  <View style={styles.helplineInfo}>
+                    <Text style={styles.helplineName}>{line.name}</Text>
+                    {line.phone && <Text style={styles.helplinePhone}>{line.phone}</Text>}
+                    {line.description && <Text style={styles.helplineDescription}>{line.description}</Text>}
+                  </View>
+                  <Ionicons name="chevron-forward" size={20} color="#999" />
+                </TouchableOpacity>
+              ))}
+            </View>
+
+            <Text style={styles.crisisReminder}>{t('crisisReminder')}</Text>
             
             <TouchableOpacity
               style={styles.closeModalButton}
