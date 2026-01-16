@@ -989,7 +989,7 @@ export default function DiaryScreen() {
             {/* Writing area */}
             <View style={styles.writeArea}>
               <TextInput
-                style={styles.writeInput}
+                style={[styles.writeInput, getSelectedFontStyle()]}
                 placeholder="Kjære dagbok..."
                 placeholderTextColor="#A1887F"
                 multiline
