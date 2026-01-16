@@ -171,9 +171,13 @@ export default function DiaryScreen() {
   const [selectedColor, setSelectedColor] = useState(ENTRY_COLORS[0].color);
   const [selectedImages, setSelectedImages] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
+  const [selectedFont, setSelectedFont] = useState(FONT_OPTIONS[0].id);
 
   // Calendar state
   const [calendarMonth, setCalendarMonth] = useState(new Date());
+
+  // All entries modal
+  const [showAllEntries, setShowAllEntries] = useState(false);
 
   // Load cover settings on mount
   useEffect(() => {
