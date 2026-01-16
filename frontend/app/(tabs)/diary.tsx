@@ -257,6 +257,14 @@ export default function DiaryScreen() {
     return COVER_DESIGNS.find(d => d.id === coverDesign) || COVER_DESIGNS[0];
   };
 
+  const getSelectedFontStyle = () => {
+    const font = FONT_OPTIONS.find(f => f.id === selectedFont) || FONT_OPTIONS[0];
+    return {
+      fontFamily: font.fontFamily,
+      fontStyle: font.style as 'normal' | 'italic',
+    };
+  };
+
   const fetchEntries = async () => {
     try {
       const response = await fetch(`${BACKEND_URL}/api/diary`, {
