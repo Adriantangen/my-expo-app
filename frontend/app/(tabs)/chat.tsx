@@ -38,32 +38,91 @@ interface ChatSession {
 }
 
 // Crisis helplines by country/language
-const CRISIS_HELPLINES: Record<string, { name: string; phone: string; website?: string }[]> = {
+const CRISIS_HELPLINES: Record<string, { name: string; phone: string; website?: string; description?: string }[]> = {
   no: [
-    { name: 'Mental Helse Hjelpetelefonen', phone: '116 123', website: 'https://mentalhelse.no' },
-    { name: 'Kirkens SOS', phone: '22 40 00 40', website: 'https://kirkens-sos.no' },
-    { name: 'Røde Kors', phone: '800 33 321' },
+    { name: 'Mental Helse Hjelpetelefonen', phone: '116 123', website: 'https://mentalhelse.no', description: 'Døgnåpen, gratis' },
+    { name: 'Kirkens SOS', phone: '22 40 00 40', website: 'https://kirkens-sos.no', description: 'Døgnåpen samtaletjeneste' },
+    { name: 'Røde Kors', phone: '800 33 321', description: 'Gratis samtale' },
+    { name: 'Nødtelefon', phone: '113', description: 'Ved akutt fare' },
   ],
   en: [
-    { name: 'International Association for Suicide Prevention', phone: '', website: 'https://www.iasp.info/resources/Crisis_Centres/' },
-    { name: 'Crisis Text Line', phone: 'Text HOME to 741741' },
+    { name: 'International Crisis Line', phone: '', website: 'https://www.iasp.info/resources/Crisis_Centres/', description: 'Find your local helpline' },
+    { name: 'Crisis Text Line', phone: 'Text HOME to 741741', description: 'Text-based support' },
+    { name: 'Samaritans (UK)', phone: '116 123', description: '24/7 free support' },
+    { name: 'Emergency Services', phone: '911 / 112', description: 'Immediate danger' },
   ],
   sv: [
-    { name: 'Mind Självmordslinjen', phone: '90101', website: 'https://mind.se' },
+    { name: 'Mind Självmordslinjen', phone: '90101', website: 'https://mind.se', description: 'Dygnet runt, gratis' },
+    { name: 'Jourhavande medmänniska', phone: '08-702 16 80', description: 'Kvällar och nätter' },
+    { name: 'SOS Alarm', phone: '112', description: 'Vid akut fara' },
   ],
   da: [
-    { name: 'Livslinien', phone: '70 201 201', website: 'https://livslinien.dk' },
+    { name: 'Livslinien', phone: '70 201 201', website: 'https://livslinien.dk', description: 'Døgnåben' },
+    { name: 'Børnetelefonen', phone: '116 111', description: 'For børn og unge' },
+    { name: 'Alarmcentralen', phone: '112', description: 'Ved akut fare' },
   ],
   de: [
-    { name: 'Telefonseelsorge', phone: '0800 111 0 111' },
+    { name: 'Telefonseelsorge', phone: '0800 111 0 111', description: 'Kostenlos, 24/7' },
+    { name: 'Telefonseelsorge (Alt)', phone: '0800 111 0 222', description: 'Kostenlos, 24/7' },
+    { name: 'Notruf', phone: '112', description: 'Bei akuter Gefahr' },
+  ],
+  fi: [
+    { name: 'Mieli Kriisipuhelin', phone: '09 2525 0111', website: 'https://mieli.fi', description: 'Ympäri vuorokauden' },
+    { name: 'Hätänumero', phone: '112', description: 'Hätätilanteessa' },
+  ],
+  es: [
+    { name: 'Teléfono de la Esperanza', phone: '717 003 717', description: '24 horas, gratuito' },
+    { name: 'Emergencias', phone: '112', description: 'Peligro inmediato' },
+  ],
+  fr: [
+    { name: 'SOS Amitié', phone: '09 72 39 40 50', website: 'https://www.sos-amitie.com', description: '24h/24, gratuit' },
+    { name: 'Fil Santé Jeunes', phone: '0 800 235 236', description: 'Pour les jeunes' },
+    { name: 'SAMU', phone: '15', description: 'Urgence médicale' },
+  ],
+  nl: [
+    { name: '113 Zelfmoordpreventie', phone: '113', website: 'https://www.113.nl', description: '24/7, gratis' },
+    { name: 'Alarmnummer', phone: '112', description: 'Bij direct gevaar' },
+  ],
+  pl: [
+    { name: 'Telefon Zaufania dla Dzieci', phone: '116 111', description: 'Bezpłatny' },
+    { name: 'Centrum Wsparcia', phone: '800 70 2222', description: 'Bezpłatnie' },
+    { name: 'Pogotowie', phone: '112', description: 'Nagły przypadek' },
   ],
 };
 
-// Keywords that indicate crisis
+// Comprehensive crisis keywords in multiple languages
 const CRISIS_KEYWORDS = [
-  'selvmord', 'ta livet mitt', 'vil dø', 'orker ikke mer', 'ingen vits', 'suicide',
-  'kill myself', 'end my life', 'want to die', 'no point', 'hopeless',
-  'selbstmord', 'suicidio', 'självmord', 'zelfmoord'
+  // Norwegian
+  'selvmord', 'ta livet mitt', 'ta livet av meg', 'vil dø', 'vil ikke leve', 
+  'orker ikke mer', 'ingen vits', 'avslutte livet', 'ende mitt liv', 'skade meg selv',
+  'kutte meg', 'henge meg', 'hoppe', 'piller', 'overdose',
+  // English
+  'suicide', 'kill myself', 'end my life', 'want to die', 'dont want to live',
+  'no point in living', 'hopeless', 'end it all', 'self harm', 'cut myself',
+  'hang myself', 'jump off', 'overdose', 'take my life',
+  // Swedish
+  'självmord', 'ta mitt liv', 'vill dö', 'orkar inte mer', 'ingen mening',
+  'avsluta livet', 'skada mig själv',
+  // Danish
+  'selvmord', 'tage mit liv', 'vil dø', 'orker ikke mere', 'ingen mening',
+  'afslutte livet', 'skade mig selv',
+  // German
+  'selbstmord', 'suizid', 'mich umbringen', 'sterben wollen', 'nicht mehr leben',
+  'keinen sinn', 'mich verletzen', 'aufhören zu leben',
+  // Finnish
+  'itsemurha', 'haluan kuolla', 'en jaksa enää', 'ei ole mitään järkeä',
+  // Spanish
+  'suicidio', 'quitarme la vida', 'quiero morir', 'no quiero vivir',
+  'sin sentido', 'acabar con todo',
+  // French
+  'suicide', 'me tuer', 'envie de mourir', 'ne veux plus vivre',
+  'plus aucun sens', 'en finir',
+  // Dutch
+  'zelfmoord', 'mezelf doden', 'wil dood', 'geen zin meer',
+  'een einde maken',
+  // Polish
+  'samobójstwo', 'zabić się', 'chcę umrzeć', 'nie chcę żyć',
+  'bez sensu', 'skończyć z tym',
 ];
 
 export default function ChatScreen() {
