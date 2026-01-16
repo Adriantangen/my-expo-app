@@ -1206,6 +1206,71 @@ Avslutt gjerne med et spørsmål for å oppmuntre til videre refleksjon."""
             therapist_name=None
         )
 
+# ==================== CHAT HISTORY ENDPOINTS ====================
+
+@api_router.get("/chat/sessions")
+async def get_chat_sessions(current_user: User = Depends(require_auth)):
+    """Get list of chat sessions for the user - grouped by day"""
+    messages = await db.chat_messages.find(
+        {"user_id": current_user.user_id}
+    ).sort("created_at", -1).to_list(length=1000)
+    
+    # Group messages by date
+    sessions = {}
+    for msg in messages:
+        date_key = msg["created_at"].strftime("%Y-%m-%d")
+        if date_key not in sessions:
+            sessions[date_key] = {
+                "date": date_key,
+                "message_count": 0,
+                "first_message": None,
+                "last_message": msg["created_at"].isoformat()
+            }
+        sessions[date_key]["message_count"] += 1
+        # Get the first user message as preview
+        if msg["sender"] == "user" and sessions[date_key]["first_message"] is None:
+            sessions[date_key]["first_message"] = msg["message"][:100] + ("..." if len(msg["message"]) > 100 else "")
+    
+    # Convert to list and sort by date (newest first)
+    session_list = list(sessions.values())
+    session_list.sort(key=lambda x: x["date"], reverse=True)
+    
+    return {"sessions": session_list}
+
+@api_router.get("/chat/history/{date}")
+async def get_chat_history_by_date(date: str, current_user: User = Depends(require_auth)):
+    """Get chat messages for a specific date"""
+    try:
+        # Parse the date
+        target_date = datetime.strptime(date, "%Y-%m-%d")
+        start_of_day = target_date.replace(hour=0, minute=0, second=0, microsecond=0, tzinfo=timezone.utc)
+        end_of_day = target_date.replace(hour=23, minute=59, second=59, microsecond=999999, tzinfo=timezone.utc)
+        
+        messages = await db.chat_messages.find({
+            "user_id": current_user.user_id,
+            "created_at": {"$gte": start_of_day, "$lte": end_of_day}
+        }).sort("created_at", 1).to_list(length=500)
+        
+        # Format messages
+        formatted_messages = []
+        for msg in messages:
+            formatted_messages.append({
+                "id": msg.get("message_id", str(msg["_id"])),
+                "text": msg["message"],
+                "sender": msg["sender"],
+                "timestamp": msg["created_at"].isoformat()
+            })
+        
+        return {"messages": formatted_messages, "date": date}
+    except ValueError:
+        return {"error": "Invalid date format", "messages": []}
+
+@api_router.delete("/chat/history")
+async def clear_chat_history(current_user: User = Depends(require_auth)):
+    """Clear all chat history for the user"""
+    result = await db.chat_messages.delete_many({"user_id": current_user.user_id})
+    return {"success": True, "deleted_count": result.deleted_count}
+
 # ==================== FEEDBACK ENDPOINTS ====================
 
 @api_router.post("/feedback")
