@@ -318,14 +318,9 @@ export default function ChatScreen() {
             <Text style={styles.headerSubtitle}>{t('guidanceAndReflection')}</Text>
           </View>
         </View>
-        <View style={styles.headerButtons}>
-          <TouchableOpacity style={styles.headerButton} onPress={openHistoryModal}>
-            <Ionicons name="time-outline" size={24} color={colors.accent.primary} />
-          </TouchableOpacity>
-          <TouchableOpacity style={styles.headerButton} onPress={clearChat}>
-            <Ionicons name="add-circle-outline" size={24} color={colors.accent.primary} />
-          </TouchableOpacity>
-        </View>
+        <TouchableOpacity style={styles.headerButton} onPress={openHistoryModal}>
+          <Ionicons name="time-outline" size={24} color={colors.accent.primary} />
+        </TouchableOpacity>
       </View>
 
       {/* Disclaimer Banner */}
