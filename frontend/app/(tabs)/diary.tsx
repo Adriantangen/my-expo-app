@@ -574,6 +574,7 @@ export default function DiaryScreen() {
   // ============ COVER VIEW ============
   if (currentView === 'cover') {
     const design = getCurrentDesign();
+    const coverFontStyle = getCoverFontStyle();
     
     // Render different cover designs
     const renderCoverContent = () => {
@@ -582,9 +583,9 @@ export default function DiaryScreen() {
           return (
             <>
               <View style={styles.modernCoverContent}>
-                <Text style={styles.modernTitle}>{t('diary').toUpperCase()}</Text>
+                <Text style={[styles.modernTitle, coverFontStyle]}>{t('diary').toUpperCase()}</Text>
                 <View style={styles.modernLine} />
-                <Text style={styles.modernYear}>{new Date().getFullYear()}</Text>
+                <Text style={[styles.modernYear, coverFontStyle]}>{new Date().getFullYear()}</Text>
               </View>
               <Text style={styles.modernDecoration}>{getCoverDecoration()}</Text>
             </>
@@ -593,9 +594,9 @@ export default function DiaryScreen() {
           return (
             <View style={styles.vintageBorder}>
               <View style={styles.vintageInnerBorder}>
-                <Text style={styles.vintageTitle}>~ Dagbok ~</Text>
+                <Text style={[styles.vintageTitle, coverFontStyle]}>~ Dagbok ~</Text>
                 <Text style={styles.vintageDecoration}>{getCoverDecoration()}</Text>
-                <Text style={styles.vintageYear}>{new Date().getFullYear()}</Text>
+                <Text style={[styles.vintageYear, coverFontStyle]}>{new Date().getFullYear()}</Text>
               </View>
             </View>
           );
@@ -604,7 +605,7 @@ export default function DiaryScreen() {
             <View style={styles.minimalContent}>
               <View style={styles.minimalTop} />
               <View style={styles.minimalBottom}>
-                <Text style={styles.minimalTitle}>dagbok</Text>
+                <Text style={[styles.minimalTitle, coverFontStyle]}>dagbok</Text>
                 <Text style={styles.minimalDecoration}>{getCoverDecoration()}</Text>
               </View>
             </View>
@@ -616,16 +617,16 @@ export default function DiaryScreen() {
               <View style={styles.elegantCorner2} />
               <View style={styles.elegantCorner3} />
               <View style={styles.elegantCorner4} />
-              <Text style={styles.elegantTitle}>Dagbok</Text>
+              <Text style={[styles.elegantTitle, coverFontStyle]}>Dagbok</Text>
               <Text style={styles.elegantDecoration}>{getCoverDecoration()}</Text>
-              <Text style={styles.elegantYear}>{new Date().getFullYear()}</Text>
+              <Text style={[styles.elegantYear, coverFontStyle]}>{new Date().getFullYear()}</Text>
             </View>
           );
         case 'romantic':
           return (
             <View style={styles.romanticContent}>
               <Text style={styles.romanticDecoTop}>♡ ♡ ♡</Text>
-              <Text style={styles.romanticTitle}>Dagbok</Text>
+              <Text style={[styles.romanticTitle, coverFontStyle]}>Dagbok</Text>
               <Text style={styles.romanticDecoration}>{getCoverDecoration()}</Text>
               <Text style={styles.romanticDecoBottom}>♡ ♡ ♡</Text>
             </View>
@@ -634,18 +635,18 @@ export default function DiaryScreen() {
           return (
             <View style={styles.natureContent}>
               <Text style={styles.natureDecoTop}>🌿 ✿ 🌿</Text>
-              <Text style={styles.natureTitle}>Dagbok</Text>
+              <Text style={[styles.natureTitle, coverFontStyle]}>Dagbok</Text>
               <Text style={styles.natureDecoration}>{getCoverDecoration()}</Text>
-              <Text style={styles.natureYear}>{new Date().getFullYear()}</Text>
+              <Text style={[styles.natureYear, coverFontStyle]}>{new Date().getFullYear()}</Text>
             </View>
           );
         case 'geometric':
           return (
             <View style={styles.geoBorder}>
               <View style={styles.geoInner}>
-                <Text style={styles.geoTitle}>{t('diary').toUpperCase()}</Text>
+                <Text style={[styles.geoTitle, coverFontStyle]}>{t('diary').toUpperCase()}</Text>
                 <Text style={styles.geoDecoration}>{getCoverDecoration()}</Text>
-                <Text style={styles.geoYear}>{new Date().getFullYear()}</Text>
+                <Text style={[styles.geoYear, coverFontStyle]}>{new Date().getFullYear()}</Text>
               </View>
             </View>
           );
@@ -653,7 +654,7 @@ export default function DiaryScreen() {
           return (
             <View style={styles.starsContent}>
               <Text style={styles.starsTop}>✦ ✧ ✦ ✧ ✦</Text>
-              <Text style={styles.starsTitle}>{t('diary')}</Text>
+              <Text style={[styles.starsTitle, coverFontStyle]}>{t('diary')}</Text>
               <Text style={styles.starsDecoration}>{getCoverDecoration()}</Text>
               <Text style={styles.starsBottom}>✦ ✧ ✦ ✧ ✦</Text>
             </View>
@@ -662,7 +663,7 @@ export default function DiaryScreen() {
           return (
             <View style={styles.floralBorder}>
               <Text style={styles.floralCorners}>❀ ❀ ❀ ❀</Text>
-              <Text style={styles.floralTitle}>{t('diary')}</Text>
+              <Text style={[styles.floralTitle, coverFontStyle]}>{t('diary')}</Text>
               <Text style={styles.floralDecoration}>{getCoverDecoration()}</Text>
               <Text style={styles.floralYear}>{new Date().getFullYear()}</Text>
             </View>
