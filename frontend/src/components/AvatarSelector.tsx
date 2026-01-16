@@ -35,6 +35,18 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'fun_orig6', seed: 'Lily', style: 'adventurer' },
   { id: 'fun_orig7', seed: 'Oscar', style: 'adventurer' },
   { id: 'fun_orig8', seed: 'Chloe', style: 'adventurer' },
+  { id: 'fun_orig9', seed: 'Bubba', style: 'adventurer' },
+  { id: 'fun_orig10', seed: 'Dusty', style: 'adventurer' },
+  { id: 'fun_orig11', seed: 'Sammy', style: 'adventurer' },
+  { id: 'fun_orig12', seed: 'Tigger', style: 'adventurer' },
+  { id: 'fun_orig13', seed: 'Lucky', style: 'adventurer' },
+  { id: 'fun_orig14', seed: 'Milo', style: 'adventurer' },
+  { id: 'fun_orig15', seed: 'Buddy', style: 'adventurer' },
+  { id: 'fun_orig16', seed: 'Rocky', style: 'adventurer' },
+  { id: 'fun_orig17', seed: 'Ginger', style: 'adventurer' },
+  { id: 'fun_orig18', seed: 'Sophie', style: 'adventurer' },
+  { id: 'fun_orig19', seed: 'Daisy', style: 'adventurer' },
+  { id: 'fun_orig20', seed: 'Jack', style: 'adventurer' },
 
   // ===== FEMININE AVATARS WITH LONG HAIR (Lorelei style - makeup look) =====
   
