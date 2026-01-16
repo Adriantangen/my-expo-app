@@ -122,6 +122,16 @@ const ENTRY_COLORS = [
   { id: 'blush', color: '#FCE4EC', name: 'Blush' },
 ];
 
+// Font options for diary entries
+const FONT_OPTIONS = [
+  { id: 'default', name: 'Standard', fontFamily: undefined, style: 'normal' },
+  { id: 'serif', name: 'Elegant', fontFamily: 'serif', style: 'normal' },
+  { id: 'cursive', name: 'Håndskrift', fontFamily: Platform.OS === 'ios' ? 'Snell Roundhand' : 'cursive', style: 'italic' },
+  { id: 'monospace', name: 'Maskinskrift', fontFamily: 'monospace', style: 'normal' },
+  { id: 'georgia', name: 'Georgia', fontFamily: Platform.OS === 'ios' ? 'Georgia' : 'serif', style: 'normal' },
+  { id: 'times', name: 'Times', fontFamily: Platform.OS === 'ios' ? 'Times New Roman' : 'serif', style: 'normal' },
+];
+
 // Mood options
 const MOODS = [
   { id: 'amazing', emoji: '🌟', label: 'Fantastisk' },
