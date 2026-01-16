@@ -124,12 +124,37 @@ const ENTRY_COLORS = [
 
 // Font options for diary entries
 const FONT_OPTIONS = [
-  { id: 'default', name: 'Standard', fontFamily: undefined, style: 'normal' },
-  { id: 'serif', name: 'Elegant', fontFamily: 'serif', style: 'normal' },
-  { id: 'cursive', name: 'Håndskrift', fontFamily: Platform.OS === 'ios' ? 'Snell Roundhand' : 'cursive', style: 'italic' },
-  { id: 'monospace', name: 'Maskinskrift', fontFamily: 'monospace', style: 'normal' },
-  { id: 'georgia', name: 'Georgia', fontFamily: Platform.OS === 'ios' ? 'Georgia' : 'serif', style: 'normal' },
-  { id: 'times', name: 'Times', fontFamily: Platform.OS === 'ios' ? 'Times New Roman' : 'serif', style: 'normal' },
+  // Standard & Clean
+  { id: 'default', name: 'Standard', fontFamily: undefined, style: 'normal', preview: 'Aa' },
+  { id: 'system', name: 'System', fontFamily: Platform.OS === 'ios' ? 'San Francisco' : 'Roboto', style: 'normal', preview: 'Aa' },
+  
+  // Elegant & Classic
+  { id: 'serif', name: 'Elegant', fontFamily: 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'georgia', name: 'Georgia', fontFamily: Platform.OS === 'ios' ? 'Georgia' : 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'times', name: 'Times', fontFamily: Platform.OS === 'ios' ? 'Times New Roman' : 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'palatino', name: 'Palatino', fontFamily: Platform.OS === 'ios' ? 'Palatino' : 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'baskerville', name: 'Baskerville', fontFamily: Platform.OS === 'ios' ? 'Baskerville' : 'serif', style: 'normal', preview: 'Aa' },
+  
+  // Handwriting & Script
+  { id: 'cursive', name: 'Håndskrift', fontFamily: Platform.OS === 'ios' ? 'Snell Roundhand' : 'cursive', style: 'italic', preview: 'Aa' },
+  { id: 'noteworthy', name: 'Notat', fontFamily: Platform.OS === 'ios' ? 'Noteworthy' : 'cursive', style: 'normal', preview: 'Aa' },
+  { id: 'marker', name: 'Tusj', fontFamily: Platform.OS === 'ios' ? 'Marker Felt' : 'cursive', style: 'normal', preview: 'Aa' },
+  { id: 'chalkboard', name: 'Kritt', fontFamily: Platform.OS === 'ios' ? 'Chalkboard SE' : 'cursive', style: 'normal', preview: 'Aa' },
+  
+  // Modern & Technical
+  { id: 'monospace', name: 'Maskinskrift', fontFamily: 'monospace', style: 'normal', preview: 'Aa' },
+  { id: 'courier', name: 'Courier', fontFamily: Platform.OS === 'ios' ? 'Courier New' : 'monospace', style: 'normal', preview: 'Aa' },
+  { id: 'menlo', name: 'Kode', fontFamily: Platform.OS === 'ios' ? 'Menlo' : 'monospace', style: 'normal', preview: 'Aa' },
+  
+  // Fun & Rounded
+  { id: 'avenir', name: 'Avrundet', fontFamily: Platform.OS === 'ios' ? 'Avenir Next' : 'sans-serif', style: 'normal', preview: 'Aa' },
+  { id: 'futura', name: 'Futura', fontFamily: Platform.OS === 'ios' ? 'Futura' : 'sans-serif', style: 'normal', preview: 'Aa' },
+  { id: 'trebuchet', name: 'Trebuchet', fontFamily: Platform.OS === 'ios' ? 'Trebuchet MS' : 'sans-serif', style: 'normal', preview: 'Aa' },
+  
+  // Decorative
+  { id: 'copperplate', name: 'Gravør', fontFamily: Platform.OS === 'ios' ? 'Copperplate' : 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'didot', name: 'Didot', fontFamily: Platform.OS === 'ios' ? 'Didot' : 'serif', style: 'italic', preview: 'Aa' },
+  { id: 'papyrus', name: 'Papyrus', fontFamily: Platform.OS === 'ios' ? 'Papyrus' : 'fantasy', style: 'normal', preview: 'Aa' },
 ];
 
 // Mood options
