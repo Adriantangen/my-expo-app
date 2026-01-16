@@ -1050,34 +1050,47 @@ export default function DiaryScreen() {
 
             {/* Font selection */}
             <View style={styles.fontSection}>
-              <Text style={styles.sectionLabel}>Velg skrifttype</Text>
-              <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-                <View style={styles.fontRow}>
-                  {FONT_OPTIONS.map((fontOption) => (
-                    <TouchableOpacity
-                      key={fontOption.id}
-                      style={[
-                        styles.fontChip,
-                        selectedFont === fontOption.id && styles.fontChipSelected,
-                      ]}
-                      onPress={() => setSelectedFont(fontOption.id)}
-                    >
-                      <Text style={[
-                        styles.fontChipText,
-                        { 
-                          fontFamily: fontOption.fontFamily, 
-                          fontStyle: fontOption.style as 'normal' | 'italic' 
-                        },
-                        selectedFont === fontOption.id && styles.fontChipTextSelected,
-                      ]}>
-                        Aa
-                      </Text>
-                      <Text style={[
-                        styles.fontChipLabel,
-                        selectedFont === fontOption.id && styles.fontChipLabelSelected,
-                      ]}>
-                        {fontOption.name}
-                      </Text>
+              <TouchableOpacity 
+                style={styles.fontSectionHeader}
+                onPress={() => setShowFontPicker && setShowFontPicker(true)}
+              >
+                <Text style={styles.sectionLabel}>Velg skrifttype</Text>
+                <Text style={styles.selectedFontLabel}>
+                  {FONT_OPTIONS.find(f => f.id === selectedFont)?.name || 'Standard'}
+                </Text>
+              </TouchableOpacity>
+              <ScrollView 
+                horizontal 
+                showsHorizontalScrollIndicator={false}
+                contentContainerStyle={styles.fontScrollContent}
+              >
+                {FONT_OPTIONS.map((fontOption) => (
+                  <TouchableOpacity
+                    key={fontOption.id}
+                    style={[
+                      styles.fontChip,
+                      selectedFont === fontOption.id && styles.fontChipSelected,
+                    ]}
+                    onPress={() => setSelectedFont(fontOption.id)}
+                  >
+                    <Text style={[
+                      styles.fontChipText,
+                      { 
+                        fontFamily: fontOption.fontFamily, 
+                        fontStyle: fontOption.style as 'normal' | 'italic' 
+                      },
+                      selectedFont === fontOption.id && styles.fontChipTextSelected,
+                    ]}>
+                      Aa
+                    </Text>
+                    <Text style={[
+                      styles.fontChipLabel,
+                      selectedFont === fontOption.id && styles.fontChipLabelSelected,
+                    ]}>
+                      {fontOption.name}
+                    </Text>
+                  </TouchableOpacity>
+                ))}
                     </TouchableOpacity>
                   ))}
                 </View>
