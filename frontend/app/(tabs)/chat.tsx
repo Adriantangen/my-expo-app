@@ -11,6 +11,7 @@ import {
   ActivityIndicator,
   Linking,
   Modal,
+  FlatList,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
@@ -27,6 +28,13 @@ interface Message {
   sender: 'user' | 'ai';
   timestamp: Date;
   isCrisisResponse?: boolean;
+}
+
+interface ChatSession {
+  date: string;
+  message_count: number;
+  first_message: string | null;
+  last_message: string;
 }
 
 // Crisis helplines by country/language
