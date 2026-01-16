@@ -496,18 +496,21 @@ export default function ChatScreen() {
             onSubmitEditing={sendMessage}
             blurOnSubmit={false}
           />
-          <TouchableOpacity
-            style={[styles.sendButton, !inputText.trim() && styles.sendButtonDisabled]}
+          <Pressable
+            style={({ pressed }) => [
+              styles.sendButton, 
+              !inputText.trim() && styles.sendButtonDisabled,
+              pressed && { opacity: 0.7 }
+            ]}
             onPress={sendMessage}
             disabled={!inputText.trim() || isLoading}
-            activeOpacity={0.7}
           >
             <Ionicons
               name="send"
               size={20}
               color={inputText.trim() ? colors.background.card : colors.text.tertiary}
             />
-          </TouchableOpacity>
+          </Pressable>
         </View>
       </KeyboardAvoidingView>
 
