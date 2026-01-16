@@ -664,6 +664,14 @@ const styles = StyleSheet.create({
     color: colors.text.secondary,
     marginTop: 2,
   },
+  headerButtons: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.xs,
+  },
+  headerButton: {
+    padding: spacing.sm,
+  },
   newChatButton: {
     padding: spacing.sm,
   },
