@@ -502,11 +502,14 @@ const styles = StyleSheet.create({
     marginBottom: spacing.lg,
   },
   greeting: {
-    fontSize: 44,
+    fontSize: 46,
     fontFamily: 'AmaticSC_700Bold',
     color: '#8B5A2B',
     textAlign: 'center',
     letterSpacing: 2,
+    textShadowColor: '#8B5A2B',
+    textShadowOffset: { width: 0.5, height: 0.5 },
+    textShadowRadius: 1,
   },
   profileButton: {
     padding: spacing.xs,
