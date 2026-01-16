@@ -2256,6 +2256,45 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
 
+  // ============ COVER FONT SELECTION ============
+  coverFontScroll: {
+    paddingRight: 16,
+    gap: 10,
+    flexDirection: 'row',
+    paddingBottom: 20,
+  },
+  coverFontChip: {
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 8,
+    paddingHorizontal: 12,
+    backgroundColor: '#f5f5f5',
+    borderRadius: 10,
+    borderWidth: 2,
+    borderColor: 'transparent',
+    minWidth: 65,
+  },
+  coverFontChipSelected: {
+    borderColor: '#5D4037',
+    backgroundColor: '#FFF3E0',
+  },
+  coverFontChipText: {
+    fontSize: 18,
+    color: '#333',
+    marginBottom: 4,
+  },
+  coverFontChipTextSelected: {
+    color: '#5D4037',
+  },
+  coverFontChipLabel: {
+    fontSize: 9,
+    color: '#666',
+  },
+  coverFontChipLabelSelected: {
+    color: '#5D4037',
+    fontWeight: '600',
+  },
+
   // ============ RECENT ENTRIES HEADER ============
   recentTitleRow: {
     flexDirection: 'row',
