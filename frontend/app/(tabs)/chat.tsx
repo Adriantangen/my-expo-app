@@ -491,9 +491,15 @@ export default function ChatScreen() {
             placeholderTextColor={colors.text.tertiary}
             value={inputText}
             onChangeText={setInputText}
-            multiline
+            multiline={Platform.OS !== 'web'}
             maxLength={1000}
-            onSubmitEditing={sendMessage}
+            onKeyPress={(e: any) => {
+              if (Platform.OS === 'web' && e.nativeEvent.key === 'Enter' && !e.nativeEvent.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+              }
+            }}
+            returnKeyType="send"
             blurOnSubmit={false}
           />
           <Pressable
