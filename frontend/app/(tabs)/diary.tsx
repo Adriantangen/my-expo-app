@@ -222,6 +222,7 @@ export default function DiaryScreen() {
           if (data.cover_color) setCoverColor(data.cover_color);
           if (data.cover_design) setCoverDesign(data.cover_design);
           if (data.cover_decoration) setCoverDecoration(data.cover_decoration);
+          if (data.cover_font) setCoverFont(data.cover_font);
           return;
         }
       }
@@ -229,15 +230,17 @@ export default function DiaryScreen() {
       const savedColor = await AsyncStorage.getItem('diaryCoverColor');
       const savedDesign = await AsyncStorage.getItem('diaryCoverDesign');
       const savedDecoration = await AsyncStorage.getItem('diaryCoverDecoration');
+      const savedFont = await AsyncStorage.getItem('diaryCoverFont');
       if (savedColor) setCoverColor(savedColor);
       if (savedDesign) setCoverDesign(savedDesign);
       if (savedDecoration) setCoverDecoration(savedDecoration);
+      if (savedFont) setCoverFont(savedFont);
     } catch (e) {
       console.log('Failed to load cover settings:', e);
     }
   };
 
-  const saveCoverSettings = async (color: string, design: string, decoration: string) => {
+  const saveCoverSettings = async (color: string, design: string, decoration: string, font: string) => {
     try {
       // Save to backend
       if (token) {
@@ -247,13 +250,14 @@ export default function DiaryScreen() {
             'Content-Type': 'application/json',
             Authorization: `Bearer ${token}`,
           },
-          body: JSON.stringify({ cover_color: color, cover_design: design, cover_decoration: decoration }),
+          body: JSON.stringify({ cover_color: color, cover_design: design, cover_decoration: decoration, cover_font: font }),
         });
       }
       // Also save locally as backup
       await AsyncStorage.setItem('diaryCoverColor', color);
       await AsyncStorage.setItem('diaryCoverDesign', design);
       await AsyncStorage.setItem('diaryCoverDecoration', decoration);
+      await AsyncStorage.setItem('diaryCoverFont', font);
     } catch (e) {
       console.log('Failed to save cover settings:', e);
     }
@@ -261,7 +265,7 @@ export default function DiaryScreen() {
 
   const handleCoverColorChange = (color: string) => {
     setCoverColor(color);
-    saveCoverSettings(color, coverDesign, coverDecoration);
+    saveCoverSettings(color, coverDesign, coverDecoration, coverFont);
   };
 
   const handleCoverDesignChange = (design: string) => {
