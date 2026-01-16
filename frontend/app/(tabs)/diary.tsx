@@ -2148,6 +2148,22 @@ const styles = StyleSheet.create({
   fontSection: {
     marginBottom: 20,
   },
+  fontSectionHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 10,
+  },
+  selectedFontLabel: {
+    fontSize: 13,
+    color: '#8B4513',
+    fontWeight: '500',
+  },
+  fontScrollContent: {
+    paddingRight: 16,
+    gap: 10,
+    flexDirection: 'row',
+  },
   fontRow: {
     flexDirection: 'row',
     gap: 10,
@@ -2155,13 +2171,14 @@ const styles = StyleSheet.create({
   fontChip: {
     alignItems: 'center',
     justifyContent: 'center',
-    paddingVertical: 10,
-    paddingHorizontal: 14,
+    paddingVertical: 8,
+    paddingHorizontal: 12,
     backgroundColor: '#FFF',
     borderRadius: 10,
     borderWidth: 2,
     borderColor: 'transparent',
-    minWidth: 70,
+    minWidth: 65,
+    maxWidth: 80,
   },
   fontChipSelected: {
     borderColor: '#8B4513',
