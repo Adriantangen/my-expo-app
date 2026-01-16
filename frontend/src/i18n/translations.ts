@@ -1586,6 +1586,8 @@ export const translations = {
     goodAfternoon: "Good afternoon",
     goodEvening: "Good evening",
     totalReflections: "Total reflections",
+    reflectionsToday: "Reflections today",
+    diaryEntries: "Diary entries",
     recentReflections: "Recent reflections",
     seeAll: "See all",
     noReflectionsYet: "No reflections yet",
