@@ -911,17 +911,25 @@ const styles = StyleSheet.create({
     borderRadius: borderRadius.xl,
     padding: spacing.xl,
     width: '100%',
-    maxWidth: 340,
+    maxWidth: 360,
   },
   crisisModalHeader: {
     alignItems: 'center',
-    marginBottom: spacing.base,
+    marginBottom: spacing.lg,
+  },
+  crisisIconContainer: {
+    width: 70,
+    height: 70,
+    borderRadius: 35,
+    backgroundColor: '#E57373',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.md,
   },
   crisisModalTitle: {
     fontSize: typography.sizes.xl,
     fontWeight: typography.weights.bold,
     color: colors.text.primary,
-    marginTop: spacing.sm,
     textAlign: 'center',
   },
   crisisModalText: {
@@ -931,6 +939,9 @@ const styles = StyleSheet.create({
     marginBottom: spacing.lg,
     lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
   },
+  helplineList: {
+    marginBottom: spacing.md,
+  },
   helplineButton: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -938,6 +949,14 @@ const styles = StyleSheet.create({
     borderRadius: borderRadius.md,
     padding: spacing.md,
     marginBottom: spacing.sm,
+  },
+  helplineIconContainer: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: colors.accent.primary,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
   helplineInfo: {
     marginLeft: spacing.md,
@@ -949,15 +968,29 @@ const styles = StyleSheet.create({
     color: colors.text.primary,
   },
   helplinePhone: {
-    fontSize: typography.sizes.sm,
+    fontSize: typography.sizes.base,
     color: colors.accent.primary,
+    fontWeight: typography.weights.bold,
     marginTop: 2,
+  },
+  helplineDescription: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: 2,
+  },
+  crisisReminder: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.tertiary,
+    textAlign: 'center',
+    fontStyle: 'italic',
+    marginBottom: spacing.md,
+    lineHeight: typography.sizes.sm * 1.5,
   },
   closeModalButton: {
     backgroundColor: colors.accent.primary,
     borderRadius: borderRadius.md,
     paddingVertical: spacing.md,
-    marginTop: spacing.base,
+    marginTop: spacing.sm,
   },
   closeModalText: {
     color: colors.text.inverse,
