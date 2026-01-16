@@ -100,44 +100,8 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'sketch4', seed: 'artistic4', style: 'notionists' },
   { id: 'sketch5', seed: 'artistic5', style: 'notionists' },
 ];
-  { id: 'ms_9', seed: 'camila', style: 'adventurer', skinColor: 'c9a57a' },
-  
-  // Medium/olive skin - men
-  { id: 'ms_2', seed: 'carlos', style: 'adventurer', skinColor: 'c9a57a', hairColor: '1a1a1a' },
-  { id: 'ms_6', seed: 'antonio', style: 'adventurer', skinColor: 'd4a574', hairColor: '1c1008' },
-  { id: 'ms_10', seed: 'alejandro', style: 'adventurer', skinColor: 'd4a574' },
-  
-  // Dark skin - women (20 avatars with dark hair)
-  { id: 'ds_w1', seed: 'amara', style: 'adventurer', skinColor: '8d5524', hairColor: '1a1a1a' },
-  { id: 'ds_w2', seed: 'zara', style: 'adventurer', skinColor: '6f4e37', hairColor: '0a0a0a' },
-  { id: 'ds_w3', seed: 'aisha', style: 'lorelei', skinColor: '8b4513', hairColor: '1c1008' },
-  { id: 'ds_w4', seed: 'nadia', style: 'lorelei', skinColor: 'a0522d', hairColor: '2c1810' },
-  { id: 'ds_w5', seed: 'aaliyah', style: 'adventurer', skinColor: '704214', hairColor: '1a1a1a' },
-  { id: 'ds_w6', seed: 'fatima', style: 'adventurer', skinColor: '8d5524', hairColor: '0a0a0a' },
-  { id: 'ds_w7', seed: 'keisha', style: 'lorelei', skinColor: '6f4e37', hairColor: '1c1008' },
-  { id: 'ds_w8', seed: 'imani', style: 'adventurer', skinColor: '8b4513', hairColor: '1a1a1a' },
-  { id: 'ds_w9', seed: 'jasmine', style: 'lorelei', skinColor: 'a0522d', hairColor: '0a0a0a' },
-  { id: 'ds_w10', seed: 'ebony', style: 'adventurer', skinColor: '704214', hairColor: '2c1810' },
-  { id: 'ds_w11', seed: 'latoya', style: 'lorelei', skinColor: '8d5524', hairColor: '1a1a1a' },
-  { id: 'ds_w12', seed: 'shaniqua', style: 'adventurer', skinColor: '6f4e37', hairColor: '0a0a0a' },
-  { id: 'ds_w13', seed: 'tamika', style: 'lorelei', skinColor: '8b4513', hairColor: '1c1008' },
-  { id: 'ds_w14', seed: 'nia', style: 'adventurer', skinColor: 'a0522d', hairColor: '1a1a1a' },
-  { id: 'ds_w15', seed: 'sade', style: 'lorelei', skinColor: '704214', hairColor: '0a0a0a' },
-  { id: 'ds_w16', seed: 'makeda', style: 'adventurer', skinColor: '8d5524', hairColor: '2c1810' },
-  { id: 'ds_w17', seed: 'anaya', style: 'lorelei', skinColor: '6f4e37', hairColor: '1a1a1a' },
-  { id: 'ds_w18', seed: 'zuri', style: 'adventurer', skinColor: '8b4513', hairColor: '0a0a0a' },
-  { id: 'ds_w19', seed: 'kaya', style: 'lorelei', skinColor: 'a0522d', hairColor: '1c1008' },
-  { id: 'ds_w20', seed: 'amina', style: 'adventurer', skinColor: '704214', hairColor: '1a1a1a' },
-  
-  // Dark skin - men (adventurer style only to avoid beard issues)
-  { id: 'ds_m1', seed: 'malik', style: 'adventurer', skinColor: '8d5524', hairColor: '1a1a1a' },
-  { id: 'ds_m2', seed: 'jaylen', style: 'adventurer', skinColor: '6f4e37', hairColor: '0a0a0a' },
-  { id: 'ds_m5', seed: 'rashid', style: 'adventurer', skinColor: '704214', hairColor: '1a1a1a' },
-  { id: 'ds_m6', seed: 'darius', style: 'adventurer', skinColor: '8d5524', hairColor: '0a0a0a' },
-  { id: 'ds_m8', seed: 'tyrone', style: 'adventurer', skinColor: '8b4513', hairColor: '1a1a1a' },
-  { id: 'ds_m10', seed: 'kofi', style: 'adventurer', skinColor: '704214', hairColor: '2c1810' },
-  { id: 'ds_m12', seed: 'terrell', style: 'adventurer', skinColor: '6f4e37', hairColor: '0a0a0a' },
-  { id: 'ds_m14', seed: 'jermaine', style: 'adventurer', skinColor: 'a0522d', hairColor: '1a1a1a' },
+
+const getAvatarUrl = (avatar: AvatarStyle, size: number = 64) => {
   { id: 'ds_m16', seed: 'kendrick', style: 'adventurer', skinColor: '8d5524', hairColor: '2c1810' },
   { id: 'ds_m18', seed: 'trayvon', style: 'adventurer', skinColor: '8b4513', hairColor: '0a0a0a' },
   
