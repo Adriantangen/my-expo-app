@@ -170,6 +170,8 @@ export default function AvatarSelector({
 }: AvatarSelectorProps) {
   const { t } = useTranslation();
   const [selectedId, setSelectedId] = useState<string | null>(currentAvatarId || null);
+  const [visibleCount, setVisibleCount] = useState(30); // Start with 30 avatars
+  const [loadingMore, setLoadingMore] = useState(false);
 
   const handleSelect = (avatar: typeof AVATAR_STYLES[0]) => {
     setSelectedId(avatar.id);
@@ -185,6 +187,25 @@ export default function AvatarSelector({
     }
     onClose();
   };
+
+  const loadMore = () => {
+    if (visibleCount < AVATAR_STYLES.length && !loadingMore) {
+      setLoadingMore(true);
+      setTimeout(() => {
+        setVisibleCount(prev => Math.min(prev + 30, AVATAR_STYLES.length));
+        setLoadingMore(false);
+      }, 100);
+    }
+  };
+
+  // Reset visible count when modal opens
+  React.useEffect(() => {
+    if (visible) {
+      setVisibleCount(30);
+    }
+  }, [visible]);
+
+  const visibleAvatars = AVATAR_STYLES.slice(0, visibleCount);
 
   return (
     <Modal
