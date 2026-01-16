@@ -502,11 +502,11 @@ const styles = StyleSheet.create({
     marginBottom: spacing.lg,
   },
   greeting: {
-    fontSize: 38,
-    fontFamily: Platform.OS === 'ios' ? 'Papyrus' : 'serif',
+    fontSize: 42,
+    fontFamily: 'BebasNeue_400Regular',
     color: '#8B5A2B',
     textAlign: 'center',
-    letterSpacing: 1,
+    letterSpacing: 2,
   },
   profileButton: {
     padding: spacing.xs,
