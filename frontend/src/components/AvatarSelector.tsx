@@ -142,8 +142,9 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'bw_10', seed: 'sketch10', style: 'notionists' },
 ];
 
-const getAvatarUrl = (avatar: AvatarStyle, size: number = 80) => {
-  let url = `https://api.dicebear.com/7.x/${avatar.style}/png?seed=${avatar.seed}&size=${size}&backgroundColor=transparent`;
+const getAvatarUrl = (avatar: AvatarStyle, size: number = 64) => {
+  // Use SVG format for much faster loading (smaller file size than PNG)
+  let url = `https://api.dicebear.com/7.x/${avatar.style}/svg?seed=${avatar.seed}&size=${size}&backgroundColor=transparent`;
   
   if (avatar.skinColor) {
     url += `&skinColor=${avatar.skinColor}`;
