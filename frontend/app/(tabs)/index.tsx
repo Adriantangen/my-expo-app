@@ -495,12 +495,11 @@ const styles = StyleSheet.create({
     marginBottom: spacing.lg,
   },
   greeting: {
-    fontSize: 46,
-    fontFamily: fontFamilies.handwriting,
+    fontSize: 38,
+    fontFamily: Platform.OS === 'ios' ? 'Papyrus' : 'serif',
     color: '#8B5A2B',
     textAlign: 'center',
-    textTransform: 'uppercase',
-    letterSpacing: 2,
+    letterSpacing: 1,
   },
   profileButton: {
     padding: spacing.xs,
