@@ -112,12 +112,8 @@ const AVATAR_STYLES: AvatarStyle[] = [
   // Dark skin elderly
   { id: 'elder_13', seed: 'grandma_grace', style: 'adventurer', skinColor: '8d5524', hairColor: 'c0c0c0' },
   { id: 'elder_14', seed: 'grandpa_james', style: 'adventurer', skinColor: '6f4e37', hairColor: 'd3d3d3' },
-  { id: 'elder_15', seed: 'elder_dorothy', style: 'lorelei', skinColor: '8b4513', hairColor: 'e8e8e8' },
-  { id: 'elder_16', seed: 'elder_samuel', style: 'lorelei', skinColor: 'a0522d', hairColor: 'ffffff' },
   { id: 'elder_17', seed: 'senior_bessie', style: 'adventurer', skinColor: '704214', hairColor: 'silver' },
   { id: 'elder_18', seed: 'senior_willie', style: 'adventurer', skinColor: '8d5524', hairColor: 'c0c0c0' },
-  { id: 'elder_19', seed: 'elderly_ethel', style: 'lorelei', skinColor: '6f4e37', hairColor: 'd3d3d3' },
-  { id: 'elder_20', seed: 'elderly_clarence', style: 'lorelei', skinColor: '8b4513', hairColor: 'e8e8e8' },
   
   // Black & White avatars (at the bottom) - 10 avatars
   { id: 'bw_1', seed: 'sketch1', style: 'notionists' },
