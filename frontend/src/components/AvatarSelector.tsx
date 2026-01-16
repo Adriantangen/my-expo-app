@@ -31,7 +31,7 @@ const AVATAR_STYLES: AvatarStyle[] = [
   // Scandinavian blonde women - long hair, makeup
   { id: 'fem_scand1', seed: 'victoria_glam', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'f5deb3' },
   { id: 'fem_scand2', seed: 'isabella_beauty', style: 'lorelei', skinColor: 'ffefd5', hairColor: 'daa520' },
-  { id: 'fem_scand3', seed: 'aurora_princess', style: 'lorelei', skinColor: 'fff0f5', hairColor: 'ffd700' },
+  { id: 'fem_scand3', seed: 'catherine_lovely', style: 'lorelei', skinColor: 'fff0f5', hairColor: 'ffd700' },
   { id: 'fem_scand4', seed: 'stella_star', style: 'lorelei', skinColor: 'fffafa', hairColor: 'f0e68c' },
   { id: 'fem_scand5', seed: 'nina_nordic', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'fffacd' },
   { id: 'fem_scand6', seed: 'alva_swedish', style: 'lorelei', skinColor: 'ffefd5', hairColor: 'eee8aa' },
