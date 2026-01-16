@@ -26,6 +26,16 @@ interface AvatarStyle {
 }
 
 const AVATAR_STYLES: AvatarStyle[] = [
+  // ===== USER'S FAVORITE - Light brown hair with flowers =====
+  { id: 'flowers1', seed: 'Jasmine', style: 'lorelei', hairColor: '8b6914' },
+  { id: 'flowers2', seed: 'Rose', style: 'lorelei', hairColor: '9a7b4f' },
+  { id: 'flowers3', seed: 'Violet', style: 'lorelei', hairColor: 'a67b5b' },
+  { id: 'flowers4', seed: 'Lily', style: 'lorelei', hairColor: '8b7355' },
+  { id: 'flowers5', seed: 'Daisy', style: 'lorelei', hairColor: '9e8b6e' },
+  { id: 'flowers6', seed: 'Poppy', style: 'lorelei', hairColor: 'a08060' },
+  { id: 'flowers7', seed: 'Iris', style: 'lorelei', hairColor: '87704e' },
+  { id: 'flowers8', seed: 'Flora', style: 'lorelei', hairColor: '8b6c42' },
+
   // ===== ORIGINAL FUN AVATARS (adventurer style) =====
   { id: 'fun_orig1', seed: 'Felix', style: 'adventurer' },
   { id: 'fun_orig2', seed: 'Bella', style: 'adventurer' },
