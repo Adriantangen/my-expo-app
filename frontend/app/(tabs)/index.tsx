@@ -345,7 +345,7 @@ export default function HomeScreen() {
               <Ionicons name="book-outline" size={24} color={colors.accent.primary} />
             </View>
             <Text style={styles.statNumber}>{entries.length}</Text>
-            <Text style={styles.statLabel}>{t('reflectionsTotal') || 'Refleksjoner totalt'}</Text>
+            <Text style={styles.statLabel}>{t('totalReflections') || 'Totale refleksjoner'}</Text>
           </View>
           <View style={styles.statCard}>
             <View style={[styles.statIconContainer, { backgroundColor: '#FEF0E6' }]}>
@@ -358,7 +358,7 @@ export default function HomeScreen() {
                 return date.toDateString() === today.toDateString();
               }).length}
             </Text>
-            <Text style={styles.statLabel}>{t('today') || 'I dag'}</Text>
+            <Text style={styles.statLabel}>{t('reflectionsToday') || 'Refleksjoner i dag'}</Text>
           </View>
         </View>
 
