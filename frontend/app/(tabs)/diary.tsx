@@ -840,7 +840,16 @@ export default function DiaryScreen() {
             {/* Recent entries preview */}
             {entries.length > 0 && (
               <View style={styles.recentSection}>
-                <Text style={styles.recentTitle}>Siste innlegg</Text>
+                <TouchableOpacity 
+                  style={styles.recentTitleRow}
+                  onPress={() => setShowAllEntries(true)}
+                >
+                  <Text style={styles.recentTitle}>Siste innlegg</Text>
+                  <View style={styles.seeAllButton}>
+                    <Text style={styles.seeAllText}>Se alle ({entries.length})</Text>
+                    <Ionicons name="chevron-forward" size={16} color="#8B4513" />
+                  </View>
+                </TouchableOpacity>
                 {entries.slice(0, 3).map((entry) => {
                   const dateInfo = formatDate(entry.created_at);
                   const bgColor = entry.thoughts && entry.thoughts.startsWith('#') ? entry.thoughts : ENTRY_COLORS[0].color;
