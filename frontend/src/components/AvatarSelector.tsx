@@ -256,9 +256,17 @@ export default function AvatarSelector({
           style={styles.scrollView}
           contentContainerStyle={styles.grid}
           showsVerticalScrollIndicator={false}
+          onScroll={({ nativeEvent }) => {
+            const { layoutMeasurement, contentOffset, contentSize } = nativeEvent;
+            const paddingToBottom = 50;
+            if (layoutMeasurement.height + contentOffset.y >= contentSize.height - paddingToBottom) {
+              loadMore();
+            }
+          }}
+          scrollEventThrottle={400}
         >
           <View style={styles.avatarGrid}>
-            {AVATAR_STYLES.map((avatar) => (
+            {visibleAvatars.map((avatar) => (
               <TouchableOpacity
                 key={avatar.id}
                 style={[
@@ -268,7 +276,7 @@ export default function AvatarSelector({
                 onPress={() => handleSelect(avatar)}
               >
                 <Image
-                  source={{ uri: getAvatarUrl(avatar, 100) }}
+                  source={{ uri: getAvatarUrl(avatar, 80) }}
                   style={styles.avatarImage}
                 />
                 {selectedId === avatar.id && (
@@ -279,6 +287,16 @@ export default function AvatarSelector({
               </TouchableOpacity>
             ))}
           </View>
+          {visibleCount < AVATAR_STYLES.length && (
+            <TouchableOpacity 
+              style={styles.loadMoreButton}
+              onPress={loadMore}
+            >
+              <Text style={styles.loadMoreText}>
+                {loadingMore ? 'Laster...' : `Vis flere (${AVATAR_STYLES.length - visibleCount} igjen)`}
+              </Text>
+            </TouchableOpacity>
+          )}
         </ScrollView>
       </View>
     </Modal>
