@@ -162,6 +162,12 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'sketch2', seed: 'artistic2', style: 'notionists' },
   { id: 'sketch3', seed: 'artistic3', style: 'notionists' },
   { id: 'sketch4', seed: 'artistic4', style: 'notionists' },
+  
+  // ===== ADDITIONAL DIVERSE AVATARS =====
+  { id: 'extra_brit1', seed: 'james_british', style: 'adventurer', skinColor: 'f8d9c0', hairColor: '4a3728' },
+  { id: 'extra_brit2', seed: 'emily_british', style: 'lorelei', skinColor: 'fff5ee', hairColor: '8b4513' },
+  { id: 'extra_turk1', seed: 'emre_turkish', style: 'adventurer', skinColor: 'd4a574', hairColor: '1a1a1a' },
+  { id: 'extra_turk2', seed: 'elif_turkish', style: 'lorelei', skinColor: 'deb887', hairColor: '2c1810' },
   { id: 'sketch5', seed: 'artistic5', style: 'notionists' },
 ];
 
