@@ -491,6 +491,136 @@ export default function ChatScreen() {
           </View>
         </View>
       </Modal>
+
+      {/* Chat History Modal */}
+      <Modal
+        visible={showHistoryModal}
+        transparent
+        animationType="slide"
+        onRequestClose={closeHistoryView}
+      >
+        <View style={styles.historyModalOverlay}>
+          <View style={styles.historyModal}>
+            {/* History Header */}
+            <View style={styles.historyHeader}>
+              {viewingHistory ? (
+                <>
+                  <TouchableOpacity 
+                    style={styles.historyBackButton}
+                    onPress={() => {
+                      setViewingHistory(false);
+                      setSelectedSession(null);
+                      setSessionMessages([]);
+                    }}
+                  >
+                    <Ionicons name="arrow-back" size={24} color={colors.text.primary} />
+                  </TouchableOpacity>
+                  <Text style={styles.historyTitle}>
+                    {selectedSession && formatSessionDate(selectedSession)}
+                  </Text>
+                </>
+              ) : (
+                <Text style={styles.historyTitle}>{t('chatHistory') || 'Chathistorikk'}</Text>
+              )}
+              <TouchableOpacity 
+                style={styles.historyCloseButton}
+                onPress={closeHistoryView}
+              >
+                <Ionicons name="close" size={24} color={colors.text.primary} />
+              </TouchableOpacity>
+            </View>
+
+            {/* History Content */}
+            {loadingHistory ? (
+              <View style={styles.historyLoading}>
+                <ActivityIndicator size="large" color={colors.accent.primary} />
+              </View>
+            ) : viewingHistory ? (
+              /* Session Messages View */
+              <ScrollView style={styles.historyMessages}>
+                {sessionMessages.map((message) => (
+                  <View
+                    key={message.id}
+                    style={[
+                      styles.historyMessageRow,
+                      message.sender === 'user' && styles.historyMessageRowUser,
+                    ]}
+                  >
+                    {message.sender === 'ai' && (
+                      <View style={styles.historyAiBadge}>
+                        <Ionicons name="sparkles" size={12} color={colors.background.card} />
+                      </View>
+                    )}
+                    <View style={[
+                      styles.historyMessageBubble,
+                      message.sender === 'user' && styles.historyUserBubble,
+                    ]}>
+                      <Text style={[
+                        styles.historyMessageText,
+                        message.sender === 'user' && styles.historyUserMessageText,
+                      ]}>
+                        {message.text}
+                      </Text>
+                      <Text style={[
+                        styles.historyMessageTime,
+                        message.sender === 'user' && styles.historyUserMessageTime,
+                      ]}>
+                        {formatTime(message.timestamp)}
+                      </Text>
+                    </View>
+                  </View>
+                ))}
+              </ScrollView>
+            ) : (
+              /* Sessions List View */
+              <ScrollView style={styles.sessionsList}>
+                {chatSessions.length === 0 ? (
+                  <View style={styles.noHistoryContainer}>
+                    <Ionicons name="chatbubbles-outline" size={48} color={colors.text.tertiary} />
+                    <Text style={styles.noHistoryText}>
+                      {t('noChatHistory') || 'Ingen chathistorikk ennå'}
+                    </Text>
+                    <Text style={styles.noHistorySubtext}>
+                      {t('startChattingToSeeHistory') || 'Start en samtale for å se historikken her'}
+                    </Text>
+                  </View>
+                ) : (
+                  chatSessions.map((session, index) => (
+                    <TouchableOpacity
+                      key={session.date}
+                      style={[
+                        styles.sessionItem,
+                        index === 0 && styles.sessionItemFirst,
+                      ]}
+                      onPress={() => fetchSessionMessages(session.date)}
+                    >
+                      <View style={styles.sessionIcon}>
+                        <Ionicons name="chatbubble-ellipses" size={20} color={colors.accent.primary} />
+                      </View>
+                      <View style={styles.sessionInfo}>
+                        <Text style={styles.sessionDate}>
+                          {formatSessionDate(session.date)}
+                        </Text>
+                        {session.first_message && (
+                          <Text style={styles.sessionPreview} numberOfLines={1}>
+                            {session.first_message}
+                          </Text>
+                        )}
+                      </View>
+                      <View style={styles.sessionMeta}>
+                        <View style={styles.sessionBadge}>
+                          <Text style={styles.sessionCount}>{session.message_count}</Text>
+                        </View>
+                        <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+                      </View>
+                    </TouchableOpacity>
+                  ))
+                )}
+              </ScrollView>
+            )}
+          </View>
+        </View>
+      </Modal>
     </SafeAreaView>
   );
 }
