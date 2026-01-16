@@ -492,11 +492,14 @@ export default function ChatScreen() {
             onChangeText={setInputText}
             multiline
             maxLength={1000}
+            onSubmitEditing={sendMessage}
+            blurOnSubmit={false}
           />
           <TouchableOpacity
             style={[styles.sendButton, !inputText.trim() && styles.sendButtonDisabled]}
             onPress={sendMessage}
             disabled={!inputText.trim() || isLoading}
+            activeOpacity={0.7}
           >
             <Ionicons
               name="send"
