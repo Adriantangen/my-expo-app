@@ -2108,4 +2108,150 @@ const styles = StyleSheet.create({
     width: SCREEN_WIDTH - 40,
     height: SCREEN_HEIGHT - 120,
   },
+
+  // ============ FONT SELECTION ============
+  fontSection: {
+    marginBottom: 20,
+  },
+  fontRow: {
+    flexDirection: 'row',
+    gap: 10,
+  },
+  fontChip: {
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 10,
+    paddingHorizontal: 14,
+    backgroundColor: '#FFF',
+    borderRadius: 10,
+    borderWidth: 2,
+    borderColor: 'transparent',
+    minWidth: 70,
+  },
+  fontChipSelected: {
+    borderColor: '#8B4513',
+    backgroundColor: '#EFEBE9',
+  },
+  fontChipText: {
+    fontSize: 20,
+    color: '#5D4037',
+    marginBottom: 4,
+  },
+  fontChipTextSelected: {
+    color: '#4E342E',
+  },
+  fontChipLabel: {
+    fontSize: 10,
+    color: '#8D6E63',
+  },
+  fontChipLabelSelected: {
+    color: '#5D4037',
+    fontWeight: '600',
+  },
+
+  // ============ RECENT ENTRIES HEADER ============
+  recentTitleRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 12,
+  },
+  seeAllButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+  },
+  seeAllText: {
+    fontSize: 13,
+    color: '#8B4513',
+    fontWeight: '500',
+  },
+
+  // ============ ALL ENTRIES MODAL ============
+  allEntriesOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.5)',
+    justifyContent: 'flex-end',
+  },
+  allEntriesModal: {
+    backgroundColor: '#FFF9F0',
+    borderTopLeftRadius: 24,
+    borderTopRightRadius: 24,
+    padding: 20,
+    maxHeight: '90%',
+  },
+  allEntriesHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 16,
+    paddingBottom: 16,
+    borderBottomWidth: 1,
+    borderBottomColor: '#E8E0D8',
+  },
+  allEntriesTitle: {
+    fontSize: 20,
+    fontWeight: '700',
+    color: '#5D4037',
+  },
+  allEntriesContent: {
+    paddingBottom: 40,
+  },
+  emptyEntries: {
+    alignItems: 'center',
+    paddingVertical: 40,
+  },
+  emptyEntriesText: {
+    fontSize: 16,
+    color: '#6D4C41',
+    marginTop: 12,
+    fontWeight: '500',
+  },
+  emptyEntriesSubtext: {
+    fontSize: 14,
+    color: '#A1887F',
+    marginTop: 4,
+  },
+  allEntriesItem: {
+    borderRadius: 12,
+    padding: 16,
+    marginBottom: 12,
+    borderLeftWidth: 4,
+    borderLeftColor: '#8B4513',
+  },
+  allEntriesItemHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'flex-start',
+    marginBottom: 10,
+  },
+  allEntriesItemDate: {
+    fontSize: 14,
+    color: '#5D4037',
+    fontWeight: '600',
+    textTransform: 'capitalize',
+  },
+  allEntriesItemTime: {
+    fontSize: 12,
+    color: '#8D6E63',
+    marginTop: 2,
+  },
+  allEntriesItemMood: {
+    fontSize: 24,
+  },
+  allEntriesItemText: {
+    fontSize: 14,
+    color: '#4E342E',
+    lineHeight: 20,
+  },
+  allEntriesItemImages: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    marginTop: 8,
+  },
+  allEntriesItemImagesText: {
+    fontSize: 12,
+    color: '#8D6E63',
+  },
 });
