@@ -140,14 +140,6 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'bw_8', seed: 'sketch8', style: 'notionists' },
   { id: 'bw_9', seed: 'sketch9', style: 'notionists' },
   { id: 'bw_10', seed: 'sketch10', style: 'notionists' },
-
-  // Light brown skin with dark long hair (2 avatars)
-  { id: 'lb_dark1', seed: 'sofia_long', style: 'lorelei', skinColor: 'c9a57a', hairColor: '1a1a1a' },
-  { id: 'lb_dark2', seed: 'isabella_dark', style: 'lorelei', skinColor: 'd4a574', hairColor: '2c1810' },
-
-  // Long blonde hair (2 avatars)
-  { id: 'blonde1', seed: 'emma_blonde', style: 'lorelei', skinColor: 'f5d0c5', hairColor: 'f4d03f' },
-  { id: 'blonde2', seed: 'anna_golden', style: 'lorelei', skinColor: 'fce4d6', hairColor: 'e6be8a' },
 ];
 
 const getAvatarUrl = (avatar: AvatarStyle, size: number = 64) => {
