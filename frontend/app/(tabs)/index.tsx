@@ -376,7 +376,7 @@ export default function HomeScreen() {
                 <Ionicons name="journal" size={20} color={colors.accent.primary} />
               </View>
               <Text style={styles.journalItemNumber}>{journalStats.totalReflections}</Text>
-              <Text style={styles.journalItemLabel}>{t('reflections')}</Text>
+              <Text style={styles.journalItemLabel}>{t('diaryEntries') || 'Dagbokinnlegg'}</Text>
             </TouchableOpacity>
             
             <TouchableOpacity 
