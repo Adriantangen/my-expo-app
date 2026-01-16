@@ -17,7 +17,7 @@ import { useAuth } from '../../src/context/AuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { useFonts, Caveat_700Bold } from '@expo-google-fonts/caveat';
+import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
