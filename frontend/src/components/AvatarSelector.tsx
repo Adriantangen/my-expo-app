@@ -26,46 +26,44 @@ interface AvatarStyle {
 }
 
 const AVATAR_STYLES: AvatarStyle[] = [
-  // Light skin - varied hair colors (20 avatars)
+  // Light skin - women (feminine styles)
   { id: 'ls_1', seed: 'sophia', style: 'adventurer', skinColor: 'f8d9c0' },
   { id: 'ls_2', seed: 'emma', style: 'adventurer', skinColor: 'fce0c4', hairColor: 'c9b075' },
-  { id: 'ls_3', seed: 'oliver', style: 'adventurer', skinColor: 'f5d4b8', hairColor: '4a3728' },
-  { id: 'ls_4', seed: 'felix', style: 'adventurer', skinColor: 'fce5cd', hairColor: '2c1810' },
   { id: 'ls_5', seed: 'julia', style: 'lorelei', skinColor: 'f8d9c0' },
   { id: 'ls_6', seed: 'anna', style: 'lorelei', skinColor: 'fce0c4' },
-  { id: 'ls_7', seed: 'max', style: 'lorelei', skinColor: 'f5d4b8' },
-  { id: 'ls_8', seed: 'erik', style: 'lorelei', skinColor: 'fce5cd' },
   { id: 'ls_9', seed: 'claire', style: 'adventurer', skinColor: 'f8d9c0', hairColor: 'e8c47c' },
   { id: 'ls_10', seed: 'lisa', style: 'adventurer', skinColor: 'fce0c4', hairColor: 'c9a86a' },
   { id: 'ls_11', seed: 'margaret', style: 'adventurer', skinColor: 'f5d4b8' },
   { id: 'ls_12', seed: 'elizabeth', style: 'adventurer', skinColor: 'fce5cd' },
-  { id: 'ls_13', seed: 'robert', style: 'adventurer', skinColor: 'f8d9c0', hairColor: '6a4e3a' },
-  { id: 'ls_14', seed: 'william', style: 'adventurer', skinColor: 'fce0c4', hairColor: '8b6914' },
   { id: 'ls_15', seed: 'helen', style: 'lorelei', skinColor: 'f5d4b8' },
   { id: 'ls_16', seed: 'dorothy', style: 'lorelei', skinColor: 'fce5cd' },
-  { id: 'ls_17', seed: 'george', style: 'lorelei', skinColor: 'f8d9c0' },
-  { id: 'ls_18', seed: 'edward', style: 'lorelei', skinColor: 'fce0c4' },
   { id: 'ls_19', seed: 'ruth', style: 'adventurer', skinColor: 'f5d4b8' },
+  
+  // Light skin - men (masculine styles only)
+  { id: 'ls_3', seed: 'oliver', style: 'adventurer', skinColor: 'f5d4b8', hairColor: '4a3728' },
+  { id: 'ls_4', seed: 'felix', style: 'adventurer', skinColor: 'fce5cd', hairColor: '2c1810' },
+  { id: 'ls_13', seed: 'robert', style: 'adventurer', skinColor: 'f8d9c0', hairColor: '6a4e3a' },
+  { id: 'ls_14', seed: 'william', style: 'adventurer', skinColor: 'fce0c4', hairColor: '8b6914' },
   { id: 'ls_20', seed: 'harold', style: 'adventurer', skinColor: 'fce5cd' },
   
   // Scandinavian look - Long blonde hair (2 avatars)
   { id: 'scand_blonde1', seed: 'astrid_nordic', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'f5deb3' },
   { id: 'scand_blonde2', seed: 'freya_swedish', style: 'lorelei', skinColor: 'ffefd5', hairColor: 'daa520' },
 
-  // Scandinavian look - Light brown skin, dark long hair (2 avatars)  
+  // Scandinavian look - Dark long hair (2 avatars)  
   { id: 'scand_brunette1', seed: 'ingrid_elegant', style: 'lorelei', skinColor: 'ffe4c4', hairColor: '2c1810' },
   { id: 'scand_brunette2', seed: 'sigrid_beauty', style: 'lorelei', skinColor: 'ffdab9', hairColor: '1a1a1a' },
 
-  // Medium/olive skin tones (10 avatars)
+  // Medium/olive skin - women
   { id: 'ms_1', seed: 'maria', style: 'adventurer', skinColor: 'd4a574', hairColor: '2c1810' },
-  { id: 'ms_2', seed: 'carlos', style: 'adventurer', skinColor: 'c9a57a', hairColor: '1a1a1a' },
   { id: 'ms_3', seed: 'sofia', style: 'lorelei', skinColor: 'deb887', hairColor: '2c1810' },
-  { id: 'ms_4', seed: 'miguel', style: 'lorelei', skinColor: 'd2b48c', hairColor: '1a1a1a' },
   { id: 'ms_5', seed: 'lucia', style: 'adventurer', skinColor: 'c9a57a', hairColor: '3d2314' },
-  { id: 'ms_6', seed: 'antonio', style: 'adventurer', skinColor: 'd4a574', hairColor: '1c1008' },
   { id: 'ms_7', seed: 'elena', style: 'lorelei', skinColor: 'deb887' },
-  { id: 'ms_8', seed: 'diego', style: 'lorelei', skinColor: 'd2b48c' },
   { id: 'ms_9', seed: 'camila', style: 'adventurer', skinColor: 'c9a57a' },
+  
+  // Medium/olive skin - men
+  { id: 'ms_2', seed: 'carlos', style: 'adventurer', skinColor: 'c9a57a', hairColor: '1a1a1a' },
+  { id: 'ms_6', seed: 'antonio', style: 'adventurer', skinColor: 'd4a574', hairColor: '1c1008' },
   { id: 'ms_10', seed: 'alejandro', style: 'adventurer', skinColor: 'd4a574' },
   
   // Dark skin - women (20 avatars with dark hair)
