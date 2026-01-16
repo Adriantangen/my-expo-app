@@ -26,53 +26,80 @@ interface AvatarStyle {
 }
 
 const AVATAR_STYLES: AvatarStyle[] = [
-  // Light skin - women (feminine styles)
-  { id: 'ls_1', seed: 'sophia', style: 'adventurer', skinColor: 'f8d9c0' },
-  { id: 'ls_2', seed: 'emma', style: 'adventurer', skinColor: 'fce0c4', hairColor: 'c9b075' },
-  { id: 'ls_5', seed: 'julia', style: 'lorelei', skinColor: 'f8d9c0' },
-  { id: 'ls_6', seed: 'anna', style: 'lorelei', skinColor: 'fce0c4' },
-  { id: 'ls_9', seed: 'claire', style: 'adventurer', skinColor: 'f8d9c0', hairColor: 'e8c47c' },
-  { id: 'ls_10', seed: 'lisa', style: 'adventurer', skinColor: 'fce0c4', hairColor: 'c9a86a' },
-  { id: 'ls_11', seed: 'margaret', style: 'adventurer', skinColor: 'f5d4b8' },
-  { id: 'ls_12', seed: 'elizabeth', style: 'adventurer', skinColor: 'fce5cd' },
-  { id: 'ls_15', seed: 'helen', style: 'lorelei', skinColor: 'f5d4b8' },
-  { id: 'ls_16', seed: 'dorothy', style: 'lorelei', skinColor: 'fce5cd' },
-  { id: 'ls_19', seed: 'ruth', style: 'adventurer', skinColor: 'f5d4b8' },
+  // ===== FEMININE AVATARS WITH LONG HAIR (Lorelei style - makeup look) =====
   
-  // Light skin - men (masculine styles only)
-  { id: 'ls_3', seed: 'oliver', style: 'adventurer', skinColor: 'f5d4b8', hairColor: '4a3728' },
-  { id: 'ls_4', seed: 'felix', style: 'adventurer', skinColor: 'fce5cd', hairColor: '2c1810' },
-  { id: 'ls_13', seed: 'robert', style: 'adventurer', skinColor: 'f8d9c0', hairColor: '6a4e3a' },
-  { id: 'ls_14', seed: 'william', style: 'adventurer', skinColor: 'fce0c4', hairColor: '8b6914' },
-  { id: 'ls_20', seed: 'harold', style: 'adventurer', skinColor: 'fce5cd' },
+  // Scandinavian blonde women - long hair, makeup
+  { id: 'fem_scand1', seed: 'victoria_glam', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'f5deb3' },
+  { id: 'fem_scand2', seed: 'isabella_beauty', style: 'lorelei', skinColor: 'ffefd5', hairColor: 'daa520' },
+  { id: 'fem_scand3', seed: 'aurora_princess', style: 'lorelei', skinColor: 'fff0f5', hairColor: 'ffd700' },
+  { id: 'fem_scand4', seed: 'stella_star', style: 'lorelei', skinColor: 'fffafa', hairColor: 'f0e68c' },
+  { id: 'fem_scand5', seed: 'nina_nordic', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'fffacd' },
+  { id: 'fem_scand6', seed: 'alva_swedish', style: 'lorelei', skinColor: 'ffefd5', hairColor: 'eee8aa' },
+  { id: 'fem_scand7', seed: 'hedda_norwegian', style: 'lorelei', skinColor: 'fff0f5', hairColor: 'f4a460' },
+  { id: 'fem_scand8', seed: 'thea_danish', style: 'lorelei', skinColor: 'fffafa', hairColor: 'deb887' },
   
-  // Scandinavian look - Long blonde hair (2 avatars)
-  { id: 'scand_blonde1', seed: 'astrid_nordic', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'f5deb3' },
-  { id: 'scand_blonde2', seed: 'freya_swedish', style: 'lorelei', skinColor: 'ffefd5', hairColor: 'daa520' },
+  // Scandinavian brunette women - long dark hair, makeup
+  { id: 'fem_scand_br1', seed: 'elin_elegant', style: 'lorelei', skinColor: 'ffe4c4', hairColor: '2c1810' },
+  { id: 'fem_scand_br2', seed: 'maren_model', style: 'lorelei', skinColor: 'ffdab9', hairColor: '1a1a1a' },
+  { id: 'fem_scand_br3', seed: 'silje_stunning', style: 'lorelei', skinColor: 'fff5ee', hairColor: '3d2314' },
+  { id: 'fem_scand_br4', seed: 'ida_icelandic', style: 'lorelei', skinColor: 'ffefd5', hairColor: '4a3728' },
 
-  // Scandinavian look - Dark long hair (2 avatars)  
-  { id: 'scand_brunette1', seed: 'ingrid_elegant', style: 'lorelei', skinColor: 'ffe4c4', hairColor: '2c1810' },
-  { id: 'scand_brunette2', seed: 'sigrid_beauty', style: 'lorelei', skinColor: 'ffdab9', hairColor: '1a1a1a' },
+  // Arabic/Middle Eastern women - long dark hair, makeup
+  { id: 'fem_arab1', seed: 'layla_luxe', style: 'lorelei', skinColor: 'd4a574', hairColor: '0a0a0a' },
+  { id: 'fem_arab2', seed: 'fatima_fashion', style: 'lorelei', skinColor: 'deb887', hairColor: '1a1a1a' },
+  { id: 'fem_arab3', seed: 'amira_glamour', style: 'lorelei', skinColor: 'c9a57a', hairColor: '1c1008' },
+  { id: 'fem_arab4', seed: 'yasmin_elegant', style: 'lorelei', skinColor: 'd2b48c', hairColor: '2c1810' },
+  { id: 'fem_arab5', seed: 'nadia_beauty', style: 'lorelei', skinColor: 'deb887', hairColor: '0a0a0a' },
+  { id: 'fem_arab6', seed: 'salma_stunning', style: 'lorelei', skinColor: 'd4a574', hairColor: '1a1a1a' },
+  { id: 'fem_arab7', seed: 'hana_gorgeous', style: 'lorelei', skinColor: 'c9a57a', hairColor: '1c1008' },
+  { id: 'fem_arab8', seed: 'rania_royal', style: 'lorelei', skinColor: 'd2b48c', hairColor: '2c1810' },
 
-  // NEW: More Scandinavian women with long hair (5 avatars)
-  { id: 'scand_w1', seed: 'elsa_winter', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'fffacd' },
-  { id: 'scand_w2', seed: 'saga_nordic', style: 'lorelei', skinColor: 'ffefd5', hairColor: 'f0e68c' },
-  { id: 'scand_w3', seed: 'liv_norwegian', style: 'lorelei', skinColor: 'fff0f5', hairColor: 'ffd700' },
-  { id: 'scand_w4', seed: 'maja_swedish', style: 'lorelei', skinColor: 'fffafa', hairColor: 'd2b48c' },
-  { id: 'scand_w5', seed: 'freja_danish', style: 'lorelei', skinColor: 'fff5ee', hairColor: 'f4a460' },
+  // Light skin women - various hair colors, makeup
+  { id: 'fem_light1', seed: 'sophie_chic', style: 'lorelei', skinColor: 'f8d9c0', hairColor: 'c9b075' },
+  { id: 'fem_light2', seed: 'emma_elegant', style: 'lorelei', skinColor: 'fce0c4', hairColor: 'daa520' },
+  { id: 'fem_light3', seed: 'olivia_glamour', style: 'lorelei', skinColor: 'f5d4b8', hairColor: 'e8c47c' },
+  { id: 'fem_light4', seed: 'chloe_cute', style: 'lorelei', skinColor: 'fce5cd', hairColor: 'f5deb3' },
+  { id: 'fem_light5', seed: 'grace_gorgeous', style: 'lorelei', skinColor: 'f8d9c0', hairColor: '8b4513' },
+  { id: 'fem_light6', seed: 'lily_lovely', style: 'lorelei', skinColor: 'fce0c4', hairColor: '6a4e3a' },
 
-  // NEW: Arabic women with long hair (5 avatars, 1 with hijab style)
-  { id: 'arab_w1', seed: 'layla_beauty', style: 'lorelei', skinColor: 'd4a574', hairColor: '1a1a1a' },
-  { id: 'arab_w2', seed: 'fatima_elegant', style: 'lorelei', skinColor: 'deb887', hairColor: '0a0a0a' },
-  { id: 'arab_w3', seed: 'amira_princess', style: 'lorelei', skinColor: 'c9a57a', hairColor: '2c1810' },
-  { id: 'arab_w4', seed: 'yasmin_flower', style: 'lorelei', skinColor: 'd2b48c', hairColor: '1c1008' },
-  { id: 'arab_w5', seed: 'noor_hijabi', style: 'lorelei', skinColor: 'deb887', hairColor: '1a1a1a' },
+  // Mediterranean/Latina women - long hair, makeup
+  { id: 'fem_med1', seed: 'lucia_latina', style: 'lorelei', skinColor: 'deb887', hairColor: '1a1a1a' },
+  { id: 'fem_med2', seed: 'carmen_chic', style: 'lorelei', skinColor: 'd4a574', hairColor: '2c1810' },
+  { id: 'fem_med3', seed: 'valentina_vogue', style: 'lorelei', skinColor: 'c9a57a', hairColor: '0a0a0a' },
+  { id: 'fem_med4', seed: 'gabriela_glam', style: 'lorelei', skinColor: 'd2b48c', hairColor: '3d2314' },
 
-  // Medium/olive skin - women
-  { id: 'ms_1', seed: 'maria', style: 'adventurer', skinColor: 'd4a574', hairColor: '2c1810' },
-  { id: 'ms_3', seed: 'sofia', style: 'lorelei', skinColor: 'deb887', hairColor: '2c1810' },
-  { id: 'ms_5', seed: 'lucia', style: 'adventurer', skinColor: 'c9a57a', hairColor: '3d2314' },
-  { id: 'ms_7', seed: 'elena', style: 'lorelei', skinColor: 'deb887' },
+  // ===== MASCULINE AVATARS (Adventurer style only) =====
+  
+  // Light skin men
+  { id: 'masc_light1', seed: 'erik_nordic', style: 'adventurer', skinColor: 'f5d4b8', hairColor: 'f5deb3' },
+  { id: 'masc_light2', seed: 'lars_swedish', style: 'adventurer', skinColor: 'fce5cd', hairColor: 'daa520' },
+  { id: 'masc_light3', seed: 'magnus_strong', style: 'adventurer', skinColor: 'f8d9c0', hairColor: '4a3728' },
+  { id: 'masc_light4', seed: 'jonas_cool', style: 'adventurer', skinColor: 'fce0c4', hairColor: '2c1810' },
+
+  // Medium skin men  
+  { id: 'masc_med1', seed: 'carlos_handsome', style: 'adventurer', skinColor: 'c9a57a', hairColor: '1a1a1a' },
+  { id: 'masc_med2', seed: 'ahmed_strong', style: 'adventurer', skinColor: 'd4a574', hairColor: '0a0a0a' },
+  { id: 'masc_med3', seed: 'marco_cool', style: 'adventurer', skinColor: 'deb887', hairColor: '2c1810' },
+
+  // Dark skin men
+  { id: 'masc_dark1', seed: 'jaylen_cool', style: 'adventurer', skinColor: '8d5524', hairColor: '1a1a1a' },
+  { id: 'masc_dark2', seed: 'malik_strong', style: 'adventurer', skinColor: '6f4e37', hairColor: '0a0a0a' },
+  { id: 'masc_dark3', seed: 'kofi_handsome', style: 'adventurer', skinColor: '704214', hairColor: '2c1810' },
+
+  // ===== DARK SKIN WOMEN =====
+  { id: 'fem_dark1', seed: 'aaliyah_beautiful', style: 'lorelei', skinColor: '8d5524', hairColor: '0a0a0a' },
+  { id: 'fem_dark2', seed: 'imani_gorgeous', style: 'lorelei', skinColor: '6f4e37', hairColor: '1a1a1a' },
+  { id: 'fem_dark3', seed: 'zara_stunning', style: 'lorelei', skinColor: '8b4513', hairColor: '1c1008' },
+  { id: 'fem_dark4', seed: 'aisha_elegant', style: 'lorelei', skinColor: 'a0522d', hairColor: '0a0a0a' },
+  { id: 'fem_dark5', seed: 'nia_beauty', style: 'lorelei', skinColor: '704214', hairColor: '1a1a1a' },
+
+  // ===== NEUTRAL/SKETCH STYLE =====
+  { id: 'sketch1', seed: 'artistic1', style: 'notionists' },
+  { id: 'sketch2', seed: 'artistic2', style: 'notionists' },
+  { id: 'sketch3', seed: 'artistic3', style: 'notionists' },
+  { id: 'sketch4', seed: 'artistic4', style: 'notionists' },
+  { id: 'sketch5', seed: 'artistic5', style: 'notionists' },
+];
   { id: 'ms_9', seed: 'camila', style: 'adventurer', skinColor: 'c9a57a' },
   
   // Medium/olive skin - men
