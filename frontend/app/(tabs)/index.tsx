@@ -274,19 +274,29 @@ export default function HomeScreen() {
   };
 
   return (
-    <SafeAreaView style={styles.container}>
-      <ScrollView
-        style={styles.scrollView}
-        contentContainerStyle={styles.scrollContent}
-        showsVerticalScrollIndicator={false}
-        refreshControl={
-          <RefreshControl
-            refreshing={isRefreshing}
-            onRefresh={onRefresh}
-            tintColor={colors.accent.primary}
-          />
-        }
+    <View style={styles.container}>
+      <ImageBackground 
+        source={{ uri: ZEN_BACKGROUND }} 
+        style={styles.backgroundImage}
+        resizeMode="cover"
       >
+        <LinearGradient
+          colors={['rgba(255,255,255,0.85)', 'rgba(255,255,255,0.95)', 'rgba(255,255,255,1)']}
+          style={styles.gradientOverlay}
+        >
+          <SafeAreaView style={styles.safeArea}>
+            <ScrollView
+              style={styles.scrollView}
+              contentContainerStyle={styles.scrollContent}
+              showsVerticalScrollIndicator={false}
+              refreshControl={
+                <RefreshControl
+                  refreshing={isRefreshing}
+                  onRefresh={onRefresh}
+                  tintColor={colors.accent.primary}
+                />
+              }
+            >
         {/* Header with centered greeting and profile in corner */}
         <View style={styles.header}>
           <View style={styles.headerSpacer} />
