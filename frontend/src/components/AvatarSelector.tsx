@@ -36,6 +36,10 @@ const getAvatarUrl = (
 ) => {
   let url = `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
   
+  // Always remove beard for feminine avatars
+  if (options.noBeard) {
+    url += '&beardProbability=0';
+  }
   if (options.earrings) {
     url += '&earringsProbability=100';
   }
@@ -44,9 +48,6 @@ const getAvatarUrl = (
   }
   if (options.freckles) {
     url += '&frecklesProbability=100';
-  }
-  if (options.noBeard) {
-    url += '&beardProbability=0';
   }
   
   return url;
