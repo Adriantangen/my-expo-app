@@ -649,9 +649,11 @@ export const translations = {
     depressionContent: {
       title: "Depresjon",
       sections: [
-        { heading: "Hva er depresjon?", text: "Depresjon er mer enn å være trist eller ha en dårlig dag. Det er en tilstand som påvirker hvordan du tenker, føler og fungerer. Mens tristhet går over med tid, varer depresjon minst to uker og påvirker evnen til å fungere.\n\nDepresjon er ikke din feil - det er en sykdom som kan behandles effektivt." },
-        { heading: "Tegn på depresjon", text: "Følelsesmessig: Vedvarende tristhet eller tomhetsfølelse, mistet interesse for ting du pleide å like, håpløshet om fremtiden.\n\nFysisk: Søvnproblemer (for mye eller for lite), konstant tretthet, endret appetitt. Mentalt: Konsentrasjonsvansker, negativ selvkritikk, vanskelig å ta beslutninger." },
-        { heading: "Hva kan hjelpe?", text: "Prøv å komme deg ut - selv en kort tur hjelper. Ikke isoler deg, la andre hjelpe deg. Oppretthold rutiner med faste tidspunkter. Vær snill mot deg selv.\n\nSøk hjelp hvis symptomene varer mer enn to uker eller du har tanker om å skade deg selv. Ved akutte tanker om selvmord: Ring Mental Helse (116 123). Det er modig å be om hjelp." }
+        { heading: "Hva er depresjon?", text: "Depresjon er mer enn å være trist eller ha en dårlig dag. Det er en tilstand som påvirker hvordan du tenker, føler og fungerer i hverdagen.\n\nDepresjon er ikke din feil - det er en sykdom som kan behandles effektivt. Omtrent 1 av 5 vil oppleve depresjon i løpet av livet." },
+        { heading: "Tristhet vs. depresjon", text: "Tristhet:\n• Normal reaksjon på tap eller skuffelse\n• Går over med tid\n• Du kan fortsatt glede deg over andre ting\n\nDepresjon:\n• Varer minst 2 uker\n• Påvirker evnen til å fungere\n• Lite eller ingenting gir glede\n• Kan komme uten tydelig årsak" },
+        { heading: "Tegn på depresjon", text: "Følelsesmessig: Vedvarende tristhet, mistet interesse for ting du pleide å like, håpløshet, følelse av verdiløshet.\n\nFysisk: Søvnproblemer, konstant tretthet, endret appetitt, smerter uten klar årsak.\n\nMentalt: Konsentrasjonsvansker, negativt tankemønster, vanskelig å ta beslutninger." },
+        { heading: "Viktig å vite", text: "💚 Depresjon er ikke din feil - det er en sykdom\n💚 Det kan behandles - de fleste blir betydelig bedre\n💚 Du er ikke alene\n💚 Det er håp - selv om det ikke føles slik nå" },
+        { heading: "Hva kan hjelpe?", text: "• Prøv å komme deg ut - selv en kort tur hjelper\n• Ikke isoler deg - la andre hjelpe deg\n• Oppretthold rutiner - faste tidspunkter gir struktur\n• Vær snill mot deg selv - unngå selvkritikk\n\n⚠️ Søk hjelp hvis symptomene varer mer enn to uker eller du har tanker om å skade deg selv.\n\nVed akutte tanker om selvmord: Ring Mental Helse 116 123" }
       ]
     },
     shameContent: {
