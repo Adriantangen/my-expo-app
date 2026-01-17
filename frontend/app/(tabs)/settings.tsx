@@ -23,7 +23,7 @@ import { useAuth } from '../../src/context/AuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
 import { LANGUAGES } from '../../src/i18n/translations';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
-import AvatarSelector, { getAvatarById } from '../../src/components/AvatarSelector';
+import AvatarBuilder, { AvatarConfig, getAvatarUrlFromConfig } from '../../src/components/AvatarBuilder';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
