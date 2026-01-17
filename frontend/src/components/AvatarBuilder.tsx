@@ -350,6 +350,9 @@ export default function AvatarBuilder({
       case 'face':
         return (
           <View>
+            <Text style={styles.sectionTitle}>Ansiktsform</Text>
+            {renderOptionButtons(FACE_SHAPES, config.faceShape, (id) => updateConfig('faceShape', id))}
+            
             <Text style={styles.sectionTitle}>Hudfarge</Text>
             {renderColorPicker(FACE_COLORS, config.faceColor, (color) => updateConfig('faceColor', color))}
           </View>
