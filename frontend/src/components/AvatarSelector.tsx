@@ -206,7 +206,7 @@ const generateAvatars = (): Avatar[] => {
       url: getAvatarUrl(seed, {
         skinColor: LIGHT_SKIN[i % LIGHT_SKIN.length],
         hairColor: hairColorArr[i % hairColorArr.length],
-        top: femaleTopsWithPonytail[i % femaleTopsWithPonytail.length],
+        top: femaleTopsWithSideBangs[i % femaleTopsWithSideBangs.length],
         eyes: EYES[i % EYES.length],
         eyebrows: EYEBROWS[i % EYEBROWS.length],
         mouth: MOUTHS[i % MOUTHS.length],
