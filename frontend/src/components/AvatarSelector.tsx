@@ -202,51 +202,45 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // SECTION 4: BLONDE MEN (15)
+  // SECTION 4: MEN - ALL TOGETHER (30) - More masculine seeds
   // ============================================
-  const blondeMenSeeds = [
-    'blonde_guy_alex', 'blonde_dude_ben', 'blonde_man_carl', 
-    'golden_male_dan', 'sunny_he_erik', 'light_mr_george', 
-    'fair_sir_hans', 'pale_fellow_igor', 'blonde_gent_karl', 
-    'golden_lad_leo', 'sunny_king_oscar', 'light_cool_quinn',
-    'blonde_viking_ragnar', 'golden_nord_sven', 'sunny_wolf_ulf'
+  
+  // --- MASCULINE MEN (30) - Strong, rugged seeds ---
+  const masculineMenSeeds = [
+    // Blonde/light hair men - masculine
+    'strong_viking_thor', 'warrior_ragnar_bold', 'nordic_sven_fierce',
+    'brave_erik_strong', 'mighty_olaf_power', 'hunter_bjorn_wild',
+    'captain_alex_stern', 'chief_karl_proud',
+    // Brown hair men - masculine
+    'rugged_james_tough', 'bold_michael_strong', 'stern_david_firm',
+    'brave_robert_hard', 'tough_william_grit', 'strong_john_power',
+    'chief_daniel_proud', 'warrior_mark_fierce',
+    // Dark hair/skin men - masculine
+    'king_malik_power', 'warrior_jamal_strong', 'chief_abdul_proud',
+    'brave_omar_fierce', 'mighty_hassan_bold', 'hunter_ahmed_wild',
+    'strong_kwame_tough', 'bold_kofi_stern', 'fierce_amara_chief',
+    'proud_bakari_king', 'stern_darius_lord', 'tough_emmanuel_guard',
+    'rugged_marcus_rock', 'brave_tyrone_lion'
   ];
   
-  blondeMenSeeds.forEach((seed, i) => {
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        LIGHT_SKIN[i % LIGHT_SKIN.length], 
-        BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { glasses: i % 5 === 0 },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  // ============================================
-  // SECTION 5: BROWN/DARK HAIRED MEN (15)
-  // ============================================
-  const darkMenSeeds = [
-    'brown_guy_alex', 'dark_dude_ben', 'raven_man_carl',
-    'brunette_male_dan', 'ebony_he_erik', 'dark_mr_george',
-    'brown_sir_hans', 'black_fellow_igor', 'dark_gent_karl',
-    'king_abdul_one', 'blessed_bakari_two', 'gift_chioke_three', 
-    'wise_hakeem_four', 'handsome_jamal_five', 'lion_malik_six'
-  ];
-  
-  darkMenSeeds.forEach((seed, i) => {
-    const skinArr = i < 9 ? LIGHT_SKIN : DARK_SKIN;
-    const hairArr = i < 6 ? BROWN_HAIR : BLACK_HAIR;
+  masculineMenSeeds.forEach((seed, i) => {
+    const skinArr = i < 8 ? LIGHT_SKIN : (i < 16 ? LIGHT_SKIN : DARK_SKIN);
+    let hairArr;
+    if (i < 8) hairArr = BLONDE_HAIR;
+    else if (i < 16) hairArr = BROWN_HAIR;
+    else hairArr = BLACK_HAIR;
+    
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
         skinArr[i % skinArr.length], 
         hairArr[i % hairArr.length],
-        { glasses: i % 4 === 0 },
+        { glasses: i % 6 === 0 },
         BACKGROUND_COLOR
+      ),
+    });
+  });
       ),
     });
   });
