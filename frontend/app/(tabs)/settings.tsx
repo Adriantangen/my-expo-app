@@ -121,34 +121,29 @@ export default function SettingsScreen() {
   const loadAvatar = async () => {
     if (!user?.user_id) return;
     try {
-      // Try to load avatar config first
-      const savedConfig = await AsyncStorage.getItem(`avatar_config_${user.user_id}`);
-      if (savedConfig) {
-        const config = JSON.parse(savedConfig) as AvatarConfig;
-        setAvatarConfig(config);
-        setAvatarUrl(getAvatarUrlFromConfig(config));
+      // Try to load avatar ID and URL
+      const savedAvatarId = await AsyncStorage.getItem(`avatar_id_${user.user_id}`);
+      const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.user_id}`);
+      
+      if (savedAvatarId && savedAvatarUrl) {
+        setAvatarId(savedAvatarId);
+        setAvatarUrl(savedAvatarUrl);
       } else if (user.picture) {
         // Fallback to user picture from backend
         setAvatarUrl(user.picture);
-      } else {
-        // Fallback to local storage with user-specific key
-        const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.user_id}`);
-        if (savedAvatarUrl) {
-          setAvatarUrl(savedAvatarUrl);
-        }
       }
     } catch (e) {
       console.log('Failed to load avatar:', e);
     }
   };
 
-  const handleAvatarSave = async (newAvatarUrl: string, newConfig: AvatarConfig) => {
+  const handleAvatarSelect = async (newAvatarUrl: string, newAvatarId: string) => {
     if (!user?.user_id) return;
     setAvatarUrl(newAvatarUrl);
-    setAvatarConfig(newConfig);
+    setAvatarId(newAvatarId);
     try {
-      // Save config locally
-      await AsyncStorage.setItem(`avatar_config_${user.user_id}`, JSON.stringify(newConfig));
+      // Save locally
+      await AsyncStorage.setItem(`avatar_id_${user.user_id}`, newAvatarId);
       await AsyncStorage.setItem(`avatar_url_${user.user_id}`, newAvatarUrl);
       
       // Save to backend
