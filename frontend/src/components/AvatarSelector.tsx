@@ -254,32 +254,6 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
-  // --- EXTRA FEMININE (20) - More variety ---
-  const extraFeminineSeeds = [
-    'girl_aurora_pretty', 'girl_belle_cute', 'girl_cinderella_sweet',
-    'girl_daisy_lovely', 'girl_elsa_fair', 'girl_fiona_nice',
-    'girl_giselle_dear', 'girl_heidi_kind', 'girl_ivy_warm',
-    'girl_jade_soft', 'girl_katy_gentle', 'girl_leia_charm',
-    'girl_maria_beauty', 'girl_nancy_glow', 'girl_ophelia_shine',
-    'girl_princess_bright', 'girl_queenie_star', 'girl_rapunzel_moon',
-    'girl_snow_sun', 'girl_tiana_sky'
-  ];
-  
-  extraFeminineSeeds.forEach((seed, i) => {
-    const hairArr = i < 10 ? BLONDE_HAIR : (i < 15 ? BROWN_HAIR : RED_HAIR);
-    const skinArr = i < 15 ? LIGHT_SKIN : MEDIUM_SKIN;
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        skinArr[i % skinArr.length], 
-        hairArr[i % hairArr.length],
-        { earrings: true, noBeard: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
   // ============================================
   // SECTION 2: ALL MEN (40 total)
   // ============================================
