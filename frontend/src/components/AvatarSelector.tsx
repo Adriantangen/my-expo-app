@@ -89,6 +89,40 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
+  // SECTION 0: BRUKERENS FAVORITT-AVATAR VARIANTER (15) - Side ponytail smilende stil
+  // Basert på: Mørkt hår i side-hestehale, lukkede øyne, bredt smil, øredobber
+  // ============================================
+  const favoritePonytailSeeds = [
+    // Lysere hudtoner med mørkt/svart hår
+    'ponytail_smile_light_one', 'ponytail_joy_fair_two', 'ponytail_happy_pale_three',
+    'ponytail_bliss_cream_four', 'ponytail_glow_ivory_five',
+    // Medium hudtoner med mørkt hår  
+    'ponytail_grace_tan_six', 'ponytail_charm_olive_seven', 'ponytail_sweet_honey_eight',
+    // Ekstra varianter med ulike nyanser av mørkt hår
+    'ponytail_dream_soft_nine', 'ponytail_belle_warm_ten', 'ponytail_star_gentle_eleven',
+    'ponytail_angel_bright_twelve', 'ponytail_love_pure_thirteen', 
+    'ponytail_shine_clear_fourteen', 'ponytail_moon_silk_fifteen'
+  ];
+  
+  favoritePonytailSeeds.forEach((seed, i) => {
+    // Lysere hudtoner
+    const lightSkinTones = ['f8d9c4', 'ffe0bd', 'f5d0c5', 'eac393', 'ffdfc4', 'd5a87c', 'c99e6f'];
+    // Mørke hårfarger (mørkere enn originalen)
+    const darkHairColors = ['1a1a1a', '090806', '2c1810', '000000', '1c1c1c', '0a0a0a', '151515'];
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        lightSkinTones[i % lightSkinTones.length], 
+        darkHairColors[i % darkHairColors.length],
+        { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
   // SECTION 1: SPECIAL UNIQUE WOMEN (50) - Extra special and unique
   // ============================================
   const specialUniqueSeeds = [
