@@ -311,7 +311,7 @@ const generateAvatars = (): Avatar[] => {
     const seed = `elderly_${i}_v2`;
     const isFemale = i % 2 === 0;
     const skinArr = i < 10 ? LIGHT_SKIN : DARK_SKIN;
-    const topArr = isFemale ? femaleTopsWithPonytail : MALE_TOPS;
+    const topArr = isFemale ? femaleTopsWithSideBangs : MALE_TOPS;
     const hasBeard = !isFemale && i % 3 === 0;
     const hasAccessories = i % 3 === 0;
     
