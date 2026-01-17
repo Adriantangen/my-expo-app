@@ -126,7 +126,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinArr[i % skinArr.length], 
         hairArr[i % hairArr.length],
-        { earrings: i % 2 === 0, feminine: true },
+        { earrings: i % 2 === 0, noBeard: true },
         BACKGROUND_COLOR
       ),
     });
@@ -156,7 +156,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         LIGHT_SKIN[i % LIGHT_SKIN.length], 
         hairColors[i % hairColors.length],
-        { earrings: i % 3 === 0, feminine: true },
+        { earrings: i % 3 === 0, noBeard: true },
         BACKGROUND_COLOR
       ),
     });
@@ -186,7 +186,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinArr[i % skinArr.length], 
         BLACK_HAIR[i % BLACK_HAIR.length],
-        { earrings: i % 3 === 0, feminine: true },
+        { earrings: i % 3 === 0, noBeard: true },
         BACKGROUND_COLOR
       ),
     });
@@ -211,7 +211,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinArr[i % skinArr.length], 
         FASHION_HAIR[i % FASHION_HAIR.length],
-        { earrings: true, glasses: i % 5 === 0, feminine: true },
+        { earrings: true, glasses: i % 5 === 0, noBeard: true },
         BACKGROUND_COLOR
       ),
     });
@@ -235,7 +235,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         DARK_SKIN[i % DARK_SKIN.length], 
         hairArr[i % hairArr.length],
-        { earrings: i % 2 === 0, glasses: i % 6 === 0, feminine: true },
+        { earrings: i % 2 === 0, glasses: i % 6 === 0, noBeard: true },
         BACKGROUND_COLOR
       ),
     });
