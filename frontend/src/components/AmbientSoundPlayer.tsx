@@ -394,12 +394,12 @@ const styles = StyleSheet.create({
     paddingTop: spacing.md,
     paddingBottom: spacing.lg,
     borderBottomWidth: 1,
-    borderBottomColor: colors.border.light,
+    borderBottomColor: colors.ui.border,
   },
   modalHandle: {
     width: 40,
     height: 4,
-    backgroundColor: colors.border.medium,
+    backgroundColor: colors.ui.border,
     borderRadius: 2,
     marginBottom: spacing.md,
   },
@@ -462,7 +462,7 @@ const styles = StyleSheet.create({
     padding: spacing.md,
     marginBottom: spacing.sm,
     borderWidth: 1,
-    borderColor: colors.border.light,
+    borderColor: colors.ui.border,
   },
   soundItemActive: {
     borderColor: colors.accent.primary,
