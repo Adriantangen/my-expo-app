@@ -22,6 +22,7 @@ interface Avatar {
 }
 
 // Using DiceBear Lorelei style WITH COLORS - artistic and pretty
+// Closed mouth smile options: happy01-happy08 are closed smiles
 const getAvatarUrl = (
   seed: string, 
   skinColor: string, 
@@ -31,10 +32,16 @@ const getAvatarUrl = (
     glasses?: boolean;
     freckles?: boolean;
     noBeard?: boolean;
+    closedSmile?: boolean;
   } = {},
   backgroundColor: string = 'e8f4f8'
 ) => {
   let url = `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
+  
+  // Add closed mouth smile for all avatars
+  if (options.closedSmile) {
+    url += '&mouth=happy01,happy02,happy03,happy04,happy05,happy06,happy07,happy08';
+  }
   
   // Remove beard for feminine avatars
   if (options.noBeard) {
