@@ -125,7 +125,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinColor, 
         hairColor,
-        { earrings: true, noBeard: true, closedSmile: true },
+        { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
@@ -161,7 +161,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         LIGHT_SKIN[i % LIGHT_SKIN.length], 
         BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: i % 3 === 0, noBeard: true, closedSmile: true },
+        { earrings: i % 3 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
@@ -177,7 +177,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         LIGHT_SKIN[0], 
         BLONDE_HAIR[0],
-        { earrings: true, noBeard: true, closedSmile: true },
+        { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
@@ -225,7 +225,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinArr[i % skinArr.length], 
         hairArr[i % hairArr.length],
-        { earrings: i % 3 === 0, noBeard: true, closedSmile: true },
+        { earrings: i % 3 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
@@ -252,7 +252,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinArr[i % skinArr.length], 
         hairArr[i % hairArr.length],
-        { earrings: true, noBeard: true, closedSmile: true },
+        { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
@@ -293,7 +293,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinArr[i % skinArr.length], 
         hairArr[i % hairArr.length],
-        { glasses: i % 6 === 0, closedSmile: true },
+        { glasses: i % 6 === 0, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
@@ -318,7 +318,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinArr[i % skinArr.length], 
         GRAY_HAIR[i % GRAY_HAIR.length],
-        { earrings: i % 2 === 0, glasses: i % 2 === 0, closedSmile: true },
+        { earrings: i % 2 === 0, glasses: i % 2 === 0, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
