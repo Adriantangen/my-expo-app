@@ -22,6 +22,8 @@ interface Avatar {
 }
 
 // Using DiceBear Lorelei style WITH COLORS and more options
+// Use lorelei-neutral for feminine avatars (no beard possible)
+// Use lorelei for masculine avatars
 const getAvatarUrl = (
   seed: string, 
   skinColor: string, 
@@ -30,16 +32,14 @@ const getAvatarUrl = (
     earrings?: boolean;
     glasses?: boolean;
     freckles?: boolean;
-    noBeard?: boolean;
+    feminine?: boolean; // Use neutral style for feminine look
   } = {},
   backgroundColor: string = 'e8f4f8'
 ) => {
-  let url = `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
+  // Use lorelei-neutral for feminine avatars (cleaner, no beard)
+  const style = options.feminine ? 'lorelei-neutral' : 'lorelei';
+  let url = `https://api.dicebear.com/9.x/${style}/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
   
-  // Always remove beard for feminine avatars
-  if (options.noBeard) {
-    url += '&beardProbability=0';
-  }
   if (options.earrings) {
     url += '&earringsProbability=100';
   }
