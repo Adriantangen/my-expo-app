@@ -152,72 +152,9 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
-  // --- BRUNETTE HARPER VARIATIONS (20) ---
-  const brunetteHarperSeeds = [
-    'woman_harper_med_longhair', 'woman_harper_med_wavyhair', 'woman_harper_med_curlyhair',
-    'woman_harper_med_straighthair', 'woman_harper_med_ponytail', 'woman_harper_med_braid',
-    'woman_harper_med_updo', 'woman_harper_med_sidelocks', 'woman_harper_med_bangs',
-    'woman_harper_med_flowyhair', 'woman_harper_dark_longhair', 'woman_harper_dark_wavyhair',
-    'woman_harper_dark_curlyhair', 'woman_harper_dark_straighthair', 'woman_harper_dark_ponytail',
-    'woman_harper_dark_braid', 'woman_harper_dark_updo', 'woman_harper_dark_sidelocks',
-    'woman_harper_dark_bangs', 'woman_harper_dark_flowyhair'
-  ];
-  
-  brunetteHarperSeeds.forEach((seed, i) => {
-    const skinArr = i < 10 ? MEDIUM_SKIN : DARK_SKIN;
-    const hairArr = i < 10 ? BROWN_HAIR : BLACK_HAIR;
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        skinArr[i % skinArr.length], 
-        hairArr[i % hairArr.length],
-        { earrings: true, noBeard: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  // --- MORE BRUNETTE WOMEN (20) ---
-  const moreBrunetteSeeds = [
-    'pretty_girl_brunette_sarah', 'pretty_girl_brunette_emma', 'pretty_girl_brunette_olivia',
-    'pretty_girl_brunette_ava', 'pretty_girl_brunette_sophia', 'pretty_girl_brunette_isabella',
-    'pretty_girl_brunette_mia', 'pretty_girl_brunette_charlotte', 'pretty_girl_brunette_amelia',
-    'pretty_girl_brunette_evelyn', 'cute_brunette_girl_one', 'cute_brunette_girl_two',
-    'cute_brunette_girl_three', 'cute_brunette_girl_four', 'cute_brunette_girl_five',
-    'sweet_brunette_lady_one', 'sweet_brunette_lady_two', 'sweet_brunette_lady_three',
-    'lovely_brunette_woman_one', 'lovely_brunette_woman_two'
-  ];
-  
-  moreBrunetteSeeds.forEach((seed, i) => {
-    const skinArr = i < 10 ? LIGHT_SKIN : MEDIUM_SKIN;
-    const hairArr = i < 10 ? BROWN_HAIR : BLACK_HAIR;
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        skinArr[i % skinArr.length], 
-        hairArr[i % hairArr.length],
-        { earrings: i % 2 === 0, noBeard: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  // --- WOMEN DARK SKIN (20) ---
-  const womenDarkSeeds = [
-    'beauty_smile_amara', 'queen_cute_binta', 'star_sweet_chiamaka', 'shine_lovely_dalia', 'grace_pretty_ebony',
-    'light_fair_fatima', 'divine_nice_gia', 'moon_dear_halima', 'faith_kind_imani', 'flower_warm_jasmine',
-    'joy_soft_keisha', 'night_gentle_lila', 'royal_smile_makeda', 'purpose_cute_nia', 'spirit_sweet_oni',
-    'love_lovely_penda', 'crown_pretty_queen', 'wise_fair_rashida', 'honor_nice_sade', 'sweet_dear_tanika'
-  ];
-  
-  womenDarkSeeds.forEach((seed, i) => {
-    const hairArr = i < 15 ? BLACK_HAIR : BROWN_HAIR;
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
+  // ============================================
+  // SECTION 3: MEN (30 total) - Curated unique avatars
+  // ============================================
         DARK_SKIN[i % DARK_SKIN.length], 
         hairArr[i % hairArr.length],
         { earrings: i % 2 === 0, noBeard: true },
