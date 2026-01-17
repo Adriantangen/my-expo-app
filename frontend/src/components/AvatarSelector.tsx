@@ -64,79 +64,194 @@ const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1', 'da70d6', '8a2be2'
 // Common background
 const BACKGROUND_COLOR = 'e8f4f8';
 
-// Generate all avatars - Total 180
+// Generate all avatars - Total 180 (optimized, no duplicates)
 const generateAvatars = (): Avatar[] => {
   const avatars: Avatar[] = [];
   let idCounter = 1;
 
   // ============================================
-  // PRETTY WOMEN (30) - Slim face, big eyes, smiling, nice hair
+  // PRETTY WOMEN SET 1 (30) - Blonde & light brown hair
   // ============================================
-  const prettySeeds = [
-    // Blonde hair - slim, pretty, smiling
-    'pretty_blonde_smile1', 'pretty_blonde_cute2', 'pretty_blonde_sweet3', 
-    'pretty_blonde_lovely4', 'pretty_blonde_angel5', 'pretty_blonde_beauty6',
-    'pretty_blonde_princess7', 'pretty_blonde_sunshine8', 'pretty_blonde_star9',
-    'pretty_blonde_dream10', 'pretty_blonde_grace11', 'pretty_blonde_joy12',
-    'pretty_blonde_hope13', 'pretty_blonde_faith14', 'pretty_blonde_love15',
-    // Dark hair - slim, pretty, smiling  
-    'pretty_dark_smile1', 'pretty_dark_elegant2', 'pretty_dark_chic3',
-    'pretty_dark_classy4', 'pretty_dark_stunning5', 'pretty_dark_gorgeous6',
-    'pretty_dark_radiant7', 'pretty_dark_glow8', 'pretty_dark_shine9',
-    'pretty_dark_sparkle10', 'pretty_dark_dazzle11', 'pretty_dark_glimmer12',
-    'pretty_dark_twinkle13', 'pretty_dark_bloom14', 'pretty_dark_blossom15'
+  const prettyBlondeSeeds = [
+    'cute_anna_ponytail', 'sweet_bella_curls', 'lovely_claire_waves', 
+    'angel_diana_straight', 'beauty_emma_bun', 'princess_fiona_braids',
+    'sunshine_grace_long', 'star_hannah_short', 'dream_iris_bangs',
+    'joy_julia_updo', 'hope_kate_side', 'faith_luna_messy',
+    'love_mia_sleek', 'charm_nina_bob', 'glow_olivia_layered',
+    'shine_petra_wavy', 'sparkle_quinn_curly', 'dazzle_rose_pixie',
+    'twinkle_sara_elegant', 'bloom_tina_casual', 'blossom_uma_chic',
+    'radiant_vera_modern', 'stunning_wendy_classic', 'gorgeous_xena_trendy',
+    'elegant_yara_soft', 'classy_zoe_volume', 'chic_amy_flow',
+    'lovely_beth_bounce', 'sweet_cora_shine', 'pretty_dana_glow'
   ];
   
-  prettySeeds.forEach((seed, i) => {
-    const isBlonde = i < 15;
-    const hairColor = isBlonde ? BLONDE_HAIR[i % BLONDE_HAIR.length] : BLACK_HAIR[i % BLACK_HAIR.length];
-    const skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
-    
+  prettyBlondeSeeds.forEach((seed, i) => {
+    const hairColors = [...BLONDE_HAIR, ...BROWN_HAIR.slice(0, 2)];
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
-        skinColor, 
-        hairColor,
-        { 
-          earrings: i % 3 === 0,
-          glasses: false,
-        },
+        LIGHT_SKIN[i % LIGHT_SKIN.length], 
+        hairColors[i % hairColors.length],
+        { earrings: i % 3 === 0 },
         BACKGROUND_COLOR
       ),
     });
   });
 
   // ============================================
-  // GLAM WOMEN (30) - Fashionable with accessories
+  // PRETTY WOMEN SET 2 (30) - Dark hair, elegant styles
   // ============================================
-  const glamSeeds = [
-    'glam_isabella', 'glam_sofia', 'glam_olivia', 'glam_emma', 'glam_ava',
-    'glam_mia', 'glam_luna', 'glam_camila', 'glam_aria', 'glam_scarlett',
-    'glam_penelope', 'glam_layla', 'glam_chloe', 'glam_victoria', 'glam_madison',
-    'glam_elena', 'glam_hannah', 'glam_addison', 'glam_eleanor', 'glam_natalie',
-    'glam_zoe', 'glam_lily', 'glam_aurora', 'glam_violet', 'glam_stella',
-    'glam_ruby', 'glam_hazel', 'glam_ivy', 'glam_willow', 'glam_savannah'
+  const prettyDarkSeeds = [
+    'elegant_ada_long', 'sophisticated_bianca_waves', 'refined_carmen_curls',
+    'polished_delia_straight', 'graceful_elisa_bun', 'poised_flora_braids',
+    'cultured_gina_updo', 'stylish_helena_bob', 'tasteful_ida_bangs',
+    'classy_jasmine_sleek', 'chic_kira_layered', 'smart_lana_pixie',
+    'sharp_maya_modern', 'neat_nadia_classic', 'trim_ora_trendy',
+    'fine_pia_soft', 'dainty_queen_volume', 'delicate_rita_flow',
+    'exquisite_sonia_bounce', 'lovely_tara_shine', 'fair_ursula_glow',
+    'comely_viola_elegant', 'bonny_willa_chic', 'handsome_xyla_style',
+    'fetching_yolanda_grace', 'winsome_zelda_poise', 'alluring_abby_charm',
+    'captivating_brooke_allure', 'enchanting_cleo_magic', 'bewitching_daphne_spell'
   ];
   
-  glamSeeds.forEach((seed, i) => {
-    const skinArr = i < 18 ? LIGHT_SKIN : (i < 24 ? MEDIUM_SKIN : DARK_SKIN);
-    // Glam women get fashion hair colors, some black/brown
-    const hairArr = i < 10 ? BLACK_HAIR : (i < 18 ? BROWN_HAIR : FASHION_HAIR);
+  prettyDarkSeeds.forEach((seed, i) => {
+    const skinArr = i < 20 ? LIGHT_SKIN : MEDIUM_SKIN;
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
         skinArr[i % skinArr.length], 
-        hairArr[i % hairArr.length],
-        { 
-          earrings: i % 2 === 0, // Half get earrings
-          glasses: i % 7 === 0,  // Some get glasses
-        },
+        BLACK_HAIR[i % BLACK_HAIR.length],
+        { earrings: i % 3 === 0 },
         BACKGROUND_COLOR
       ),
     });
   });
+
+  // ============================================
+  // GLAM WOMEN (20) - Fashion colors, accessories
+  // ============================================
+  const glamSeeds = [
+    'glam_star_pink', 'glam_diva_purple', 'glam_queen_teal', 'glam_icon_coral',
+    'glam_celeb_rose', 'glam_model_violet', 'glam_runway_aqua', 'glam_vogue_magenta',
+    'glam_fashion_blue', 'glam_style_red', 'glam_trend_gold', 'glam_haute_silver',
+    'glam_luxe_bronze', 'glam_elite_copper', 'glam_prime_pearl', 'glam_top_onyx',
+    'glam_ace_ruby', 'glam_best_emerald', 'glam_fine_sapphire', 'glam_rare_diamond'
+  ];
+  
+  glamSeeds.forEach((seed, i) => {
+    const skinArr = i < 12 ? LIGHT_SKIN : (i < 16 ? MEDIUM_SKIN : DARK_SKIN);
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinArr[i % skinArr.length], 
+        FASHION_HAIR[i % FASHION_HAIR.length],
+        { earrings: true, glasses: i % 5 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // WOMEN - DARK SKIN (20) - Beautiful variety
+  // ============================================
+  const womenDarkSeeds = [
+    'beauty_amara', 'queen_binta', 'star_chiamaka', 'shine_dalia', 'grace_ebony',
+    'light_fatima', 'divine_gia', 'moon_halima', 'faith_imani', 'flower_jasmine',
+    'joy_keisha', 'night_lila', 'royal_makeda', 'purpose_nia', 'spirit_oni',
+    'love_penda', 'crown_queen', 'wise_rashida', 'honor_sade', 'sweet_tanika'
+  ];
+  
+  womenDarkSeeds.forEach((seed, i) => {
+    const hairArr = i < 15 ? BLACK_HAIR : BROWN_HAIR;
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        DARK_SKIN[i % DARK_SKIN.length], 
+        hairArr[i % hairArr.length],
+        { earrings: i % 2 === 0, glasses: i % 6 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // MEN - LIGHT SKIN (25)
+  // ============================================
+  const menLightSeeds = [
+    'guy_alex', 'dude_ben', 'man_carl', 'male_dan', 'he_erik',
+    'him_finn', 'mr_george', 'sir_hans', 'fellow_igor', 'chap_jake',
+    'gent_karl', 'lad_leo', 'great_max', 'guy_nick', 'king_oscar',
+    'man_paul', 'cool_quinn', 'viking_ragnar', 'nord_sven', 'thunder_thor',
+    'wolf_ulf', 'winner_victor', 'will_walter', 'x_xavier', 'young_yuri'
+  ];
+  
+  menLightSeeds.forEach((seed, i) => {
+    const hairArr = i < 8 ? BLONDE_HAIR : (i < 18 ? BROWN_HAIR : BLACK_HAIR);
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        LIGHT_SKIN[i % LIGHT_SKIN.length], 
+        hairArr[i % hairArr.length],
+        { glasses: i % 5 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // MEN - DARK SKIN (15)
+  // ============================================
+  const menDarkSeeds = [
+    'king_abdul', 'blessed_bakari', 'gift_chioke', 'wealth_darius', 'god_emmanuel',
+    'free_frank', 'spear_gerald', 'wise_hakeem', 'salvation_isaiah', 'handsome_jamal',
+    'born_kwame', 'lion_leron', 'king_malik', 'champion_nelson', 'life_omar'
+  ];
+  
+  menDarkSeeds.forEach((seed, i) => {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        DARK_SKIN[i % DARK_SKIN.length], 
+        BLACK_HAIR[i % BLACK_HAIR.length],
+        { glasses: i % 4 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // ELDERLY (20) - Gray hair, wisdom
+  // ============================================
+  const elderlySeeds = [
+    'wise_grandma_agatha', 'kind_grandpa_albert', 'sweet_nana_betty', 'gentle_papa_charles',
+    'loving_granny_dorothy', 'strong_granddad_edward', 'caring_memaw_florence', 'funny_pops_george',
+    'graceful_grandmother_helen', 'noble_grandfather_ivan', 'elder_josephine', 'senior_kenneth',
+    'lady_lillian', 'gent_martin', 'woman_norma', 'man_oscar',
+    'golden_pauline', 'silver_richard', 'wise_sylvia', 'kind_thomas'
+  ];
+  
+  elderlySeeds.forEach((seed, i) => {
+    const skinArr = i < 14 ? LIGHT_SKIN : DARK_SKIN;
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinArr[i % skinArr.length], 
+        GRAY_HAIR[i % GRAY_HAIR.length],
+        { earrings: i % 2 === 0, glasses: i % 2 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  return avatars;
+};
 
   // ============================================
   // WOMEN - LIGHT SKIN (25) - Blonde and brown hair
