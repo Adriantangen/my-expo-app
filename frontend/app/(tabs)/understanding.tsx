@@ -65,52 +65,52 @@ export default function UnderstandingScreen() {
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
       >
-        {/* Compact Header */}
+        {/* Header */}
         <View style={styles.header}>
           <Text style={styles.title}>{t('understanding')}</Text>
+          <Text style={styles.subtitle}>{t('learnAboutMentalHealth')}</Text>
         </View>
 
-        {/* Games Banner - More compact */}
+        {/* Games Banner */}
         <TouchableOpacity 
           style={styles.gamesBanner}
           onPress={() => router.push('/games')}
           activeOpacity={0.8}
         >
-          <Text style={styles.gamesEmoji}>🎮</Text>
+          <View style={styles.gamesIcon}>
+            <Text style={styles.gamesEmoji}>🎮</Text>
+          </View>
           <View style={styles.gamesContent}>
             <Text style={styles.gamesTitle}>{t('learningGames')}</Text>
             <Text style={styles.gamesDescription}>{t('learningGamesDesc')}</Text>
           </View>
-          <Ionicons name="chevron-forward" size={20} color={colors.accent.primary} />
+          <Ionicons name="chevron-forward" size={24} color={colors.accent.primary} />
         </TouchableOpacity>
 
-        {/* Section Title */}
-        <Text style={styles.sectionTitle}>📚 Temaer</Text>
-
-        {/* Topics List - Clean vertical list */}
-        <View style={styles.topicsList}>
-          {TOPICS.map((topic, index) => (
+        {/* Topics Grid */}
+        <View style={styles.topicsGrid}>
+          {TOPICS.map((topic) => (
             <TouchableOpacity
               key={topic.id}
-              style={[
-                styles.topicRow,
-                index === TOPICS.length - 1 && styles.topicRowLast
-              ]}
+              style={styles.topicCard}
               onPress={() => setSelectedTopic(topic)}
-              activeOpacity={0.7}
+              activeOpacity={0.8}
             >
-              <View style={[styles.topicIcon, { backgroundColor: `${topic.color}15` }]}>
-                <Ionicons name={topic.icon as any} size={22} color={topic.color} />
+              <View style={[styles.topicIcon, { backgroundColor: `${topic.color}20` }]}>
+                <Ionicons name={topic.icon as any} size={28} color={topic.color} />
               </View>
               <Text style={styles.topicName}>{t(topic.key)}</Text>
-              <Ionicons name="chevron-forward" size={18} color={colors.text.tertiary} />
+              <View style={styles.readMore}>
+                <Text style={[styles.readMoreText, { color: topic.color }]}>{t('readMore')}</Text>
+                <Ionicons name="chevron-forward" size={14} color={topic.color} />
+              </View>
             </TouchableOpacity>
           ))}
         </View>
 
-        {/* Info Box - More subtle */}
+        {/* Info Box */}
         <View style={styles.infoBox}>
-          <Ionicons name="information-circle-outline" size={16} color={colors.text.tertiary} />
+          <Ionicons name="information-circle" size={20} color={colors.accent.primary} />
           <Text style={styles.infoText}>{t('understandingDisclaimer')}</Text>
         </View>
       </ScrollView>
@@ -125,7 +125,7 @@ export default function UnderstandingScreen() {
         <SafeAreaView style={styles.modalContainer}>
           {selectedTopic && (
             <>
-              {/* Modal Header - Cleaner */}
+              {/* Modal Header */}
               <View style={styles.modalHeader}>
                 <TouchableOpacity
                   style={styles.closeButton}
@@ -133,13 +133,10 @@ export default function UnderstandingScreen() {
                 >
                   <Ionicons name="close" size={24} color={colors.text.primary} />
                 </TouchableOpacity>
-                <View style={styles.modalHeaderContent}>
-                  <View style={[styles.modalIcon, { backgroundColor: `${selectedTopic.color}15` }]}>
-                    <Ionicons name={selectedTopic.icon as any} size={20} color={selectedTopic.color} />
-                  </View>
-                  <Text style={styles.modalTitle}>{getTopicContent(selectedTopic.id).title}</Text>
+                <View style={[styles.modalIcon, { backgroundColor: `${selectedTopic.color}20` }]}>
+                  <Ionicons name={selectedTopic.icon as any} size={24} color={selectedTopic.color} />
                 </View>
-                <View style={{ width: 44 }} />
+                <Text style={styles.modalTitle}>{getTopicContent(selectedTopic.id).title}</Text>
               </View>
 
               {/* Modal Content */}
@@ -150,16 +147,14 @@ export default function UnderstandingScreen() {
               >
                 {getTopicContent(selectedTopic.id).sections.map((section, index) => (
                   <View key={index} style={styles.section}>
-                    {section.heading && (
-                      <Text style={styles.sectionHeading}>{section.heading}</Text>
-                    )}
+                    <Text style={styles.sectionHeading}>{section.heading}</Text>
                     <Text style={styles.sectionText}>{section.text}</Text>
                   </View>
                 ))}
 
                 {/* Seek Help Reminder */}
                 <View style={styles.helpReminder}>
-                  <Ionicons name="heart" size={18} color="#E57373" />
+                  <Ionicons name="heart" size={20} color="#E57373" />
                   <Text style={styles.helpReminderText}>{t('seekHelpIfNeeded')}</Text>
                 </View>
               </ScrollView>
@@ -184,122 +179,136 @@ const styles = StyleSheet.create({
     paddingBottom: spacing['3xl'],
   },
   header: {
-    marginBottom: spacing.base,
+    marginBottom: spacing.xl,
   },
   title: {
-    fontSize: typography.sizes.xl,
+    fontSize: typography.sizes['2xl'],
     fontWeight: typography.weights.bold,
     fontFamily: fontFamilies.heading,
     color: colors.text.primary,
+    marginBottom: spacing.xs,
+  },
+  subtitle: {
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
   },
   gamesBanner: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: colors.accent.tertiary,
+    backgroundColor: '#E8F6FF',
     borderRadius: borderRadius.lg,
-    padding: spacing.md,
-    marginBottom: spacing.lg,
+    padding: spacing.base,
+    marginBottom: spacing.xl,
+    borderWidth: 1,
+    borderColor: '#B3E0FF',
+  },
+  gamesIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: borderRadius.md,
+    backgroundColor: '#B3E0FF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.md,
   },
   gamesEmoji: {
     fontSize: 24,
-    marginRight: spacing.md,
   },
   gamesContent: {
     flex: 1,
   },
   gamesTitle: {
-    fontSize: typography.sizes.sm,
+    fontSize: typography.sizes.base,
     fontWeight: typography.weights.semibold,
     color: colors.text.primary,
+    marginBottom: spacing.xs,
   },
   gamesDescription: {
-    fontSize: typography.sizes.xs,
+    fontSize: typography.sizes.sm,
     color: colors.text.secondary,
-    marginTop: 2,
   },
-  sectionTitle: {
+  topicsGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+  },
+  topicCard: {
+    width: '48%',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.base,
+    marginBottom: spacing.md,
+    ...shadows.sm,
+  },
+  topicIcon: {
+    width: 56,
+    height: 56,
+    borderRadius: borderRadius.lg,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.md,
+  },
+  topicName: {
     fontSize: typography.sizes.base,
     fontWeight: typography.weights.semibold,
     color: colors.text.primary,
-    marginBottom: spacing.md,
+    marginBottom: spacing.sm,
   },
-  topicsList: {
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.lg,
-    overflow: 'hidden',
-    ...shadows.sm,
-  },
-  topicRow: {
+  readMore: {
     flexDirection: 'row',
     alignItems: 'center',
-    padding: spacing.md,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.ui.border,
   },
-  topicRowLast: {
-    borderBottomWidth: 0,
-  },
-  topicIcon: {
-    width: 40,
-    height: 40,
-    borderRadius: borderRadius.md,
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginRight: spacing.md,
-  },
-  topicName: {
-    flex: 1,
-    fontSize: typography.sizes.base,
+  readMoreText: {
+    fontSize: typography.sizes.sm,
     fontWeight: typography.weights.medium,
-    color: colors.text.primary,
   },
   infoBox: {
     flexDirection: 'row',
     alignItems: 'flex-start',
-    marginTop: spacing.lg,
-    paddingHorizontal: spacing.xs,
+    backgroundColor: colors.accent.tertiary,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    marginTop: spacing.md,
   },
   infoText: {
     flex: 1,
     marginLeft: spacing.sm,
-    fontSize: typography.sizes.xs,
-    color: colors.text.tertiary,
-    lineHeight: typography.sizes.xs * 1.5,
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
   modalContainer: {
     flex: 1,
     backgroundColor: colors.background.primary,
   },
   modalHeader: {
-    flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingVertical: spacing.md,
-    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.lg,
+    paddingHorizontal: spacing.lg,
     borderBottomWidth: 1,
     borderBottomColor: colors.ui.border,
+    backgroundColor: colors.background.card,
   },
   closeButton: {
+    position: 'absolute',
+    left: spacing.lg,
+    top: spacing.lg,
     width: 44,
     height: 44,
     justifyContent: 'center',
     alignItems: 'center',
   },
-  modalHeaderContent: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.sm,
-  },
   modalIcon: {
-    width: 36,
-    height: 36,
-    borderRadius: borderRadius.md,
+    width: 56,
+    height: 56,
+    borderRadius: borderRadius.lg,
     justifyContent: 'center',
     alignItems: 'center',
+    marginBottom: spacing.sm,
   },
   modalTitle: {
-    fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
+    fontSize: typography.sizes.xl,
+    fontWeight: typography.weights.bold,
     color: colors.text.primary,
   },
   modalScroll: {
@@ -310,32 +319,33 @@ const styles = StyleSheet.create({
     paddingBottom: spacing['3xl'],
   },
   section: {
-    marginBottom: spacing.lg,
+    marginBottom: spacing.xl,
   },
   sectionHeading: {
-    fontSize: typography.sizes.base,
+    fontSize: typography.sizes.lg,
     fontWeight: typography.weights.semibold,
     color: colors.text.primary,
     marginBottom: spacing.sm,
   },
   sectionText: {
-    fontSize: typography.sizes.sm,
+    fontSize: typography.sizes.base,
     color: colors.text.secondary,
-    lineHeight: typography.sizes.sm * 1.6,
+    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
   },
   helpReminder: {
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#FFF5F5',
-    borderRadius: borderRadius.md,
-    padding: spacing.md,
-    marginTop: spacing.md,
+    borderRadius: borderRadius.lg,
+    padding: spacing.base,
+    borderWidth: 1,
+    borderColor: '#E57373',
   },
   helpReminderText: {
     flex: 1,
     marginLeft: spacing.sm,
     fontSize: typography.sizes.sm,
     color: colors.text.primary,
-    lineHeight: typography.sizes.sm * 1.5,
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
 });
