@@ -135,17 +135,11 @@ const DEFAULT_CONFIG: AvatarConfig = {
 };
 
 export const getAvatarUrlFromConfig = (config: AvatarConfig, size: number = 256): string => {
-  return `https://api.dicebear.com/7.x/avataaars/png?` +
-    `skinColor=${config.skin}` +
-    `&top=${config.hairStyle}` +
-    `&hairColor=${config.hairColor}` +
-    `&eyes=${config.eyes}` +
-    `&eyebrows=${config.eyebrows}` +
-    `&mouth=${config.mouth}` +
-    `&facialHair=${config.facialHair}` +
-    `&accessories=${config.accessories}` +
-    `&clothe=${config.clothing}` +
-    `&clotheColor=${config.clothingColor}` +
+  // Use seed-based generation combined with config options
+  const seed = `${config.skin}-${config.hairStyle}-${config.hairColor}-${config.eyes}-${config.mouth}-${config.facialHair}`;
+  
+  return `https://api.dicebear.com/9.x/avataaars/png?` +
+    `seed=${encodeURIComponent(seed)}` +
     `&size=${size}` +
     `&backgroundColor=transparent`;
 };
