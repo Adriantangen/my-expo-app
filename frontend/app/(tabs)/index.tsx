@@ -106,20 +106,22 @@ export default function HomeScreen() {
   const dailyQuote = t(dailyQuoteKey) || t('dailyQuote1');
   const greeting = getGreeting(user?.name || '', t);
 
-  // Load background preference
-  useEffect(() => {
-    const loadBackgroundPreference = async () => {
-      try {
-        const saved = await AsyncStorage.getItem('backgroundSeason');
-        if (saved) {
-          setSelectedSeason(saved);
+  // Load background preference when screen comes into focus
+  useFocusEffect(
+    useCallback(() => {
+      const loadBackgroundPreference = async () => {
+        try {
+          const saved = await AsyncStorage.getItem('backgroundSeason');
+          if (saved) {
+            setSelectedSeason(saved);
+          }
+        } catch (error) {
+          console.log('Error loading background preference');
         }
-      } catch (error) {
-        console.log('Error loading background preference');
-      }
-    };
-    loadBackgroundPreference();
-  }, []);
+      };
+      loadBackgroundPreference();
+    }, [])
+  );
 
   // Get current background URL
   const currentBackground = SEASONAL_BACKGROUNDS[selectedSeason as keyof typeof SEASONAL_BACKGROUNDS] || SEASONAL_BACKGROUNDS.zen;
