@@ -163,11 +163,12 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // GLAM WOMEN (12) - with ponytails
+  // GLAM WOMEN (12) - with ponytails and side bangs
   // ============================================
-  const glamTopsWithPonytail = ['bun', 'straight01', 'straightAndStrand', 'bun', 'straight02', 'bun'];
+  // 'straightAndStrand' has long side bangs, 'bun' is ponytail
+  const glamTopsWithSideBangs = ['straightAndStrand', 'bun', 'straightAndStrand', 'straight01', 'straightAndStrand', 'bun'];
   for (let i = 0; i < 12; i++) {
-    const seed = `glam_woman_${i}_v3`;
+    const seed = `glam_woman_${i}_v4`;
     const skinArr = i < 7 ? LIGHT_SKIN : DARK_SKIN;
     const hasAccessories = i % 4 === 0;
     
@@ -176,7 +177,7 @@ const generateAvatars = (): Avatar[] => {
       url: getAvatarUrl(seed, {
         skinColor: skinArr[i % skinArr.length],
         hairColor: GLAM_HAIR_COLORS[i % GLAM_HAIR_COLORS.length],
-        top: glamTopsWithPonytail[i % glamTopsWithPonytail.length],
+        top: glamTopsWithSideBangs[i % glamTopsWithSideBangs.length],
         eyes: GLAM_EYES[i % GLAM_EYES.length],
         eyebrows: GLAM_EYEBROWS[i % GLAM_EYEBROWS.length],
         mouth: GLAM_MOUTHS[i % GLAM_MOUTHS.length],
@@ -191,11 +192,12 @@ const generateAvatars = (): Avatar[] => {
   }
 
   // ============================================
-  // WOMEN - LIGHT SKIN (20) - more ponytails
+  // WOMEN - LIGHT SKIN (20) - ponytails with side bangs
   // ============================================
-  const femaleTopsWithPonytail = ['bun', 'longHair', 'straightAndStrand', 'bun', 'curly', 'bob', 'bun', 'straight01', 'straight02', 'bun'];
+  // Mix of 'straightAndStrand' (side bangs) and 'bun' (ponytail)
+  const femaleTopsWithSideBangs = ['straightAndStrand', 'bun', 'straightAndStrand', 'curly', 'straightAndStrand', 'bob', 'bun', 'straightAndStrand', 'straight02', 'straightAndStrand'];
   for (let i = 0; i < 20; i++) {
-    const seed = `woman_light_${i}_v2`;
+    const seed = `woman_light_${i}_v3`;
     const hairColorArr = i < 8 ? BLONDE_HAIR : (i < 16 ? BROWN_HAIR : BLACK_HAIR);
     const hasAccessories = i % 8 === 0;
     
