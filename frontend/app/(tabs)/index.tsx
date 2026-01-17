@@ -332,6 +332,8 @@ export default function HomeScreen() {
               >
         {/* Header with centered greeting and profile in corner */}
         <View style={styles.header}>
+          {/* Sound Player Button - Left Side */}
+          <AmbientSoundPlayer />
           <View style={styles.headerSpacer} />
           <TouchableOpacity 
             style={styles.profileButton}
