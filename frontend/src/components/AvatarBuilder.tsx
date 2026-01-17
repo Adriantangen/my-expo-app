@@ -325,9 +325,10 @@ export default function AvatarBuilder({
         {/* Avatar Preview */}
         <View style={styles.previewSection}>
           <View style={styles.previewContainer}>
-            <Image
-              source={{ uri: getAvatarUrlFromConfig(config, 200) }}
-              style={styles.previewImage}
+            <SvgUri
+              uri={getAvatarUrlFromConfig(config, 200)}
+              width={140}
+              height={140}
             />
           </View>
           <TouchableOpacity onPress={handleReset} style={styles.resetButton}>
