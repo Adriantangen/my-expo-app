@@ -238,7 +238,7 @@ const generateAvatars = (): Avatar[] => {
         top: [topArr[i % topArr.length]],
         eyes: [EYES[i % EYES.length]],
         eyebrows: [EYEBROWS[i % EYEBROWS.length]],
-        mouth: ['default', 'smile', 'serious'][i % 3],
+        mouth: [['default', 'smile', 'serious'][i % 3]],
         clothing: [CLOTHING[i % CLOTHING.length]],
         clothingColor: [CLOTHING_COLORS[i % CLOTHING_COLORS.length]],
         facialHair: hasBeard ? [FACIAL_HAIR[i % FACIAL_HAIR.length]] : [],
