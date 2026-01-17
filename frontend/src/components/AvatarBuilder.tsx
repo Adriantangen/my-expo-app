@@ -192,6 +192,7 @@ const SHIRT_COLORS = [
 
 export interface AvatarConfig {
   faceColor: string;
+  faceShape: string;
   hairStyle: string;
   hairColor: string;
   eyeStyle: string;
@@ -213,6 +214,7 @@ interface AvatarBuilderProps {
 
 export const DEFAULT_CONFIG: AvatarConfig = {
   faceColor: '#F9C9B6',
+  faceShape: 'oval',
   hairStyle: 'normal',
   hairColor: '#5C4033',
   eyeStyle: 'circle',
