@@ -281,7 +281,8 @@ export default function HomeScreen() {
         resizeMode="cover"
       >
         <LinearGradient
-          colors={['rgba(255,255,255,0.1)', 'rgba(255,255,255,0.4)', 'rgba(255,255,255,0.75)']}
+          colors={['transparent', 'rgba(255,255,255,0.3)', 'rgba(255,255,255,0.85)']}
+          locations={[0, 0.4, 1]}
           style={styles.gradientOverlay}
         >
           <SafeAreaView style={styles.safeArea}>
