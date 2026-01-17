@@ -210,15 +210,6 @@ const generateAvatars = (): Avatar[] => {
   });
 
   return avatars;
-}; 
-        GRAY_HAIR[i % GRAY_HAIR.length],
-        { earrings: i % 2 === 0, glasses: i % 2 === 0 },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  return avatars;
 };
 
 // Pre-generate all avatars
