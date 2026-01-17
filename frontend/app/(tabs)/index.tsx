@@ -27,12 +27,12 @@ const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 // Zen nature background - Beautiful calm nature
 const ZEN_BACKGROUND = 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80';
 
-// Seasonal backgrounds
+// Seasonal backgrounds - high quality nature images without people
 const SEASONAL_BACKGROUNDS = {
   summer: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80', // Beach/ocean - DEFAULT
-  spring: 'https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?w=800&q=80', // Pink cherry blossoms
-  autumn: 'https://images.unsplash.com/photo-1476820865390-c52aeebb9891?w=800&q=80', // Autumn leaves forest
-  winter: 'https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=800&q=80', // Snowy mountain landscape
+  spring: 'https://images.unsplash.com/photo-1617836250803-24873f080562?w=800&q=80', // Pink cherry blossoms
+  autumn: 'https://images.unsplash.com/photo-1741030705526-946e97d1a3b1?w=800&q=80', // Golden autumn maple leaves
+  winter: 'https://images.unsplash.com/photo-1674534662965-ff5174d7085b?w=800&q=80', // Snow-covered mountains
 };
 
 // Daily inspirational quotes
