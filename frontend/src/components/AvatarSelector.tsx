@@ -293,61 +293,9 @@ const generateAvatars = (): Avatar[] => {
 
   return avatars;
 };
-        BACKGROUND_COLOR
-      ),
-    });
-  });
 
-  // ============================================
-  // SECTION 2: BRUNETTE/DARK HAIR WOMEN (58 total) - Expanded
-  // ============================================
-
-  // --- UNIQUE BRUNETTE WOMEN (58) - Added 20 more ---
-  const uniqueBrunetteSeeds = [
-    // Pretty unique brunettes with long hair
-    'brunette_bella_waves', 'brunette_claire_curls', 'brunette_emma_ponytail',
-    'brunette_fiona_braid', 'brunette_grace_long', 'brunette_hannah_flow',
-    'raven_iris_waves', 'raven_julia_curls', 'dark_kate_long',
-    'dark_luna_flow', 'ebony_maya_wavy', 'ebony_nadia_curly',
-    // Harper brunette variations
-    'harper_brown_long', 'harper_dark_waves', 'harper_raven_curls',
-    'harper_ebony_flow', 'harper_chestnut_long', 'harper_cocoa_waves',
-    // More brunettes with different long styles  
-    'sweet_brunette_olivia', 'lovely_brunette_ava', 'pretty_brunette_sophia', 
-    'nice_brunette_isabella', 'dear_brunette_mia', 'kind_brunette_charlotte', 
-    'warm_brunette_amelia', 'soft_brunette_evelyn', 'gentle_brunette_harper',
-    'fair_brunette_aria', 'bright_brunette_chloe', 'dark_brunette_diana',
-    // Dark skin beauties
-    'beauty_amara_long', 'queen_binta_waves', 'star_chiamaka_curls',
-    'grace_ebony_flow', 'divine_fatima_long', 'royal_halima_waves',
-    'joy_imani_curls', 'love_jasmine_flow',
-    // NEW: 20 more dark hair women
-    'dark_hair_woman_one', 'dark_hair_woman_two', 'dark_hair_woman_three',
-    'dark_hair_woman_four', 'dark_hair_woman_five', 'dark_hair_woman_six',
-    'dark_hair_woman_seven', 'dark_hair_woman_eight', 'dark_hair_woman_nine',
-    'dark_hair_woman_ten', 'raven_beauty_one', 'raven_beauty_two',
-    'raven_beauty_three', 'raven_beauty_four', 'raven_beauty_five',
-    'midnight_hair_one', 'midnight_hair_two', 'midnight_hair_three',
-    'midnight_hair_four', 'midnight_hair_five'
-  ];
-  
-  uniqueBrunetteSeeds.forEach((seed, i) => {
-    const skinArr = i < 20 ? LIGHT_SKIN : (i < 32 ? MEDIUM_SKIN : DARK_SKIN);
-    const hairArr = i < 20 ? BROWN_HAIR : BLACK_HAIR;
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        skinArr[i % skinArr.length], 
-        hairArr[i % hairArr.length],
-        { earrings: i % 3 === 0, noBeard: true, closedSmile: true, slimFace: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  // ============================================
-  // SECTION 3: FEMININE WITH FLOWERS (10) - Extra pretty with flowers
+// Pre-generate all avatars
+const ALL_AVATARS = generateAvatars();
   // ============================================
   const feminineFlowerSeeds = [
     // Blonde with flowers
