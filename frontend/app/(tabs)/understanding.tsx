@@ -120,7 +120,12 @@ export default function UnderstandingScreen() {
                 >
                   <Ionicons name="close" size={24} color={colors.text.primary} />
                 </TouchableOpacity>
-                <Text style={styles.modalTitle}>{getTopicContent(selectedTopic.id).title}</Text>
+                <View style={styles.modalTitleRow}>
+                  <View style={[styles.modalTitleIcon, { backgroundColor: `${selectedTopic.color}20` }]}>
+                    <Ionicons name={selectedTopic.icon as any} size={20} color={selectedTopic.color} />
+                  </View>
+                  <Text style={styles.modalTitle}>{getTopicContent(selectedTopic.id).title}</Text>
+                </View>
                 <View style={{ width: 44 }} />
               </View>
 
