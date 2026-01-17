@@ -32,7 +32,7 @@ const SEASONAL_BACKGROUNDS = {
   summer: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80', // Beach/ocean - DEFAULT
   spring: 'https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?w=800&q=80', // Pink cherry blossoms
   autumn: 'https://images.unsplash.com/photo-1476820865390-c52aeebb9891?w=800&q=80', // Autumn leaves forest
-  winter: 'https://images.unsplash.com/photo-1517299321609-52687d1bc55a?w=800&q=80', // Snowy mountain peaks
+  winter: 'https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=800&q=80', // Snowy mountain landscape
 };
 
 // Daily inspirational quotes
