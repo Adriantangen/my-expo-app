@@ -94,7 +94,7 @@ const generateAvatars = (): Avatar[] => {
     const hasAccessories = i % 3 === 0;
     
     // Use feminine hair styles with bangs and buns
-    const glamHair = ['bangs', 'bunHair', 'long', 'straight', 'froBun', 'curlyBob'];
+    const glamHair = ['bangs', 'bunHair', 'straightHair', 'wavyBob', 'froBun', 'curlyBob', 'braids'];
     
     avatars.push({
       id: `avatar_${idCounter++}`,
