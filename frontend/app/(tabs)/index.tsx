@@ -88,7 +88,7 @@ export default function HomeScreen() {
   const { language } = useLanguage();
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
-  const [selectedSeason, setSelectedSeason] = useState<string>('zen');
+  const [selectedSeason, setSelectedSeason] = useState<string>('summer');
   const [journalStats, setJournalStats] = useState<JournalStats>({
     totalReflections: 0,
     totalChats: 0,
