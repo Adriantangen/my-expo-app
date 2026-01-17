@@ -165,9 +165,9 @@ const generateAvatars = (): Avatar[] => {
   // ============================================
   // GLAM WOMEN (12) - with ponytails
   // ============================================
-  const glamTopsWithPonytail = ['bun', 'longHair', 'straightAndStrand', 'bun', 'straight01', 'bun'];
+  const glamTopsWithPonytail = ['bun', 'straight01', 'straightAndStrand', 'bun', 'straight02', 'bun'];
   for (let i = 0; i < 12; i++) {
-    const seed = `glam_woman_${i}_v2`;
+    const seed = `glam_woman_${i}_v3`;
     const skinArr = i < 7 ? LIGHT_SKIN : DARK_SKIN;
     const hasAccessories = i % 4 === 0;
     
