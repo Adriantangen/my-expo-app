@@ -626,6 +626,45 @@ export default function SettingsScreen() {
         </View>
       </Modal>
 
+      {/* Background Picker Modal */}
+      <Modal
+        visible={showBackgroundPicker}
+        transparent
+        animationType="slide"
+        onRequestClose={() => setShowBackgroundPicker(false)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={styles.modalContent}>
+            <View style={styles.modalHeader}>
+              <Text style={styles.modalTitle}>Velg bakgrunn</Text>
+              <TouchableOpacity onPress={() => setShowBackgroundPicker(false)}>
+                <Ionicons name="close" size={24} color={colors.text.primary} />
+              </TouchableOpacity>
+            </View>
+            <FlatList
+              data={BACKGROUND_OPTIONS}
+              keyExtractor={(item) => item.value}
+              renderItem={({ item }) => (
+                <TouchableOpacity
+                  style={[
+                    styles.languageItem,
+                    selectedBackground === item.value && styles.languageItemSelected,
+                  ]}
+                  onPress={() => saveBackgroundPreference(item.value)}
+                >
+                  <Text style={styles.languageItemText}>
+                    {item.icon} {item.label}
+                  </Text>
+                  {selectedBackground === item.value && (
+                    <Ionicons name="checkmark" size={20} color={colors.accent.primary} />
+                  )}
+                </TouchableOpacity>
+              )}
+            />
+          </View>
+        </View>
+      </Modal>
+
       {/* Feedback Modal */}
       <Modal
         visible={showFeedbackModal}
