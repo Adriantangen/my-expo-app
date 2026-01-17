@@ -31,7 +31,7 @@ const ZEN_BACKGROUND = 'https://images.unsplash.com/photo-1506905925346-21bda4d3
 const SEASONAL_BACKGROUNDS = {
   summer: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80', // Beach/ocean - DEFAULT
   spring: 'https://images.unsplash.com/photo-1617836250803-24873f080562?w=800&q=80', // Pink cherry blossoms
-  autumn: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80', // Autumn mountain landscape
+  autumn: 'https://images.unsplash.com/photo-1508193638397-1c4234db14d9?w=800&q=80', // Autumn forest landscape with lake
   winter: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80', // Zen mountain landscape (original)
 };
 
