@@ -59,7 +59,7 @@ const LIFE_AREAS: LifeArea[] = [
       { id: 'status', type: 'select', label: 'Samlivsstatus', options: ['Singel', 'I et forhold', 'Samboer', 'Gift', 'Forlovet', 'Skilt', 'Enke/Enkemann', 'Det er komplisert'] },
       { id: 'living', type: 'select', label: 'Bosituasjon', options: ['Bor alene', 'Bor med partner', 'Bor med familie', 'Bor med venner', 'Bor med foreldre', 'Annet'] },
       { id: 'satisfied', type: 'yesno', label: 'Er du fornøyd med dine nære relasjoner?' },
-      { id: 'goals', type: 'conditional-text', label: 'Er det noe du ønsker å forbedre i dine relasjoner?', placeholder: 'Skriv her...', dependsOn: 'satisfied' },
+      { id: 'goals', type: 'conditional-text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...', dependsOn: 'satisfied' },
     ]
   },
   { 
@@ -71,7 +71,7 @@ const LIFE_AREAS: LifeArea[] = [
       { id: 'physical', type: 'select', label: 'Fysisk helse', options: ['Veldig god', 'God', 'Middels', 'Kunne vært bedre', 'Sliter'] },
       { id: 'exercise', type: 'select', label: 'Treningsvaner', options: ['Trener daglig', 'Trener flere ganger i uken', 'Trener ukentlig', 'Trener av og til', 'Trener sjelden', 'Trener ikke'] },
       { id: 'sleep', type: 'select', label: 'Søvnkvalitet', options: ['Sover veldig godt', 'Sover godt', 'Sover ok', 'Sover dårlig', 'Sliter med søvn'] },
-      { id: 'goals', type: 'text', label: 'Har du noen helsemål?', placeholder: 'F.eks. gå ned i vekt, trene mer...' },
+      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
     ]
   },
   { 
@@ -83,7 +83,7 @@ const LIFE_AREAS: LifeArea[] = [
       { id: 'situation', type: 'select', label: 'Økonomisk situasjon', options: ['Veldig god', 'God', 'Stabil', 'Stramt', 'Vanskelig'] },
       { id: 'saving', type: 'yesno', label: 'Sparer du penger regelmessig?' },
       { id: 'debt', type: 'select', label: 'Gjeldssituasjon', options: ['Ingen gjeld', 'Kun boliglån', 'Har noe gjeld', 'Jobber med å betale ned', 'Sliter med gjeld'] },
-      { id: 'goals', type: 'text', label: 'Økonomiske mål', placeholder: 'F.eks. spare til ferie, nedbetale gjeld...' },
+      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
     ]
   },
   { 
@@ -95,7 +95,7 @@ const LIFE_AREAS: LifeArea[] = [
       { id: 'frequency', type: 'select', label: 'Hvor ofte møter du venner?', options: ['Flere ganger i uken', 'Ukentlig', 'Et par ganger i måneden', 'Månedlig', 'Sjelden'] },
       { id: 'quality', type: 'select', label: 'Kvalitet på vennskap', options: ['Har mange nære venner', 'Har noen gode venner', 'Har få men gode venner', 'Ønsker flere venner', 'Føler meg ensom'] },
       { id: 'satisfied', type: 'yesno', label: 'Er du fornøyd med ditt sosiale liv?' },
-      { id: 'goals', type: 'conditional-text', label: 'Hva ønsker du å endre?', placeholder: 'Skriv her...', dependsOn: 'satisfied' },
+      { id: 'goals', type: 'conditional-text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...', dependsOn: 'satisfied' },
     ]
   },
   { 
