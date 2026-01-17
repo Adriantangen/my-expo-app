@@ -639,12 +639,9 @@ export const translations = {
     depressionContent: {
       title: "Depresjon",
       sections: [
-        { heading: "Hva er depresjon?", text: "Depresjon er mer enn å være trist. Det er en tilstand som påvirker hvordan du tenker, føler og fungerer.\n\nOmtrent 1 av 5 vil oppleve depresjon i løpet av livet. Det finnes effektiv behandling." },
-        { heading: "Tristhet vs. depresjon", text: "😢 Tristhet:\n• Normal reaksjon på tap\n• Går over med tid\n• Kan fortsatt glede seg over ting\n\n😔 Depresjon:\n• Varer minst 2 uker\n• Lite gir glede\n• Påvirker evnen til å fungere" },
-        { heading: "Tegn på depresjon", text: "Følelsesmessig:\n• Vedvarende tristhet eller tomhet\n• Mistet interesse for ting du likte\n• Håpløshet\n\nFysisk:\n• Søvnproblemer\n• Konstant tretthet\n• Endret appetitt" },
-        { heading: "Viktig å vite", text: "💚 Det er IKKE din feil - depresjon er en sykdom\n💚 Det kan BEHANDLES - de fleste blir bedre\n💚 Du er IKKE alene\n💚 Det ER håp" },
-        { heading: "Hva kan hjelpe?", text: "🚶 Kom deg ut - selv en kort tur hjelper\n👥 Ikke isoler deg - la andre hjelpe\n🌙 Oppretthold rutiner\n💚 Vær snill mot deg selv" },
-        { heading: "Søk hjelp hvis...", text: "• Symptomene varer mer enn to uker\n• Du har vanskelig for å fungere\n• Du har tanker om å skade deg selv\n\n🆘 Ved akutte tanker om selvmord:\nRing Mental Helse (116 123)\n\nDet er MODIG å be om hjelp." }
+        { heading: "Hva er depresjon?", text: "Depresjon er mer enn å være trist eller ha en dårlig dag. Det er en tilstand som påvirker hvordan du tenker, føler og fungerer. Mens tristhet går over med tid, varer depresjon minst to uker og påvirker evnen til å fungere.\n\nDepresjon er ikke din feil - det er en sykdom som kan behandles effektivt." },
+        { heading: "Tegn på depresjon", text: "Følelsesmessig: Vedvarende tristhet eller tomhetsfølelse, mistet interesse for ting du pleide å like, håpløshet om fremtiden.\n\nFysisk: Søvnproblemer (for mye eller for lite), konstant tretthet, endret appetitt. Mentalt: Konsentrasjonsvansker, negativ selvkritikk, vanskelig å ta beslutninger." },
+        { heading: "Hva kan hjelpe?", text: "Prøv å komme deg ut - selv en kort tur hjelper. Ikke isoler deg, la andre hjelpe deg. Oppretthold rutiner med faste tidspunkter. Vær snill mot deg selv.\n\nSøk hjelp hvis symptomene varer mer enn to uker eller du har tanker om å skade deg selv. Ved akutte tanker om selvmord: Ring Mental Helse (116 123). Det er modig å be om hjelp." }
       ]
     },
     shameContent: {
