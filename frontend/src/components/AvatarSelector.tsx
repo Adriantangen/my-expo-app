@@ -46,19 +46,19 @@ const getAvatarUrl = (seed: string, options: {
   params.append('size', '256');
   params.append('scale', '90');
   
-  if (options.skinColor) params.append('skinColor', options.skinColor.join(','));
-  if (options.hairColor) params.append('hairColor', options.hairColor.join(','));
-  if (options.top) params.append('top', options.top.join(','));
-  if (options.accessories) params.append('accessories', options.accessories.join(','));
+  if (options.skinColor && options.skinColor.length > 0) params.append('skinColor', options.skinColor.join(','));
+  if (options.hairColor && options.hairColor.length > 0) params.append('hairColor', options.hairColor.join(','));
+  if (options.top && options.top.length > 0) params.append('top', options.top.join(','));
+  if (options.accessories && options.accessories.length > 0) params.append('accessories', options.accessories.join(','));
   if (options.accessoriesProbability !== undefined) params.append('accessoriesProbability', options.accessoriesProbability.toString());
-  if (options.facialHair) params.append('facialHair', options.facialHair.join(','));
+  if (options.facialHair && options.facialHair.length > 0) params.append('facialHair', options.facialHair.join(','));
   if (options.facialHairProbability !== undefined) params.append('facialHairProbability', options.facialHairProbability.toString());
-  if (options.clothing) params.append('clothing', options.clothing.join(','));
-  if (options.clothingColor) params.append('clothingColor', options.clothingColor.join(','));
-  if (options.eyes) params.append('eyes', options.eyes.join(','));
-  if (options.eyebrows) params.append('eyebrows', options.eyebrows.join(','));
-  if (options.mouth) params.append('mouth', options.mouth.join(','));
-  if (options.backgroundColor) params.append('backgroundColor', options.backgroundColor.join(','));
+  if (options.clothing && options.clothing.length > 0) params.append('clothing', options.clothing.join(','));
+  if (options.clothingColor && options.clothingColor.length > 0) params.append('clothingColor', options.clothingColor.join(','));
+  if (options.eyes && options.eyes.length > 0) params.append('eyes', options.eyes.join(','));
+  if (options.eyebrows && options.eyebrows.length > 0) params.append('eyebrows', options.eyebrows.join(','));
+  if (options.mouth && options.mouth.length > 0) params.append('mouth', options.mouth.join(','));
+  if (options.backgroundColor && options.backgroundColor.length > 0) params.append('backgroundColor', options.backgroundColor.join(','));
   
   return `https://api.dicebear.com/9.x/avataaars/svg?${params.toString()}`;
 };
