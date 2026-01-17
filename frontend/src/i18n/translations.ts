@@ -623,12 +623,9 @@ export const translations = {
     stressContent: {
       title: "Stress",
       sections: [
-        { heading: "Hva er stress?", text: "Stress er kroppens naturlige respons på press. Litt stress kan være bra - det hjelper deg å være skjerpet.\n\nProblemet oppstår når stresset blir for stort eller varer for lenge." },
-        { heading: "Godt vs. dårlig stress", text: "✅ Godt stress:\n• Kortsiktig og overkommelig\n• Gir energi og motivasjon\n\n❌ Dårlig stress:\n• Langvarig eller overveldende\n• Tapper deg for energi" },
-        { heading: "Tegn på stress", text: "Fysisk:\n• Hodepine, muskelspenninger\n• Søvnproblemer, tretthet\n• Hjertebank, mageproblemer\n\nMentalt:\n• Irritabilitet, konsentrasjonsvansker\n• Konstant bekymring\n• Følelse av å miste kontroll" },
-        { heading: "Slik håndterer du stress", text: "✓ Identifiser stressfaktorene dine\n✓ Prioriter og deleger\n✓ Ta pauser gjennom dagen\n✓ Beveg deg - det reduserer stresshormoner\n✓ Si nei - sett grenser\n✓ Sørg for nok søvn (7-9 timer)" },
-        { heading: "Forebygging", text: "🗓️ God planlegging - bruk kalender\n🧘 Daglige rutiner - fast leggetid\n⚖️ Balanse jobb-fritid\n💚 Gjør ting du liker" },
-        { heading: "Når stress blir for mye", text: "Langvarig stress kan føre til utbrenthet, angst og fysiske plager.\n\nSøk hjelp hvis stresset varer lenge eller du fungerer dårlig i hverdagen." }
+        { heading: "Hva er stress?", text: "Stress er kroppens naturlige respons på press. Litt stress kan faktisk være bra - det hjelper deg å være skjerpet og fokusert. Problemet oppstår når stresset blir for stort eller varer for lenge.\n\nGodt stress er kortsiktig og gir energi. Dårlig stress er langvarig og tapper deg for krefter." },
+        { heading: "Tegn på stress", text: "Fysiske tegn: Hodepine, muskelspenninger, søvnproblemer, tretthet, hjertebank og mageproblemer.\n\nMentale tegn: Irritabilitet, konsentrasjonsvansker, konstant bekymring, følelse av å miste kontroll, og vanskelig å ta beslutninger." },
+        { heading: "Slik håndterer du stress", text: "Identifiser hva som trigger stresset. Prioriter og deleger - du trenger ikke gjøre alt selv. Ta pauser gjennom dagen. Beveg deg - fysisk aktivitet reduserer stresshormoner. Si nei og sett grenser. Sørg for nok søvn (7-9 timer).\n\nSøk hjelp hvis stresset varer lenge eller du fungerer dårlig i hverdagen." }
       ]
     },
     anxietyContent: {
