@@ -13,75 +13,163 @@ import { colors, typography, spacing, borderRadius, shadows } from '../theme';
 
 // Avatar configuration options
 const FACE_COLORS = [
-  { id: 'very_light', color: '#F9C9B6', label: 'Veldig lys' },
-  { id: 'light', color: '#DEB3A3', label: 'Lys' },
-  { id: 'medium', color: '#C68B59', label: 'Medium' },
-  { id: 'tan', color: '#AC6651', label: 'Brun' },
-  { id: 'dark', color: '#754437', label: 'Mørk' },
+  { id: 'very_light', color: '#FFDFC4', label: 'Veldig lys' },
+  { id: 'light1', color: '#F9C9B6', label: 'Lys 1' },
+  { id: 'light2', color: '#F0C8A0', label: 'Lys 2' },
+  { id: 'light_medium', color: '#DEB3A3', label: 'Lys medium' },
+  { id: 'medium1', color: '#D4A57B', label: 'Medium 1' },
+  { id: 'medium2', color: '#C68B59', label: 'Medium 2' },
+  { id: 'tan1', color: '#B07045', label: 'Brun 1' },
+  { id: 'tan2', color: '#AC6651', label: 'Brun 2' },
+  { id: 'dark1', color: '#8D5524', label: 'Mørk 1' },
+  { id: 'dark2', color: '#754437', label: 'Mørk 2' },
+  { id: 'very_dark', color: '#5C3A21', label: 'Veldig mørk' },
 ];
 
 const HAIR_STYLES = [
   { id: 'normal', label: 'Normal' },
   { id: 'thick', label: 'Tykt' },
+  { id: 'curly', label: 'Krøllete' },
+  { id: 'wavy', label: 'Bølget' },
+  { id: 'spiky', label: 'Piggete' },
   { id: 'mohawk', label: 'Mohawk' },
-  { id: 'womanLong', label: 'Langt (kvinne)' },
+  { id: 'buzz', label: 'Snauklipt' },
+  { id: 'bald', label: 'Skallet' },
+  { id: 'womanLong', label: 'Langt' },
+  { id: 'womanCurly', label: 'Langt krøllete' },
+  { id: 'womanBob', label: 'Bob' },
   { id: 'womanShort', label: 'Kort (kvinne)' },
-  { id: 'fonze', label: 'Fonze' },
+  { id: 'ponytail', label: 'Hestehale' },
+  { id: 'pigtails', label: 'Fletter' },
+  { id: 'bangs', label: 'Med pannelugg' },
+  { id: 'fonze', label: 'Retro' },
 ];
 
 const HAIR_COLORS = [
   { id: 'black', color: '#000000', label: 'Svart' },
+  { id: 'darkbrown', color: '#2C1810', label: 'Mørk brun' },
   { id: 'brown', color: '#5C4033', label: 'Brun' },
-  { id: 'blonde', color: '#D4A857', label: 'Blond' },
+  { id: 'lightbrown', color: '#8B6914', label: 'Lys brun' },
+  { id: 'auburn', color: '#922724', label: 'Kastanje' },
+  { id: 'ginger', color: '#B55239', label: 'Ingefær' },
   { id: 'red', color: '#A52A2A', label: 'Rød' },
+  { id: 'strawberry', color: '#C67171', label: 'Jordbær' },
+  { id: 'darkblonde', color: '#9A7B4F', label: 'Mørk blond' },
+  { id: 'blonde', color: '#D4A857', label: 'Blond' },
+  { id: 'lightblonde', color: '#E8D5B5', label: 'Lys blond' },
+  { id: 'platinum', color: '#F5F5DC', label: 'Platina' },
   { id: 'gray', color: '#808080', label: 'Grå' },
+  { id: 'silver', color: '#C0C0C0', label: 'Sølv' },
   { id: 'white', color: '#FFFFFF', label: 'Hvit' },
+  { id: 'blue', color: '#4169E1', label: 'Blå' },
+  { id: 'purple', color: '#800080', label: 'Lilla' },
+  { id: 'pink', color: '#FF69B4', label: 'Rosa' },
+  { id: 'green', color: '#228B22', label: 'Grønn' },
 ];
 
 const EYE_STYLES = [
-  { id: 'circle', label: 'Rund' },
-  { id: 'oval', label: 'Oval' },
+  { id: 'circle', label: 'Runde' },
+  { id: 'oval', label: 'Ovale' },
+  { id: 'almond', label: 'Mandelformet' },
+  { id: 'big', label: 'Store' },
+  { id: 'small', label: 'Små' },
   { id: 'smile', label: 'Smilende' },
-  { id: 'shadow', label: 'Skygge' },
+  { id: 'wink', label: 'Blunker' },
+  { id: 'sleepy', label: 'Trøtte' },
+  { id: 'surprised', label: 'Overrasket' },
+  { id: 'shadow', label: 'Med skygge' },
+];
+
+const EYEBROW_STYLES = [
+  { id: 'normal', label: 'Normal' },
+  { id: 'thick', label: 'Tykke' },
+  { id: 'thin', label: 'Tynne' },
+  { id: 'arched', label: 'Buede' },
+  { id: 'straight', label: 'Rette' },
+  { id: 'angry', label: 'Sinte' },
+  { id: 'worried', label: 'Bekymret' },
+  { id: 'raised', label: 'Hevet' },
 ];
 
 const NOSE_STYLES = [
-  { id: 'short', label: 'Kort' },
-  { id: 'long', label: 'Lang' },
+  { id: 'small', label: 'Liten' },
+  { id: 'medium', label: 'Medium' },
+  { id: 'large', label: 'Stor' },
+  { id: 'pointed', label: 'Spiss' },
   { id: 'round', label: 'Rund' },
+  { id: 'flat', label: 'Flat' },
+  { id: 'long', label: 'Lang' },
+  { id: 'button', label: 'Knappenese' },
 ];
 
 const MOUTH_STYLES = [
-  { id: 'laugh', label: 'Latter' },
   { id: 'smile', label: 'Smil' },
-  { id: 'peace', label: 'Fredelig' },
+  { id: 'bigsmile', label: 'Stort smil' },
+  { id: 'laugh', label: 'Latter' },
+  { id: 'grin', label: 'Glis' },
+  { id: 'teeth', label: 'Med tenner' },
+  { id: 'peace', label: 'Nøytral' },
+  { id: 'serious', label: 'Seriøs' },
+  { id: 'sad', label: 'Trist' },
   { id: 'pucker', label: 'Trutmunn' },
+  { id: 'tongue', label: 'Tunge' },
+  { id: 'surprised', label: 'Overrasket' },
 ];
 
-const EAR_SIZES = [
-  { id: 'small', label: 'Små' },
-  { id: 'big', label: 'Store' },
+const FACIAL_HAIR_STYLES = [
+  { id: 'none', label: 'Ingen' },
+  { id: 'stubble', label: 'Skjeggstubber' },
+  { id: 'light', label: 'Lett skjegg' },
+  { id: 'medium', label: 'Medium skjegg' },
+  { id: 'full', label: 'Fullt skjegg' },
+  { id: 'goatee', label: 'Geitebart' },
+  { id: 'mustache', label: 'Bart' },
+  { id: 'bigmustache', label: 'Stor bart' },
+  { id: 'sideburns', label: 'Kinnskjegg' },
 ];
 
 const GLASSES_STYLES = [
   { id: 'none', label: 'Ingen' },
   { id: 'round', label: 'Runde' },
   { id: 'square', label: 'Firkantede' },
+  { id: 'rectangle', label: 'Rektangel' },
+  { id: 'aviator', label: 'Pilot' },
+  { id: 'cat', label: 'Katteøyne' },
+  { id: 'sunglasses', label: 'Solbriller' },
+  { id: 'reading', label: 'Lesebriller' },
 ];
 
 const SHIRT_STYLES = [
-  { id: 'hopiLow', label: 'Hettegenser' },
-  { id: 'short', label: 'T-skjorte' },
+  { id: 'tshirt', label: 'T-skjorte' },
+  { id: 'vneck', label: 'V-hals' },
   { id: 'polo', label: 'Polo' },
+  { id: 'shirt', label: 'Skjorte' },
+  { id: 'hoodie', label: 'Hettegenser' },
+  { id: 'sweater', label: 'Genser' },
+  { id: 'tank', label: 'Singlet' },
+  { id: 'dress', label: 'Kjole' },
+  { id: 'blazer', label: 'Blazer' },
 ];
 
 const SHIRT_COLORS = [
-  { id: 'blue', color: '#6BD9E9', label: 'Blå' },
-  { id: 'red', color: '#FC909F', label: 'Rød' },
-  { id: 'green', color: '#77311D', label: 'Grønn' },
-  { id: 'purple', color: '#9287FF', label: 'Lilla' },
-  { id: 'yellow', color: '#F4D150', label: 'Gul' },
+  { id: 'black', color: '#1A1A1A', label: 'Svart' },
+  { id: 'darkgray', color: '#404040', label: 'Mørk grå' },
+  { id: 'gray', color: '#808080', label: 'Grå' },
   { id: 'white', color: '#FFFFFF', label: 'Hvit' },
+  { id: 'navy', color: '#000080', label: 'Marine' },
+  { id: 'blue', color: '#4169E1', label: 'Blå' },
+  { id: 'lightblue', color: '#6BD9E9', label: 'Lyseblå' },
+  { id: 'teal', color: '#008080', label: 'Turkis' },
+  { id: 'green', color: '#228B22', label: 'Grønn' },
+  { id: 'olive', color: '#556B2F', label: 'Oliven' },
+  { id: 'yellow', color: '#F4D150', label: 'Gul' },
+  { id: 'orange', color: '#FF8C00', label: 'Oransje' },
+  { id: 'red', color: '#DC143C', label: 'Rød' },
+  { id: 'pink', color: '#FF69B4', label: 'Rosa' },
+  { id: 'purple', color: '#800080', label: 'Lilla' },
+  { id: 'lavender', color: '#E6E6FA', label: 'Lavendel' },
+  { id: 'beige', color: '#F5DEB3', label: 'Beige' },
+  { id: 'brown', color: '#8B4513', label: 'Brun' },
 ];
 
 export interface AvatarConfig {
