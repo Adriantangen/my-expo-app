@@ -135,7 +135,7 @@ const DEFAULT_CONFIG: AvatarConfig = {
 };
 
 export const getAvatarUrlFromConfig = (config: AvatarConfig, size: number = 256): string => {
-  return `https://api.dicebear.com/7.x/avataaars/svg?` +
+  return `https://api.dicebear.com/7.x/avataaars/png?` +
     `skinColor=${config.skin}` +
     `&top=${config.hairStyle}` +
     `&hairColor=${config.hairColor}` +
