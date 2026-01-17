@@ -615,11 +615,9 @@ export const translations = {
     thoughtPatternsContent: {
       title: "Tankemønstre",
       sections: [
-        { heading: "Hva er tankemønstre?", text: "Tankemønstre er automatiske måter du tolker det som skjer. Noen er hjelpsomme, andre er \"tankefeller\" som forsterker vonde følelser.\n\nDet fine er at tankemønstre kan endres når du blir bevisst på dem." },
-        { heading: "Tanke → Følelse", text: "Samme situasjon, ulike tanker, helt forskjellige følelser:\n\nVenn svarer ikke på meldingen:\n• Tanke A: \"Hun er opptatt\" → Rolig\n• Tanke B: \"Hun liker meg ikke\" → Trist/engstelig" },
-        { heading: "Vanlige tankefeller", text: "🔴 Svart-hvitt: \"Hvis ikke perfekt, så mislykket\"\n🔴 Katastrofetenkning: \"Det kommer til å gå galt\"\n🔴 Tankelesning: \"Hun liker meg nok ikke\"\n🔴 \"Bør\"-tanker: \"Jeg burde klare dette\"\n🔴 Overgeneralisering: \"Jeg mislykkes alltid\"" },
-        { heading: "Utfordre tankene", text: "1️⃣ Identifiser tanken - skriv den ned\n2️⃣ Still spørsmål:\n   • Er dette fakta eller tolkning?\n   • Ville jeg sagt dette til en venn?\n   • Finnes andre måter å se det på?\n3️⃣ Finn en mer balansert tanke" },
-        { heading: "Mindfulness", text: "• Tanker er ikke fakta\n• Du er ikke tankene dine\n• Du kan velge hvilke tanker du gir oppmerksomhet\n\n💡 Øvelse: Sitt stille i 5 min. Observer tankene uten å dømme - la dem komme og gå som skyer." }
+        { heading: "Hva er tankemønstre?", text: "Tankemønstre er automatiske måter du tolker det som skjer. Noen er hjelpsomme, andre er \"tankefeller\" som forsterker vonde følelser. Det fine er at tankemønstre kan endres når du blir bevisst på dem.\n\nSamme situasjon kan gi helt ulike følelser avhengig av hvordan du tenker om den. En venn som ikke svarer på meldingen kan tolkes som \"hun er opptatt\" (rolig) eller \"hun liker meg ikke\" (engstelig)." },
+        { heading: "Vanlige tankefeller", text: "Svart-hvitt tenkning: \"Hvis ikke perfekt, så mislykket.\" Katastrofetenkning: \"Det kommer garantert til å gå galt.\" Tankelesning: \"Hun liker meg nok ikke.\" Overgeneralisering: \"Jeg mislykkes alltid.\"\n\nVirkeligheten har mange nyanser, og vi kan ikke vite hva andre tenker." },
+        { heading: "Utfordre tankene", text: "Identifiser tanken og skriv den ned. Still spørsmål: Er dette fakta eller min tolkning? Ville jeg sagt dette til en venn? Finnes det andre måter å se situasjonen på? Finn en mer balansert tanke.\n\nTanker er ikke fakta. Du er ikke tankene dine. Du kan velge hvilke tanker du gir oppmerksomhet." }
       ]
     },
     stressContent: {
