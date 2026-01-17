@@ -120,7 +120,7 @@ const generateAvatars = (): Avatar[] => {
     const hasAccessories = i % 6 === 0;
     
     // Mix of hair with bangs, buns, and long styles
-    const womenHair = ['bangs', 'bunHair', 'long', 'straight', 'curlyBob', 'straightBob', 'froBun', 'sidePart'];
+    const womenHair = ['bangs', 'bunHair', 'straightHair', 'wavyBob', 'curlyBob', 'froBun', 'braids', 'shortHair'];
     
     avatars.push({
       id: `avatar_${idCounter++}`,
