@@ -486,8 +486,11 @@ export default function HomeScreen() {
             <Text style={styles.emptySubtitle}>{t('startFirstReflection')}</Text>
           </View>
         )}
-      </ScrollView>
-    </SafeAreaView>
+            </ScrollView>
+          </SafeAreaView>
+        </LinearGradient>
+      </ImageBackground>
+    </View>
   );
 }
 
