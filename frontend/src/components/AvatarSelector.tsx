@@ -128,19 +128,19 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // PRETTY WOMEN SET 1 (30) - Blonde & light brown hair
+  // PRETTY WOMEN SET 1 (30) - Blonde & light brown hair, smiling
   // ============================================
   const prettyBlondeSeeds = [
-    'cute_anna_ponytail', 'sweet_bella_curls', 'lovely_claire_waves', 
-    'angel_diana_straight', 'beauty_emma_bun', 'princess_fiona_braids',
-    'sunshine_grace_long', 'star_hannah_short', 'dream_iris_bangs',
-    'joy_julia_updo', 'hope_kate_side', 'faith_luna_messy',
-    'love_mia_sleek', 'charm_nina_bob', 'glow_olivia_layered',
-    'shine_petra_wavy', 'sparkle_quinn_curly', 'dazzle_rose_pixie',
-    'twinkle_sara_elegant', 'bloom_tina_casual', 'blossom_uma_chic',
-    'radiant_vera_modern', 'stunning_wendy_classic', 'gorgeous_xena_trendy',
-    'elegant_yara_soft', 'classy_zoe_volume', 'chic_amy_flow',
-    'lovely_beth_bounce', 'sweet_cora_shine', 'pretty_dana_glow'
+    'blonde_smile_anna', 'blonde_cute_bella', 'blonde_sweet_claire', 
+    'blonde_lovely_diana', 'blonde_pretty_emma', 'blonde_fair_fiona',
+    'blonde_nice_grace', 'blonde_dear_hannah', 'blonde_kind_iris',
+    'blonde_warm_julia', 'blonde_soft_kate', 'blonde_gentle_luna',
+    'golden_smile_mia', 'golden_cute_nina', 'golden_sweet_olivia',
+    'golden_lovely_petra', 'golden_pretty_quinn', 'golden_fair_rose',
+    'sunny_smile_sara', 'sunny_cute_tina', 'sunny_sweet_uma',
+    'sunny_lovely_vera', 'sunny_pretty_wendy', 'sunny_fair_xena',
+    'honey_smile_yara', 'honey_cute_zoe', 'honey_sweet_amy',
+    'honey_lovely_beth', 'honey_pretty_cora', 'honey_fair_dana'
   ];
   
   prettyBlondeSeeds.forEach((seed, i) => {
