@@ -165,13 +165,6 @@ export default function SettingsScreen() {
       console.log('Failed to save avatar:', e);
     }
   };
-        },
-        body: JSON.stringify({ avatar_url: newAvatarUrl }),
-      });
-    } catch (e) {
-      console.log('Failed to save avatar:', e);
-    }
-  };
 
   const handleSelectGender = async (selectedGender: string) => {
     setGender(selectedGender);
