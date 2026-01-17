@@ -328,7 +328,7 @@ const generateAvatars = (): Avatar[] => {
         facialHairProbability: hasBeard ? 100 : 0,
         accessories: hasAccessories ? ['prescription01', 'prescription02', 'round'][i % 3] : undefined,
         accessoriesProbability: hasAccessories ? 100 : 0,
-        backgroundColor: 'e8e8e8',
+        backgroundColor: BACKGROUND_COLOR,
       }),
     });
   }
