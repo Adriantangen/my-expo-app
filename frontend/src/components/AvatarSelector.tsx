@@ -64,10 +64,48 @@ const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1', 'da70d6', '8a2be2'
 // Common background
 const BACKGROUND_COLOR = 'e8f4f8';
 
-// Generate all avatars - Total 150
+// Generate all avatars - Total 180
 const generateAvatars = (): Avatar[] => {
   const avatars: Avatar[] = [];
   let idCounter = 1;
+
+  // ============================================
+  // PRETTY WOMEN (30) - Slim face, big eyes, smiling, nice hair
+  // ============================================
+  const prettySeeds = [
+    // Blonde hair - slim, pretty, smiling
+    'pretty_blonde_smile1', 'pretty_blonde_cute2', 'pretty_blonde_sweet3', 
+    'pretty_blonde_lovely4', 'pretty_blonde_angel5', 'pretty_blonde_beauty6',
+    'pretty_blonde_princess7', 'pretty_blonde_sunshine8', 'pretty_blonde_star9',
+    'pretty_blonde_dream10', 'pretty_blonde_grace11', 'pretty_blonde_joy12',
+    'pretty_blonde_hope13', 'pretty_blonde_faith14', 'pretty_blonde_love15',
+    // Dark hair - slim, pretty, smiling  
+    'pretty_dark_smile1', 'pretty_dark_elegant2', 'pretty_dark_chic3',
+    'pretty_dark_classy4', 'pretty_dark_stunning5', 'pretty_dark_gorgeous6',
+    'pretty_dark_radiant7', 'pretty_dark_glow8', 'pretty_dark_shine9',
+    'pretty_dark_sparkle10', 'pretty_dark_dazzle11', 'pretty_dark_glimmer12',
+    'pretty_dark_twinkle13', 'pretty_dark_bloom14', 'pretty_dark_blossom15'
+  ];
+  
+  prettySeeds.forEach((seed, i) => {
+    const isBlonde = i < 15;
+    const hairColor = isBlonde ? BLONDE_HAIR[i % BLONDE_HAIR.length] : BLACK_HAIR[i % BLACK_HAIR.length];
+    const skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinColor, 
+        hairColor,
+        { 
+          earrings: i % 3 === 0,
+          glasses: false,
+        },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
 
   // ============================================
   // GLAM WOMEN (30) - Fashionable with accessories
