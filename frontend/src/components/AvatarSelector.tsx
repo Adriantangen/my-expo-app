@@ -95,10 +95,11 @@ const generateAvatars = (): Avatar[] => {
   // ============================================
 
   // --- SUPER FEMININE AVATAAARS (20) - Big eyes, smile, long hair, blonde/brunette ---
+  // Correct hair style values from schema
   const feminineHairStyles = [
-    'longHairStraight', 'longHairStraight02', 'longHairBigHair', 'longHairCurly', 
-    'longHairCurvy', 'longHairBob', 'longHairMiaWallace', 'longHairStraightStrand',
-    'longHairNotTooLong', 'longHairFroBand'
+    'straight01', 'straight02', 'bigHair', 'curly', 
+    'curvy', 'bob', 'miaWallace', 'straightAndStrand',
+    'longButNotTooLong', 'froBand', 'bun'
   ];
   const feminineEyeStyles = ['happy', 'wink', 'hearts', 'side', 'default'];
   const feminineMouthStyles = ['smile', 'twinkle', 'default'];
