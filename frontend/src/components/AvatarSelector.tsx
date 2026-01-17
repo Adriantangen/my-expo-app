@@ -80,18 +80,18 @@ const generateAvatars = (): Avatar[] => {
 
   // --- SMILING FAVORITE FACE (20) - Extra cute smiling faces ---
   const smilingFaceSeeds = [
-    // Light skin with smile - various hair
-    'smile_cute_girl_blonde1', 'smile_cute_girl_blonde2', 'smile_cute_girl_blonde3',
-    'smile_cute_girl_light1', 'smile_cute_girl_light2',
+    // Light skin with smile - cute names for better results
+    'happy_smile_girl_cute', 'joy_smile_lady_sweet', 'cheerful_smile_woman_pretty',
+    'bright_smile_female_lovely', 'sunny_smile_miss_nice',
     // Medium skin with smile
-    'smile_cute_girl_medium1', 'smile_cute_girl_medium2', 'smile_cute_girl_medium3',
-    'smile_cute_girl_med4', 'smile_cute_girl_med5',
-    // Tan skin with smile
-    'smile_cute_girl_tan1', 'smile_cute_girl_tan2', 'smile_cute_girl_tan3',
-    'smile_cute_girl_tan4', 'smile_cute_girl_tan5',
+    'happy_smile_girl_med', 'joy_smile_lady_tan', 'cheerful_smile_woman_warm',
+    'bright_smile_female_glow', 'sunny_smile_miss_shine',
+    // More variations with pretty seeds
+    'pretty_smile_face_one', 'pretty_smile_face_two', 'pretty_smile_face_three',
+    'pretty_smile_face_four', 'pretty_smile_face_five',
     // Dark skin with smile
-    'smile_cute_girl_dark1', 'smile_cute_girl_dark2', 'smile_cute_girl_dark3',
-    'smile_cute_girl_dark4', 'smile_cute_girl_dark5'
+    'beautiful_smile_dark_one', 'beautiful_smile_dark_two', 'beautiful_smile_dark_three',
+    'gorgeous_smile_dark_one', 'gorgeous_smile_dark_two'
   ];
   
   smilingFaceSeeds.forEach((seed, i) => {
