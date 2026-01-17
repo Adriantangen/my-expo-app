@@ -755,8 +755,8 @@ export default function SettingsScreen() {
         </KeyboardAvoidingView>
       </Modal>
 
-      {/* Avatar Builder Modal */}
-      <AvatarBuilder
+      {/* Avatar Selector Modal */}
+      <AvatarSelector
         visible={showAvatarPicker}
         onClose={() => setShowAvatarPicker(false)}
         onSelectAvatar={handleAvatarSelect}
