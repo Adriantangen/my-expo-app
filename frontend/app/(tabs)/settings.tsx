@@ -759,8 +759,8 @@ export default function SettingsScreen() {
       <AvatarBuilder
         visible={showAvatarPicker}
         onClose={() => setShowAvatarPicker(false)}
-        onSaveAvatar={handleAvatarSave}
-        initialConfig={avatarConfig || undefined}
+        onSelectAvatar={handleAvatarSelect}
+        currentAvatarId={avatarId || undefined}
       />
     </SafeAreaView>
   );
