@@ -94,7 +94,43 @@ const generateAvatars = (): Avatar[] => {
   // SECTION 1: ALL WOMEN (170 total)
   // ============================================
 
-  // --- SMILING FAVORITE FACE (20) - Extra cute smiling faces ---
+  // --- SUPER FEMININE AVATAAARS (20) - Big eyes, smile, long hair, blonde/brunette ---
+  const feminineHairStyles = [
+    'longHairStraight', 'longHairStraight02', 'longHairBigHair', 'longHairCurly', 
+    'longHairCurvy', 'longHairBob', 'longHairMiaWallace', 'longHairStraightStrand',
+    'longHairNotTooLong', 'longHairFroBand'
+  ];
+  const feminineEyeStyles = ['happy', 'wink', 'hearts', 'side', 'default'];
+  const feminineMouthStyles = ['smile', 'twinkle', 'default'];
+  
+  // Skin colors for Avataaars (different format)
+  const avataarsSkinLight = ['ffdbb4', 'edb98a', 'f8d9c4'];
+  const avataarsSkinMed = ['d08b5b', 'ae8b61', 'c9a877'];
+  const avataarsSkinDark = ['614335', '4a312c', '8d5524'];
+  
+  // Hair colors for Avataaars
+  const avataaarsBlonde = ['f2d388', 'e6c466', 'd4a574'];
+  const avataarsBrunette = ['a55728', '724133', '4a220e'];
+  
+  for (let i = 0; i < 20; i++) {
+    const skinArr = i < 10 ? avataarsSkinLight : (i < 15 ? avataarsSkinMed : avataarsSkinDark);
+    const hairArr = i < 12 ? avataaarsBlonde : avataarsBrunette;
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getFeminineAvatarUrl(
+        `feminine_pretty_${i}`,
+        skinArr[i % skinArr.length],
+        hairArr[i % hairArr.length],
+        feminineHairStyles[i % feminineHairStyles.length],
+        feminineEyeStyles[i % feminineEyeStyles.length],
+        feminineMouthStyles[i % feminineMouthStyles.length],
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // --- SMILING FAVORITE FACE (20) - Extra cute smiling faces (Lorelei style) ---
   const smilingFaceSeeds = [
     // Light skin with smile - cute names for better results
     'happy_smile_girl_cute', 'joy_smile_lady_sweet', 'cheerful_smile_woman_pretty',
