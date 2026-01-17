@@ -188,14 +188,14 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // GLAM WOMEN (20) - Fashion colors, accessories
+  // GLAM WOMEN (20) - Fashion colors, pretty faces, no beard
   // ============================================
   const glamSeeds = [
-    'glam_star_pink', 'glam_diva_purple', 'glam_queen_teal', 'glam_icon_coral',
-    'glam_celeb_rose', 'glam_model_violet', 'glam_runway_aqua', 'glam_vogue_magenta',
-    'glam_fashion_blue', 'glam_style_red', 'glam_trend_gold', 'glam_haute_silver',
-    'glam_luxe_bronze', 'glam_elite_copper', 'glam_prime_pearl', 'glam_top_onyx',
-    'glam_ace_ruby', 'glam_best_emerald', 'glam_fine_sapphire', 'glam_rare_diamond'
+    'glam_smile_pink', 'glam_cute_purple', 'glam_sweet_teal', 'glam_lovely_coral',
+    'glam_pretty_rose', 'glam_fair_violet', 'glam_nice_aqua', 'glam_dear_magenta',
+    'glam_kind_blue', 'glam_warm_red', 'glam_soft_gold', 'glam_gentle_silver',
+    'diva_smile_bronze', 'diva_cute_copper', 'diva_sweet_pearl', 'diva_lovely_onyx',
+    'queen_smile_ruby', 'queen_cute_emerald', 'queen_sweet_sapphire', 'queen_lovely_diamond'
   ];
   
   glamSeeds.forEach((seed, i) => {
