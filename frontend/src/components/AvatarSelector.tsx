@@ -89,43 +89,6 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // SECTION 0: BRUKERENS FAVORITT-AVATAR VARIANTER (20) - Vakre mørkhårede kvinner
-  // Lysere hudtoner med mørkt/svart hår, smilende med øredobber
-  // ============================================
-  const favoriteDarkHairSeeds = [
-    // Klassiske elegante - lysest hud
-    'elegant_raven_beauty', 'graceful_midnight_belle', 'charming_onyx_princess',
-    'lovely_jet_maiden', 'sweet_obsidian_angel',
-    // Naturlig vakre - lys/medium hud
-    'natural_dark_wave', 'gentle_black_silk', 'pure_noir_charm',
-    'soft_shadow_grace', 'warm_ebony_star',
-    // Søte og smilende - medium hud
-    'happy_dark_dream', 'joyful_black_rose', 'bright_raven_flower',
-    'cheerful_night_belle', 'sunny_dark_pearl',
-    // Ekstra varianter
-    'serene_ink_beauty', 'calm_coal_princess', 'peaceful_dark_angel',
-    'tender_black_fairy', 'kind_shadow_queen'
-  ];
-  
-  favoriteDarkHairSeeds.forEach((seed, i) => {
-    // Lysere hudtoner - fra lysest til medium
-    const lightSkinTones = ['f8d9c4', 'ffe0bd', 'f5d0c5', 'eac393', 'ffdfc4', 'd5a87c', 'c99e6f', 'ffdbac'];
-    // Mørke hårfarger (svart og mørkbrunt)
-    const darkHairColors = ['1a1a1a', '090806', '2c1810', '000000', '0d0d0d', '1c1c1c', '151515'];
-    
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        lightSkinTones[i % lightSkinTones.length], 
-        darkHairColors[i % darkHairColors.length],
-        { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  // ============================================
   // SECTION 1: SPECIAL UNIQUE WOMEN (50) - Extra special and unique
   // ============================================
   const specialUniqueSeeds = [
