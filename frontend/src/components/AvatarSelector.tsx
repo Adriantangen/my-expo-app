@@ -69,72 +69,44 @@ const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1', 'da70d6', '8a2be2'
 // Common background
 const BACKGROUND_COLOR = 'e8f4f8';
 
-// Generate all avatars - Total 210 (optimized, no duplicates)
+// Generate all avatars - WOMEN first, then MEN, then ELDERLY
 const generateAvatars = (): Avatar[] => {
   const avatars: Avatar[] = [];
   let idCounter = 1;
 
   // ============================================
-  // EXTRA PRETTY WOMEN (50) - Slim face, big eyes, smile, pretty hair
-  // Seeds optimized for feminine, pretty results - version 2
+  // SECTION 1: ALL WOMEN (150 total)
   // ============================================
-  const extraPrettySeeds = [
-    // Smiling beauties with pretty hair (10)
-    'pretty_girl_lily', 'cute_girl_rose', 'sweet_girl_daisy', 
-    'lovely_girl_violet', 'beauty_girl_iris', 'charm_girl_poppy',
-    'grace_girl_jasmine', 'fair_girl_orchid', 'dear_girl_tulip',
-    'nice_girl_lotus',
-    // Elegant ladies (10)
-    'elegant_woman_grace', 'stylish_woman_hope', 'classy_woman_faith',
-    'chic_woman_joy', 'refined_woman_love', 'polished_woman_light',
-    'sophisticated_woman_star', 'cultured_woman_moon', 'graceful_woman_sun',
-    'poised_woman_sky',
-    // Cute feminine (10)
-    'cute_female_pie', 'sweet_female_heart', 'lovely_female_bee',
-    'adorable_female_plum', 'precious_female_cane', 'darling_female_cream',
-    'charming_female_dream', 'delightful_female_cloud', 'enchanting_female_star',
-    'endearing_female_moon',
-    // Pretty princesses (10)
-    'pretty_princess_one', 'pretty_princess_two', 'pretty_princess_three',
-    'pretty_princess_four', 'pretty_princess_five', 'pretty_princess_six',
-    'pretty_princess_seven', 'pretty_princess_eight', 'pretty_princess_nine',
-    'pretty_princess_ten',
-    // Angel faces (10)
-    'angel_girl_face', 'angel_girl_eyes', 'angel_girl_hair',
-    'angel_girl_lips', 'angel_girl_cheeks', 'angel_girl_skin',
-    'angel_girl_look', 'angel_girl_style', 'angel_girl_charm',
-    'angel_girl_grace'
+
+  // --- SUPER FEMININE (30) - Very pretty, long hair, soft features ---
+  const superFeminineSeeds = [
+    'feminine_sarah_long', 'feminine_emma_waves', 'feminine_olivia_curls',
+    'feminine_ava_straight', 'feminine_sophia_soft', 'feminine_isabella_flow',
+    'feminine_mia_gentle', 'feminine_charlotte_sweet', 'feminine_amelia_pretty',
+    'feminine_harper_lovely', 'feminine_evelyn_fair', 'feminine_abigail_grace',
+    'feminine_emily_charm', 'feminine_elizabeth_beauty', 'feminine_sofia_glow',
+    'feminine_ella_shine', 'feminine_madison_bright', 'feminine_scarlett_star',
+    'feminine_victoria_moon', 'feminine_aria_sun', 'feminine_grace_sky',
+    'feminine_chloe_dream', 'feminine_camila_cloud', 'feminine_penelope_light',
+    'feminine_riley_hope', 'feminine_layla_joy', 'feminine_zoey_love',
+    'feminine_nora_faith', 'feminine_lily_rose', 'feminine_eleanor_pearl'
   ];
   
-  extraPrettySeeds.forEach((seed, i) => {
-    // Mix of hair colors: blonde (50%), brown (25%), black (15%), red (10%)
-    let hairArr;
-    if (i < 25) hairArr = BLONDE_HAIR;
-    else if (i < 38) hairArr = BROWN_HAIR;
-    else if (i < 45) hairArr = BLACK_HAIR;
-    else hairArr = RED_HAIR;
-    
-    // Mostly light/medium skin for feminine look
-    let skinArr;
-    if (i < 35) skinArr = LIGHT_SKIN;
-    else if (i < 45) skinArr = MEDIUM_SKIN;
-    else skinArr = DARK_SKIN;
-    
+  superFeminineSeeds.forEach((seed, i) => {
+    const hairArr = i < 15 ? BLONDE_HAIR : (i < 25 ? BROWN_HAIR : BLACK_HAIR);
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
-        skinArr[i % skinArr.length], 
+        LIGHT_SKIN[i % LIGHT_SKIN.length], 
         hairArr[i % hairArr.length],
-        { earrings: i % 2 === 0, noBeard: true },
+        { earrings: true, noBeard: true },
         BACKGROUND_COLOR
       ),
     });
   });
 
-  // ============================================
-  // PRETTY WOMEN SET 1 (30) - Blonde & light brown hair, smiling
-  // ============================================
+  // --- PRETTY BLONDES (30) ---
   const prettyBlondeSeeds = [
     'blonde_smile_anna', 'blonde_cute_bella', 'blonde_sweet_claire', 
     'blonde_lovely_diana', 'blonde_pretty_emma', 'blonde_fair_fiona',
@@ -162,9 +134,7 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
-  // ============================================
-  // PRETTY WOMEN SET 2 (30) - Dark hair, elegant, smiling
-  // ============================================
+  // --- PRETTY BRUNETTES (30) ---
   const prettyDarkSeeds = [
     'brunette_smile_ada', 'brunette_cute_bianca', 'brunette_sweet_carmen',
     'brunette_lovely_delia', 'brunette_pretty_elisa', 'brunette_fair_flora',
@@ -192,9 +162,7 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
-  // ============================================
-  // GLAM WOMEN (20) - Fashion colors, pretty faces, no beard
-  // ============================================
+  // --- GLAM WOMEN (20) - Fashion hair colors ---
   const glamSeeds = [
     'glam_smile_pink', 'glam_cute_purple', 'glam_sweet_teal', 'glam_lovely_coral',
     'glam_pretty_rose', 'glam_fair_violet', 'glam_nice_aqua', 'glam_dear_magenta',
@@ -217,9 +185,7 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
-  // ============================================
-  // WOMEN - DARK SKIN (20) - Beautiful, feminine, smiling
-  // ============================================
+  // --- WOMEN DARK SKIN (20) ---
   const womenDarkSeeds = [
     'beauty_smile_amara', 'queen_cute_binta', 'star_sweet_chiamaka', 'shine_lovely_dalia', 'grace_pretty_ebony',
     'light_fair_fatima', 'divine_nice_gia', 'moon_dear_halima', 'faith_kind_imani', 'flower_warm_jasmine',
@@ -235,15 +201,43 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         DARK_SKIN[i % DARK_SKIN.length], 
         hairArr[i % hairArr.length],
-        { earrings: i % 2 === 0, glasses: i % 6 === 0, noBeard: true },
+        { earrings: i % 2 === 0, noBeard: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // --- EXTRA FEMININE (20) - More variety ---
+  const extraFeminineSeeds = [
+    'girl_aurora_pretty', 'girl_belle_cute', 'girl_cinderella_sweet',
+    'girl_daisy_lovely', 'girl_elsa_fair', 'girl_fiona_nice',
+    'girl_giselle_dear', 'girl_heidi_kind', 'girl_ivy_warm',
+    'girl_jade_soft', 'girl_katy_gentle', 'girl_leia_charm',
+    'girl_maria_beauty', 'girl_nancy_glow', 'girl_ophelia_shine',
+    'girl_princess_bright', 'girl_queenie_star', 'girl_rapunzel_moon',
+    'girl_snow_sun', 'girl_tiana_sky'
+  ];
+  
+  extraFeminineSeeds.forEach((seed, i) => {
+    const hairArr = i < 10 ? BLONDE_HAIR : (i < 15 ? BROWN_HAIR : RED_HAIR);
+    const skinArr = i < 15 ? LIGHT_SKIN : MEDIUM_SKIN;
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinArr[i % skinArr.length], 
+        hairArr[i % hairArr.length],
+        { earrings: true, noBeard: true },
         BACKGROUND_COLOR
       ),
     });
   });
 
   // ============================================
-  // MEN - LIGHT SKIN (25)
+  // SECTION 2: ALL MEN (40 total)
   // ============================================
+
+  // --- MEN LIGHT SKIN (25) ---
   const menLightSeeds = [
     'guy_alex', 'dude_ben', 'man_carl', 'male_dan', 'he_erik',
     'him_finn', 'mr_george', 'sir_hans', 'fellow_igor', 'chap_jake',
@@ -266,9 +260,7 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
-  // ============================================
-  // MEN - DARK SKIN (15)
-  // ============================================
+  // --- MEN DARK SKIN (15) ---
   const menDarkSeeds = [
     'king_abdul', 'blessed_bakari', 'gift_chioke', 'wealth_darius', 'god_emmanuel',
     'free_frank', 'spear_gerald', 'wise_hakeem', 'salvation_isaiah', 'handsome_jamal',
@@ -289,7 +281,7 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // ELDERLY (20) - Gray hair, wisdom
+  // SECTION 3: ELDERLY (20 total)
   // ============================================
   const elderlySeeds = [
     'wise_grandma_agatha', 'kind_grandpa_albert', 'sweet_nana_betty', 'gentle_papa_charles',
