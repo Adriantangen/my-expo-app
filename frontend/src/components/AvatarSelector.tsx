@@ -166,10 +166,6 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'man_ex9', seed: 'Adrian', style: 'avataaars' },
   { id: 'man_ex10', seed: 'Victor', style: 'avataaars' },
 ];
-  { id: 'fun6', seed: 'Rainbow', style: 'avataaars' },
-  { id: 'fun7', seed: 'Breeze', style: 'avataaars' },
-  { id: 'fun8', seed: 'Wave', style: 'avataaars' },
-];
 
 const getAvatarUrl = (avatar: AvatarStyle, size: number = 64) => {
   // Use SVG format for much faster loading (smaller file size than PNG)
