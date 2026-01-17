@@ -8,9 +8,9 @@ import {
   ScrollView,
   Animated,
   Dimensions,
+  Platform,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { Audio } from 'expo-av';
 import { colors, typography, spacing, borderRadius, shadows } from '../theme';
 
 const { height: SCREEN_HEIGHT } = Dimensions.get('window');
@@ -95,11 +95,12 @@ interface AmbientSoundPlayerProps {
 
 export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlayerProps) {
   const [modalVisible, setModalVisible] = useState(false);
-  const [currentSound, setCurrentSound] = useState<Audio.Sound | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTrack, setCurrentTrack] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const pulseAnim = useRef(new Animated.Value(1)).current;
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const expoSoundRef = useRef<any>(null);
 
   // Pulse animation when playing
   useEffect(() => {
@@ -125,56 +126,91 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
     }
   }, [isPlaying]);
 
-  // Cleanup sound on unmount
+  // Cleanup on unmount
   useEffect(() => {
     return () => {
-      if (currentSound) {
-        currentSound.unloadAsync();
+      if (Platform.OS === 'web' && audioRef.current) {
+        audioRef.current.pause();
+        audioRef.current = null;
+      }
+      if (expoSoundRef.current) {
+        expoSoundRef.current.unloadAsync?.();
       }
     };
-  }, [currentSound]);
+  }, []);
 
   const playSound = async (track: typeof AMBIENT_SOUNDS[0]) => {
     try {
       setIsLoading(true);
       
       // Stop current sound if playing
-      if (currentSound) {
-        await currentSound.stopAsync();
-        await currentSound.unloadAsync();
+      await stopSound();
+
+      if (Platform.OS === 'web') {
+        // Use HTML5 Audio for web
+        const audio = new Audio(track.url);
+        audio.loop = true;
+        audio.volume = 0.6;
+        
+        audio.oncanplaythrough = () => {
+          audio.play().then(() => {
+            setIsPlaying(true);
+            setIsLoading(false);
+            setModalVisible(false);
+          }).catch(err => {
+            console.log('Playback error:', err);
+            setIsLoading(false);
+          });
+        };
+        
+        audio.onerror = (e) => {
+          console.log('Audio error:', e);
+          setIsLoading(false);
+        };
+        
+        audio.onended = () => {
+          if (!audio.loop) {
+            setIsPlaying(false);
+          }
+        };
+        
+        audioRef.current = audio;
+        audio.load();
+      } else {
+        // Use expo-av for native
+        const { Audio } = await import('expo-av');
+        
+        await Audio.setAudioModeAsync({
+          allowsRecordingIOS: false,
+          staysActiveInBackground: true,
+          playsInSilentModeIOS: true,
+          shouldDuckAndroid: true,
+          playThroughEarpieceAndroid: false,
+        });
+
+        const { sound } = await Audio.Sound.createAsync(
+          { uri: track.url },
+          { 
+            shouldPlay: true, 
+            isLooping: true,
+            volume: 0.6,
+          }
+        );
+
+        expoSoundRef.current = sound;
+        
+        sound.setOnPlaybackStatusUpdate((status: any) => {
+          if (status.isLoaded) {
+            setIsPlaying(status.isPlaying);
+          }
+        });
+        
+        setIsLoading(false);
+        setModalVisible(false);
       }
 
-      // Configure audio mode
-      await Audio.setAudioModeAsync({
-        allowsRecordingIOS: false,
-        staysActiveInBackground: true,
-        playsInSilentModeIOS: true,
-        shouldDuckAndroid: true,
-        playThroughEarpieceAndroid: false,
-      });
-
-      // Load and play new sound
-      const { sound } = await Audio.Sound.createAsync(
-        { uri: track.url },
-        { 
-          shouldPlay: true, 
-          isLooping: true,
-          volume: 0.6,
-        }
-      );
-
-      setCurrentSound(sound);
       setCurrentTrack(track.id);
       setIsPlaying(true);
-      setIsLoading(false);
-      setModalVisible(false);
-
-      // Handle playback status updates
-      sound.setOnPlaybackStatusUpdate((status) => {
-        if (status.isLoaded) {
-          setIsPlaying(status.isPlaying);
-        }
-      });
     } catch (error) {
       console.log('Error playing sound:', error);
       setIsLoading(false);
@@ -182,22 +218,43 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
   };
 
   const stopSound = async () => {
-    if (currentSound) {
-      await currentSound.stopAsync();
-      await currentSound.unloadAsync();
-      setCurrentSound(null);
+    try {
+      if (Platform.OS === 'web' && audioRef.current) {
+        audioRef.current.pause();
+        audioRef.current.currentTime = 0;
+        audioRef.current = null;
+      }
+      if (expoSoundRef.current) {
+        await expoSoundRef.current.stopAsync?.();
+        await expoSoundRef.current.unloadAsync?.();
+        expoSoundRef.current = null;
+      }
       setCurrentTrack(null);
       setIsPlaying(false);
+    } catch (error) {
+      console.log('Error stopping sound:', error);
     }
   };
 
   const togglePlayPause = async () => {
-    if (currentSound) {
-      if (isPlaying) {
-        await currentSound.pauseAsync();
-      } else {
-        await currentSound.playAsync();
+    try {
+      if (Platform.OS === 'web' && audioRef.current) {
+        if (isPlaying) {
+          audioRef.current.pause();
+          setIsPlaying(false);
+        } else {
+          await audioRef.current.play();
+          setIsPlaying(true);
+        }
+      } else if (expoSoundRef.current) {
+        if (isPlaying) {
+          await expoSoundRef.current.pauseAsync?.();
+        } else {
+          await expoSoundRef.current.playAsync?.();
+        }
       }
+    } catch (error) {
+      console.log('Error toggling playback:', error);
     }
   };
 
@@ -222,11 +279,6 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
           {isPlaying ? (
             <View style={styles.playingIndicator}>
               <Ionicons name="musical-notes" size={20} color="#fff" />
-              <View style={styles.soundBars}>
-                <Animated.View style={[styles.soundBar, styles.soundBar1]} />
-                <Animated.View style={[styles.soundBar, styles.soundBar2]} />
-                <Animated.View style={[styles.soundBar, styles.soundBar3]} />
-              </View>
             </View>
           ) : (
             <Ionicons name="musical-notes-outline" size={22} color="#fff" />
@@ -309,7 +361,9 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
                     </Text>
                     <Text style={styles.soundDescription}>{track.description}</Text>
                   </View>
-                  {currentTrack === track.id && isPlaying ? (
+                  {isLoading && currentTrack === track.id ? (
+                    <Text style={styles.loadingText}>...</Text>
+                  ) : currentTrack === track.id && isPlaying ? (
                     <View style={styles.playingBadge}>
                       <Ionicons name="volume-high" size={18} color="#fff" />
                     </View>
@@ -355,27 +409,6 @@ const styles = StyleSheet.create({
   playingIndicator: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 4,
-  },
-  soundBars: {
-    flexDirection: 'row',
-    alignItems: 'flex-end',
-    height: 16,
-    gap: 2,
-  },
-  soundBar: {
-    width: 3,
-    backgroundColor: '#fff',
-    borderRadius: 2,
-  },
-  soundBar1: {
-    height: 8,
-  },
-  soundBar2: {
-    height: 14,
-  },
-  soundBar3: {
-    height: 10,
   },
   modalOverlay: {
     flex: 1,
@@ -495,6 +528,10 @@ const styles = StyleSheet.create({
     backgroundColor: colors.accent.primary,
     justifyContent: 'center',
     alignItems: 'center',
+  },
+  loadingText: {
+    fontSize: 20,
+    color: colors.text.tertiary,
   },
   closeButton: {
     marginHorizontal: spacing.lg,
