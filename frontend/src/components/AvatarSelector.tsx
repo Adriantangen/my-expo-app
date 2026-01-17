@@ -145,7 +145,7 @@ const generateAvatars = (): Avatar[] => {
     const hairColorArr = i < 10 ? BLACK_HAIR : BROWN_HAIR;
     const hasAccessories = i % 5 === 0;
     
-    const womenHair = ['bangs', 'bunHair', 'long', 'froBun', 'curlyBob', 'straight', 'straightBob'];
+    const womenHairDark = ['bangs', 'bunHair', 'straightHair', 'froBun', 'curlyBob', 'wavyBob', 'braids'];
     
     avatars.push({
       id: `avatar_${idCounter++}`,
