@@ -28,7 +28,6 @@ interface TopicContent {
   }[];
 }
 
-// Topic definitions (visual only - content comes from translations)
 const TOPICS: Topic[] = [
   { id: 'selfEsteem', key: 'selfEsteem', icon: 'star', color: '#F5B041' },
   { id: 'coping', key: 'coping', icon: 'shield-checkmark', color: '#7B9E87' },
@@ -43,18 +42,11 @@ export default function UnderstandingScreen() {
   const router = useRouter();
   const [selectedTopic, setSelectedTopic] = useState<Topic | null>(null);
 
-  // Get topic content from translations
   const getTopicContent = (topicId: string): TopicContent => {
     const content = t(`${topicId}Content`, { returnObjects: true });
-    
-    // Fallback if translation not found
     if (typeof content === 'string' || !content) {
-      return {
-        title: t(topicId),
-        sections: [{ heading: '', text: '' }]
-      };
+      return { title: t(topicId), sections: [{ heading: '', text: '' }] };
     }
-    
     return content as TopicContent;
   };
 
@@ -65,20 +57,18 @@ export default function UnderstandingScreen() {
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
       >
-        {/* Header */}
         <View style={styles.header}>
           <Text style={styles.title}>{t('understanding')}</Text>
           <Text style={styles.subtitle}>{t('learnAboutMentalHealth')}</Text>
         </View>
 
-        {/* Games Banner */}
         <TouchableOpacity 
           style={styles.gamesBanner}
           onPress={() => router.push('/games')}
           activeOpacity={0.8}
         >
           <View style={styles.gamesIcon}>
-            <Text style={styles.gamesEmoji}>🎮</Text>
+            <Ionicons name="game-controller" size={24} color="#4A90D9" />
           </View>
           <View style={styles.gamesContent}>
             <Text style={styles.gamesTitle}>{t('learningGames')}</Text>
@@ -87,7 +77,6 @@ export default function UnderstandingScreen() {
           <Ionicons name="chevron-forward" size={24} color={colors.accent.primary} />
         </TouchableOpacity>
 
-        {/* Topics Grid */}
         <View style={styles.topicsGrid}>
           {TOPICS.map((topic) => (
             <TouchableOpacity
@@ -108,14 +97,13 @@ export default function UnderstandingScreen() {
           ))}
         </View>
 
-        {/* Info Box */}
         <View style={styles.infoBox}>
           <Ionicons name="information-circle" size={20} color={colors.accent.primary} />
           <Text style={styles.infoText}>{t('understandingDisclaimer')}</Text>
         </View>
       </ScrollView>
 
-      {/* Topic Detail Modal - Improved Design */}
+      {/* Classic Modal Design */}
       <Modal
         visible={selectedTopic !== null}
         animationType="slide"
@@ -125,52 +113,32 @@ export default function UnderstandingScreen() {
         <SafeAreaView style={styles.modalContainer}>
           {selectedTopic && (
             <>
-              {/* Modal Header - Cleaner */}
-              <View style={[styles.modalHeader, { borderBottomColor: `${selectedTopic.color}30` }]}>
+              <View style={styles.modalHeader}>
                 <TouchableOpacity
                   style={styles.closeButton}
                   onPress={() => setSelectedTopic(null)}
                 >
                   <Ionicons name="close" size={24} color={colors.text.primary} />
                 </TouchableOpacity>
-                <View style={styles.modalHeaderCenter}>
-                  <View style={[styles.modalIcon, { backgroundColor: `${selectedTopic.color}15` }]}>
-                    <Ionicons name={selectedTopic.icon as any} size={22} color={selectedTopic.color} />
-                  </View>
-                  <Text style={styles.modalTitle}>{getTopicContent(selectedTopic.id).title}</Text>
-                </View>
+                <Text style={styles.modalTitle}>{getTopicContent(selectedTopic.id).title}</Text>
                 <View style={{ width: 44 }} />
               </View>
 
-              {/* Modal Content - Cards Style */}
               <ScrollView
                 style={styles.modalScroll}
                 contentContainerStyle={styles.modalContent}
                 showsVerticalScrollIndicator={false}
               >
                 {getTopicContent(selectedTopic.id).sections.map((section, index) => (
-                  <View 
-                    key={index} 
-                    style={[
-                      styles.sectionCard,
-                      index === 0 && { borderLeftColor: selectedTopic.color }
-                    ]}
-                  >
-                    <View style={styles.sectionHeader}>
-                      <View style={[styles.sectionNumber, { backgroundColor: `${selectedTopic.color}15` }]}>
-                        <Text style={[styles.sectionNumberText, { color: selectedTopic.color }]}>
-                          {index + 1}
-                        </Text>
-                      </View>
+                  <View key={index} style={styles.section}>
+                    {section.heading && (
                       <Text style={styles.sectionHeading}>{section.heading}</Text>
-                    </View>
+                    )}
                     <Text style={styles.sectionText}>{section.text}</Text>
                   </View>
                 ))}
 
-                {/* Seek Help Reminder */}
                 <View style={styles.helpReminder}>
-                  <Ionicons name="heart" size={18} color="#E57373" />
                   <Text style={styles.helpReminderText}>{t('seekHelpIfNeeded')}</Text>
                 </View>
               </ScrollView>
@@ -226,9 +194,6 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: spacing.md,
-  },
-  gamesEmoji: {
-    fontSize: 24,
   },
   gamesContent: {
     flex: 1,
@@ -293,10 +258,10 @@ const styles = StyleSheet.create({
     color: colors.text.secondary,
     lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
-  // Modal Styles - Improved
+  // Classic Modal Styles
   modalContainer: {
     flex: 1,
-    backgroundColor: '#F8F9FA',
+    backgroundColor: colors.background.primary,
   },
   modalHeader: {
     flexDirection: 'row',
@@ -304,24 +269,12 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingVertical: spacing.md,
     paddingHorizontal: spacing.md,
-    backgroundColor: colors.background.card,
-    borderBottomWidth: 2,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.ui.border,
   },
   closeButton: {
     width: 44,
     height: 44,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  modalHeaderCenter: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.sm,
-  },
-  modalIcon: {
-    width: 36,
-    height: 36,
-    borderRadius: borderRadius.md,
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -334,59 +287,34 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   modalContent: {
-    padding: spacing.md,
+    padding: spacing.lg,
     paddingBottom: spacing['3xl'],
   },
-  // Section Cards
-  sectionCard: {
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    marginBottom: spacing.md,
-    borderLeftWidth: 4,
-    borderLeftColor: colors.ui.border,
-    ...shadows.sm,
-  },
-  sectionHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginBottom: spacing.sm,
-  },
-  sectionNumber: {
-    width: 28,
-    height: 28,
-    borderRadius: 14,
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginRight: spacing.sm,
-  },
-  sectionNumberText: {
-    fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.bold,
+  section: {
+    marginBottom: spacing.xl,
   },
   sectionHeading: {
-    flex: 1,
     fontSize: typography.sizes.base,
     fontWeight: typography.weights.semibold,
     color: colors.text.primary,
+    marginBottom: spacing.sm,
   },
   sectionText: {
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
-    lineHeight: typography.sizes.sm * 1.6,
+    lineHeight: typography.sizes.sm * 1.7,
   },
   helpReminder: {
-    flexDirection: 'row',
-    alignItems: 'center',
     backgroundColor: '#FFF5F5',
     borderRadius: borderRadius.md,
-    padding: spacing.md,
-    marginTop: spacing.sm,
+    padding: spacing.base,
+    marginTop: spacing.md,
+    borderLeftWidth: 3,
+    borderLeftColor: '#E57373',
   },
   helpReminderText: {
-    flex: 1,
-    marginLeft: spacing.sm,
     fontSize: typography.sizes.sm,
     color: colors.text.primary,
+    lineHeight: typography.sizes.sm * 1.5,
   },
 });
