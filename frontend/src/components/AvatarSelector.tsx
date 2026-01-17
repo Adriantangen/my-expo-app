@@ -158,19 +158,19 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // PRETTY WOMEN SET 2 (30) - Dark hair, elegant styles
+  // PRETTY WOMEN SET 2 (30) - Dark hair, elegant, smiling
   // ============================================
   const prettyDarkSeeds = [
-    'elegant_ada_long', 'sophisticated_bianca_waves', 'refined_carmen_curls',
-    'polished_delia_straight', 'graceful_elisa_bun', 'poised_flora_braids',
-    'cultured_gina_updo', 'stylish_helena_bob', 'tasteful_ida_bangs',
-    'classy_jasmine_sleek', 'chic_kira_layered', 'smart_lana_pixie',
-    'sharp_maya_modern', 'neat_nadia_classic', 'trim_ora_trendy',
-    'fine_pia_soft', 'dainty_queen_volume', 'delicate_rita_flow',
-    'exquisite_sonia_bounce', 'lovely_tara_shine', 'fair_ursula_glow',
-    'comely_viola_elegant', 'bonny_willa_chic', 'handsome_xyla_style',
-    'fetching_yolanda_grace', 'winsome_zelda_poise', 'alluring_abby_charm',
-    'captivating_brooke_allure', 'enchanting_cleo_magic', 'bewitching_daphne_spell'
+    'brunette_smile_ada', 'brunette_cute_bianca', 'brunette_sweet_carmen',
+    'brunette_lovely_delia', 'brunette_pretty_elisa', 'brunette_fair_flora',
+    'brunette_nice_gina', 'brunette_dear_helena', 'brunette_kind_ida',
+    'brunette_warm_jasmine', 'brunette_soft_kira', 'brunette_gentle_lana',
+    'raven_smile_maya', 'raven_cute_nadia', 'raven_sweet_ora',
+    'raven_lovely_pia', 'raven_pretty_queen', 'raven_fair_rita',
+    'dark_smile_sonia', 'dark_cute_tara', 'dark_sweet_ursula',
+    'dark_lovely_viola', 'dark_pretty_willa', 'dark_fair_xyla',
+    'ebony_smile_yolanda', 'ebony_cute_zelda', 'ebony_sweet_abby',
+    'ebony_lovely_brooke', 'ebony_pretty_cleo', 'ebony_fair_daphne'
   ];
   
   prettyDarkSeeds.forEach((seed, i) => {
