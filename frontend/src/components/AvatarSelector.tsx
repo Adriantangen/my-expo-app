@@ -70,48 +70,49 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // EXTRA PRETTY WOMEN (50) - Beautiful unique styles with variety
+  // EXTRA PRETTY WOMEN (50) - Slim face, big eyes, smile, pretty hair
+  // Seeds optimized for feminine, pretty results
   // ============================================
   const extraPrettySeeds = [
-    // Romantic flowing styles (10)
-    'romantic_aurora_flow', 'dreamy_belle_cascade', 'magical_celeste_waves',
-    'fairy_delilah_soft', 'princess_elara_shine', 'angel_freya_glow',
-    'goddess_giselle_radiance', 'muse_hailey_grace', 'siren_isla_charm',
-    'enchant_juliet_beauty',
-    // Modern chic styles (10)
-    'trendy_kaia_sleek', 'fashion_layla_bob', 'style_madison_layers',
-    'vogue_natalie_modern', 'chic_ophelia_cut', 'runway_penelope_edge',
-    'model_quinn_sharp', 'elite_rebecca_polish', 'prime_sienna_class',
-    'luxe_tatum_finesse',
-    // Soft feminine styles (10)
-    'gentle_ulani_soft', 'sweet_vienna_flow', 'tender_willow_wave',
-    'kind_xiomara_curl', 'warm_yasmin_bounce', 'pure_zara_shine',
-    'soft_aaliyah_dream', 'calm_briella_peace', 'serene_camila_gentle',
-    'quiet_dahlia_grace',
-    // Bold confident styles (10)
-    'bold_esmeralda_power', 'strong_faye_fierce', 'brave_gemma_bold',
-    'fierce_harlow_strike', 'power_ivy_impact', 'force_juno_strength',
-    'might_kenna_energy', 'valor_leona_fire', 'spirit_marina_spark',
-    'soul_nova_blaze',
-    // Elegant sophisticated (10)
-    'regal_octavia_royal', 'noble_pearl_elegant', 'grand_quinn_stately',
-    'majestic_rosalie_fine', 'royal_scarlett_poise', 'queen_tatiana_majesty',
-    'empress_valentina_grace', 'lady_wren_dignity', 'duchess_ximena_class',
-    'countess_yolanda_style'
+    // Smiling beauties with pretty hair (10)
+    'smile_lily_pretty', 'happy_rose_cute', 'joy_daisy_sweet', 
+    'glow_violet_lovely', 'shine_iris_beauty', 'spark_poppy_charm',
+    'beam_jasmine_grace', 'bright_orchid_fair', 'sunny_tulip_dear',
+    'warm_lotus_nice',
+    // Elegant ladies (10)
+    'lady_grace_smile', 'miss_hope_glow', 'dame_faith_shine',
+    'madam_joy_beam', 'belle_love_bright', 'femme_light_warm',
+    'donna_star_sweet', 'frau_moon_cute', 'senora_sun_pretty',
+    'signorina_sky_lovely',
+    // Cute feminine (10)
+    'cutie_pie_smile', 'sweetie_heart_glow', 'honey_bee_shine',
+    'sugar_plum_beam', 'candy_cane_bright', 'cookie_cream_warm',
+    'cupcake_dream_sweet', 'muffin_cloud_cute', 'brownie_star_pretty',
+    'truffle_moon_lovely',
+    // Pretty princesses (10)
+    'princess_smile_one', 'princess_glow_two', 'princess_shine_three',
+    'princess_beam_four', 'princess_bright_five', 'princess_warm_six',
+    'princess_sweet_seven', 'princess_cute_eight', 'princess_pretty_nine',
+    'princess_lovely_ten',
+    // Angel faces (10)
+    'angel_face_smile', 'angel_eyes_glow', 'angel_hair_shine',
+    'angel_lips_beam', 'angel_cheeks_bright', 'angel_skin_warm',
+    'angel_look_sweet', 'angel_style_cute', 'angel_charm_pretty',
+    'angel_grace_lovely'
   ];
   
   extraPrettySeeds.forEach((seed, i) => {
-    // Mix of hair colors: blonde (40%), brown (30%), black (20%), red (10%)
+    // Mix of hair colors: blonde (50%), brown (25%), black (15%), red (10%)
     let hairArr;
-    if (i < 20) hairArr = BLONDE_HAIR;
-    else if (i < 35) hairArr = BROWN_HAIR;
+    if (i < 25) hairArr = BLONDE_HAIR;
+    else if (i < 38) hairArr = BROWN_HAIR;
     else if (i < 45) hairArr = BLACK_HAIR;
     else hairArr = RED_HAIR;
     
-    // Mix of skin tones
+    // Mostly light/medium skin for feminine look
     let skinArr;
-    if (i < 30) skinArr = LIGHT_SKIN;
-    else if (i < 42) skinArr = MEDIUM_SKIN;
+    if (i < 35) skinArr = LIGHT_SKIN;
+    else if (i < 45) skinArr = MEDIUM_SKIN;
     else skinArr = DARK_SKIN;
     
     avatars.push({
@@ -120,7 +121,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinArr[i % skinArr.length], 
         hairArr[i % hairArr.length],
-        { earrings: i % 2 === 0, glasses: i % 10 === 0 },
+        { earrings: i % 2 === 0 },
         BACKGROUND_COLOR
       ),
     });
