@@ -107,11 +107,11 @@ const generateAvatars = (): Avatar[] => {
     'tender_black_fairy', 'kind_shadow_queen'
   ];
   
-  favoritePonytailSeeds.forEach((seed, i) => {
-    // Lysere hudtoner
-    const lightSkinTones = ['f8d9c4', 'ffe0bd', 'f5d0c5', 'eac393', 'ffdfc4', 'd5a87c', 'c99e6f'];
-    // Mørke hårfarger (mørkere enn originalen)
-    const darkHairColors = ['1a1a1a', '090806', '2c1810', '000000', '1c1c1c', '0a0a0a', '151515'];
+  favoriteDarkHairSeeds.forEach((seed, i) => {
+    // Lysere hudtoner - fra lysest til medium
+    const lightSkinTones = ['f8d9c4', 'ffe0bd', 'f5d0c5', 'eac393', 'ffdfc4', 'd5a87c', 'c99e6f', 'ffdbac'];
+    // Mørke hårfarger (svart og mørkbrunt)
+    const darkHairColors = ['1a1a1a', '090806', '2c1810', '000000', '0d0d0d', '1c1c1c', '151515'];
     
     avatars.push({
       id: `avatar_${idCounter++}`,
