@@ -221,10 +221,10 @@ const generateAvatars = (): Avatar[] => {
   }
 
   // ============================================
-  // WOMEN - DARK SKIN (15) - more ponytails
+  // WOMEN - DARK SKIN (15) - ponytails with side bangs
   // ============================================
   for (let i = 0; i < 15; i++) {
-    const seed = `woman_dark_${i}_v2`;
+    const seed = `woman_dark_${i}_v3`;
     const hairColorArr = i < 10 ? BLACK_HAIR : BROWN_HAIR;
     const hasAccessories = i % 6 === 0;
     
@@ -233,7 +233,7 @@ const generateAvatars = (): Avatar[] => {
       url: getAvatarUrl(seed, {
         skinColor: DARK_SKIN[i % DARK_SKIN.length],
         hairColor: hairColorArr[i % hairColorArr.length],
-        top: femaleTopsWithPonytail[i % femaleTopsWithPonytail.length],
+        top: femaleTopsWithSideBangs[i % femaleTopsWithSideBangs.length],
         eyes: EYES[i % EYES.length],
         eyebrows: EYEBROWS[i % EYEBROWS.length],
         mouth: MOUTHS[i % MOUTHS.length],
