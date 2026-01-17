@@ -367,7 +367,7 @@ export default function GamesScreen() {
             <>
               {/* Game Header */}
               <View style={styles.gameHeader}>
-                <TouchableOpacity onPress={closeGame}>
+                <TouchableOpacity onPress={closeGame} style={styles.headerButton}>
                   <Ionicons name="close" size={24} color={colors.text.primary} />
                 </TouchableOpacity>
                 <View style={styles.progressIndicator}>
@@ -386,10 +386,17 @@ export default function GamesScreen() {
                     />
                   </View>
                 </View>
-                <View style={styles.scoreDisplay}>
-                  <Ionicons name="star" size={18} color={colors.accent.warm} />
-                  <Text style={styles.scoreText}>{score}</Text>
-                </View>
+                <TouchableOpacity 
+                  onPress={() => {
+                    if (currentQuestion > 0 && selectedAnswer === null) {
+                      setCurrentQuestion(currentQuestion - 1);
+                    }
+                  }}
+                  style={[styles.headerButton, { opacity: currentQuestion > 0 && selectedAnswer === null ? 1 : 0.3 }]}
+                  disabled={currentQuestion === 0 || selectedAnswer !== null}
+                >
+                  <Ionicons name="arrow-back" size={22} color={colors.text.primary} />
+                </TouchableOpacity>
               </View>
 
               {/* Question */}
