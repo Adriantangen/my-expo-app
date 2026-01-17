@@ -23,8 +23,8 @@ import { LinearGradient } from 'expo-linear-gradient';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
-// Zen nature background
-const ZEN_BACKGROUND = 'https://images.unsplash.com/photo-1716533513961-c4d1787ed0e5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxjYWxtJTIwbWlzdHxlbnwwfHx8Ymx1ZXwxNzY4Njg2Mjg4fDA&ixlib=rb-4.1.0&q=85&w=800';
+// Zen nature background - Beautiful calm nature
+const ZEN_BACKGROUND = 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80';
 
 // Daily inspirational quotes
 // Friendly greetings based on time of day - now uses translation keys
