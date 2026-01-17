@@ -78,6 +78,11 @@ const EYE_STYLES = [
   { id: 'sleepy', label: 'Trøtte' },
   { id: 'surprised', label: 'Overrasket' },
   { id: 'shadow', label: 'Med skygge' },
+  { id: 'mascara', label: 'Med mascara' },
+  { id: 'mascara_big', label: 'Mascara (store)' },
+  { id: 'cat_eye', label: 'Katteøyne' },
+  { id: 'feminine', label: 'Feminine' },
+  { id: 'doe', label: 'Bambi-øyne' },
 ];
 
 const EYEBROW_STYLES = [
@@ -89,6 +94,19 @@ const EYEBROW_STYLES = [
   { id: 'angry', label: 'Sinte' },
   { id: 'worried', label: 'Bekymret' },
   { id: 'raised', label: 'Hevet' },
+  { id: 'feminine_arched', label: 'Feminin bue' },
+  { id: 'feminine_thin', label: 'Feminin tynn' },
+  { id: 'feminine_natural', label: 'Feminin naturlig' },
+  { id: 'bold', label: 'Markerte' },
+];
+
+const FACE_SHAPES = [
+  { id: 'oval', label: 'Oval' },
+  { id: 'round', label: 'Rund' },
+  { id: 'narrow', label: 'Smal' },
+  { id: 'wide', label: 'Bred' },
+  { id: 'square', label: 'Firkantet' },
+  { id: 'heart', label: 'Hjerteformet' },
 ];
 
 const NOSE_STYLES = [
