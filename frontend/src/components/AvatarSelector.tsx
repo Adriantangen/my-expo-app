@@ -153,31 +153,50 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // SECTION 3: MEN (30 total) - Curated unique avatars
+  // SECTION 3: FEMININE WITH FLOWERS (10) - Extra pretty with flowers
   // ============================================
-
-  // --- UNIQUE MEN (30) ---
-  const uniqueMenSeeds = [
-    // Light skin men
-    'guy_alex_one', 'dude_ben_two', 'man_carl_three', 'male_dan_four', 'he_erik_five',
-    'mr_george_six', 'sir_hans_seven', 'fellow_igor_eight', 'gent_karl_nine', 'lad_leo_ten',
-    'king_oscar_eleven', 'cool_quinn_twelve', 'viking_ragnar_thirteen', 'nord_sven_fourteen', 'wolf_ulf_fifteen',
-    // Dark skin men
-    'king_abdul_one', 'blessed_bakari_two', 'gift_chioke_three', 'wealth_darius_four', 'god_emmanuel_five',
-    'wise_hakeem_six', 'handsome_jamal_seven', 'lion_leron_eight', 'king_malik_nine', 'champion_nelson_ten',
-    // Mixed
-    'strong_man_one', 'brave_man_two', 'kind_man_three', 'wise_man_four', 'good_man_five'
+  const feminineFlowerSeeds = [
+    // Blonde with flowers
+    'flower_girl_blonde_rose', 'flower_lady_golden_daisy', 'flower_woman_sunny_lily',
+    'flower_miss_honey_tulip', 'flower_belle_light_orchid',
+    // Dark hair with flowers
+    'flower_girl_dark_rose', 'flower_lady_raven_daisy', 'flower_woman_ebony_lily',
+    'flower_miss_brunette_tulip', 'flower_belle_black_orchid'
   ];
   
-  uniqueMenSeeds.forEach((seed, i) => {
-    const skinArr = i < 15 ? LIGHT_SKIN : DARK_SKIN;
-    const hairArr = i < 10 ? BLONDE_HAIR : (i < 20 ? BROWN_HAIR : BLACK_HAIR);
+  feminineFlowerSeeds.forEach((seed, i) => {
+    const skinArr = i < 5 ? LIGHT_SKIN : (i < 8 ? MEDIUM_SKIN : DARK_SKIN);
+    const hairArr = i < 5 ? BLONDE_HAIR : BLACK_HAIR;
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
         skinArr[i % skinArr.length], 
         hairArr[i % hairArr.length],
+        { earrings: true, noBeard: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // SECTION 4: BLONDE MEN (15)
+  // ============================================
+  const blondeMenSeeds = [
+    'blonde_guy_alex', 'blonde_dude_ben', 'blonde_man_carl', 
+    'golden_male_dan', 'sunny_he_erik', 'light_mr_george', 
+    'fair_sir_hans', 'pale_fellow_igor', 'blonde_gent_karl', 
+    'golden_lad_leo', 'sunny_king_oscar', 'light_cool_quinn',
+    'blonde_viking_ragnar', 'golden_nord_sven', 'sunny_wolf_ulf'
+  ];
+  
+  blondeMenSeeds.forEach((seed, i) => {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        LIGHT_SKIN[i % LIGHT_SKIN.length], 
+        BLONDE_HAIR[i % BLONDE_HAIR.length],
         { glasses: i % 5 === 0 },
         BACKGROUND_COLOR
       ),
@@ -185,7 +204,33 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // SECTION 4: ELDERLY (15 total) - Curated unique avatars
+  // SECTION 5: BROWN/DARK HAIRED MEN (15)
+  // ============================================
+  const darkMenSeeds = [
+    'brown_guy_alex', 'dark_dude_ben', 'raven_man_carl',
+    'brunette_male_dan', 'ebony_he_erik', 'dark_mr_george',
+    'brown_sir_hans', 'black_fellow_igor', 'dark_gent_karl',
+    'king_abdul_one', 'blessed_bakari_two', 'gift_chioke_three', 
+    'wise_hakeem_four', 'handsome_jamal_five', 'lion_malik_six'
+  ];
+  
+  darkMenSeeds.forEach((seed, i) => {
+    const skinArr = i < 9 ? LIGHT_SKIN : DARK_SKIN;
+    const hairArr = i < 6 ? BROWN_HAIR : BLACK_HAIR;
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinArr[i % skinArr.length], 
+        hairArr[i % hairArr.length],
+        { glasses: i % 4 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // SECTION 6: ELDERLY (15 total)
   // ============================================
   const uniqueElderlySeeds = [
     'wise_grandma_agatha', 'kind_grandpa_albert', 'sweet_nana_betty', 
