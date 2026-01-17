@@ -30,6 +30,7 @@ const getAvatarUrl = (
     earrings?: boolean;
     glasses?: boolean;
     freckles?: boolean;
+    noBeard?: boolean;
   } = {},
   backgroundColor: string = 'e8f4f8'
 ) => {
@@ -43,6 +44,9 @@ const getAvatarUrl = (
   }
   if (options.freckles) {
     url += '&frecklesProbability=100';
+  }
+  if (options.noBeard) {
+    url += '&beardProbability=0';
   }
   
   return url;
