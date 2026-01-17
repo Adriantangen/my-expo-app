@@ -243,7 +243,7 @@ const generateAvatars = (): Avatar[] => {
         clothingColor: [CLOTHING_COLORS[i % CLOTHING_COLORS.length]],
         facialHair: hasBeard ? [FACIAL_HAIR[i % FACIAL_HAIR.length]] : [],
         facialHairProbability: hasBeard ? 100 : 0,
-        accessories: hasAccessories ? ['prescription01', 'prescription02', 'round'][i % 3] : [],
+        accessories: hasAccessories ? [['prescription01', 'prescription02', 'round'][i % 3]] : [],
         accessoriesProbability: hasAccessories ? 100 : 0,
         backgroundColor: ['e8e8e8'],
       }),
