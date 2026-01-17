@@ -177,9 +177,10 @@ export interface AvatarConfig {
   hairStyle: string;
   hairColor: string;
   eyeStyle: string;
+  eyebrowStyle: string;
   noseStyle: string;
   mouthStyle: string;
-  earSize: string;
+  facialHair: string;
   glassesStyle: string;
   shirtStyle: string;
   shirtColor: string;
@@ -197,11 +198,12 @@ export const DEFAULT_CONFIG: AvatarConfig = {
   hairStyle: 'normal',
   hairColor: '#5C4033',
   eyeStyle: 'circle',
-  noseStyle: 'short',
+  eyebrowStyle: 'normal',
+  noseStyle: 'medium',
   mouthStyle: 'smile',
-  earSize: 'small',
+  facialHair: 'none',
   glassesStyle: 'none',
-  shirtStyle: 'hopiLow',
+  shirtStyle: 'tshirt',
   shirtColor: '#6BD9E9',
 };
 
