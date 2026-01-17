@@ -61,7 +61,7 @@ const GRAY_HAIR = ['9e9e9e', 'b0b0b0', 'c4c4c4', 'd8d8d8'];
 const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1', 'ffd700'];
 
 // Big Smile hair styles - verified names
-const FEMALE_HAIR = ['bangs', 'bunHair', 'froBun', 'straightHair', 'shortHair', 'wavyBob', 'curlyBob', 'braids', 'halfShavedHead'];
+const FEMALE_HAIR = ['bangs', 'bunHair', 'froBun', 'straightHair', 'shortHair', 'wavyBob', 'curlyBob', 'braids'];
 const MALE_HAIR = ['shortHair', 'mohawk', 'bowlCutHair', 'curlyShortHair', 'shavedHead'];
 
 // Eye styles
