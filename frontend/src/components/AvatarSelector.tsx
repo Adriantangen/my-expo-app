@@ -164,13 +164,10 @@ const generateAvatars = (): Avatar[] => {
     'blonde_smile_anna', 'blonde_cute_bella', 'blonde_sweet_claire', 
     'blonde_lovely_diana', 'blonde_pretty_emma', 'blonde_fair_fiona',
     'blonde_nice_grace', 'blonde_dear_hannah', 'blonde_kind_iris',
-    'blonde_warm_julia', 'blonde_soft_kate', 'blonde_gentle_luna',
-    'golden_smile_mia', 'golden_cute_nina', 'golden_sweet_olivia',
-    'golden_lovely_petra', 'golden_pretty_quinn', 'golden_fair_rose',
-    'sunny_smile_sara', 'sunny_cute_tina', 'sunny_sweet_uma',
-    'sunny_lovely_vera', 'sunny_pretty_wendy', 'sunny_fair_xena',
-    'honey_smile_yara', 'honey_cute_zoe', 'honey_sweet_amy',
-    'honey_lovely_beth', 'honey_pretty_cora', 'honey_fair_dana'
+    'blonde_warm_julia', 'golden_smile_mia', 'golden_cute_nina', 
+    'golden_sweet_olivia', 'golden_lovely_petra', 'golden_pretty_quinn', 
+    'golden_fair_rose', 'sunny_smile_sara', 'sunny_cute_tina', 
+    'sunny_sweet_uma', 'sunny_lovely_vera'
   ];
   
   prettyBlondeSeeds.forEach((seed, i) => {
