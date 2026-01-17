@@ -112,10 +112,10 @@ const generateAvatars = (): Avatar[] => {
   // ============================================
   avatars.push({
     id: `avatar_${idCounter++}`,
-    url: getAvatarUrl('isabel_raad_style_glam', {
+    url: getAvatarUrl('isabel_raad_glam_v3', {
       skinColor: 'd08b5b',
       hairColor: '1a1a1a',
-      top: 'longHair',
+      top: 'straight01',
       eyes: 'hearts',
       eyebrows: 'raisedExcited',
       mouth: 'twinkle',
