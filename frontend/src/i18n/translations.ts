@@ -639,9 +639,11 @@ export const translations = {
     anxietyContent: {
       title: "Angst",
       sections: [
-        { heading: "Hva er angst?", text: "Angst er kroppens naturlige alarmsystem. Det blir et problem når det oppstår uten reell trussel, er mye sterkere enn situasjonen tilsier, eller hindrer deg i hverdagen.\n\nNår angsten slår inn, reagerer kroppen med raskere hjerteslag, raskere pust, svette og uro i magen. Dette er ubehagelig, men ikke farlig - kroppen prøver å beskytte deg." },
-        { heading: "Typer og tegn", text: "Generalisert angst er konstant bekymring om mange ting. Sosial angst er frykt for andres vurdering. Panikklidelse gir plutselige, intense anfall. Spesifikke fobier er sterk frykt for bestemte ting.\n\nAngst forvrenger ofte tenkningen: \"Jeg kommer til å besvime\", \"alle ser at jeg er nervøs\", \"dette kommer aldri til å gå over\". Disse tankene er vanlige, men stemmer sjelden." },
-        { heading: "Hva hjelper?", text: "Pusteteknikk: Pust inn i 4 sekunder, hold i 7, pust ut i 8. Gjenta 4 ganger. Forankring: Se 5 ting rundt deg, hør 4 lyder, kjenn 3 ting du kan ta på. Gradvis eksponering: Møt det du frykter i små, overkommelige steg.\n\nAngst er svært behandlingsbart. Søk hjelp hvis angsten hindrer deg i hverdagen eller du har hyppige panikanfall." }
+        { heading: "Hva er angst?", text: "Angst er kroppens naturlige alarmsystem. Det har hjulpet mennesker å overleve i tusenvis av år ved å gjøre oss oppmerksomme på farer.\n\nAngst blir et problem når den oppstår uten reell trussel, er mye sterkere enn situasjonen tilsier, eller hindrer deg i daglige aktiviteter." },
+        { heading: "Hvordan angst føles", text: "Når angsten slår inn, aktiveres \"fight or flight\":\n\n• Hjertet slår fortere\n• Pusten blir raskere\n• Du svetter\n• Magen blir urolig\n• Du skjelver eller føler deg svimmel\n\nDette er ubehagelig, men ikke farlig. Kroppen prøver å beskytte deg." },
+        { heading: "Typer angst", text: "• Generalisert angst: Konstant bekymring om mange ting\n• Sosial angst: Intens frykt for andres vurdering\n• Panikklidelse: Plutselige, intense angstanfall\n• Spesifikke fobier: Sterk frykt for bestemte ting\n• Helseangst: Overdreven bekymring for sykdom" },
+        { heading: "Vanlige tankefeller ved angst", text: "• \"Jeg kommer til å besvime\" → Angst fører sjelden til besvimelse\n• \"Jeg holder på å få hjerteinfarkt\" → Hjertebank ved angst er ufarlig\n• \"Alle ser at jeg er nervøs\" → De fleste er opptatt av seg selv\n• \"Dette kommer aldri til å gå over\" → Angst går alltid over med tid" },
+        { heading: "Hva hjelper?", text: "🌬️ Pusteteknikk 4-7-8: Pust inn i 4 sek, hold i 7 sek, ut i 8 sek.\n\n👁️ Forankring 5-4-3-2-1: Se 5 ting, hør 4 lyder, kjenn 3 ting, lukt 2, smak 1.\n\n🚶 Gradvis eksponering: Møt det du frykter i små, overkommelige steg.\n\nAngst er svært behandlingsbart. Søk hjelp hvis angsten hindrer deg i hverdagen." }
       ]
     },
     depressionContent: {
