@@ -113,23 +113,33 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // SECTION 2: BRUNETTE WOMEN (80 total)
+  // SECTION 2: BRUNETTE WOMEN (40 total) - Curated unique avatars
   // ============================================
 
-  // --- PRETTY BRUNETTES (20) ---
-  const prettyBrunetteSeeds = [
-    'brunette_smile_ada', 'brunette_cute_bianca', 'brunette_sweet_carmen',
-    'brunette_lovely_delia', 'brunette_pretty_elisa', 'brunette_fair_flora',
-    'brunette_nice_gina', 'brunette_dear_helena', 'brunette_kind_ida',
-    'brunette_warm_jasmine', 'raven_smile_maya', 'raven_cute_nadia', 
-    'raven_sweet_ora', 'raven_lovely_pia', 'raven_pretty_queen', 
-    'raven_fair_rita', 'dark_smile_sonia', 'dark_cute_tara', 
-    'dark_sweet_ursula', 'dark_lovely_viola'
+  // --- UNIQUE BRUNETTE WOMEN (40) ---
+  const uniqueBrunetteSeeds = [
+    // Pretty unique brunettes
+    'brunette_ada_smile', 'brunette_bianca_waves', 'brunette_carmen_curls',
+    'brunette_delia_straight', 'brunette_elisa_ponytail', 'brunette_flora_braid',
+    'raven_gina_updo', 'raven_helena_bangs', 'dark_ida_flow',
+    'dark_jasmine_long', 'ebony_maya_wavy', 'ebony_nadia_curly',
+    // Harper brunette variations - most unique ones
+    'harper_brown_one', 'harper_dark_two', 'harper_raven_three',
+    'harper_ebony_four', 'harper_chestnut_five', 'harper_cocoa_six',
+    // More unique brunettes with different styles  
+    'cute_brunette_sarah', 'sweet_brunette_olivia', 'lovely_brunette_ava',
+    'pretty_brunette_sophia', 'nice_brunette_isabella', 'dear_brunette_mia',
+    'kind_brunette_charlotte', 'warm_brunette_amelia', 'soft_brunette_evelyn',
+    'gentle_brunette_harper', 'fair_brunette_aria', 'bright_brunette_chloe',
+    // Dark skin beauties
+    'beauty_amara_one', 'queen_binta_two', 'star_chiamaka_three',
+    'grace_ebony_four', 'divine_fatima_five', 'royal_halima_six',
+    'joy_imani_seven', 'love_jasmine_eight'
   ];
   
-  prettyBrunetteSeeds.forEach((seed, i) => {
-    const skinArr = i < 12 ? LIGHT_SKIN : MEDIUM_SKIN;
-    const hairArr = i < 10 ? BROWN_HAIR : BLACK_HAIR;
+  uniqueBrunetteSeeds.forEach((seed, i) => {
+    const skinArr = i < 20 ? LIGHT_SKIN : (i < 32 ? MEDIUM_SKIN : DARK_SKIN);
+    const hairArr = i < 20 ? BROWN_HAIR : BLACK_HAIR;
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
