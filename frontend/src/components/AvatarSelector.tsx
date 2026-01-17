@@ -75,7 +75,50 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // SECTION 1: BLONDE WOMEN (30 total) - Reduced, focus on longer hair
+  // SECTION 1: ELEGANT MODEL FACES (20) - Sharp jaw, big eyes, long wavy hair
+  // ============================================
+  const elegantModelSeeds = [
+    // Light skin - sharp elegant features
+    'model_sharp_jaw_wavy_one', 'elegant_big_eyes_waves_two', 'sharp_face_long_hair_three',
+    'model_wavy_blonde_four', 'elegant_waves_light_five',
+    // Medium skin - sharp elegant features  
+    'model_sharp_tan_wavy_one', 'elegant_big_eyes_tan_two', 'sharp_face_medium_three',
+    'model_wavy_olive_four', 'elegant_waves_golden_five',
+    // Tan/olive skin - sharp elegant features
+    'model_sharp_olive_wavy_one', 'elegant_big_eyes_olive_two', 'sharp_face_bronze_three',
+    'model_wavy_caramel_four', 'elegant_waves_honey_five',
+    // Dark skin - sharp elegant features
+    'model_sharp_dark_wavy_one', 'elegant_big_eyes_dark_two', 'sharp_face_ebony_three',
+    'model_wavy_cocoa_four', 'elegant_waves_mahogany_five'
+  ];
+  
+  elegantModelSeeds.forEach((seed, i) => {
+    let skinColor;
+    if (i < 5) skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
+    else if (i < 10) skinColor = MEDIUM_SKIN[i % MEDIUM_SKIN.length];
+    else if (i < 15) skinColor = 'd4a574'; // Tan/olive
+    else skinColor = DARK_SKIN[i % DARK_SKIN.length];
+    
+    // Mix of blonde and dark wavy hair
+    let hairColor;
+    if (i < 7) hairColor = BLONDE_HAIR[i % BLONDE_HAIR.length];
+    else if (i < 14) hairColor = BROWN_HAIR[i % BROWN_HAIR.length];
+    else hairColor = BLACK_HAIR[i % BLACK_HAIR.length];
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinColor, 
+        hairColor,
+        { earrings: true, noBeard: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // SECTION 2: BLONDE WOMEN (30 total) - Reduced, focus on longer hair
   // ============================================
 
   // --- UNIQUE BLONDE WOMEN (30) - removed short hair ones ---
