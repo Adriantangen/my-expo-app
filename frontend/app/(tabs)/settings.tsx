@@ -122,20 +122,19 @@ export default function SettingsScreen() {
   const loadAvatar = async () => {
     if (!user?.user_id) return;
     try {
-      // Try to load from backend first via user profile
-      if (user.picture) {
+      // Try to load avatar config first
+      const savedConfig = await AsyncStorage.getItem(`avatar_config_${user.user_id}`);
+      if (savedConfig) {
+        const config = JSON.parse(savedConfig) as AvatarConfig;
+        setAvatarConfig(config);
+        setAvatarUrl(getAvatarUrlFromConfig(config));
+      } else if (user.picture) {
+        // Fallback to user picture from backend
         setAvatarUrl(user.picture);
-        // Try to extract avatar ID from URL
-        const savedAvatarId = await AsyncStorage.getItem(`avatar_id_${user.user_id}`);
-        if (savedAvatarId) {
-          setAvatarId(savedAvatarId);
-        }
       } else {
         // Fallback to local storage with user-specific key
-        const savedAvatarId = await AsyncStorage.getItem(`avatar_id_${user.user_id}`);
         const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.user_id}`);
-        if (savedAvatarId && savedAvatarUrl) {
-          setAvatarId(savedAvatarId);
+        if (savedAvatarUrl) {
           setAvatarUrl(savedAvatarUrl);
         }
       }
@@ -144,13 +143,13 @@ export default function SettingsScreen() {
     }
   };
 
-  const handleAvatarSelect = async (newAvatarId: string, newAvatarUrl: string) => {
+  const handleAvatarSave = async (newAvatarUrl: string, newConfig: AvatarConfig) => {
     if (!user?.user_id) return;
-    setAvatarId(newAvatarId);
     setAvatarUrl(newAvatarUrl);
+    setAvatarConfig(newConfig);
     try {
-      // Save locally with user-specific key
-      await AsyncStorage.setItem(`avatar_id_${user.user_id}`, newAvatarId);
+      // Save config locally
+      await AsyncStorage.setItem(`avatar_config_${user.user_id}`, JSON.stringify(newConfig));
       await AsyncStorage.setItem(`avatar_url_${user.user_id}`, newAvatarUrl);
       
       // Save to backend
@@ -159,6 +158,13 @@ export default function SettingsScreen() {
         headers: {
           'Content-Type': 'application/json',
           'Authorization': `Bearer ${token}`,
+        },
+        body: JSON.stringify({ avatar_url: newAvatarUrl }),
+      });
+    } catch (e) {
+      console.log('Failed to save avatar:', e);
+    }
+  };
         },
         body: JSON.stringify({ avatar_url: newAvatarUrl }),
       });
