@@ -71,22 +71,65 @@ const GRAY_HAIR = ['808080', 'a9a9a9', 'c0c0c0', 'd3d3d3'];
 
 // Female hairstyles
 const FEMALE_TOPS = ['longHair', 'straightAndStrand', 'curly', 'bob', 'bun', 'frizzle', 'straight01', 'straight02', 'dreads01', 'dreads02'];
+// Glam hairstyles - more dramatic
+const GLAM_TOPS = ['longHair', 'straightAndStrand', 'curly', 'straight01', 'straight02', 'bob'];
 // Male hairstyles
 const MALE_TOPS = ['shortFlat', 'shortCurly', 'shortRound', 'shortWaved', 'sides', 'theCaesar', 'theCaesarAndSidePart', 'frizzle'];
 
 // Other options
 const EYES = ['default', 'happy', 'wink', 'hearts', 'side'];
+// Glam eyes - more dramatic with hearts and wink
+const GLAM_EYES = ['hearts', 'wink', 'happy', 'side', 'default'];
 const EYEBROWS = ['default', 'defaultNatural', 'flatNatural', 'raisedExcited'];
+// Glam eyebrows - more arched/dramatic
+const GLAM_EYEBROWS = ['raisedExcited', 'upDown', 'defaultNatural'];
 const MOUTHS = ['default', 'smile', 'twinkle', 'serious'];
+// Glam mouths - pouty/glossy look
+const GLAM_MOUTHS = ['twinkle', 'smile', 'default'];
 const CLOTHING = ['blazerAndShirt', 'blazerAndSweater', 'collarAndSweater', 'hoodie', 'shirtCrewNeck', 'shirtScoopNeck', 'shirtVNeck'];
+// Glam clothing - more fashionable
+const GLAM_CLOTHING = ['blazerAndShirt', 'blazerAndSweater', 'shirtScoopNeck', 'shirtVNeck'];
 const CLOTHING_COLORS = ['65c9ff', '5199e4', '929598', 'a7ffc4', 'e6e6e6', 'ff5c5c', 'ffafb9', 'b1e2ff'];
+// Glam clothing colors - bold pink, red, black, gold
+const GLAM_CLOTHING_COLORS = ['ff69b4', 'ff1493', 'ff5c5c', '000000', 'ffd700', 'e6e6fa', 'ff00ff', 'c71585', 'dc143c', 'ff6347'];
 const FACIAL_HAIR = ['beardLight', 'beardMedium', 'moustacheFancy', 'moustacheMagnum'];
 const ACCESSORIES = ['prescription01', 'prescription02', 'round', 'sunglasses'];
+// Glam accessories - stylish sunglasses
+const GLAM_ACCESSORIES = ['sunglasses', 'wayfarers', 'kurt'];
+// Glam hair colors - includes bold colors
+const GLAM_HAIR_COLORS = ['1a1a1a', '4a312c', 'e8d5b5', 'ff69b4', 'c71585', 'ffd700', 'b8860b'];
 
-// Generate all avatars in order: Women (light + dark), Men (light + dark), Elderly
+// Generate all avatars in order: Glam, Women (light + dark), Men (light + dark), Elderly
 const generateAvatars = (): Avatar[] => {
   const avatars: Avatar[] = [];
   let idCounter = 1;
+
+  // ============================================
+  // GLAM WOMEN (20) - Bratz-style with makeup
+  // ============================================
+  for (let i = 0; i < 20; i++) {
+    const seed = `glam_woman_${i}_bratz`;
+    const skinArr = i < 12 ? LIGHT_SKIN : DARK_SKIN;
+    const hasAccessories = i % 4 === 0; // More with sunglasses
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(seed, {
+        skinColor: skinArr[i % skinArr.length],
+        hairColor: GLAM_HAIR_COLORS[i % GLAM_HAIR_COLORS.length],
+        top: GLAM_TOPS[i % GLAM_TOPS.length],
+        eyes: GLAM_EYES[i % GLAM_EYES.length],
+        eyebrows: GLAM_EYEBROWS[i % GLAM_EYEBROWS.length],
+        mouth: GLAM_MOUTHS[i % GLAM_MOUTHS.length],
+        clothing: GLAM_CLOTHING[i % GLAM_CLOTHING.length],
+        clothingColor: GLAM_CLOTHING_COLORS[i % GLAM_CLOTHING_COLORS.length],
+        facialHairProbability: 0,
+        accessories: hasAccessories ? GLAM_ACCESSORIES[i % GLAM_ACCESSORIES.length] : undefined,
+        accessoriesProbability: hasAccessories ? 100 : 0,
+        backgroundColor: 'ffb6c1', // Light pink background for glam
+      }),
+    });
+  }
 
   // ============================================
   // WOMEN - LIGHT SKIN (30)
