@@ -53,22 +53,6 @@ const getAvatarUrl = (
   return url;
 };
 
-// Using DiceBear Avataaars style - Full control over feminine features
-// Long hair options: longHairBigHair, longHairBob, longHairBun, longHairCurly, longHairCurvy, longHairDreads, longHairFrida, longHairFro, longHairFroBand, longHairMiaWallace, longHairNotTooLong, longHairShavedSides, longHairStraight, longHairStraight02, longHairStraightStrand
-// Eyes options: default, happy, hearts, side, wink, winkWacky, squint, surprised, cry, eyeRoll, close
-// Mouth options: smile, twinkle, default, eating, grimace, sad, screamOpen, serious, tongue, concerned, disbelief
-const getFeminineAvatarUrl = (
-  seed: string,
-  skinColor: string,
-  hairColor: string,
-  hairStyle: string,
-  eyeStyle: string = 'happy',
-  mouthStyle: string = 'smile',
-  backgroundColor: string = 'e8f4f8'
-) => {
-  return `https://api.dicebear.com/9.x/avataaars/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}&top=${hairStyle}&eyes=${eyeStyle}&mouth=${mouthStyle}&facialHairProbability=0&eyebrows=default`;
-};
-
 // Skin colors - more variety
 const LIGHT_SKIN = ['f8d9c4', 'eac393', 'd5a87c', 'f5d0c5', 'ffe0bd'];
 const MEDIUM_SKIN = ['d5a87c', 'c99e6f', 'b8865c', 'a67c52'];
