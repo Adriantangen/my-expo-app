@@ -83,41 +83,61 @@ const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1', 'da70d6', '8a2be2'
 // Common background
 const BACKGROUND_COLOR = 'e8f4f8';
 
-// Generate all avatars - BLONDE WOMEN first, then BRUNETTES, then MEN, then ELDERLY
+// Generate all avatars - Curated unique collection
 const generateAvatars = (): Avatar[] => {
   const avatars: Avatar[] = [];
   let idCounter = 1;
 
   // ============================================
-  // SECTION 1: ELEGANT MODEL FACES (20) - Sharp jaw, big eyes, long wavy hair
+  // SECTION 1: SPECIAL UNIQUE WOMEN (50) - Extra special and unique
   // ============================================
-  const elegantModelSeeds = [
-    // Light skin - sharp elegant features
-    'model_sharp_jaw_wavy_one', 'elegant_big_eyes_waves_two', 'sharp_face_long_hair_three',
-    'model_wavy_blonde_four', 'elegant_waves_light_five',
-    // Medium skin - sharp elegant features  
-    'model_sharp_tan_wavy_one', 'elegant_big_eyes_tan_two', 'sharp_face_medium_three',
-    'model_wavy_olive_four', 'elegant_waves_golden_five',
-    // Tan/olive skin - sharp elegant features
-    'model_sharp_olive_wavy_one', 'elegant_big_eyes_olive_two', 'sharp_face_bronze_three',
-    'model_wavy_caramel_four', 'elegant_waves_honey_five',
-    // Dark skin - sharp elegant features
-    'model_sharp_dark_wavy_one', 'elegant_big_eyes_dark_two', 'sharp_face_ebony_three',
-    'model_wavy_cocoa_four', 'elegant_waves_mahogany_five'
+  const specialUniqueSeeds = [
+    // Ethereal beauties - light skin
+    'ethereal_moonlight_princess', 'celestial_starlight_queen', 'divine_aurora_goddess',
+    'mystical_crystal_fairy', 'enchanted_pearl_maiden', 'magical_diamond_angel',
+    'dreamy_silk_beauty', 'heavenly_glow_star', 'radiant_sunrise_grace',
+    'luminous_dewdrop_charm',
+    // Exotic beauties - medium/tan skin
+    'exotic_desert_rose', 'tropical_sunset_blossom', 'mediterranean_olive_belle',
+    'golden_sand_princess', 'amber_honey_goddess', 'caramel_spice_queen',
+    'bronze_summer_beauty', 'cinnamon_autumn_grace', 'toffee_warm_charm',
+    'hazel_forest_spirit',
+    // Dark beauties - dark skin
+    'ebony_midnight_queen', 'obsidian_velvet_goddess', 'mahogany_rose_princess',
+    'cocoa_silk_beauty', 'espresso_moonlight_star', 'chocolate_starlight_grace',
+    'onyx_pearl_angel', 'raven_diamond_fairy', 'jet_crystal_maiden',
+    'noir_aurora_belle',
+    // Unique hair colors - mixed skins
+    'rose_gold_mermaid_one', 'platinum_ice_queen_two', 'copper_flame_goddess',
+    'burgundy_wine_princess', 'lavender_dream_fairy', 'peach_blossom_angel',
+    'strawberry_cream_belle', 'honey_butter_maiden', 'champagne_gold_star',
+    'silver_moon_grace',
+    // Fantasy inspired
+    'elven_forest_princess', 'fairy_garden_queen', 'mermaid_ocean_goddess',
+    'unicorn_rainbow_belle', 'phoenix_fire_maiden', 'dragon_pearl_angel',
+    'butterfly_spring_fairy', 'swan_lake_beauty', 'dove_peace_star',
+    'hummingbird_jewel_grace'
   ];
   
-  elegantModelSeeds.forEach((seed, i) => {
-    let skinColor;
-    if (i < 5) skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
-    else if (i < 10) skinColor = MEDIUM_SKIN[i % MEDIUM_SKIN.length];
-    else if (i < 15) skinColor = 'd4a574'; // Tan/olive
-    else skinColor = DARK_SKIN[i % DARK_SKIN.length];
+  specialUniqueSeeds.forEach((seed, i) => {
+    let skinColor, hairColor;
     
-    // Mix of blonde and dark wavy hair
-    let hairColor;
-    if (i < 7) hairColor = BLONDE_HAIR[i % BLONDE_HAIR.length];
-    else if (i < 14) hairColor = BROWN_HAIR[i % BROWN_HAIR.length];
-    else hairColor = BLACK_HAIR[i % BLACK_HAIR.length];
+    if (i < 10) {
+      skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
+      hairColor = i < 5 ? BLONDE_HAIR[i % BLONDE_HAIR.length] : BROWN_HAIR[i % BROWN_HAIR.length];
+    } else if (i < 20) {
+      skinColor = i < 15 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : 'd4a574';
+      hairColor = i < 15 ? BROWN_HAIR[i % BROWN_HAIR.length] : BLACK_HAIR[i % BLACK_HAIR.length];
+    } else if (i < 30) {
+      skinColor = DARK_SKIN[i % DARK_SKIN.length];
+      hairColor = BLACK_HAIR[i % BLACK_HAIR.length];
+    } else if (i < 40) {
+      skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
+      hairColor = FASHION_HAIR[i % FASHION_HAIR.length];
+    } else {
+      skinColor = i % 2 === 0 ? LIGHT_SKIN[0] : MEDIUM_SKIN[0];
+      hairColor = i % 3 === 0 ? BLONDE_HAIR[0] : (i % 3 === 1 ? BROWN_HAIR[0] : RED_HAIR[0]);
+    }
     
     avatars.push({
       id: `avatar_${idCounter++}`,
@@ -132,52 +152,147 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // SECTION 2: BLONDE WOMEN (30 total) - Reduced, focus on longer hair
+  // SECTION 2: CURATED BLONDE WOMEN (20) - Best unique blondes
   // ============================================
-
-  // --- UNIQUE BLONDE WOMEN (30) - removed short hair ones ---
-  const uniqueBlondeSeeds = [
-    // Long hair blondes
-    'blonde_bella_waves', 'blonde_claire_curls', 'blonde_emma_ponytail', 
-    'blonde_fiona_braid', 'golden_lady_hannah', 'sunny_woman_iris',
-    // Harper variations with long hair
-    'harper_longhair_one', 'harper_wavy_two', 'harper_curly_three',
-    'harper_flow_six', 'harper_long_seven', 'harper_waves_eight',
-    // More long hair blondes
-    'sweet_blonde_olivia', 'lovely_blonde_ava', 'pretty_blonde_sophia', 
-    'nice_blonde_isabella', 'dear_blonde_mia', 'kind_blonde_charlotte', 
-    'warm_blonde_amelia', 'soft_blonde_evelyn', 'gentle_blonde_harper',
-    // Wavy and curly blondes
-    'wavy_blonde_one', 'wavy_blonde_two', 'curly_blonde_three',
-    'flowing_blonde_four', 'long_blonde_five', 'cascade_blonde_six',
-    'mermaid_blonde_seven', 'princess_blonde_eight', 'fairy_blonde_nine',
-    'angel_blonde_ten'
+  const curatedBlondeSeeds = [
+    'blonde_waves_aurora', 'golden_curls_bella', 'sunny_flow_clara',
+    'honey_cascade_diana', 'platinum_silk_elena', 'champagne_dream_fiona',
+    'butter_cream_grace', 'wheat_field_hannah', 'sand_dune_iris',
+    'lemon_drop_julia', 'vanilla_swirl_kate', 'cream_puff_luna',
+    'blonde_mermaid_mia', 'golden_fairy_nina', 'sunny_angel_olivia',
+    'honey_princess_petra', 'light_goddess_quinn', 'pale_beauty_rose',
+    'fair_maiden_sara', 'bright_star_tina'
   ];
   
-  uniqueBlondeSeeds.forEach((seed, i) => {
+  curatedBlondeSeeds.forEach((seed, i) => {
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
         LIGHT_SKIN[i % LIGHT_SKIN.length], 
         BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: i % 3 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
   });
 
-  // --- LIGHT SKIN WITH LIGHT WAVY HAIR (2) ---
-  const lightWavySeeds = ['light_wavy_hair_beauty_one', 'light_wavy_hair_beauty_two'];
+  // ============================================
+  // SECTION 3: CURATED BRUNETTE WOMEN (20) - Best unique brunettes
+  // ============================================
+  const curatedBrunetteSeeds = [
+    'brunette_waves_ada', 'chestnut_curls_bianca', 'chocolate_flow_carmen',
+    'coffee_cascade_diana', 'mocha_silk_elena', 'espresso_dream_flora',
+    'walnut_cream_gina', 'hazel_field_helena', 'amber_dune_ida',
+    'caramel_drop_jasmine', 'toffee_swirl_kira', 'cocoa_puff_lana',
+    'brunette_mermaid_maya', 'brown_fairy_nadia', 'dark_angel_ora',
+    'raven_princess_pia', 'ebony_goddess_quinn', 'midnight_beauty_rita',
+    'obsidian_maiden_sonia', 'jet_star_tara'
+  ];
   
-  lightWavySeeds.forEach((seed) => {
+  curatedBrunetteSeeds.forEach((seed, i) => {
+    const skinArr = i < 10 ? LIGHT_SKIN : (i < 15 ? MEDIUM_SKIN : DARK_SKIN);
+    const hairArr = i < 12 ? BROWN_HAIR : BLACK_HAIR;
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
-        LIGHT_SKIN[0], 
-        BLONDE_HAIR[0],
+        skinArr[i % skinArr.length], 
+        hairArr[i % hairArr.length],
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // SECTION 4: WOMEN WITH FLOWERS (10) - Special flower avatars
+  // ============================================
+  const flowerSeeds = [
+    'flower_crown_rose_queen', 'flower_wreath_daisy_belle', 'flower_garland_lily_fairy',
+    'bloom_tiara_tulip_star', 'petal_crown_orchid_grace',
+    'dark_flower_crown_jasmine', 'ebony_bloom_lotus_queen', 'midnight_petal_iris_belle',
+    'cocoa_garland_dahlia_star', 'raven_wreath_peony_grace'
+  ];
+  
+  flowerSeeds.forEach((seed, i) => {
+    const skinArr = i < 5 ? LIGHT_SKIN : DARK_SKIN;
+    const hairArr = i < 5 ? BLONDE_HAIR : BLACK_HAIR;
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinArr[i % skinArr.length], 
+        hairArr[i % hairArr.length],
         { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // SECTION 5: MEN (20) - Curated masculine avatars
+  // ============================================
+  const masculineMenSeeds = [
+    // Blonde/light hair men
+    'viking_warrior_thor', 'nordic_king_ragnar', 'golden_knight_erik',
+    'sun_prince_sven', 'fair_lord_olaf',
+    // Brown hair men
+    'rugged_hunter_james', 'noble_duke_william', 'brave_knight_michael',
+    'wise_king_david', 'strong_lord_robert',
+    // Dark hair/skin men
+    'ebony_king_malik', 'midnight_prince_jamal', 'dark_warrior_hassan',
+    'obsidian_lord_kwame', 'raven_duke_omar',
+    // Mixed
+    'brave_hero_marcus', 'noble_warrior_leon', 'wise_prince_alexander',
+    'strong_king_sebastian', 'mighty_lord_maximus'
+  ];
+  
+  masculineMenSeeds.forEach((seed, i) => {
+    const skinArr = i < 10 ? LIGHT_SKIN : DARK_SKIN;
+    let hairArr;
+    if (i < 5) hairArr = BLONDE_HAIR;
+    else if (i < 10) hairArr = BROWN_HAIR;
+    else hairArr = BLACK_HAIR;
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinArr[i % skinArr.length], 
+        hairArr[i % hairArr.length],
+        { glasses: i % 5 === 0, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // ============================================
+  // SECTION 6: ELDERLY (10) - Curated elderly avatars
+  // ============================================
+  const elderlySeeds = [
+    'wise_grandmother_agatha', 'kind_grandfather_albert', 'sweet_nana_betty', 
+    'loving_granny_dorothy', 'gentle_memaw_florence',
+    'noble_grandpa_george', 'graceful_elder_helen', 'warm_senior_ivan',
+    'silver_lady_josephine', 'golden_gent_kenneth'
+  ];
+  
+  elderlySeeds.forEach((seed, i) => {
+    const skinArr = i < 7 ? LIGHT_SKIN : DARK_SKIN;
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinArr[i % skinArr.length], 
+        GRAY_HAIR[i % GRAY_HAIR.length],
+        { earrings: i % 2 === 0, glasses: i % 2 === 0, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  return avatars;
+};
         BACKGROUND_COLOR
       ),
     });
