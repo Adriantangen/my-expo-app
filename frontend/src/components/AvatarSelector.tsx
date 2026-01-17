@@ -185,7 +185,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         skinArr[i % skinArr.length], 
         BLACK_HAIR[i % BLACK_HAIR.length],
-        { earrings: i % 3 === 0 },
+        { earrings: i % 3 === 0, noBeard: true },
         BACKGROUND_COLOR
       ),
     });
