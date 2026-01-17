@@ -216,7 +216,7 @@ const generateAvatars = (): Avatar[] => {
     const seed = `elderly_bigsmile_${i}`;
     const isFemale = i % 2 === 0;
     const skinArr = i < 10 ? LIGHT_SKIN : DARK_SKIN;
-    const hairArr = isFemale ? ['bunHair', 'shortHair', 'curlyBob', 'straightBob'] : MALE_HAIR;
+    const hairArr = isFemale ? ['bunHair', 'shortHair', 'curlyBob', 'wavyBob'] : MALE_HAIR;
     const hasAccessories = i % 2 === 0; // More elderly with glasses
     
     avatars.push({
