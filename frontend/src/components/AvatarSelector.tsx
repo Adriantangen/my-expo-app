@@ -89,19 +89,22 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // SECTION 0: BRUKERENS FAVORITT-AVATAR VARIANTER (15) - Side ponytail smilende stil
-  // Basert på: Mørkt hår i side-hestehale, lukkede øyne, bredt smil, øredobber
+  // SECTION 0: BRUKERENS FAVORITT-AVATAR VARIANTER (20) - Vakre mørkhårede kvinner
+  // Lysere hudtoner med mørkt/svart hår, smilende med øredobber
   // ============================================
-  const favoritePonytailSeeds = [
-    // Lysere hudtoner med mørkt/svart hår
-    'ponytail_smile_light_one', 'ponytail_joy_fair_two', 'ponytail_happy_pale_three',
-    'ponytail_bliss_cream_four', 'ponytail_glow_ivory_five',
-    // Medium hudtoner med mørkt hår  
-    'ponytail_grace_tan_six', 'ponytail_charm_olive_seven', 'ponytail_sweet_honey_eight',
-    // Ekstra varianter med ulike nyanser av mørkt hår
-    'ponytail_dream_soft_nine', 'ponytail_belle_warm_ten', 'ponytail_star_gentle_eleven',
-    'ponytail_angel_bright_twelve', 'ponytail_love_pure_thirteen', 
-    'ponytail_shine_clear_fourteen', 'ponytail_moon_silk_fifteen'
+  const favoriteDarkHairSeeds = [
+    // Klassiske elegante - lysest hud
+    'elegant_raven_beauty', 'graceful_midnight_belle', 'charming_onyx_princess',
+    'lovely_jet_maiden', 'sweet_obsidian_angel',
+    // Naturlig vakre - lys/medium hud
+    'natural_dark_wave', 'gentle_black_silk', 'pure_noir_charm',
+    'soft_shadow_grace', 'warm_ebony_star',
+    // Søte og smilende - medium hud
+    'happy_dark_dream', 'joyful_black_rose', 'bright_raven_flower',
+    'cheerful_night_belle', 'sunny_dark_pearl',
+    // Ekstra varianter
+    'serene_ink_beauty', 'calm_coal_princess', 'peaceful_dark_angel',
+    'tender_black_fairy', 'kind_shadow_queen'
   ];
   
   favoritePonytailSeeds.forEach((seed, i) => {
