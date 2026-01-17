@@ -122,7 +122,7 @@ export default function HomeScreen() {
   );
 
   // Get current background URL
-  const currentBackground = SEASONAL_BACKGROUNDS[selectedSeason as keyof typeof SEASONAL_BACKGROUNDS] || SEASONAL_BACKGROUNDS.zen;
+  const currentBackground = SEASONAL_BACKGROUNDS[selectedSeason as keyof typeof SEASONAL_BACKGROUNDS] || SEASONAL_BACKGROUNDS.summer;
 
   // Load Amatic SC font (handwritten style)
   const [fontsLoaded] = useFonts({
