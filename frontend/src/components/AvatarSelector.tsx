@@ -241,9 +241,6 @@ const generateAvatars = (): Avatar[] => {
       ),
     });
   });
-      ),
-    });
-  });
 
   // ============================================
   // SECTION 5: ELDERLY (15 total)
