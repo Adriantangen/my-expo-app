@@ -39,7 +39,7 @@ const getAvatarUrl = (seed: string, options: {
 }) => {
   const params = new URLSearchParams();
   params.append('seed', seed);
-  params.append('size', '256');
+  params.append('size', '128'); // Reduced for faster loading
   params.append('scale', '90');
   
   if (options.skinColor) params.append('skinColor', options.skinColor);
