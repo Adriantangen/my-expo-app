@@ -21,13 +21,13 @@ interface Avatar {
   url: string;
 }
 
-// Using DiceBear Lorelei style - simple URL generation with seed
-const getAvatarUrl = (seed: string, backgroundColor: string = 'e8f4f8') => {
-  return `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}`;
+// Using DiceBear Avataaars style - colorful avatars with simple seed-based generation
+const getAvatarUrl = (seed: string, backgroundColor: string = 'b6e3f4') => {
+  return `https://api.dicebear.com/9.x/avataaars/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}`;
 };
 
 // Common background
-const BACKGROUND_COLOR = 'e8f4f8';
+const BACKGROUND_COLOR = 'b6e3f4';
 
 // Generate all avatars - Total 150
 const generateAvatars = (): Avatar[] => {
@@ -38,11 +38,11 @@ const generateAvatars = (): Avatar[] => {
   // GLAM WOMEN (25) - Fashionable seeds
   // ============================================
   const glamSeeds = [
-    'isabella_glam', 'sofia_glam', 'olivia_glam', 'emma_glam', 'ava_glam',
-    'mia_glam', 'luna_glam', 'camila_glam', 'aria_glam', 'scarlett_glam',
-    'penelope_glam', 'layla_glam', 'chloe_glam', 'victoria_glam', 'madison_glam',
-    'elena_glam', 'hannah_glam', 'addison_glam', 'eleanor_glam', 'natalie_glam',
-    'zoe_glam', 'lily_glam', 'aurora_glam', 'violet_glam', 'stella_glam'
+    'isabella_fashion', 'sofia_chic', 'olivia_style', 'emma_glam', 'ava_beauty',
+    'mia_trendy', 'luna_elegant', 'camila_gorgeous', 'aria_stunning', 'scarlett_fab',
+    'penelope_pretty', 'layla_lovely', 'chloe_cute', 'victoria_queen', 'madison_star',
+    'elena_shine', 'hannah_glow', 'addison_sparkle', 'eleanor_grace', 'natalie_charm',
+    'zoe_radiant', 'lily_flower', 'aurora_dawn', 'violet_bloom', 'stella_bright'
   ];
   
   glamSeeds.forEach((seed) => {
@@ -56,12 +56,12 @@ const generateAvatars = (): Avatar[] => {
   // WOMEN - LIGHT SKIN (30)
   // ============================================
   const womenLightSeeds = [
-    'anna_light', 'bella_light', 'clara_light', 'diana_light', 'eva_light',
-    'fiona_light', 'grace_light', 'heidi_light', 'iris_light', 'julia_light',
-    'karen_light', 'linda_light', 'maria_light', 'nina_light', 'olga_light',
-    'petra_light', 'quinn_light', 'rosa_light', 'sara_light', 'tina_light',
-    'uma_light', 'vera_light', 'wendy_light', 'xena_light', 'yara_light',
-    'zara_light', 'alice_light', 'beth_light', 'carol_light', 'dawn_light'
+    'anna_woman', 'bella_lady', 'clara_girl', 'diana_female', 'eva_she',
+    'fiona_her', 'grace_miss', 'heidi_dame', 'iris_maiden', 'julia_lass',
+    'karen_gal', 'linda_woman2', 'maria_lady2', 'nina_girl2', 'olga_female2',
+    'petra_she2', 'quinn_her2', 'rosa_miss2', 'sara_dame2', 'tina_maiden2',
+    'uma_woman3', 'vera_lady3', 'wendy_girl3', 'xena_warrior', 'yara_princess',
+    'zara_model', 'alice_wonder', 'beth_sweet', 'carol_joy', 'dawn_morning'
   ];
   
   womenLightSeeds.forEach((seed) => {
@@ -75,11 +75,11 @@ const generateAvatars = (): Avatar[] => {
   // WOMEN - DARK SKIN (25)
   // ============================================
   const womenDarkSeeds = [
-    'amara_dark', 'binta_dark', 'chiamaka_dark', 'dalia_dark', 'ebony_dark',
-    'fatima_dark', 'grace_dark', 'halima_dark', 'imani_dark', 'jasmine_dark',
-    'keisha_dark', 'lila_dark', 'makeda_dark', 'nia_dark', 'oni_dark',
-    'penda_dark', 'queen_dark', 'rashida_dark', 'sade_dark', 'tanika_dark',
-    'uma_dark', 'violet_dark', 'wanda_dark', 'xaria_dark', 'yara_dark'
+    'amara_queen', 'binta_beauty', 'chiamaka_star', 'dalia_shine', 'ebony_grace',
+    'fatima_light', 'grace_divine', 'halima_moon', 'imani_faith', 'jasmine_flower',
+    'keisha_joy', 'lila_night', 'makeda_royal', 'nia_purpose', 'oni_spirit',
+    'penda_love', 'queen_crown', 'rashida_wise', 'sade_honor', 'tanika_sweet',
+    'uma_light2', 'violet_purple', 'wanda_magic', 'xaria_unique', 'yara_water'
   ];
   
   womenDarkSeeds.forEach((seed) => {
@@ -93,12 +93,12 @@ const generateAvatars = (): Avatar[] => {
   // MEN - LIGHT SKIN (30)
   // ============================================
   const menLightSeeds = [
-    'anders_man', 'bjorn_man', 'carl_man', 'david_man', 'erik_man',
-    'fredrik_man', 'gustav_man', 'henrik_man', 'ivar_man', 'johan_man',
-    'karl_man', 'lars_man', 'magnus_man', 'nils_man', 'olav_man',
-    'per_man', 'quentin_man', 'ragnar_man', 'sven_man', 'tor_man',
-    'ulf_man', 'viktor_man', 'william_man', 'xavier_man', 'yngve_man',
-    'zander_man', 'aksel_man', 'bernt_man', 'christian_man', 'daniel_man'
+    'anders_guy', 'bjorn_dude', 'carl_man', 'david_male', 'erik_he',
+    'fredrik_him', 'gustav_mr', 'henrik_sir', 'ivar_fellow', 'johan_chap',
+    'karl_gent', 'lars_lad', 'magnus_great', 'nils_guy2', 'olav_king',
+    'per_man2', 'quentin_cool', 'ragnar_viking', 'sven_nord', 'tor_thunder',
+    'ulf_wolf', 'viktor_winner', 'william_will', 'xavier_x', 'yngve_young',
+    'zander_hero', 'aksel_axe', 'bernt_bear', 'christian_chris', 'daniel_dan'
   ];
   
   menLightSeeds.forEach((seed) => {
@@ -112,10 +112,10 @@ const generateAvatars = (): Avatar[] => {
   // MEN - DARK SKIN (20)
   // ============================================
   const menDarkSeeds = [
-    'abdul_dark_man', 'bakari_dark_man', 'chioke_dark_man', 'darius_dark_man', 'emmanuel_dark_man',
-    'frank_dark_man', 'gerald_dark_man', 'hakeem_dark_man', 'isaiah_dark_man', 'jamal_dark_man',
-    'kwame_dark_man', 'leron_dark_man', 'malik_dark_man', 'nelson_dark_man', 'omar_dark_man',
-    'prince_dark_man', 'quincy_dark_man', 'raheem_dark_man', 'samuel_dark_man', 'terrence_dark_man'
+    'abdul_king', 'bakari_blessed', 'chioke_gift', 'darius_wealth', 'emmanuel_god',
+    'frank_free', 'gerald_spear', 'hakeem_wise', 'isaiah_salvation', 'jamal_handsome',
+    'kwame_born', 'leron_lion', 'malik_king2', 'nelson_champion', 'omar_life',
+    'prince_royal', 'quincy_estate', 'raheem_mercy', 'samuel_heard', 'terrence_smooth'
   ];
   
   menDarkSeeds.forEach((seed) => {
@@ -129,10 +129,10 @@ const generateAvatars = (): Avatar[] => {
   // ELDERLY (20) - Gray hair
   // ============================================
   const elderlySeeds = [
-    'grandma_agatha', 'grandpa_albert', 'nana_betty', 'grandpa_charles', 'grandma_dorothy',
-    'grandpa_edward', 'nana_florence', 'grandpa_george', 'grandma_helen', 'grandpa_ivan',
-    'nana_josephine', 'grandpa_kenneth', 'grandma_lillian', 'grandpa_martin', 'nana_norma',
-    'grandpa_oscar', 'grandma_pauline', 'grandpa_richard', 'nana_sylvia', 'grandpa_thomas'
+    'grandma_wise', 'grandpa_kind', 'nana_sweet', 'papa_gentle', 'granny_love',
+    'granddad_strong', 'memaw_caring', 'pops_funny', 'grandmother_grace', 'grandfather_noble',
+    'elder_woman', 'elder_man', 'senior_lady', 'senior_gent', 'wise_woman',
+    'wise_man', 'golden_lady', 'golden_gent', 'silver_woman', 'silver_man'
   ];
   
   elderlySeeds.forEach((seed) => {
