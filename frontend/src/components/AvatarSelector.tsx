@@ -76,34 +76,34 @@ const generateAvatars = (): Avatar[] => {
 
   // ============================================
   // EXTRA PRETTY WOMEN (50) - Slim face, big eyes, smile, pretty hair
-  // Seeds optimized for feminine, pretty results
+  // Seeds optimized for feminine, pretty results - version 2
   // ============================================
   const extraPrettySeeds = [
     // Smiling beauties with pretty hair (10)
-    'smile_lily_pretty', 'happy_rose_cute', 'joy_daisy_sweet', 
-    'glow_violet_lovely', 'shine_iris_beauty', 'spark_poppy_charm',
-    'beam_jasmine_grace', 'bright_orchid_fair', 'sunny_tulip_dear',
-    'warm_lotus_nice',
+    'pretty_girl_lily', 'cute_girl_rose', 'sweet_girl_daisy', 
+    'lovely_girl_violet', 'beauty_girl_iris', 'charm_girl_poppy',
+    'grace_girl_jasmine', 'fair_girl_orchid', 'dear_girl_tulip',
+    'nice_girl_lotus',
     // Elegant ladies (10)
-    'lady_grace_smile', 'miss_hope_glow', 'dame_faith_shine',
-    'madam_joy_beam', 'belle_love_bright', 'femme_light_warm',
-    'donna_star_sweet', 'frau_moon_cute', 'senora_sun_pretty',
-    'signorina_sky_lovely',
+    'elegant_woman_grace', 'stylish_woman_hope', 'classy_woman_faith',
+    'chic_woman_joy', 'refined_woman_love', 'polished_woman_light',
+    'sophisticated_woman_star', 'cultured_woman_moon', 'graceful_woman_sun',
+    'poised_woman_sky',
     // Cute feminine (10)
-    'cutie_pie_smile', 'sweetie_heart_glow', 'honey_bee_shine',
-    'sugar_plum_beam', 'candy_cane_bright', 'cookie_cream_warm',
-    'cupcake_dream_sweet', 'muffin_cloud_cute', 'brownie_star_pretty',
-    'truffle_moon_lovely',
+    'cute_female_pie', 'sweet_female_heart', 'lovely_female_bee',
+    'adorable_female_plum', 'precious_female_cane', 'darling_female_cream',
+    'charming_female_dream', 'delightful_female_cloud', 'enchanting_female_star',
+    'endearing_female_moon',
     // Pretty princesses (10)
-    'princess_smile_one', 'princess_glow_two', 'princess_shine_three',
-    'princess_beam_four', 'princess_bright_five', 'princess_warm_six',
-    'princess_sweet_seven', 'princess_cute_eight', 'princess_pretty_nine',
-    'princess_lovely_ten',
+    'pretty_princess_one', 'pretty_princess_two', 'pretty_princess_three',
+    'pretty_princess_four', 'pretty_princess_five', 'pretty_princess_six',
+    'pretty_princess_seven', 'pretty_princess_eight', 'pretty_princess_nine',
+    'pretty_princess_ten',
     // Angel faces (10)
-    'angel_face_smile', 'angel_eyes_glow', 'angel_hair_shine',
-    'angel_lips_beam', 'angel_cheeks_bright', 'angel_skin_warm',
-    'angel_look_sweet', 'angel_style_cute', 'angel_charm_pretty',
-    'angel_grace_lovely'
+    'angel_girl_face', 'angel_girl_eyes', 'angel_girl_hair',
+    'angel_girl_lips', 'angel_girl_cheeks', 'angel_girl_skin',
+    'angel_girl_look', 'angel_girl_style', 'angel_girl_charm',
+    'angel_girl_grace'
   ];
   
   extraPrettySeeds.forEach((seed, i) => {
