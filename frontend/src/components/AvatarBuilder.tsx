@@ -6,8 +6,8 @@ import {
   ScrollView,
   TouchableOpacity,
   Modal,
-  Image,
 } from 'react-native';
+import { SvgUri } from 'react-native-svg';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows } from '../theme';
 import { useTranslation } from 'react-i18next';
