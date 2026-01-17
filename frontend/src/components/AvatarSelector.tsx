@@ -155,34 +155,28 @@ const generateAvatars = (): Avatar[] => {
   // ============================================
   // SECTION 3: MEN (30 total) - Curated unique avatars
   // ============================================
-        DARK_SKIN[i % DARK_SKIN.length], 
-        hairArr[i % hairArr.length],
-        { earrings: i % 2 === 0, noBeard: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
 
-  // ============================================
-  // SECTION 3: MEN (40 total)
-  // ============================================
-
-  // --- MEN LIGHT SKIN (25) ---
-  const menLightSeeds = [
-    'guy_alex', 'dude_ben', 'man_carl', 'male_dan', 'he_erik',
-    'him_finn', 'mr_george', 'sir_hans', 'fellow_igor', 'chap_jake',
-    'gent_karl', 'lad_leo', 'great_max', 'guy_nick', 'king_oscar',
-    'man_paul', 'cool_quinn', 'viking_ragnar', 'nord_sven', 'thunder_thor',
-    'wolf_ulf', 'winner_victor', 'will_walter', 'x_xavier', 'young_yuri'
+  // --- UNIQUE MEN (30) ---
+  const uniqueMenSeeds = [
+    // Light skin men
+    'guy_alex_one', 'dude_ben_two', 'man_carl_three', 'male_dan_four', 'he_erik_five',
+    'mr_george_six', 'sir_hans_seven', 'fellow_igor_eight', 'gent_karl_nine', 'lad_leo_ten',
+    'king_oscar_eleven', 'cool_quinn_twelve', 'viking_ragnar_thirteen', 'nord_sven_fourteen', 'wolf_ulf_fifteen',
+    // Dark skin men
+    'king_abdul_one', 'blessed_bakari_two', 'gift_chioke_three', 'wealth_darius_four', 'god_emmanuel_five',
+    'wise_hakeem_six', 'handsome_jamal_seven', 'lion_leron_eight', 'king_malik_nine', 'champion_nelson_ten',
+    // Mixed
+    'strong_man_one', 'brave_man_two', 'kind_man_three', 'wise_man_four', 'good_man_five'
   ];
   
-  menLightSeeds.forEach((seed, i) => {
-    const hairArr = i < 8 ? BLONDE_HAIR : (i < 18 ? BROWN_HAIR : BLACK_HAIR);
+  uniqueMenSeeds.forEach((seed, i) => {
+    const skinArr = i < 15 ? LIGHT_SKIN : DARK_SKIN;
+    const hairArr = i < 10 ? BLONDE_HAIR : (i < 20 ? BROWN_HAIR : BLACK_HAIR);
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
-        LIGHT_SKIN[i % LIGHT_SKIN.length], 
+        skinArr[i % skinArr.length], 
         hairArr[i % hairArr.length],
         { glasses: i % 5 === 0 },
         BACKGROUND_COLOR
@@ -190,44 +184,33 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
-  // --- MEN DARK SKIN (15) ---
-  const menDarkSeeds = [
-    'king_abdul', 'blessed_bakari', 'gift_chioke', 'wealth_darius', 'god_emmanuel',
-    'free_frank', 'spear_gerald', 'wise_hakeem', 'salvation_isaiah', 'handsome_jamal',
-    'born_kwame', 'lion_leron', 'king_malik', 'champion_nelson', 'life_omar'
+  // ============================================
+  // SECTION 4: ELDERLY (15 total) - Curated unique avatars
+  // ============================================
+  const uniqueElderlySeeds = [
+    'wise_grandma_agatha', 'kind_grandpa_albert', 'sweet_nana_betty', 
+    'loving_granny_dorothy', 'caring_memaw_florence', 'funny_pops_george',
+    'graceful_grandmother_helen', 'noble_grandfather_ivan', 'elder_josephine', 
+    'lady_lillian', 'gent_martin', 'golden_pauline', 
+    'silver_richard', 'wise_sylvia', 'kind_thomas'
   ];
   
-  menDarkSeeds.forEach((seed, i) => {
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        DARK_SKIN[i % DARK_SKIN.length], 
-        BLACK_HAIR[i % BLACK_HAIR.length],
-        { glasses: i % 4 === 0 },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  // ============================================
-  // SECTION 4: ELDERLY (20 total)
-  // ============================================
-  const elderlySeeds = [
-    'wise_grandma_agatha', 'kind_grandpa_albert', 'sweet_nana_betty', 'gentle_papa_charles',
-    'loving_granny_dorothy', 'strong_granddad_edward', 'caring_memaw_florence', 'funny_pops_george',
-    'graceful_grandmother_helen', 'noble_grandfather_ivan', 'elder_josephine', 'senior_kenneth',
-    'lady_lillian', 'gent_martin', 'woman_norma', 'man_oscar',
-    'golden_pauline', 'silver_richard', 'wise_sylvia', 'kind_thomas'
-  ];
-  
-  elderlySeeds.forEach((seed, i) => {
-    const skinArr = i < 14 ? LIGHT_SKIN : DARK_SKIN;
+  uniqueElderlySeeds.forEach((seed, i) => {
+    const skinArr = i < 10 ? LIGHT_SKIN : DARK_SKIN;
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
         skinArr[i % skinArr.length], 
+        GRAY_HAIR[i % GRAY_HAIR.length],
+        { earrings: i % 2 === 0, glasses: i % 2 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  return avatars;
+}; 
         GRAY_HAIR[i % GRAY_HAIR.length],
         { earrings: i % 2 === 0, glasses: i % 2 === 0 },
         BACKGROUND_COLOR
