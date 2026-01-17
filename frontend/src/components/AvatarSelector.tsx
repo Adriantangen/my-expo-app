@@ -75,28 +75,26 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // SECTION 1: BLONDE WOMEN (40 total) - Curated unique avatars
+  // SECTION 1: BLONDE WOMEN (30 total) - Reduced, focus on longer hair
   // ============================================
 
-  // --- UNIQUE BLONDE WOMEN (40) ---
+  // --- UNIQUE BLONDE WOMEN (30) - removed short hair ones ---
   const uniqueBlondeSeeds = [
-    // Pretty unique blondes
-    'blonde_anna_smile', 'blonde_bella_waves', 'blonde_claire_curls', 
-    'blonde_diana_straight', 'blonde_emma_ponytail', 'blonde_fiona_braid',
-    'golden_girl_grace', 'golden_lady_hannah', 'sunny_woman_iris',
-    'honey_miss_julia', 'fair_lass_kate', 'light_dame_luna',
-    // Harper variations - most unique ones
+    // Long hair blondes
+    'blonde_bella_waves', 'blonde_claire_curls', 'blonde_emma_ponytail', 
+    'blonde_fiona_braid', 'golden_lady_hannah', 'sunny_woman_iris',
+    // Harper variations with long hair
     'harper_longhair_one', 'harper_wavy_two', 'harper_curly_three',
-    'harper_updo_four', 'harper_bangs_five', 'harper_flow_six',
-    // More unique blondes with different styles
-    'cute_blonde_sarah', 'sweet_blonde_olivia', 'lovely_blonde_ava',
-    'pretty_blonde_sophia', 'nice_blonde_isabella', 'dear_blonde_mia',
-    'kind_blonde_charlotte', 'warm_blonde_amelia', 'soft_blonde_evelyn',
-    'gentle_blonde_harper', 'fair_blonde_aria', 'bright_blonde_chloe',
-    // Smiling unique blondes
-    'smile_blonde_one', 'smile_blonde_two', 'smile_blonde_three',
-    'happy_blonde_four', 'joy_blonde_five', 'cheerful_blonde_six',
-    'sunny_blonde_seven', 'warm_blonde_eight'
+    'harper_flow_six', 'harper_long_seven', 'harper_waves_eight',
+    // More long hair blondes
+    'sweet_blonde_olivia', 'lovely_blonde_ava', 'pretty_blonde_sophia', 
+    'nice_blonde_isabella', 'dear_blonde_mia', 'kind_blonde_charlotte', 
+    'warm_blonde_amelia', 'soft_blonde_evelyn', 'gentle_blonde_harper',
+    // Wavy and curly blondes
+    'wavy_blonde_one', 'wavy_blonde_two', 'curly_blonde_three',
+    'flowing_blonde_four', 'long_blonde_five', 'cascade_blonde_six',
+    'mermaid_blonde_seven', 'princess_blonde_eight', 'fairy_blonde_nine',
+    'angel_blonde_ten'
   ];
   
   uniqueBlondeSeeds.forEach((seed, i) => {
@@ -112,29 +110,53 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
+  // --- LIGHT SKIN WITH LIGHT WAVY HAIR (2) ---
+  const lightWavySeeds = ['light_wavy_hair_beauty_one', 'light_wavy_hair_beauty_two'];
+  
+  lightWavySeeds.forEach((seed) => {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        LIGHT_SKIN[0], 
+        BLONDE_HAIR[0],
+        { earrings: true, noBeard: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
   // ============================================
-  // SECTION 2: BRUNETTE WOMEN (40 total) - Curated unique avatars
+  // SECTION 2: BRUNETTE/DARK HAIR WOMEN (58 total) - Expanded
   // ============================================
 
-  // --- UNIQUE BRUNETTE WOMEN (40) ---
+  // --- UNIQUE BRUNETTE WOMEN (58) - Added 20 more ---
   const uniqueBrunetteSeeds = [
-    // Pretty unique brunettes
-    'brunette_ada_smile', 'brunette_bianca_waves', 'brunette_carmen_curls',
-    'brunette_delia_straight', 'brunette_elisa_ponytail', 'brunette_flora_braid',
-    'raven_gina_updo', 'raven_helena_bangs', 'dark_ida_flow',
-    'dark_jasmine_long', 'ebony_maya_wavy', 'ebony_nadia_curly',
-    // Harper brunette variations - most unique ones
-    'harper_brown_one', 'harper_dark_two', 'harper_raven_three',
-    'harper_ebony_four', 'harper_chestnut_five', 'harper_cocoa_six',
-    // More unique brunettes with different styles  
-    'cute_brunette_sarah', 'sweet_brunette_olivia', 'lovely_brunette_ava',
-    'pretty_brunette_sophia', 'nice_brunette_isabella', 'dear_brunette_mia',
-    'kind_brunette_charlotte', 'warm_brunette_amelia', 'soft_brunette_evelyn',
-    'gentle_brunette_harper', 'fair_brunette_aria', 'bright_brunette_chloe',
+    // Pretty unique brunettes with long hair
+    'brunette_bella_waves', 'brunette_claire_curls', 'brunette_emma_ponytail',
+    'brunette_fiona_braid', 'brunette_grace_long', 'brunette_hannah_flow',
+    'raven_iris_waves', 'raven_julia_curls', 'dark_kate_long',
+    'dark_luna_flow', 'ebony_maya_wavy', 'ebony_nadia_curly',
+    // Harper brunette variations
+    'harper_brown_long', 'harper_dark_waves', 'harper_raven_curls',
+    'harper_ebony_flow', 'harper_chestnut_long', 'harper_cocoa_waves',
+    // More brunettes with different long styles  
+    'sweet_brunette_olivia', 'lovely_brunette_ava', 'pretty_brunette_sophia', 
+    'nice_brunette_isabella', 'dear_brunette_mia', 'kind_brunette_charlotte', 
+    'warm_brunette_amelia', 'soft_brunette_evelyn', 'gentle_brunette_harper',
+    'fair_brunette_aria', 'bright_brunette_chloe', 'dark_brunette_diana',
     // Dark skin beauties
-    'beauty_amara_one', 'queen_binta_two', 'star_chiamaka_three',
-    'grace_ebony_four', 'divine_fatima_five', 'royal_halima_six',
-    'joy_imani_seven', 'love_jasmine_eight'
+    'beauty_amara_long', 'queen_binta_waves', 'star_chiamaka_curls',
+    'grace_ebony_flow', 'divine_fatima_long', 'royal_halima_waves',
+    'joy_imani_curls', 'love_jasmine_flow',
+    // NEW: 20 more dark hair women
+    'dark_hair_woman_one', 'dark_hair_woman_two', 'dark_hair_woman_three',
+    'dark_hair_woman_four', 'dark_hair_woman_five', 'dark_hair_woman_six',
+    'dark_hair_woman_seven', 'dark_hair_woman_eight', 'dark_hair_woman_nine',
+    'dark_hair_woman_ten', 'raven_beauty_one', 'raven_beauty_two',
+    'raven_beauty_three', 'raven_beauty_four', 'raven_beauty_five',
+    'midnight_hair_one', 'midnight_hair_two', 'midnight_hair_three',
+    'midnight_hair_four', 'midnight_hair_five'
   ];
   
   uniqueBrunetteSeeds.forEach((seed, i) => {
