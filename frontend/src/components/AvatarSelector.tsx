@@ -145,12 +145,13 @@ const generateAvatars = (): Avatar[] => {
   ];
   
   superFeminineSeeds.forEach((seed, i) => {
-    const hairArr = i < 15 ? BLONDE_HAIR : (i < 25 ? BROWN_HAIR : BLACK_HAIR);
+    const hairArr = i < 10 ? BLONDE_HAIR : (i < 20 ? BROWN_HAIR : BLACK_HAIR);
+    const skinArr = i < 20 ? LIGHT_SKIN : MEDIUM_SKIN;
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         seed, 
-        LIGHT_SKIN[i % LIGHT_SKIN.length], 
+        skinArr[i % skinArr.length], 
         hairArr[i % hairArr.length],
         { earrings: true, noBeard: true },
         BACKGROUND_COLOR
@@ -158,7 +159,7 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
-  // --- PRETTY BLONDES (30) ---
+  // --- PRETTY BLONDES (20) - reduced ---
   const prettyBlondeSeeds = [
     'blonde_smile_anna', 'blonde_cute_bella', 'blonde_sweet_claire', 
     'blonde_lovely_diana', 'blonde_pretty_emma', 'blonde_fair_fiona',
