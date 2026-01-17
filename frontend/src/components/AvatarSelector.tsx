@@ -352,22 +352,8 @@ const generateAvatars = (): Avatar[] => {
 
   return avatars;
 };
-      ),
-    });
-  });
 
-  // ============================================
-  // SECTION 2: ALL MEN (40 total)
-  // ============================================
-
-  // --- MEN LIGHT SKIN (25) ---
-  const menLightSeeds = [
-    'guy_alex', 'dude_ben', 'man_carl', 'male_dan', 'he_erik',
-    'him_finn', 'mr_george', 'sir_hans', 'fellow_igor', 'chap_jake',
-    'gent_karl', 'lad_leo', 'great_max', 'guy_nick', 'king_oscar',
-    'man_paul', 'cool_quinn', 'viking_ragnar', 'nord_sven', 'thunder_thor',
-    'wolf_ulf', 'winner_victor', 'will_walter', 'x_xavier', 'young_yuri'
-  ];
+export default function AvatarSelector({
   
   menLightSeeds.forEach((seed, i) => {
     const hairArr = i < 8 ? BLONDE_HAIR : (i < 18 ? BROWN_HAIR : BLACK_HAIR);
