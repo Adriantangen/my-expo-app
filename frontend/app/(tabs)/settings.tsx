@@ -761,12 +761,12 @@ export default function SettingsScreen() {
         </KeyboardAvoidingView>
       </Modal>
 
-      {/* Avatar Selector Modal */}
-      <AvatarSelector
+      {/* Avatar Builder Modal */}
+      <AvatarBuilder
         visible={showAvatarPicker}
         onClose={() => setShowAvatarPicker(false)}
-        onSelectAvatar={handleAvatarSelect}
-        currentAvatarId={avatarId || undefined}
+        onSaveAvatar={handleAvatarSave}
+        initialConfig={avatarConfig || undefined}
       />
     </SafeAreaView>
   );
