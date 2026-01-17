@@ -8,6 +8,7 @@ import {
   RefreshControl,
   Image,
   Platform,
+  ImageBackground,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
@@ -18,8 +19,12 @@ import { useLanguage } from '../../src/context/LanguageContext';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
+import { LinearGradient } from 'expo-linear-gradient';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
+
+// Zen nature background
+const ZEN_BACKGROUND = 'https://images.unsplash.com/photo-1716533513961-c4d1787ed0e5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxjYWxtJTIwbWlzdHxlbnwwfHx8Ymx1ZXwxNzY4Njg2Mjg4fDA&ixlib=rb-4.1.0&q=85&w=800';
 
 // Daily inspirational quotes
 // Friendly greetings based on time of day - now uses translation keys
