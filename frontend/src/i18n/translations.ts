@@ -629,11 +629,11 @@ export const translations = {
     stressContent: {
       title: "Stress",
       sections: [
-        { heading: "Hva er stress?", text: "Stress er kroppens naturlige respons på krav og press. Litt stress kan faktisk være bra - det hjelper deg å være skjerpet og fokusert.\n\nProblemet oppstår når stresset blir for stort eller varer for lenge. Da kan det påvirke både fysisk og psykisk helse." },
-        { heading: "Godt vs. dårlig stress", text: "✓ Godt stress (eustress): Kortsiktig og overkommelig. Gir deg energi og motivasjon. Hjelper deg å prestere.\n\n✗ Dårlig stress (distress): Langvarig eller overveldende. Tapper deg for energi. Hemmer funksjon og velvære." },
-        { heading: "Hva skjer i kroppen?", text: "Når du opplever stress, aktiveres \"fight or flight\"-responsen:\n\n• Hjertet slår raskere\n• Pusten blir raskere\n• Musklene spennes\n• Stresshormoner frigjøres\n\nDette var nyttig for forfedrene våre som måtte flykte fra rovdyr. I dag aktiveres samme respons av e-poster og deadlines." },
-        { heading: "Tegn på stress", text: "Fysisk: Hodepine, muskelspenninger, søvnproblemer, tretthet, hjertebank, mageproblemer.\n\nMentalt: Irritabilitet, konsentrasjonsvansker, konstant bekymring, følelse av å miste kontroll, vanskelig å ta beslutninger." },
-        { heading: "Slik håndterer du stress", text: "• Identifiser stressfaktorene dine\n• Prioriter og deleger - du trenger ikke gjøre alt\n• Ta pauser gjennom dagen\n• Beveg deg - fysisk aktivitet reduserer stresshormoner\n• Si nei - det er lov å sette grenser\n• Sørg for nok søvn (7-9 timer)\n\n⚠️ Søk hjelp hvis stresset varer lenge eller du fungerer dårlig i hverdagen." }
+        { heading: "📖 Hva er stress?", text: "Stress er kroppens naturlige respons på krav og press. Litt stress kan faktisk være bra - det hjelper deg å være skjerpet og fokusert.\n\nProblemet oppstår når stresset blir for stort eller varer for lenge. Da kan det påvirke både fysisk og psykisk helse." },
+        { heading: "⚖️ Godt vs. dårlig stress", text: "✓ Godt stress (eustress): Kortsiktig og overkommelig. Gir deg energi og motivasjon. Hjelper deg å prestere.\n\n✗ Dårlig stress (distress): Langvarig eller overveldende. Tapper deg for energi. Hemmer funksjon og velvære." },
+        { heading: "🧠 Hva skjer i kroppen?", text: "Når du opplever stress, aktiveres \"fight or flight\"-responsen:\n\n• Hjertet slår raskere\n• Pusten blir raskere\n• Musklene spennes\n• Stresshormoner frigjøres\n\nDette var nyttig for forfedrene våre som måtte flykte fra rovdyr. I dag aktiveres samme respons av e-poster og deadlines." },
+        { heading: "⚠️ Tegn på stress", text: "Fysisk: Hodepine, muskelspenninger, søvnproblemer, tretthet, hjertebank, mageproblemer.\n\nMentalt: Irritabilitet, konsentrasjonsvansker, konstant bekymring, følelse av å miste kontroll, vanskelig å ta beslutninger." },
+        { heading: "💪 Slik håndterer du stress", text: "• Identifiser stressfaktorene dine\n• Prioriter og deleger - du trenger ikke gjøre alt\n• Ta pauser gjennom dagen\n• Beveg deg - fysisk aktivitet reduserer stresshormoner\n• Si nei - det er lov å sette grenser\n• Sørg for nok søvn (7-9 timer)\n\nSøk hjelp hvis stresset varer lenge eller du fungerer dårlig i hverdagen." }
       ]
     },
     anxietyContent: {
