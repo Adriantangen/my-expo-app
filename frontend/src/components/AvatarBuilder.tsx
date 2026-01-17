@@ -410,68 +410,133 @@ export default function AvatarBuilder({
 
   // Simple SVG avatar preview
   const renderAvatarPreview = () => {
-    const { faceColor, hairColor, eyeStyle, eyebrowStyle, mouthStyle, hairStyle, shirtColor, glassesStyle, facialHair } = config;
+    const { faceColor, faceShape, hairColor, eyeStyle, eyebrowStyle, mouthStyle, hairStyle, shirtStyle, shirtColor, glassesStyle, facialHair } = config;
     
-    // Determine hair path based on style
-    const getHairPath = () => {
+    // Get face dimensions based on shape
+    const getFaceDimensions = () => {
+      switch (faceShape) {
+        case 'narrow': return { rx: 22, ry: 32 };
+        case 'wide': return { rx: 32, ry: 28 };
+        case 'round': return { rx: 28, ry: 28 };
+        case 'square': return { rx: 26, ry: 28 };
+        case 'heart': return { rx: 26, ry: 30 };
+        default: return { rx: 26, ry: 30 }; // oval
+      }
+    };
+    const faceDim = getFaceDimensions();
+    
+    // Eye positions based on face width
+    const eyeSpacing = faceShape === 'narrow' ? 10 : faceShape === 'wide' ? 14 : 12;
+    const eyeY = 46;
+    const leftEyeX = 50 - eyeSpacing;
+    const rightEyeX = 50 + eyeSpacing;
+
+    // Get hair path based on style - adjusted for better positioning
+    const getHairFront = () => {
       switch (hairStyle) {
         case 'womanLong':
+          return `M${50-faceDim.rx-2},28 Q${50-faceDim.rx+5},18 50,14 Q${50+faceDim.rx-5},18 ${50+faceDim.rx+2},28 L${50+faceDim.rx},36 Q50,28 ${50-faceDim.rx},36 Z`;
         case 'womanCurly':
-          return `M20,35 Q25,20 50,15 Q75,20 80,35 L85,70 Q80,75 75,70 L75,40 Q50,30 25,40 L25,70 Q20,75 15,70 Z`;
-        case 'womanShort':
+          return `M${50-faceDim.rx-4},30 Q${50-faceDim.rx+2},12 50,10 Q${50+faceDim.rx-2},12 ${50+faceDim.rx+4},30 Q${50+faceDim.rx+2},26 ${50+faceDim.rx},34 Q50,24 ${50-faceDim.rx},34 Q${50-faceDim.rx-2},26 ${50-faceDim.rx-4},30`;
         case 'womanBob':
-          return `M25,35 Q30,25 50,20 Q70,25 75,35 Q78,50 75,55 L25,55 Q22,50 25,35`;
+          return `M${50-faceDim.rx-2},30 Q${50-faceDim.rx+5},18 50,14 Q${50+faceDim.rx-5},18 ${50+faceDim.rx+2},30 Q${50+faceDim.rx+4},45 ${50+faceDim.rx},52 L${50-faceDim.rx},52 Q${50-faceDim.rx-4},45 ${50-faceDim.rx-2},30`;
+        case 'womanShort':
+          return `M${50-faceDim.rx},32 Q${50-faceDim.rx+8},18 50,16 Q${50+faceDim.rx-8},18 ${50+faceDim.rx},32 Q50,26 ${50-faceDim.rx},32`;
+        case 'ponytail':
+          return `M${50-faceDim.rx},32 Q${50-faceDim.rx+8},18 50,16 Q${50+faceDim.rx-8},18 ${50+faceDim.rx},32 Q50,26 ${50-faceDim.rx},32`;
+        case 'pigtails':
+          return `M${50-faceDim.rx},32 Q${50-faceDim.rx+8},18 50,16 Q${50+faceDim.rx-8},18 ${50+faceDim.rx},32 Q50,26 ${50-faceDim.rx},32`;
+        case 'bangs':
+          return `M${50-faceDim.rx},32 Q${50-faceDim.rx+8},16 50,14 Q${50+faceDim.rx-8},16 ${50+faceDim.rx},32 Q50,24 ${50-faceDim.rx},32 M${50-faceDim.rx+2},36 L${50-faceDim.rx+6},44 L${50-faceDim.rx+10},38 L${50-faceDim.rx+14},46 L50,40 L${50+faceDim.rx-14},46 L${50+faceDim.rx-10},38 L${50+faceDim.rx-6},44 L${50+faceDim.rx-2},36`;
         case 'thick':
-        case 'wavy':
-          return `M25,38 Q30,22 50,18 Q70,22 75,38 L75,44 Q50,32 25,44 Z`;
+          return `M${50-faceDim.rx},34 Q${50-faceDim.rx+6},16 50,12 Q${50+faceDim.rx-6},16 ${50+faceDim.rx},34 L${50+faceDim.rx-2},38 Q50,26 ${50-faceDim.rx+2},38 Z`;
         case 'curly':
-          return `M22,40 Q25,20 50,15 Q75,20 78,40 Q80,35 77,30 Q74,20 50,12 Q26,20 23,30 Q20,35 22,40`;
+          return `M${50-faceDim.rx-2},32 Q${50-faceDim.rx+4},14 50,10 Q${50+faceDim.rx-4},14 ${50+faceDim.rx+2},32 Q${50+faceDim.rx+4},28 ${50+faceDim.rx+2},24 Q${50+faceDim.rx},18 50,8 Q${50-faceDim.rx},18 ${50-faceDim.rx-2},24 Q${50-faceDim.rx-4},28 ${50-faceDim.rx-2},32`;
+        case 'wavy':
+          return `M${50-faceDim.rx},34 Q${50-faceDim.rx+8},18 50,14 Q${50+faceDim.rx-8},18 ${50+faceDim.rx},34 Q${50+faceDim.rx-4},30 ${50+faceDim.rx-2},36 Q50,28 ${50-faceDim.rx+2},36 Q${50-faceDim.rx+4},30 ${50-faceDim.rx},34`;
         case 'spiky':
-          return `M30,42 L35,25 L40,40 L45,22 L50,38 L55,22 L60,40 L65,25 L70,42 Q50,35 30,42`;
+          return `M${50-faceDim.rx+4},36 L${50-faceDim.rx+8},18 L${50-faceDim.rx+14},34 L${50-6},14 L50,32 L${50+6},14 L${50+faceDim.rx-14},34 L${50+faceDim.rx-8},18 L${50+faceDim.rx-4},36 Q50,30 ${50-faceDim.rx+4},36`;
         case 'mohawk':
-          return `M42,15 Q50,5 58,15 L58,40 L42,40 Z`;
+          return `M44,12 Q50,2 56,12 L56,36 Q50,32 44,36 Z`;
         case 'buzz':
-          return `M28,42 Q32,35 50,33 Q68,35 72,42 L72,40 Q68,34 50,32 Q32,34 28,40 Z`;
+          return `M${50-faceDim.rx+2},36 Q${50-faceDim.rx+8},28 50,26 Q${50+faceDim.rx-8},28 ${50+faceDim.rx-2},36 Q50,32 ${50-faceDim.rx+2},36`;
         case 'bald':
           return '';
-        case 'ponytail':
-          return `M25,38 Q30,25 50,22 Q70,25 75,38 L75,42 Q50,32 25,42 Z M65,35 Q78,35 82,50 Q85,65 75,70 Q70,68 72,60 Q74,50 68,42`;
-        case 'pigtails':
-          return `M25,38 Q30,25 50,22 Q70,25 75,38 L75,42 Q50,32 25,42 Z M22,40 Q15,45 12,60 Q18,65 22,55 M78,40 Q85,45 88,60 Q82,65 78,55`;
-        case 'bangs':
-          return `M25,38 Q30,22 50,18 Q70,22 75,38 L75,42 Q50,32 25,42 Z M28,42 L30,50 L35,45 L40,52 L45,46 L50,50 L55,46 L60,52 L65,45 L70,50 L72,42`;
         case 'fonze':
-          return `M25,40 Q30,30 50,28 Q70,30 75,40 L78,38 Q80,28 75,25 Q50,20 25,25 Q20,28 22,38 Z`;
+          return `M${50-faceDim.rx},36 Q${50-faceDim.rx+6},22 50,18 Q${50+faceDim.rx-6},22 ${50+faceDim.rx},36 Q${50+faceDim.rx+2},32 ${50+faceDim.rx+4},28 Q${50+faceDim.rx},20 50,14 Q${50-faceDim.rx},20 ${50-faceDim.rx-4},28 Q${50-faceDim.rx-2},32 ${50-faceDim.rx},36`;
         default: // normal
-          return `M28,40 Q32,28 50,25 Q68,28 72,40 L72,38 Q68,26 50,23 Q32,26 28,38 Z`;
+          return `M${50-faceDim.rx+2},36 Q${50-faceDim.rx+8},22 50,18 Q${50+faceDim.rx-8},22 ${50+faceDim.rx-2},36 Q50,30 ${50-faceDim.rx+2},36`;
       }
     };
 
-    // Eye positions
-    const eyeY = 48;
-    const leftEyeX = 38;
-    const rightEyeX = 62;
+    // Hair behind head for long styles
+    const getHairBack = () => {
+      if (['womanLong', 'womanCurly'].includes(hairStyle)) {
+        return `M${50-faceDim.rx-4},45 L${50-faceDim.rx-8},88 Q${50-faceDim.rx-4},92 ${50-faceDim.rx},88 L${50-faceDim.rx+2},55 L${50+faceDim.rx-2},55 L${50+faceDim.rx},88 Q${50+faceDim.rx+4},92 ${50+faceDim.rx+8},88 L${50+faceDim.rx+4},45`;
+      }
+      if (hairStyle === 'ponytail') {
+        return `M${50+faceDim.rx-2},30 Q${50+faceDim.rx+8},32 ${50+faceDim.rx+12},50 Q${50+faceDim.rx+14},70 ${50+faceDim.rx+8},85 Q${50+faceDim.rx+4},88 ${50+faceDim.rx},82 Q${50+faceDim.rx+6},65 ${50+faceDim.rx+4},45`;
+      }
+      if (hairStyle === 'pigtails') {
+        return `M${50-faceDim.rx},35 Q${50-faceDim.rx-8},40 ${50-faceDim.rx-10},65 Q${50-faceDim.rx-6},70 ${50-faceDim.rx-2},62 M${50+faceDim.rx},35 Q${50+faceDim.rx+8},40 ${50+faceDim.rx+10},65 Q${50+faceDim.rx+6},70 ${50+faceDim.rx+2},62`;
+      }
+      return '';
+    };
 
     // Get eyebrow path
     const getEyebrowPath = (x: number, isLeft: boolean) => {
-      const dir = isLeft ? 1 : -1;
+      const eyebrowY = eyeY - 9;
       switch (eyebrowStyle) {
         case 'thick':
-          return `M${x - 6},${eyeY - 9} Q${x},${eyeY - 13} ${x + 6},${eyeY - 9}`;
+          return `M${x - 6},${eyebrowY + 1} Q${x},${eyebrowY - 4} ${x + 6},${eyebrowY + 1}`;
         case 'thin':
-          return `M${x - 5},${eyeY - 8} Q${x},${eyeY - 10} ${x + 5},${eyeY - 8}`;
+          return `M${x - 5},${eyebrowY} Q${x},${eyebrowY - 2} ${x + 5},${eyebrowY}`;
         case 'arched':
-          return `M${x - 5},${eyeY - 7} Q${x},${eyeY - 12} ${x + 5},${eyeY - 7}`;
+          return `M${x - 5},${eyebrowY + 1} Q${x},${eyebrowY - 4} ${x + 5},${eyebrowY + 1}`;
         case 'straight':
-          return `M${x - 5},${eyeY - 8} L${x + 5},${eyeY - 8}`;
+          return `M${x - 5},${eyebrowY} L${x + 5},${eyebrowY}`;
         case 'angry':
-          return isLeft ? `M${x - 5},${eyeY - 6} L${x + 5},${eyeY - 10}` : `M${x - 5},${eyeY - 10} L${x + 5},${eyeY - 6}`;
+          return isLeft ? `M${x - 5},${eyebrowY + 2} L${x + 5},${eyebrowY - 2}` : `M${x - 5},${eyebrowY - 2} L${x + 5},${eyebrowY + 2}`;
         case 'worried':
-          return isLeft ? `M${x - 5},${eyeY - 10} L${x + 5},${eyeY - 7}` : `M${x - 5},${eyeY - 7} L${x + 5},${eyeY - 10}`;
+          return isLeft ? `M${x - 5},${eyebrowY - 2} L${x + 5},${eyebrowY + 1}` : `M${x - 5},${eyebrowY + 1} L${x + 5},${eyebrowY - 2}`;
         case 'raised':
-          return `M${x - 5},${eyeY - 10} Q${x},${eyeY - 14} ${x + 5},${eyeY - 10}`;
+          return `M${x - 5},${eyebrowY - 2} Q${x},${eyebrowY - 6} ${x + 5},${eyebrowY - 2}`;
+        case 'feminine_arched':
+          return `M${x - 6},${eyebrowY + 2} Q${x - 2},${eyebrowY - 4} ${x + 6},${eyebrowY}`;
+        case 'feminine_thin':
+          return `M${x - 5},${eyebrowY + 1} Q${x},${eyebrowY - 2} ${x + 5},${eyebrowY}`;
+        case 'feminine_natural':
+          return `M${x - 5},${eyebrowY + 1} Q${x},${eyebrowY - 2} ${x + 5},${eyebrowY + 1}`;
+        case 'bold':
+          return `M${x - 6},${eyebrowY + 1} Q${x},${eyebrowY - 4} ${x + 6},${eyebrowY + 1}`;
         default:
-          return `M${x - 5},${eyeY - 8} Q${x},${eyeY - 10} ${x + 5},${eyeY - 8}`;
+          return `M${x - 5},${eyebrowY} Q${x},${eyebrowY - 2} ${x + 5},${eyebrowY}`;
+      }
+    };
+
+    // Get shirt/clothing path
+    const getShirtPath = () => {
+      const neckY = 78;
+      const shoulderY = 85;
+      switch (shirtStyle) {
+        case 'vneck':
+          return `M30,${shoulderY} L35,${neckY} L50,${neckY + 10} L65,${neckY} L70,${shoulderY} L80,100 L20,100 Z`;
+        case 'polo':
+          return `M30,${shoulderY} L38,${neckY} L38,${neckY - 4} L42,${neckY - 4} L42,${neckY + 2} L50,${neckY + 4} L58,${neckY + 2} L58,${neckY - 4} L62,${neckY - 4} L62,${neckY} L70,${shoulderY} L80,100 L20,100 Z`;
+        case 'shirt':
+          return `M30,${shoulderY} L38,${neckY} L38,${neckY - 6} L42,${neckY - 6} L42,${neckY} L50,${neckY + 2} L58,${neckY} L58,${neckY - 6} L62,${neckY - 6} L62,${neckY} L70,${shoulderY} L80,100 L20,100 Z`;
+        case 'hoodie':
+          return `M28,${shoulderY} L32,${neckY - 2} Q40,${neckY - 6} 50,${neckY - 4} Q60,${neckY - 6} 68,${neckY - 2} L72,${shoulderY} L82,100 L18,100 Z`;
+        case 'sweater':
+          return `M30,${shoulderY} L36,${neckY} Q43,${neckY - 4} 50,${neckY - 2} Q57,${neckY - 4} 64,${neckY} L70,${shoulderY} L80,100 L20,100 Z`;
+        case 'tank':
+          return `M38,${shoulderY} L42,${neckY + 2} L50,${neckY + 4} L58,${neckY + 2} L62,${shoulderY} L70,100 L30,100 Z`;
+        case 'dress':
+          return `M32,${shoulderY} L40,${neckY} L50,${neckY + 2} L60,${neckY} L68,${shoulderY} L75,100 L25,100 Z`;
+        case 'blazer':
+          return `M28,${shoulderY} L36,${neckY} L40,${neckY - 2} L44,${neckY + 6} L50,${neckY + 8} L56,${neckY + 6} L60,${neckY - 2} L64,${neckY} L72,${shoulderY} L82,100 L18,100 Z`;
+        default: // tshirt
+          return `M32,${shoulderY} L40,${neckY} Q45,${neckY - 2} 50,${neckY - 2} Q55,${neckY - 2} 60,${neckY} L68,${shoulderY} L78,100 L22,100 Z`;
       }
     };
 
@@ -481,27 +546,28 @@ export default function AvatarBuilder({
           {/* Background circle */}
           <circle cx="50" cy="50" r="48" fill="#E8F4F8" />
           
-          {/* Hair behind (for long hair) */}
-          {['womanLong', 'womanCurly', 'ponytail', 'pigtails'].includes(hairStyle) && (
-            <path 
-              d="M20,50 L15,85 Q20,90 25,85 L30,60 L70,60 L75,85 Q80,90 85,85 L80,50" 
-              fill={hairColor} 
-            />
-          )}
+          {/* Hair behind head */}
+          {getHairBack() && <path d={getHairBack()} fill={hairColor} />}
+          
+          {/* Neck */}
+          <rect x="42" y="72" width="16" height="12" fill={faceColor} />
+          
+          {/* Shirt/Clothing */}
+          <path d={getShirtPath()} fill={shirtColor} />
           
           {/* Face/Head */}
-          <ellipse cx="50" cy="52" rx="28" ry="30" fill={faceColor} />
+          <ellipse cx="50" cy="48" rx={faceDim.rx} ry={faceDim.ry} fill={faceColor} />
           
           {/* Ears */}
-          <ellipse cx="22" cy="52" rx="4" ry="6" fill={faceColor} />
-          <ellipse cx="78" cy="52" rx="4" ry="6" fill={faceColor} />
+          <ellipse cx={50 - faceDim.rx - 2} cy="48" rx="4" ry="6" fill={faceColor} />
+          <ellipse cx={50 + faceDim.rx + 2} cy="48" rx="4" ry="6" fill={faceColor} />
           
-          {/* Hair */}
-          {hairStyle !== 'bald' && <path d={getHairPath()} fill={hairColor} />}
+          {/* Hair front */}
+          {hairStyle !== 'bald' && <path d={getHairFront()} fill={hairColor} />}
           
           {/* Eyebrows */}
-          <path d={getEyebrowPath(leftEyeX, true)} stroke={hairColor} strokeWidth={eyebrowStyle === 'thick' ? 3 : 2} fill="none" />
-          <path d={getEyebrowPath(rightEyeX, false)} stroke={hairColor} strokeWidth={eyebrowStyle === 'thick' ? 3 : 2} fill="none" />
+          <path d={getEyebrowPath(leftEyeX, true)} stroke={hairColor} strokeWidth={['thick', 'bold'].includes(eyebrowStyle) ? 3 : ['thin', 'feminine_thin'].includes(eyebrowStyle) ? 1.5 : 2} fill="none" strokeLinecap="round" />
+          <path d={getEyebrowPath(rightEyeX, false)} stroke={hairColor} strokeWidth={['thick', 'bold'].includes(eyebrowStyle) ? 3 : ['thin', 'feminine_thin'].includes(eyebrowStyle) ? 1.5 : 2} fill="none" strokeLinecap="round" />
           
           {/* Eyes */}
           {eyeStyle === 'circle' && (
@@ -516,141 +582,214 @@ export default function AvatarBuilder({
             <>
               <ellipse cx={leftEyeX} cy={eyeY} rx="5" ry="3" fill="#000" />
               <ellipse cx={rightEyeX} cy={eyeY} rx="5" ry="3" fill="#000" />
+              <circle cx={leftEyeX + 1} cy={eyeY - 0.5} r="1" fill="#fff" />
+              <circle cx={rightEyeX + 1} cy={eyeY - 0.5} r="1" fill="#fff" />
             </>
           )}
           {eyeStyle === 'almond' && (
             <>
               <ellipse cx={leftEyeX} cy={eyeY} rx="6" ry="3" fill="#000" />
               <ellipse cx={rightEyeX} cy={eyeY} rx="6" ry="3" fill="#000" />
-              <circle cx={leftEyeX} cy={eyeY} r="1" fill="#fff" />
-              <circle cx={rightEyeX} cy={eyeY} r="1" fill="#fff" />
+              <circle cx={leftEyeX + 1} cy={eyeY} r="1.5" fill="#fff" />
+              <circle cx={rightEyeX + 1} cy={eyeY} r="1.5" fill="#fff" />
             </>
           )}
           {eyeStyle === 'big' && (
             <>
-              <circle cx={leftEyeX} cy={eyeY} r="6" fill="#fff" stroke="#000" strokeWidth="2" />
-              <circle cx={rightEyeX} cy={eyeY} r="6" fill="#fff" stroke="#000" strokeWidth="2" />
+              <circle cx={leftEyeX} cy={eyeY} r="6" fill="#fff" stroke="#000" strokeWidth="1.5" />
+              <circle cx={rightEyeX} cy={eyeY} r="6" fill="#fff" stroke="#000" strokeWidth="1.5" />
               <circle cx={leftEyeX + 1} cy={eyeY} r="3" fill="#000" />
               <circle cx={rightEyeX + 1} cy={eyeY} r="3" fill="#000" />
+              <circle cx={leftEyeX + 2} cy={eyeY - 1} r="1" fill="#fff" />
+              <circle cx={rightEyeX + 2} cy={eyeY - 1} r="1" fill="#fff" />
             </>
           )}
           {eyeStyle === 'small' && (
             <>
-              <circle cx={leftEyeX} cy={eyeY} r="2" fill="#000" />
-              <circle cx={rightEyeX} cy={eyeY} r="2" fill="#000" />
+              <circle cx={leftEyeX} cy={eyeY} r="2.5" fill="#000" />
+              <circle cx={rightEyeX} cy={eyeY} r="2.5" fill="#000" />
             </>
           )}
           {eyeStyle === 'smile' && (
             <>
-              <path d={`M${leftEyeX - 4},${eyeY} Q${leftEyeX},${eyeY - 4} ${leftEyeX + 4},${eyeY}`} stroke="#000" strokeWidth="2" fill="none" />
-              <path d={`M${rightEyeX - 4},${eyeY} Q${rightEyeX},${eyeY - 4} ${rightEyeX + 4},${eyeY}`} stroke="#000" strokeWidth="2" fill="none" />
+              <path d={`M${leftEyeX - 4},${eyeY} Q${leftEyeX},${eyeY - 4} ${leftEyeX + 4},${eyeY}`} stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
+              <path d={`M${rightEyeX - 4},${eyeY} Q${rightEyeX},${eyeY - 4} ${rightEyeX + 4},${eyeY}`} stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
             </>
           )}
           {eyeStyle === 'wink' && (
             <>
               <circle cx={leftEyeX} cy={eyeY} r="4" fill="#000" />
               <circle cx={leftEyeX + 1} cy={eyeY - 1} r="1.5" fill="#fff" />
-              <path d={`M${rightEyeX - 4},${eyeY} Q${rightEyeX},${eyeY - 4} ${rightEyeX + 4},${eyeY}`} stroke="#000" strokeWidth="2" fill="none" />
+              <path d={`M${rightEyeX - 4},${eyeY} Q${rightEyeX},${eyeY - 3} ${rightEyeX + 4},${eyeY}`} stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
             </>
           )}
           {eyeStyle === 'sleepy' && (
             <>
-              <path d={`M${leftEyeX - 4},${eyeY - 2} Q${leftEyeX},${eyeY + 2} ${leftEyeX + 4},${eyeY - 2}`} stroke="#000" strokeWidth="2" fill="none" />
-              <path d={`M${rightEyeX - 4},${eyeY - 2} Q${rightEyeX},${eyeY + 2} ${rightEyeX + 4},${eyeY - 2}`} stroke="#000" strokeWidth="2" fill="none" />
+              <path d={`M${leftEyeX - 4},${eyeY - 1} Q${leftEyeX},${eyeY + 2} ${leftEyeX + 4},${eyeY - 1}`} stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
+              <path d={`M${rightEyeX - 4},${eyeY - 1} Q${rightEyeX},${eyeY + 2} ${rightEyeX + 4},${eyeY - 1}`} stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
             </>
           )}
           {eyeStyle === 'surprised' && (
             <>
-              <circle cx={leftEyeX} cy={eyeY} r="5" fill="#fff" stroke="#000" strokeWidth="2" />
-              <circle cx={rightEyeX} cy={eyeY} r="5" fill="#fff" stroke="#000" strokeWidth="2" />
-              <circle cx={leftEyeX} cy={eyeY + 1} r="2" fill="#000" />
-              <circle cx={rightEyeX} cy={eyeY + 1} r="2" fill="#000" />
+              <circle cx={leftEyeX} cy={eyeY} r="5" fill="#fff" stroke="#000" strokeWidth="1.5" />
+              <circle cx={rightEyeX} cy={eyeY} r="5" fill="#fff" stroke="#000" strokeWidth="1.5" />
+              <circle cx={leftEyeX} cy={eyeY + 1} r="2.5" fill="#000" />
+              <circle cx={rightEyeX} cy={eyeY + 1} r="2.5" fill="#000" />
             </>
           )}
           {eyeStyle === 'shadow' && (
             <>
-              <ellipse cx={leftEyeX} cy={eyeY} rx="6" ry="4" fill="#333" />
-              <ellipse cx={rightEyeX} cy={eyeY} rx="6" ry="4" fill="#333" />
-              <circle cx={leftEyeX} cy={eyeY} r="2" fill="#000" />
-              <circle cx={rightEyeX} cy={eyeY} r="2" fill="#000" />
+              <ellipse cx={leftEyeX} cy={eyeY - 1} rx="6" ry="3" fill="#C9A0DC" opacity="0.5" />
+              <ellipse cx={rightEyeX} cy={eyeY - 1} rx="6" ry="3" fill="#C9A0DC" opacity="0.5" />
+              <ellipse cx={leftEyeX} cy={eyeY} rx="4" ry="3" fill="#000" />
+              <ellipse cx={rightEyeX} cy={eyeY} rx="4" ry="3" fill="#000" />
+              <circle cx={leftEyeX + 1} cy={eyeY - 0.5} r="1" fill="#fff" />
+              <circle cx={rightEyeX + 1} cy={eyeY - 0.5} r="1" fill="#fff" />
+            </>
+          )}
+          {/* Mascara eyes */}
+          {eyeStyle === 'mascara' && (
+            <>
+              <ellipse cx={leftEyeX} cy={eyeY} rx="5" ry="4" fill="#fff" stroke="#000" strokeWidth="2" />
+              <ellipse cx={rightEyeX} cy={eyeY} rx="5" ry="4" fill="#fff" stroke="#000" strokeWidth="2" />
+              <circle cx={leftEyeX + 0.5} cy={eyeY} r="2.5" fill="#000" />
+              <circle cx={rightEyeX + 0.5} cy={eyeY} r="2.5" fill="#000" />
+              <path d={`M${leftEyeX - 5},${eyeY - 2} L${leftEyeX - 7},${eyeY - 5}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${leftEyeX - 4},${eyeY - 3} L${leftEyeX - 5},${eyeY - 6}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${leftEyeX + 5},${eyeY - 2} L${leftEyeX + 7},${eyeY - 5}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${rightEyeX - 5},${eyeY - 2} L${rightEyeX - 7},${eyeY - 5}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${rightEyeX + 5},${eyeY - 2} L${rightEyeX + 7},${eyeY - 5}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${rightEyeX + 4},${eyeY - 3} L${rightEyeX + 5},${eyeY - 6}`} stroke="#000" strokeWidth="1.5" />
+            </>
+          )}
+          {eyeStyle === 'mascara_big' && (
+            <>
+              <ellipse cx={leftEyeX} cy={eyeY} rx="6" ry="5" fill="#fff" stroke="#000" strokeWidth="2" />
+              <ellipse cx={rightEyeX} cy={eyeY} rx="6" ry="5" fill="#fff" stroke="#000" strokeWidth="2" />
+              <circle cx={leftEyeX + 0.5} cy={eyeY} r="3" fill="#4A90D9" />
+              <circle cx={rightEyeX + 0.5} cy={eyeY} r="3" fill="#4A90D9" />
+              <circle cx={leftEyeX + 0.5} cy={eyeY} r="1.5" fill="#000" />
+              <circle cx={rightEyeX + 0.5} cy={eyeY} r="1.5" fill="#000" />
+              <circle cx={leftEyeX + 1.5} cy={eyeY - 1} r="1" fill="#fff" />
+              <circle cx={rightEyeX + 1.5} cy={eyeY - 1} r="1" fill="#fff" />
+              <path d={`M${leftEyeX - 6},${eyeY - 3} L${leftEyeX - 9},${eyeY - 7}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${leftEyeX - 5},${eyeY - 4} L${leftEyeX - 7},${eyeY - 8}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${leftEyeX - 3},${eyeY - 5} L${leftEyeX - 4},${eyeY - 9}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${rightEyeX + 6},${eyeY - 3} L${rightEyeX + 9},${eyeY - 7}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${rightEyeX + 5},${eyeY - 4} L${rightEyeX + 7},${eyeY - 8}`} stroke="#000" strokeWidth="1.5" />
+              <path d={`M${rightEyeX + 3},${eyeY - 5} L${rightEyeX + 4},${eyeY - 9}`} stroke="#000" strokeWidth="1.5" />
+            </>
+          )}
+          {eyeStyle === 'cat_eye' && (
+            <>
+              <path d={`M${leftEyeX - 6},${eyeY + 1} Q${leftEyeX},${eyeY - 4} ${leftEyeX + 6},${eyeY - 1} Q${leftEyeX},${eyeY + 3} ${leftEyeX - 6},${eyeY + 1}`} fill="#000" />
+              <path d={`M${rightEyeX - 6},${eyeY - 1} Q${rightEyeX},${eyeY - 4} ${rightEyeX + 6},${eyeY + 1} Q${rightEyeX},${eyeY + 3} ${rightEyeX - 6},${eyeY - 1}`} fill="#000" />
+              <circle cx={leftEyeX} cy={eyeY - 1} r="1" fill="#fff" />
+              <circle cx={rightEyeX} cy={eyeY - 1} r="1" fill="#fff" />
+            </>
+          )}
+          {eyeStyle === 'feminine' && (
+            <>
+              <ellipse cx={leftEyeX} cy={eyeY} rx="5" ry="4" fill="#fff" stroke="#000" strokeWidth="1.5" />
+              <ellipse cx={rightEyeX} cy={eyeY} rx="5" ry="4" fill="#fff" stroke="#000" strokeWidth="1.5" />
+              <circle cx={leftEyeX + 0.5} cy={eyeY} r="2.5" fill="#6B8E23" />
+              <circle cx={rightEyeX + 0.5} cy={eyeY} r="2.5" fill="#6B8E23" />
+              <circle cx={leftEyeX + 0.5} cy={eyeY} r="1.2" fill="#000" />
+              <circle cx={rightEyeX + 0.5} cy={eyeY} r="1.2" fill="#000" />
+              <circle cx={leftEyeX + 1.2} cy={eyeY - 0.8} r="0.8" fill="#fff" />
+              <circle cx={rightEyeX + 1.2} cy={eyeY - 0.8} r="0.8" fill="#fff" />
+              <path d={`M${leftEyeX - 5},${eyeY - 2} Q${leftEyeX - 6},${eyeY - 4} ${leftEyeX - 4},${eyeY - 5}`} stroke="#000" strokeWidth="1" fill="none" />
+              <path d={`M${rightEyeX + 5},${eyeY - 2} Q${rightEyeX + 6},${eyeY - 4} ${rightEyeX + 4},${eyeY - 5}`} stroke="#000" strokeWidth="1" fill="none" />
+            </>
+          )}
+          {eyeStyle === 'doe' && (
+            <>
+              <ellipse cx={leftEyeX} cy={eyeY} rx="7" ry="5" fill="#fff" stroke="#000" strokeWidth="1.5" />
+              <ellipse cx={rightEyeX} cy={eyeY} rx="7" ry="5" fill="#fff" stroke="#000" strokeWidth="1.5" />
+              <circle cx={leftEyeX + 1} cy={eyeY} r="3" fill="#8B4513" />
+              <circle cx={rightEyeX + 1} cy={eyeY} r="3" fill="#8B4513" />
+              <circle cx={leftEyeX + 1} cy={eyeY} r="1.5" fill="#000" />
+              <circle cx={rightEyeX + 1} cy={eyeY} r="1.5" fill="#000" />
+              <circle cx={leftEyeX + 2} cy={eyeY - 1} r="1.2" fill="#fff" />
+              <circle cx={rightEyeX + 2} cy={eyeY - 1} r="1.2" fill="#fff" />
             </>
           )}
           
           {/* Nose */}
-          <ellipse cx="50" cy="58" rx="3" ry="2" fill={faceColor} stroke="#00000020" strokeWidth="1" />
+          <ellipse cx="50" cy="56" rx="3" ry="2" fill={faceColor} stroke="#00000015" strokeWidth="1" />
           
           {/* Mouth */}
           {mouthStyle === 'smile' && (
-            <path d="M42,67 Q50,73 58,67" stroke="#000" strokeWidth="2" fill="none" />
+            <path d="M42,64 Q50,70 58,64" stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
           )}
           {mouthStyle === 'bigsmile' && (
-            <path d="M38,65 Q50,78 62,65" stroke="#000" strokeWidth="2" fill="none" />
+            <path d="M38,62 Q50,74 62,62" stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
           )}
           {mouthStyle === 'laugh' && (
-            <path d="M40,65 Q50,78 60,65 Q50,72 40,65" fill="#000" />
+            <path d="M40,62 Q50,74 60,62 Q50,68 40,62" fill="#000" />
           )}
           {mouthStyle === 'grin' && (
             <>
-              <path d="M40,66 Q50,74 60,66" stroke="#000" strokeWidth="2" fill="#fff" />
-              <path d="M40,66 L60,66" stroke="#000" strokeWidth="1" />
+              <path d="M40,63 Q50,71 60,63" stroke="#000" strokeWidth="2" fill="#fff" />
+              <path d="M40,63 L60,63" stroke="#000" strokeWidth="1" />
             </>
           )}
           {mouthStyle === 'teeth' && (
             <>
-              <path d="M42,65 Q50,72 58,65" stroke="#000" strokeWidth="2" fill="#fff" />
-              <line x1="46" y1="65" x2="46" y2="68" stroke="#000" strokeWidth="1" />
-              <line x1="50" y1="65" x2="50" y2="69" stroke="#000" strokeWidth="1" />
-              <line x1="54" y1="65" x2="54" y2="68" stroke="#000" strokeWidth="1" />
+              <path d="M42,62 Q50,69 58,62" stroke="#000" strokeWidth="2" fill="#fff" />
+              <line x1="46" y1="62" x2="46" y2="65" stroke="#ccc" strokeWidth="1" />
+              <line x1="50" y1="62" x2="50" y2="66" stroke="#ccc" strokeWidth="1" />
+              <line x1="54" y1="62" x2="54" y2="65" stroke="#ccc" strokeWidth="1" />
             </>
           )}
           {mouthStyle === 'peace' && (
-            <path d="M45,68 L55,68" stroke="#000" strokeWidth="2" fill="none" />
+            <path d="M45,65 L55,65" stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
           )}
           {mouthStyle === 'serious' && (
-            <path d="M44,68 L56,68" stroke="#000" strokeWidth="2.5" fill="none" />
+            <path d="M44,65 L56,65" stroke="#000" strokeWidth="2.5" fill="none" strokeLinecap="round" />
           )}
           {mouthStyle === 'sad' && (
-            <path d="M42,70 Q50,65 58,70" stroke="#000" strokeWidth="2" fill="none" />
+            <path d="M42,67 Q50,62 58,67" stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
           )}
           {mouthStyle === 'pucker' && (
-            <circle cx="50" cy="68" r="3" fill="#E07070" />
+            <ellipse cx="50" cy="65" rx="3" ry="2.5" fill="#E07070" />
           )}
           {mouthStyle === 'tongue' && (
             <>
-              <path d="M42,67 Q50,73 58,67" stroke="#000" strokeWidth="2" fill="none" />
-              <ellipse cx="50" cy="72" rx="4" ry="3" fill="#FF6B6B" />
+              <path d="M42,64 Q50,70 58,64" stroke="#000" strokeWidth="2" fill="none" strokeLinecap="round" />
+              <ellipse cx="50" cy="69" rx="4" ry="3" fill="#FF6B6B" />
             </>
           )}
           {mouthStyle === 'surprised' && (
-            <ellipse cx="50" cy="68" rx="4" ry="5" fill="#000" />
+            <ellipse cx="50" cy="65" rx="4" ry="5" fill="#000" />
           )}
           
           {/* Facial hair */}
           {facialHair === 'stubble' && (
-            <ellipse cx="50" cy="72" rx="12" ry="8" fill={hairColor} opacity="0.3" />
+            <ellipse cx="50" cy="68" rx="12" ry="8" fill={hairColor} opacity="0.25" />
           )}
           {facialHair === 'light' && (
-            <path d="M38,68 Q50,82 62,68 Q58,75 50,78 Q42,75 38,68" fill={hairColor} opacity="0.5" />
+            <path d="M38,64 Q50,78 62,64 Q58,72 50,75 Q42,72 38,64" fill={hairColor} opacity="0.4" />
           )}
           {facialHair === 'medium' && (
-            <path d="M35,65 Q50,85 65,65 Q60,78 50,82 Q40,78 35,65" fill={hairColor} opacity="0.7" />
+            <path d="M35,62 Q50,82 65,62 Q60,75 50,79 Q40,75 35,62" fill={hairColor} opacity="0.6" />
           )}
           {facialHair === 'full' && (
-            <path d="M32,60 Q50,90 68,60 Q65,80 50,88 Q35,80 32,60" fill={hairColor} />
+            <path d="M32,58 Q50,88 68,58 Q65,78 50,86 Q35,78 32,58" fill={hairColor} />
           )}
           {facialHair === 'goatee' && (
-            <path d="M44,68 Q50,80 56,68 Q54,75 50,78 Q46,75 44,68" fill={hairColor} />
+            <path d="M44,64 Q50,78 56,64 Q54,72 50,76 Q46,72 44,64" fill={hairColor} />
           )}
           {facialHair === 'mustache' && (
-            <path d="M40,63 Q45,66 50,64 Q55,66 60,63 Q55,68 50,67 Q45,68 40,63" fill={hairColor} />
+            <path d="M40,60 Q45,63 50,61 Q55,63 60,60 Q55,65 50,64 Q45,65 40,60" fill={hairColor} />
           )}
           {facialHair === 'bigmustache' && (
-            <path d="M35,62 Q42,68 50,65 Q58,68 65,62 Q58,70 50,68 Q42,70 35,62" fill={hairColor} />
+            <path d="M35,59 Q42,65 50,62 Q58,65 65,59 Q58,68 50,66 Q42,68 35,59" fill={hairColor} />
           )}
           {facialHair === 'sideburns' && (
             <>
-              <path d="M25,50 Q22,60 25,70 Q28,65 28,55" fill={hairColor} />
-              <path d="M75,50 Q78,60 75,70 Q72,65 72,55" fill={hairColor} />
+              <path d={`M${50-faceDim.rx+2},42 Q${50-faceDim.rx-2},52 ${50-faceDim.rx+2},68 Q${50-faceDim.rx+5},62 ${50-faceDim.rx+4},50`} fill={hairColor} />
+              <path d={`M${50+faceDim.rx-2},42 Q${50+faceDim.rx+2},52 ${50+faceDim.rx-2},68 Q${50+faceDim.rx-5},62 ${50+faceDim.rx-4},50`} fill={hairColor} />
             </>
           )}
           
@@ -660,8 +799,8 @@ export default function AvatarBuilder({
               <circle cx={leftEyeX} cy={eyeY} r="8" stroke="#333" strokeWidth="2" fill="none" />
               <circle cx={rightEyeX} cy={eyeY} r="8" stroke="#333" strokeWidth="2" fill="none" />
               <path d={`M${leftEyeX + 8},${eyeY} L${rightEyeX - 8},${eyeY}`} stroke="#333" strokeWidth="2" />
-              <path d={`M${leftEyeX - 8},${eyeY} L18,${eyeY}`} stroke="#333" strokeWidth="2" />
-              <path d={`M${rightEyeX + 8},${eyeY} L82,${eyeY}`} stroke="#333" strokeWidth="2" />
+              <path d={`M${leftEyeX - 8},${eyeY} L${50 - faceDim.rx - 2},${eyeY}`} stroke="#333" strokeWidth="2" />
+              <path d={`M${rightEyeX + 8},${eyeY} L${50 + faceDim.rx + 2},${eyeY}`} stroke="#333" strokeWidth="2" />
             </>
           )}
           {glassesStyle === 'square' && (
@@ -680,16 +819,16 @@ export default function AvatarBuilder({
           )}
           {glassesStyle === 'aviator' && (
             <>
-              <path d={`M${leftEyeX - 10},${eyeY - 5} Q${leftEyeX - 10},${eyeY + 8} ${leftEyeX},${eyeY + 8} Q${leftEyeX + 10},${eyeY + 8} ${leftEyeX + 10},${eyeY - 5} Q${leftEyeX},${eyeY - 8} ${leftEyeX - 10},${eyeY - 5}`} stroke="#333" strokeWidth="2" fill="none" />
-              <path d={`M${rightEyeX - 10},${eyeY - 5} Q${rightEyeX - 10},${eyeY + 8} ${rightEyeX},${eyeY + 8} Q${rightEyeX + 10},${eyeY + 8} ${rightEyeX + 10},${eyeY - 5} Q${rightEyeX},${eyeY - 8} ${rightEyeX - 10},${eyeY - 5}`} stroke="#333" strokeWidth="2" fill="none" />
-              <path d={`M${leftEyeX + 10},${eyeY} L${rightEyeX - 10},${eyeY}`} stroke="#333" strokeWidth="2" />
+              <path d={`M${leftEyeX - 9},${eyeY - 4} Q${leftEyeX - 9},${eyeY + 7} ${leftEyeX},${eyeY + 7} Q${leftEyeX + 9},${eyeY + 7} ${leftEyeX + 9},${eyeY - 4} Q${leftEyeX},${eyeY - 7} ${leftEyeX - 9},${eyeY - 4}`} stroke="#333" strokeWidth="2" fill="none" />
+              <path d={`M${rightEyeX - 9},${eyeY - 4} Q${rightEyeX - 9},${eyeY + 7} ${rightEyeX},${eyeY + 7} Q${rightEyeX + 9},${eyeY + 7} ${rightEyeX + 9},${eyeY - 4} Q${rightEyeX},${eyeY - 7} ${rightEyeX - 9},${eyeY - 4}`} stroke="#333" strokeWidth="2" fill="none" />
+              <path d={`M${leftEyeX + 9},${eyeY} L${rightEyeX - 9},${eyeY}`} stroke="#333" strokeWidth="2" />
             </>
           )}
           {glassesStyle === 'cat' && (
             <>
-              <path d={`M${leftEyeX - 10},${eyeY + 5} L${leftEyeX - 8},${eyeY - 8} L${leftEyeX + 10},${eyeY - 5} L${leftEyeX + 8},${eyeY + 5} Z`} stroke="#333" strokeWidth="2" fill="none" />
-              <path d={`M${rightEyeX - 10},${eyeY - 5} L${rightEyeX + 8},${eyeY - 8} L${rightEyeX + 10},${eyeY + 5} L${rightEyeX - 8},${eyeY + 5} Z`} stroke="#333" strokeWidth="2" fill="none" />
-              <path d={`M${leftEyeX + 10},${eyeY} L${rightEyeX - 10},${eyeY}`} stroke="#333" strokeWidth="2" />
+              <path d={`M${leftEyeX - 9},${eyeY + 4} L${leftEyeX - 7},${eyeY - 7} L${leftEyeX + 9},${eyeY - 4} L${leftEyeX + 7},${eyeY + 4} Z`} stroke="#333" strokeWidth="2" fill="none" />
+              <path d={`M${rightEyeX - 9},${eyeY - 4} L${rightEyeX + 7},${eyeY - 7} L${rightEyeX + 9},${eyeY + 4} L${rightEyeX - 7},${eyeY + 4} Z`} stroke="#333" strokeWidth="2" fill="none" />
+              <path d={`M${leftEyeX + 9},${eyeY} L${rightEyeX - 9},${eyeY}`} stroke="#333" strokeWidth="2" />
             </>
           )}
           {glassesStyle === 'sunglasses' && (
@@ -706,10 +845,6 @@ export default function AvatarBuilder({
               <path d={`M${leftEyeX + 9},${eyeY + 2} L${rightEyeX - 9},${eyeY + 2}`} stroke="#8B4513" strokeWidth="2" />
             </>
           )}
-          
-          {/* Shirt/Neck */}
-          <path d="M35,82 L35,100 L65,100 L65,82 Q50,88 35,82" fill={shirtColor} />
-          <path d="M30,85 L35,82 Q50,88 65,82 L70,85 L75,100 L25,100 Z" fill={shirtColor} />
         </svg>
       </View>
     );
