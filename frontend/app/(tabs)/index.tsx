@@ -521,6 +521,24 @@ export default function HomeScreen() {
           </SafeAreaView>
         </LinearGradient>
       </ImageBackground>
+      ) : (
+        <SafeAreaView style={[styles.safeArea, { backgroundColor: colors.background.primary }]}>
+          <ScrollView
+            style={styles.scrollView}
+            contentContainerStyle={styles.scrollContent}
+            showsVerticalScrollIndicator={false}
+            refreshControl={
+              <RefreshControl
+                refreshing={isRefreshing}
+                onRefresh={onRefresh}
+                tintColor={colors.accent.primary}
+              />
+            }
+          >
+            {/* Same content without background */}
+          </ScrollView>
+        </SafeAreaView>
+      )}
     </View>
   );
 }
