@@ -47,7 +47,7 @@ const LIFE_AREAS: LifeArea[] = [
       { id: 'status', type: 'select', label: 'Status', options: ['Fast ansatt', 'Deltidsansatt', 'Frilanser', 'Student', 'Arbeidssøkende', 'Permittert', 'Pensjonist', 'Annet'] },
       { id: 'workplace', type: 'text', label: 'Hvor jobber du?', placeholder: 'Skriv arbeidssted...' },
       { id: 'satisfied', type: 'yesno', label: 'Er du fornøyd med din karrieresituasjon?' },
-      { id: 'goals', type: 'conditional-text', label: 'Har du ambisjoner eller mål for dette området? Hvis ja, hvilke?', placeholder: 'Skriv dine mål...', dependsOn: 'satisfied' },
+      { id: 'goals', type: 'conditional-text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...', dependsOn: 'satisfied' },
     ]
   },
   { 
