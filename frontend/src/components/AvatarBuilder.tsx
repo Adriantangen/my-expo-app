@@ -316,8 +316,8 @@ export default function AvatarBuilder({
           {currentValue === item.color && (
             <Ionicons 
               name="checkmark" 
-              size={20} 
-              color={item.color === '#FFFFFF' || item.color === '#D4A857' ? '#000' : '#fff'} 
+              size={18} 
+              color={['#FFFFFF', '#F5F5DC', '#E8D5B5', '#E6E6FA', '#F5DEB3', '#C0C0C0'].includes(item.color) ? '#000' : '#fff'} 
             />
           )}
         </TouchableOpacity>
@@ -332,9 +332,6 @@ export default function AvatarBuilder({
           <View>
             <Text style={styles.sectionTitle}>Hudfarge</Text>
             {renderColorPicker(FACE_COLORS, config.faceColor, (color) => updateConfig('faceColor', color))}
-            
-            <Text style={styles.sectionTitle}>Ørestørrelse</Text>
-            {renderOptionButtons(EAR_SIZES, config.earSize, (id) => updateConfig('earSize', id))}
           </View>
         );
       
@@ -346,6 +343,9 @@ export default function AvatarBuilder({
             
             <Text style={styles.sectionTitle}>Hårfarge</Text>
             {renderColorPicker(HAIR_COLORS, config.hairColor, (color) => updateConfig('hairColor', color))}
+            
+            <Text style={styles.sectionTitle}>Skjegg</Text>
+            {renderOptionButtons(FACIAL_HAIR_STYLES, config.facialHair, (id) => updateConfig('facialHair', id))}
           </View>
         );
       
@@ -354,6 +354,9 @@ export default function AvatarBuilder({
           <View>
             <Text style={styles.sectionTitle}>Øyne</Text>
             {renderOptionButtons(EYE_STYLES, config.eyeStyle, (id) => updateConfig('eyeStyle', id))}
+            
+            <Text style={styles.sectionTitle}>Øyenbryn</Text>
+            {renderOptionButtons(EYEBROW_STYLES, config.eyebrowStyle, (id) => updateConfig('eyebrowStyle', id))}
             
             <Text style={styles.sectionTitle}>Nese</Text>
             {renderOptionButtons(NOSE_STYLES, config.noseStyle, (id) => updateConfig('noseStyle', id))}
