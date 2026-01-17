@@ -21,13 +21,25 @@ interface Avatar {
   url: string;
 }
 
-// Using DiceBear Avataaars style - colorful avatars with simple seed-based generation
-const getAvatarUrl = (seed: string, backgroundColor: string = 'b6e3f4') => {
-  return `https://api.dicebear.com/9.x/avataaars/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}`;
+// Using DiceBear Lorelei style WITH COLORS
+const getAvatarUrl = (seed: string, skinColor: string, hairColor: string, backgroundColor: string = 'e8f4f8') => {
+  return `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
 };
 
+// Skin colors
+const LIGHT_SKIN = ['f8d9c4', 'eac393', 'd5a87c', 'f5d0c5'];
+const DARK_SKIN = ['8d5524', 'a56b3a', 'c68642', '6b4423'];
+
+// Hair colors
+const BLONDE_HAIR = ['f2d388', 'e8c36a', 'd4a843'];
+const BROWN_HAIR = ['5a3825', '6b4423', '8b4513'];
+const BLACK_HAIR = ['1a1a1a', '2c1810'];
+const RED_HAIR = ['b55239', 'a24936'];
+const GRAY_HAIR = ['9e9e9e', 'b0b0b0', 'c4c4c4'];
+const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1'];
+
 // Common background
-const BACKGROUND_COLOR = 'b6e3f4';
+const BACKGROUND_COLOR = 'e8f4f8';
 
 // Generate all avatars - Total 150
 const generateAvatars = (): Avatar[] => {
@@ -35,7 +47,7 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // GLAM WOMEN (25) - Fashionable seeds
+  // GLAM WOMEN (25) - Fashionable with fashion hair colors
   // ============================================
   const glamSeeds = [
     'isabella_fashion', 'sofia_chic', 'olivia_style', 'emma_glam', 'ava_beauty',
@@ -45,15 +57,17 @@ const generateAvatars = (): Avatar[] => {
     'zoe_radiant', 'lily_flower', 'aurora_dawn', 'violet_bloom', 'stella_bright'
   ];
   
-  glamSeeds.forEach((seed) => {
+  glamSeeds.forEach((seed, i) => {
+    const skinArr = i < 15 ? LIGHT_SKIN : DARK_SKIN;
+    const hairArr = i < 8 ? BLACK_HAIR : (i < 16 ? BROWN_HAIR : FASHION_HAIR);
     avatars.push({
       id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(seed, BACKGROUND_COLOR),
+      url: getAvatarUrl(seed, skinArr[i % skinArr.length], hairArr[i % hairArr.length], BACKGROUND_COLOR),
     });
   });
 
   // ============================================
-  // WOMEN - LIGHT SKIN (30)
+  // WOMEN - LIGHT SKIN (30) - Blonde and brown hair
   // ============================================
   const womenLightSeeds = [
     'anna_woman', 'bella_lady', 'clara_girl', 'diana_female', 'eva_she',
@@ -64,15 +78,16 @@ const generateAvatars = (): Avatar[] => {
     'zara_model', 'alice_wonder', 'beth_sweet', 'carol_joy', 'dawn_morning'
   ];
   
-  womenLightSeeds.forEach((seed) => {
+  womenLightSeeds.forEach((seed, i) => {
+    const hairArr = i < 10 ? BLONDE_HAIR : (i < 20 ? BROWN_HAIR : BLACK_HAIR);
     avatars.push({
       id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(seed, BACKGROUND_COLOR),
+      url: getAvatarUrl(seed, LIGHT_SKIN[i % LIGHT_SKIN.length], hairArr[i % hairArr.length], BACKGROUND_COLOR),
     });
   });
 
   // ============================================
-  // WOMEN - DARK SKIN (25)
+  // WOMEN - DARK SKIN (25) - Black and brown hair
   // ============================================
   const womenDarkSeeds = [
     'amara_queen', 'binta_beauty', 'chiamaka_star', 'dalia_shine', 'ebony_grace',
@@ -82,10 +97,11 @@ const generateAvatars = (): Avatar[] => {
     'uma_light2', 'violet_purple', 'wanda_magic', 'xaria_unique', 'yara_water'
   ];
   
-  womenDarkSeeds.forEach((seed) => {
+  womenDarkSeeds.forEach((seed, i) => {
+    const hairArr = i < 18 ? BLACK_HAIR : BROWN_HAIR;
     avatars.push({
       id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(seed, BACKGROUND_COLOR),
+      url: getAvatarUrl(seed, DARK_SKIN[i % DARK_SKIN.length], hairArr[i % hairArr.length], BACKGROUND_COLOR),
     });
   });
 
@@ -101,10 +117,11 @@ const generateAvatars = (): Avatar[] => {
     'zander_hero', 'aksel_axe', 'bernt_bear', 'christian_chris', 'daniel_dan'
   ];
   
-  menLightSeeds.forEach((seed) => {
+  menLightSeeds.forEach((seed, i) => {
+    const hairArr = i < 8 ? BLONDE_HAIR : (i < 20 ? BROWN_HAIR : BLACK_HAIR);
     avatars.push({
       id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(seed, BACKGROUND_COLOR),
+      url: getAvatarUrl(seed, LIGHT_SKIN[i % LIGHT_SKIN.length], hairArr[i % hairArr.length], BACKGROUND_COLOR),
     });
   });
 
@@ -118,10 +135,10 @@ const generateAvatars = (): Avatar[] => {
     'prince_royal', 'quincy_estate', 'raheem_mercy', 'samuel_heard', 'terrence_smooth'
   ];
   
-  menDarkSeeds.forEach((seed) => {
+  menDarkSeeds.forEach((seed, i) => {
     avatars.push({
       id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(seed, BACKGROUND_COLOR),
+      url: getAvatarUrl(seed, DARK_SKIN[i % DARK_SKIN.length], BLACK_HAIR[i % BLACK_HAIR.length], BACKGROUND_COLOR),
     });
   });
 
@@ -135,10 +152,11 @@ const generateAvatars = (): Avatar[] => {
     'wise_man', 'golden_lady', 'golden_gent', 'silver_woman', 'silver_man'
   ];
   
-  elderlySeeds.forEach((seed) => {
+  elderlySeeds.forEach((seed, i) => {
+    const skinArr = i < 14 ? LIGHT_SKIN : DARK_SKIN;
     avatars.push({
       id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(seed, BACKGROUND_COLOR),
+      url: getAvatarUrl(seed, skinArr[i % skinArr.length], GRAY_HAIR[i % GRAY_HAIR.length], BACKGROUND_COLOR),
     });
   });
 
