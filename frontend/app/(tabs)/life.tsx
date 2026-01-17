@@ -107,7 +107,7 @@ const LIFE_AREAS: LifeArea[] = [
       { id: 'time', type: 'select', label: 'Tid til hobbyer', options: ['Masse tid', 'Nok tid', 'Kunne hatt mer tid', 'Lite tid', 'Ingen tid'] },
       { id: 'activities', type: 'text', label: 'Hva liker du å gjøre på fritiden?', placeholder: 'F.eks. lese, trene, spille...' },
       { id: 'satisfied', type: 'yesno', label: 'Bruker du nok tid på ting du liker?' },
-      { id: 'goals', type: 'text', label: 'Er det noen nye hobbyer du vil prøve?', placeholder: 'Skriv her...' },
+      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
     ]
   },
   { 
@@ -119,7 +119,7 @@ const LIFE_AREAS: LifeArea[] = [
       { id: 'practice', type: 'select', label: 'Åndelig/meningsfull praksis', options: ['Meditasjon', 'Religion/tro', 'Yoga', 'Naturen', 'Kunst/kreativitet', 'Ingen spesiell', 'Annet'] },
       { id: 'frequency', type: 'select', label: 'Hvor ofte?', options: ['Daglig', 'Flere ganger i uken', 'Ukentlig', 'Av og til', 'Sjelden'] },
       { id: 'meaning', type: 'yesno', label: 'Føler du at livet har mening?' },
-      { id: 'grateful', type: 'text', label: 'Hva er du takknemlig for?', placeholder: 'Skriv her...' },
+      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
     ]
   },
   { 
@@ -131,7 +131,7 @@ const LIFE_AREAS: LifeArea[] = [
       { id: 'learning', type: 'select', label: 'Lærer du nye ting?', options: ['Ja, hele tiden', 'Ja, ofte', 'Av og til', 'Sjelden', 'Nei'] },
       { id: 'therapy', type: 'yesno', label: 'Går du i terapi eller coaching?' },
       { id: 'reading', type: 'select', label: 'Leser du bøker/artikler for selvutvikling?', options: ['Ja, regelmessig', 'Ja, av og til', 'Sjelden', 'Nei'] },
-      { id: 'goals', type: 'text', label: 'Hva ønsker du å utvikle hos deg selv?', placeholder: 'Skriv her...' },
+      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
     ]
   },
 ];
