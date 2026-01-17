@@ -404,6 +404,28 @@ export default function SettingsScreen() {
           </TouchableOpacity>
         </View>
 
+        {/* Appearance Section */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Utseende</Text>
+          <TouchableOpacity
+            style={styles.settingRow}
+            onPress={() => setShowBackgroundPicker(true)}
+          >
+            <View style={styles.settingLeft}>
+              <View style={[styles.settingIcon, { backgroundColor: '#E8F4FF' }]}>
+                <Ionicons name="image" size={20} color="#4A90D9" />
+              </View>
+              <Text style={styles.settingLabel}>Bakgrunnsbilde</Text>
+            </View>
+            <View style={styles.settingRight}>
+              <Text style={styles.settingValue}>
+                {BACKGROUND_OPTIONS.find(b => b.value === selectedBackground)?.icon} {BACKGROUND_OPTIONS.find(b => b.value === selectedBackground)?.label}
+              </Text>
+              <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+            </View>
+          </TouchableOpacity>
+        </View>
+
         {/* Premium & Promo Code Section */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>{t('subscription')}</Text>
