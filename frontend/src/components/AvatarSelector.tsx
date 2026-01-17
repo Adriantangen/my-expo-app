@@ -105,6 +105,63 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
+  // ISABEL RAAD STYLE - First avatar (special)
+  // ============================================
+  avatars.push({
+    id: `avatar_${idCounter++}`,
+    url: getAvatarUrl('isabel_raad_style_glam', {
+      skinColor: 'd08b5b', // Solbrun/tanned skin
+      hairColor: '1a1a1a', // Langt mørkt hår
+      top: 'longHair', // Long flowing hair
+      eyes: 'hearts', // Glamorøse øyne
+      eyebrows: 'raisedExcited', // Dramatiske øyenbryn
+      mouth: 'twinkle', // Glossy lips
+      clothing: 'blazerAndShirt', // Elegant
+      clothingColor: '000000', // Svart - klassisk glam
+      facialHairProbability: 0,
+      accessoriesProbability: 0,
+      backgroundColor: 'ffd700', // Gull bakgrunn - luksus
+    }),
+  });
+
+  // Isabel variant 2 - med solbriller
+  avatars.push({
+    id: `avatar_${idCounter++}`,
+    url: getAvatarUrl('isabel_raad_style_sunglasses', {
+      skinColor: 'd08b5b', // Solbrun
+      hairColor: '2c1810', // Mørkebrunt hår
+      top: 'straightAndStrand', // Glatt langt hår
+      eyes: 'default',
+      eyebrows: 'raisedExcited',
+      mouth: 'smile',
+      clothing: 'shirtScoopNeck',
+      clothingColor: 'ff1493', // Hot pink
+      facialHairProbability: 0,
+      accessories: 'sunglasses',
+      accessoriesProbability: 100,
+      backgroundColor: 'ffd700', // Gull bakgrunn
+    }),
+  });
+
+  // Isabel variant 3 - naturlig look
+  avatars.push({
+    id: `avatar_${idCounter++}`,
+    url: getAvatarUrl('isabel_raad_natural', {
+      skinColor: 'edb98a', // Litt lysere solbrun
+      hairColor: '1a1a1a', // Svart hår
+      top: 'straight01', // Langt glatt hår
+      eyes: 'wink', // Flørter
+      eyebrows: 'defaultNatural',
+      mouth: 'twinkle',
+      clothing: 'blazerAndSweater',
+      clothingColor: 'c71585', // Magenta/pink
+      facialHairProbability: 0,
+      accessoriesProbability: 0,
+      backgroundColor: 'ffd700', // Gull bakgrunn
+    }),
+  });
+
+  // ============================================
   // GLAM WOMEN (20) - Bratz-style with makeup
   // ============================================
   for (let i = 0; i < 20; i++) {
