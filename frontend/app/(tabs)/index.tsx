@@ -21,6 +21,7 @@ import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 import { LinearGradient } from 'expo-linear-gradient';
+import AmbientSoundPlayer from '../../src/components/AmbientSoundPlayer';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
