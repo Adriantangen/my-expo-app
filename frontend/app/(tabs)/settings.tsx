@@ -65,15 +65,13 @@ export default function SettingsScreen() {
   const [premiumStatus, setPremiumStatus] = useState<PremiumStatus | null>(null);
   const [adminModeEnabled, setAdminModeEnabled] = useState(true);
   const [showBackgroundPicker, setShowBackgroundPicker] = useState(false);
-  const [selectedBackground, setSelectedBackground] = useState<string>('zen');
+  const [selectedBackground, setSelectedBackground] = useState<string>('summer');
 
   const BACKGROUND_OPTIONS = [
-    { value: 'zen', label: 'Zen (fjell)', icon: '🏔️' },
-    { value: 'spring', label: 'Vår (blomster)', icon: '🌸' },
-    { value: 'summer', label: 'Sommer (strand)', icon: '🏖️' },
-    { value: 'autumn', label: 'Høst (skog)', icon: '🍂' },
-    { value: 'winter', label: 'Vinter (snø)', icon: '❄️' },
-    { value: 'none', label: 'Ingen bakgrunn', icon: '⬜' },
+    { value: 'summer', label: 'Sommer', icon: '☀️' },
+    { value: 'autumn', label: 'Høst', icon: '🍂' },
+    { value: 'winter', label: 'Vinter', icon: '❄️' },
+    { value: 'spring', label: 'Vår', icon: '🌸' },
   ];
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
