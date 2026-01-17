@@ -22,70 +22,70 @@ const AMBIENT_SOUNDS = [
     name: 'Rolig piano',
     icon: '🎹',
     description: 'Myk pianomelodi for avslapning',
-    url: 'https://cdn.pixabay.com/audio/2024/11/04/audio_a22587fa15.mp3', // Peaceful piano
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3',
   },
   {
     id: 'ocean-melody',
     name: 'Hav og melodi',
     icon: '🌊',
     description: 'Bølger med rolig bakgrunnsmusikk',
-    url: 'https://cdn.pixabay.com/audio/2024/09/26/audio_fe5c598351.mp3', // Ocean ambient
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3',
   },
   {
     id: 'meditation',
     name: 'Meditasjon',
     icon: '🧘',
     description: 'Dyp meditasjonsmusikk',
-    url: 'https://cdn.pixabay.com/audio/2024/04/17/audio_273f50ac2b.mp3', // Meditation
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3',
   },
   {
     id: 'rain-piano',
     name: 'Regn og piano',
     icon: '🌧️',
     description: 'Regndråper med pianoakkompagnement',
-    url: 'https://cdn.pixabay.com/audio/2023/10/30/audio_d4f128e00b.mp3', // Rain ambient
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3',
   },
   {
     id: 'nature-ambient',
     name: 'Naturens melodi',
     icon: '🌲',
     description: 'Skoglyder med ambient musikk',
-    url: 'https://cdn.pixabay.com/audio/2024/07/19/audio_77fdc3ce22.mp3', // Nature ambient
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3',
   },
   {
     id: 'gentle-waves',
     name: 'Stille hav',
     icon: '🐚',
     description: 'Rolige bølger med drømmende toner',
-    url: 'https://cdn.pixabay.com/audio/2024/02/14/audio_02c445e498.mp3', // Calm waves
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3',
   },
   {
     id: 'evening-calm',
     name: 'Kveldsstille',
     icon: '🌙',
     description: 'Fredelig kveldsmelodi',
-    url: 'https://cdn.pixabay.com/audio/2024/05/16/audio_166766aaeb.mp3', // Evening calm
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3',
   },
   {
     id: 'healing-sounds',
     name: 'Helende toner',
     icon: '✨',
     description: 'Terapeutisk ambient musikk',
-    url: 'https://cdn.pixabay.com/audio/2023/07/06/audio_3649753d61.mp3', // Healing
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3',
   },
   {
     id: 'zen-garden',
     name: 'Zen-hage',
     icon: '🎋',
     description: 'Japansk inspirert ro',
-    url: 'https://cdn.pixabay.com/audio/2024/08/27/audio_3e7dc2f12f.mp3', // Zen
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3',
   },
   {
     id: 'dream-flow',
     name: 'Drømmeflyt',
     icon: '💫',
     description: 'Svevende drømmemusikk',
-    url: 'https://cdn.pixabay.com/audio/2022/05/13/audio_0de5d01717.mp3', // Dream ambient
+    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3',
   },
 ];
 
