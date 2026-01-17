@@ -631,12 +631,9 @@ export const translations = {
     anxietyContent: {
       title: "Angst",
       sections: [
-        { heading: "Hva er angst?", text: "Angst er kroppens naturlige alarmsystem. Det blir et problem når det oppstår uten reell trussel, er mye sterkere enn situasjonen tilsier, eller hindrer deg i hverdagen.\n\nOmtrent 1 av 4 vil oppleve angst i løpet av livet. Du er ikke alene." },
-        { heading: "Hvordan angst føles", text: "💓 Hjertet slår fortere\n🫁 Raskere pust\n💦 Svette\n🤢 Urolig mage\n🫨 Skjelving, svimmelhet\n\nDette er ubehagelig, men ikke farlig. Kroppen prøver å beskytte deg." },
-        { heading: "Typer angst", text: "• Generalisert angst - konstant bekymring\n• Sosial angst - frykt for andres vurdering\n• Panikklidelse - plutselige intense anfall\n• Spesifikke fobier - frykt for bestemte ting\n• Helseangst - frykt for sykdom" },
-        { heading: "Hva hjelper?", text: "🌬️ Pusteteknikk (4-7-8):\nPust inn 4 sek, hold 7 sek, ut 8 sek\n\n🦶 Forankring (5-4-3-2-1):\nSe 5 ting, hør 4 lyder, kjenn 3, lukt 2, smak 1\n\n💪 Gradvis eksponering:\nMøt det du frykter i små steg" },
-        { heading: "Ved panikkangst", text: "Husk:\n✓ \"Dette er ubehagelig, men ikke farlig\"\n✓ \"Det vil gå over\"\n✓ \"Jeg har klart dette før\"\n\nPust sakte, fokuser på omgivelsene, vent til det går over (10-20 min)." },
-        { heading: "Søk hjelp hvis...", text: "• Angsten hindrer daglige aktiviteter\n• Du unngår stadig flere situasjoner\n• Du har hyppige panikanfall\n\nAngst er svært behandlingsbart. De fleste opplever betydelig bedring med riktig hjelp." }
+        { heading: "Hva er angst?", text: "Angst er kroppens naturlige alarmsystem. Det blir et problem når det oppstår uten reell trussel, er mye sterkere enn situasjonen tilsier, eller hindrer deg i hverdagen.\n\nNår angsten slår inn, reagerer kroppen med raskere hjerteslag, raskere pust, svette og uro i magen. Dette er ubehagelig, men ikke farlig - kroppen prøver å beskytte deg." },
+        { heading: "Typer og tegn", text: "Generalisert angst er konstant bekymring om mange ting. Sosial angst er frykt for andres vurdering. Panikklidelse gir plutselige, intense anfall. Spesifikke fobier er sterk frykt for bestemte ting.\n\nAngst forvrenger ofte tenkningen: \"Jeg kommer til å besvime\", \"alle ser at jeg er nervøs\", \"dette kommer aldri til å gå over\". Disse tankene er vanlige, men stemmer sjelden." },
+        { heading: "Hva hjelper?", text: "Pusteteknikk: Pust inn i 4 sekunder, hold i 7, pust ut i 8. Gjenta 4 ganger. Forankring: Se 5 ting rundt deg, hør 4 lyder, kjenn 3 ting du kan ta på. Gradvis eksponering: Møt det du frykter i små, overkommelige steg.\n\nAngst er svært behandlingsbart. Søk hjelp hvis angsten hindrer deg i hverdagen eller du har hyppige panikanfall." }
       ]
     },
     depressionContent: {
