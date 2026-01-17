@@ -72,9 +72,9 @@ const FEMALE_EYES = ['cheery', 'normal', 'starstruck', 'winking'];
 const MOUTHS = ['openedSmile', 'unimpressed', 'kawpikaou', 'braces', 'gapGin', 'nervous', 'openSad', 'teethSmile', 'awkwardSmile'];
 const HAPPY_MOUTHS = ['openedSmile', 'teethSmile', 'kawpikaou'];
 
-// Accessories
-const ACCESSORIES = ['catEars', 'glasses', 'sailormoonCrown', 'clownNose', 'sleepMask', 'sunglasses', 'faceMask', 'mustache'];
-const FEMALE_ACCESSORIES = ['catEars', 'glasses', 'sailormoonCrown', 'sunglasses'];
+// Accessories - only use verified ones
+const ACCESSORIES = ['glasses'];
+const FEMALE_ACCESSORIES = ['glasses', 'catEars', 'sailormoonCrown'];
 
 // Common background
 const BACKGROUND_COLOR = 'e8f4f8';
