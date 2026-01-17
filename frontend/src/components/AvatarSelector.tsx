@@ -80,16 +80,16 @@ const generateAvatars = (): Avatar[] => {
 
   // --- SUPER FEMININE (30) - Very pretty, long hair, soft features ---
   const superFeminineSeeds = [
-    'feminine_sarah_long', 'feminine_emma_waves', 'feminine_olivia_curls',
-    'feminine_ava_straight', 'feminine_sophia_soft', 'feminine_isabella_flow',
-    'feminine_mia_gentle', 'feminine_charlotte_sweet', 'feminine_amelia_pretty',
-    'feminine_harper_lovely', 'feminine_evelyn_fair', 'feminine_abigail_grace',
-    'feminine_emily_charm', 'feminine_elizabeth_beauty', 'feminine_sofia_glow',
-    'feminine_ella_shine', 'feminine_madison_bright', 'feminine_scarlett_star',
-    'feminine_victoria_moon', 'feminine_aria_sun', 'feminine_grace_sky',
-    'feminine_chloe_dream', 'feminine_camila_cloud', 'feminine_penelope_light',
-    'feminine_riley_hope', 'feminine_layla_joy', 'feminine_zoey_love',
-    'feminine_nora_faith', 'feminine_lily_rose', 'feminine_eleanor_pearl'
+    'woman_sarah_longhair', 'woman_emma_wavyhair', 'woman_olivia_curlyhair',
+    'woman_ava_straighthair', 'woman_sophia_softhair', 'woman_isabella_flowhair',
+    'woman_mia_gentlehair', 'woman_charlotte_sweethair', 'woman_amelia_prettyhair',
+    'woman_harper_lovelyhair', 'woman_evelyn_fairhair', 'woman_abigail_gracehair',
+    'woman_emily_charmhair', 'woman_elizabeth_beautyhair', 'woman_sofia_glowhair',
+    'woman_ella_shinehair', 'woman_madison_brighthair', 'woman_scarlett_starhair',
+    'woman_victoria_moonhair', 'woman_aria_sunhair', 'woman_grace_skyhair',
+    'woman_chloe_dreamhair', 'woman_camila_cloudhair', 'woman_penelope_lighthair',
+    'woman_riley_hopehair', 'woman_layla_joyhair', 'woman_zoey_lovehair',
+    'woman_nora_faithhair', 'woman_lily_rosehair', 'woman_eleanor_pearlhair'
   ];
   
   superFeminineSeeds.forEach((seed, i) => {
