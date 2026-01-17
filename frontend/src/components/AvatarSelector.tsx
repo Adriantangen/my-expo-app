@@ -78,18 +78,70 @@ const generateAvatars = (): Avatar[] => {
   // SECTION 1: ALL WOMEN (150 total)
   // ============================================
 
-  // --- SUPER FEMININE (30) - Very pretty, long hair, soft features ---
+  // --- FAVORITE FACE VARIATIONS (40) - Based on user's favorite avatar ---
+  // Same face style with different skin tones and hair
+  const favoriteFaceSeeds = [
+    // Light skin variations with different hair lengths/styles
+    'woman_harper_longhair', 'woman_harper_wavyhair', 'woman_harper_curlyhair',
+    'woman_harper_straighthair', 'woman_harper_ponytail', 'woman_harper_braid',
+    'woman_harper_updo', 'woman_harper_sidelocks', 'woman_harper_bangs',
+    'woman_harper_flowyhair',
+    // Medium skin variations
+    'woman_harper_med_longhair', 'woman_harper_med_wavyhair', 'woman_harper_med_curlyhair',
+    'woman_harper_med_straighthair', 'woman_harper_med_ponytail', 'woman_harper_med_braid',
+    'woman_harper_med_updo', 'woman_harper_med_sidelocks', 'woman_harper_med_bangs',
+    'woman_harper_med_flowyhair',
+    // Tan skin variations
+    'woman_harper_tan_longhair', 'woman_harper_tan_wavyhair', 'woman_harper_tan_curlyhair',
+    'woman_harper_tan_straighthair', 'woman_harper_tan_ponytail', 'woman_harper_tan_braid',
+    'woman_harper_tan_updo', 'woman_harper_tan_sidelocks', 'woman_harper_tan_bangs',
+    'woman_harper_tan_flowyhair',
+    // Dark skin variations
+    'woman_harper_dark_longhair', 'woman_harper_dark_wavyhair', 'woman_harper_dark_curlyhair',
+    'woman_harper_dark_straighthair', 'woman_harper_dark_ponytail', 'woman_harper_dark_braid',
+    'woman_harper_dark_updo', 'woman_harper_dark_sidelocks', 'woman_harper_dark_bangs',
+    'woman_harper_dark_flowyhair'
+  ];
+  
+  favoriteFaceSeeds.forEach((seed, i) => {
+    // Determine skin color based on position
+    let skinColor;
+    if (i < 10) skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
+    else if (i < 20) skinColor = MEDIUM_SKIN[i % MEDIUM_SKIN.length];
+    else if (i < 30) skinColor = 'd4a574'; // Tan
+    else skinColor = DARK_SKIN[i % DARK_SKIN.length];
+    
+    // Varied hair colors
+    let hairColor;
+    if (i < 10) hairColor = BLONDE_HAIR[i % BLONDE_HAIR.length];
+    else if (i < 20) hairColor = BROWN_HAIR[i % BROWN_HAIR.length];
+    else if (i < 30) hairColor = BLACK_HAIR[i % BLACK_HAIR.length];
+    else hairColor = i % 2 === 0 ? BLACK_HAIR[0] : BROWN_HAIR[0];
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinColor, 
+        hairColor,
+        { earrings: true, noBeard: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
+  // --- MORE PRETTY FEMININE (30) - Various pretty faces ---
   const superFeminineSeeds = [
-    'woman_sarah_longhair', 'woman_emma_wavyhair', 'woman_olivia_curlyhair',
-    'woman_ava_straighthair', 'woman_sophia_softhair', 'woman_isabella_flowhair',
-    'woman_mia_gentlehair', 'woman_charlotte_sweethair', 'woman_amelia_prettyhair',
-    'woman_harper_lovelyhair', 'woman_evelyn_fairhair', 'woman_abigail_gracehair',
-    'woman_emily_charmhair', 'woman_elizabeth_beautyhair', 'woman_sofia_glowhair',
-    'woman_ella_shinehair', 'woman_madison_brighthair', 'woman_scarlett_starhair',
-    'woman_victoria_moonhair', 'woman_aria_sunhair', 'woman_grace_skyhair',
-    'woman_chloe_dreamhair', 'woman_camila_cloudhair', 'woman_penelope_lighthair',
-    'woman_riley_hopehair', 'woman_layla_joyhair', 'woman_zoey_lovehair',
-    'woman_nora_faithhair', 'woman_lily_rosehair', 'woman_eleanor_pearlhair'
+    'pretty_girl_sarah', 'pretty_girl_emma', 'pretty_girl_olivia',
+    'pretty_girl_ava', 'pretty_girl_sophia', 'pretty_girl_isabella',
+    'pretty_girl_mia', 'pretty_girl_charlotte', 'pretty_girl_amelia',
+    'pretty_girl_evelyn', 'pretty_girl_abigail', 'pretty_girl_emily',
+    'pretty_girl_elizabeth', 'pretty_girl_sofia', 'pretty_girl_ella',
+    'pretty_girl_madison', 'pretty_girl_scarlett', 'pretty_girl_victoria',
+    'pretty_girl_aria', 'pretty_girl_grace', 'pretty_girl_chloe',
+    'pretty_girl_camila', 'pretty_girl_penelope', 'pretty_girl_riley',
+    'pretty_girl_layla', 'pretty_girl_zoey', 'pretty_girl_nora',
+    'pretty_girl_lily', 'pretty_girl_eleanor', 'pretty_girl_hannah'
   ];
   
   superFeminineSeeds.forEach((seed, i) => {
