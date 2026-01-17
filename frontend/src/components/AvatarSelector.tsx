@@ -246,7 +246,7 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // SECTION 6: ELDERLY (15 total)
+  // SECTION 5: ELDERLY (15 total)
   // ============================================
   const uniqueElderlySeeds = [
     'wise_grandma_agatha', 'kind_grandpa_albert', 'sweet_nana_betty', 
