@@ -304,29 +304,30 @@ export default function HomeScreen() {
 
   return (
     <View style={styles.container}>
-      <ImageBackground 
-        source={{ uri: ZEN_BACKGROUND }} 
-        style={styles.backgroundImage}
-        resizeMode="cover"
-      >
-        <LinearGradient
-          colors={['transparent', 'rgba(255,255,255,0.3)', 'rgba(255,255,255,0.85)']}
-          locations={[0, 0.4, 1]}
-          style={styles.gradientOverlay}
+      {currentBackground ? (
+        <ImageBackground 
+          source={{ uri: currentBackground }} 
+          style={styles.backgroundImage}
+          resizeMode="cover"
         >
-          <SafeAreaView style={styles.safeArea}>
-            <ScrollView
-              style={styles.scrollView}
-              contentContainerStyle={styles.scrollContent}
-              showsVerticalScrollIndicator={false}
-              refreshControl={
-                <RefreshControl
-                  refreshing={isRefreshing}
-                  onRefresh={onRefresh}
-                  tintColor={colors.accent.primary}
-                />
-              }
-            >
+          <LinearGradient
+            colors={['transparent', 'rgba(255,255,255,0.3)', 'rgba(255,255,255,0.85)']}
+            locations={[0, 0.4, 1]}
+            style={styles.gradientOverlay}
+          >
+            <SafeAreaView style={styles.safeArea}>
+              <ScrollView
+                style={styles.scrollView}
+                contentContainerStyle={styles.scrollContent}
+                showsVerticalScrollIndicator={false}
+                refreshControl={
+                  <RefreshControl
+                    refreshing={isRefreshing}
+                    onRefresh={onRefresh}
+                    tintColor={colors.accent.primary}
+                  />
+                }
+              >
         {/* Header with centered greeting and profile in corner */}
         <View style={styles.header}>
           <View style={styles.headerSpacer} />
