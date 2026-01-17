@@ -595,15 +595,13 @@ export const translations = {
     understandingDisclaimer: "Denne informasjonen er kun for generell kunnskap og erstatter ikke profesjonell rådgivning eller behandling.",
     seekHelpIfNeeded: "Hvis du sliter, ikke nøl med å søke profesjonell hjelp. Du fortjener støtte.",
     
-    // Topic Content - Norwegian (Komprimert)
+    // Topic Content - Norwegian (Klassisk og enkel)
     selfEsteemContent: {
       title: "Selvfølelse",
       sections: [
-        { heading: "Hva er selvfølelse?", text: "Selvfølelse handler om følelsen av å være verdifull som menneske - uavhengig av hva du gjør eller presterer.\n\n• Selvfølelse = hvem du ER\n• Selvtillit = hva du KAN\n\nDu kan ha høy selvtillit på jobb, men lav selvfølelse. Selvfølelse utvikles gjennom hele livet, men barndommen legger grunnlaget." },
-        { heading: "Tegn på sunn vs. lav selvfølelse", text: "✅ Sunn selvfølelse:\n• Aksepterer styrker og svakheter\n• Tåler kritikk\n• Setter grenser uten skyldfølelse\n• Ber om hjelp når det trengs\n\n⚠️ Lav selvfølelse:\n• Konstant selvkritikk\n• Sammenligner seg negativt med andre\n• Vanskelig å si nei\n• Søker stadig bekreftelse" },
-        { heading: "Skam vs. skyld", text: "Skyld: \"Jeg gjorde noe galt\" → Kan repareres\nSkam: \"Jeg ER galt\" → Angriper identiteten\n\nSkam trives i hemmelighet. Motgiften er empati - å dele med noen som forstår." },
-        { heading: "Slik bygger du selvfølelse", text: "1. Snakk til deg selv som til en god venn\n2. Anerkjenn små prestasjoner\n3. Sett grenser - det er lov å si nei\n4. Lær av feil i stedet for å dømme\n5. Omgi deg med folk som heier på deg\n\n💡 Øvelse: Skriv tre ting du liker ved deg selv hver kveld" },
-        { heading: "Husk dette", text: "Din verdi er ikke avhengig av prestasjoner eller andres mening. Du er verdifull akkurat som du er.\n\nÅ bygge selvfølelse tar tid - små steg fører til store forandringer." }
+        { heading: "Hva er selvfølelse?", text: "Selvfølelse handler om følelsen av å være verdifull som menneske - uavhengig av hva du gjør eller presterer. Det er ikke det samme som selvtillit, som handler om hva du kan og mestrer.\n\nDu kan ha høy selvtillit på jobb, men lav selvfølelse. Selvfølelse utvikles gjennom hele livet, men barndommen legger grunnlaget." },
+        { heading: "Tegn på lav selvfølelse", text: "Konstant selvkritikk, sammenligning med andre, vanskelig å si nei, søker stadig bekreftelse fra andre, og føler seg \"ikke god nok\".\n\nSkam er nært knyttet til lav selvfølelse. Mens skyld sier \"jeg gjorde noe galt\", sier skam \"jeg er galt\". Skam trives i hemmelighet - å dele den med noen som forstår reduserer dens makt." },
+        { heading: "Slik bygger du selvfølelse", text: "Snakk til deg selv som til en god venn. Anerkjenn små prestasjoner. Sett grenser - det er lov å si nei. Lær av feil i stedet for å dømme deg selv. Omgi deg med folk som heier på deg.\n\nDin verdi er ikke avhengig av prestasjoner eller andres mening. Du er verdifull akkurat som du er." }
       ]
     },
     copingContent: {
