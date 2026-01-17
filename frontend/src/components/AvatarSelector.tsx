@@ -75,8 +75,49 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // SECTION 1: ALL WOMEN (150 total)
+  // SECTION 1: ALL WOMEN (170 total)
   // ============================================
+
+  // --- SMILING FAVORITE FACE (20) - Extra cute smiling faces ---
+  const smilingFaceSeeds = [
+    // Light skin with smile - various hair
+    'smile_cute_girl_blonde1', 'smile_cute_girl_blonde2', 'smile_cute_girl_blonde3',
+    'smile_cute_girl_light1', 'smile_cute_girl_light2',
+    // Medium skin with smile
+    'smile_cute_girl_medium1', 'smile_cute_girl_medium2', 'smile_cute_girl_medium3',
+    'smile_cute_girl_med4', 'smile_cute_girl_med5',
+    // Tan skin with smile
+    'smile_cute_girl_tan1', 'smile_cute_girl_tan2', 'smile_cute_girl_tan3',
+    'smile_cute_girl_tan4', 'smile_cute_girl_tan5',
+    // Dark skin with smile
+    'smile_cute_girl_dark1', 'smile_cute_girl_dark2', 'smile_cute_girl_dark3',
+    'smile_cute_girl_dark4', 'smile_cute_girl_dark5'
+  ];
+  
+  smilingFaceSeeds.forEach((seed, i) => {
+    let skinColor;
+    if (i < 5) skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
+    else if (i < 10) skinColor = MEDIUM_SKIN[i % MEDIUM_SKIN.length];
+    else if (i < 15) skinColor = 'd4a574'; // Tan
+    else skinColor = DARK_SKIN[i % DARK_SKIN.length];
+    
+    let hairColor;
+    if (i < 5) hairColor = BLONDE_HAIR[i % BLONDE_HAIR.length];
+    else if (i < 10) hairColor = BROWN_HAIR[i % BROWN_HAIR.length];
+    else if (i < 15) hairColor = BLACK_HAIR[i % BLACK_HAIR.length];
+    else hairColor = i % 2 === 0 ? BLACK_HAIR[0] : BROWN_HAIR[0];
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinColor, 
+        hairColor,
+        { earrings: true, noBeard: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
 
   // --- FAVORITE FACE VARIATIONS (40) - Based on user's favorite avatar ---
   // Same face style with different skin tones and hair
