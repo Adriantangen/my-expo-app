@@ -151,7 +151,7 @@ const generateAvatars = (): Avatar[] => {
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(seed, {
         skinColor: DARK_SKIN[i % DARK_SKIN.length],
-        hair: womenHair[i % womenHair.length],
+        hair: womenHairDark[i % womenHairDark.length],
         hairColor: hairColorArr[i % hairColorArr.length],
         eyes: FEMALE_EYES[i % FEMALE_EYES.length],
         mouth: HAPPY_MOUTHS[i % HAPPY_MOUTHS.length],
