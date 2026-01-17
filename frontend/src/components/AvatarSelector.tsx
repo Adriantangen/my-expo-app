@@ -7,231 +7,330 @@ import {
   TouchableOpacity,
   Modal,
   Image,
+  Dimensions,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../theme';
-import { useTranslation } from 'react-i18next';
+import { colors, typography, spacing, borderRadius, shadows } from '../theme';
 
-// Avatar data - diverse avatars without categories
-// Includes: light skin, dark skin, younger, older
-// Black/white avatars at the bottom
-// Using DiceBear skinColor and hairColor parameters for diversity
+const { width: SCREEN_WIDTH } = Dimensions.get('window');
+const AVATAR_SIZE = (SCREEN_WIDTH - spacing.lg * 2 - spacing.sm * 3) / 4;
 
-interface AvatarStyle {
+// Avatar categories
+type AvatarCategory = 'women_light' | 'men_light' | 'women_dark' | 'men_dark' | 'elderly';
+
+interface Avatar {
   id: string;
-  seed: string;
-  style: string;
-  skinColor?: string;
-  hairColor?: string;
+  url: string;
+  category: AvatarCategory;
 }
 
-const AVATAR_STYLES: AvatarStyle[] = [
-  // ===== KVINNER MED BLOMSTER I HÅRET (brukerens favoritt) =====
-  { id: 'flowers1', seed: 'Jasmine', style: 'lorelei', hairColor: '8b6914' },
-  { id: 'flowers2', seed: 'Rose', style: 'lorelei', hairColor: '9a7b4f' },
-  { id: 'flowers3', seed: 'Violet', style: 'lorelei', hairColor: 'a67b5b' },
-  { id: 'flowers4', seed: 'Daisy', style: 'lorelei', hairColor: '9e8b6e' },
-
-  // ===== ALLE KVINNER FØRST =====
-  // Populære kvinnenavn
-  { id: 'woman1', seed: 'Emma', style: 'avataaars' },
-  { id: 'woman2', seed: 'Olivia', style: 'avataaars' },
-  { id: 'woman3', seed: 'Sophia', style: 'avataaars' },
-  { id: 'woman4', seed: 'Isabella', style: 'avataaars' },
-  { id: 'woman5', seed: 'Mia', style: 'avataaars' },
-  { id: 'woman6', seed: 'Charlotte', style: 'avataaars' },
-  { id: 'woman7', seed: 'Amelia', style: 'avataaars' },
-  { id: 'woman8', seed: 'Harper', style: 'avataaars' },
-  { id: 'woman9', seed: 'Evelyn', style: 'avataaars' },
-  { id: 'woman10', seed: 'Abigail', style: 'avataaars' },
-  { id: 'woman11', seed: 'Emily', style: 'avataaars' },
-  { id: 'woman12', seed: 'Elizabeth', style: 'avataaars' },
-  { id: 'woman13', seed: 'Sofia', style: 'avataaars' },
-  { id: 'woman14', seed: 'Avery', style: 'avataaars' },
-  { id: 'woman15', seed: 'Ella', style: 'avataaars' },
-  { id: 'woman16', seed: 'Scarlett', style: 'avataaars' },
-  { id: 'woman17', seed: 'Grace', style: 'avataaars' },
-  { id: 'woman18', seed: 'Chloe', style: 'avataaars' },
-  { id: 'woman19', seed: 'Victoria', style: 'avataaars' },
-  { id: 'woman20', seed: 'Riley', style: 'avataaars' },
-
-  // Norske/skandinaviske kvinner
-  { id: 'woman_no1', seed: 'Ingrid', style: 'avataaars' },
-  { id: 'woman_no2', seed: 'Astrid', style: 'avataaars' },
-  { id: 'woman_no3', seed: 'Freya', style: 'avataaars' },
-  { id: 'woman_no4', seed: 'Sigrid', style: 'avataaars' },
-  { id: 'woman_no5', seed: 'Liv', style: 'avataaars' },
-  { id: 'woman_no6', seed: 'Nora', style: 'avataaars' },
-  { id: 'woman_no7', seed: 'Maja', style: 'avataaars' },
-  { id: 'woman_no8', seed: 'Thea', style: 'avataaars' },
-  { id: 'woman_no9', seed: 'Hedda', style: 'avataaars' },
-  { id: 'woman_no10', seed: 'Solveig', style: 'avataaars' },
-  { id: 'woman_no11', seed: 'Elin', style: 'avataaars' },
-  { id: 'woman_no12', seed: 'Silje', style: 'avataaars' },
-
-  // Internasjonale kvinner
-  { id: 'woman_int1', seed: 'Fatima', style: 'avataaars' },
-  { id: 'woman_int2', seed: 'Aisha', style: 'avataaars' },
-  { id: 'woman_int3', seed: 'Yuki', style: 'avataaars' },
-  { id: 'woman_int4', seed: 'Priya', style: 'avataaars' },
-  { id: 'woman_int5', seed: 'Maria', style: 'avataaars' },
-  { id: 'woman_int6', seed: 'Anna', style: 'avataaars' },
-  { id: 'woman_int7', seed: 'Elena', style: 'avataaars' },
-  { id: 'woman_int8', seed: 'Sara', style: 'avataaars' },
-  { id: 'woman_int9', seed: 'Leila', style: 'avataaars' },
-  { id: 'woman_int10', seed: 'Mei', style: 'avataaars' },
-  { id: 'woman_int11', seed: 'Sana', style: 'avataaars' },
-  { id: 'woman_int12', seed: 'Zara', style: 'avataaars' },
-  { id: 'woman_int13', seed: 'Lucia', style: 'avataaars' },
-  { id: 'woman_int14', seed: 'Carmen', style: 'avataaars' },
-  { id: 'woman_int15', seed: 'Natasha', style: 'avataaars' },
-  { id: 'woman_int16', seed: 'Katya', style: 'avataaars' },
-
-  // Flere kvinner
-  { id: 'woman_ex1', seed: 'Hannah', style: 'avataaars' },
-  { id: 'woman_ex2', seed: 'Lily', style: 'avataaars' },
-  { id: 'woman_ex3', seed: 'Zoey', style: 'avataaars' },
-  { id: 'woman_ex4', seed: 'Penelope', style: 'avataaars' },
-  { id: 'woman_ex5', seed: 'Layla', style: 'avataaars' },
-  { id: 'woman_ex6', seed: 'Aria', style: 'avataaars' },
-  { id: 'woman_ex7', seed: 'Nadia', style: 'avataaars' },
-  { id: 'woman_ex8', seed: 'Luna', style: 'avataaars' },
-  { id: 'woman_ex9', seed: 'Stella', style: 'avataaars' },
-  { id: 'woman_ex10', seed: 'Aurora', style: 'avataaars' },
-
-  // ===== ALLE MENN NEDERST =====
-  // Populære mannsnavn
-  { id: 'man1', seed: 'Erik', style: 'avataaars' },
-  { id: 'man2', seed: 'Lars', style: 'avataaars' },
-  { id: 'man3', seed: 'Magnus', style: 'avataaars' },
-  { id: 'man4', seed: 'Jonas', style: 'avataaars' },
-  { id: 'man5', seed: 'Oscar', style: 'avataaars' },
-  { id: 'man6', seed: 'William', style: 'avataaars' },
-  { id: 'man7', seed: 'Oliver', style: 'avataaars' },
-  { id: 'man8', seed: 'Noah', style: 'avataaars' },
-  { id: 'man9', seed: 'Elias', style: 'avataaars' },
-  { id: 'man10', seed: 'Lucas', style: 'avataaars' },
-  { id: 'man11', seed: 'Liam', style: 'avataaars' },
-  { id: 'man12', seed: 'Emil', style: 'avataaars' },
-  { id: 'man13', seed: 'Jakob', style: 'avataaars' },
-  { id: 'man14', seed: 'Axel', style: 'avataaars' },
-  { id: 'man15', seed: 'Filip', style: 'avataaars' },
-  { id: 'man16', seed: 'Theodor', style: 'avataaars' },
-  { id: 'man17', seed: 'Henrik', style: 'avataaars' },
-  { id: 'man18', seed: 'Kasper', style: 'avataaars' },
-  { id: 'man19', seed: 'Markus', style: 'avataaars' },
-  { id: 'man20', seed: 'Sebastian', style: 'avataaars' },
-
-  // Norske/skandinaviske menn
-  { id: 'man_no1', seed: 'Ole', style: 'avataaars' },
-  { id: 'man_no2', seed: 'Sven', style: 'avataaars' },
-  { id: 'man_no3', seed: 'Bjorn', style: 'avataaars' },
-  { id: 'man_no4', seed: 'Leif', style: 'avataaars' },
-  { id: 'man_no5', seed: 'Olav', style: 'avataaars' },
-  { id: 'man_no6', seed: 'Trond', style: 'avataaars' },
-  { id: 'man_no7', seed: 'Knut', style: 'avataaars' },
-  { id: 'man_no8', seed: 'Arne', style: 'avataaars' },
-  { id: 'man_no9', seed: 'Gunnar', style: 'avataaars' },
-  { id: 'man_no10', seed: 'Harald', style: 'avataaars' },
-  { id: 'man_no11', seed: 'Kristian', style: 'avataaars' },
-  { id: 'man_no12', seed: 'Torbjorn', style: 'avataaars' },
-
-  // Internasjonale menn
-  { id: 'man_int1', seed: 'Ahmed', style: 'avataaars' },
-  { id: 'man_int2', seed: 'Omar', style: 'avataaars' },
-  { id: 'man_int3', seed: 'Yusuf', style: 'avataaars' },
-  { id: 'man_int4', seed: 'Carlos', style: 'avataaars' },
-  { id: 'man_int5', seed: 'Marco', style: 'avataaars' },
-  { id: 'man_int6', seed: 'Pierre', style: 'avataaars' },
-  { id: 'man_int7', seed: 'Hans', style: 'avataaars' },
-  { id: 'man_int8', seed: 'Ivan', style: 'avataaars' },
-  { id: 'man_int9', seed: 'Kenji', style: 'avataaars' },
-  { id: 'man_int10', seed: 'Raj', style: 'avataaars' },
-  { id: 'man_int11', seed: 'James', style: 'avataaars' },
-  { id: 'man_int12', seed: 'Michael', style: 'avataaars' },
-  { id: 'man_int13', seed: 'Ali', style: 'avataaars' },
-  { id: 'man_int14', seed: 'Wei', style: 'avataaars' },
-  { id: 'man_int15', seed: 'Andrei', style: 'avataaars' },
-  { id: 'man_int16', seed: 'Mohammed', style: 'avataaars' },
-
-  // Flere menn
-  { id: 'man_ex1', seed: 'David', style: 'avataaars' },
-  { id: 'man_ex2', seed: 'Alexander', style: 'avataaars' },
-  { id: 'man_ex3', seed: 'Daniel', style: 'avataaars' },
-  { id: 'man_ex4', seed: 'Benjamin', style: 'avataaars' },
-  { id: 'man_ex5', seed: 'Samuel', style: 'avataaars' },
-  { id: 'man_ex6', seed: 'Nathan', style: 'avataaars' },
-  { id: 'man_ex7', seed: 'Thomas', style: 'avataaars' },
-  { id: 'man_ex8', seed: 'Christian', style: 'avataaars' },
-  { id: 'man_ex9', seed: 'Adrian', style: 'avataaars' },
-  { id: 'man_ex10', seed: 'Victor', style: 'avataaars' },
-];
-
-const getAvatarUrl = (avatar: AvatarStyle, size: number = 64) => {
-  // Use SVG format for much faster loading (smaller file size than PNG)
-  let url = `https://api.dicebear.com/7.x/${avatar.style}/svg?seed=${avatar.seed}&size=${size}&backgroundColor=transparent`;
+// DiceBear Personas style base URL
+const getAvatarUrl = (seed: string, options: {
+  skinColor?: string;
+  hair?: string;
+  hairColor?: string;
+  eyes?: string;
+  nose?: string;
+  mouth?: string;
+  facialHair?: string;
+  facialHairProbability?: number;
+  accessories?: string;
+  accessoriesProbability?: number;
+  clothingColor?: string;
+  backgroundColor?: string;
+}) => {
+  const params = new URLSearchParams();
+  params.append('seed', seed);
+  params.append('size', '256');
   
-  if (avatar.skinColor) {
-    url += `&skinColor=${avatar.skinColor}`;
-  }
-  if (avatar.hairColor) {
-    url += `&hairColor=${avatar.hairColor}`;
-  }
+  if (options.skinColor) params.append('skinColor', options.skinColor);
+  if (options.hair) params.append('hair', options.hair);
+  if (options.hairColor) params.append('hairColor', options.hairColor);
+  if (options.eyes) params.append('eyes', options.eyes);
+  if (options.nose) params.append('nose', options.nose);
+  if (options.mouth) params.append('mouth', options.mouth);
+  if (options.facialHair) params.append('facialHair', options.facialHair);
+  if (options.facialHairProbability !== undefined) params.append('facialHairProbability', options.facialHairProbability.toString());
+  if (options.accessories) params.append('accessories', options.accessories);
+  if (options.accessoriesProbability !== undefined) params.append('accessoriesProbability', options.accessoriesProbability.toString());
+  if (options.clothingColor) params.append('clothingColor', options.clothingColor);
+  if (options.backgroundColor) params.append('backgroundColor', options.backgroundColor);
   
-  return url;
+  return `https://api.dicebear.com/9.x/personas/svg?${params.toString()}`;
 };
+
+// Light skin tones
+const LIGHT_SKIN = ['f2d3b1', 'ecad80', 'd78b65', 'e5b887', 'f5d0c5'];
+// Dark skin tones  
+const DARK_SKIN = ['8d5524', 'a56b3a', 'c68642', '6b4423', '5c3a21'];
+// Hair colors
+const BLONDE_HAIR = ['e8d5b5', 'd4a857', 'c9a857', 'f5deb3'];
+const BROWN_HAIR = ['5c4033', '8b6914', '654321', '3d2314'];
+const BLACK_HAIR = ['1a1a1a', '2c1810', '000000'];
+const GRAY_HAIR = ['808080', 'a9a9a9', 'c0c0c0', 'd3d3d3'];
+// Clothing colors
+const CLOTHING_COLORS = ['6bd9e9', 'f4d150', 'ff69b4', '87ceeb', '98fb98', 'dda0dd', 'f0e68c', 'add8e6', 'ffb6c1', '90ee90', 'e6e6fa', 'ffdab9', 'b0c4de', 'ffe4e1', 'd8bfd8'];
+
+// Female hair styles (no facial hair)
+const FEMALE_HAIR = ['long01', 'long02', 'long03', 'long04', 'long05', 'long06', 'long07', 'long08', 'long09', 'long10', 'long11', 'long12', 'long13', 'long14', 'long15', 'long16', 'long17', 'long18', 'long19', 'long20'];
+// Male hair styles
+const MALE_HAIR = ['short01', 'short02', 'short03', 'short04', 'short05', 'short06', 'short07', 'short08', 'short09', 'short10', 'short11', 'short12', 'short13', 'short14', 'short15', 'short16', 'short17', 'short18', 'short19'];
+
+// Eye styles
+const EYES = ['open', 'wink', 'happy', 'sleep', 'glasses', 'sunglasses'];
+// Nose styles
+const NOSES = ['mediumRound', 'smallRound', 'wrinkles'];
+// Mouth styles
+const MOUTHS = ['smile', 'smirk', 'bigSmile', 'frown', 'lips', 'pacpicer', 'surprised'];
+
+// Generate avatars
+const generateAvatars = (): Avatar[] => {
+  const avatars: Avatar[] = [];
+  let idCounter = 1;
+
+  // Helper function to get random item from array
+  const getRandom = <T,>(arr: T[]): T => arr[Math.floor(Math.random() * arr.length)];
+  
+  // Set seed for reproducibility
+  const seededRandom = (seed: number) => {
+    const x = Math.sin(seed) * 10000;
+    return x - Math.floor(x);
+  };
+
+  // ============================================
+  // 1. LIGHT-SKINNED WOMEN (30)
+  // ============================================
+  const lightWomenSeeds = [
+    'anna_light_1', 'bella_light_2', 'clara_light_3', 'diana_light_4', 'emma_light_5',
+    'fiona_light_6', 'greta_light_7', 'hannah_light_8', 'ida_light_9', 'julia_light_10',
+    'kari_light_11', 'lena_light_12', 'maria_light_13', 'nina_light_14', 'olivia_light_15',
+    'petra_light_16', 'quinn_light_17', 'rosa_light_18', 'sara_light_19', 'tina_light_20',
+    'una_light_21', 'vera_light_22', 'wendy_light_23', 'xena_light_24', 'ylva_light_25',
+    'zoe_light_26', 'astrid_light_27', 'birgit_light_28', 'camilla_light_29', 'dagny_light_30'
+  ];
+
+  lightWomenSeeds.forEach((seed, index) => {
+    const skinIndex = index % LIGHT_SKIN.length;
+    const hairColorArr = index < 15 ? BLONDE_HAIR : BROWN_HAIR;
+    const hairColorIndex = index % hairColorArr.length;
+    const hairIndex = index % FEMALE_HAIR.length;
+    const clothingIndex = index % CLOTHING_COLORS.length;
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(seed, {
+        skinColor: LIGHT_SKIN[skinIndex],
+        hair: FEMALE_HAIR[hairIndex],
+        hairColor: hairColorArr[hairColorIndex],
+        eyes: index % 5 === 0 ? 'glasses' : 'open',
+        nose: NOSES[index % NOSES.length],
+        mouth: ['smile', 'bigSmile', 'lips'][index % 3],
+        facialHairProbability: 0,
+        accessoriesProbability: index % 7 === 0 ? 100 : 0,
+        clothingColor: CLOTHING_COLORS[clothingIndex],
+        backgroundColor: 'b6e3f4',
+      }),
+      category: 'women_light',
+    });
+  });
+
+  // ============================================
+  // 2. LIGHT-SKINNED MEN (30)
+  // ============================================
+  const lightMenSeeds = [
+    'anders_light_1', 'bjorn_light_2', 'carl_light_3', 'david_light_4', 'erik_light_5',
+    'fredrik_light_6', 'gustav_light_7', 'henrik_light_8', 'ivar_light_9', 'johan_light_10',
+    'karl_light_11', 'lars_light_12', 'magnus_light_13', 'nils_light_14', 'olav_light_15',
+    'per_light_16', 'quentin_light_17', 'ragnar_light_18', 'sven_light_19', 'tor_light_20',
+    'ulf_light_21', 'viktor_light_22', 'william_light_23', 'xavier_light_24', 'yngve_light_25',
+    'zander_light_26', 'aksel_light_27', 'bernt_light_28', 'christian_light_29', 'daniel_light_30'
+  ];
+
+  lightMenSeeds.forEach((seed, index) => {
+    const skinIndex = index % LIGHT_SKIN.length;
+    const hairColorArr = index < 10 ? BLONDE_HAIR : BROWN_HAIR;
+    const hairColorIndex = index % hairColorArr.length;
+    const hairIndex = index % MALE_HAIR.length;
+    const clothingIndex = index % CLOTHING_COLORS.length;
+    const hasBeard = index % 3 !== 0; // 2/3 have beard
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(seed, {
+        skinColor: LIGHT_SKIN[skinIndex],
+        hair: MALE_HAIR[hairIndex],
+        hairColor: hairColorArr[hairColorIndex],
+        eyes: index % 6 === 0 ? 'glasses' : 'open',
+        nose: NOSES[index % NOSES.length],
+        mouth: ['smile', 'smirk', 'bigSmile'][index % 3],
+        facialHairProbability: hasBeard ? 100 : 0,
+        accessoriesProbability: 0,
+        clothingColor: CLOTHING_COLORS[clothingIndex],
+        backgroundColor: 'c0e8d5',
+      }),
+      category: 'men_light',
+    });
+  });
+
+  // ============================================
+  // 3. DARK-SKINNED WOMEN (30)
+  // ============================================
+  const darkWomenSeeds = [
+    'amara_dark_1', 'binta_dark_2', 'chiamaka_dark_3', 'dalia_dark_4', 'ebony_dark_5',
+    'fatima_dark_6', 'grace_dark_7', 'halima_dark_8', 'imani_dark_9', 'jasmine_dark_10',
+    'keisha_dark_11', 'lila_dark_12', 'makeda_dark_13', 'nia_dark_14', 'oni_dark_15',
+    'penda_dark_16', 'queen_dark_17', 'rashida_dark_18', 'sade_dark_19', 'tanika_dark_20',
+    'uma_dark_21', 'violet_dark_22', 'wanda_dark_23', 'xaria_dark_24', 'yara_dark_25',
+    'zara_dark_26', 'aaliyah_dark_27', 'beyonce_dark_28', 'celia_dark_29', 'destiny_dark_30'
+  ];
+
+  darkWomenSeeds.forEach((seed, index) => {
+    const skinIndex = index % DARK_SKIN.length;
+    const hairColorIndex = index % BLACK_HAIR.length;
+    const hairIndex = index % FEMALE_HAIR.length;
+    const clothingIndex = index % CLOTHING_COLORS.length;
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(seed, {
+        skinColor: DARK_SKIN[skinIndex],
+        hair: FEMALE_HAIR[hairIndex],
+        hairColor: BLACK_HAIR[hairColorIndex],
+        eyes: index % 5 === 0 ? 'glasses' : 'open',
+        nose: NOSES[index % NOSES.length],
+        mouth: ['smile', 'bigSmile', 'lips'][index % 3],
+        facialHairProbability: 0,
+        accessoriesProbability: index % 6 === 0 ? 100 : 0,
+        clothingColor: CLOTHING_COLORS[clothingIndex],
+        backgroundColor: 'ffd5dc',
+      }),
+      category: 'women_dark',
+    });
+  });
+
+  // ============================================
+  // 4. DARK-SKINNED MEN (30)
+  // ============================================
+  const darkMenSeeds = [
+    'abdul_dark_1', 'bakari_dark_2', 'chioke_dark_3', 'darius_dark_4', 'emmanuel_dark_5',
+    'frank_dark_6', 'gerald_dark_7', 'hakeem_dark_8', 'isaiah_dark_9', 'jamal_dark_10',
+    'kwame_dark_11', 'leron_dark_12', 'malik_dark_13', 'nelson_dark_14', 'omar_dark_15',
+    'prince_dark_16', 'quincy_dark_17', 'raheem_dark_18', 'samuel_dark_19', 'terrence_dark_20',
+    'umar_dark_21', 'vincent_dark_22', 'wayne_dark_23', 'xavier_dark_24', 'yusuf_dark_25',
+    'zion_dark_26', 'andre_dark_27', 'brian_dark_28', 'calvin_dark_29', 'derek_dark_30'
+  ];
+
+  darkMenSeeds.forEach((seed, index) => {
+    const skinIndex = index % DARK_SKIN.length;
+    const hairColorIndex = index % BLACK_HAIR.length;
+    const hairIndex = index % MALE_HAIR.length;
+    const clothingIndex = index % CLOTHING_COLORS.length;
+    const hasBeard = index % 3 !== 0;
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(seed, {
+        skinColor: DARK_SKIN[skinIndex],
+        hair: MALE_HAIR[hairIndex],
+        hairColor: BLACK_HAIR[hairColorIndex],
+        eyes: index % 6 === 0 ? 'glasses' : 'open',
+        nose: NOSES[index % NOSES.length],
+        mouth: ['smile', 'smirk', 'bigSmile'][index % 3],
+        facialHairProbability: hasBeard ? 100 : 0,
+        accessoriesProbability: 0,
+        clothingColor: CLOTHING_COLORS[clothingIndex],
+        backgroundColor: 'd5e8d4',
+      }),
+      category: 'men_dark',
+    });
+  });
+
+  // ============================================
+  // 5. ELDERLY WITH GRAY HAIR (30)
+  // ============================================
+  const elderlySeeds = [
+    'agnar_elder_1', 'bodil_elder_2', 'cato_elder_3', 'dagmar_elder_4', 'einar_elder_5',
+    'frida_elder_6', 'gunnar_elder_7', 'helga_elder_8', 'ingrid_elder_9', 'jarle_elder_10',
+    'knut_elder_11', 'liv_elder_12', 'morten_elder_13', 'nora_elder_14', 'odd_elder_15',
+    'pauline_elder_16', 'rolf_elder_17', 'solveig_elder_18', 'trygve_elder_19', 'unni_elder_20',
+    'vidar_elder_21', 'wenche_elder_22', 'asbjorn_elder_23', 'berit_elder_24', 'egil_elder_25',
+    'gerd_elder_26', 'hakon_elder_27', 'inger_elder_28', 'jostein_elder_29', 'kirsten_elder_30'
+  ];
+
+  elderlySeeds.forEach((seed, index) => {
+    const isFemale = index % 2 === 1;
+    const skinArr = index < 20 ? LIGHT_SKIN : DARK_SKIN;
+    const skinIndex = index % skinArr.length;
+    const grayIndex = index % GRAY_HAIR.length;
+    const hairArr = isFemale ? FEMALE_HAIR : MALE_HAIR;
+    const hairIndex = index % hairArr.length;
+    const clothingIndex = index % CLOTHING_COLORS.length;
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(seed, {
+        skinColor: skinArr[skinIndex],
+        hair: hairArr[hairIndex],
+        hairColor: GRAY_HAIR[grayIndex],
+        eyes: index % 4 === 0 ? 'glasses' : 'open',
+        nose: 'wrinkles',
+        mouth: ['smile', 'smirk'][index % 2],
+        facialHairProbability: !isFemale && index % 2 === 0 ? 100 : 0,
+        accessoriesProbability: 0,
+        clothingColor: CLOTHING_COLORS[clothingIndex],
+        backgroundColor: 'e8e8e8',
+      }),
+      category: 'elderly',
+    });
+  });
+
+  return avatars;
+};
+
+// Pre-generate all avatars
+const ALL_AVATARS = generateAvatars();
 
 interface AvatarSelectorProps {
   visible: boolean;
   onClose: () => void;
-  onSelectAvatar: (avatarId: string, avatarUrl: string) => void;
+  onSelectAvatar: (avatarUrl: string, avatarId: string) => void;
   currentAvatarId?: string;
 }
+
+const CATEGORY_LABELS: Record<AvatarCategory, string> = {
+  women_light: '👩 Kvinner (lys hud)',
+  men_light: '👨 Menn (lys hud)',
+  women_dark: '👩🏿 Kvinner (mørk hud)',
+  men_dark: '👨🏿 Menn (mørk hud)',
+  elderly: '👴👵 Eldre (grått hår)',
+};
+
+const CATEGORIES: AvatarCategory[] = ['women_light', 'men_light', 'women_dark', 'men_dark', 'elderly'];
 
 export default function AvatarSelector({ 
   visible, 
   onClose, 
-  onSelectAvatar, 
+  onSelectAvatar,
   currentAvatarId 
 }: AvatarSelectorProps) {
-  const { t } = useTranslation();
-  const [selectedId, setSelectedId] = useState<string | null>(currentAvatarId || null);
-  const [visibleCount, setVisibleCount] = useState(15); // Start with only 15 avatars for fast loading
-  const [loadingMore, setLoadingMore] = useState(false);
+  const [selectedCategory, setSelectedCategory] = useState<AvatarCategory>('women_light');
+  const [selectedAvatar, setSelectedAvatar] = useState<string | null>(currentAvatarId || null);
 
-  const handleSelect = (avatar: typeof AVATAR_STYLES[0]) => {
-    setSelectedId(avatar.id);
+  const filteredAvatars = ALL_AVATARS.filter(a => a.category === selectedCategory);
+
+  const handleSelectAvatar = (avatar: Avatar) => {
+    setSelectedAvatar(avatar.id);
   };
 
-  const handleConfirm = () => {
-    if (selectedId) {
-      const avatar = AVATAR_STYLES.find(a => a.id === selectedId);
+  const handleSave = () => {
+    if (selectedAvatar) {
+      const avatar = ALL_AVATARS.find(a => a.id === selectedAvatar);
       if (avatar) {
-        const avatarUrl = getAvatarUrl({ ...avatar }, 256);
-        onSelectAvatar(selectedId, avatarUrl);
+        onSelectAvatar(avatar.url, avatar.id);
+        onClose();
       }
     }
-    onClose();
   };
-
-  const loadMore = () => {
-    if (visibleCount < AVATAR_STYLES.length && !loadingMore) {
-      setLoadingMore(true);
-      setTimeout(() => {
-        setVisibleCount(prev => Math.min(prev + 30, AVATAR_STYLES.length));
-        setLoadingMore(false);
-      }, 100);
-    }
-  };
-
-  // Reset visible count when modal opens
-  React.useEffect(() => {
-    if (visible) {
-      setVisibleCount(15);
-    }
-  }, [visible]);
-
-  const visibleAvatars = AVATAR_STYLES.slice(0, visibleCount);
 
   return (
     <Modal
@@ -241,102 +340,92 @@ export default function AvatarSelector({
       onRequestClose={onClose}
     >
       <View style={styles.container}>
+        {/* Header */}
         <View style={styles.header}>
           <TouchableOpacity onPress={onClose} style={styles.closeButton}>
             <Ionicons name="close" size={24} color={colors.text.primary} />
           </TouchableOpacity>
-          <Text style={styles.title}>{t('chooseAvatar') || 'Velg avatar'}</Text>
+          <Text style={styles.title}>Velg avatar</Text>
           <TouchableOpacity 
-            onPress={handleConfirm} 
-            style={[styles.confirmButton, !selectedId && styles.confirmButtonDisabled]}
-            disabled={!selectedId}
+            onPress={handleSave} 
+            style={[styles.saveButton, !selectedAvatar && styles.saveButtonDisabled]}
+            disabled={!selectedAvatar}
           >
-            <Text style={[styles.confirmText, !selectedId && styles.confirmTextDisabled]}>
-              {t('choose') || 'Velg'}
-            </Text>
+            <Text style={styles.saveText}>Lagre</Text>
           </TouchableOpacity>
         </View>
 
-        {/* Preview */}
-        <View style={styles.previewSection}>
-          {selectedId ? (
-            <View style={styles.previewContainer}>
-              <Image
-                source={{ uri: (() => {
-                  const avatar = AVATAR_STYLES.find(a => a.id === selectedId);
-                  return avatar ? getAvatarUrl({ ...avatar }, 200) : '';
-                })()}}
-                style={styles.previewImage}
-              />
-            </View>
-          ) : (
-            <View style={styles.previewPlaceholder}>
-              <Ionicons name="person-outline" size={64} color={colors.text.tertiary} />
-              <Text style={styles.previewText}>{t('selectAvatarBelow') || 'Velg en avatar nedenfor'}</Text>
-            </View>
-          )}
-        </View>
-
-        {/* Avatar Grid - No Categories */}
+        {/* Category Tabs */}
         <ScrollView 
-          style={styles.scrollView}
-          contentContainerStyle={styles.grid}
-          showsVerticalScrollIndicator={false}
-          onScroll={({ nativeEvent }) => {
-            const { layoutMeasurement, contentOffset, contentSize } = nativeEvent;
-            const paddingToBottom = 50;
-            if (layoutMeasurement.height + contentOffset.y >= contentSize.height - paddingToBottom) {
-              loadMore();
-            }
-          }}
-          scrollEventThrottle={400}
+          horizontal 
+          showsHorizontalScrollIndicator={false}
+          style={styles.categoryScroll}
+          contentContainerStyle={styles.categoryContent}
         >
-          <View style={styles.avatarGrid}>
-            {visibleAvatars.map((avatar) => (
+          {CATEGORIES.map((category) => (
+            <TouchableOpacity
+              key={category}
+              style={[
+                styles.categoryTab,
+                selectedCategory === category && styles.categoryTabActive,
+              ]}
+              onPress={() => setSelectedCategory(category)}
+            >
+              <Text style={[
+                styles.categoryTabText,
+                selectedCategory === category && styles.categoryTabTextActive,
+              ]}>
+                {CATEGORY_LABELS[category]}
+              </Text>
+            </TouchableOpacity>
+          ))}
+        </ScrollView>
+
+        {/* Avatar Grid */}
+        <ScrollView 
+          style={styles.avatarGrid}
+          contentContainerStyle={styles.avatarGridContent}
+          showsVerticalScrollIndicator={false}
+        >
+          <View style={styles.gridContainer}>
+            {filteredAvatars.map((avatar) => (
               <TouchableOpacity
                 key={avatar.id}
                 style={[
                   styles.avatarItem,
-                  selectedId === avatar.id && styles.avatarItemSelected,
+                  selectedAvatar === avatar.id && styles.avatarItemSelected,
                 ]}
-                onPress={() => handleSelect(avatar)}
+                onPress={() => handleSelectAvatar(avatar)}
               >
                 <Image
-                  source={{ uri: getAvatarUrl(avatar, 80) }}
+                  source={{ uri: avatar.url }}
                   style={styles.avatarImage}
+                  resizeMode="cover"
                 />
-                {selectedId === avatar.id && (
+                {selectedAvatar === avatar.id && (
                   <View style={styles.checkmark}>
-                    <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
+                    <Ionicons name="checkmark-circle" size={24} color={colors.accent.primary} />
                   </View>
                 )}
               </TouchableOpacity>
             ))}
           </View>
-          {visibleCount < AVATAR_STYLES.length && (
-            <TouchableOpacity 
-              style={styles.loadMoreButton}
-              onPress={loadMore}
-            >
-              <Text style={styles.loadMoreText}>
-                {loadingMore ? 'Laster...' : `Vis flere (${AVATAR_STYLES.length - visibleCount} igjen)`}
-              </Text>
-            </TouchableOpacity>
-          )}
         </ScrollView>
+
+        {/* Preview */}
+        {selectedAvatar && (
+          <View style={styles.previewBar}>
+            <Image
+              source={{ uri: ALL_AVATARS.find(a => a.id === selectedAvatar)?.url }}
+              style={styles.previewImage}
+            />
+            <Text style={styles.previewText}>Valgt avatar</Text>
+          </View>
+        )}
       </View>
     </Modal>
   );
 }
-
-// Helper function to get avatar URL by ID
-export const getAvatarById = (avatarId: string): string | null => {
-  const avatar = AVATAR_STYLES.find(a => a.id === avatarId);
-  if (avatar) {
-    return getAvatarUrl({ ...avatar }, 256);
-  }
-  return null;
-};
 
 const styles = StyleSheet.create({
   container: {
@@ -357,83 +446,76 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
   },
-  confirmButton: {
+  saveButton: {
     backgroundColor: colors.accent.primary,
     paddingHorizontal: spacing.base,
     paddingVertical: spacing.sm,
     borderRadius: borderRadius.md,
   },
-  confirmButtonDisabled: {
+  saveButtonDisabled: {
     opacity: 0.5,
   },
-  confirmText: {
+  saveText: {
     color: colors.text.inverse,
     fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
   },
-  confirmTextDisabled: {
+  categoryScroll: {
+    maxHeight: 50,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.ui.border,
+  },
+  categoryContent: {
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    gap: spacing.sm,
+  },
+  categoryTab: {
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.full,
+    backgroundColor: colors.background.secondary,
+    marginRight: spacing.sm,
+  },
+  categoryTabActive: {
+    backgroundColor: colors.accent.primary,
+  },
+  categoryTabText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    fontWeight: typography.weights.medium as any,
+  },
+  categoryTabTextActive: {
     color: colors.text.inverse,
   },
-  previewSection: {
-    alignItems: 'center',
-    paddingVertical: spacing.xl,
-    backgroundColor: colors.background.secondary,
-  },
-  previewContainer: {
-    width: 120,
-    height: 120,
-    borderRadius: 60,
-    backgroundColor: colors.background.card,
-    overflow: 'hidden',
-    ...shadows.lg,
-  },
-  previewImage: {
-    width: '100%',
-    height: '100%',
-  },
-  previewPlaceholder: {
-    width: 120,
-    height: 120,
-    borderRadius: 60,
-    backgroundColor: colors.background.card,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  previewText: {
-    fontSize: typography.sizes.xs,
-    color: colors.text.tertiary,
-    marginTop: spacing.sm,
-    textAlign: 'center',
-  },
-  scrollView: {
+  avatarGrid: {
     flex: 1,
   },
-  grid: {
+  avatarGridContent: {
     padding: spacing.lg,
-    paddingBottom: spacing['3xl'],
+    paddingBottom: 100,
   },
-  avatarGrid: {
+  gridContainer: {
     flexDirection: 'row',
     flexWrap: 'wrap',
     justifyContent: 'flex-start',
-    gap: spacing.md,
+    gap: spacing.sm,
   },
   avatarItem: {
-    width: 72,
-    height: 72,
-    borderRadius: borderRadius.lg,
-    backgroundColor: colors.background.card,
+    width: AVATAR_SIZE,
+    height: AVATAR_SIZE,
+    borderRadius: AVATAR_SIZE / 2,
     overflow: 'hidden',
-    borderWidth: 2,
+    borderWidth: 3,
     borderColor: 'transparent',
+    backgroundColor: colors.background.card,
     ...shadows.sm,
   },
   avatarItemSelected: {
     borderColor: colors.accent.primary,
-    backgroundColor: colors.accent.tertiary,
   },
   avatarImage: {
     width: '100%',
@@ -441,23 +523,34 @@ const styles = StyleSheet.create({
   },
   checkmark: {
     position: 'absolute',
-    bottom: 2,
-    right: 2,
+    bottom: 0,
+    right: 0,
     backgroundColor: colors.background.card,
-    borderRadius: 10,
+    borderRadius: 12,
   },
-  loadMoreButton: {
-    backgroundColor: colors.accent.tertiary,
+  previewBar: {
+    position: 'absolute',
+    bottom: 0,
+    left: 0,
+    right: 0,
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: colors.background.card,
     paddingVertical: spacing.md,
     paddingHorizontal: spacing.lg,
-    borderRadius: borderRadius.md,
-    alignItems: 'center',
-    marginVertical: spacing.lg,
-    marginHorizontal: spacing.xl,
+    borderTopWidth: 1,
+    borderTopColor: colors.ui.border,
+    ...shadows.lg,
   },
-  loadMoreText: {
-    color: colors.accent.primary,
-    fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.semibold,
+  previewImage: {
+    width: 50,
+    height: 50,
+    borderRadius: 25,
+    marginRight: spacing.md,
+  },
+  previewText: {
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
+    fontWeight: typography.weights.medium as any,
   },
 });
