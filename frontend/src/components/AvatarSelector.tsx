@@ -213,13 +213,13 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // WOMEN - DARK SKIN (20) - Beautiful variety
+  // WOMEN - DARK SKIN (20) - Beautiful, feminine, smiling
   // ============================================
   const womenDarkSeeds = [
-    'beauty_amara', 'queen_binta', 'star_chiamaka', 'shine_dalia', 'grace_ebony',
-    'light_fatima', 'divine_gia', 'moon_halima', 'faith_imani', 'flower_jasmine',
-    'joy_keisha', 'night_lila', 'royal_makeda', 'purpose_nia', 'spirit_oni',
-    'love_penda', 'crown_queen', 'wise_rashida', 'honor_sade', 'sweet_tanika'
+    'beauty_smile_amara', 'queen_cute_binta', 'star_sweet_chiamaka', 'shine_lovely_dalia', 'grace_pretty_ebony',
+    'light_fair_fatima', 'divine_nice_gia', 'moon_dear_halima', 'faith_kind_imani', 'flower_warm_jasmine',
+    'joy_soft_keisha', 'night_gentle_lila', 'royal_smile_makeda', 'purpose_cute_nia', 'spirit_sweet_oni',
+    'love_lovely_penda', 'crown_pretty_queen', 'wise_fair_rashida', 'honor_nice_sade', 'sweet_dear_tanika'
   ];
   
   womenDarkSeeds.forEach((seed, i) => {
