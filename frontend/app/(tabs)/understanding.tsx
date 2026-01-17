@@ -103,7 +103,7 @@ export default function UnderstandingScreen() {
         </View>
       </ScrollView>
 
-      {/* Classic Modal Design */}
+      {/* Modal with subtle cards */}
       <Modal
         visible={selectedTopic !== null}
         animationType="slide"
@@ -130,7 +130,7 @@ export default function UnderstandingScreen() {
                 showsVerticalScrollIndicator={false}
               >
                 {getTopicContent(selectedTopic.id).sections.map((section, index) => (
-                  <View key={index} style={styles.section}>
+                  <View key={index} style={styles.sectionCard}>
                     {section.heading && (
                       <Text style={styles.sectionHeading}>{section.heading}</Text>
                     )}
@@ -258,10 +258,10 @@ const styles = StyleSheet.create({
     color: colors.text.secondary,
     lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
   },
-  // Classic Modal Styles
+  // Modal Styles - Subtle cards
   modalContainer: {
     flex: 1,
-    backgroundColor: colors.background.primary,
+    backgroundColor: '#F8F9FA',
   },
   modalHeader: {
     flexDirection: 'row',
@@ -269,6 +269,7 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingVertical: spacing.md,
     paddingHorizontal: spacing.md,
+    backgroundColor: colors.background.card,
     borderBottomWidth: 1,
     borderBottomColor: colors.ui.border,
   },
@@ -287,14 +288,20 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   modalContent: {
-    padding: spacing.lg,
+    padding: spacing.md,
     paddingBottom: spacing['3xl'],
   },
-  section: {
-    marginBottom: spacing.xl,
+  // Subtle section cards
+  sectionCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.md,
+    padding: spacing.base,
+    marginBottom: spacing.sm,
+    borderWidth: 1,
+    borderColor: '#E8E8E8',
   },
   sectionHeading: {
-    fontSize: typography.sizes.base,
+    fontSize: typography.sizes.sm,
     fontWeight: typography.weights.semibold,
     color: colors.text.primary,
     marginBottom: spacing.sm,
@@ -302,19 +309,19 @@ const styles = StyleSheet.create({
   sectionText: {
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
-    lineHeight: typography.sizes.sm * 1.7,
+    lineHeight: typography.sizes.sm * 1.65,
   },
   helpReminder: {
-    backgroundColor: '#FFF5F5',
+    backgroundColor: '#FFF8F8',
     borderRadius: borderRadius.md,
     padding: spacing.base,
-    marginTop: spacing.md,
-    borderLeftWidth: 3,
-    borderLeftColor: '#E57373',
+    marginTop: spacing.sm,
+    borderWidth: 1,
+    borderColor: '#F0E0E0',
   },
   helpReminderText: {
     fontSize: typography.sizes.sm,
-    color: colors.text.primary,
+    color: colors.text.secondary,
     lineHeight: typography.sizes.sm * 1.5,
   },
 });
