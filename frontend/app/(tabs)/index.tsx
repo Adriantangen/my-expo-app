@@ -31,8 +31,8 @@ const ZEN_BACKGROUND = 'https://images.unsplash.com/photo-1506905925346-21bda4d3
 const SEASONAL_BACKGROUNDS = {
   summer: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80', // Beach/ocean - DEFAULT
   spring: 'https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?w=800&q=80', // Pink cherry blossoms
-  autumn: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80', // Orange fall leaves
-  winter: 'https://images.unsplash.com/photo-1418985991508-e47386d96a71?w=800&q=80', // Snowy mountains
+  autumn: 'https://images.unsplash.com/photo-1476820865390-c52aeebb9891?w=800&q=80', // Autumn leaves forest
+  winter: 'https://images.unsplash.com/photo-1517299321609-52687d1bc55a?w=800&q=80', // Snowy mountain peaks
 };
 
 // Daily inspirational quotes
