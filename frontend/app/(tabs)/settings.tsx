@@ -54,6 +54,7 @@ export default function SettingsScreen() {
   const [showPromoCodeModal, setShowPromoCodeModal] = useState(false);
   const [avatarId, setAvatarId] = useState<string | null>(null);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
+  const [avatarConfig, setAvatarConfig] = useState<AvatarConfig | null>(null);
   const [notificationsEnabled, setNotificationsEnabled] = useState(false);
   const [feedbackText, setFeedbackText] = useState('');
   const [sendingFeedback, setSendingFeedback] = useState(false);
