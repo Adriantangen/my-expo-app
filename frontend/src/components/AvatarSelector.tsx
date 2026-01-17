@@ -75,21 +75,31 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // SECTION 1: BLONDE WOMEN (80 total)
+  // SECTION 1: BLONDE WOMEN (40 total) - Curated unique avatars
   // ============================================
 
-  // --- PRETTY BLONDES (20) ---
-  const prettyBlondeSeeds = [
-    'blonde_smile_anna', 'blonde_cute_bella', 'blonde_sweet_claire', 
-    'blonde_lovely_diana', 'blonde_pretty_emma', 'blonde_fair_fiona',
-    'blonde_nice_grace', 'blonde_dear_hannah', 'blonde_kind_iris',
-    'blonde_warm_julia', 'golden_smile_mia', 'golden_cute_nina', 
-    'golden_sweet_olivia', 'golden_lovely_petra', 'golden_pretty_quinn', 
-    'golden_fair_rose', 'sunny_smile_sara', 'sunny_cute_tina', 
-    'sunny_sweet_uma', 'sunny_lovely_vera'
+  // --- UNIQUE BLONDE WOMEN (40) ---
+  const uniqueBlondeSeeds = [
+    // Pretty unique blondes
+    'blonde_anna_smile', 'blonde_bella_waves', 'blonde_claire_curls', 
+    'blonde_diana_straight', 'blonde_emma_ponytail', 'blonde_fiona_braid',
+    'golden_girl_grace', 'golden_lady_hannah', 'sunny_woman_iris',
+    'honey_miss_julia', 'fair_lass_kate', 'light_dame_luna',
+    // Harper variations - most unique ones
+    'harper_longhair_one', 'harper_wavy_two', 'harper_curly_three',
+    'harper_updo_four', 'harper_bangs_five', 'harper_flow_six',
+    // More unique blondes with different styles
+    'cute_blonde_sarah', 'sweet_blonde_olivia', 'lovely_blonde_ava',
+    'pretty_blonde_sophia', 'nice_blonde_isabella', 'dear_blonde_mia',
+    'kind_blonde_charlotte', 'warm_blonde_amelia', 'soft_blonde_evelyn',
+    'gentle_blonde_harper', 'fair_blonde_aria', 'bright_blonde_chloe',
+    // Smiling unique blondes
+    'smile_blonde_one', 'smile_blonde_two', 'smile_blonde_three',
+    'happy_blonde_four', 'joy_blonde_five', 'cheerful_blonde_six',
+    'sunny_blonde_seven', 'warm_blonde_eight'
   ];
   
-  prettyBlondeSeeds.forEach((seed, i) => {
+  uniqueBlondeSeeds.forEach((seed, i) => {
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
@@ -97,78 +107,6 @@ const generateAvatars = (): Avatar[] => {
         LIGHT_SKIN[i % LIGHT_SKIN.length], 
         BLONDE_HAIR[i % BLONDE_HAIR.length],
         { earrings: i % 3 === 0, noBeard: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  // --- BLONDE HARPER VARIATIONS (20) ---
-  const blondeHarperSeeds = [
-    'woman_harper_longhair', 'woman_harper_wavyhair', 'woman_harper_curlyhair',
-    'woman_harper_straighthair', 'woman_harper_ponytail', 'woman_harper_braid',
-    'woman_harper_updo', 'woman_harper_sidelocks', 'woman_harper_bangs',
-    'woman_harper_flowyhair', 'woman_harper_blonde1', 'woman_harper_blonde2',
-    'woman_harper_blonde3', 'woman_harper_blonde4', 'woman_harper_blonde5',
-    'woman_harper_golden1', 'woman_harper_golden2', 'woman_harper_golden3',
-    'woman_harper_sunny1', 'woman_harper_sunny2'
-  ];
-  
-  blondeHarperSeeds.forEach((seed, i) => {
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        LIGHT_SKIN[i % LIGHT_SKIN.length], 
-        BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: true, noBeard: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  // --- MORE BLONDE WOMEN (20) ---
-  const moreBlondeSeeds = [
-    'pretty_girl_blonde_sarah', 'pretty_girl_blonde_emma', 'pretty_girl_blonde_olivia',
-    'pretty_girl_blonde_ava', 'pretty_girl_blonde_sophia', 'pretty_girl_blonde_isabella',
-    'pretty_girl_blonde_mia', 'pretty_girl_blonde_charlotte', 'pretty_girl_blonde_amelia',
-    'pretty_girl_blonde_evelyn', 'cute_blonde_girl_one', 'cute_blonde_girl_two',
-    'cute_blonde_girl_three', 'cute_blonde_girl_four', 'cute_blonde_girl_five',
-    'sweet_blonde_lady_one', 'sweet_blonde_lady_two', 'sweet_blonde_lady_three',
-    'lovely_blonde_woman_one', 'lovely_blonde_woman_two'
-  ];
-  
-  moreBlondeSeeds.forEach((seed, i) => {
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        LIGHT_SKIN[i % LIGHT_SKIN.length], 
-        BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  });
-
-  // --- BLONDE SMILING (20) ---
-  const blondeSmilingSeeds = [
-    'happy_smile_blonde_cute', 'joy_smile_blonde_sweet', 'cheerful_smile_blonde_pretty',
-    'bright_smile_blonde_lovely', 'sunny_smile_blonde_nice', 'warm_smile_blonde_dear',
-    'kind_smile_blonde_fair', 'gentle_smile_blonde_soft', 'sweet_smile_blonde_charm',
-    'lovely_smile_blonde_grace', 'pretty_smile_blonde_one', 'pretty_smile_blonde_two',
-    'pretty_smile_blonde_three', 'pretty_smile_blonde_four', 'pretty_smile_blonde_five',
-    'cute_smile_blonde_six', 'cute_smile_blonde_seven', 'cute_smile_blonde_eight',
-    'nice_smile_blonde_nine', 'fair_smile_blonde_ten'
-  ];
-  
-  blondeSmilingSeeds.forEach((seed, i) => {
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        seed, 
-        LIGHT_SKIN[i % LIGHT_SKIN.length], 
-        BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: true, noBeard: true },
         BACKGROUND_COLOR
       ),
     });
