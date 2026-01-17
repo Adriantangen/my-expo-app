@@ -703,6 +703,12 @@ const styles = StyleSheet.create({
     fontWeight: typography.weights.semibold,
     color: colors.accent.warm,
   },
+  headerButton: {
+    width: 44,
+    height: 44,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
   questionScroll: {
     flex: 1,
   },
