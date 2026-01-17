@@ -84,7 +84,29 @@ export default function SettingsScreen() {
     loadProfileData();
     loadPremiumStatus();
     loadAdminMode();
+    loadBackgroundPreference();
   }, [user]);
+
+  const loadBackgroundPreference = async () => {
+    try {
+      const saved = await AsyncStorage.getItem('backgroundSeason');
+      if (saved) {
+        setSelectedBackground(saved);
+      }
+    } catch (e) {
+      console.log('Failed to load background preference:', e);
+    }
+  };
+
+  const saveBackgroundPreference = async (value: string) => {
+    setSelectedBackground(value);
+    try {
+      await AsyncStorage.setItem('backgroundSeason', value);
+    } catch (e) {
+      console.log('Failed to save background preference:', e);
+    }
+    setShowBackgroundPicker(false);
+  };
 
   const loadAdminMode = async () => {
     try {
