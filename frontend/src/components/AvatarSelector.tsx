@@ -235,7 +235,7 @@ const generateAvatars = (): Avatar[] => {
         seed, 
         DARK_SKIN[i % DARK_SKIN.length], 
         hairArr[i % hairArr.length],
-        { earrings: i % 2 === 0, glasses: i % 6 === 0, noBeard: true },
+        { earrings: i % 2 === 0, glasses: i % 6 === 0, feminine: true },
         BACKGROUND_COLOR
       ),
     });
