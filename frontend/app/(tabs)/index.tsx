@@ -89,6 +89,7 @@ export default function HomeScreen() {
   const { language } = useLanguage();
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
+  const [selectedSeason, setSelectedSeason] = useState<string>('zen');
   const [journalStats, setJournalStats] = useState<JournalStats>({
     totalReflections: 0,
     totalChats: 0,
@@ -103,6 +104,24 @@ export default function HomeScreen() {
   const dailyQuoteKey = getDailyQuoteKey();
   const dailyQuote = t(dailyQuoteKey) || t('dailyQuote1');
   const greeting = getGreeting(user?.name || '', t);
+
+  // Load background preference
+  useEffect(() => {
+    const loadBackgroundPreference = async () => {
+      try {
+        const saved = await AsyncStorage.getItem('backgroundSeason');
+        if (saved) {
+          setSelectedSeason(saved);
+        }
+      } catch (error) {
+        console.log('Error loading background preference');
+      }
+    };
+    loadBackgroundPreference();
+  }, []);
+
+  // Get current background URL
+  const currentBackground = SEASONAL_BACKGROUNDS[selectedSeason as keyof typeof SEASONAL_BACKGROUNDS] || SEASONAL_BACKGROUNDS.zen;
 
   // Load Amatic SC font (handwritten style)
   const [fontsLoaded] = useFonts({
