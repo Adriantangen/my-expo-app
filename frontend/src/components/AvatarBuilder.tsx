@@ -135,13 +135,23 @@ const DEFAULT_CONFIG: AvatarConfig = {
 };
 
 export const getAvatarUrlFromConfig = (config: AvatarConfig, size: number = 256): string => {
-  // Use seed-based generation combined with config options
-  const seed = `${config.skin}-${config.hairStyle}-${config.hairColor}-${config.eyes}-${config.mouth}-${config.facialHair}`;
+  // Create a unique seed that combines all config options
+  // This creates a deterministic avatar that changes when user changes options
+  const seed = [
+    config.skin,
+    config.hairStyle,
+    config.hairColor,
+    config.eyes,
+    config.eyebrows,
+    config.mouth,
+    config.facialHair,
+    config.accessories,
+    config.clothing,
+    config.clothingColor
+  ].join('-');
   
-  return `https://api.dicebear.com/9.x/avataaars/png?` +
-    `seed=${encodeURIComponent(seed)}` +
-    `&size=${size}` +
-    `&backgroundColor=transparent`;
+  // Use big-smile style which produces nice, varied avatars
+  return `https://api.dicebear.com/9.x/big-smile/png?seed=${encodeURIComponent(seed)}&size=${size}&backgroundColor=b6e3f4,c0aede,d1d4f9,ffd5dc,ffdfbf`;
 };
 
 type CategoryKey = 'skin' | 'hair' | 'face' | 'extras';
