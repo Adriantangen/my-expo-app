@@ -607,12 +607,9 @@ export const translations = {
     copingContent: {
       title: "Mestring",
       sections: [
-        { heading: "Hva er mestring?", text: "Mestring handler om hvordan du håndterer stress og vanskelige følelser. Gode mestringsstrategier er verktøy du kan bruke når livet blir vanskelig.\n\nMålet er ikke å unngå vanskelige følelser, men å håndtere dem uten å skade deg selv." },
-        { heading: "To typer mestring", text: "🔵 Problemfokusert - løs problemet:\n• Lag en plan\n• Søk informasjon\n• Be om hjelp\n\n🟢 Emosjonsfokusert - håndter følelsene:\n• Snakk med noen\n• Pusteteknikker\n• Aksepter det du ikke kan endre" },
-        { heading: "Sunne strategier", text: "✅ Sosial støtte - del byrden med andre\n✅ Fysisk aktivitet - bevegelse frigjør endorfiner\n✅ Kreativt uttrykk - skriving, tegning, musikk\n✅ Avspenning - pust dypt, meditasjon\n✅ Struktur - del opp store oppgaver" },
-        { heading: "Unngå dette", text: "⚠️ Unngåelse av problemet\n⚠️ Rusmidler\n⚠️ Isolering\n⚠️ Overdreven jobb/trening\n\nDisse føles bra i øyeblikket, men gjør ting verre over tid." },
-        { heading: "Rask pusteteknikk", text: "4-7-8 teknikken:\n• Pust inn i 4 sekunder\n• Hold i 7 sekunder\n• Pust ut i 8 sekunder\n• Gjenta 4 ganger\n\nDette aktiverer kroppens avslapningsrespons." },
-        { heading: "Når det ikke holder", text: "Noen ganger er belastningen for stor. Da er det helt greit å be om hjelp fra fastlege, psykolog eller helsesykepleier.\n\nProfesjonell hjelp er ikke svakhet - det er selvpleie." }
+        { heading: "Hva er mestring?", text: "Mestring handler om hvordan du håndterer stress og vanskelige følelser. Gode mestringsstrategier er verktøy du kan bruke når livet blir vanskelig.\n\nDet finnes to hovedtyper: Problemfokusert mestring (løse problemet) og emosjonsfokusert mestring (håndtere følelsene). Begge er nyttige i ulike situasjoner." },
+        { heading: "Sunne strategier", text: "Snakk med noen du stoler på. Fysisk aktivitet frigjør endorfiner og reduserer stress. Kreative uttrykk som skriving eller musikk kan hjelpe. Pusteteknikker og avspenning roer nervesystemet. Del opp store oppgaver i mindre steg.\n\nUnngå usunne strategier som isolering, rusmidler, eller å unngå problemet helt - disse føles bra i øyeblikket, men gjør ting verre over tid." },
+        { heading: "Rask pusteteknikk", text: "4-7-8 teknikken: Pust inn i 4 sekunder, hold i 7 sekunder, pust ut i 8 sekunder. Gjenta 4 ganger. Dette aktiverer kroppens avslapningsrespons.\n\nNoen ganger er belastningen for stor til å håndtere alene. Da er det helt greit å be om hjelp fra fastlege, psykolog eller helsesykepleier." }
       ]
     },
     thoughtPatternsContent: {
