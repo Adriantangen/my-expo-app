@@ -32,8 +32,8 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'flowers3', seed: 'Violet', style: 'lorelei', hairColor: 'a67b5b' },
   { id: 'flowers4', seed: 'Daisy', style: 'lorelei', hairColor: '9e8b6e' },
 
-  // ===== NORMALE KVINNER - Avataaars stil (ingen skjegg-problemer) =====
-  // Skandinaviske kvinner
+  // ===== ALLE KVINNER FØRST =====
+  // Populære kvinnenavn
   { id: 'woman1', seed: 'Emma', style: 'avataaars' },
   { id: 'woman2', seed: 'Olivia', style: 'avataaars' },
   { id: 'woman3', seed: 'Sophia', style: 'avataaars' },
@@ -55,7 +55,7 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'woman19', seed: 'Victoria', style: 'avataaars' },
   { id: 'woman20', seed: 'Riley', style: 'avataaars' },
 
-  // Norske/skandinaviske navn
+  // Norske/skandinaviske kvinner
   { id: 'woman_no1', seed: 'Ingrid', style: 'avataaars' },
   { id: 'woman_no2', seed: 'Astrid', style: 'avataaars' },
   { id: 'woman_no3', seed: 'Freya', style: 'avataaars' },
@@ -64,8 +64,12 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'woman_no6', seed: 'Nora', style: 'avataaars' },
   { id: 'woman_no7', seed: 'Maja', style: 'avataaars' },
   { id: 'woman_no8', seed: 'Thea', style: 'avataaars' },
+  { id: 'woman_no9', seed: 'Hedda', style: 'avataaars' },
+  { id: 'woman_no10', seed: 'Solveig', style: 'avataaars' },
+  { id: 'woman_no11', seed: 'Elin', style: 'avataaars' },
+  { id: 'woman_no12', seed: 'Silje', style: 'avataaars' },
 
-  // Internasjonale kvinnenavn
+  // Internasjonale kvinner
   { id: 'woman_int1', seed: 'Fatima', style: 'avataaars' },
   { id: 'woman_int2', seed: 'Aisha', style: 'avataaars' },
   { id: 'woman_int3', seed: 'Yuki', style: 'avataaars' },
@@ -74,9 +78,29 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'woman_int6', seed: 'Anna', style: 'avataaars' },
   { id: 'woman_int7', seed: 'Elena', style: 'avataaars' },
   { id: 'woman_int8', seed: 'Sara', style: 'avataaars' },
+  { id: 'woman_int9', seed: 'Leila', style: 'avataaars' },
+  { id: 'woman_int10', seed: 'Mei', style: 'avataaars' },
+  { id: 'woman_int11', seed: 'Sana', style: 'avataaars' },
+  { id: 'woman_int12', seed: 'Zara', style: 'avataaars' },
+  { id: 'woman_int13', seed: 'Lucia', style: 'avataaars' },
+  { id: 'woman_int14', seed: 'Carmen', style: 'avataaars' },
+  { id: 'woman_int15', seed: 'Natasha', style: 'avataaars' },
+  { id: 'woman_int16', seed: 'Katya', style: 'avataaars' },
 
-  // ===== NORMALE MENN - Avataaars stil =====
-  // Skandinaviske menn
+  // Flere kvinner
+  { id: 'woman_ex1', seed: 'Hannah', style: 'avataaars' },
+  { id: 'woman_ex2', seed: 'Lily', style: 'avataaars' },
+  { id: 'woman_ex3', seed: 'Zoey', style: 'avataaars' },
+  { id: 'woman_ex4', seed: 'Penelope', style: 'avataaars' },
+  { id: 'woman_ex5', seed: 'Layla', style: 'avataaars' },
+  { id: 'woman_ex6', seed: 'Aria', style: 'avataaars' },
+  { id: 'woman_ex7', seed: 'Nadia', style: 'avataaars' },
+  { id: 'woman_ex8', seed: 'Luna', style: 'avataaars' },
+  { id: 'woman_ex9', seed: 'Stella', style: 'avataaars' },
+  { id: 'woman_ex10', seed: 'Aurora', style: 'avataaars' },
+
+  // ===== ALLE MENN NEDERST =====
+  // Populære mannsnavn
   { id: 'man1', seed: 'Erik', style: 'avataaars' },
   { id: 'man2', seed: 'Lars', style: 'avataaars' },
   { id: 'man3', seed: 'Magnus', style: 'avataaars' },
@@ -98,7 +122,7 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'man19', seed: 'Markus', style: 'avataaars' },
   { id: 'man20', seed: 'Sebastian', style: 'avataaars' },
 
-  // Norske mannsnavn
+  // Norske/skandinaviske menn
   { id: 'man_no1', seed: 'Ole', style: 'avataaars' },
   { id: 'man_no2', seed: 'Sven', style: 'avataaars' },
   { id: 'man_no3', seed: 'Bjorn', style: 'avataaars' },
@@ -107,8 +131,12 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'man_no6', seed: 'Trond', style: 'avataaars' },
   { id: 'man_no7', seed: 'Knut', style: 'avataaars' },
   { id: 'man_no8', seed: 'Arne', style: 'avataaars' },
+  { id: 'man_no9', seed: 'Gunnar', style: 'avataaars' },
+  { id: 'man_no10', seed: 'Harald', style: 'avataaars' },
+  { id: 'man_no11', seed: 'Kristian', style: 'avataaars' },
+  { id: 'man_no12', seed: 'Torbjorn', style: 'avataaars' },
 
-  // Internasjonale mannsnavn
+  // Internasjonale menn
   { id: 'man_int1', seed: 'Ahmed', style: 'avataaars' },
   { id: 'man_int2', seed: 'Omar', style: 'avataaars' },
   { id: 'man_int3', seed: 'Yusuf', style: 'avataaars' },
@@ -121,13 +149,23 @@ const AVATAR_STYLES: AvatarStyle[] = [
   { id: 'man_int10', seed: 'Raj', style: 'avataaars' },
   { id: 'man_int11', seed: 'James', style: 'avataaars' },
   { id: 'man_int12', seed: 'Michael', style: 'avataaars' },
+  { id: 'man_int13', seed: 'Ali', style: 'avataaars' },
+  { id: 'man_int14', seed: 'Wei', style: 'avataaars' },
+  { id: 'man_int15', seed: 'Andrei', style: 'avataaars' },
+  { id: 'man_int16', seed: 'Mohammed', style: 'avataaars' },
 
-  // ===== NØYTRALE/MORSOMME AVATARER =====
-  { id: 'fun1', seed: 'Happy', style: 'avataaars' },
-  { id: 'fun2', seed: 'Sunny', style: 'avataaars' },
-  { id: 'fun3', seed: 'Star', style: 'avataaars' },
-  { id: 'fun4', seed: 'Moon', style: 'avataaars' },
-  { id: 'fun5', seed: 'Cloud', style: 'avataaars' },
+  // Flere menn
+  { id: 'man_ex1', seed: 'David', style: 'avataaars' },
+  { id: 'man_ex2', seed: 'Alexander', style: 'avataaars' },
+  { id: 'man_ex3', seed: 'Daniel', style: 'avataaars' },
+  { id: 'man_ex4', seed: 'Benjamin', style: 'avataaars' },
+  { id: 'man_ex5', seed: 'Samuel', style: 'avataaars' },
+  { id: 'man_ex6', seed: 'Nathan', style: 'avataaars' },
+  { id: 'man_ex7', seed: 'Thomas', style: 'avataaars' },
+  { id: 'man_ex8', seed: 'Christian', style: 'avataaars' },
+  { id: 'man_ex9', seed: 'Adrian', style: 'avataaars' },
+  { id: 'man_ex10', seed: 'Victor', style: 'avataaars' },
+];
   { id: 'fun6', seed: 'Rainbow', style: 'avataaars' },
   { id: 'fun7', seed: 'Breeze', style: 'avataaars' },
   { id: 'fun8', seed: 'Wave', style: 'avataaars' },
