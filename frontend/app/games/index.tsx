@@ -209,17 +209,16 @@ export default function GamesScreen() {
       setShowExplanation(false);
     } else {
       // Game complete - save progress
+      // Note: score is already updated in handleAnswer, so we use it directly
       const answeredIds = sessionQuestions.map(q => q.id);
-      const finalScore = selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? score + 1 : score;
       
       await saveProgress(
         selectedCategory.id,
         answeredIds,
-        selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? score + 1 : score,
+        score,
         sessionQuestions.length
       );
       
-      setScore(finalScore);
       setGameComplete(true);
     }
   };
