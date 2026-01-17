@@ -21,60 +21,70 @@ interface Avatar {
   url: string;
 }
 
-// Using DiceBear Big Smile style
+// Using DiceBear Lorelei style - feminine and artistic
 const getAvatarUrl = (seed: string, options: {
   skinColor?: string;
   hair?: string;
   hairColor?: string;
   eyes?: string;
+  eyebrows?: string;
   mouth?: string;
-  accessories?: string;
-  accessoriesProbability?: number;
+  earrings?: string;
+  earringsProbability?: number;
+  freckles?: string;
+  frecklesProbability?: number;
+  glasses?: string;
+  glassesProbability?: number;
   backgroundColor?: string;
 }) => {
   const params = new URLSearchParams();
   params.append('seed', seed);
-  params.append('size', '128');
+  params.append('size', '80'); // Smaller for faster loading
   
   if (options.skinColor) params.append('skinColor', options.skinColor);
   if (options.hair) params.append('hair', options.hair);
   if (options.hairColor) params.append('hairColor', options.hairColor);
   if (options.eyes) params.append('eyes', options.eyes);
+  if (options.eyebrows) params.append('eyebrows', options.eyebrows);
   if (options.mouth) params.append('mouth', options.mouth);
-  if (options.accessories) params.append('accessories', options.accessories);
-  if (options.accessoriesProbability !== undefined) params.append('accessoriesProbability', options.accessoriesProbability.toString());
+  if (options.earrings) params.append('earrings', options.earrings);
+  if (options.earringsProbability !== undefined) params.append('earringsProbability', options.earringsProbability.toString());
+  if (options.freckles) params.append('freckles', options.freckles);
+  if (options.frecklesProbability !== undefined) params.append('frecklesProbability', options.frecklesProbability.toString());
+  if (options.glasses) params.append('glasses', options.glasses);
+  if (options.glassesProbability !== undefined) params.append('glassesProbability', options.glassesProbability.toString());
   if (options.backgroundColor) params.append('backgroundColor', options.backgroundColor);
   
-  return `https://api.dicebear.com/9.x/big-smile/svg?${params.toString()}`;
+  return `https://api.dicebear.com/9.x/lorelei/svg?${params.toString()}`;
 };
 
 // Skin tones
-const LIGHT_SKIN = ['f8d9c4', 'eac393', 'd5a87c', 'c99e6f'];
+const LIGHT_SKIN = ['f8d9c4', 'eac393', 'd5a87c', 'f5d0c5'];
 const DARK_SKIN = ['8d5524', 'a56b3a', 'c68642', '6b4423'];
 
 // Hair colors
-const BLONDE_HAIR = ['f2d388', 'e8c36a', 'd4a843', 'c9a857'];
-const BROWN_HAIR = ['5a3825', '6b4423', '4a2912', '3d2314'];
+const BLONDE_HAIR = ['f2d388', 'e8c36a', 'd4a843', 'deb887'];
+const BROWN_HAIR = ['5a3825', '6b4423', '4a2912', '8b4513'];
 const BLACK_HAIR = ['1a1a1a', '2c1810', '090806'];
 const RED_HAIR = ['b55239', 'a24936', '8b3a2f'];
 const GRAY_HAIR = ['9e9e9e', 'b0b0b0', 'c4c4c4', 'd8d8d8'];
-const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1', 'ffd700'];
+const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1'];
 
-// Big Smile hair styles - verified names
-const FEMALE_HAIR = ['bangs', 'bunHair', 'froBun', 'straightHair', 'shortHair', 'wavyBob', 'curlyBob', 'braids'];
-const MALE_HAIR = ['shortHair', 'mohawk', 'bowlCutHair', 'curlyShortHair', 'shavedHead'];
+// Lorelei hair styles
+const HAIR_STYLES = ['variant01', 'variant02', 'variant03', 'variant04', 'variant05', 'variant06', 'variant07', 'variant08', 'variant09', 'variant10', 'variant11', 'variant12', 'variant13', 'variant14', 'variant15', 'variant16', 'variant17', 'variant18', 'variant19', 'variant20'];
 
 // Eye styles
-const EYES = ['cheery', 'normal', 'confused', 'starstruck', 'winking', 'sleepy', 'sad'];
-const FEMALE_EYES = ['cheery', 'normal', 'starstruck', 'winking'];
+const EYES = ['variant01', 'variant02', 'variant03', 'variant04', 'variant05', 'variant06', 'variant07', 'variant08', 'variant09', 'variant10', 'variant11', 'variant12', 'variant13'];
 
-// Mouth styles  
-const MOUTHS = ['openedSmile', 'unimpressed', 'kawpikaou', 'braces', 'gapGin', 'nervous', 'openSad', 'teethSmile', 'awkwardSmile'];
-const HAPPY_MOUTHS = ['openedSmile', 'teethSmile', 'kawpikaou'];
+// Eyebrow styles
+const EYEBROWS = ['variant01', 'variant02', 'variant03', 'variant04', 'variant05', 'variant06', 'variant07', 'variant08', 'variant09', 'variant10', 'variant11', 'variant12', 'variant13'];
 
-// Accessories - only use verified ones
-const ACCESSORIES = ['glasses'];
-const FEMALE_ACCESSORIES = ['glasses', 'catEars', 'sailormoonCrown'];
+// Mouth styles
+const MOUTHS = ['happy01', 'happy02', 'happy03', 'happy04', 'happy05', 'happy06', 'happy07', 'happy08', 'happy09', 'happy10', 'happy11', 'happy12', 'happy13', 'happy14', 'happy15', 'happy16', 'sad01', 'sad02', 'sad03', 'sad04', 'sad05', 'sad06', 'sad07', 'sad08', 'sad09'];
+const HAPPY_MOUTHS = ['happy01', 'happy02', 'happy03', 'happy04', 'happy05', 'happy06', 'happy07', 'happy08'];
+
+// Earrings
+const EARRINGS = ['variant01', 'variant02', 'variant03', 'variant04', 'variant05', 'variant06'];
 
 // Common background
 const BACKGROUND_COLOR = 'e8f4f8';
@@ -85,53 +95,51 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // GLAM/ISABEL STYLE WOMEN (15) - Fashionable with accessories
+  // GLAM WOMEN (15) - Fashionable with earrings
   // ============================================
   for (let i = 0; i < 15; i++) {
-    const seed = `glam_woman_bigsmile_${i}`;
+    const seed = `glam_lorelei_${i}`;
     const skinArr = i < 9 ? LIGHT_SKIN : DARK_SKIN;
     const hairColorArr = i < 5 ? BLACK_HAIR : (i < 10 ? BROWN_HAIR : FASHION_HAIR);
-    const hasAccessories = i % 3 === 0;
-    
-    // Use feminine hair styles with bangs and buns
-    const glamHair = ['bangs', 'bunHair', 'straightHair', 'wavyBob', 'froBun', 'curlyBob', 'braids'];
     
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(seed, {
         skinColor: skinArr[i % skinArr.length],
-        hair: glamHair[i % glamHair.length],
+        hair: HAIR_STYLES[i % HAIR_STYLES.length],
         hairColor: hairColorArr[i % hairColorArr.length],
-        eyes: FEMALE_EYES[i % FEMALE_EYES.length],
+        eyes: EYES[i % EYES.length],
+        eyebrows: EYEBROWS[i % EYEBROWS.length],
         mouth: HAPPY_MOUTHS[i % HAPPY_MOUTHS.length],
-        accessories: hasAccessories ? FEMALE_ACCESSORIES[i % FEMALE_ACCESSORIES.length] : undefined,
-        accessoriesProbability: hasAccessories ? 100 : 0,
+        earrings: EARRINGS[i % EARRINGS.length],
+        earringsProbability: 100,
         backgroundColor: BACKGROUND_COLOR,
       }),
     });
   }
 
   // ============================================
-  // WOMEN - LIGHT SKIN (20) - Various styles with bangs
+  // WOMEN - LIGHT SKIN (20)
   // ============================================
   for (let i = 0; i < 20; i++) {
-    const seed = `woman_light_bigsmile_${i}`;
+    const seed = `woman_light_lorelei_${i}`;
     const hairColorArr = i < 7 ? BLONDE_HAIR : (i < 14 ? BROWN_HAIR : BLACK_HAIR);
-    const hasAccessories = i % 6 === 0;
-    
-    // Mix of hair with bangs, buns, and long styles
-    const womenHair = ['bangs', 'bunHair', 'straightHair', 'wavyBob', 'curlyBob', 'froBun', 'braids', 'shortHair'];
+    const hasEarrings = i % 3 === 0;
+    const hasGlasses = i % 7 === 0;
     
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(seed, {
         skinColor: LIGHT_SKIN[i % LIGHT_SKIN.length],
-        hair: womenHair[i % womenHair.length],
+        hair: HAIR_STYLES[(i + 5) % HAIR_STYLES.length],
         hairColor: hairColorArr[i % hairColorArr.length],
-        eyes: FEMALE_EYES[i % FEMALE_EYES.length],
+        eyes: EYES[(i + 3) % EYES.length],
+        eyebrows: EYEBROWS[(i + 2) % EYEBROWS.length],
         mouth: HAPPY_MOUTHS[i % HAPPY_MOUTHS.length],
-        accessories: hasAccessories ? FEMALE_ACCESSORIES[i % FEMALE_ACCESSORIES.length] : undefined,
-        accessoriesProbability: hasAccessories ? 100 : 0,
+        earrings: hasEarrings ? EARRINGS[i % EARRINGS.length] : undefined,
+        earringsProbability: hasEarrings ? 100 : 0,
+        glasses: hasGlasses ? 'variant01' : undefined,
+        glassesProbability: hasGlasses ? 100 : 0,
         backgroundColor: BACKGROUND_COLOR,
       }),
     });
@@ -141,46 +149,46 @@ const generateAvatars = (): Avatar[] => {
   // WOMEN - DARK SKIN (15)
   // ============================================
   for (let i = 0; i < 15; i++) {
-    const seed = `woman_dark_bigsmile_${i}`;
+    const seed = `woman_dark_lorelei_${i}`;
     const hairColorArr = i < 10 ? BLACK_HAIR : BROWN_HAIR;
-    const hasAccessories = i % 5 === 0;
-    
-    const womenHairDark = ['bangs', 'bunHair', 'straightHair', 'froBun', 'curlyBob', 'wavyBob', 'braids'];
+    const hasEarrings = i % 3 === 0;
     
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(seed, {
         skinColor: DARK_SKIN[i % DARK_SKIN.length],
-        hair: womenHairDark[i % womenHairDark.length],
+        hair: HAIR_STYLES[(i + 10) % HAIR_STYLES.length],
         hairColor: hairColorArr[i % hairColorArr.length],
-        eyes: FEMALE_EYES[i % FEMALE_EYES.length],
+        eyes: EYES[(i + 5) % EYES.length],
+        eyebrows: EYEBROWS[(i + 4) % EYEBROWS.length],
         mouth: HAPPY_MOUTHS[i % HAPPY_MOUTHS.length],
-        accessories: hasAccessories ? FEMALE_ACCESSORIES[i % FEMALE_ACCESSORIES.length] : undefined,
-        accessoriesProbability: hasAccessories ? 100 : 0,
+        earrings: hasEarrings ? EARRINGS[i % EARRINGS.length] : undefined,
+        earringsProbability: hasEarrings ? 100 : 0,
         backgroundColor: BACKGROUND_COLOR,
       }),
     });
   }
 
   // ============================================
-  // MEN - LIGHT SKIN (20)
+  // MEN - LIGHT SKIN (20) - Using lorelei-neutral or simple lorelei
   // ============================================
   for (let i = 0; i < 20; i++) {
-    const seed = `man_light_bigsmile_${i}`;
+    const seed = `man_light_lorelei_${i}`;
     const hairColorArr = i < 6 ? BLONDE_HAIR : (i < 14 ? BROWN_HAIR : BLACK_HAIR);
-    const hasAccessories = i % 7 === 0;
-    const hasMustache = i % 4 === 0;
+    const hasGlasses = i % 5 === 0;
     
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(seed, {
         skinColor: LIGHT_SKIN[i % LIGHT_SKIN.length],
-        hair: MALE_HAIR[i % MALE_HAIR.length],
+        hair: HAIR_STYLES[(i + 15) % HAIR_STYLES.length],
         hairColor: hairColorArr[i % hairColorArr.length],
-        eyes: EYES[i % EYES.length],
+        eyes: EYES[(i + 7) % EYES.length],
+        eyebrows: EYEBROWS[(i + 6) % EYEBROWS.length],
         mouth: MOUTHS[i % MOUTHS.length],
-        accessories: hasMustache ? 'mustache' : (hasAccessories ? 'glasses' : undefined),
-        accessoriesProbability: (hasMustache || hasAccessories) ? 100 : 0,
+        earringsProbability: 0,
+        glasses: hasGlasses ? 'variant01' : undefined,
+        glassesProbability: hasGlasses ? 100 : 0,
         backgroundColor: BACKGROUND_COLOR,
       }),
     });
@@ -190,20 +198,21 @@ const generateAvatars = (): Avatar[] => {
   // MEN - DARK SKIN (15)
   // ============================================
   for (let i = 0; i < 15; i++) {
-    const seed = `man_dark_bigsmile_${i}`;
-    const hasAccessories = i % 5 === 0;
-    const hasMustache = i % 4 === 0;
+    const seed = `man_dark_lorelei_${i}`;
+    const hasGlasses = i % 4 === 0;
     
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(seed, {
         skinColor: DARK_SKIN[i % DARK_SKIN.length],
-        hair: MALE_HAIR[i % MALE_HAIR.length],
+        hair: HAIR_STYLES[(i + 12) % HAIR_STYLES.length],
         hairColor: BLACK_HAIR[i % BLACK_HAIR.length],
-        eyes: EYES[i % EYES.length],
-        mouth: MOUTHS[i % MOUTHS.length],
-        accessories: hasMustache ? 'mustache' : (hasAccessories ? 'glasses' : undefined),
-        accessoriesProbability: (hasMustache || hasAccessories) ? 100 : 0,
+        eyes: EYES[(i + 9) % EYES.length],
+        eyebrows: EYEBROWS[(i + 8) % EYEBROWS.length],
+        mouth: MOUTHS[(i + 5) % MOUTHS.length],
+        earringsProbability: 0,
+        glasses: hasGlasses ? 'variant01' : undefined,
+        glassesProbability: hasGlasses ? 100 : 0,
         backgroundColor: BACKGROUND_COLOR,
       }),
     });
@@ -213,22 +222,24 @@ const generateAvatars = (): Avatar[] => {
   // ELDERLY - GRAY HAIR (15)
   // ============================================
   for (let i = 0; i < 15; i++) {
-    const seed = `elderly_bigsmile_${i}`;
-    const isFemale = i % 2 === 0;
+    const seed = `elderly_lorelei_${i}`;
     const skinArr = i < 10 ? LIGHT_SKIN : DARK_SKIN;
-    const hairArr = isFemale ? ['bunHair', 'shortHair', 'curlyBob', 'wavyBob'] : MALE_HAIR;
-    const hasAccessories = i % 2 === 0; // More elderly with glasses
+    const hasGlasses = i % 2 === 0;
+    const hasEarrings = i % 2 === 1;
     
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(seed, {
         skinColor: skinArr[i % skinArr.length],
-        hair: hairArr[i % hairArr.length],
+        hair: HAIR_STYLES[(i + 8) % HAIR_STYLES.length],
         hairColor: GRAY_HAIR[i % GRAY_HAIR.length],
-        eyes: ['normal', 'cheery', 'sleepy'][i % 3],
-        mouth: ['openedSmile', 'teethSmile', 'unimpressed'][i % 3],
-        accessories: hasAccessories ? 'glasses' : undefined,
-        accessoriesProbability: hasAccessories ? 100 : 0,
+        eyes: EYES[(i + 11) % EYES.length],
+        eyebrows: EYEBROWS[(i + 10) % EYEBROWS.length],
+        mouth: HAPPY_MOUTHS[i % HAPPY_MOUTHS.length],
+        earrings: hasEarrings ? EARRINGS[i % EARRINGS.length] : undefined,
+        earringsProbability: hasEarrings ? 100 : 0,
+        glasses: hasGlasses ? 'variant01' : undefined,
+        glassesProbability: hasGlasses ? 100 : 0,
         backgroundColor: BACKGROUND_COLOR,
       }),
     });
