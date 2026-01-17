@@ -21,7 +21,7 @@ interface Avatar {
   url: string;
 }
 
-// Using DiceBear Lorelei style WITH COLORS and more options
+// Using DiceBear Big Smile style - cuter, more cartoon-like
 const getAvatarUrl = (
   seed: string, 
   skinColor: string, 
@@ -30,24 +30,13 @@ const getAvatarUrl = (
     earrings?: boolean;
     glasses?: boolean;
     freckles?: boolean;
-    noBeard?: boolean;
   } = {},
   backgroundColor: string = 'e8f4f8'
 ) => {
-  let url = `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
+  let url = `https://api.dicebear.com/9.x/big-smile/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
   
-  // Remove beard for feminine avatars
-  if (options.noBeard) {
-    url += '&beardProbability=0';
-  }
-  if (options.earrings) {
-    url += '&earringsProbability=100';
-  }
   if (options.glasses) {
     url += '&glassesProbability=100';
-  }
-  if (options.freckles) {
-    url += '&frecklesProbability=100';
   }
   
   return url;
