@@ -515,8 +515,8 @@ const styles = StyleSheet.create({
     borderWidth: 3,
   },
   avatarImage: {
-    width: '100%',
-    height: '100%',
+    width: 70,
+    height: 70,
   },
   checkmark: {
     position: 'absolute',
