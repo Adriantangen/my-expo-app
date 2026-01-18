@@ -237,6 +237,7 @@ const CATEGORIES = [
 ];
 
 // Memoized avatar item for better performance
+// Use native img tag for web to fix sizing issues with SVGs
 const AvatarItem = memo(({ 
   avatar, 
   isSelected, 
@@ -245,33 +246,57 @@ const AvatarItem = memo(({
   avatar: Avatar; 
   isSelected: boolean; 
   onSelect: () => void;
-}) => (
-  <TouchableOpacity
-    style={[
-      {
-        width: 70,
-        height: 70,
-        borderRadius: 35,
-        overflow: 'hidden',
-        backgroundColor: '#f0f0f0',
-        borderWidth: isSelected ? 3 : 2,
-        borderColor: isSelected ? colors.accent.primary : 'transparent',
-      }
-    ]}
-    onPress={onSelect}
-  >
-    <Image
-      source={{ uri: avatar.url }}
-      style={{ width: 70, height: 70 }}
-      resizeMode="cover"
-    />
-    {isSelected && (
-      <View style={styles.checkmark}>
-        <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
-      </View>
-    )}
-  </TouchableOpacity>
-));
+}) => {
+  const renderImage = () => {
+    if (Platform.OS === 'web') {
+      return (
+        <img
+          src={avatar.url}
+          alt="avatar"
+          style={{
+            width: 66,
+            height: 66,
+            borderRadius: 33,
+            objectFit: 'cover',
+          }}
+        />
+      );
+    }
+    return (
+      <Image
+        source={{ uri: avatar.url }}
+        style={{ width: 66, height: 66, borderRadius: 33 }}
+        resizeMode="cover"
+      />
+    );
+  };
+
+  return (
+    <TouchableOpacity
+      style={[
+        {
+          width: 70,
+          height: 70,
+          borderRadius: 35,
+          overflow: 'hidden',
+          backgroundColor: '#f0f0f0',
+          borderWidth: isSelected ? 3 : 2,
+          borderColor: isSelected ? colors.accent.primary : 'transparent',
+          justifyContent: 'center',
+          alignItems: 'center',
+        }
+      ]}
+      onPress={onSelect}
+    >
+      {renderImage()}
+      {isSelected && (
+        <View style={styles.checkmark}>
+          <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
+        </View>
+      )}
+    </TouchableOpacity>
+  );
+});
 
 interface AvatarSelectorProps {
   visible: boolean;
