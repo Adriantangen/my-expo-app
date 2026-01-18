@@ -55,18 +55,22 @@ const getAvatarUrl = (
   return url;
 };
 
-// Skin colors - distinct from hair colors
-const LIGHT_SKIN = ['f8d9c4', 'f5d0c5', 'ffe0bd', 'ffdab9'];
-const MEDIUM_SKIN = ['d5a87c', 'c99e6f', 'deb887'];
-const DARK_SKIN = ['8d5524', 'a56b3a', '6b4423', '5c3317'];
+// Skin colors - more variety with many tones
+const LIGHT_SKIN = ['f8d9c4', 'f5d0c5', 'ffe0bd', 'ffdab9', 'ffefd5', 'fff5ee', 'ffe4c4'];
+const MEDIUM_SKIN = ['d5a87c', 'c99e6f', 'deb887', 'd2b48c', 'bc8f8f', 'c4a57b', 'b8956b'];
+const DARK_SKIN = ['8d5524', 'a56b3a', '6b4423', '5c3317', '704214', '8b6914', '654321'];
+const OLIVE_SKIN = ['c4a57b', 'b8956b', 'a38b5f', 'c9a86c', 'd4aa78'];
 
 // Hair colors - distinct from skin colors
-const BLONDE_HAIR = ['f2d388', 'e8c36a', 'd4a843', 'daa520'];
-const BROWN_HAIR = ['5a3825', '4a2c17', '3d2314', '8b4513'];
-const BLACK_HAIR = ['1a1a1a', '0d0d0d', '000000', '1c1c1c'];
-const GRAY_HAIR = ['9e9e9e', 'b0b0b0', 'c4c4c4', '808080'];
+const BLONDE_HAIR = ['f2d388', 'e8c36a', 'd4a843', 'daa520', 'ffd700', 'f0e68c', 'eee8aa'];
+const BROWN_HAIR = ['5a3825', '4a2c17', '3d2314', '8b4513', '654321', '3b2314', '4b3621'];
+const BLACK_HAIR = ['1a1a1a', '0d0d0d', '000000', '1c1c1c', '2d2d2d', '0a0a0a'];
+const GRAY_HAIR = ['9e9e9e', 'b0b0b0', 'c4c4c4', '808080', 'a9a9a9', 'd3d3d3'];
 
 const BACKGROUND_COLOR = 'e8f4f8';
+
+// All skin colors combined for variety
+const ALL_SKIN_COLORS = [...LIGHT_SKIN, ...MEDIUM_SKIN, ...DARK_SKIN, ...OLIVE_SKIN];
 
 // Generate avatars for each category
 const generateAvatars = () => {
@@ -80,76 +84,78 @@ const generateAvatars = () => {
   
   let idCounter = 1;
 
-  // BLONDT HÅR (80 avatarer)
-  for (let i = 1; i <= 80; i++) {
-    const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length];
+  // BLONDT HÅR (100 avatarer) - slim face variants
+  for (let i = 1; i <= 100; i++) {
+    const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
+    // Skip if skin color is too similar to blonde hair
+    if (skinColor.startsWith('f2d') || skinColor.startsWith('ffd')) continue;
+    
     categories.blondt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `blonde_${i}`,
+        `blonde_slim_${i}`,
         skinColor,
         BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: i % 2 === 0 },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // BRUNT HÅR (80 avatarer)
-  for (let i = 1; i <= 80; i++) {
-    const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length];
+  // BRUNT HÅR (100 avatarer) - slim face variants
+  for (let i = 1; i <= 100; i++) {
+    const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
+    // Skip if skin color is too similar to brown hair
+    const skinHex = parseInt(skinColor.substring(0, 2), 16);
+    if (skinHex < 100 && skinColor.includes('5') || skinColor.includes('4')) continue;
+    
     categories.brunt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `brown_${i}`,
+        `brown_slim_${i}`,
         skinColor,
         BROWN_HAIR[i % BROWN_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: i % 2 === 0 },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // SVART HÅR (80 avatarer)
-  for (let i = 1; i <= 80; i++) {
-    const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
-                      (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
+  // SVART HÅR (100 avatarer) - slim face variants, all skin tones work
+  for (let i = 1; i <= 100; i++) {
+    const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     categories.svart.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `black_${i}`,
+        `black_slim_${i}`,
         skinColor,
         BLACK_HAIR[i % BLACK_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: i % 2 === 0 },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // GRÅTT HÅR (60 avatarer)
-  for (let i = 1; i <= 60; i++) {
-    const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
-                      (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
+  // GRÅTT HÅR (80 avatarer) - slim face variants
+  for (let i = 1; i <= 80; i++) {
+    const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     categories.gratt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `gray_${i}`,
+        `gray_slim_${i}`,
         skinColor,
         GRAY_HAIR[i % GRAY_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: i % 2 === 0, glasses: i % 4 === 0 },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true, glasses: i % 5 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // INGEN HÅR / SKALLET (60 avatarer) - using different avatar style for bald
-  for (let i = 1; i <= 60; i++) {
-    const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
-                      (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
-    // Use notionists-neutral style which has proper bald option
+  // INGEN HÅR / SKALLET (80 avatarer) - using notionists-neutral style
+  for (let i = 1; i <= 80; i++) {
     categories.ingen.push({
       id: `avatar_${idCounter++}`,
-      url: `https://api.dicebear.com/9.x/notionists-neutral/svg?seed=bald_unique_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&brows=variant01,variant02,variant03&eyes=variant01,variant02,variant03,variant04,variant05&lips=variant01,variant02,variant03&nose=variant01,variant02&style=variant01`,
+      url: `https://api.dicebear.com/9.x/notionists-neutral/svg?seed=bald_person_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&brows=variant01,variant02,variant03,variant04,variant05&eyes=variant01,variant02,variant03,variant04,variant05&lips=variant01,variant02,variant03,variant04&nose=variant01,variant02,variant03&style=variant01`,
     });
   }
 
