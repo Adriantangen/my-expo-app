@@ -84,6 +84,7 @@ const generateAvatars = () => {
     blondt: [],
     brunt: [],
     svart: [],
+    rodt: [],
     gratt: [],
     fargerikt: [],
     ingen: [],
@@ -133,6 +134,21 @@ const generateAvatars = () => {
         `black_v4_${i}`,
         skinColor,
         BLACK_HAIR[i % BLACK_HAIR.length],
+        { earrings: i % 3 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // RØDT HÅR (50 avatarer)
+  for (let i = 1; i <= 50; i++) {
+    const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length];
+    categories.rodt.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `red_v4_${i}`,
+        skinColor,
+        RED_HAIR[i % RED_HAIR.length],
         { earrings: i % 3 === 0 },
         BACKGROUND_COLOR
       ),
