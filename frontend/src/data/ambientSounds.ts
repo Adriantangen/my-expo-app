@@ -104,7 +104,7 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
   {
     id: 'oktober',
     name: '🎵 Oktober',
-    icon: '🍁',
+    icon: '🍄',
     description: 'Koselig høstmelodi med piano',
     url: 'https://www.bensound.com/bensound-music/bensound-sadday.mp3',
   },
