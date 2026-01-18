@@ -506,6 +506,8 @@ const styles = StyleSheet.create({
   avatarItem: {
     width: 70,
     height: 70,
+    maxWidth: 70,
+    maxHeight: 70,
     borderRadius: 35,
     overflow: 'hidden',
     backgroundColor: colors.background.secondary,
@@ -519,6 +521,8 @@ const styles = StyleSheet.create({
   avatarImage: {
     width: 70,
     height: 70,
+    maxWidth: 70,
+    maxHeight: 70,
   },
   checkmark: {
     position: 'absolute',
