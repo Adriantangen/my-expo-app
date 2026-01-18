@@ -36,97 +36,90 @@ export interface AmbientTrack {
 
 export const AMBIENT_SOUNDS: AmbientTrack[] = [
   // ========================================
-  // 🎹 PIANO OG MELODIER
+  // 🎵 MÅNEDLIGE MELODIER
   // ========================================
   {
-    id: 'peaceful-piano',
-    name: 'Rolig piano',
-    icon: '🎹',
-    description: 'Myk pianomelodi for avslapning',
-    url: 'https://www.bensound.com/bensound-music/bensound-pianomoment.mp3',
-  },
-  {
-    id: 'tenderness',
-    name: 'Ømhet',
-    icon: '💕',
-    description: 'Varm og øm pianomelodi',
-    url: 'https://www.bensound.com/bensound-music/bensound-tenderness.mp3',
-  },
-  {
-    id: 'love',
-    name: 'Kjærlighet',
-    icon: '❤️',
-    description: 'Vakker romantisk melodi',
-    url: 'https://www.bensound.com/bensound-music/bensound-love.mp3',
-  },
-  
-  // ========================================
-  // 🧘 MEDITASJON OG AVSLAPNING
-  // ========================================
-  {
-    id: 'slowmotion',
-    name: 'Stille øyeblikk',
-    icon: '🧘',
-    description: 'Rolig og meditativ stemning',
+    id: 'januar',
+    name: '🎵 Januar',
+    icon: '❄️',
+    description: 'Rolig vintermelodi',
     url: 'https://www.bensound.com/bensound-music/bensound-slowmotion.mp3',
   },
   {
-    id: 'relaxing',
-    name: 'Spa-avslapning',
-    icon: '🛁',
-    description: 'Klassisk spa-musikk',
+    id: 'februar',
+    name: '🎵 Februar',
+    icon: '💕',
+    description: 'Varm og øm melodi',
+    url: 'https://www.bensound.com/bensound-music/bensound-tenderness.mp3',
+  },
+  {
+    id: 'mars',
+    name: '🎵 Mars',
+    icon: '🌸',
+    description: 'Våren kommer',
+    url: 'https://www.bensound.com/bensound-music/bensound-onceagain.mp3',
+  },
+  {
+    id: 'april',
+    name: '🎵 April',
+    icon: '🌧️',
+    description: 'Myk regnmelodi',
     url: 'https://www.bensound.com/bensound-music/bensound-relaxing.mp3',
   },
-  
-  // ========================================
-  // 🌿 NATUR OG AMBIENT
-  // ========================================
+  {
+    id: 'mai',
+    name: '🎵 Mai',
+    icon: '🌷',
+    description: 'Blomstrende vårmelodi',
+    url: 'https://www.bensound.com/bensound-music/bensound-love.mp3',
+  },
+  {
+    id: 'juni',
+    name: '🎵 Juni',
+    icon: '☀️',
+    description: 'Lysende sommermelodi',
+    url: 'https://www.bensound.com/bensound-music/bensound-pianomoment.mp3',
+  },
+  {
+    id: 'juli',
+    name: '🎵 Juli',
+    icon: '🏖️',
+    description: 'Avslappende feriemodus',
+    url: 'https://www.bensound.com/bensound-music/bensound-dreams.mp3',
+  },
+  {
+    id: 'august',
+    name: '🎵 August',
+    icon: '🌻',
+    description: 'Varm sensommermelodi',
+    url: 'https://www.bensound.com/bensound-music/bensound-memories.mp3',
+  },
+  {
+    id: 'september',
+    name: '🎵 September',
+    icon: '🍁',
+    description: 'Tidlig høststemning',
+    url: 'https://www.bensound.com/bensound-music/bensound-betterdays.mp3',
+  },
+  {
+    id: 'oktober',
+    name: '🎵 Oktober',
+    icon: '🎃',
+    description: 'Koselig høstmelodi',
+    url: 'https://www.bensound.com/bensound-music/bensound-sweet.mp3',
+  },
   {
     id: 'november',
-    name: 'November',
+    name: '🎵 November',
     icon: '🍂',
     description: 'Melankolsk høststemning',
     url: 'https://www.bensound.com/bensound-music/bensound-november.mp3',
   },
   {
-    id: 'onceagain',
-    name: 'Nok en gang',
-    icon: '✨',
-    description: 'Inspirerende pianomelodi',
-    url: 'https://www.bensound.com/bensound-music/bensound-onceagain.mp3',
+    id: 'desember',
+    name: '🎵 Desember',
+    icon: '🎄',
+    description: 'Magisk vintermelodi',
+    url: 'https://www.bensound.com/bensound-music/bensound-acousticbreeze.mp3',
   },
-  
-  // ========================================
-  // 🌊 LEGG TIL DINE EGNE SPOR HER!
-  // ========================================
-  {
-    id: 'waterfall',
-    name: 'Waterfall',
-    icon: '🌊',
-    description: 'Rolig spa-musikk med naturlyder',
-    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
-  },
-  // Eksempel (fjern kommentarene for å aktivere):
-  //
-  // {
-  //   id: 'ocean-waves',
-  //   name: 'Havbølger',
-  //   icon: '🌊',
-  //   description: 'Bølgeskvulp med rolig melodi',
-  //   url: 'https://din-url-her.mp3',
-  // },
-  // {
-  //   id: 'pan-flute',
-  //   name: 'Panfløyte',
-  //   icon: '🎋',
-  //   description: 'Tradisjonell panfløyte-melodi',
-  //   url: 'https://din-url-her.mp3',
-  // },
-  // {
-  //   id: 'rain-piano',
-  //   name: 'Regn og piano',
-  //   icon: '🌧️',
-  //   description: 'Regndråper med pianoakkompagnement',
-  //   url: 'https://din-url-her.mp3',
-  // },
 ];
