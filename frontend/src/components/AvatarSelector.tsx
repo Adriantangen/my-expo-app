@@ -68,7 +68,7 @@ const GRAY_HAIR = ['9e9e9e', 'b0b0b0', 'c4c4c4', '808080'];
 
 const BACKGROUND_COLOR = 'e8f4f8';
 
-// Generate avatars for each category - fewer for better performance
+// Generate avatars for each category
 const generateAvatars = () => {
   const categories: { [key: string]: Avatar[] } = {
     blondt: [],
@@ -80,8 +80,8 @@ const generateAvatars = () => {
   
   let idCounter = 1;
 
-  // BLONDT HÅR (50 avatarer) - light/medium skin only (not similar to blonde)
-  for (let i = 1; i <= 50; i++) {
+  // BLONDT HÅR (80 avatarer)
+  for (let i = 1; i <= 80; i++) {
     const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length];
     categories.blondt.push({
       id: `avatar_${idCounter++}`,
@@ -95,8 +95,8 @@ const generateAvatars = () => {
     });
   }
 
-  // BRUNT HÅR (50 avatarer) - avoid brown skin similar to brown hair
-  for (let i = 1; i <= 50; i++) {
+  // BRUNT HÅR (80 avatarer)
+  for (let i = 1; i <= 80; i++) {
     const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length];
     categories.brunt.push({
       id: `avatar_${idCounter++}`,
@@ -110,8 +110,8 @@ const generateAvatars = () => {
     });
   }
 
-  // SVART HÅR (50 avatarer) - all skin tones work with black hair
-  for (let i = 1; i <= 50; i++) {
+  // SVART HÅR (80 avatarer)
+  for (let i = 1; i <= 80; i++) {
     const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
                       (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
     categories.svart.push({
@@ -126,8 +126,8 @@ const generateAvatars = () => {
     });
   }
 
-  // GRÅTT HÅR (40 avatarer) - all skin tones
-  for (let i = 1; i <= 40; i++) {
+  // GRÅTT HÅR (60 avatarer)
+  for (let i = 1; i <= 60; i++) {
     const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
                       (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
     categories.gratt.push({
@@ -142,13 +142,14 @@ const generateAvatars = () => {
     });
   }
 
-  // INGEN HÅR (40 avatarer) - use hairProbability=0
-  for (let i = 1; i <= 40; i++) {
+  // INGEN HÅR / SKALLET (60 avatarer) - using different avatar style for bald
+  for (let i = 1; i <= 60; i++) {
     const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
                       (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
+    // Use notionists-neutral style which has proper bald option
     categories.ingen.push({
       id: `avatar_${idCounter++}`,
-      url: `https://api.dicebear.com/9.x/lorelei/svg?seed=bald_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&skinColor=${skinColor}&beardProbability=0&earringsProbability=${i % 2 === 0 ? 100 : 0}&mouth=happy01,happy02,happy03&head=variant01,variant02&hairProbability=0`,
+      url: `https://api.dicebear.com/9.x/notionists-neutral/svg?seed=bald_unique_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&brows=variant01,variant02,variant03&eyes=variant01,variant02,variant03,variant04,variant05&lips=variant01,variant02,variant03&nose=variant01,variant02&style=variant01`,
     });
   }
 
