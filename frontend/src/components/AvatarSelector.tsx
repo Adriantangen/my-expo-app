@@ -246,12 +246,22 @@ const AvatarItem = memo(({
   onSelect: () => void;
 }) => (
   <TouchableOpacity
-    style={[styles.avatarItem, isSelected && styles.avatarItemSelected]}
+    style={[
+      {
+        width: 70,
+        height: 70,
+        borderRadius: 35,
+        overflow: 'hidden',
+        backgroundColor: '#f0f0f0',
+        borderWidth: isSelected ? 3 : 2,
+        borderColor: isSelected ? colors.accent.primary : 'transparent',
+      }
+    ]}
     onPress={onSelect}
   >
     <Image
       source={{ uri: avatar.url }}
-      style={styles.avatarImage}
+      style={{ width: 70, height: 70 }}
       resizeMode="cover"
     />
     {isSelected && (
