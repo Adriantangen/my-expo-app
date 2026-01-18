@@ -361,30 +361,30 @@ const generateAvatars = (): Avatar[] => {
   });
 
   // ============================================
-  // SECTION 8: BLONDE WOMEN (30)
+  // SECTION 8: BLONDE KVINNER (50)
   // ============================================
-  for (let i = 1; i <= 30; i++) {
+  for (let i = 1; i <= 50; i++) {
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         `blonde_lady_${i}`,
         LIGHT_SKIN[i % LIGHT_SKIN.length],
         BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true, freckles: i % 10 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
   // ============================================
-  // SECTION 9: BRUNETTE WOMEN (30)
+  // SECTION 9: BRUNETTE/BRUNT HÅR KVINNER (50)
   // ============================================
-  for (let i = 1; i <= 30; i++) {
+  for (let i = 1; i <= 50; i++) {
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
         `brunette_queen_${i}`,
-        LIGHT_SKIN[i % LIGHT_SKIN.length],
+        i % 3 === 0 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length],
         BROWN_HAIR[i % BROWN_HAIR.length],
         { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
@@ -393,9 +393,9 @@ const generateAvatars = (): Avatar[] => {
   }
 
   // ============================================
-  // SECTION 10: RED HAIR WOMEN (20)
+  // SECTION 10: RØDT HÅR KVINNER (40)
   // ============================================
-  for (let i = 1; i <= 20; i++) {
+  for (let i = 1; i <= 40; i++) {
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
@@ -409,14 +409,14 @@ const generateAvatars = (): Avatar[] => {
   }
 
   // ============================================
-  // SECTION 11: DARK HAIR WOMEN (30)
+  // SECTION 11: SVART HÅR KVINNER (50)
   // ============================================
-  for (let i = 1; i <= 30; i++) {
+  for (let i = 1; i <= 50; i++) {
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `dark_beauty_${i}`,
-        i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length],
+        `dark_hair_beauty_${i}`,
+        i % 3 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : DARK_SKIN[i % DARK_SKIN.length]),
         BLACK_HAIR[i % BLACK_HAIR.length],
         { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
@@ -425,13 +425,29 @@ const generateAvatars = (): Avatar[] => {
   }
 
   // ============================================
-  // SECTION 12: FASHION/COLORFUL HAIR (25)
+  // SECTION 12: GRÅTT HÅR (40)
   // ============================================
-  for (let i = 1; i <= 25; i++) {
+  for (let i = 1; i <= 40; i++) {
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `fashion_star_${i}`,
+        `silver_elegant_${i}`,
+        i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length],
+        GRAY_HAIR[i % GRAY_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true, glasses: i % 4 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 13: FASHION/FARGERIKT HÅR (50)
+  // ============================================
+  for (let i = 1; i <= 50; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `fashion_color_${i}`,
         LIGHT_SKIN[i % LIGHT_SKIN.length],
         FASHION_HAIR[i % FASHION_HAIR.length],
         { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
@@ -441,15 +457,35 @@ const generateAvatars = (): Avatar[] => {
   }
 
   // ============================================
-  // SECTION 13: DARK SKIN WOMEN (25)
+  // SECTION 14: SKALLET / BALD (40)
   // ============================================
-  for (let i = 1; i <= 25; i++) {
+  const BALD_COLOR = 'transparent';
+  for (let i = 1; i <= 40; i++) {
+    const skinColor = i % 4 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
+                      (i % 4 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : 
+                      (i % 4 === 2 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]));
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: `https://api.dicebear.com/9.x/lorelei/svg?seed=bald_person_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&skinColor=${skinColor}&hairColor=${skinColor}&beardProbability=0&earringsProbability=${i % 2 === 0 ? 100 : 0}&mouth=happy01,happy02,happy03,happy04,happy05&head=variant01,variant02&hairProbability=0`,
+    });
+  }
+
+  // ============================================
+  // SECTION 15: MØRK HUD - ALLE HÅRFARGER (50)
+  // ============================================
+  for (let i = 1; i <= 50; i++) {
+    let hairColor;
+    if (i <= 20) hairColor = BLACK_HAIR[i % BLACK_HAIR.length];
+    else if (i <= 30) hairColor = BROWN_HAIR[i % BROWN_HAIR.length];
+    else if (i <= 40) hairColor = GRAY_HAIR[i % GRAY_HAIR.length];
+    else hairColor = FASHION_HAIR[i % FASHION_HAIR.length];
+    
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `melanin_queen_${i}`,
+        `melanin_goddess_${i}`,
         DARK_SKIN[i % DARK_SKIN.length],
-        i % 2 === 0 ? BLACK_HAIR[i % BLACK_HAIR.length] : BROWN_HAIR[i % BROWN_HAIR.length],
+        hairColor,
         { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
       ),
@@ -457,23 +493,78 @@ const generateAvatars = (): Avatar[] => {
   }
 
   // ============================================
-  // SECTION 14: MEN - VARIOUS (30)
+  // SECTION 16: MENN - BLONDE (25)
   // ============================================
-  for (let i = 1; i <= 30; i++) {
-    let hairColor;
-    if (i <= 10) hairColor = BLONDE_HAIR[i % BLONDE_HAIR.length];
-    else if (i <= 20) hairColor = BROWN_HAIR[i % BROWN_HAIR.length];
-    else hairColor = BLACK_HAIR[i % BLACK_HAIR.length];
-    
+  for (let i = 1; i <= 25; i++) {
     avatars.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `handsome_man_${i}`,
-        i % 3 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : DARK_SKIN[i % DARK_SKIN.length]),
-        hairColor,
-        { earrings: false, noBeard: false, closedSmile: true, slimFace: false },
+        `blonde_gentleman_${i}`,
+        i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length],
+        BLONDE_HAIR[i % BLONDE_HAIR.length],
+        { earrings: false, noBeard: i % 3 === 0, closedSmile: true, slimFace: false },
         BACKGROUND_COLOR
       ),
+    });
+  }
+
+  // ============================================
+  // SECTION 17: MENN - BRUNT HÅR (25)
+  // ============================================
+  for (let i = 1; i <= 25; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `brown_hair_man_${i}`,
+        i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length],
+        BROWN_HAIR[i % BROWN_HAIR.length],
+        { earrings: false, noBeard: i % 3 === 0, closedSmile: true, slimFace: false },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 18: MENN - SVART HÅR (25)
+  // ============================================
+  for (let i = 1; i <= 25; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `dark_hair_man_${i}`,
+        i % 3 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : DARK_SKIN[i % DARK_SKIN.length]),
+        BLACK_HAIR[i % BLACK_HAIR.length],
+        { earrings: false, noBeard: i % 3 === 0, closedSmile: true, slimFace: false },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 19: MENN - GRÅTT HÅR (20)
+  // ============================================
+  for (let i = 1; i <= 20; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `silver_fox_${i}`,
+        i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length],
+        GRAY_HAIR[i % GRAY_HAIR.length],
+        { earrings: false, noBeard: i % 4 === 0, closedSmile: true, slimFace: false, glasses: i % 3 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 20: MENN - SKALLET (25)
+  // ============================================
+  for (let i = 1; i <= 25; i++) {
+    const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
+                      (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: `https://api.dicebear.com/9.x/lorelei/svg?seed=bald_man_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&skinColor=${skinColor}&hairColor=${skinColor}&beardProbability=${i % 2 === 0 ? 100 : 0}&earringsProbability=0&mouth=happy01,happy02,happy03,happy04,happy05&head=variant01,variant02&hairProbability=0`,
     });
   }
 
