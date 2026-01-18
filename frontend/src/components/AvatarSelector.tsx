@@ -24,7 +24,7 @@ interface Avatar {
 
 // Using DiceBear Lorelei style WITH COLORS
 // Optimized for: big eyes, small mouth, small nose, slim face
-// Using PNG format for consistent sizing
+// Using SVG format for reliable loading
 const getAvatarUrl = (
   seed: string, 
   skinColor: string, 
@@ -38,8 +38,8 @@ const getAvatarUrl = (
   backgroundColor: string = 'e8f4f8'
 ) => {
   // Base URL with cute features: big eyes, small mouth, small nose, slim face
-  // Using PNG format (size=80) for consistent rendering
-  let url = `https://api.dicebear.com/9.x/lorelei/png?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
+  // Using SVG format with size=70 for consistent rendering
+  let url = `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=70&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
   
   // Slim face variants (variant01 and variant02 are slimmer)
   url += '&head=variant01,variant02';
