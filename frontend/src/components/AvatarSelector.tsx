@@ -122,12 +122,6 @@ const generateAvatars = () => {
       ),
     });
   }
-        BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  }
 
   // BRUNT HÅR (120 avatarer - flere brunetter)
   for (let i = 1; i <= 120; i++) {
@@ -137,10 +131,10 @@ const generateAvatars = () => {
     categories.brunt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `brown_v2_${i}`,
+        `brown_cute_${i}`,
         skinColor,
         BROWN_HAIR[i % BROWN_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        { earrings: i % 3 === 0 },
         BACKGROUND_COLOR
       ),
     });
@@ -152,10 +146,10 @@ const generateAvatars = () => {
     categories.svart.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `black_v2_${i}`,
+        `black_cute_${i}`,
         skinColor,
         BLACK_HAIR[i % BLACK_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        { earrings: i % 3 === 0 },
         BACKGROUND_COLOR
       ),
     });
@@ -167,10 +161,10 @@ const generateAvatars = () => {
     categories.rodt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `red_v2_${i}`,
+        `red_cute_${i}`,
         skinColor,
         RED_HAIR[i % RED_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        { earrings: i % 3 === 0 },
         BACKGROUND_COLOR
       ),
     });
@@ -182,10 +176,10 @@ const generateAvatars = () => {
     categories.gratt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `gray_v2_${i}`,
+        `gray_cute_${i}`,
         skinColor,
         GRAY_HAIR[i % GRAY_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true, glasses: i % 5 === 0 },
+        { earrings: i % 3 === 0, glasses: i % 5 === 0 },
         BACKGROUND_COLOR
       ),
     });
@@ -197,22 +191,28 @@ const generateAvatars = () => {
     categories.fargerikt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `fashion_v2_${i}`,
+        `fashion_cute_${i}`,
         skinColor,
         FASHION_HAIR[i % FASHION_HAIR.length],
-        { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
+        { earrings: true },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // INGEN HÅR / SKALLET (60 avatarer) - Fullstendige avatarer uten hår
+  // INGEN HÅR / SKALLET (60 avatarer) - use skin-matching hair color for bald look
   for (let i = 1; i <= 60; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
-    // Use hairProbability=0 to get bald avatars
+    // Use same color for hair as skin to simulate bald, with minimal hair variant
     categories.ingen.push({
       id: `avatar_${idCounter++}`,
-      url: `https://api.dicebear.com/9.x/lorelei/svg?seed=bald_full_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&skinColor=${skinColor}&hairProbability=0&beardProbability=0&earringsProbability=${i % 2 === 0 ? 100 : 0}&mouth=happy01,happy02,happy03,happy04,happy05,happy06,happy07,happy08&head=variant01,variant02`,
+      url: getAvatarUrl(
+        `bald_cute_${i}`,
+        skinColor,
+        skinColor, // Hair color matches skin for bald effect
+        { earrings: i % 3 === 0, bald: true },
+        BACKGROUND_COLOR
+      ),
     });
   }
 
