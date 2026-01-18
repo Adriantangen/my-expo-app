@@ -133,7 +133,7 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
         });
         
         setIsLoading(false);
-        setModalVisible(false);
+        // Modal forblir åpen - brukeren lukker selv
       }
 
       setCurrentTrack(track.id);
