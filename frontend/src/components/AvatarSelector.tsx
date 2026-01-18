@@ -388,12 +388,6 @@ export default function AvatarSelector({
                     initialNumToRender={12}
                     maxToRenderPerBatch={8}
                     windowSize={5}
-                    removeClippedSubviews={true}
-                    getItemLayout={(data, index) => ({
-                      length: AVATAR_SIZE + spacing.sm,
-                      offset: (AVATAR_SIZE + spacing.sm) * Math.floor(index / 4),
-                      index,
-                    })}
                   />
                 )}
               </View>
