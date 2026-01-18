@@ -89,26 +89,6 @@ const generateAvatars = (): Avatar[] => {
   let idCounter = 1;
 
   // ============================================
-  // SPECIAL: Isabell-inspirert avatar med sidehestehale
-  // ============================================
-  // Avataaars-stil med: sidehestehale, store øyne, liten munn, spiss kjeve
-  const isabellAvatars = [
-    // Isabell-style: Side ponytail, big eyes with lashes, small mouth, slim face
-    `https://api.dicebear.com/9.x/avataaars/svg?seed=isabell_side_pony&top=bigHair&topColor=4a3728&hairColor=4a3728&skinColor=f8d9c4&eyes=happy&eyebrows=defaultNatural&mouth=smile&facialHairType=blank&clotheColor=ffffff&clotheType=blazerAndShirt&size=80&backgroundColor=e8f4f8`,
-    `https://api.dicebear.com/9.x/avataaars/svg?seed=isabell_glam&top=longHairStraight2&topColor=3c2415&hairColor=3c2415&skinColor=f5d0c5&eyes=default&eyebrows=raisedExcitedNatural&mouth=twinkle&facialHairType=blank&clotheColor=ffb6c1&clotheType=blazerAndSweater&size=80&backgroundColor=e8f4f8`,
-    `https://api.dicebear.com/9.x/avataaars/svg?seed=isabell_chic&top=longHairCurvy&topColor=5a3825&hairColor=5a3825&skinColor=eac393&eyes=happy&eyebrows=upDownNatural&mouth=smile&facialHairType=blank&clotheColor=ffc0cb&clotheType=blazerAndShirt&size=80&backgroundColor=e8f4f8`,
-    `https://api.dicebear.com/9.x/avataaars/svg?seed=isabell_elegant&top=longHairStraightStrand&topColor=2c1810&hairColor=2c1810&skinColor=f8d9c4&eyes=wink&eyebrows=defaultNatural&mouth=twinkle&facialHairType=blank&clotheColor=e8e8e8&clotheType=blazerAndSweater&size=80&backgroundColor=e8f4f8`,
-    `https://api.dicebear.com/9.x/avataaars/svg?seed=isabell_pretty&top=longHairBigHair&topColor=4a3728&hairColor=4a3728&skinColor=ffe0bd&eyes=default&eyebrows=defaultNatural&mouth=smile&facialHairType=blank&clotheColor=ffb6c1&clotheType=blazerAndShirt&size=80&backgroundColor=e8f4f8`,
-  ];
-  
-  isabellAvatars.forEach((url) => {
-    avatars.push({
-      id: `avatar_${idCounter++}`,
-      url: url,
-    });
-  });
-
-  // ============================================
   // SECTION 1: SPECIAL UNIQUE WOMEN (50) - Extra special and unique
   // ============================================
   const specialUniqueSeeds = [
