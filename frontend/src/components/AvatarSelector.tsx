@@ -495,16 +495,17 @@ const styles = StyleSheet.create({
   },
   gridContainer: {
     paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.xs,
   },
   gridRow: {
-    justifyContent: 'flex-start',
-    gap: spacing.sm,
+    justifyContent: 'space-between',
     marginBottom: spacing.sm,
+    paddingHorizontal: spacing.xs,
   },
   avatarItem: {
-    width: AVATAR_SIZE,
-    height: AVATAR_SIZE,
-    borderRadius: AVATAR_SIZE / 2,
+    width: 70,
+    height: 70,
+    borderRadius: 35,
     overflow: 'hidden',
     backgroundColor: colors.background.secondary,
     borderWidth: 2,
