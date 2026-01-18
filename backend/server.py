@@ -109,6 +109,11 @@ app = FastAPI()
 api_router = APIRouter(prefix="/api")
 security = HTTPBearer(auto_error=False)
 
+# Serve avatar picker static file
+@app.get("/avatar-picker")
+async def serve_avatar_picker():
+    return FileResponse(ROOT_DIR / "static" / "avatar-picker.html")
+
 # Logging
 logging.basicConfig(
     level=logging.INFO,
