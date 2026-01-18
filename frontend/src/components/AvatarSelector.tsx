@@ -23,7 +23,7 @@ interface Avatar {
 }
 
 // Using DiceBear Lorelei style WITH COLORS
-// Simplified to match the clean variant01 face shape
+// Using SAME seed for all avatars to get identical face shape
 const getAvatarUrl = (
   seed: string, 
   skinColor: string, 
@@ -35,11 +35,11 @@ const getAvatarUrl = (
   } = {},
   backgroundColor: string = 'e8f4f8'
 ) => {
-  // Simple URL - only head=variant01 for the slim face shape
-  // Let DiceBear handle eyes, mouth, nose randomly for variety
-  let url = `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=70&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
+  // Use fixed seed "test_head" for identical face shape on all avatars
+  // Only hair color and skin color will vary
+  let url = `https://api.dicebear.com/9.x/lorelei/svg?seed=test_head&size=70&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
   
-  // ONLY variant01 for the slim face shape (like the test image)
+  // variant01 for slim face
   url += '&head=variant01';
   
   // No beard
