@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "Terapidagboken",
-    "slug": "terapidagboken",
+    "name": "TherapyDiary",
+    "slug": "therapydiary",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "terapidagboken",
+    "scheme": "therapydiary",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.terapidagboken.app",
+      "bundleIdentifier": "com.therapydiary.app",
       "buildNumber": "1",
       "infoPlist": {
         "NSFaceIDUsageDescription": "Vi bruker Face ID for sikker innlogging.",
