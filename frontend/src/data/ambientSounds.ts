@@ -99,6 +99,13 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
   // ========================================
   // 🌊 LEGG TIL DINE EGNE SPOR HER!
   // ========================================
+  {
+    id: 'spa-nature-1',
+    name: 'Spa-musikk 1',
+    icon: '🌊',
+    description: 'Rolig spa-musikk med naturlyder',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
+  },
   // Eksempel (fjern kommentarene for å aktivere):
   //
   // {
