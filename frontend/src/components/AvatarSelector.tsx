@@ -23,8 +23,7 @@ interface Avatar {
 }
 
 // Using DiceBear Lorelei style WITH COLORS
-// Optimized for: big eyes, small mouth, small nose, VERY slim face
-// Using SVG format for reliable loading
+// Simplified to match the clean variant01 face shape
 const getAvatarUrl = (
   seed: string, 
   skinColor: string, 
@@ -32,35 +31,23 @@ const getAvatarUrl = (
   options: {
     earrings?: boolean;
     glasses?: boolean;
-    noBeard?: boolean;
     bald?: boolean;
   } = {},
   backgroundColor: string = 'e8f4f8'
 ) => {
-  // Base URL with cute features: big eyes, small mouth, small nose, slim face
-  // Using SVG format with size=70 for consistent rendering
+  // Simple URL - only head=variant01 for the slim face shape
+  // Let DiceBear handle eyes, mouth, nose randomly for variety
   let url = `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=70&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
   
-  // ONLY variant01 for the slimmest face shape
+  // ONLY variant01 for the slim face shape (like the test image)
   url += '&head=variant01';
   
-  // Big eyes variants
-  url += '&eyes=variant01,variant02,variant03,variant04,variant05,variant06,variant07,variant08';
-  
-  // Small/cute mouth variants
-  url += '&mouth=happy01,happy02,happy03,happy04,happy05';
-  
-  // Small nose variants
-  url += '&nose=variant01,variant02';
-  
-  // No beard for cleaner look
+  // No beard
   url += '&beardProbability=0';
   
   // Earrings option
   if (options.earrings) {
     url += '&earringsProbability=100';
-  } else {
-    url += '&earringsProbability=0';
   }
   
   // Glasses option
