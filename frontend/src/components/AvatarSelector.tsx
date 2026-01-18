@@ -191,12 +191,12 @@ const generateAvatars = () => {
 const AVATAR_CATEGORIES_DATA = generateAvatars();
 
 const CATEGORIES = [
-  { key: 'blondt', name: 'Blondt', icon: '👱' },
-  { key: 'brunt', name: 'Brunt', icon: '👩' },
-  { key: 'svart', name: 'Svart', icon: '👩‍🦱' },
-  { key: 'rodt', name: 'Rødt', icon: '👩‍🦰' },
-  { key: 'gratt', name: 'Grått', icon: '🦳' },
-  { key: 'fargerikt', name: 'Fargerikt', icon: '💜' },
+  { key: 'blondt', name: 'Blondt hår', icon: '👱' },
+  { key: 'brunt', name: 'Brunt hår', icon: '👩' },
+  { key: 'svart', name: 'Svart hår', icon: '👩‍🦱' },
+  { key: 'rodt', name: 'Rødt hår', icon: '👩‍🦰' },
+  { key: 'fargerikt', name: 'Fargerikt hår', icon: '💜' },
+  { key: 'gratt', name: 'Grått hår', icon: '🦳' },
 ];
 
 // Memoized avatar item for better performance
