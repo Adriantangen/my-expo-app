@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "TherapyDiary",
-    "slug": "therapydiary",
+    "name": "Mindiary",
+    "slug": "mindiary",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "therapydiary",
+    "scheme": "mindiary",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.therapydiary.app",
+      "bundleIdentifier": "com.mindiary.app",
       "buildNumber": "1",
       "infoPlist": {
         "NSFaceIDUsageDescription": "Vi bruker Face ID for sikker innlogging.",
