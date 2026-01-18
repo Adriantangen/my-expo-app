@@ -8,12 +8,12 @@ import {
   Image,
   Dimensions,
   FlatList,
+  ScrollView,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows } from '../theme';
 
-const { width: SCREEN_WIDTH } = Dimensions.get('window');
-// Fixed avatar size for better grid layout on all screens
+// Fixed avatar size for 4 columns grid
 const AVATAR_SIZE = 70;
 
 interface Avatar {
