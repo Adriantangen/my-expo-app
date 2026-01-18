@@ -291,6 +291,75 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
+  // ============================================
+  // SECTION 7: EXTRA LORELEI WOMEN (50) - More unique feminine avatars
+  // ============================================
+  const extraLoreleiSeeds = [
+    // Glamorous & sophisticated
+    'glamour_queen_victoria', 'sophisticated_lady_charlotte', 'elegant_duchess_elizabeth',
+    'chic_baroness_catherine', 'refined_countess_margaret', 'graceful_princess_amelia',
+    'stylish_empress_sophia', 'poised_regent_alexandra', 'regal_dame_isabella',
+    'polished_lady_anastasia',
+    // Natural & earthy
+    'forest_nymph_willow', 'garden_spirit_ivy', 'meadow_fairy_clover',
+    'ocean_muse_coral', 'mountain_sprite_aspen', 'river_goddess_brook',
+    'prairie_belle_sage', 'woodland_queen_fern', 'valley_princess_meadow',
+    'sunset_maiden_amber',
+    // Modern & trendy
+    'urban_chic_skylar', 'city_girl_madison', 'metro_maven_brooklyn',
+    'downtown_diva_savannah', 'uptown_belle_kennedy', 'cosmopolitan_chloe',
+    'trendsetter_taylor', 'influencer_quinn', 'fashionista_harper',
+    'style_icon_avery',
+    // Sweet & cute
+    'sugar_plum_candy', 'honey_bee_sweet', 'cherry_blossom_cute',
+    'peach_dream_adorable', 'vanilla_cream_lovely', 'strawberry_kiss_darling',
+    'caramel_swirl_precious', 'cotton_candy_angel', 'cupcake_princess_tiny',
+    'buttercup_fairy_charm',
+    // Bold & confident
+    'fierce_queen_raven', 'bold_empress_phoenix', 'strong_warrior_athena',
+    'brave_heroine_diana', 'powerful_goddess_hera', 'mighty_queen_freya',
+    'fearless_princess_xena', 'confident_ruler_cleopatra', 'dynamic_leader_boudicca',
+    'unstoppable_force_artemis'
+  ];
+  
+  extraLoreleiSeeds.forEach((seed, i) => {
+    let skinColor, hairColor;
+    
+    // Vary skin and hair based on category
+    if (i < 10) {
+      // Glamorous - light skin, varied hair
+      skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
+      hairColor = i % 2 === 0 ? BLONDE_HAIR[i % BLONDE_HAIR.length] : BROWN_HAIR[i % BROWN_HAIR.length];
+    } else if (i < 20) {
+      // Natural - medium skin, earth tones
+      skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length];
+      hairColor = i % 3 === 0 ? BLONDE_HAIR[i % BLONDE_HAIR.length] : (i % 3 === 1 ? BROWN_HAIR[i % BROWN_HAIR.length] : RED_HAIR[i % RED_HAIR.length]);
+    } else if (i < 30) {
+      // Modern - varied skin, fashion hair
+      skinColor = i % 3 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : DARK_SKIN[i % DARK_SKIN.length]);
+      hairColor = i % 2 === 0 ? FASHION_HAIR[i % FASHION_HAIR.length] : BROWN_HAIR[i % BROWN_HAIR.length];
+    } else if (i < 40) {
+      // Sweet & cute - light/medium skin, soft colors
+      skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
+      hairColor = i % 3 === 0 ? BLONDE_HAIR[i % BLONDE_HAIR.length] : (i % 3 === 1 ? RED_HAIR[i % RED_HAIR.length] : FASHION_HAIR[i % FASHION_HAIR.length]);
+    } else {
+      // Bold & confident - varied skin, dark/bold hair
+      skinColor = i % 2 === 0 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : DARK_SKIN[i % DARK_SKIN.length];
+      hairColor = i % 2 === 0 ? BLACK_HAIR[i % BLACK_HAIR.length] : BROWN_HAIR[i % BROWN_HAIR.length];
+    }
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        seed, 
+        skinColor, 
+        hairColor,
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true, freckles: i % 7 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  });
+
   return avatars;
 };
 
