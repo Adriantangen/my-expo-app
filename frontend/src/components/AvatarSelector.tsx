@@ -807,6 +807,36 @@ const styles = StyleSheet.create({
     flexWrap: 'wrap',
     justifyContent: 'flex-start',
     gap: spacing.sm,
+    paddingVertical: spacing.md,
+  },
+  categorySection: {
+    marginBottom: spacing.md,
+  },
+  categoryHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    backgroundColor: colors.background.card,
+    padding: spacing.md,
+    borderRadius: borderRadius.lg,
+    marginBottom: spacing.sm,
+  },
+  categoryTitleContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+  },
+  categoryIcon: {
+    fontSize: 24,
+  },
+  categoryTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+  },
+  categoryCount: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.tertiary,
   },
   avatarItem: {
     width: AVATAR_SIZE,
