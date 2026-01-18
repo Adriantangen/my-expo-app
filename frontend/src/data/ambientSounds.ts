@@ -85,7 +85,7 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
     name: '🎵 Juli',
     icon: '🏖️',
     description: 'Avslappende feriemodus',
-    url: 'https://www.bensound.com/bensound-music/bensound-dreams.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'august',
