@@ -110,9 +110,9 @@ api_router = APIRouter(prefix="/api")
 security = HTTPBearer(auto_error=False)
 
 # Serve avatar picker static file
-@app.get("/avatar-picker")
+@api_router.get("/avatar-picker")
 async def serve_avatar_picker():
-    return FileResponse(ROOT_DIR / "static" / "avatar-picker.html")
+    return FileResponse(ROOT_DIR / "static" / "avatar-picker.html", media_type="text/html")
 
 # Logging
 logging.basicConfig(
