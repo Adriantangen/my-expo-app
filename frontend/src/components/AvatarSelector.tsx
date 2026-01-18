@@ -92,8 +92,8 @@ const generateAvatars = () => {
   
   let idCounter = 1;
 
-  // BLONDT HÅR (80 avatarer)
-  for (let i = 1; i <= 80; i++) {
+  // BLONDT HÅR (100 avatarer)
+  for (let i = 1; i <= 100; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     // Skip if hair color is too similar to skin color
     if (skinColor.startsWith('f2d') || skinColor.startsWith('ffd') || skinColor.startsWith('f0e')) continue;
@@ -101,7 +101,7 @@ const generateAvatars = () => {
     categories.blondt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `blonde_cute_${i}`,
+        `blonde_v3_${i}`,
         skinColor,
         BLONDE_HAIR[i % BLONDE_HAIR.length],
         { earrings: i % 3 === 0 },
@@ -110,15 +110,15 @@ const generateAvatars = () => {
     });
   }
 
-  // BRUNT HÅR (120 avatarer - flere brunetter)
-  for (let i = 1; i <= 120; i++) {
+  // BRUNT HÅR (100 avatarer)
+  for (let i = 1; i <= 100; i++) {
     const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : 
                       (i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : OLIVE_SKIN[i % OLIVE_SKIN.length]);
     
     categories.brunt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `brown_cute_${i}`,
+        `brown_v3_${i}`,
         skinColor,
         BROWN_HAIR[i % BROWN_HAIR.length],
         { earrings: i % 3 === 0 },
@@ -127,13 +127,13 @@ const generateAvatars = () => {
     });
   }
 
-  // SVART HÅR (80 avatarer)
-  for (let i = 1; i <= 80; i++) {
+  // SVART HÅR (100 avatarer)
+  for (let i = 1; i <= 100; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     categories.svart.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `black_cute_${i}`,
+        `black_v3_${i}`,
         skinColor,
         BLACK_HAIR[i % BLACK_HAIR.length],
         { earrings: i % 3 === 0 },
@@ -142,13 +142,13 @@ const generateAvatars = () => {
     });
   }
 
-  // RØDT HÅR (60 avatarer)
-  for (let i = 1; i <= 60; i++) {
+  // RØDT HÅR (100 avatarer)
+  for (let i = 1; i <= 100; i++) {
     const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length];
     categories.rodt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `red_cute_${i}`,
+        `red_v3_${i}`,
         skinColor,
         RED_HAIR[i % RED_HAIR.length],
         { earrings: i % 3 === 0 },
@@ -157,13 +157,13 @@ const generateAvatars = () => {
     });
   }
 
-  // GRÅTT HÅR (60 avatarer)
-  for (let i = 1; i <= 60; i++) {
+  // GRÅTT HÅR (100 avatarer)
+  for (let i = 1; i <= 100; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     categories.gratt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `gray_cute_${i}`,
+        `gray_v3_${i}`,
         skinColor,
         GRAY_HAIR[i % GRAY_HAIR.length],
         { earrings: i % 3 === 0, glasses: i % 5 === 0 },
@@ -172,13 +172,13 @@ const generateAvatars = () => {
     });
   }
 
-  // FARGERIKT HÅR (60 avatarer)
-  for (let i = 1; i <= 60; i++) {
+  // FARGERIKT HÅR (100 avatarer)
+  for (let i = 1; i <= 100; i++) {
     const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length];
     categories.fargerikt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `fashion_cute_${i}`,
+        `fashion_v3_${i}`,
         skinColor,
         FASHION_HAIR[i % FASHION_HAIR.length],
         { earrings: true },
@@ -187,14 +187,14 @@ const generateAvatars = () => {
     });
   }
 
-  // INGEN HÅR / SKALLET (60 avatarer) - use skin-matching hair color for bald look
-  for (let i = 1; i <= 60; i++) {
+  // INGEN HÅR / SKALLET (100 avatarer) - use skin-matching hair color for bald look
+  for (let i = 1; i <= 100; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     // Use same color for hair as skin to simulate bald, with minimal hair variant
     categories.ingen.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `bald_cute_${i}`,
+        `bald_v3_${i}`,
         skinColor,
         skinColor, // Hair color matches skin for bald effect
         { earrings: i % 3 === 0, bald: true },
