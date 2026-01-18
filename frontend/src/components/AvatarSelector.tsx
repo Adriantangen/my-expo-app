@@ -1,29 +1,26 @@
-import React, { useState } from 'react';
+import React, { useState, useCallback, memo } from 'react';
 import {
   View,
   Text,
   StyleSheet,
-  ScrollView,
   TouchableOpacity,
   Modal,
   Image,
   Dimensions,
+  FlatList,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows } from '../theme';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 const AVATAR_SIZE = (SCREEN_WIDTH - spacing.lg * 2 - spacing.sm * 3) / 4;
-const AVATARS_PER_PAGE = 20;
 
 interface Avatar {
   id: string;
   url: string;
 }
 
-// Using DiceBear Lorelei style WITH COLORS - artistic and pretty
-// Closed mouth smile options: happy01-happy08 are closed smiles
-// Head variants: variant01 and variant02 tend to be slimmer
+// Using DiceBear Lorelei style WITH COLORS
 const getAvatarUrl = (
   seed: string, 
   skinColor: string, 
@@ -31,7 +28,6 @@ const getAvatarUrl = (
   options: {
     earrings?: boolean;
     glasses?: boolean;
-    freckles?: boolean;
     noBeard?: boolean;
     closedSmile?: boolean;
     slimFace?: boolean;
@@ -40,17 +36,12 @@ const getAvatarUrl = (
 ) => {
   let url = `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&size=80&backgroundColor=${backgroundColor}&skinColor=${skinColor}&hairColor=${hairColor}`;
   
-  // Use slimmer head variants
   if (options.slimFace) {
     url += '&head=variant01,variant02';
   }
-  
-  // Add closed mouth smile for all avatars
   if (options.closedSmile) {
     url += '&mouth=happy01,happy02,happy03,happy04,happy05,happy06,happy07,happy08';
   }
-  
-  // Remove beard for feminine avatars
   if (options.noBeard) {
     url += '&beardProbability=0';
   }
@@ -60,30 +51,24 @@ const getAvatarUrl = (
   if (options.glasses) {
     url += '&glassesProbability=100';
   }
-  if (options.freckles) {
-    url += '&frecklesProbability=100';
-  }
   
   return url;
 };
 
-// Skin colors - more variety
-const LIGHT_SKIN = ['f8d9c4', 'eac393', 'd5a87c', 'f5d0c5', 'ffe0bd'];
-const MEDIUM_SKIN = ['d5a87c', 'c99e6f', 'b8865c', 'a67c52'];
-const DARK_SKIN = ['8d5524', 'a56b3a', 'c68642', '6b4423', '5c3317'];
+// Skin colors - distinct from hair colors
+const LIGHT_SKIN = ['f8d9c4', 'f5d0c5', 'ffe0bd', 'ffdab9'];
+const MEDIUM_SKIN = ['d5a87c', 'c99e6f', 'deb887'];
+const DARK_SKIN = ['8d5524', 'a56b3a', '6b4423', '5c3317'];
 
-// Hair colors - more variety
-const BLONDE_HAIR = ['f2d388', 'e8c36a', 'd4a843', 'fff8dc', 'f5deb3'];
-const BROWN_HAIR = ['5a3825', '6b4423', '8b4513', 'a0522d', '654321'];
-const BLACK_HAIR = ['1a1a1a', '2c1810', '090806', '000000'];
-const RED_HAIR = ['b55239', 'a24936', '8b3a2f', 'cd5c5c', 'dc143c'];
-const GRAY_HAIR = ['9e9e9e', 'b0b0b0', 'c4c4c4', 'd3d3d3', 'a9a9a9'];
-const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1', 'da70d6', '8a2be2', 'ff6347', '20b2aa'];
+// Hair colors - distinct from skin colors
+const BLONDE_HAIR = ['f2d388', 'e8c36a', 'd4a843', 'daa520'];
+const BROWN_HAIR = ['5a3825', '4a2c17', '3d2314', '8b4513'];
+const BLACK_HAIR = ['1a1a1a', '0d0d0d', '000000', '1c1c1c'];
+const GRAY_HAIR = ['9e9e9e', 'b0b0b0', 'c4c4c4', '808080'];
 
-// Common background
 const BACKGROUND_COLOR = 'e8f4f8';
 
-// Generate all avatars - Organized by hair type
+// Generate avatars for each category - fewer for better performance
 const generateAvatars = () => {
   const categories: { [key: string]: Avatar[] } = {
     blondt: [],
@@ -95,97 +80,84 @@ const generateAvatars = () => {
   
   let idCounter = 1;
 
-  // ============================================
-  // BLONDT HÅR (100 avatarer)
-  // ============================================
-  for (let i = 1; i <= 100; i++) {
-    const skinColor = i % 3 === 0 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length];
+  // BLONDT HÅR (50 avatarer) - light/medium skin only (not similar to blonde)
+  for (let i = 1; i <= 50; i++) {
+    const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length];
     categories.blondt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `blonde_person_${i}`,
+        `blonde_${i}`,
         skinColor,
         BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: i % 4 !== 0, closedSmile: true, slimFace: i % 2 === 0 },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: i % 2 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // ============================================
-  // BRUNT HÅR (100 avatarer)
-  // ============================================
-  for (let i = 1; i <= 100; i++) {
-    const skinColor = i % 4 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
-                      (i % 4 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
+  // BRUNT HÅR (50 avatarer) - avoid brown skin similar to brown hair
+  for (let i = 1; i <= 50; i++) {
+    const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length];
     categories.brunt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `brown_hair_person_${i}`,
+        `brown_${i}`,
         skinColor,
         BROWN_HAIR[i % BROWN_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: i % 4 !== 0, closedSmile: true, slimFace: i % 2 === 0 },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: i % 2 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // ============================================
-  // SVART HÅR (100 avatarer)
-  // ============================================
-  for (let i = 1; i <= 100; i++) {
+  // SVART HÅR (50 avatarer) - all skin tones work with black hair
+  for (let i = 1; i <= 50; i++) {
     const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
                       (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
     categories.svart.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `black_hair_person_${i}`,
+        `black_${i}`,
         skinColor,
         BLACK_HAIR[i % BLACK_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: i % 4 !== 0, closedSmile: true, slimFace: i % 2 === 0 },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: i % 2 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // ============================================
-  // GRÅTT HÅR (60 avatarer)
-  // ============================================
-  for (let i = 1; i <= 60; i++) {
+  // GRÅTT HÅR (40 avatarer) - all skin tones
+  for (let i = 1; i <= 40; i++) {
     const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
                       (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
     categories.gratt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `gray_hair_person_${i}`,
+        `gray_${i}`,
         skinColor,
         GRAY_HAIR[i % GRAY_HAIR.length],
-        { earrings: i % 2 === 0, noBeard: i % 3 !== 0, closedSmile: true, slimFace: i % 2 === 0, glasses: i % 4 === 0 },
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: i % 2 === 0, glasses: i % 4 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // ============================================
-  // INGEN HÅR / SKALLET (60 avatarer)
-  // ============================================
-  for (let i = 1; i <= 60; i++) {
-    const skinColor = i % 4 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
-                      (i % 4 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : 
-                      (i % 4 === 2 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]));
+  // INGEN HÅR (40 avatarer) - use hairProbability=0
+  for (let i = 1; i <= 40; i++) {
+    const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
+                      (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
     categories.ingen.push({
       id: `avatar_${idCounter++}`,
-      url: `https://api.dicebear.com/9.x/lorelei/svg?seed=bald_person_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&skinColor=${skinColor}&hairColor=${skinColor}&beardProbability=${i % 3 === 0 ? 100 : 0}&earringsProbability=${i % 2 === 0 ? 100 : 0}&mouth=happy01,happy02,happy03,happy04,happy05&head=variant01,variant02&hair=variant01&hairProbability=0`,
+      url: `https://api.dicebear.com/9.x/lorelei/svg?seed=bald_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&skinColor=${skinColor}&beardProbability=0&earringsProbability=${i % 2 === 0 ? 100 : 0}&mouth=happy01,happy02,happy03&head=variant01,variant02&hairProbability=0`,
     });
   }
 
   return categories;
 };
 
-// Pre-generate all avatars by category
+// Pre-generate all avatars
 const AVATAR_CATEGORIES_DATA = generateAvatars();
 
-// Category definitions
 const CATEGORIES = [
   { key: 'blondt', name: 'Blondt', icon: '👱' },
   { key: 'brunt', name: 'Brunt', icon: '👩' },
@@ -193,6 +165,33 @@ const CATEGORIES = [
   { key: 'gratt', name: 'Grått', icon: '🦳' },
   { key: 'ingen', name: 'Ingen hår', icon: '👨‍🦲' },
 ];
+
+// Memoized avatar item for better performance
+const AvatarItem = memo(({ 
+  avatar, 
+  isSelected, 
+  onSelect 
+}: { 
+  avatar: Avatar; 
+  isSelected: boolean; 
+  onSelect: () => void;
+}) => (
+  <TouchableOpacity
+    style={[styles.avatarItem, isSelected && styles.avatarItemSelected]}
+    onPress={onSelect}
+  >
+    <Image
+      source={{ uri: avatar.url }}
+      style={styles.avatarImage}
+      resizeMode="cover"
+    />
+    {isSelected && (
+      <View style={styles.checkmark}>
+        <Ionicons name="checkmark-circle" size={20} color={colors.accent.primary} />
+      </View>
+    )}
+  </TouchableOpacity>
+));
 
 interface AvatarSelectorProps {
   visible: boolean;
@@ -208,27 +207,18 @@ export default function AvatarSelector({
   currentAvatarId 
 }: AvatarSelectorProps) {
   const [selectedAvatar, setSelectedAvatar] = useState<string | null>(currentAvatarId || null);
-  const [expandedCategories, setExpandedCategories] = useState<Set<string>>(new Set(['blondt']));
+  const [expandedCategory, setExpandedCategory] = useState<string | null>('blondt');
 
-  const toggleCategory = (categoryKey: string) => {
-    setExpandedCategories(prev => {
-      const newSet = new Set(prev);
-      if (newSet.has(categoryKey)) {
-        newSet.delete(categoryKey);
-      } else {
-        newSet.add(categoryKey);
-      }
-      return newSet;
-    });
-  };
+  const toggleCategory = useCallback((categoryKey: string) => {
+    setExpandedCategory(prev => prev === categoryKey ? null : categoryKey);
+  }, []);
 
-  const handleSelectAvatar = (avatar: Avatar) => {
+  const handleSelectAvatar = useCallback((avatar: Avatar) => {
     setSelectedAvatar(avatar.id);
-  };
+  }, []);
 
-  const handleSave = () => {
+  const handleSave = useCallback(() => {
     if (selectedAvatar) {
-      // Find avatar in all categories
       for (const key of Object.keys(AVATAR_CATEGORIES_DATA)) {
         const avatar = AVATAR_CATEGORIES_DATA[key].find(a => a.id === selectedAvatar);
         if (avatar) {
@@ -238,25 +228,34 @@ export default function AvatarSelector({
         }
       }
     }
-  };
+  }, [selectedAvatar, onSelectAvatar, onClose]);
 
-  const getSelectedAvatarUrl = () => {
+  const getSelectedAvatarUrl = useCallback(() => {
     if (!selectedAvatar) return null;
     for (const key of Object.keys(AVATAR_CATEGORIES_DATA)) {
       const avatar = AVATAR_CATEGORIES_DATA[key].find(a => a.id === selectedAvatar);
       if (avatar) return avatar.url;
     }
     return null;
-  };
+  }, [selectedAvatar]);
 
-  // Reset when modal opens
   React.useEffect(() => {
     if (visible) {
-      setExpandedCategories(new Set(['blondt']));
+      setExpandedCategory('blondt');
     }
   }, [visible]);
 
   const totalAvatars = Object.values(AVATAR_CATEGORIES_DATA).reduce((sum, arr) => sum + arr.length, 0);
+
+  const renderAvatarItem = useCallback(({ item }: { item: Avatar }) => (
+    <AvatarItem
+      avatar={item}
+      isSelected={selectedAvatar === item.id}
+      onSelect={() => handleSelectAvatar(item)}
+    />
+  ), [selectedAvatar, handleSelectAvatar]);
+
+  const keyExtractor = useCallback((item: Avatar) => item.id, []);
 
   return (
     <Modal
@@ -277,23 +276,23 @@ export default function AvatarSelector({
             style={[styles.saveButton, !selectedAvatar && styles.saveButtonDisabled]}
             disabled={!selectedAvatar}
           >
-            <Text style={styles.saveText}>Lagre</Text>
+            <Text style={[styles.saveText, !selectedAvatar && styles.saveTextDisabled]}>Lagre</Text>
           </TouchableOpacity>
         </View>
 
-        {/* Avatar Categories */}
-        <ScrollView 
-          style={styles.avatarGrid}
-          contentContainerStyle={styles.avatarGridContent}
+        {/* Categories */}
+        <FlatList
+          data={CATEGORIES}
+          keyExtractor={(item) => item.key}
+          style={styles.categoryList}
+          contentContainerStyle={styles.categoryListContent}
           showsVerticalScrollIndicator={false}
-        >
-          {CATEGORIES.map((category) => {
-            const isExpanded = expandedCategories.has(category.key);
+          renderItem={({ item: category }) => {
+            const isExpanded = expandedCategory === category.key;
             const categoryAvatars = AVATAR_CATEGORIES_DATA[category.key] || [];
             
             return (
-              <View key={category.key} style={styles.categorySection}>
-                {/* Category Header */}
+              <View style={styles.categorySection}>
                 <TouchableOpacity 
                   style={styles.categoryHeader}
                   onPress={() => toggleCategory(category.key)}
@@ -310,41 +309,33 @@ export default function AvatarSelector({
                   />
                 </TouchableOpacity>
 
-                {/* Category Avatars */}
                 {isExpanded && (
-                  <View style={styles.gridContainer}>
-                    {categoryAvatars.map((avatar) => (
-                      <TouchableOpacity
-                        key={avatar.id}
-                        style={[
-                          styles.avatarItem,
-                          selectedAvatar === avatar.id && styles.avatarItemSelected,
-                        ]}
-                        onPress={() => handleSelectAvatar(avatar)}
-                      >
-                        <Image
-                          source={{ uri: avatar.url }}
-                          style={styles.avatarImage}
-                          resizeMode="cover"
-                        />
-                        {selectedAvatar === avatar.id && (
-                          <View style={styles.checkmark}>
-                            <Ionicons name="checkmark-circle" size={24} color={colors.accent.primary} />
-                          </View>
-                        )}
-                      </TouchableOpacity>
-                    ))}
-                  </View>
+                  <FlatList
+                    data={categoryAvatars}
+                    keyExtractor={keyExtractor}
+                    renderItem={renderAvatarItem}
+                    numColumns={4}
+                    scrollEnabled={false}
+                    contentContainerStyle={styles.gridContainer}
+                    columnWrapperStyle={styles.gridRow}
+                    initialNumToRender={12}
+                    maxToRenderPerBatch={8}
+                    windowSize={5}
+                    removeClippedSubviews={true}
+                    getItemLayout={(data, index) => ({
+                      length: AVATAR_SIZE + spacing.sm,
+                      offset: (AVATAR_SIZE + spacing.sm) * Math.floor(index / 4),
+                      index,
+                    })}
+                  />
                 )}
               </View>
             );
-          })}
-
-          {/* Total count */}
-          <Text style={styles.endMessage}>
-            Totalt {totalAvatars} avatarer
-          </Text>
-        </ScrollView>
+          }}
+          ListFooterComponent={
+            <Text style={styles.endMessage}>Totalt {totalAvatars} avatarer</Text>
+          }
+        />
 
         {/* Preview */}
         {selectedAvatar && (
@@ -385,31 +376,26 @@ const styles = StyleSheet.create({
   },
   saveButton: {
     backgroundColor: colors.accent.primary,
-    paddingHorizontal: spacing.base,
+    paddingHorizontal: spacing.lg,
     paddingVertical: spacing.sm,
     borderRadius: borderRadius.md,
   },
   saveButtonDisabled: {
-    opacity: 0.5,
+    backgroundColor: colors.ui.border,
   },
   saveText: {
-    color: colors.text.inverse,
-    fontSize: typography.sizes.sm,
+    color: '#fff',
     fontWeight: typography.weights.semibold as any,
   },
-  avatarGrid: {
+  saveTextDisabled: {
+    color: colors.text.tertiary,
+  },
+  categoryList: {
     flex: 1,
   },
-  avatarGridContent: {
+  categoryListContent: {
     padding: spacing.lg,
     paddingBottom: 100,
-  },
-  gridContainer: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    justifyContent: 'flex-start',
-    gap: spacing.sm,
-    paddingVertical: spacing.md,
   },
   categorySection: {
     marginBottom: spacing.md,
@@ -440,18 +426,26 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     color: colors.text.tertiary,
   },
+  gridContainer: {
+    paddingVertical: spacing.sm,
+  },
+  gridRow: {
+    justifyContent: 'flex-start',
+    gap: spacing.sm,
+    marginBottom: spacing.sm,
+  },
   avatarItem: {
     width: AVATAR_SIZE,
     height: AVATAR_SIZE,
     borderRadius: AVATAR_SIZE / 2,
     overflow: 'hidden',
-    borderWidth: 3,
+    backgroundColor: colors.background.secondary,
+    borderWidth: 2,
     borderColor: 'transparent',
-    backgroundColor: colors.background.card,
-    ...shadows.sm,
   },
   avatarItemSelected: {
     borderColor: colors.accent.primary,
+    borderWidth: 3,
   },
   avatarImage: {
     width: '100%',
@@ -462,23 +456,7 @@ const styles = StyleSheet.create({
     bottom: 0,
     right: 0,
     backgroundColor: colors.background.card,
-    borderRadius: 12,
-  },
-  loadMoreButton: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginTop: spacing.xl,
-    paddingVertical: spacing.md,
-    paddingHorizontal: spacing.xl,
-    backgroundColor: colors.accent.tertiary,
-    borderRadius: borderRadius.lg,
-    gap: spacing.sm,
-  },
-  loadMoreText: {
-    fontSize: typography.sizes.base,
-    color: colors.accent.primary,
-    fontWeight: typography.weights.medium as any,
+    borderRadius: 10,
   },
   endMessage: {
     textAlign: 'center',
