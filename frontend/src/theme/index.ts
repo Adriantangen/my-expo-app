@@ -1,4 +1,4 @@
-// Terapidagboken - Professional Therapy App Theme
+// Mindiary - Professional Therapy App Theme
 // Warm, vibrant colors designed for mental wellness with stronger contrast
 
 // Custom font family for headings

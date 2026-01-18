@@ -29,12 +29,12 @@ export default function TermsScreen() {
 
         <Text style={styles.sectionTitle}>1. Aksept av vilkår</Text>
         <Text style={styles.paragraph}>
-          Ved å bruke Terapidagboken godtar du disse vilkårene for bruk. Hvis du ikke godtar vilkårene, ber vi deg om å ikke bruke appen.
+          Ved å bruke Mindiary godtar du disse vilkårene for bruk. Hvis du ikke godtar vilkårene, ber vi deg om å ikke bruke appen.
         </Text>
 
         <Text style={styles.sectionTitle}>2. Beskrivelse av tjenesten</Text>
         <Text style={styles.paragraph}>
-          Terapidagboken er en digital dagbok-app designet for selvrefleksjon og personlig utvikling. Appen tilbyr:
+          Mindiary er en digital dagbok-app designet for selvrefleksjon og personlig utvikling. Appen tilbyr:
         </Text>
         <Text style={styles.bulletPoint}>• Veiledet dagbokskriving og refleksjon</Text>
         <Text style={styles.bulletPoint}>• AI-genererte refleksjoner og øvelser</Text>
@@ -45,7 +45,7 @@ export default function TermsScreen() {
         <View style={styles.warningBox}>
           <Ionicons name="warning" size={24} color={colors.accent.warm} />
           <Text style={styles.warningText}>
-            Terapidagboken er <Text style={styles.bold}>IKKE</Text> en erstatning for profesjonell medisinsk, psykologisk eller psykiatrisk behandling. Appen gir ikke medisinske råd, diagnoser eller behandling.
+            Mindiary er <Text style={styles.bold}>IKKE</Text> en erstatning for profesjonell medisinsk, psykologisk eller psykiatrisk behandling. Appen gir ikke medisinske råd, diagnoser eller behandling.
           </Text>
         </View>
         <Text style={styles.paragraph}>
@@ -83,7 +83,7 @@ export default function TermsScreen() {
 
         <Text style={styles.sectionTitle}>7. Immaterielle rettigheter</Text>
         <Text style={styles.paragraph}>
-          Alt innhold i appen, inkludert tekst, grafikk, logoer og programvare, er beskyttet av opphavsrett og tilhører Terapidagboken eller våre lisensgivere.
+          Alt innhold i appen, inkludert tekst, grafikk, logoer og programvare, er beskyttet av opphavsrett og tilhører Mindiary eller våre lisensgivere.
         </Text>
 
         <Text style={styles.sectionTitle}>8. Ditt innhold</Text>

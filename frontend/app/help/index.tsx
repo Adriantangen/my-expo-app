@@ -58,7 +58,7 @@ export default function HelpScreen() {
             <View style={styles.aboutIcon}>
               <Ionicons name="leaf" size={40} color={colors.accent.primary} />
             </View>
-            <Text style={styles.appName}>Terapidagboken</Text>
+            <Text style={styles.appName}>Mindiary</Text>
             <Text style={styles.appVersion}>{t('version')} 1.0.0</Text>
             <Text style={styles.aboutDescription}>
               {t('aboutAppDescription')}

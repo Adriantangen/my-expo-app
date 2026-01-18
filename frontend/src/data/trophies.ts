@@ -1,4 +1,4 @@
-// Trophy definitions for Terapidagboken
+// Trophy definitions for Mindiary
 // Each trophy has an id, icon, color, and translation keys for title/description/howToEarn
 
 export interface Trophy {

@@ -29,7 +29,7 @@ export default function PrivacyPolicyScreen() {
 
         <Text style={styles.sectionTitle}>1. Innledning</Text>
         <Text style={styles.paragraph}>
-          Terapidagboken ("vi", "oss", "vår") respekterer ditt personvern og er forpliktet til å beskytte dine personopplysninger. Denne personvernerklæringen forklarer hvordan vi samler inn, bruker og beskytter informasjonen din når du bruker vår app.
+          Mindiary ("vi", "oss", "vår") respekterer ditt personvern og er forpliktet til å beskytte dine personopplysninger. Denne personvernerklæringen forklarer hvordan vi samler inn, bruker og beskytter informasjonen din når du bruker vår app.
         </Text>
 
         <Text style={styles.sectionTitle}>2. Informasjon vi samler inn</Text>
@@ -86,7 +86,7 @@ export default function PrivacyPolicyScreen() {
 
         <Text style={styles.sectionTitle}>9. Barn</Text>
         <Text style={styles.paragraph}>
-          Terapidagboken er ikke beregnet for barn under 16 år. Vi samler ikke bevisst inn personopplysninger fra barn under denne alderen.
+          Mindiary er ikke beregnet for barn under 16 år. Vi samler ikke bevisst inn personopplysninger fra barn under denne alderen.
         </Text>
 
         <Text style={styles.sectionTitle}>10. Endringer</Text>
