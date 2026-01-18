@@ -12,82 +12,9 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows } from '../theme';
+import { AMBIENT_SOUNDS } from '../data/ambientSounds';
 
 const { height: SCREEN_HEIGHT } = Dimensions.get('window');
-
-// Ambient music tracks with melodies - using Bensound royalty-free music
-const AMBIENT_SOUNDS = [
-  {
-    id: 'peaceful-piano',
-    name: 'Rolig piano',
-    icon: '🎹',
-    description: 'Myk pianomelodi for avslapning',
-    url: 'https://www.bensound.com/bensound-music/bensound-pianomoment.mp3',
-  },
-  {
-    id: 'deepblue',
-    name: 'Dypt hav',
-    icon: '🌊',
-    description: 'Bølgeskvulp med ambient melodi',
-    url: 'https://www.bensound.com/bensound-music/bensound-deepblue.mp3',
-  },
-  {
-    id: 'tenderness',
-    name: 'Ømhet',
-    icon: '💕',
-    description: 'Varm og øm pianomelodi',
-    url: 'https://www.bensound.com/bensound-music/bensound-tenderness.mp3',
-  },
-  {
-    id: 'slowmotion',
-    name: 'Stille øyeblikk',
-    icon: '🧘',
-    description: 'Rolig og meditativ stemning',
-    url: 'https://www.bensound.com/bensound-music/bensound-slowmotion.mp3',
-  },
-  {
-    id: 'relaxing',
-    name: 'Spa-avslapning',
-    icon: '🛁',
-    description: 'Klassisk spa-musikk',
-    url: 'https://www.bensound.com/bensound-music/bensound-relaxing.mp3',
-  },
-  {
-    id: 'love',
-    name: 'Kjærlighet',
-    icon: '❤️',
-    description: 'Vakker romantisk melodi',
-    url: 'https://www.bensound.com/bensound-music/bensound-love.mp3',
-  },
-  {
-    id: 'newdawn',
-    name: 'Ny dag',
-    icon: '🌅',
-    description: 'Fredelig morgenmelodi med fløyte',
-    url: 'https://www.bensound.com/bensound-music/bensound-newdawn.mp3',
-  },
-  {
-    id: 'november',
-    name: 'November',
-    icon: '🍂',
-    description: 'Melankolsk høststemning',
-    url: 'https://www.bensound.com/bensound-music/bensound-november.mp3',
-  },
-  {
-    id: 'onceagain',
-    name: 'Nok en gang',
-    icon: '✨',
-    description: 'Inspirerende pianomelodi',
-    url: 'https://www.bensound.com/bensound-music/bensound-onceagain.mp3',
-  },
-  {
-    id: 'birth',
-    name: 'Naturens ro',
-    icon: '🌿',
-    description: 'Zen-musikk med naturlyder',
-    url: 'https://www.bensound.com/bensound-music/bensound-birth.mp3',
-  },
-];
 
 interface AmbientSoundPlayerProps {
   visible?: boolean;
