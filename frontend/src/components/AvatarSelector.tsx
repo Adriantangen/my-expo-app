@@ -83,73 +83,283 @@ const FASHION_HAIR = ['ff69b4', 'ff1493', '9370db', '00ced1', 'da70d6', '8a2be2'
 // Common background
 const BACKGROUND_COLOR = 'e8f4f8';
 
-// Generate all avatars - Curated unique collection
-const generateAvatars = (): Avatar[] => {
-  const avatars: Avatar[] = [];
+// Generate all avatars - Organized by hair type
+const generateAvatars = () => {
+  const categories: { [key: string]: Avatar[] } = {
+    blondt: [],
+    brunt: [],
+    svart: [],
+    gratt: [],
+    ingen: [],
+  };
+  
   let idCounter = 1;
 
   // ============================================
-  // SECTION 1: SPECIAL UNIQUE WOMEN (50) - Extra special and unique
+  // BLONDT HÅR (100 avatarer)
   // ============================================
-  const specialUniqueSeeds = [
-    // Ethereal beauties - light skin
-    'ethereal_moonlight_princess', 'celestial_starlight_queen', 'divine_aurora_goddess',
-    'mystical_crystal_fairy', 'enchanted_pearl_maiden', 'magical_diamond_angel',
-    'dreamy_silk_beauty', 'heavenly_glow_star', 'radiant_sunrise_grace',
-    'luminous_dewdrop_charm',
-    // Exotic beauties - medium/tan skin
-    'exotic_desert_rose', 'tropical_sunset_blossom', 'mediterranean_olive_belle',
-    'golden_sand_princess', 'amber_honey_goddess', 'caramel_spice_queen',
-    'bronze_summer_beauty', 'cinnamon_autumn_grace', 'toffee_warm_charm',
-    'hazel_forest_spirit',
-    // Dark beauties - dark skin
-    'ebony_midnight_queen', 'obsidian_velvet_goddess', 'mahogany_rose_princess',
-    'cocoa_silk_beauty', 'espresso_moonlight_star', 'chocolate_starlight_grace',
-    'onyx_pearl_angel', 'raven_diamond_fairy', 'jet_crystal_maiden',
-    'noir_aurora_belle',
-    // Unique hair colors - mixed skins
-    'rose_gold_mermaid_one', 'platinum_ice_queen_two', 'copper_flame_goddess',
-    'burgundy_wine_princess', 'lavender_dream_fairy', 'peach_blossom_angel',
-    'strawberry_cream_belle', 'honey_butter_maiden', 'champagne_gold_star',
-    'silver_moon_grace',
-    // Fantasy inspired
-    'elven_forest_princess', 'fairy_garden_queen', 'mermaid_ocean_goddess',
-    'unicorn_rainbow_belle', 'phoenix_fire_maiden', 'dragon_pearl_angel',
-    'butterfly_spring_fairy', 'swan_lake_beauty', 'dove_peace_star',
-    'hummingbird_jewel_grace'
-  ];
-  
-  specialUniqueSeeds.forEach((seed, i) => {
-    let skinColor, hairColor;
-    
-    if (i < 10) {
-      skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
-      hairColor = i < 5 ? BLONDE_HAIR[i % BLONDE_HAIR.length] : BROWN_HAIR[i % BROWN_HAIR.length];
-    } else if (i < 20) {
-      skinColor = i < 15 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : 'd4a574';
-      hairColor = i < 15 ? BROWN_HAIR[i % BROWN_HAIR.length] : BLACK_HAIR[i % BLACK_HAIR.length];
-    } else if (i < 30) {
-      skinColor = DARK_SKIN[i % DARK_SKIN.length];
-      hairColor = BLACK_HAIR[i % BLACK_HAIR.length];
-    } else if (i < 40) {
-      skinColor = LIGHT_SKIN[i % LIGHT_SKIN.length];
-      hairColor = FASHION_HAIR[i % FASHION_HAIR.length];
-    } else {
-      skinColor = i % 2 === 0 ? LIGHT_SKIN[0] : MEDIUM_SKIN[0];
-      hairColor = i % 3 === 0 ? BLONDE_HAIR[0] : (i % 3 === 1 ? BROWN_HAIR[0] : RED_HAIR[0]);
-    }
-    
-    avatars.push({
+  for (let i = 1; i <= 100; i++) {
+    const skinColor = i % 3 === 0 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length];
+    categories.blondt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        seed, 
-        skinColor, 
-        hairColor,
-        { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
+        `blonde_person_${i}`,
+        skinColor,
+        BLONDE_HAIR[i % BLONDE_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: i % 4 !== 0, closedSmile: true, slimFace: i % 2 === 0 },
         BACKGROUND_COLOR
       ),
     });
-  });
+  }
+
+  // ============================================
+  // BRUNT HÅR (100 avatarer)
+  // ============================================
+  for (let i = 1; i <= 100; i++) {
+    const skinColor = i % 4 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
+                      (i % 4 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
+    categories.brunt.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `brown_hair_person_${i}`,
+        skinColor,
+        BROWN_HAIR[i % BROWN_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: i % 4 !== 0, closedSmile: true, slimFace: i % 2 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SVART HÅR (100 avatarer)
+  // ============================================
+  for (let i = 1; i <= 100; i++) {
+    const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
+                      (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
+    categories.svart.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `black_hair_person_${i}`,
+        skinColor,
+        BLACK_HAIR[i % BLACK_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: i % 4 !== 0, closedSmile: true, slimFace: i % 2 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // GRÅTT HÅR (60 avatarer)
+  // ============================================
+  for (let i = 1; i <= 60; i++) {
+    const skinColor = i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
+                      (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]);
+    categories.gratt.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `gray_hair_person_${i}`,
+        skinColor,
+        GRAY_HAIR[i % GRAY_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: i % 3 !== 0, closedSmile: true, slimFace: i % 2 === 0, glasses: i % 4 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // INGEN HÅR / SKALLET (60 avatarer)
+  // ============================================
+  for (let i = 1; i <= 60; i++) {
+    const skinColor = i % 4 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : 
+                      (i % 4 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : 
+                      (i % 4 === 2 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : LIGHT_SKIN[i % LIGHT_SKIN.length]));
+    categories.ingen.push({
+      id: `avatar_${idCounter++}`,
+      url: `https://api.dicebear.com/9.x/lorelei/svg?seed=bald_person_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&skinColor=${skinColor}&hairColor=${skinColor}&beardProbability=${i % 3 === 0 ? 100 : 0}&earringsProbability=${i % 2 === 0 ? 100 : 0}&mouth=happy01,happy02,happy03,happy04,happy05&head=variant01,variant02&hair=variant01&hairProbability=0`,
+    });
+  }
+
+  return categories;
+};
+
+// Pre-generate all avatars by category
+const AVATAR_CATEGORIES_DATA = generateAvatars();
+
+// Category definitions
+const CATEGORIES = [
+  { key: 'blondt', name: 'Blondt', icon: '👱' },
+  { key: 'brunt', name: 'Brunt', icon: '👩' },
+  { key: 'svart', name: 'Svart', icon: '👩‍🦱' },
+  { key: 'gratt', name: 'Grått', icon: '🦳' },
+  { key: 'ingen', name: 'Ingen hår', icon: '👨‍🦲' },
+];
+
+interface AvatarSelectorProps {
+  visible: boolean;
+  onClose: () => void;
+  onSelectAvatar: (avatarUrl: string, avatarId: string) => void;
+  currentAvatarId?: string;
+}
+
+export default function AvatarSelector({ 
+  visible, 
+  onClose, 
+  onSelectAvatar,
+  currentAvatarId 
+}: AvatarSelectorProps) {
+  const [selectedAvatar, setSelectedAvatar] = useState<string | null>(currentAvatarId || null);
+  const [expandedCategories, setExpandedCategories] = useState<Set<string>>(new Set(['blondt']));
+
+  const toggleCategory = (categoryKey: string) => {
+    setExpandedCategories(prev => {
+      const newSet = new Set(prev);
+      if (newSet.has(categoryKey)) {
+        newSet.delete(categoryKey);
+      } else {
+        newSet.add(categoryKey);
+      }
+      return newSet;
+    });
+  };
+
+  const handleSelectAvatar = (avatar: Avatar) => {
+    setSelectedAvatar(avatar.id);
+  };
+
+  const handleSave = () => {
+    if (selectedAvatar) {
+      // Find avatar in all categories
+      for (const key of Object.keys(AVATAR_CATEGORIES_DATA)) {
+        const avatar = AVATAR_CATEGORIES_DATA[key].find(a => a.id === selectedAvatar);
+        if (avatar) {
+          onSelectAvatar(avatar.url, avatar.id);
+          onClose();
+          return;
+        }
+      }
+    }
+  };
+
+  const getSelectedAvatarUrl = () => {
+    if (!selectedAvatar) return null;
+    for (const key of Object.keys(AVATAR_CATEGORIES_DATA)) {
+      const avatar = AVATAR_CATEGORIES_DATA[key].find(a => a.id === selectedAvatar);
+      if (avatar) return avatar.url;
+    }
+    return null;
+  };
+
+  // Reset when modal opens
+  React.useEffect(() => {
+    if (visible) {
+      setExpandedCategories(new Set(['blondt']));
+    }
+  }, [visible]);
+
+  const totalAvatars = Object.values(AVATAR_CATEGORIES_DATA).reduce((sum, arr) => sum + arr.length, 0);
+
+  return (
+    <Modal
+      visible={visible}
+      animationType="slide"
+      presentationStyle="pageSheet"
+      onRequestClose={onClose}
+    >
+      <View style={styles.container}>
+        {/* Header */}
+        <View style={styles.header}>
+          <TouchableOpacity onPress={onClose} style={styles.closeButton}>
+            <Ionicons name="close" size={24} color={colors.text.primary} />
+          </TouchableOpacity>
+          <Text style={styles.title}>Velg avatar</Text>
+          <TouchableOpacity 
+            onPress={handleSave} 
+            style={[styles.saveButton, !selectedAvatar && styles.saveButtonDisabled]}
+            disabled={!selectedAvatar}
+          >
+            <Text style={styles.saveText}>Lagre</Text>
+          </TouchableOpacity>
+        </View>
+
+        {/* Avatar Categories */}
+        <ScrollView 
+          style={styles.avatarGrid}
+          contentContainerStyle={styles.avatarGridContent}
+          showsVerticalScrollIndicator={false}
+        >
+          {CATEGORIES.map((category) => {
+            const isExpanded = expandedCategories.has(category.key);
+            const categoryAvatars = AVATAR_CATEGORIES_DATA[category.key] || [];
+            
+            return (
+              <View key={category.key} style={styles.categorySection}>
+                {/* Category Header */}
+                <TouchableOpacity 
+                  style={styles.categoryHeader}
+                  onPress={() => toggleCategory(category.key)}
+                >
+                  <View style={styles.categoryTitleContainer}>
+                    <Text style={styles.categoryIcon}>{category.icon}</Text>
+                    <Text style={styles.categoryTitle}>{category.name}</Text>
+                    <Text style={styles.categoryCount}>({categoryAvatars.length})</Text>
+                  </View>
+                  <Ionicons 
+                    name={isExpanded ? "chevron-up" : "chevron-down"} 
+                    size={24} 
+                    color={colors.text.secondary} 
+                  />
+                </TouchableOpacity>
+
+                {/* Category Avatars */}
+                {isExpanded && (
+                  <View style={styles.gridContainer}>
+                    {categoryAvatars.map((avatar) => (
+                      <TouchableOpacity
+                        key={avatar.id}
+                        style={[
+                          styles.avatarItem,
+                          selectedAvatar === avatar.id && styles.avatarItemSelected,
+                        ]}
+                        onPress={() => handleSelectAvatar(avatar)}
+                      >
+                        <Image
+                          source={{ uri: avatar.url }}
+                          style={styles.avatarImage}
+                          resizeMode="cover"
+                        />
+                        {selectedAvatar === avatar.id && (
+                          <View style={styles.checkmark}>
+                            <Ionicons name="checkmark-circle" size={24} color={colors.accent.primary} />
+                          </View>
+                        )}
+                      </TouchableOpacity>
+                    ))}
+                  </View>
+                )}
+              </View>
+            );
+          })}
+
+          {/* Total count */}
+          <Text style={styles.endMessage}>
+            Totalt {totalAvatars} avatarer
+          </Text>
+        </ScrollView>
+
+        {/* Preview */}
+        {selectedAvatar && (
+          <View style={styles.previewBar}>
+            <Image
+              source={{ uri: getSelectedAvatarUrl() }}
+              style={styles.previewImage}
+            />
+            <Text style={styles.previewText}>Valgt avatar</Text>
+          </View>
+        )}
+      </View>
+    </Modal>
+  );
+}
 
   // ============================================
   // SECTION 2: CURATED BLONDE WOMEN (20) - Best unique blondes
