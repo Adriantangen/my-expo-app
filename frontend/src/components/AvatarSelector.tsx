@@ -377,18 +377,16 @@ export default function AvatarSelector({
                 </TouchableOpacity>
 
                 {isExpanded && (
-                  <FlatList
-                    data={categoryAvatars}
-                    keyExtractor={keyExtractor}
-                    renderItem={renderAvatarItem}
-                    numColumns={4}
-                    scrollEnabled={false}
-                    contentContainerStyle={styles.gridContainer}
-                    columnWrapperStyle={styles.gridRow}
-                    initialNumToRender={12}
-                    maxToRenderPerBatch={8}
-                    windowSize={5}
-                  />
+                  <View style={styles.avatarGrid}>
+                    {categoryAvatars.map((avatar) => (
+                      <AvatarItem
+                        key={avatar.id}
+                        avatar={avatar}
+                        isSelected={selectedAvatar === avatar.id}
+                        onSelect={() => handleSelectAvatar(avatar)}
+                      />
+                    ))}
+                  </View>
                 )}
               </View>
             );
