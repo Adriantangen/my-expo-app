@@ -197,7 +197,6 @@ const CATEGORIES = [
   { key: 'rodt', name: 'Rødt', icon: '👩‍🦰' },
   { key: 'gratt', name: 'Grått', icon: '🦳' },
   { key: 'fargerikt', name: 'Fargerikt', icon: '💜' },
-  { key: 'ingen', name: 'Ingen hår', icon: '👨‍🦲' },
 ];
 
 // Memoized avatar item for better performance
