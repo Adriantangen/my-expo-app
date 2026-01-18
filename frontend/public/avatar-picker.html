@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avatar Velger - Lorelei Stil</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #e8f4f8 0%, #f5f0e8 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        h1 {
+            text-align: center;
+            color: #4A7C59;
+            margin-bottom: 10px;
+        }
+        .instructions {
+            text-align: center;
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        .selected-list {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .selected-list h3 {
+            margin: 0 0 10px 0;
+            color: #4A7C59;
+        }
+        #selectedSeeds {
+            font-family: monospace;
+            font-size: 12px;
+            word-break: break-all;
+            background: #f5f5f5;
+            padding: 10px;
+            border-radius: 8px;
+            min-height: 40px;
+        }
+        .copy-btn {
+            background: #4A7C59;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .copy-btn:hover {
+            background: #3d6b4a;
+        }
+        .category {
+            margin-bottom: 30px;
+        }
+        .category h2 {
+            color: #333;
+            border-bottom: 2px solid #4A7C59;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .avatar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+            gap: 15px;
+        }
+        .avatar-item {
+            background: white;
+            border-radius: 12px;
+            padding: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: 3px solid transparent;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .avatar-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .avatar-item.selected {
+            border-color: #4A7C59;
+            background: #e8f4e8;
+        }
+        .avatar-item img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: #e8f4f8;
+        }
+        .avatar-item .seed {
+            font-size: 10px;
+            color: #888;
+            margin-top: 5px;
+            word-break: break-all;
+        }
+        .avatar-item .number {
+            font-size: 12px;
+            font-weight: bold;
+            color: #4A7C59;
+        }
+        .clear-btn {
+            background: #e07b67;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎨 Velg Dine Favoritt-Avatarer</h1>
+    <p class="instructions">Klikk på avatarene du liker. Kopier listen og send den til meg!</p>
+    
+    <div class="selected-list">
+        <h3>✅ Valgte avatarer (<span id="count">0</span>):</h3>
+        <div id="selectedSeeds">Ingen valgt ennå...</div>
+        <button class="copy-btn" onclick="copySeeds()">📋 Kopier liste</button>
+        <button class="clear-btn" onclick="clearSelection()">🗑️ Tøm</button>
+    </div>
+
+    <div id="avatarContainer"></div>
+
+    <script>
+        const selectedSeeds = new Set();
+        
+        // Avatar categories with different seeds
+        const categories = [
+            {
+                name: "👱‍♀️ Blonde Kvinner",
+                seeds: Array.from({length: 30}, (_, i) => `blonde_lady_${i+1}`),
+                skinColor: "f8d9c4",
+                hairColor: "f2d388"
+            },
+            {
+                name: "👩‍🦰 Rødhårede Kvinner", 
+                seeds: Array.from({length: 20}, (_, i) => `redhead_beauty_${i+1}`),
+                skinColor: "f5d0c5",
+                hairColor: "b55239"
+            },
+            {
+                name: "👩 Brunette Kvinner",
+                seeds: Array.from({length: 30}, (_, i) => `brunette_queen_${i+1}`),
+                skinColor: "f8d9c4",
+                hairColor: "5a3825"
+            },
+            {
+                name: "👩‍🦱 Mørkt Hår",
+                seeds: Array.from({length: 30}, (_, i) => `dark_beauty_${i+1}`),
+                skinColor: "eac393",
+                hairColor: "1a1a1a"
+            },
+            {
+                name: "💜 Fashion Hår (Fargerikt)",
+                seeds: Array.from({length: 20}, (_, i) => `fashion_star_${i+1}`),
+                skinColor: "f8d9c4",
+                hairColor: ["ff69b4", "9370db", "00ced1", "da70d6", "8a2be2"][i % 5]
+            },
+            {
+                name: "👴 Eldre med Grått Hår",
+                seeds: Array.from({length: 15}, (_, i) => `wise_elder_${i+1}`),
+                skinColor: "f8d9c4",
+                hairColor: "9e9e9e"
+            },
+            {
+                name: "🌍 Mørk Hud",
+                seeds: Array.from({length: 25}, (_, i) => `melanin_queen_${i+1}`),
+                skinColor: "8d5524",
+                hairColor: "1a1a1a"
+            },
+            {
+                name: "🌸 Asiatisk Inspirert",
+                seeds: Array.from({length: 20}, (_, i) => `asian_flower_${i+1}`),
+                skinColor: "ffe0bd",
+                hairColor: "090806"
+            },
+            {
+                name: "👨 Menn - Blonde",
+                seeds: Array.from({length: 15}, (_, i) => `blonde_man_${i+1}`),
+                skinColor: "f8d9c4",
+                hairColor: "f2d388",
+                noEarrings: true
+            },
+            {
+                name: "👨‍🦱 Menn - Mørkt Hår",
+                seeds: Array.from({length: 15}, (_, i) => `dark_man_${i+1}`),
+                skinColor: "d5a87c",
+                hairColor: "2c1810",
+                noEarrings: true
+            }
+        ];
+
+        function getAvatarUrl(seed, skinColor, hairColor, noEarrings = false) {
+            const earrings = noEarrings ? 0 : 100;
+            return `https://api.dicebear.com/9.x/lorelei/svg?seed=${encodeURIComponent(seed)}&skinColor=${skinColor}&hairColor=${hairColor}&beardProbability=0&earringsProbability=${earrings}&mouth=happy01,happy02,happy03,happy04,happy05&head=variant01,variant02&size=80&backgroundColor=e8f4f8`;
+        }
+
+        function toggleAvatar(seed, element) {
+            if (selectedSeeds.has(seed)) {
+                selectedSeeds.delete(seed);
+                element.classList.remove('selected');
+            } else {
+                selectedSeeds.add(seed);
+                element.classList.add('selected');
+            }
+            updateSelectedDisplay();
+        }
+
+        function updateSelectedDisplay() {
+            const display = document.getElementById('selectedSeeds');
+            const count = document.getElementById('count');
+            count.textContent = selectedSeeds.size;
+            
+            if (selectedSeeds.size === 0) {
+                display.textContent = 'Ingen valgt ennå...';
+            } else {
+                display.textContent = Array.from(selectedSeeds).join(', ');
+            }
+        }
+
+        function copySeeds() {
+            const text = Array.from(selectedSeeds).join(', ');
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Kopiert! Lim inn i chatten.');
+            });
+        }
+
+        function clearSelection() {
+            selectedSeeds.clear();
+            document.querySelectorAll('.avatar-item.selected').forEach(el => {
+                el.classList.remove('selected');
+            });
+            updateSelectedDisplay();
+        }
+
+        // Generate avatar grid
+        const container = document.getElementById('avatarContainer');
+        let globalCounter = 1;
+
+        categories.forEach(category => {
+            const categoryDiv = document.createElement('div');
+            categoryDiv.className = 'category';
+            
+            const title = document.createElement('h2');
+            title.textContent = category.name;
+            categoryDiv.appendChild(title);
+
+            const grid = document.createElement('div');
+            grid.className = 'avatar-grid';
+
+            category.seeds.forEach((seed, index) => {
+                const hairColor = Array.isArray(category.hairColor) 
+                    ? category.hairColor[index % category.hairColor.length]
+                    : category.hairColor;
+
+                const item = document.createElement('div');
+                item.className = 'avatar-item';
+                item.onclick = () => toggleAvatar(seed, item);
+
+                const img = document.createElement('img');
+                img.src = getAvatarUrl(seed, category.skinColor, hairColor, category.noEarrings);
+                img.loading = 'lazy';
+
+                const number = document.createElement('div');
+                number.className = 'number';
+                number.textContent = `#${globalCounter++}`;
+
+                const seedLabel = document.createElement('div');
+                seedLabel.className = 'seed';
+                seedLabel.textContent = seed.substring(0, 15) + '...';
+
+                item.appendChild(img);
+                item.appendChild(number);
+                item.appendChild(seedLabel);
+                grid.appendChild(item);
+            });
+
+            categoryDiv.appendChild(grid);
+            container.appendChild(categoryDiv);
+        });
+    </script>
+</body>
+</html>
