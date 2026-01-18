@@ -574,6 +574,35 @@ const generateAvatars = (): Avatar[] => {
 // Pre-generate all avatars
 const ALL_AVATARS = generateAvatars();
 
+// Define categories with ranges
+interface AvatarCategory {
+  name: string;
+  icon: string;
+  startIndex: number;
+  endIndex: number;
+}
+
+// Calculate category ranges based on generation order
+const AVATAR_CATEGORIES: AvatarCategory[] = [
+  { name: 'Spesielle', icon: '⭐', startIndex: 0, endIndex: 49 },
+  { name: 'Kvinner - Diverse', icon: '👩', startIndex: 50, endIndex: 159 },
+  { name: 'Eldre', icon: '🧓', startIndex: 160, endIndex: 174 },
+  { name: 'Glamorøse', icon: '✨', startIndex: 175, endIndex: 224 },
+  { name: 'Blonde Kvinner', icon: '👱‍♀️', startIndex: 225, endIndex: 274 },
+  { name: 'Brunette Kvinner', icon: '👩', startIndex: 275, endIndex: 324 },
+  { name: 'Rødt Hår', icon: '👩‍🦰', startIndex: 325, endIndex: 364 },
+  { name: 'Svart Hår Kvinner', icon: '👩‍🦱', startIndex: 365, endIndex: 414 },
+  { name: 'Grått Hår Kvinner', icon: '🦳', startIndex: 415, endIndex: 454 },
+  { name: 'Fargerikt Hår', icon: '💜', startIndex: 455, endIndex: 504 },
+  { name: 'Skallet Kvinner', icon: '👩‍🦲', startIndex: 505, endIndex: 544 },
+  { name: 'Mørk Hud Kvinner', icon: '🌍', startIndex: 545, endIndex: 594 },
+  { name: 'Blonde Menn', icon: '👱', startIndex: 595, endIndex: 619 },
+  { name: 'Brunt Hår Menn', icon: '👨', startIndex: 620, endIndex: 644 },
+  { name: 'Svart Hår Menn', icon: '👨‍🦱', startIndex: 645, endIndex: 669 },
+  { name: 'Grått Hår Menn', icon: '🧔‍♂️', startIndex: 670, endIndex: 689 },
+  { name: 'Skallet Menn', icon: '👨‍🦲', startIndex: 690, endIndex: 714 },
+];
+
 interface AvatarSelectorProps {
   visible: boolean;
   onClose: () => void;
@@ -588,17 +617,22 @@ export default function AvatarSelector({
   currentAvatarId 
 }: AvatarSelectorProps) {
   const [selectedAvatar, setSelectedAvatar] = useState<string | null>(currentAvatarId || null);
-  const [visibleCount, setVisibleCount] = useState(AVATARS_PER_PAGE);
+  const [expandedCategories, setExpandedCategories] = useState<Set<string>>(new Set(['Blonde Kvinner']));
 
-  const visibleAvatars = ALL_AVATARS.slice(0, visibleCount);
-  const hasMore = visibleCount < ALL_AVATARS.length;
+  const toggleCategory = (categoryName: string) => {
+    setExpandedCategories(prev => {
+      const newSet = new Set(prev);
+      if (newSet.has(categoryName)) {
+        newSet.delete(categoryName);
+      } else {
+        newSet.add(categoryName);
+      }
+      return newSet;
+    });
+  };
 
   const handleSelectAvatar = (avatar: Avatar) => {
     setSelectedAvatar(avatar.id);
-  };
-
-  const handleLoadMore = () => {
-    setVisibleCount(prev => Math.min(prev + AVATARS_PER_PAGE, ALL_AVATARS.length));
   };
 
   const handleSave = () => {
@@ -611,12 +645,16 @@ export default function AvatarSelector({
     }
   };
 
-  // Reset visible count when modal opens
+  // Reset when modal opens
   React.useEffect(() => {
     if (visible) {
-      setVisibleCount(AVATARS_PER_PAGE);
+      setExpandedCategories(new Set(['Blonde Kvinner']));
     }
   }, [visible]);
+
+  const getAvatarsForCategory = (category: AvatarCategory) => {
+    return ALL_AVATARS.slice(category.startIndex, Math.min(category.endIndex + 1, ALL_AVATARS.length));
+  };
 
   return (
     <Modal
@@ -641,52 +679,69 @@ export default function AvatarSelector({
           </TouchableOpacity>
         </View>
 
-        {/* Avatar Grid */}
+        {/* Avatar Categories */}
         <ScrollView 
           style={styles.avatarGrid}
           contentContainerStyle={styles.avatarGridContent}
           showsVerticalScrollIndicator={false}
         >
-          <View style={styles.gridContainer}>
-            {visibleAvatars.map((avatar) => (
-              <TouchableOpacity
-                key={avatar.id}
-                style={[
-                  styles.avatarItem,
-                  selectedAvatar === avatar.id && styles.avatarItemSelected,
-                ]}
-                onPress={() => handleSelectAvatar(avatar)}
-              >
-                <Image
-                  source={{ uri: avatar.url }}
-                  style={styles.avatarImage}
-                  resizeMode="cover"
-                />
-                {selectedAvatar === avatar.id && (
-                  <View style={styles.checkmark}>
-                    <Ionicons name="checkmark-circle" size={24} color={colors.accent.primary} />
+          {AVATAR_CATEGORIES.map((category) => {
+            const isExpanded = expandedCategories.has(category.name);
+            const categoryAvatars = getAvatarsForCategory(category);
+            
+            return (
+              <View key={category.name} style={styles.categorySection}>
+                {/* Category Header */}
+                <TouchableOpacity 
+                  style={styles.categoryHeader}
+                  onPress={() => toggleCategory(category.name)}
+                >
+                  <View style={styles.categoryTitleContainer}>
+                    <Text style={styles.categoryIcon}>{category.icon}</Text>
+                    <Text style={styles.categoryTitle}>{category.name}</Text>
+                    <Text style={styles.categoryCount}>({categoryAvatars.length})</Text>
+                  </View>
+                  <Ionicons 
+                    name={isExpanded ? "chevron-up" : "chevron-down"} 
+                    size={24} 
+                    color={colors.text.secondary} 
+                  />
+                </TouchableOpacity>
+
+                {/* Category Avatars */}
+                {isExpanded && (
+                  <View style={styles.gridContainer}>
+                    {categoryAvatars.map((avatar) => (
+                      <TouchableOpacity
+                        key={avatar.id}
+                        style={[
+                          styles.avatarItem,
+                          selectedAvatar === avatar.id && styles.avatarItemSelected,
+                        ]}
+                        onPress={() => handleSelectAvatar(avatar)}
+                      >
+                        <Image
+                          source={{ uri: avatar.url }}
+                          style={styles.avatarImage}
+                          resizeMode="cover"
+                        />
+                        {selectedAvatar === avatar.id && (
+                          <View style={styles.checkmark}>
+                            <Ionicons name="checkmark-circle" size={24} color={colors.accent.primary} />
+                          </View>
+                        )}
+                      </TouchableOpacity>
+                    ))}
                   </View>
                 )}
-              </TouchableOpacity>
-            ))}
-          </View>
+              </View>
+            );
+          })}
 
-          {/* Load More Button */}
-          {hasMore && (
-            <TouchableOpacity style={styles.loadMoreButton} onPress={handleLoadMore}>
-              <Text style={styles.loadMoreText}>
-                Vis flere ({ALL_AVATARS.length - visibleCount} igjen)
-              </Text>
-              <Ionicons name="chevron-down" size={20} color={colors.accent.primary} />
-            </TouchableOpacity>
-          )}
-
-          {/* End message */}
-          {!hasMore && (
-            <Text style={styles.endMessage}>
-              Alle {ALL_AVATARS.length} avatarer vist
-            </Text>
-          )}
+          {/* Total count */}
+          <Text style={styles.endMessage}>
+            Totalt {ALL_AVATARS.length} avatarer
+          </Text>
         </ScrollView>
 
         {/* Preview */}
