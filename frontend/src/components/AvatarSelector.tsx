@@ -108,13 +108,20 @@ const generateAvatars = () => {
   // BLONDT HÅR (80 avatarer)
   for (let i = 1; i <= 80; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
+    // Skip if hair color is too similar to skin color
     if (skinColor.startsWith('f2d') || skinColor.startsWith('ffd') || skinColor.startsWith('f0e')) continue;
     
     categories.blondt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `blonde_v2_${i}`,
+        `blonde_cute_${i}`,
         skinColor,
+        BLONDE_HAIR[i % BLONDE_HAIR.length],
+        { earrings: i % 3 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
         BLONDE_HAIR[i % BLONDE_HAIR.length],
         { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
         BACKGROUND_COLOR
