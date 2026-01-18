@@ -13,7 +13,8 @@ import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows } from '../theme';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
-const AVATAR_SIZE = (SCREEN_WIDTH - spacing.lg * 2 - spacing.sm * 3) / 4;
+// Fixed avatar size for better grid layout on all screens
+const AVATAR_SIZE = 70;
 
 interface Avatar {
   id: string;
