@@ -489,6 +489,13 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.sm,
     paddingHorizontal: spacing.xs,
   },
+  avatarGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'flex-start',
+    gap: spacing.sm,
+    paddingVertical: spacing.sm,
+  },
   gridRow: {
     justifyContent: 'space-between',
     marginBottom: spacing.sm,
