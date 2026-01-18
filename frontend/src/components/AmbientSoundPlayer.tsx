@@ -83,7 +83,7 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
           audio.play().then(() => {
             setIsPlaying(true);
             setIsLoading(false);
-            setModalVisible(false);
+            // Modal forblir åpen - brukeren lukker selv
           }).catch(err => {
             console.log('Playback error:', err);
             setIsLoading(false);
