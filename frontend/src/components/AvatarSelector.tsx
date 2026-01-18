@@ -360,6 +360,123 @@ const generateAvatars = (): Avatar[] => {
     });
   });
 
+  // ============================================
+  // SECTION 8: BLONDE WOMEN (30)
+  // ============================================
+  for (let i = 1; i <= 30; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `blonde_lady_${i}`,
+        LIGHT_SKIN[i % LIGHT_SKIN.length],
+        BLONDE_HAIR[i % BLONDE_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 9: BRUNETTE WOMEN (30)
+  // ============================================
+  for (let i = 1; i <= 30; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `brunette_queen_${i}`,
+        LIGHT_SKIN[i % LIGHT_SKIN.length],
+        BROWN_HAIR[i % BROWN_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 10: RED HAIR WOMEN (20)
+  // ============================================
+  for (let i = 1; i <= 20; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `redhead_beauty_${i}`,
+        LIGHT_SKIN[i % LIGHT_SKIN.length],
+        RED_HAIR[i % RED_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true, freckles: i % 3 === 0 },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 11: DARK HAIR WOMEN (30)
+  // ============================================
+  for (let i = 1; i <= 30; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `dark_beauty_${i}`,
+        i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length],
+        BLACK_HAIR[i % BLACK_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 12: FASHION/COLORFUL HAIR (25)
+  // ============================================
+  for (let i = 1; i <= 25; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `fashion_star_${i}`,
+        LIGHT_SKIN[i % LIGHT_SKIN.length],
+        FASHION_HAIR[i % FASHION_HAIR.length],
+        { earrings: true, noBeard: true, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 13: DARK SKIN WOMEN (25)
+  // ============================================
+  for (let i = 1; i <= 25; i++) {
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `melanin_queen_${i}`,
+        DARK_SKIN[i % DARK_SKIN.length],
+        i % 2 === 0 ? BLACK_HAIR[i % BLACK_HAIR.length] : BROWN_HAIR[i % BROWN_HAIR.length],
+        { earrings: i % 2 === 0, noBeard: true, closedSmile: true, slimFace: true },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
+  // ============================================
+  // SECTION 14: MEN - VARIOUS (30)
+  // ============================================
+  for (let i = 1; i <= 30; i++) {
+    let hairColor;
+    if (i <= 10) hairColor = BLONDE_HAIR[i % BLONDE_HAIR.length];
+    else if (i <= 20) hairColor = BROWN_HAIR[i % BROWN_HAIR.length];
+    else hairColor = BLACK_HAIR[i % BLACK_HAIR.length];
+    
+    avatars.push({
+      id: `avatar_${idCounter++}`,
+      url: getAvatarUrl(
+        `handsome_man_${i}`,
+        i % 3 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : (i % 3 === 1 ? MEDIUM_SKIN[i % MEDIUM_SKIN.length] : DARK_SKIN[i % DARK_SKIN.length]),
+        hairColor,
+        { earrings: false, noBeard: false, closedSmile: true, slimFace: false },
+        BACKGROUND_COLOR
+      ),
+    });
+  }
+
   return avatars;
 };
 
