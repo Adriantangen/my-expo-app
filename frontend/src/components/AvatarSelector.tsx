@@ -182,13 +182,13 @@ const generateAvatars = () => {
     });
   }
 
-  // INGEN HÅR / SKALLET (60 avatarer) - Lorelei style with very short/bald look
+  // INGEN HÅR / SKALLET (60 avatarer) - Fullstendige avatarer uten hår
   for (let i = 1; i <= 60; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
-    // Use a hair color very close to skin to simulate bald, with short hair variant
+    // Use hairProbability=0 to get bald avatars
     categories.ingen.push({
       id: `avatar_${idCounter++}`,
-      url: `https://api.dicebear.com/9.x/lorelei/svg?seed=bald_lorelei_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&skinColor=${skinColor}&hairColor=${skinColor}&beardProbability=0&earringsProbability=${i % 2 === 0 ? 100 : 0}&mouth=happy01,happy02,happy03,happy04,happy05&head=variant01,variant02&hair=variant04,variant05,variant06,variant07`,
+      url: `https://api.dicebear.com/9.x/lorelei/svg?seed=bald_full_${i}&size=80&backgroundColor=${BACKGROUND_COLOR}&skinColor=${skinColor}&hairProbability=0&beardProbability=0&earringsProbability=${i % 2 === 0 ? 100 : 0}&mouth=happy01,happy02,happy03,happy04,happy05,happy06,happy07,happy08&head=variant01,variant02`,
     });
   }
 
