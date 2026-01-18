@@ -87,114 +87,98 @@ const generateAvatars = () => {
     rodt: [],
     gratt: [],
     fargerikt: [],
-    ingen: [],
   };
   
   let idCounter = 1;
 
-  // BLONDT HÅR (150 avatarer)
-  for (let i = 1; i <= 150; i++) {
+  // BLONDT HÅR (160 avatarer - 150 + 10 menn)
+  for (let i = 1; i <= 160; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     
     categories.blondt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `blonde_v4_${i}`,
+        `blonde_v5_${i}`,
         skinColor,
         BLONDE_HAIR[i % BLONDE_HAIR.length],
-        { earrings: i % 3 === 0 },
+        { earrings: i % 4 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // BRUNT HÅR (100 avatarer)
-  for (let i = 1; i <= 100; i++) {
+  // BRUNT HÅR (110 avatarer - 100 + 10 menn)
+  for (let i = 1; i <= 110; i++) {
     const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : 
                       (i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : OLIVE_SKIN[i % OLIVE_SKIN.length]);
     
     categories.brunt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `brown_v4_${i}`,
+        `brown_v5_${i}`,
         skinColor,
         BROWN_HAIR[i % BROWN_HAIR.length],
-        { earrings: i % 3 === 0 },
+        { earrings: i % 4 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // SVART HÅR (100 avatarer)
-  for (let i = 1; i <= 100; i++) {
+  // SVART HÅR (110 avatarer - 100 + 10 menn)
+  for (let i = 1; i <= 110; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     categories.svart.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `black_v4_${i}`,
+        `black_v5_${i}`,
         skinColor,
         BLACK_HAIR[i % BLACK_HAIR.length],
-        { earrings: i % 3 === 0 },
+        { earrings: i % 4 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // RØDT HÅR (50 avatarer)
-  for (let i = 1; i <= 50; i++) {
+  // RØDT HÅR (60 avatarer - 50 + 10 menn)
+  for (let i = 1; i <= 60; i++) {
     const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length];
     categories.rodt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `red_v4_${i}`,
+        `red_v5_${i}`,
         skinColor,
         RED_HAIR[i % RED_HAIR.length],
-        { earrings: i % 3 === 0 },
+        { earrings: i % 4 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // GRÅTT HÅR (100 avatarer)
-  for (let i = 1; i <= 100; i++) {
+  // GRÅTT HÅR (110 avatarer - 100 + 10 menn)
+  for (let i = 1; i <= 110; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     categories.gratt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `gray_v4_${i}`,
+        `gray_v5_${i}`,
         skinColor,
         GRAY_HAIR[i % GRAY_HAIR.length],
-        { earrings: i % 3 === 0, glasses: i % 5 === 0 },
+        { earrings: i % 4 === 0, glasses: i % 5 === 0 },
         BACKGROUND_COLOR
       ),
     });
   }
 
-  // FARGERIKT HÅR (50 avatarer)
-  for (let i = 1; i <= 50; i++) {
+  // FARGERIKT HÅR (60 avatarer - 50 + 10 menn)
+  for (let i = 1; i <= 60; i++) {
     const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : MEDIUM_SKIN[i % MEDIUM_SKIN.length];
     categories.fargerikt.push({
       id: `avatar_${idCounter++}`,
       url: getAvatarUrl(
-        `fashion_v4_${i}`,
+        `fashion_v5_${i}`,
         skinColor,
         FASHION_HAIR[i % FASHION_HAIR.length],
-        { earrings: true },
-        BACKGROUND_COLOR
-      ),
-    });
-  }
-
-  // INGEN HÅR / SKALLET (50 avatarer)
-  for (let i = 1; i <= 50; i++) {
-    const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
-    categories.ingen.push({
-      id: `avatar_${idCounter++}`,
-      url: getAvatarUrl(
-        `bald_v4_${i}`,
-        skinColor,
-        skinColor,
-        { earrings: i % 3 === 0, bald: true },
+        { earrings: i % 3 === 0 },
         BACKGROUND_COLOR
       ),
     });
