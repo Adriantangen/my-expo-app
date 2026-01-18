@@ -25,11 +25,11 @@ const AMBIENT_SOUNDS = [
     url: 'https://www.bensound.com/bensound-music/bensound-pianomoment.mp3',
   },
   {
-    id: 'dreams',
-    name: 'Drømmer',
-    icon: '💭',
-    description: 'Drømmende og fredelig melodi',
-    url: 'https://www.bensound.com/bensound-music/bensound-dreams.mp3',
+    id: 'deepblue',
+    name: 'Dypt hav',
+    icon: '🌊',
+    description: 'Bølgeskvulp med ambient melodi',
+    url: 'https://www.bensound.com/bensound-music/bensound-deepblue.mp3',
   },
   {
     id: 'tenderness',
@@ -41,15 +41,15 @@ const AMBIENT_SOUNDS = [
   {
     id: 'slowmotion',
     name: 'Stille øyeblikk',
-    icon: '🌊',
+    icon: '🧘',
     description: 'Rolig og meditativ stemning',
     url: 'https://www.bensound.com/bensound-music/bensound-slowmotion.mp3',
   },
   {
     id: 'relaxing',
-    name: 'Avslapning',
-    icon: '🧘',
-    description: 'Dyp avslapningsmusikk',
+    name: 'Spa-avslapning',
+    icon: '🛁',
+    description: 'Klassisk spa-musikk',
     url: 'https://www.bensound.com/bensound-music/bensound-relaxing.mp3',
   },
   {
@@ -60,11 +60,11 @@ const AMBIENT_SOUNDS = [
     url: 'https://www.bensound.com/bensound-music/bensound-love.mp3',
   },
   {
-    id: 'memories',
-    name: 'Minner',
-    icon: '🌙',
-    description: 'Nostalgisk og fredelig',
-    url: 'https://www.bensound.com/bensound-music/bensound-memories.mp3',
+    id: 'newdawn',
+    name: 'Ny dag',
+    icon: '🌅',
+    description: 'Fredelig morgenmelodi med fløyte',
+    url: 'https://www.bensound.com/bensound-music/bensound-newdawn.mp3',
   },
   {
     id: 'november',
@@ -81,11 +81,11 @@ const AMBIENT_SOUNDS = [
     url: 'https://www.bensound.com/bensound-music/bensound-onceagain.mp3',
   },
   {
-    id: 'ofelern',
-    name: 'Ofelía',
-    icon: '🌸',
-    description: 'Poetisk og vakker melodi',
-    url: 'https://www.bensound.com/bensound-music/bensound-ofelern.mp3',
+    id: 'birth',
+    name: 'Naturens ro',
+    icon: '🌿',
+    description: 'Zen-musikk med naturlyder',
+    url: 'https://www.bensound.com/bensound-music/bensound-birth.mp3',
   },
 ];
 
