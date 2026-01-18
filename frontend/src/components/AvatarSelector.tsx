@@ -194,7 +194,6 @@ const CATEGORIES = [
   { key: 'blondt', name: 'Blondt', icon: '👱' },
   { key: 'brunt', name: 'Brunt', icon: '👩' },
   { key: 'svart', name: 'Svart', icon: '👩‍🦱' },
-  { key: 'rodt', name: 'Rødt', icon: '👩‍🦰' },
   { key: 'gratt', name: 'Grått', icon: '🦳' },
   { key: 'fargerikt', name: 'Fargerikt', icon: '💜' },
   { key: 'ingen', name: 'Ingen hår', icon: '👨‍🦲' },
