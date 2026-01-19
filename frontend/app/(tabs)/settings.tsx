@@ -262,22 +262,31 @@ export default function SettingsScreen() {
     return date.toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' });
   };
 
-  const handleLogout = () => {
-    Alert.alert(
-      t('logout'),
-      t('logoutConfirm'),
-      [
-        { text: t('cancel'), style: 'cancel' },
-        {
-          text: t('logout'),
-          style: 'destructive',
-          onPress: async () => {
-            await logout();
-            router.replace('/auth/login');
+  const handleLogout = async () => {
+    if (Platform.OS === 'web') {
+      // Web doesn't support Alert.alert well, use confirm instead
+      const confirmed = window.confirm(t('logoutConfirm') || 'Er du sikker på at du vil logge ut?');
+      if (confirmed) {
+        await logout();
+        router.replace('/auth/login');
+      }
+    } else {
+      Alert.alert(
+        t('logout'),
+        t('logoutConfirm'),
+        [
+          { text: t('cancel'), style: 'cancel' },
+          {
+            text: t('logout'),
+            style: 'destructive',
+            onPress: async () => {
+              await logout();
+              router.replace('/auth/login');
+            },
           },
-        },
-      ]
-    );
+        ]
+      );
+    }
   };
 
   const handleSendFeedback = async () => {
