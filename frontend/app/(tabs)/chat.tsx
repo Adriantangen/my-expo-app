@@ -91,20 +91,28 @@ const CRISIS_HELPLINES: Record<string, { name: string; phone: string; website?: 
 
 // Comprehensive crisis keywords in multiple languages
 const CRISIS_KEYWORDS = [
-  // Norwegian
+  // Norwegian - expanded
   'selvmord', 'ta livet mitt', 'ta livet av meg', 'vil dø', 'vil ikke leve', 
-  'orker ikke mer', 'ingen vits', 'avslutte livet', 'ende mitt liv', 'skade meg selv',
-  'kutte meg', 'henge meg', 'hoppe', 'piller', 'overdose',
+  'orker ikke mer', 'orker ikke leve', 'orker ikke å leve', 'ingen vits', 
+  'avslutte livet', 'ende mitt liv', 'skade meg selv', 'gjøre slutt på alt',
+  'kutte meg', 'henge meg', 'hoppe', 'piller', 'overdose', 'gi opp',
+  'ikke verdt å leve', 'ferdig med livet', 'vil forsvinne', 'vil bort',
+  'ingen grunn til å leve', 'bedre uten meg', 'alle hadde hatt det bedre',
+  'vil ikke våkne', 'håper jeg ikke våkner', 'slutte å eksistere',
+  'tar livet mitt', 'ender livet', 'livstrøtt', 'lei av livet',
+  'ingen ser meg', 'ingen bryr seg', 'helt alene', 'ingen vits å fortsette',
   // English
   'suicide', 'kill myself', 'end my life', 'want to die', 'dont want to live',
-  'no point in living', 'hopeless', 'end it all', 'self harm', 'cut myself',
-  'hang myself', 'jump off', 'overdose', 'take my life',
+  "don't want to live", 'no point in living', 'hopeless', 'end it all', 
+  'self harm', 'cut myself', 'hang myself', 'jump off', 'overdose', 
+  'take my life', 'better off dead', 'wish i was dead', 'rather be dead',
+  'no reason to live', 'cant go on', "can't go on", 'give up',
   // Swedish
-  'självmord', 'ta mitt liv', 'vill dö', 'orkar inte mer', 'ingen mening',
-  'avsluta livet', 'skada mig själv',
+  'självmord', 'ta mitt liv', 'vill dö', 'orkar inte mer', 'orkar inte leva',
+  'ingen mening', 'avsluta livet', 'skada mig själv',
   // Danish
-  'selvmord', 'tage mit liv', 'vil dø', 'orker ikke mere', 'ingen mening',
-  'afslutte livet', 'skade mig selv',
+  'selvmord', 'tage mit liv', 'vil dø', 'orker ikke mere', 'orker ikke leve',
+  'ingen mening', 'afslutte livet', 'skade mig selv',
   // German
   'selbstmord', 'suizid', 'mich umbringen', 'sterben wollen', 'nicht mehr leben',
   'keinen sinn', 'mich verletzen', 'aufhören zu leben',
