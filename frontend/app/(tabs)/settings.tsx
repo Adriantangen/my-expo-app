@@ -618,7 +618,7 @@ export default function SettingsScreen() {
           <Text style={styles.logoutText}>{t('logout')}</Text>
         </TouchableOpacity>
 
-        <Text style={styles.version}>Mindiary v1.0.0</Text>
+        <Text style={styles.version}>Mindary v1.0.0</Text>
       </ScrollView>
 
       {/* Language Picker Modal */}
