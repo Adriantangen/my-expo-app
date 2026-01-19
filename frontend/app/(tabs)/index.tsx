@@ -136,6 +136,13 @@ export default function HomeScreen() {
     loadAvatar();
   }, [user]);
 
+  // Reload avatar when screen comes into focus (e.g., after changing avatar in settings)
+  useFocusEffect(
+    useCallback(() => {
+      loadAvatar();
+    }, [user?.user_id])
+  );
+
   const loadAvatar = async () => {
     if (!user?.user_id) return;
     try {
