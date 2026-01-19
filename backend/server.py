@@ -401,9 +401,12 @@ async def exchange_google_session(request: Request, response: Response):
     if not session_id:
         raise HTTPException(status_code=400, detail="session_id required")
     
+    # OAuth backend URL - use environment variable for production
+    oauth_backend_url = os.environ.get('OAUTH_BACKEND_URL', 'https://demobackend.emergentagent.com')
+    
     async with httpx.AsyncClient() as client:
         resp = await client.get(
-            "https://demobackend.emergentagent.com/auth/v1/env/oauth/session-data",
+            f"{oauth_backend_url}/auth/v1/env/oauth/session-data",
             headers={"X-Session-ID": session_id}
         )
         
