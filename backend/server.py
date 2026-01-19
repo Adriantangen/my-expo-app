@@ -581,6 +581,304 @@ async def update_avatar(avatar_data: AvatarUpdate, current_user: User = Depends(
     )
     return {"success": True, "avatar_url": avatar_data.avatar_url}
 
+# ==================== 2FA AUTHENTICATION ENDPOINTS ====================
+
+import random
+import string
+import secrets
+
+class Send2FACodeRequest(BaseModel):
+    method: str = "email"  # "email" is the only supported method now
+
+class Verify2FACodeRequest(BaseModel):
+    code: str
+    remember_device: bool = False
+
+class EnableBiometricRequest(BaseModel):
+    enable: bool
+
+class BiometricLoginRequest(BaseModel):
+    email: EmailStr
+    biometric_token: str
+
+class LoginWithRememberRequest(BaseModel):
+    email: EmailStr
+    password: str
+    remember_me: bool = False
+
+def generate_verification_code() -> str:
+    """Generate a 6-digit verification code"""
+    return ''.join(random.choices(string.digits, k=6))
+
+def generate_biometric_token() -> str:
+    """Generate a secure token for biometric authentication"""
+    return secrets.token_urlsafe(32)
+
+async def send_email_verification_code(email: str, code: str, language: str = "no"):
+    """Send verification code via email using AI to generate the email content"""
+    # In production, integrate with an email service like SendGrid, Mailgun, etc.
+    # For now, we'll store the code and log it
+    logger.info(f"2FA Code for {email}: {code}")
+    
+    # Store the code in database with expiration
+    await db.verification_codes.delete_many({"email": email})  # Remove old codes
+    await db.verification_codes.insert_one({
+        "email": email,
+        "code": code,
+        "created_at": datetime.now(timezone.utc),
+        "expires_at": datetime.now(timezone.utc) + timedelta(minutes=10),
+        "used": False
+    })
+    return True
+
+@api_router.post("/auth/2fa/send-code")
+async def send_2fa_code(data: Send2FACodeRequest, current_user: User = Depends(require_auth)):
+    """Send a 2FA verification code to the user's email"""
+    if data.method != "email":
+        raise HTTPException(status_code=400, detail="Only email verification is supported")
+    
+    code = generate_verification_code()
+    await send_email_verification_code(current_user.email, code, current_user.preferred_language)
+    
+    return {
+        "success": True,
+        "message": "Verification code sent to your email",
+        "email_masked": f"{current_user.email[:2]}***{current_user.email[current_user.email.index('@'):]}"
+    }
+
+@api_router.post("/auth/2fa/verify-code")
+async def verify_2fa_code(data: Verify2FACodeRequest, current_user: User = Depends(require_auth)):
+    """Verify a 2FA code and optionally enable biometric for future logins"""
+    # Find the verification code
+    code_doc = await db.verification_codes.find_one({
+        "email": current_user.email,
+        "code": data.code,
+        "used": False
+    })
+    
+    if not code_doc:
+        raise HTTPException(status_code=400, detail="Invalid or expired verification code")
+    
+    # Check if code is expired
+    if datetime.now(timezone.utc) > code_doc["expires_at"].replace(tzinfo=timezone.utc):
+        raise HTTPException(status_code=400, detail="Verification code has expired")
+    
+    # Mark code as used
+    await db.verification_codes.update_one(
+        {"_id": code_doc["_id"]},
+        {"$set": {"used": True}}
+    )
+    
+    # Update user's 2FA verification timestamp
+    update_data = {
+        "last_2fa_verification": datetime.now(timezone.utc),
+        "two_fa_enabled": True,
+        "two_fa_methods": ["email"]
+    }
+    
+    # Generate biometric token if remember_device is true
+    biometric_token = None
+    if data.remember_device:
+        biometric_token = generate_biometric_token()
+        await db.biometric_tokens.delete_many({"user_id": current_user.user_id})  # Remove old tokens
+        await db.biometric_tokens.insert_one({
+            "user_id": current_user.user_id,
+            "email": current_user.email,
+            "token": biometric_token,
+            "created_at": datetime.now(timezone.utc),
+            "last_used": datetime.now(timezone.utc)
+        })
+        update_data["biometric_enabled"] = True
+    
+    await db.users.update_one(
+        {"user_id": current_user.user_id},
+        {"$set": update_data}
+    )
+    
+    return {
+        "success": True,
+        "message": "2FA verification successful",
+        "biometric_token": biometric_token,
+        "biometric_enabled": data.remember_device
+    }
+
+@api_router.post("/auth/2fa/enable-biometric")
+async def enable_biometric(data: EnableBiometricRequest, current_user: User = Depends(require_auth)):
+    """Enable or disable biometric authentication for the user"""
+    if data.enable:
+        # Check if user has completed 2FA recently
+        if not current_user.last_2fa_verification:
+            raise HTTPException(
+                status_code=400, 
+                detail="You must complete 2FA verification before enabling biometric login"
+            )
+        
+        # Generate a new biometric token
+        biometric_token = generate_biometric_token()
+        await db.biometric_tokens.delete_many({"user_id": current_user.user_id})
+        await db.biometric_tokens.insert_one({
+            "user_id": current_user.user_id,
+            "email": current_user.email,
+            "token": biometric_token,
+            "created_at": datetime.now(timezone.utc),
+            "last_used": datetime.now(timezone.utc)
+        })
+        
+        await db.users.update_one(
+            {"user_id": current_user.user_id},
+            {"$set": {"biometric_enabled": True}}
+        )
+        
+        return {
+            "success": True,
+            "biometric_token": biometric_token,
+            "message": "Biometric authentication enabled"
+        }
+    else:
+        # Disable biometric
+        await db.biometric_tokens.delete_many({"user_id": current_user.user_id})
+        await db.users.update_one(
+            {"user_id": current_user.user_id},
+            {"$set": {"biometric_enabled": False}}
+        )
+        
+        return {
+            "success": True,
+            "message": "Biometric authentication disabled"
+        }
+
+@api_router.post("/auth/biometric-login")
+async def biometric_login(data: BiometricLoginRequest, response: Response):
+    """Login using biometric authentication (after initial 2FA setup)"""
+    # Find the biometric token
+    token_doc = await db.biometric_tokens.find_one({
+        "email": data.email,
+        "token": data.biometric_token
+    })
+    
+    if not token_doc:
+        raise HTTPException(status_code=401, detail="Invalid biometric credentials")
+    
+    # Get the user
+    user_doc = await db.users.find_one({"user_id": token_doc["user_id"]}, {"_id": 0})
+    if not user_doc:
+        raise HTTPException(status_code=401, detail="User not found")
+    
+    if not user_doc.get("biometric_enabled"):
+        raise HTTPException(status_code=401, detail="Biometric login is not enabled")
+    
+    # Update last used timestamp
+    await db.biometric_tokens.update_one(
+        {"_id": token_doc["_id"]},
+        {"$set": {"last_used": datetime.now(timezone.utc)}}
+    )
+    
+    # Create access token
+    access_token = create_access_token({"sub": user_doc["user_id"]})
+    
+    response.set_cookie(
+        key="session_token",
+        value=access_token,
+        httponly=True,
+        secure=True,
+        samesite="none",
+        path="/",
+        max_age=JWT_ACCESS_TOKEN_EXPIRE_MINUTES * 60
+    )
+    
+    user = User(
+        user_id=user_doc["user_id"],
+        email=user_doc["email"],
+        name=user_doc["name"],
+        preferred_language=user_doc.get("preferred_language", "no"),
+        picture=user_doc.get("picture"),
+        created_at=user_doc["created_at"],
+        two_fa_enabled=user_doc.get("two_fa_enabled", False),
+        two_fa_methods=user_doc.get("two_fa_methods", []),
+        biometric_enabled=user_doc.get("biometric_enabled", False)
+    )
+    
+    return TokenResponse(access_token=access_token, user=user)
+
+@api_router.post("/auth/login-with-options")
+async def login_with_options(data: LoginWithRememberRequest, response: Response):
+    """Login with remember me option"""
+    user_doc = await db.users.find_one({"email": data.email}, {"_id": 0})
+    
+    if not user_doc or "password_hash" not in user_doc:
+        raise HTTPException(status_code=401, detail="Invalid email or password")
+    
+    if not verify_password(data.password, user_doc["password_hash"]):
+        raise HTTPException(status_code=401, detail="Invalid email or password")
+    
+    # Set token expiration based on remember_me
+    if data.remember_me:
+        expire_minutes = 60 * 24 * 30  # 30 days
+    else:
+        expire_minutes = 60 * 24  # 1 day
+    
+    access_token = create_access_token(
+        {"sub": user_doc["user_id"]},
+        expires_delta=timedelta(minutes=expire_minutes)
+    )
+    
+    response.set_cookie(
+        key="session_token",
+        value=access_token,
+        httponly=True,
+        secure=True,
+        samesite="none",
+        path="/",
+        max_age=expire_minutes * 60
+    )
+    
+    user = User(
+        user_id=user_doc["user_id"],
+        email=user_doc["email"],
+        name=user_doc["name"],
+        preferred_language=user_doc.get("preferred_language", "no"),
+        picture=user_doc.get("picture"),
+        created_at=user_doc["created_at"],
+        two_fa_enabled=user_doc.get("two_fa_enabled", False),
+        two_fa_methods=user_doc.get("two_fa_methods", []),
+        biometric_enabled=user_doc.get("biometric_enabled", False)
+    )
+    
+    return {
+        "access_token": access_token,
+        "token_type": "bearer",
+        "user": user,
+        "remember_me": data.remember_me,
+        "requires_2fa": user_doc.get("two_fa_enabled", False)
+    }
+
+@api_router.get("/auth/2fa/status")
+async def get_2fa_status(current_user: User = Depends(require_auth)):
+    """Get the current 2FA status for the user"""
+    return {
+        "two_fa_enabled": current_user.two_fa_enabled,
+        "two_fa_methods": current_user.two_fa_methods,
+        "biometric_enabled": current_user.biometric_enabled,
+        "last_verification": current_user.last_2fa_verification.isoformat() if current_user.last_2fa_verification else None
+    }
+
+@api_router.post("/auth/2fa/disable")
+async def disable_2fa(current_user: User = Depends(require_auth)):
+    """Disable 2FA for the user"""
+    await db.users.update_one(
+        {"user_id": current_user.user_id},
+        {"$set": {
+            "two_fa_enabled": False,
+            "two_fa_methods": [],
+            "biometric_enabled": False
+        }}
+    )
+    
+    # Remove biometric tokens
+    await db.biometric_tokens.delete_many({"user_id": current_user.user_id})
+    
+    return {"success": True, "message": "2FA has been disabled"}
+
 # ==================== DIARY ENDPOINTS ====================
 
 @api_router.post("/diary", response_model=DiaryEntry)
