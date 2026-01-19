@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "Mindiary",
-    "slug": "mindiary",
+    "name": "Mindary",
+    "slug": "mindary",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "mindiary",
+    "scheme": "mindary",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.mindiary.app",
+      "bundleIdentifier": "com.mindary.app",
       "buildNumber": "1",
       "infoPlist": {
         "NSFaceIDUsageDescription": "Bruk Face ID for sikker og rask innlogging",
@@ -28,7 +28,7 @@
       }
     },
     "android": {
-      "package": "com.mindiary.app",
+      "package": "com.mindary.app",
       "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/icon.png",
