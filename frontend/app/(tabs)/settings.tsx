@@ -534,6 +534,31 @@ export default function SettingsScreen() {
           </View>
         </View>
 
+        {/* Security Section - 2FA */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>{t('security') || 'Sikkerhet'}</Text>
+          <TouchableOpacity
+            style={styles.settingRow}
+            onPress={() => router.push('/settings/security')}
+          >
+            <View style={styles.settingLeft}>
+              <View style={[styles.settingIcon, { backgroundColor: '#E8F5E9' }]}>
+                <Ionicons name="shield-checkmark" size={20} color="#4CAF50" />
+              </View>
+              <View>
+                <Text style={styles.settingLabel}>{t('twoFactorAuth') || 'Tofaktorautentisering'}</Text>
+                <Text style={styles.securityHint}>
+                  {user?.two_fa_enabled 
+                    ? (t('twoFAEnabled') || 'Aktivert') 
+                    : (t('twoFADisabled') || 'Ikke aktivert')
+                  }
+                </Text>
+              </View>
+            </View>
+            <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+          </TouchableOpacity>
+        </View>
+
         {/* Support Section */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>{t('support')}</Text>
