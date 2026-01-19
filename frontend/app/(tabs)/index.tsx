@@ -148,19 +148,12 @@ export default function HomeScreen() {
     try {
       // First check AsyncStorage (most up-to-date after selection)
       const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.user_id}`);
-      console.log('Loading avatar for user:', user.user_id);
-      console.log('AsyncStorage avatar URL:', savedAvatarUrl);
-      console.log('User picture from backend:', user.picture);
       
       if (savedAvatarUrl) {
         setAvatarUrl(savedAvatarUrl);
-        console.log('Set avatar from AsyncStorage:', savedAvatarUrl);
       } else if (user.picture) {
         // Fallback to user picture from backend
         setAvatarUrl(user.picture);
-        console.log('Set avatar from user.picture:', user.picture);
-      } else {
-        console.log('No avatar found');
       }
     } catch (e) {
       console.log('Failed to load avatar:', e);
