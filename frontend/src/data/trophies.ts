@@ -1,4 +1,4 @@
-// Trophy definitions for Mindiary
+// Trophy definitions for Mindary
 // Each trophy has an id, icon, color, and translation keys for title/description/howToEarn
 
 export interface Trophy {

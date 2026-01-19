@@ -1,7 +1,7 @@
 export const translations = {
   no: {
     // App
-    appName: "Mindiary",
+    appName: "Mindary",
     
     // Avatar selector
     chooseAvatar: "Velg avatar",
@@ -966,7 +966,7 @@ export const translations = {
     monthlyProgress: "Månedlig fremgang",
     
     // Onboarding (4)
-    welcomeTitle: "Velkommen til Mindiary",
+    welcomeTitle: "Velkommen til Mindary",
     welcomeSubtitle: "Din digitale dagbok for selvrefleksjon",
     onboardingStep1Title: "Reflekter daglig",
     onboardingStep1Text: "Ta noen minutter hver dag for å skrive ned tanker og følelser. Det hjelper deg å forstå deg selv bedre.",
@@ -979,7 +979,7 @@ export const translations = {
     
     // About & Help (5)
     aboutApp: "Om appen",
-    aboutAppDescription: "Mindiary er en digital dagbok designet for å hjelpe deg med selvrefleksjon og mental velvære.",
+    aboutAppDescription: "Mindary er en digital dagbok designet for å hjelpe deg med selvrefleksjon og mental velvære.",
     help: "Hjelp",
     helpCenter: "Hjelpesenter",
     howToUse: "Hvordan bruke appen",
@@ -3903,7 +3903,7 @@ export const translations = {
   },
 
   sv: {
-    appName: "Mindiary",
+    appName: "Mindary",
     // Navigation
     home: "Hem",
     today: "Idag",
