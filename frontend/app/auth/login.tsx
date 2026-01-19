@@ -98,7 +98,11 @@ export default function LoginScreen() {
           {/* Header */}
           <View style={styles.header}>
             <View style={styles.logoContainer}>
-              <Ionicons name="leaf" size={40} color={colors.accent.primary} />
+              <Image 
+                source={require('../../assets/images/icon.png')} 
+                style={styles.logoImage}
+                resizeMode="contain"
+              />
             </View>
             <Text style={styles.title}>{t('appName')}</Text>
             <Text style={styles.subtitle}>{t('welcomeBack')}</Text>
