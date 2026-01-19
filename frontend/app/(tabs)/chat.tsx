@@ -491,32 +491,35 @@ export default function ChatScreen() {
             placeholderTextColor={colors.text.tertiary}
             value={inputText}
             onChangeText={setInputText}
-            multiline={Platform.OS !== 'web'}
+            multiline
             maxLength={1000}
-            onKeyPress={(e: any) => {
-              if (Platform.OS === 'web' && e.nativeEvent.key === 'Enter' && !e.nativeEvent.shiftKey) {
-                e.preventDefault();
+            onSubmitEditing={() => {
+              if (inputText.trim() && !isLoading) {
                 sendMessage();
               }
             }}
             returnKeyType="send"
             blurOnSubmit={false}
           />
-          <Pressable
-            style={({ pressed }) => [
+          <TouchableOpacity
+            style={[
               styles.sendButton, 
-              !inputText.trim() && styles.sendButtonDisabled,
-              pressed && { opacity: 0.7 }
+              (!inputText.trim() || isLoading) && styles.sendButtonDisabled,
             ]}
-            onPress={sendMessage}
+            onPress={() => {
+              if (inputText.trim() && !isLoading) {
+                sendMessage();
+              }
+            }}
+            activeOpacity={0.7}
             disabled={!inputText.trim() || isLoading}
           >
             <Ionicons
               name="send"
               size={20}
-              color={inputText.trim() ? colors.background.card : colors.text.tertiary}
+              color={inputText.trim() && !isLoading ? colors.background.card : colors.text.tertiary}
             />
-          </Pressable>
+          </TouchableOpacity>
         </View>
       </KeyboardAvoidingView>
 
