@@ -13,15 +13,18 @@
       "bundleIdentifier": "com.mindiary.app",
       "buildNumber": "1",
       "infoPlist": {
-        "NSFaceIDUsageDescription": "Vi bruker Face ID for sikker innlogging.",
-        "NSCameraUsageDescription": "Vi trenger tilgang til kameraet for å ta profilbilder.",
-        "NSPhotoLibraryUsageDescription": "Vi trenger tilgang til bildegalleriet for å velge profilbilder.",
+        "NSFaceIDUsageDescription": "Use Face ID for secure and quick login",
+        "NSCameraUsageDescription": "Take profile photos for your account",
+        "NSPhotoLibraryUsageDescription": "Choose profile photos from your gallery",
         "CFBundleAllowMixedLocalizations": true,
         "ITSAppUsesNonExemptEncryption": false
       },
       "usesAppleSignIn": true,
       "config": {
         "usesNonExemptEncryption": false
+      },
+      "privacyManifests": {
+        "NSPrivacyAccessedAPITypes": []
       }
     },
     "android": {
@@ -31,7 +34,11 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#E8F0EB"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ]
     },
     "web": {
       "bundler": "metro",
@@ -44,13 +51,13 @@
       [
         "expo-local-authentication",
         {
-          "faceIDPermission": "Tillat $(PRODUCT_NAME) å bruke Face ID for sikker innlogging."
+          "faceIDPermission": "Allow $(PRODUCT_NAME) to use Face ID for secure login"
         }
       ],
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
+          "image": "./assets/images/icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#E8F0EB"
