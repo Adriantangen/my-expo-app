@@ -13,9 +13,9 @@
       "bundleIdentifier": "com.mindiary.app",
       "buildNumber": "1",
       "infoPlist": {
-        "NSFaceIDUsageDescription": "Use Face ID for secure and quick login",
-        "NSCameraUsageDescription": "Take profile photos for your account",
-        "NSPhotoLibraryUsageDescription": "Choose profile photos from your gallery",
+        "NSFaceIDUsageDescription": "Bruk Face ID for sikker og rask innlogging",
+        "NSCameraUsageDescription": "Ta profilbilder for kontoen din",
+        "NSPhotoLibraryUsageDescription": "Velg profilbilder fra galleriet",
         "CFBundleAllowMixedLocalizations": true,
         "ITSAppUsesNonExemptEncryption": false
       },
@@ -31,13 +31,15 @@
       "package": "com.mindiary.app",
       "versionCode": 1,
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "foregroundImage": "./assets/images/icon.png",
         "backgroundColor": "#E8F0EB"
       },
       "edgeToEdgeEnabled": true,
       "permissions": [
         "INTERNET",
-        "ACCESS_NETWORK_STATE"
+        "ACCESS_NETWORK_STATE",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
       ]
     },
     "web": {
@@ -48,10 +50,11 @@
     "plugins": [
       "expo-router",
       "expo-apple-authentication",
+      "expo-secure-store",
       [
         "expo-local-authentication",
         {
-          "faceIDPermission": "Allow $(PRODUCT_NAME) to use Face ID for secure login"
+          "faceIDPermission": "Bruk Face ID for sikker innlogging"
         }
       ],
       [
@@ -70,12 +73,6 @@
     "locales": {
       "no": "./locales/no.json",
       "en": "./locales/en.json"
-    },
-    "extra": {
-      "eas": {
-        "projectId": "your-project-id"
-      }
-    },
-    "owner": "your-expo-username"
+    }
   }
 }
