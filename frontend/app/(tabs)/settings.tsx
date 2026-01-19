@@ -178,7 +178,7 @@ export default function SettingsScreen() {
       await AsyncStorage.setItem(`avatar_url_${user.user_id}`, newAvatarUrl);
       
       // Save to backend
-      await fetch(`${BACKEND_URL}/api/user/avatar`, {
+      const response = await fetch(`${BACKEND_URL}/api/user/avatar`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
@@ -186,6 +186,11 @@ export default function SettingsScreen() {
         },
         body: JSON.stringify({ avatar_url: newAvatarUrl }),
       });
+      
+      if (response.ok) {
+        // Update user in AuthContext
+        await updateProfile({ picture: newAvatarUrl } as any);
+      }
     } catch (e) {
       console.log('Failed to save avatar:', e);
     }
