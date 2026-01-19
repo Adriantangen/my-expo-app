@@ -246,15 +246,15 @@ const styles = StyleSheet.create({
     marginBottom: spacing['2xl'],
   },
   logoContainer: {
-    width: 80,
-    height: 80,
-    borderRadius: 16,
+    width: 120,
+    height: 120,
+    borderRadius: 24,
     overflow: 'hidden',
     marginBottom: spacing.base,
   },
   logoImage: {
-    width: 80,
-    height: 80,
+    width: 120,
+    height: 120,
   },
   title: {
     fontSize: typography.sizes['3xl'],
