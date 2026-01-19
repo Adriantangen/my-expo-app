@@ -148,6 +148,7 @@ const selfEsteemQuestions: Record<string, GameQuestion[]> = {
     { question: 'Hva er selvsabotasje?', options: ['En beskyttelsesstrategi', 'Å undergrave deg selv på grunn av lav selvfølelse', 'Sunn selvkritikk', 'Noe alle gjør'], correct: 1, explanation: 'Selvsabotasje er ofte et resultat av lav selvfølelse hvor man ubevisst undergraver egen suksess.' },
     { question: 'Hvorfor sammenligner vi oss med andre?', options: ['Det er sunt', 'Det er en naturlig tendens som kan skade selvfølelsen', 'Vi bør gjøre det mer', 'Det motiverer alltid'], correct: 1, explanation: 'Sammenligning er naturlig, men kan svekke selvfølelsen når vi fokuserer på det vi mangler.' },
     { question: 'Hva er selvverdi?', options: ['Det samme som selvtillit', 'Følelsen av å være verdig kjærlighet og respekt', 'Hva du eier', 'Dine prestasjoner'], correct: 1, explanation: 'Selvverdi er følelsen av å være verdig kjærlighet, tilhørighet og respekt som menneske.' },
+    { question: 'Hva er rollen til tilgivelse i selvfølelse?', options: ['Å glemme alt', 'Å slippe bitterhet og frigjøre mental energi', 'Ikke viktig', 'Bare for religiøse'], correct: 1, explanation: 'Tilgivelse av seg selv og andre kan frigjøre mental energi og støtte selvfølelsen.' },
   ],
   en: [
     { question: 'What is self-esteem about?', options: ['How good you are at work', 'The fundamental feeling you have about yourself', 'How others see you', 'Your physical attributes'], correct: 1, explanation: 'Self-esteem is about the fundamental feeling you have about yourself.' },
