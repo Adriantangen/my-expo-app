@@ -136,7 +136,11 @@ export default function RegisterScreen() {
 
           <View style={styles.header}>
             <View style={styles.logoContainer}>
-              <Ionicons name="leaf" size={48} color="#7c9a92" />
+              <Image 
+                source={require('../../assets/images/icon.png')} 
+                style={styles.logoImage}
+                resizeMode="contain"
+              />
             </View>
             <Text style={styles.title}>{t('appName')}</Text>
             <Text style={styles.subtitle}>{t('signUp')}</Text>
