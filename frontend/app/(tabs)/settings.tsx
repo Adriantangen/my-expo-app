@@ -1195,6 +1195,11 @@ const styles = StyleSheet.create({
     color: colors.text.tertiary,
     marginTop: 2,
   },
+  securityHint: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: 2,
+  },
   promoModalContent: {
     backgroundColor: colors.background.card,
     borderTopLeftRadius: borderRadius.xl,
