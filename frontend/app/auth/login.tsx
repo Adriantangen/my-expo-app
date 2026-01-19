@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   View,
   Text,
@@ -10,6 +10,7 @@ import {
   Platform,
   ActivityIndicator,
   Image,
+  Switch,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
@@ -22,19 +23,38 @@ import { colors, typography, spacing, borderRadius, shadows } from '../../src/th
 export default function LoginScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { login, loginWithGoogle, loginWithApple } = useAuth();
+  const { 
+    login, 
+    loginWithGoogle, 
+    loginWithApple, 
+    loginWithBiometric,
+    biometricAvailable,
+    hasSavedBiometricCredentials,
+    checkBiometricAvailability,
+  } = useAuth();
   
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
+  const [rememberMe, setRememberMe] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState('');
   const [isAppleAvailable, setIsAppleAvailable] = useState(false);
+  const [canUseBiometric, setCanUseBiometric] = useState(false);
+  const [showBiometricOption, setShowBiometricOption] = useState(false);
 
-  // Check if Apple Sign-In is available
-  React.useEffect(() => {
+  // Check if Apple Sign-In and biometric are available
+  useEffect(() => {
     AppleAuthentication.isAvailableAsync().then(setIsAppleAvailable);
+    checkBiometricSetup();
   }, []);
+
+  const checkBiometricSetup = async () => {
+    const available = await checkBiometricAvailability();
+    const hasCredentials = await hasSavedBiometricCredentials();
+    setCanUseBiometric(available && hasCredentials);
+    setShowBiometricOption(available && hasCredentials);
+  };
 
   const handleLogin = async () => {
     if (!email || !password) {
@@ -46,10 +66,34 @@ export default function LoginScreen() {
     setError('');
 
     try {
-      await login(email, password);
-      router.replace('/(tabs)');
+      const result = await login(email, password, rememberMe);
+      
+      if (result.requires2FA) {
+        // Navigate to 2FA verification screen
+        router.push('/auth/verify-2fa');
+      } else {
+        router.replace('/(tabs)');
+      }
     } catch (e: any) {
       setError(e.message || t('loginFailed'));
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const handleBiometricLogin = async () => {
+    setIsLoading(true);
+    setError('');
+
+    try {
+      const success = await loginWithBiometric();
+      if (success) {
+        router.replace('/(tabs)');
+      } else {
+        setError(t('biometricLoginFailed') || 'Biometrisk innlogging feilet');
+      }
+    } catch (e: any) {
+      setError(e.message || t('biometricLoginFailed') || 'Biometrisk innlogging feilet');
     } finally {
       setIsLoading(false);
     }
@@ -108,6 +152,33 @@ export default function LoginScreen() {
             <Text style={styles.subtitle}>{t('welcomeBack')}</Text>
           </View>
 
+          {/* Biometric Login Button */}
+          {showBiometricOption && (
+            <TouchableOpacity
+              style={styles.biometricButton}
+              onPress={handleBiometricLogin}
+              disabled={isLoading}
+              activeOpacity={0.8}
+            >
+              <Ionicons 
+                name={Platform.OS === 'ios' ? 'finger-print' : 'finger-print'} 
+                size={32} 
+                color={colors.accent.primary} 
+              />
+              <Text style={styles.biometricText}>
+                {t('loginWithBiometric') || 'Logg inn med biometri'}
+              </Text>
+            </TouchableOpacity>
+          )}
+
+          {showBiometricOption && (
+            <View style={styles.orDivider}>
+              <View style={styles.dividerLine} />
+              <Text style={styles.dividerText}>{t('or') || 'eller'}</Text>
+              <View style={styles.dividerLine} />
+            </View>
+          )}
+
           {/* Form Card */}
           <View style={styles.formCard}>
             {error ? (
@@ -157,6 +228,22 @@ export default function LoginScreen() {
                   />
                 </TouchableOpacity>
               </View>
+            </View>
+
+            {/* Remember Me Toggle */}
+            <View style={styles.rememberMeContainer}>
+              <TouchableOpacity 
+                style={styles.rememberMeRow}
+                onPress={() => setRememberMe(!rememberMe)}
+                activeOpacity={0.7}
+              >
+                <View style={[styles.checkbox, rememberMe && styles.checkboxChecked]}>
+                  {rememberMe && <Ionicons name="checkmark" size={14} color="#fff" />}
+                </View>
+                <Text style={styles.rememberMeText}>
+                  {t('rememberMe') || 'Forbli innlogget'}
+                </Text>
+              </TouchableOpacity>
             </View>
 
             <TouchableOpacity
@@ -243,7 +330,7 @@ const styles = StyleSheet.create({
   },
   header: {
     alignItems: 'center',
-    marginBottom: spacing['2xl'],
+    marginBottom: spacing.xl,
   },
   logoContainer: {
     width: 120,
@@ -265,6 +352,29 @@ const styles = StyleSheet.create({
   subtitle: {
     fontSize: typography.sizes.base,
     color: colors.text.secondary,
+  },
+  biometricButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.lg,
+    marginBottom: spacing.base,
+    borderWidth: 2,
+    borderColor: colors.accent.primary,
+    ...shadows.sm,
+  },
+  biometricText: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold,
+    color: colors.accent.primary,
+    marginLeft: spacing.md,
+  },
+  orDivider: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: spacing.base,
   },
   formCard: {
     backgroundColor: colors.background.card,
@@ -316,6 +426,31 @@ const styles = StyleSheet.create({
   },
   eyeButton: {
     padding: spacing.xs,
+  },
+  rememberMeContainer: {
+    marginBottom: spacing.base,
+  },
+  rememberMeRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  checkbox: {
+    width: 22,
+    height: 22,
+    borderRadius: borderRadius.sm,
+    borderWidth: 2,
+    borderColor: colors.ui.border,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: spacing.sm,
+  },
+  checkboxChecked: {
+    backgroundColor: colors.accent.primary,
+    borderColor: colors.accent.primary,
+  },
+  rememberMeText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
   },
   loginButton: {
     backgroundColor: colors.accent.primary,
