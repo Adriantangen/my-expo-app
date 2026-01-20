@@ -64,16 +64,24 @@ export default function LockScreen() {
         const compatible = await LocalAuthentication.hasHardwareAsync();
         const enrolled = await LocalAuthentication.isEnrolledAsync();
         
+        console.log('Biometric check - Compatible:', compatible, 'Enrolled:', enrolled);
+        
         if (compatible && enrolled) {
           setLocalBiometricAvailable(true);
           
           // Check which type
           const types = await LocalAuthentication.supportedAuthenticationTypesAsync();
+          console.log('Supported auth types:', types);
+          
           if (types.includes(LocalAuthentication.AuthenticationType.FACIAL_RECOGNITION)) {
             setBiometricType('face');
+            console.log('Face ID detected');
           } else if (types.includes(LocalAuthentication.AuthenticationType.FINGERPRINT)) {
             setBiometricType('fingerprint');
+            console.log('Touch ID/Fingerprint detected');
           }
+        } else {
+          console.log('Biometrics not available');
         }
       } catch (e) {
         console.log('Failed to check biometrics:', e);
