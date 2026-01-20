@@ -1017,6 +1017,41 @@ export default function DiaryScreen() {
                   ))}
                 </ScrollView>
 
+                {/* 2c. POSISJON (Title Position) */}
+                <Text style={styles.customizeLabel}>Plassering av overskrift</Text>
+                <View style={styles.positionOptionsRow}>
+                  {TITLE_POSITION_OPTIONS.map((posOption) => (
+                    <TouchableOpacity
+                      key={posOption.id}
+                      style={[
+                        styles.positionOption,
+                        coverTitlePosition === posOption.id && styles.positionOptionSelected,
+                      ]}
+                      onPress={() => handleCoverTitlePositionChange(posOption.id)}
+                    >
+                      <View style={styles.positionIconBox}>
+                        <View style={[
+                          styles.positionIndicator,
+                          posOption.id === 'top' && styles.positionIndicatorTop,
+                          posOption.id === 'center' && styles.positionIndicatorCenter,
+                          posOption.id === 'bottom' && styles.positionIndicatorBottom,
+                        ]}>
+                          <View style={[
+                            styles.positionLine,
+                            coverTitlePosition === posOption.id && styles.positionLineSelected,
+                          ]} />
+                        </View>
+                      </View>
+                      <Text style={[
+                        styles.positionLabel,
+                        coverTitlePosition === posOption.id && styles.positionLabelSelected,
+                      ]}>
+                        {posOption.name}
+                      </Text>
+                    </TouchableOpacity>
+                  ))}
+                </View>
+
                 {/* 3. MØNSTER (Pattern - covers entire background) */}
                 <Text style={styles.customizeLabel}>Mønster</Text>
                 <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.patternScroll}>
