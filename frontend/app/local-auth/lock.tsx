@@ -155,6 +155,7 @@ export default function LockScreen() {
       setPin('');
       setError('');
       setAttempts(0);
+      router.replace('/(tabs)');
     } else {
       const newAttempts = attempts + 1;
       setAttempts(newAttempts);
