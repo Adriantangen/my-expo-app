@@ -15,13 +15,14 @@ import { useRouter } from 'expo-router';
 import { useFocusEffect } from '@react-navigation/native';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
-import { useAuth } from '../../src/context/AuthContext';
+import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 import { LinearGradient } from 'expo-linear-gradient';
 import AmbientSoundPlayer from '../../src/components/AmbientSoundPlayer';
+import * as LocalStorage from '../../src/storage/LocalStorage';
 
 const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
