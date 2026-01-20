@@ -297,6 +297,7 @@ export default function DiaryScreen() {
           if (data.cover_design) setCoverDesign(data.cover_design);
           if (data.cover_decoration) setCoverDecoration(data.cover_decoration);
           if (data.cover_font) setCoverFont(data.cover_font);
+          if (data.cover_font_size) setCoverFontSize(data.cover_font_size);
           if (data.cover_pattern) setCoverPattern(data.cover_pattern);
           return;
         }
@@ -306,18 +307,20 @@ export default function DiaryScreen() {
       const savedDesign = await AsyncStorage.getItem('diaryCoverDesign');
       const savedDecoration = await AsyncStorage.getItem('diaryCoverDecoration');
       const savedFont = await AsyncStorage.getItem('diaryCoverFont');
+      const savedFontSize = await AsyncStorage.getItem('diaryCoverFontSize');
       const savedPattern = await AsyncStorage.getItem('diaryCoverPattern');
       if (savedColor) setCoverColor(savedColor);
       if (savedDesign) setCoverDesign(savedDesign);
       if (savedDecoration) setCoverDecoration(savedDecoration);
       if (savedFont) setCoverFont(savedFont);
+      if (savedFontSize) setCoverFontSize(savedFontSize);
       if (savedPattern) setCoverPattern(savedPattern);
     } catch (e) {
       console.log('Failed to load cover settings:', e);
     }
   };
 
-  const saveCoverSettings = async (color: string, design: string, decoration: string, font: string, pattern: string = coverPattern) => {
+  const saveCoverSettings = async (color: string, design: string, decoration: string, font: string, fontSize: string = coverFontSize, pattern: string = coverPattern) => {
     try {
       // Save to backend
       if (token) {
@@ -327,7 +330,7 @@ export default function DiaryScreen() {
             'Content-Type': 'application/json',
             Authorization: `Bearer ${token}`,
           },
-          body: JSON.stringify({ cover_color: color, cover_design: design, cover_decoration: decoration, cover_font: font, cover_pattern: pattern }),
+          body: JSON.stringify({ cover_color: color, cover_design: design, cover_decoration: decoration, cover_font: font, cover_font_size: fontSize, cover_pattern: pattern }),
         });
       }
       // Also save locally as backup
@@ -335,6 +338,7 @@ export default function DiaryScreen() {
       await AsyncStorage.setItem('diaryCoverDesign', design);
       await AsyncStorage.setItem('diaryCoverDecoration', decoration);
       await AsyncStorage.setItem('diaryCoverFont', font);
+      await AsyncStorage.setItem('diaryCoverFontSize', fontSize);
       await AsyncStorage.setItem('diaryCoverPattern', pattern);
     } catch (e) {
       console.log('Failed to save cover settings:', e);
@@ -343,27 +347,37 @@ export default function DiaryScreen() {
 
   const handleCoverColorChange = (color: string) => {
     setCoverColor(color);
-    saveCoverSettings(color, coverDesign, coverDecoration, coverFont, coverPattern);
+    saveCoverSettings(color, coverDesign, coverDecoration, coverFont, coverFontSize, coverPattern);
   };
 
   const handleCoverDesignChange = (design: string) => {
     setCoverDesign(design);
-    saveCoverSettings(coverColor, design, coverDecoration, coverFont, coverPattern);
+    saveCoverSettings(coverColor, design, coverDecoration, coverFont, coverFontSize, coverPattern);
   };
 
   const handleCoverDecorationChange = (decoration: string) => {
     setCoverDecoration(decoration);
-    saveCoverSettings(coverColor, coverDesign, decoration, coverFont, coverPattern);
+    saveCoverSettings(coverColor, coverDesign, decoration, coverFont, coverFontSize, coverPattern);
   };
 
   const handleCoverPatternChange = (pattern: string) => {
     setCoverPattern(pattern);
-    saveCoverSettings(coverColor, coverDesign, coverDecoration, coverFont, pattern);
+    saveCoverSettings(coverColor, coverDesign, coverDecoration, coverFont, coverFontSize, pattern);
   };
 
   const handleCoverFontChange = (font: string) => {
     setCoverFont(font);
-    saveCoverSettings(coverColor, coverDesign, coverDecoration, font);
+    saveCoverSettings(coverColor, coverDesign, coverDecoration, font, coverFontSize);
+  };
+
+  const handleCoverFontSizeChange = (fontSize: string) => {
+    setCoverFontSize(fontSize);
+    saveCoverSettings(coverColor, coverDesign, coverDecoration, coverFont, fontSize, coverPattern);
+  };
+
+  const getCoverFontSize = () => {
+    const size = FONT_SIZE_OPTIONS.find(s => s.id === coverFontSize);
+    return size ? size.size : FONT_SIZE_OPTIONS[2].size;
   };
 
   const getCoverDecoration = () => {
