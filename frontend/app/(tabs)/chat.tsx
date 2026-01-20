@@ -14,9 +14,10 @@ import {
   KeyboardAvoidingView,
   Platform,
   Alert,
+  Modal,
+  Linking,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 
@@ -32,6 +33,29 @@ interface ResponsePattern {
   responses: string[];
   reflectionQuestions: string[];
 }
+
+// KRISE-nøkkelord som trigger hjelpetelefon-popup
+const CRISIS_KEYWORDS = [
+  'vil ikke leve',
+  'vil dø',
+  'ta livet mitt',
+  'ta mitt eget liv',
+  'hater livet',
+  'vil ikke være her',
+  'vil forsvinne',
+  'selvmord',
+  'suicid',
+  'ende livet',
+  'orker ikke mer',
+  'ingen vits',
+  'gir opp',
+  'vil bare sove for alltid',
+  'ingen savner meg',
+  'bedre uten meg',
+  'vil skade meg selv',
+  'kutte meg',
+  'skade meg',
+];
 
 // Nøkkelord og svar-mønstre
 const RESPONSE_PATTERNS: ResponsePattern[] = [
@@ -223,11 +247,11 @@ const WELCOME_MESSAGE: Message = {
 };
 
 export default function ChatScreen() {
-  const router = useRouter();
   const scrollViewRef = useRef<ScrollView>(null);
   const [messages, setMessages] = useState<Message[]>([WELCOME_MESSAGE]);
   const [inputText, setInputText] = useState('');
   const [isTyping, setIsTyping] = useState(false);
+  const [showCrisisModal, setShowCrisisModal] = useState(false);
 
   // Auto-scroll til bunnen når nye meldinger kommer
   useEffect(() => {
@@ -235,6 +259,12 @@ export default function ChatScreen() {
       scrollViewRef.current?.scrollToEnd({ animated: true });
     }, 100);
   }, [messages]);
+
+  // Sjekk om teksten inneholder krise-nøkkelord
+  const checkForCrisis = (text: string): boolean => {
+    const lowerText = text.toLowerCase();
+    return CRISIS_KEYWORDS.some(keyword => lowerText.includes(keyword));
+  };
 
   const findMatchingPattern = (text: string): ResponsePattern | null => {
     const lowerText = text.toLowerCase();
@@ -278,20 +308,41 @@ export default function ChatScreen() {
     };
 
     setMessages(prev => [...prev, userMessage]);
+    
+    // Sjekk for krise-innhold FØR vi tømmer input
+    const isCrisis = checkForCrisis(inputText);
+    
     setInputText('');
     setIsTyping(true);
 
-    // Simuler "skriver..." effekt
-    setTimeout(() => {
-      const botResponse: Message = {
-        id: (Date.now() + 1).toString(),
-        text: generateResponse(userMessage.text),
-        isUser: false,
-        timestamp: new Date(),
-      };
-      setMessages(prev => [...prev, botResponse]);
-      setIsTyping(false);
-    }, 1000 + Math.random() * 1000);
+    // Vis krise-modal hvis nødvendig
+    if (isCrisis) {
+      setTimeout(() => {
+        setShowCrisisModal(true);
+        setIsTyping(false);
+        
+        // Legg til en støttende melding
+        const crisisResponse: Message = {
+          id: (Date.now() + 1).toString(),
+          text: 'Jeg ser at du har det veldig vanskelig akkurat nå. Det er modige av deg å dele dette. Du fortjener hjelp og støtte. Vennligst snakk med noen som kan hjelpe deg. ❤️',
+          isUser: false,
+          timestamp: new Date(),
+        };
+        setMessages(prev => [...prev, crisisResponse]);
+      }, 500);
+    } else {
+      // Normal respons
+      setTimeout(() => {
+        const botResponse: Message = {
+          id: (Date.now() + 1).toString(),
+          text: generateResponse(userMessage.text),
+          isUser: false,
+          timestamp: new Date(),
+        };
+        setMessages(prev => [...prev, botResponse]);
+        setIsTyping(false);
+      }, 1000 + Math.random() * 1000);
+    }
   };
 
   const handleClearChat = () => {
@@ -309,27 +360,63 @@ export default function ChatScreen() {
     );
   };
 
-  const handleBack = () => {
-    Alert.alert(
-      'Forlate chatten?',
-      'Alle meldinger vil bli slettet når du forlater. Er du sikker?',
-      [
-        { text: 'Bli her', style: 'cancel' },
-        { 
-          text: 'Forlat', 
-          onPress: () => router.back()
-        },
-      ]
-    );
+  const handleCallHelpline = () => {
+    Linking.openURL('tel:116123');
   };
 
+  // Krise-modal med hjelpetelefon
+  const renderCrisisModal = () => (
+    <Modal
+      visible={showCrisisModal}
+      transparent
+      animationType="fade"
+      onRequestClose={() => setShowCrisisModal(false)}
+    >
+      <View style={styles.modalOverlay}>
+        <View style={styles.crisisModal}>
+          <View style={styles.crisisHeader}>
+            <Ionicons name="heart" size={40} color="#E53935" />
+            <Text style={styles.crisisTitle}>Du er ikke alene</Text>
+          </View>
+          
+          <Text style={styles.crisisText}>
+            Det høres ut som du har det veldig vanskelig akkurat nå. Det finnes mennesker som ønsker å hjelpe deg.
+          </Text>
+          
+          <View style={styles.helplineBox}>
+            <Text style={styles.helplineLabel}>Mental Helse Hjelpetelefonen</Text>
+            <Text style={styles.helplineNumber}>116 123</Text>
+            <Text style={styles.helplineInfo}>Åpent 24 timer, hele året</Text>
+          </View>
+          
+          <TouchableOpacity 
+            style={styles.callButton}
+            onPress={handleCallHelpline}
+          >
+            <Ionicons name="call" size={24} color="#FFF" />
+            <Text style={styles.callButtonText}>Ring nå</Text>
+          </TouchableOpacity>
+          
+          <Text style={styles.otherResources}>Andre ressurser:</Text>
+          <Text style={styles.resourceItem}>• Kirkens SOS: 22 40 00 40</Text>
+          <Text style={styles.resourceItem}>• Røde Kors: 800 33 321</Text>
+          <Text style={styles.resourceItem}>• Alarmtelefonen for barn: 116 111</Text>
+          
+          <TouchableOpacity 
+            style={styles.closeModalButton}
+            onPress={() => setShowCrisisModal(false)}
+          >
+            <Text style={styles.closeModalText}>Lukk</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
+    </Modal>
+  );
+
   return (
-    <SafeAreaView style={styles.container}>
+    <SafeAreaView style={styles.container} edges={['top']}>
       {/* Header */}
       <View style={styles.header}>
-        <TouchableOpacity onPress={handleBack} style={styles.backButton}>
-          <Ionicons name="arrow-back" size={24} color={colors.text.primary} />
-        </TouchableOpacity>
         <View style={styles.headerCenter}>
           <Text style={styles.headerTitle}>Refleksjonschat</Text>
           <Text style={styles.headerSubtitle}>Trygt og privat</Text>
@@ -421,6 +508,9 @@ export default function ChatScreen() {
           </TouchableOpacity>
         </View>
       </KeyboardAvoidingView>
+
+      {/* Crisis Modal */}
+      {renderCrisisModal()}
     </SafeAreaView>
   );
 }
@@ -438,12 +528,8 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     borderBottomColor: colors.ui.border,
   },
-  backButton: {
-    padding: spacing.xs,
-  },
   headerCenter: {
     flex: 1,
-    marginLeft: spacing.sm,
   },
   headerTitle: {
     fontSize: typography.sizes.lg,
@@ -564,5 +650,102 @@ const styles = StyleSheet.create({
   },
   sendButtonDisabled: {
     backgroundColor: colors.ui.border,
+  },
+  // Crisis modal styles
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.7)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: spacing.lg,
+  },
+  crisisModal: {
+    backgroundColor: '#FFF',
+    borderRadius: borderRadius.xl,
+    padding: spacing.xl,
+    width: '100%',
+    maxWidth: 400,
+    alignItems: 'center',
+  },
+  crisisHeader: {
+    alignItems: 'center',
+    marginBottom: spacing.md,
+  },
+  crisisTitle: {
+    fontSize: typography.sizes['2xl'],
+    fontWeight: typography.weights.bold as any,
+    color: colors.text.primary,
+    marginTop: spacing.sm,
+  },
+  crisisText: {
+    fontSize: typography.sizes.md,
+    color: colors.text.secondary,
+    textAlign: 'center',
+    lineHeight: 24,
+    marginBottom: spacing.lg,
+  },
+  helplineBox: {
+    backgroundColor: '#E8F5E9',
+    borderRadius: borderRadius.lg,
+    padding: spacing.lg,
+    width: '100%',
+    alignItems: 'center',
+    marginBottom: spacing.md,
+    borderWidth: 2,
+    borderColor: '#4A7C59',
+  },
+  helplineLabel: {
+    fontSize: typography.sizes.sm,
+    color: '#4A7C59',
+    fontWeight: typography.weights.medium as any,
+  },
+  helplineNumber: {
+    fontSize: 36,
+    fontWeight: typography.weights.bold as any,
+    color: '#2E7D32',
+    marginVertical: spacing.xs,
+  },
+  helplineInfo: {
+    fontSize: typography.sizes.sm,
+    color: '#4A7C59',
+  },
+  callButton: {
+    flexDirection: 'row',
+    backgroundColor: '#4A7C59',
+    borderRadius: borderRadius.lg,
+    paddingVertical: spacing.md,
+    paddingHorizontal: spacing.xl,
+    alignItems: 'center',
+    gap: spacing.sm,
+    marginBottom: spacing.lg,
+    width: '100%',
+    justifyContent: 'center',
+  },
+  callButtonText: {
+    color: '#FFF',
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold as any,
+  },
+  otherResources: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    fontWeight: typography.weights.semibold as any,
+    alignSelf: 'flex-start',
+    marginBottom: spacing.xs,
+  },
+  resourceItem: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    alignSelf: 'flex-start',
+    marginBottom: 4,
+  },
+  closeModalButton: {
+    marginTop: spacing.lg,
+    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.xl,
+  },
+  closeModalText: {
+    fontSize: typography.sizes.md,
+    color: colors.text.tertiary,
   },
 });
