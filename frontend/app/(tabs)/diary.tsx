@@ -2914,6 +2914,74 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
 
+  // Title position selection styles
+  positionOptionsRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-around',
+    paddingVertical: 12,
+    gap: 12,
+  },
+  positionOption: {
+    alignItems: 'center',
+    padding: 12,
+    borderRadius: 12,
+    backgroundColor: '#F5F5F5',
+    borderWidth: 2,
+    borderColor: 'transparent',
+    flex: 1,
+  },
+  positionOptionSelected: {
+    borderColor: '#8B4513',
+    backgroundColor: '#FFF8F0',
+  },
+  positionIconBox: {
+    width: 40,
+    height: 50,
+    backgroundColor: '#E0E0E0',
+    borderRadius: 6,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 6,
+    borderWidth: 1,
+    borderColor: '#CCC',
+  },
+  positionIndicator: {
+    width: '100%',
+    height: '100%',
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingHorizontal: 6,
+  },
+  positionIndicatorTop: {
+    justifyContent: 'flex-start',
+    paddingTop: 8,
+  },
+  positionIndicatorCenter: {
+    justifyContent: 'center',
+  },
+  positionIndicatorBottom: {
+    justifyContent: 'flex-end',
+    paddingBottom: 8,
+  },
+  positionLine: {
+    width: '80%',
+    height: 4,
+    backgroundColor: '#999',
+    borderRadius: 2,
+  },
+  positionLineSelected: {
+    backgroundColor: '#8B4513',
+  },
+  positionLabel: {
+    fontSize: 11,
+    color: '#666',
+    fontWeight: '500',
+  },
+  positionLabelSelected: {
+    color: '#5D4037',
+    fontWeight: '600',
+  },
+
   // ============ RECENT ENTRIES HEADER ============
   recentTitleRow: {
     flexDirection: 'row',
