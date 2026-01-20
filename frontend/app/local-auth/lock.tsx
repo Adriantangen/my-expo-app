@@ -440,7 +440,7 @@ export default function LockScreen() {
                 <>
                   <View style={styles.securityQuestionBlock}>
                     <Text style={styles.securityQuestionLabel}>
-                      {SECURITY_QUESTIONS_MAP[securityQuestions.q1]}
+                      {securityQuestions.q1}
                     </Text>
                     <TextInput
                       style={styles.securityAnswerInput}
@@ -454,7 +454,7 @@ export default function LockScreen() {
 
                   <View style={styles.securityQuestionBlock}>
                     <Text style={styles.securityQuestionLabel}>
-                      {SECURITY_QUESTIONS_MAP[securityQuestions.q2]}
+                      {securityQuestions.q2}
                     </Text>
                     <TextInput
                       style={styles.securityAnswerInput}
