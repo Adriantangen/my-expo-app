@@ -138,48 +138,73 @@ const COVER_DESIGNS = [
   { id: 'roundedThick', name: 'Avrundet tykk', borderWidth: 4, borderStyle: 'rounded' },
 ];
 
-// Decoration icons for the cover (kun enkle symboler, ingen fargerike emojier)
+// Decoration icons for the cover (bruker Ionicons for bedre grafikk)
+// type: 'icon' = Ionicons, 'text' = tekstsymbol
 const COVER_DECORATIONS = [
   // Ingen
-  { id: 'none', name: 'Ingen', decoration: '' },
-  // Klassiske & Elegante
-  { id: 'classic', name: 'Klassisk', decoration: '✿' },
-  { id: 'elegant', name: 'Elegant', decoration: '❧' },
-  { id: 'flourish', name: 'Dekor', decoration: '❈' },
-  { id: 'ornament', name: 'Ornament', decoration: '❋' },
-  { id: 'vintage', name: 'Vintage', decoration: '❦' },
-  { id: 'fleur', name: 'Lilje', decoration: '⚜' },
-  // Blomster & Natur
-  { id: 'flower1', name: 'Blomst', decoration: '✿' },
-  { id: 'flower2', name: 'Blomst 2', decoration: '❀' },
-  { id: 'flower3', name: 'Blomst 3', decoration: '❁' },
-  { id: 'leaf', name: 'Blad', decoration: '❧' },
-  // Himmel
-  { id: 'sun', name: 'Sol', decoration: '☀' },
-  { id: 'moon', name: 'Måne', decoration: '☽' },
-  { id: 'star', name: 'Stjerne', decoration: '✦' },
-  { id: 'star2', name: 'Stjerne 2', decoration: '✧' },
-  { id: 'star3', name: 'Stjerne 3', decoration: '★' },
-  { id: 'snowflake', name: 'Snøfnugg', decoration: '❄' },
-  { id: 'cloud', name: 'Sky', decoration: '☁' },
-  // Symboler & Hjerter
-  { id: 'heart', name: 'Hjerte', decoration: '♡' },
-  { id: 'heart2', name: 'Hjerte 2', decoration: '♥' },
-  { id: 'diamond', name: 'Diamant', decoration: '◇' },
-  { id: 'diamond2', name: 'Diamant 2', decoration: '◆' },
-  { id: 'crown', name: 'Krone', decoration: '♕' },
-  { id: 'crown2', name: 'Krone 2', decoration: '♛' },
-  // Dekorative
-  { id: 'quill', name: 'Fjærpenn', decoration: '✒' },
-  { id: 'anchor', name: 'Anker', decoration: '⚓' },
-  { id: 'cross', name: 'Kors', decoration: '✚' },
-  { id: 'clover', name: 'Kløver', decoration: '♣' },
-  { id: 'spade', name: 'Spar', decoration: '♠' },
-  // Minimale
-  { id: 'simple', name: 'Enkel', decoration: '—' },
-  { id: 'dots', name: 'Prikker', decoration: '⁂' },
-  { id: 'circle', name: 'Sirkel', decoration: '○' },
-  { id: 'square', name: 'Firkant', decoration: '□' },
+  { id: 'none', name: 'Ingen', type: 'text', value: '' },
+  // Natur & Planter
+  { id: 'leaf', name: 'Blad', type: 'icon', value: 'leaf-outline' },
+  { id: 'flower', name: 'Blomst', type: 'icon', value: 'flower-outline' },
+  { id: 'rose', name: 'Rose', type: 'icon', value: 'rose-outline' },
+  // Himmel & Vær
+  { id: 'sunny', name: 'Sol', type: 'icon', value: 'sunny-outline' },
+  { id: 'moon', name: 'Måne', type: 'icon', value: 'moon-outline' },
+  { id: 'star', name: 'Stjerne', type: 'icon', value: 'star-outline' },
+  { id: 'sparkles', name: 'Gnister', type: 'icon', value: 'sparkles-outline' },
+  { id: 'cloud', name: 'Sky', type: 'icon', value: 'cloud-outline' },
+  { id: 'rainy', name: 'Regn', type: 'icon', value: 'rainy-outline' },
+  { id: 'snow', name: 'Snø', type: 'icon', value: 'snow-outline' },
+  // Hjerter & Kjærlighet
+  { id: 'heart', name: 'Hjerte', type: 'icon', value: 'heart-outline' },
+  { id: 'heartFilled', name: 'Fylt hjerte', type: 'icon', value: 'heart' },
+  { id: 'hearts', name: 'Hjerter', type: 'icon', value: 'heart-half-outline' },
+  // Dyr & Natur
+  { id: 'butterfly', name: 'Sommerfugl', type: 'icon', value: 'butterfly-outline' },
+  { id: 'paw', name: 'Pote', type: 'icon', value: 'paw-outline' },
+  { id: 'fish', name: 'Fisk', type: 'icon', value: 'fish-outline' },
+  // Symboler
+  { id: 'diamond', name: 'Diamant', type: 'icon', value: 'diamond-outline' },
+  { id: 'ribbon', name: 'Sløyfe', type: 'icon', value: 'ribbon-outline' },
+  { id: 'gift', name: 'Gave', type: 'icon', value: 'gift-outline' },
+  { id: 'key', name: 'Nøkkel', type: 'icon', value: 'key-outline' },
+  // Musikk & Kunst
+  { id: 'musical', name: 'Note', type: 'icon', value: 'musical-note-outline' },
+  { id: 'brush', name: 'Pensel', type: 'icon', value: 'brush-outline' },
+  { id: 'color', name: 'Palett', type: 'icon', value: 'color-palette-outline' },
+  // Reise & Eventyr
+  { id: 'compass', name: 'Kompass', type: 'icon', value: 'compass-outline' },
+  { id: 'boat', name: 'Båt', type: 'icon', value: 'boat-outline' },
+  { id: 'airplane', name: 'Fly', type: 'icon', value: 'airplane-outline' },
+  { id: 'globe', name: 'Globus', type: 'icon', value: 'globe-outline' },
+  // Lys & Magi
+  { id: 'flashlight', name: 'Lommelykt', type: 'icon', value: 'flashlight-outline' },
+  { id: 'flame', name: 'Flamme', type: 'icon', value: 'flame-outline' },
+  { id: 'flash', name: 'Lyn', type: 'icon', value: 'flash-outline' },
+  // Tid & Skrivning
+  { id: 'time', name: 'Klokke', type: 'icon', value: 'time-outline' },
+  { id: 'hourglass', name: 'Timeglass', type: 'icon', value: 'hourglass-outline' },
+  { id: 'book', name: 'Bok', type: 'icon', value: 'book-outline' },
+  { id: 'journal', name: 'Journal', type: 'icon', value: 'journal-outline' },
+  { id: 'pencil', name: 'Blyant', type: 'icon', value: 'pencil-outline' },
+  // Kropp & Sinn
+  { id: 'eye', name: 'Øye', type: 'icon', value: 'eye-outline' },
+  { id: 'hand', name: 'Hånd', type: 'icon', value: 'hand-left-outline' },
+  { id: 'fitness', name: 'Fitness', type: 'icon', value: 'fitness-outline' },
+  // Spirituelt
+  { id: 'infinite', name: 'Uendelig', type: 'icon', value: 'infinite-outline' },
+  { id: 'prism', name: 'Prisme', type: 'icon', value: 'prism-outline' },
+  { id: 'planet', name: 'Planet', type: 'icon', value: 'planet-outline' },
+  // Enkle former
+  { id: 'triangle', name: 'Trekant', type: 'icon', value: 'triangle-outline' },
+  { id: 'square', name: 'Firkant', type: 'icon', value: 'square-outline' },
+  { id: 'ellipse', name: 'Ellipse', type: 'icon', value: 'ellipse-outline' },
+  { id: 'shapes', name: 'Former', type: 'icon', value: 'shapes-outline' },
+  // Klassiske tekstsymboler (for de som vil ha det)
+  { id: 'textFleur', name: 'Lilje (tekst)', type: 'text', value: '⚜' },
+  { id: 'textStar', name: 'Stjerne (tekst)', type: 'text', value: '✦' },
+  { id: 'textHeart', name: 'Hjerte (tekst)', type: 'text', value: '♡' },
+  { id: 'textFlower', name: 'Blomst (tekst)', type: 'text', value: '✿' },
 ];
 
 // Background colors for entries
