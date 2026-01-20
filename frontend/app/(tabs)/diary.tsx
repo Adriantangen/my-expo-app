@@ -407,13 +407,21 @@ export default function DiaryScreen() {
 
   const fetchEntries = async () => {
     try {
-      const response = await fetch(`${BACKEND_URL}/api/diary`, {
-        headers: { Authorization: `Bearer ${token}` },
-      });
-      if (response.ok) {
-        const data = await response.json();
-        setEntries(data);
-      }
+      // Load from local storage
+      const localEntries = await LocalStorage.getDiaryEntries();
+      // Convert to diary format with entry_id
+      const formattedEntries: DiaryEntry[] = localEntries.map(entry => ({
+        entry_id: entry.id,
+        situation: entry.situation || '',
+        feelings: entry.feelings || [],
+        thoughts: entry.thoughts || '',
+        ai_reflection: entry.aiReflection,
+        ai_exercise: entry.aiExercise,
+        images: entry.images,
+        background_color: entry.backgroundColor,
+        created_at: entry.createdAt,
+      }));
+      setEntries(formattedEntries);
     } catch (error) {
       console.log('Failed to fetch entries:', error);
     } finally {
@@ -425,7 +433,7 @@ export default function DiaryScreen() {
   useFocusEffect(
     useCallback(() => {
       fetchEntries();
-    }, [token])
+    }, [])
   );
 
   const onRefresh = () => {
