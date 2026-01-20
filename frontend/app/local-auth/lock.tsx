@@ -87,8 +87,8 @@ export default function LockScreen() {
   const handlePinSubmit = async () => {
     if (locked) return;
     
-    if (pin.length < 4) {
-      setError('PIN-koden må være minst 4 siffer');
+    if (pin.length !== 6) {
+      setError('PIN-koden må være 6 siffer');
       return;
     }
 
@@ -131,8 +131,52 @@ export default function LockScreen() {
 
   const handleNumberPress = (num: string) => {
     if (locked || pin.length >= 6) return;
-    setPin(pin + num);
+    const newPin = pin + num;
+    setPin(newPin);
     setError('');
+    
+    // Auto-submit when 6 digits entered
+    if (newPin.length === 6) {
+      setTimeout(() => {
+        handlePinSubmitAuto(newPin);
+      }, 200);
+    }
+  };
+
+  const handlePinSubmitAuto = async (pinCode: string) => {
+    if (locked) return;
+    
+    const success = await authenticateWithPin(pinCode);
+    
+    if (success) {
+      setPin('');
+      setError('');
+      setAttempts(0);
+    } else {
+      const newAttempts = attempts + 1;
+      setAttempts(newAttempts);
+      setPin('');
+      
+      shakeX.value = withSequence(
+        withTiming(-10, { duration: 50 }),
+        withTiming(10, { duration: 50 }),
+        withTiming(-10, { duration: 50 }),
+        withTiming(10, { duration: 50 }),
+        withTiming(0, { duration: 50 })
+      );
+      
+      if (Platform.OS !== 'web') {
+        Vibration.vibrate(200);
+      }
+      
+      if (newAttempts >= 5) {
+        setLocked(true);
+        setLockTimer(30);
+        setError('For mange forsøk. Prøv igjen om 30 sekunder.');
+      } else {
+        setError(`Feil PIN-kode. ${5 - newAttempts} forsøk igjen.`);
+      }
+    }
   };
 
   const handleDelete = () => {
