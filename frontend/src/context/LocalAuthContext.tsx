@@ -334,6 +334,7 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
     setupAccount,
     authenticateWithBiometric,
     authenticateWithPin,
+    loginSilently,
     lockApp,
     updateProfile,
     changePinCode,
