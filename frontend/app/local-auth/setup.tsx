@@ -204,8 +204,12 @@ export default function SetupScreen() {
         </View>
       )}
       
-      <TouchableOpacity 
-        style={styles.completeButton}
+      <Pressable 
+        style={({ pressed }) => [
+          styles.completeButton,
+          pressed && styles.completeButtonPressed,
+          loading && styles.completeButtonDisabled,
+        ]}
         onPress={handleComplete}
         disabled={loading}
       >
@@ -217,7 +221,7 @@ export default function SetupScreen() {
             <Ionicons name="checkmark-circle" size={20} color="#fff" />
           </>
         )}
-      </TouchableOpacity>
+      </Pressable>
     </View>
   );
 
