@@ -375,6 +375,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     marginBottom: 24,
     width: '100%',
+    outlineStyle: 'none',
   },
   pinInputWrapper: {
     flexDirection: 'row',
@@ -391,6 +392,7 @@ const styles = StyleSheet.create({
     fontSize: 32,
     letterSpacing: 12,
     textAlign: 'center',
+    outlineStyle: 'none',
   },
   eyeButton: {
     padding: 16,
