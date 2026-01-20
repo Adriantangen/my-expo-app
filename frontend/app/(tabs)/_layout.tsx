@@ -114,20 +114,8 @@ export default function TabLayout() {
           tabBarActiveTintColor: TAB_COLORS.understanding,
         }}
       />
-      {/* 6. Chat */}
-      <Tabs.Screen
-        name="chat"
-        options={{
-          title: t('chat'),
-          tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.chat }]}>
-              <Ionicons name={focused ? "chatbubbles" : "chatbubbles-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.chat} />
-            </View>
-          ),
-          tabBarActiveTintColor: TAB_COLORS.chat,
-        }}
-      />
       {/* Hidden screens - accessible via navigation but not in tab bar */}
+      <Tabs.Screen name="chat" options={{ href: null }} />
       <Tabs.Screen name="settings" options={{ href: null }} />
       <Tabs.Screen name="session" options={{ href: null }} />
       <Tabs.Screen name="notes" options={{ href: null }} />
