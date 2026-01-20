@@ -664,6 +664,46 @@ export const translations = {
         { heading: "🔄 Den resiliente tankemåten", text: "• \"Dette er vanskelig, men midlertidig\"\n• \"Jeg har klart vanskelige ting før\"\n• \"Hva kan jeg lære av dette?\"\n• \"Hvem kan hjelpe meg?\"\n• \"Hva er neste lille steg?\"\n\nResiliens handler ikke om å være tøff eller aldri føle smerte - det handler om å reise seg igjen, gang etter gang." }
       ]
     },
+    healthyRelationshipsContent: {
+      title: "Sunne relasjoner",
+      sections: [
+        { heading: "📖 Hva er sunne relasjoner?", text: "Sunne relasjoner bygger på gjensidig respekt, tillit og støtte. De gir energi i stedet for å tappe den, og begge parter føler seg verdsatt og hørt.\n\nGode relasjoner er en av de viktigste faktorene for god psykisk helse og lykke." },
+        { heading: "💚 Kjennetegn på sunne relasjoner", text: "• Gjensidig respekt og likeverd\n• Åpen og ærlig kommunikasjon\n• Støtte for hverandres mål og drømmer\n• Trygghet til å være seg selv\n• Evne til å løse konflikter konstruktivt\n• Respekt for hverandres grenser\n• Tillit og pålitelighet" },
+        { heading: "🗣️ God kommunikasjon", text: "• Lytt for å forstå, ikke for å svare\n• Bruk \"jeg\"-setninger: \"Jeg føler meg...\" i stedet for \"Du gjør alltid...\"\n• Vær nysgjerrig på den andres perspektiv\n• Ta pauser ved konflikter om nødvendig\n• Uttrykk verdsettelse regelmessig\n• Vær ærlig, men vennlig" },
+        { heading: "⚠️ Røde flagg", text: "• Konstant kritikk eller nedvurdering\n• Kontrollerende atferd\n• Mangel på respekt for grenser\n• Manipulering eller skyldfølelse-triks\n• Isolering fra venner og familie\n• Uforutsigbart humør som holder deg på tå hev\n\nDet er lov å avslutte relasjoner som ikke er gode for deg." },
+        { heading: "🌱 Styrk relasjonene dine", text: "• Prioriter kvalitetstid sammen\n• Vis interesse for den andres liv\n• Si \"takk\" og \"unnskyld\" når det trengs\n• Feir hverandres seiere\n• Vær tilstede - legg bort telefonen\n• Aksepter at alle har dårlige dager" }
+      ]
+    },
+    selfCareContent: {
+      title: "Egenomsorg",
+      sections: [
+        { heading: "📖 Hva er egenomsorg?", text: "Egenomsorg handler om bevisste handlinger du gjør for å ta vare på din fysiske, mentale og emosjonelle helse. Det er ikke egoisme - det er nødvendig vedlikehold.\n\nSom de sier på flyet: \"Sett på din egen oksygenmaske først.\" Du kan ikke ta vare på andre hvis du selv er tom." },
+        { heading: "🏃 Fysisk egenomsorg", text: "• Nok søvn (7-9 timer)\n• Regelmessig bevegelse\n• Sunn og variert mat\n• Drikk nok vann\n• Regelmessige helsesjekker\n• Begrens alkohol og koffein\n• Tid ute i frisk luft" },
+        { heading: "🧠 Mental egenomsorg", text: "• Sett grenser for arbeid\n• Ta pauser gjennom dagen\n• Lær noe nytt\n• Begrens skjermtid og sosiale medier\n• Skriv dagbok\n• Praktiser mindfulness\n• Si nei til ting som tapper deg" },
+        { heading: "💜 Emosjonell egenomsorg", text: "• Tillat deg å føle alle følelser\n• Snakk med noen du stoler på\n• Sett grenser i relasjoner\n• Praktiser selvmedfølelse\n• Gjør ting som gir deg glede\n• Unngå folk som tapper deg\n• Feir små seiere" },
+        { heading: "🎯 Lag din egenomsorg-plan", text: "1. Identifiser hva som gir deg energi\n2. Finn ut hva som tapper deg\n3. Planlegg inn små pauser daglig\n4. Sett av tid til hobbyer ukentlig\n5. Lag en \"nød-kit\" for vanskelige dager\n\nEgenomsorg trenger ikke være spa og shopping - det kan være å si nei til en invitasjon eller gå en tur alene." }
+      ]
+    },
+    gratitudePracticeContent: {
+      title: "Takknemlighetspraksis",
+      sections: [
+        { heading: "📖 Kraften i takknemlighet", text: "Takknemlighet er mer enn å si \"takk\" - det er en måte å se verden på som fokuserer på det gode. Forskning viser at regelmessig takknemlighetspraksis kan:\n\n• Øke lykkenivået\n• Forbedre søvn\n• Styrke relasjoner\n• Redusere stress\n• Forbedre fysisk helse" },
+        { heading: "✍️ Takknemlighetsjournal", text: "Den enkleste praksisen:\n\n1. Hver kveld, skriv ned 3 ting du er takknemlig for\n2. Vær spesifikk - \"den varme koppen kaffe i morges\" fremfor bare \"kaffe\"\n3. Varier - finn nye ting å verdsette\n4. Inkluder både store og små ting\n5. Reflekter over hvorfor du er takknemlig" },
+        { heading: "💡 Andre måter å praktisere", text: "• Send en takkemelding til noen\n• Stopp opp og sett pris på øyeblikket\n• Si høyt hva du setter pris på\n• Ta bilder av ting du er takknemlig for\n• Del takknemlighet med familien ved middag\n• Skriv et takkebrev (du trenger ikke sende det)" },
+        { heading: "🧠 Hvorfor det virker", text: "Hjernen vår har en tendens til å fokusere på det negative - det var nyttig for overlevelse. Takknemlighet trener hjernen til å legge merke til det positive.\n\nJo mer du praktiserer, jo lettere blir det å se det gode - selv på vanskelige dager." },
+        { heading: "⚠️ Vanlige feller", text: "• Å føle at du \"må\" være takknemlig\n• Å bruke takknemlighet til å undertrykke vanskelige følelser\n• Å sammenligne deg med andre som \"har det verre\"\n\nTakknemlighet handler ikke om å ignorere problemer, men om å se hele bildet - både utfordringer og gleder." }
+      ]
+    },
+    boundariesContent: {
+      title: "Grenser",
+      sections: [
+        { heading: "📖 Hva er grenser?", text: "Grenser er de usynlige linjene som definerer hvor du slutter og andre begynner. De beskytter din tid, energi, følelser og velvære.\n\nÅ sette grenser er ikke egoistisk - det er nødvendig for å ta vare på deg selv og ha sunne relasjoner." },
+        { heading: "🔔 Typer grenser", text: "• Fysiske: Personlig rom, berøring, privatliv\n• Emosjonelle: Hva du deler, hvordan folk snakker til deg\n• Tid: Hvor mye tid du gir til andre\n• Mentale: Dine meninger og verdier\n• Materielle: Dine ting og penger\n• Digitale: Tilgjengelighet, sosiale medier" },
+        { heading: "⚠️ Tegn på dårlige grenser", text: "• Du sier ja når du vil si nei\n• Du tar ansvar for andres følelser\n• Du føler deg ofte utnyttet\n• Du overarbeider for å please andre\n• Du deler for mye for raskt\n• Du tolererer respektløs behandling\n• Du føler deg skyldig for å ta vare på deg selv" },
+        { heading: "💪 Slik setter du grenser", text: "1. Kjenn dine egne behov og grenser\n2. Kommuniser tydelig og direkte\n3. Bruk \"jeg\"-setninger: \"Jeg trenger...\"\n4. Vær konsekvent - hold på grensene\n5. Forvent motstand - det er normalt\n6. Husk: \"Nei\" er en fullstendig setning\n\nEksempel: \"Jeg setter pris på at du tenker på meg, men jeg kan ikke ta på meg flere oppgaver nå.\"" },
+        { heading: "🌱 Grenser og selvrespekt", text: "Å sette grenser forteller andre (og deg selv) at du har verdi. Det er en handling av selvrespekt.\n\nMennesker som respekterer deg vil respektere grensene dine. De som ikke gjør det, viser deg hvem de er.\n\nDet blir lettere med øvelse - start med små grenser og bygg derfra." }
+      ]
+    },
     shameContent: {
       title: "Skam",
       sections: [
