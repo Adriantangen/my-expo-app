@@ -49,8 +49,8 @@ export default function SetupScreen() {
       }
       setStep(2);
     } else if (step === 2) {
-      if (pin.length < 4) {
-        Alert.alert('Feil', 'PIN-koden må være minst 4 siffer');
+      if (pin.length !== 6) {
+        Alert.alert('Feil', 'PIN-koden må være nøyaktig 6 siffer');
         return;
       }
       setStep(3);
