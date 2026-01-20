@@ -2,10 +2,11 @@ import React from 'react';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { View, ActivityIndicator, StyleSheet } from 'react-native';
-import { AuthProvider } from '../src/context/AuthContext';
+import { LocalAuthProvider } from '../src/context/LocalAuthContext';
 import { LanguageProvider } from '../src/context/LanguageContext';
 import { useFonts, Poppins_600SemiBold, Poppins_700Bold } from '@expo-google-fonts/poppins';
 import { DancingScript_700Bold } from '@expo-google-fonts/dancing-script';
+import { AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 import '../src/i18n';
 
 export default function RootLayout() {
@@ -13,6 +14,7 @@ export default function RootLayout() {
     Poppins_600SemiBold,
     Poppins_700Bold,
     DancingScript_700Bold,
+    AmaticSC_700Bold,
   });
 
   if (!fontsLoaded) {
@@ -24,7 +26,7 @@ export default function RootLayout() {
   }
 
   return (
-    <AuthProvider>
+    <LocalAuthProvider>
       <LanguageProvider>
         <StatusBar style="light" />
         <Stack
@@ -35,7 +37,7 @@ export default function RootLayout() {
           }}
         />
       </LanguageProvider>
-    </AuthProvider>
+    </LocalAuthProvider>
   );
 }
 
