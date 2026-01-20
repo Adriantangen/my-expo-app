@@ -84,17 +84,41 @@ const COVER_COLORS = [
 // Background patterns for the cover
 const COVER_PATTERNS = [
   { id: 'none', name: 'Ingen', pattern: null },
+  // Enkle mønstre
   { id: 'dots', name: 'Prikker', pattern: '•' },
   { id: 'lines', name: 'Linjer', pattern: '─' },
   { id: 'grid', name: 'Rutenett', pattern: '▦' },
   { id: 'diagonal', name: 'Diagonal', pattern: '╱' },
+  { id: 'cross', name: 'Kryss', pattern: '✕' },
+  // Bølger & kurver
   { id: 'waves', name: 'Bølger', pattern: '〰' },
+  { id: 'swirl', name: 'Virvler', pattern: '❂' },
+  { id: 'spiral', name: 'Spiral', pattern: '๑' },
+  // Romantisk
   { id: 'hearts', name: 'Hjerter', pattern: '♡' },
-  { id: 'stars', name: 'Stjerner', pattern: '✦' },
+  { id: 'kisses', name: 'Kyss', pattern: '✗' },
+  { id: 'love', name: 'Kjærlighet', pattern: '❤' },
+  // Natur
   { id: 'flowers', name: 'Blomster', pattern: '✿' },
   { id: 'leaves', name: 'Blader', pattern: '🌿' },
+  { id: 'petals', name: 'Kronblader', pattern: '❀' },
+  { id: 'vines', name: 'Slynger', pattern: '❧' },
+  // Himmel
+  { id: 'stars', name: 'Stjerner', pattern: '✦' },
+  { id: 'sparkles', name: 'Gnister', pattern: '✨' },
+  { id: 'moons', name: 'Måner', pattern: '☽' },
+  { id: 'suns', name: 'Soler', pattern: '☀' },
+  // Geometrisk
   { id: 'diamonds', name: 'Diamanter', pattern: '◇' },
   { id: 'circles', name: 'Sirkler', pattern: '○' },
+  { id: 'triangles', name: 'Trekanter', pattern: '△' },
+  { id: 'squares', name: 'Firkanter', pattern: '□' },
+  { id: 'hexagons', name: 'Sekskanter', pattern: '⬡' },
+  // Spesielle
+  { id: 'confetti', name: 'Konfetti', pattern: '✴' },
+  { id: 'snowflakes', name: 'Snøfnugg', pattern: '❄' },
+  { id: 'butterflies', name: 'Sommerfugler', pattern: '🦋' },
+  { id: 'feathers', name: 'Fjær', pattern: '🪶' },
 ];
 
 // Cover designs - different visual layouts for the cover
