@@ -928,6 +928,7 @@ export const translations = {
     personalGrowthGoal3: "Overvinne en frykt",
     personalGrowthGoal4: "Sette og nå et stort mål",
     thisWeek: "Denne uken",
+    reflectionChat: "Chat",
     dailyEncouragement: "Dagens oppmuntring",
     todaysMood: "Dagens humør",
     
