@@ -9,6 +9,8 @@ import {
   RefreshControl,
   ActivityIndicator,
   TextInput,
+  Alert,
+  Platform,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect } from 'expo-router';
@@ -16,8 +18,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
-
-const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
+import * as LocalStorage from '../../src/storage/LocalStorage';
 
 interface LifeAreaQuestion {
   id: string;
@@ -25,7 +26,7 @@ interface LifeAreaQuestion {
   label: string;
   options?: string[];
   placeholder?: string;
-  dependsOn?: string; // For conditional questions
+  dependsOn?: string;
   dependsOnValue?: string;
 }
 
@@ -136,6 +137,9 @@ const LIFE_AREAS: LifeArea[] = [
   },
 ];
 
+// Local storage key for life entries
+const LIFE_ENTRIES_KEY = 'mindary_life_entries';
+
 export default function LifeScreen() {
   const { t } = useTranslation();
   const { user } = useLocalAuth();
@@ -151,25 +155,17 @@ export default function LifeScreen() {
   useFocusEffect(
     useCallback(() => {
       fetchLifeEntries();
-    }, [token])
+    }, [])
   );
 
   const fetchLifeEntries = async () => {
     try {
-      const response = await fetch(`${BACKEND_URL}/api/life`, {
-        headers: {
-          Authorization: `Bearer ${token}`,
-        },
+      const events = await LocalStorage.getLifeEvents();
+      const entriesMap: Record<string, { entry: string; updated_at: string }> = {};
+      events.forEach((item) => {
+        entriesMap[item.category] = { entry: item.description || '', updated_at: item.date };
       });
-      
-      if (response.ok) {
-        const data = await response.json();
-        const entriesMap: Record<string, { entry: string; updated_at: string }> = {};
-        data.forEach((item: { area: string; entry: string; updated_at: string }) => {
-          entriesMap[item.area] = { entry: item.entry, updated_at: item.updated_at };
-        });
-        setLifeEntries(entriesMap);
-      }
+      setLifeEntries(entriesMap);
     } catch (error) {
       console.log('Failed to fetch life entries:', error);
     } finally {
@@ -185,7 +181,6 @@ export default function LifeScreen() {
 
   const openAreaModal = (area: LifeArea) => {
     setSelectedArea(area);
-    // Parse existing entry to get answers
     const existingEntry = lifeEntries[area.id]?.entry || '';
     try {
       const parsed = JSON.parse(existingEntry);
@@ -207,30 +202,36 @@ export default function LifeScreen() {
     
     setSaving(true);
     try {
-      const response = await fetch(`${BACKEND_URL}/api/life`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${token}`,
-        },
-        body: JSON.stringify({
-          area_id: selectedArea.id,
-          entry: entryText,
-        }),
-      });
+      // Save to local storage
+      const event: LocalStorage.LocalLifeEvent = {
+        id: selectedArea.id,
+        title: t(selectedArea.key) || selectedArea.key,
+        description: entryText,
+        date: new Date().toISOString(),
+        category: selectedArea.id,
+        importance: 5,
+        createdAt: new Date().toISOString(),
+      };
       
-      if (response.ok) {
-        setLifeEntries((prev) => ({
-          ...prev,
-          [selectedArea.id]: {
-            entry: entryText,
-            updated_at: new Date().toISOString(),
-          },
-        }));
-        setModalVisible(false);
+      await LocalStorage.saveLifeEvent(event);
+      
+      setLifeEntries((prev) => ({
+        ...prev,
+        [selectedArea.id]: {
+          entry: entryText,
+          updated_at: new Date().toISOString(),
+        },
+      }));
+      setModalVisible(false);
+      
+      if (Platform.OS === 'web') {
+        // Silent save on web
+      } else {
+        // Could show a brief toast
       }
     } catch (error) {
       console.log('Failed to save life entry:', error);
+      Alert.alert('Feil', 'Kunne ikke lagre. Prøv igjen.');
     } finally {
       setSaving(false);
     }
@@ -247,7 +248,6 @@ export default function LifeScreen() {
     
     try {
       const parsed = JSON.parse(entry);
-      // Get first non-empty answer for summary
       const firstAnswer = Object.values(parsed).find(v => v && typeof v === 'string') as string;
       return firstAnswer || null;
     } catch {
@@ -256,11 +256,9 @@ export default function LifeScreen() {
   };
 
   const renderQuestion = (question: LifeAreaQuestion) => {
-    // Check if this question depends on another
     if (question.dependsOn) {
       const dependentValue = answers[question.dependsOn];
       if (dependentValue !== 'Nei' && question.dependsOnValue !== dependentValue) {
-        // Only show conditional text when parent is "Nei" (not satisfied)
         if (question.type === 'conditional-text' && dependentValue !== 'Nei') {
           return null;
         }
@@ -285,7 +283,6 @@ export default function LifeScreen() {
                       }
                     ]}
                     onPress={() => {
-                      // Toggle off if already selected, otherwise select
                       if (answers[question.id] === option) {
                         updateAnswer(question.id, '');
                       } else {
@@ -320,7 +317,6 @@ export default function LifeScreen() {
                   }
                 ]}
                 onPress={() => {
-                  // Toggle off if already selected
                   if (answers[question.id] === 'Ja') {
                     updateAnswer(question.id, '');
                   } else {
@@ -347,7 +343,6 @@ export default function LifeScreen() {
                   }
                 ]}
                 onPress={() => {
-                  // Toggle off if already selected
                   if (answers[question.id] === 'Nei') {
                     updateAnswer(question.id, '');
                   } else {
@@ -412,8 +407,8 @@ export default function LifeScreen() {
       >
         {/* Header */}
         <View style={styles.header}>
-          <Text style={styles.title}>{t('lifeOverview')}</Text>
-          <Text style={styles.subtitle}>{t('lifeSubtitle')}</Text>
+          <Text style={styles.title}>{t('lifeOverview') || 'Livsområder'}</Text>
+          <Text style={styles.subtitle}>{t('lifeSubtitle') || 'Hold oversikt over ulike områder i livet ditt'}</Text>
         </View>
 
         {/* Life Areas Grid */}
@@ -431,7 +426,7 @@ export default function LifeScreen() {
                 <View style={[styles.areaIcon, { backgroundColor: `${area.color}20` }]}>
                   <Ionicons name={area.icon as any} size={26} color={area.color} />
                 </View>
-                <Text style={styles.areaName}>{t(area.key)}</Text>
+                <Text style={styles.areaName}>{t(area.key) || area.key}</Text>
                 {hasEntry ? (
                   <>
                     {summary && (
@@ -444,11 +439,11 @@ export default function LifeScreen() {
                     </Text>
                   </>
                 ) : (
-                  <Text style={styles.notAnswered}>{t('notYetAnswered')}</Text>
+                  <Text style={styles.notAnswered}>{t('notYetAnswered') || 'Ikke besvart'}</Text>
                 )}
                 <View style={styles.updateButton}>
                   <Text style={[styles.updateButtonText, { color: area.color }]}>
-                    {t('edit')}
+                    {t('edit') || 'Rediger'}
                   </Text>
                   <Ionicons name="chevron-forward" size={14} color={area.color} />
                 </View>
@@ -486,7 +481,7 @@ export default function LifeScreen() {
                   </View>
                 )}
                 <Text style={styles.modalTitle}>
-                  {selectedArea ? t(selectedArea.key) : ''}
+                  {selectedArea ? (t(selectedArea.key) || selectedArea.key) : ''}
                 </Text>
               </View>
               <TouchableOpacity
@@ -497,7 +492,7 @@ export default function LifeScreen() {
                 {saving ? (
                   <ActivityIndicator size="small" color={colors.text.inverse} />
                 ) : (
-                  <Text style={styles.saveButtonText}>{t('save')}</Text>
+                  <Text style={styles.saveButtonText}>{t('save') || 'Lagre'}</Text>
                 )}
               </TouchableOpacity>
             </View>
@@ -539,7 +534,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: typography.sizes['2xl'],
-    fontWeight: typography.weights.bold,
+    fontWeight: typography.weights.bold as any,
     color: colors.text.primary,
     marginBottom: spacing.xs,
   },
@@ -575,7 +570,7 @@ const styles = StyleSheet.create({
   },
   areaName: {
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
     marginBottom: spacing.xs,
   },
@@ -600,10 +595,8 @@ const styles = StyleSheet.create({
   },
   updateButtonText: {
     fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.medium,
+    fontWeight: typography.weights.medium as any,
   },
-  
-  // Modal styles
   modalContainer: {
     flex: 1,
     backgroundColor: colors.background.primary,
@@ -640,7 +633,7 @@ const styles = StyleSheet.create({
   },
   modalTitle: {
     fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
   },
   saveButton: {
@@ -654,10 +647,8 @@ const styles = StyleSheet.create({
   },
   saveButtonText: {
     color: colors.text.inverse,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
   },
-  
-  // Questions
   questionsScroll: {
     flex: 1,
   },
@@ -670,7 +661,7 @@ const styles = StyleSheet.create({
   },
   questionLabel: {
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.medium,
+    fontWeight: typography.weights.medium as any,
     color: colors.text.primary,
     marginBottom: spacing.sm,
   },
@@ -692,7 +683,7 @@ const styles = StyleSheet.create({
   },
   optionTextSelected: {
     color: '#FFF',
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
   },
   yesNoRow: {
     flexDirection: 'row',
@@ -712,7 +703,7 @@ const styles = StyleSheet.create({
   },
   yesNoText: {
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.secondary,
   },
   yesNoTextSelected: {
