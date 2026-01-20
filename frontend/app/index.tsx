@@ -3,17 +3,37 @@
  * Routes to setup, lock screen, or main app based on auth state
  */
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { View, ActivityIndicator, StyleSheet } from 'react-native';
 import { useRouter } from 'expo-router';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useLocalAuth } from '../src/context/LocalAuthContext';
 
 export default function Index() {
-  const { isLoading, isSetupComplete, isAuthenticated } = useLocalAuth();
+  const { isLoading, isSetupComplete, isAuthenticated, loginSilently } = useLocalAuth();
   const router = useRouter();
+  const [checkingStayLoggedIn, setCheckingStayLoggedIn] = useState(true);
 
   useEffect(() => {
-    if (!isLoading) {
+    const checkStayLoggedIn = async () => {
+      if (!isLoading && isSetupComplete && !isAuthenticated) {
+        // Check if user has "stay logged in" enabled
+        const stayLoggedIn = await AsyncStorage.getItem('@stay_logged_in');
+        if (stayLoggedIn === 'true') {
+          // Auto-login without requiring PIN/biometric
+          await loginSilently();
+          router.replace('/(tabs)');
+          return;
+        }
+      }
+      setCheckingStayLoggedIn(false);
+    };
+    
+    checkStayLoggedIn();
+  }, [isLoading, isSetupComplete, isAuthenticated]);
+
+  useEffect(() => {
+    if (!isLoading && !checkingStayLoggedIn) {
       if (!isSetupComplete) {
         // First time user - show setup
         router.replace('/local-auth/setup');
@@ -25,7 +45,7 @@ export default function Index() {
         router.replace('/(tabs)');
       }
     }
-  }, [isLoading, isSetupComplete, isAuthenticated]);
+  }, [isLoading, isSetupComplete, isAuthenticated, checkingStayLoggedIn]);
 
   return (
     <View style={styles.container}>
