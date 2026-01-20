@@ -265,8 +265,13 @@ export default function LockScreen() {
       <View key={rowIndex} style={styles.numberRow}>
         {row.map((item) => {
           if (item === 'bio') {
-            // Show biometric button if available on device
-            return localBiometricAvailable && biometricType !== 'none' ? (
+            // Always show biometric button on mobile devices
+            // On web it won't work, but on mobile it should detect Face ID/Touch ID
+            if (Platform.OS === 'web') {
+              return <View key={item} style={styles.numberButtonEmpty} />;
+            }
+            
+            return (
               <TouchableOpacity
                 key={item}
                 style={styles.numberButton}
@@ -278,11 +283,9 @@ export default function LockScreen() {
                   color="#4A7C59" 
                 />
                 <Text style={styles.biometricLabel}>
-                  {biometricType === 'face' ? 'Face ID' : 'Touch ID'}
+                  {biometricType === 'face' ? 'Face ID' : 'Biometri'}
                 </Text>
               </TouchableOpacity>
-            ) : (
-              <View key={item} style={styles.numberButtonEmpty} />
             );
           }
           if (item === 'del') {
