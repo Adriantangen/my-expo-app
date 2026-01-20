@@ -1,0 +1,303 @@
+/**
+ * LocalAuthContext - Lokal autentisering for Mindary
+ * Ingen server-kommunikasjon - alt lagres på enheten
+ * Støtter biometrisk innlogging (Face ID / Touch ID) og PIN-kode
+ */
+
+import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import * as LocalAuthentication from 'expo-local-authentication';
+import { Platform, Alert } from 'react-native';
+import * as LocalStorage from '../storage/LocalStorage';
+
+interface LocalUser {
+  id: string;
+  name: string;
+  avatar?: string;
+  gender?: string;
+  age?: number;
+  language: string;
+  createdAt: string;
+}
+
+interface LocalAuthContextType {
+  // State
+  user: LocalUser | null;
+  isLoading: boolean;
+  isAuthenticated: boolean;
+  isSetupComplete: boolean;
+  biometricAvailable: boolean;
+  biometricEnabled: boolean;
+  
+  // Setup
+  setupAccount: (name: string, pin: string, enableBiometric: boolean, language?: string) => Promise<void>;
+  
+  // Authentication
+  authenticateWithBiometric: () => Promise<boolean>;
+  authenticateWithPin: (pin: string) => Promise<boolean>;
+  lockApp: () => void;
+  
+  // Profile
+  updateProfile: (updates: Partial<LocalUser>) => Promise<void>;
+  
+  // Settings
+  changePinCode: (oldPin: string, newPin: string) => Promise<boolean>;
+  toggleBiometric: (enable: boolean) => Promise<void>;
+  
+  // Data
+  resetAllData: () => Promise<void>;
+  exportData: () => Promise<object>;
+  importData: (data: any) => Promise<void>;
+}
+
+const LocalAuthContext = createContext<LocalAuthContextType | undefined>(undefined);
+
+export function LocalAuthProvider({ children }: { children: ReactNode }) {
+  const [user, setUser] = useState<LocalUser | null>(null);
+  const [isLoading, setIsLoading] = useState(true);
+  const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const [isSetupComplete, setIsSetupComplete] = useState(false);
+  const [biometricAvailable, setBiometricAvailable] = useState(false);
+  const [biometricEnabled, setBiometricEnabled] = useState(false);
+
+  // Initialize on mount
+  useEffect(() => {
+    initializeAuth();
+  }, []);
+
+  const initializeAuth = async () => {
+    try {
+      setIsLoading(true);
+      
+      // Check if biometric is available on device
+      await checkBiometricAvailability();
+      
+      // Check if app has been set up
+      const setupComplete = await LocalStorage.isAppSetupComplete();
+      setIsSetupComplete(setupComplete);
+      
+      if (setupComplete) {
+        // Load user profile
+        const profile = await LocalStorage.getUserProfile();
+        if (profile) {
+          setUser(profile);
+        }
+        
+        // Check if biometric is enabled
+        const bioEnabled = await LocalStorage.isBiometricEnabled();
+        setBiometricEnabled(bioEnabled);
+        
+        // On mobile, try biometric auth automatically if enabled
+        if (bioEnabled && biometricAvailable && Platform.OS !== 'web') {
+          const success = await authenticateWithBiometric();
+          if (success) {
+            setIsAuthenticated(true);
+          }
+        }
+      }
+    } catch (error) {
+      console.error('Failed to initialize auth:', error);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const checkBiometricAvailability = async () => {
+    try {
+      if (Platform.OS === 'web') {
+        setBiometricAvailable(false);
+        return;
+      }
+      
+      const compatible = await LocalAuthentication.hasHardwareAsync();
+      const enrolled = await LocalAuthentication.isEnrolledAsync();
+      setBiometricAvailable(compatible && enrolled);
+    } catch (error) {
+      console.error('Failed to check biometric:', error);
+      setBiometricAvailable(false);
+    }
+  };
+
+  const setupAccount = async (
+    name: string, 
+    pin: string, 
+    enableBiometric: boolean,
+    language: string = 'no'
+  ): Promise<void> => {
+    try {
+      // Create user profile
+      const newUser: LocalStorage.LocalUserProfile = {
+        id: LocalStorage.generateId(),
+        name,
+        language,
+        createdAt: new Date().toISOString(),
+      };
+      
+      // Save everything
+      await LocalStorage.saveUserProfile(newUser);
+      await LocalStorage.setPinCode(pin);
+      await LocalStorage.setBiometricEnabled(enableBiometric);
+      await LocalStorage.setAppSetupComplete(true);
+      
+      // Initialize default settings
+      await LocalStorage.saveAppSettings({
+        theme: 'light',
+        language,
+        notificationsEnabled: false,
+        autoLockTimeout: 5,
+      });
+      
+      // Update state
+      setUser(newUser);
+      setBiometricEnabled(enableBiometric);
+      setIsSetupComplete(true);
+      setIsAuthenticated(true);
+    } catch (error) {
+      console.error('Failed to setup account:', error);
+      throw error;
+    }
+  };
+
+  const authenticateWithBiometric = async (): Promise<boolean> => {
+    try {
+      if (Platform.OS === 'web') {
+        return false;
+      }
+      
+      const result = await LocalAuthentication.authenticateAsync({
+        promptMessage: 'Logg inn med biometri',
+        cancelLabel: 'Bruk PIN',
+        disableDeviceFallback: true,
+        fallbackLabel: 'Bruk PIN',
+      });
+      
+      if (result.success) {
+        setIsAuthenticated(true);
+        return true;
+      }
+      return false;
+    } catch (error) {
+      console.error('Biometric auth failed:', error);
+      return false;
+    }
+  };
+
+  const authenticateWithPin = async (pin: string): Promise<boolean> => {
+    try {
+      const isValid = await LocalStorage.verifyPinCode(pin);
+      if (isValid) {
+        setIsAuthenticated(true);
+        return true;
+      }
+      return false;
+    } catch (error) {
+      console.error('PIN auth failed:', error);
+      return false;
+    }
+  };
+
+  const lockApp = () => {
+    setIsAuthenticated(false);
+  };
+
+  const updateProfile = async (updates: Partial<LocalUser>): Promise<void> => {
+    try {
+      const updated = await LocalStorage.updateUserProfile(updates);
+      if (updated) {
+        setUser(updated);
+      }
+    } catch (error) {
+      console.error('Failed to update profile:', error);
+      throw error;
+    }
+  };
+
+  const changePinCode = async (oldPin: string, newPin: string): Promise<boolean> => {
+    try {
+      const isOldValid = await LocalStorage.verifyPinCode(oldPin);
+      if (!isOldValid) {
+        return false;
+      }
+      
+      await LocalStorage.setPinCode(newPin);
+      return true;
+    } catch (error) {
+      console.error('Failed to change PIN:', error);
+      return false;
+    }
+  };
+
+  const toggleBiometric = async (enable: boolean): Promise<void> => {
+    try {
+      if (enable && !biometricAvailable) {
+        throw new Error('Biometri er ikke tilgjengelig på denne enheten');
+      }
+      
+      await LocalStorage.setBiometricEnabled(enable);
+      setBiometricEnabled(enable);
+    } catch (error) {
+      console.error('Failed to toggle biometric:', error);
+      throw error;
+    }
+  };
+
+  const resetAllData = async (): Promise<void> => {
+    try {
+      await LocalStorage.clearAllData();
+      setUser(null);
+      setIsAuthenticated(false);
+      setIsSetupComplete(false);
+      setBiometricEnabled(false);
+    } catch (error) {
+      console.error('Failed to reset data:', error);
+      throw error;
+    }
+  };
+
+  const exportData = async (): Promise<object> => {
+    return await LocalStorage.exportAllData();
+  };
+
+  const importData = async (data: any): Promise<void> => {
+    await LocalStorage.importData(data);
+    // Reload user profile
+    const profile = await LocalStorage.getUserProfile();
+    if (profile) {
+      setUser(profile);
+    }
+  };
+
+  const value: LocalAuthContextType = {
+    user,
+    isLoading,
+    isAuthenticated,
+    isSetupComplete,
+    biometricAvailable,
+    biometricEnabled,
+    setupAccount,
+    authenticateWithBiometric,
+    authenticateWithPin,
+    lockApp,
+    updateProfile,
+    changePinCode,
+    toggleBiometric,
+    resetAllData,
+    exportData,
+    importData,
+  };
+
+  return (
+    <LocalAuthContext.Provider value={value}>
+      {children}
+    </LocalAuthContext.Provider>
+  );
+}
+
+export function useLocalAuth() {
+  const context = useContext(LocalAuthContext);
+  if (context === undefined) {
+    throw new Error('useLocalAuth must be used within a LocalAuthProvider');
+  }
+  return context;
+}
+
+export default LocalAuthContext;
