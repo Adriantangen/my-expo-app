@@ -355,7 +355,12 @@ export default function DiaryScreen() {
 
   const handleCoverFontSizeChange = (fontSize: string) => {
     setCoverFontSize(fontSize);
-    saveCoverSettings(coverColor, coverDesign, coverDecoration, coverFont, fontSize, coverPattern);
+    saveCoverSettings(coverColor, coverDesign, coverDecoration, coverFont, fontSize, coverPattern, coverTitlePosition);
+  };
+
+  const handleCoverTitlePositionChange = (position: string) => {
+    setCoverTitlePosition(position);
+    saveCoverSettings(coverColor, coverDesign, coverDecoration, coverFont, coverFontSize, coverPattern, position);
   };
 
   const getCoverFontSize = () => {
