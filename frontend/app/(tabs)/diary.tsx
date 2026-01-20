@@ -2844,6 +2844,42 @@ const styles = StyleSheet.create({
     color: '#5D4037',
     fontWeight: '600',
   },
+  // Font size selection styles
+  fontSizeScroll: {
+    paddingVertical: 8,
+    gap: 10,
+  },
+  fontSizeChip: {
+    width: 55,
+    height: 65,
+    backgroundColor: '#F5F5F5',
+    borderRadius: 10,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: 10,
+    borderWidth: 2,
+    borderColor: 'transparent',
+  },
+  fontSizeChipSelected: {
+    borderColor: '#8B4513',
+    backgroundColor: '#FFF8F0',
+  },
+  fontSizePreview: {
+    color: '#333',
+    fontWeight: '600',
+  },
+  fontSizePreviewSelected: {
+    color: '#5D4037',
+  },
+  fontSizeLabel: {
+    fontSize: 9,
+    color: '#666',
+    marginTop: 4,
+  },
+  fontSizeLabelSelected: {
+    color: '#5D4037',
+    fontWeight: '600',
+  },
 
   // ============ RECENT ENTRIES HEADER ============
   recentTitleRow: {
