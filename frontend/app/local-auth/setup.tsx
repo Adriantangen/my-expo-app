@@ -28,16 +28,6 @@ import { useRouter } from 'expo-router';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
-// Sikkerhetsspørsmål for å gjenopprette PIN
-const SECURITY_QUESTIONS = [
-  { id: 'pet', question: 'Hva het ditt første kjæledyr?' },
-  { id: 'city', question: 'Hvilken by ble du født i?' },
-  { id: 'school', question: 'Hva het din barneskole?' },
-  { id: 'friend', question: 'Hva heter din beste barndomsvenn?' },
-  { id: 'movie', question: 'Hva er din favorittfilm?' },
-  { id: 'food', question: 'Hva er din favorittmat?' },
-];
-
 export default function SetupScreen() {
   const { setupAccount, biometricAvailable } = useLocalAuth();
   const router = useRouter();
@@ -50,10 +40,10 @@ export default function SetupScreen() {
   const [loading, setLoading] = useState(false);
   const [showPin, setShowPin] = useState(false);
   
-  // Sikkerhetsspørsmål
-  const [selectedQuestion1, setSelectedQuestion1] = useState(SECURITY_QUESTIONS[0].id);
+  // Egendefinerte sikkerhetsspørsmål
+  const [customQuestion1, setCustomQuestion1] = useState('');
   const [answer1, setAnswer1] = useState('');
-  const [selectedQuestion2, setSelectedQuestion2] = useState(SECURITY_QUESTIONS[1].id);
+  const [customQuestion2, setCustomQuestion2] = useState('');
   const [answer2, setAnswer2] = useState('');
 
   const [fontsLoaded] = useFonts({
@@ -88,13 +78,8 @@ export default function SetupScreen() {
 
   const handleComplete = async () => {
     // Valider sikkerhetsspørsmål
-    if (!answer1.trim() || !answer2.trim()) {
-      Alert.alert('Feil', 'Vennligst svar på begge sikkerhetsspørsmålene');
-      return;
-    }
-    
-    if (selectedQuestion1 === selectedQuestion2) {
-      Alert.alert('Feil', 'Vennligst velg to forskjellige spørsmål');
+    if (!customQuestion1.trim() || !answer1.trim() || !customQuestion2.trim() || !answer2.trim()) {
+      Alert.alert('Feil', 'Vennligst fyll ut begge sikkerhetsspørsmålene og svarene');
       return;
     }
     
@@ -102,11 +87,11 @@ export default function SetupScreen() {
       setLoading(true);
       console.log('Starting setup...', { name: name.trim(), pin: pin.length });
       
-      // Lagre sikkerhetsspørsmål
+      // Lagre sikkerhetsspørsmål (nå med egendefinerte spørsmål)
       const securityData = {
-        q1: selectedQuestion1,
+        q1: customQuestion1.trim(),
         a1: answer1.trim().toLowerCase(),
-        q2: selectedQuestion2,
+        q2: customQuestion2.trim(),
         a2: answer2.trim().toLowerCase(),
       };
       
