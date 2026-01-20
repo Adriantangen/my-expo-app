@@ -796,12 +796,20 @@ export default function DiaryScreen() {
               <View style={[styles.coverCorner, styles.cornerTopRight, { borderColor: 'rgba(255,255,255,0.4)' }]} />
               <View style={[styles.coverCorner, styles.cornerBottomLeft, { borderColor: 'rgba(255,255,255,0.4)' }]} />
               <View style={[styles.coverCorner, styles.cornerBottomRight, { borderColor: 'rgba(255,255,255,0.4)' }]} />
-              <View style={styles.coverTitleArea}>
+              <View style={[
+                styles.coverTitleArea, 
+                coverTitlePosition === 'top' && styles.coverTitleAreaTop,
+                coverTitlePosition === 'center' && styles.coverTitleAreaCenter,
+                coverTitlePosition === 'bottom' && styles.coverTitleAreaBottom,
+              ]}>
                 <Text style={[styles.coverTitle, { color: 'rgba(255,255,255,0.95)' }, coverFontStyle]}>{t('diary')}</Text>
                 <View style={[styles.coverLine, { backgroundColor: 'rgba(255,255,255,0.4)' }]} />
                 <Text style={[styles.coverYear, { color: 'rgba(255,255,255,0.8)' }, coverFontStyle]}>{new Date().getFullYear()}</Text>
               </View>
-              <View style={styles.coverDecoration}>
+              <View style={[
+                styles.coverDecoration,
+                coverTitlePosition === 'bottom' && styles.coverDecorationTop,
+              ]}>
                 <Text style={[styles.coverDecorationText, { color: 'rgba(255,255,255,0.5)' }]}>{getCoverDecoration()}</Text>
               </View>
             </View>
