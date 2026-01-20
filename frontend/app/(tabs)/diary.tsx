@@ -1721,6 +1721,10 @@ const styles = StyleSheet.create({
     position: 'absolute',
     bottom: 30,
   },
+  coverDecorationTop: {
+    bottom: undefined,
+    top: 30,
+  },
   coverDecorationText: {
     fontSize: 24,
     color: '#D4A574',
