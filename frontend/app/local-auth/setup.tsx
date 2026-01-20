@@ -80,16 +80,38 @@ export default function SetupScreen() {
         return;
       }
       setStep(4);
+    } else if (step === 4) {
+      // Gå til sikkerhetsspørsmål
+      setStep(5);
     }
   };
 
   const handleComplete = async () => {
+    // Valider sikkerhetsspørsmål
+    if (!answer1.trim() || !answer2.trim()) {
+      Alert.alert('Feil', 'Vennligst svar på begge sikkerhetsspørsmålene');
+      return;
+    }
+    
+    if (selectedQuestion1 === selectedQuestion2) {
+      Alert.alert('Feil', 'Vennligst velg to forskjellige spørsmål');
+      return;
+    }
+    
     try {
       setLoading(true);
       console.log('Starting setup...', { name: name.trim(), pin: pin.length });
-      await setupAccount(name.trim(), pin, enableBiometric && biometricAvailable);
+      
+      // Lagre sikkerhetsspørsmål
+      const securityData = {
+        q1: selectedQuestion1,
+        a1: answer1.trim().toLowerCase(),
+        q2: selectedQuestion2,
+        a2: answer2.trim().toLowerCase(),
+      };
+      
+      await setupAccount(name.trim(), pin, enableBiometric && biometricAvailable, securityData);
       console.log('Setup complete! Navigating to main app...');
-      // Navigate to main app after successful setup
       router.replace('/(tabs)');
     } catch (error) {
       console.error('Setup failed:', error);
