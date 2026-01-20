@@ -114,30 +114,59 @@ const COVER_DESIGNS = [
 
 // Decoration icons for the cover
 const COVER_DECORATIONS = [
-  // Floral
+  // Classic & Elegant
   { id: 'classic', name: 'Klassisk', decoration: '✿' },
-  { id: 'rose', name: 'Rose', decoration: '❀' },
-  { id: 'tulip', name: 'Tulipan', decoration: '🌷' },
-  { id: 'lotus', name: 'Lotus', decoration: '❁' },
-  // Nature
-  { id: 'leaf', name: 'Blad', decoration: '❦' },
-  { id: 'tree', name: 'Tre', decoration: '🌳' },
-  { id: 'sun', name: 'Sol', decoration: '☀' },
-  { id: 'moon', name: 'Måne', decoration: '☾' },
-  { id: 'star', name: 'Stjerne', decoration: '✦' },
-  { id: 'snowflake', name: 'Snøfnugg', decoration: '❄' },
-  // Symbols
-  { id: 'heart', name: 'Hjerte', decoration: '♡' },
-  { id: 'diamond', name: 'Diamant', decoration: '◇' },
-  { id: 'crown', name: 'Krone', decoration: '♕' },
-  { id: 'butterfly', name: 'Sommerfugl', decoration: '🦋' },
-  { id: 'feather', name: 'Fjær', decoration: '🪶' },
-  // Elegant
   { id: 'elegant', name: 'Elegant', decoration: '❧' },
   { id: 'flourish', name: 'Dekor', decoration: '❈' },
   { id: 'ornament', name: 'Ornament', decoration: '❋' },
+  { id: 'vintage', name: 'Vintage', decoration: '❦' },
+  // Flowers & Plants
+  { id: 'rose', name: 'Rose', decoration: '🌹' },
+  { id: 'tulip', name: 'Tulipan', decoration: '🌷' },
+  { id: 'lotus', name: 'Lotus', decoration: '❁' },
+  { id: 'sunflower', name: 'Solsikke', decoration: '🌻' },
+  { id: 'cherry', name: 'Kirsebær', decoration: '🌸' },
+  { id: 'hibiscus', name: 'Hibiscus', decoration: '🌺' },
+  { id: 'leaf', name: 'Blad', decoration: '🍃' },
+  { id: 'clover', name: 'Kløver', decoration: '🍀' },
+  // Nature & Sky
+  { id: 'tree', name: 'Tre', decoration: '🌳' },
+  { id: 'sun', name: 'Sol', decoration: '☀' },
+  { id: 'moon', name: 'Måne', decoration: '☾' },
+  { id: 'fullmoon', name: 'Fullmåne', decoration: '🌙' },
+  { id: 'star', name: 'Stjerne', decoration: '✦' },
+  { id: 'sparkle', name: 'Gnist', decoration: '✨' },
+  { id: 'snowflake', name: 'Snøfnugg', decoration: '❄' },
+  { id: 'rainbow', name: 'Regnbue', decoration: '🌈' },
+  { id: 'cloud', name: 'Sky', decoration: '☁' },
+  // Animals & Creatures
+  { id: 'butterfly', name: 'Sommerfugl', decoration: '🦋' },
+  { id: 'bird', name: 'Fugl', decoration: '🕊' },
+  { id: 'cat', name: 'Katt', decoration: '🐱' },
+  { id: 'rabbit', name: 'Kanin', decoration: '🐰' },
+  { id: 'unicorn', name: 'Enhjørning', decoration: '🦄' },
+  // Symbols & Hearts
+  { id: 'heart', name: 'Hjerte', decoration: '♡' },
+  { id: 'redheart', name: 'Rødt hjerte', decoration: '❤' },
+  { id: 'sparkleheart', name: 'Glitrende', decoration: '💖' },
+  { id: 'diamond', name: 'Diamant', decoration: '◇' },
+  { id: 'gem', name: 'Edelsten', decoration: '💎' },
+  { id: 'crown', name: 'Krone', decoration: '👑' },
+  { id: 'tiara', name: 'Tiara', decoration: '♕' },
+  { id: 'key', name: 'Nøkkel', decoration: '🔑' },
+  { id: 'lock', name: 'Lås', decoration: '🔐' },
+  // Decorative
+  { id: 'feather', name: 'Fjær', decoration: '🪶' },
+  { id: 'quill', name: 'Fjærpenn', decoration: '✒' },
+  { id: 'ribbon', name: 'Sløyfe', decoration: '🎀' },
+  { id: 'bow', name: 'Bue', decoration: '⚜' },
+  { id: 'anchor', name: 'Anker', decoration: '⚓' },
+  { id: 'compass', name: 'Kompass', decoration: '🧭' },
+  // Minimal
   { id: 'simple', name: 'Enkel', decoration: '—' },
   { id: 'dots', name: 'Prikker', decoration: '⁂' },
+  { id: 'circle', name: 'Sirkel', decoration: '○' },
+  { id: 'none', name: 'Ingen', decoration: '' },
 ];
 
 // Background colors for entries
