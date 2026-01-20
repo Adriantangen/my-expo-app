@@ -13,6 +13,8 @@ import {
   Platform,
   Alert,
   Vibration,
+  Image,
+  Dimensions,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
@@ -24,8 +26,9 @@ import Animated, {
   useAnimatedStyle, 
   withSequence, 
   withTiming,
-  withSpring 
 } from 'react-native-reanimated';
+
+const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 export default function LockScreen() {
   const { 
@@ -145,7 +148,7 @@ export default function LockScreen() {
           style={[
             styles.pinDot,
             i < pin.length && styles.pinDotFilled,
-            error && styles.pinDotError,
+            error && i < pin.length && styles.pinDotError,
           ]} 
         />
       );
@@ -210,9 +213,13 @@ export default function LockScreen() {
       style={styles.gradient}
     >
       <SafeAreaView style={styles.container}>
-        {/* Header */}
+        {/* Header with same logo as original app */}
         <View style={styles.header}>
-          <Text style={styles.logo}>🌿</Text>
+          <Image 
+            source={require('../../assets/images/icon.png')} 
+            style={styles.logoImage}
+            resizeMode="contain"
+          />
           <Text style={[styles.appName, fontsLoaded && { fontFamily: 'AmaticSC_700Bold' }]}>
             Mindary
           </Text>
@@ -276,15 +283,17 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     padding: 24,
+    alignItems: 'center',
   },
   header: {
     alignItems: 'center',
     marginTop: 20,
     marginBottom: 40,
   },
-  logo: {
-    fontSize: 48,
-    marginBottom: 4,
+  logoImage: {
+    width: 80,
+    height: 80,
+    marginBottom: 8,
   },
   appName: {
     fontSize: 36,
@@ -334,7 +343,6 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     maxWidth: 300,
-    alignSelf: 'center',
     width: '100%',
   },
   numberRow: {
@@ -373,6 +381,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 8,
     marginBottom: 16,
+    width: '100%',
+    maxWidth: 300,
   },
   submitButtonText: {
     color: '#fff',
