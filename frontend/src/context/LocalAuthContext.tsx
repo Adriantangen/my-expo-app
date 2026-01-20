@@ -327,6 +327,9 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
     resetAllData,
     exportData,
     importData,
+    verifySecurityAnswers,
+    getSecurityQuestions,
+    resetPinWithSecurity,
   };
 
   return (
