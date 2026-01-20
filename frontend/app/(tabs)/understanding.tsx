@@ -30,9 +30,9 @@ interface TopicContent {
 
 const TOPICS: Topic[] = [
   { id: 'selfEsteem', key: 'selfEsteem', icon: 'star', color: '#F5B041' },
-  { id: 'coping', key: 'coping', icon: 'shield-checkmark', color: '#7B9E87' },
   { id: 'thoughtPatterns', key: 'thoughtPatterns', icon: 'git-branch', color: '#9B7EBD' },
   { id: 'stress', key: 'stress', icon: 'flash', color: '#CD853F' },
+  { id: 'coping', key: 'coping', icon: 'shield-checkmark', color: '#7B9E87' },
   { id: 'mindfulness', key: 'mindfulness', icon: 'leaf', color: '#66BB6A' },
   { id: 'selfCare', key: 'selfCare', icon: 'heart', color: '#E57373' },
   { id: 'gratitudePractice', key: 'gratitudePractice', icon: 'sunny', color: '#FFD54F' },
