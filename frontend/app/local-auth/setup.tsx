@@ -30,6 +30,7 @@ const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 export default function SetupScreen() {
   const { setupAccount, biometricAvailable } = useLocalAuth();
+  const router = useRouter();
   
   const [step, setStep] = useState(1);
   const [name, setName] = useState('');
