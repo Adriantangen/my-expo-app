@@ -29,7 +29,7 @@ interface LocalAuthContextType {
   biometricEnabled: boolean;
   
   // Setup
-  setupAccount: (name: string, pin: string, enableBiometric: boolean, language?: string) => Promise<void>;
+  setupAccount: (name: string, pin: string, enableBiometric: boolean, securityData?: { q1: string; a1: string; q2: string; a2: string }, language?: string) => Promise<void>;
   
   // Authentication
   authenticateWithBiometric: () => Promise<boolean>;
@@ -47,6 +47,11 @@ interface LocalAuthContextType {
   resetAllData: () => Promise<void>;
   exportData: () => Promise<object>;
   importData: (data: any) => Promise<void>;
+  
+  // Security questions
+  verifySecurityAnswers: (a1: string, a2: string) => Promise<boolean>;
+  getSecurityQuestions: () => Promise<{ q1: string; q2: string } | null>;
+  resetPinWithSecurity: (newPin: string) => Promise<void>;
 }
 
 const LocalAuthContext = createContext<LocalAuthContextType | undefined>(undefined);
