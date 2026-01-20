@@ -148,13 +148,13 @@ export default function HomeScreen() {
     if (!user?.id) return;
     try {
       // First check AsyncStorage (most up-to-date after selection)
-      const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.user_id}`);
+      const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.id}`);
       
       if (savedAvatarUrl) {
         setAvatarUrl(savedAvatarUrl);
-      } else if (user.picture) {
-        // Fallback to user picture from backend
-        setAvatarUrl(user.picture);
+      } else if (user.avatar) {
+        // Fallback to user avatar
+        setAvatarUrl(user.avatar);
       }
     } catch (e) {
       console.log('Failed to load avatar:', e);
@@ -163,48 +163,42 @@ export default function HomeScreen() {
 
   const fetchEntries = async () => {
     try {
-      const response = await fetch(`${BACKEND_URL}/api/diary`, {
-        headers: {
-          Authorization: `Bearer ${token}`,
-        },
-      });
-      if (response.ok) {
-        const data = await response.json();
-        setEntries(data.slice(0, 5));
-        
-        // Calculate this week's reflections
-        const now = new Date();
-        const weekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
-        const thisWeek = data.filter((e: DiaryEntry) => new Date(e.created_at) > weekAgo);
-        
-        // Calculate streak
-        const { currentStreak, longestStreak } = calculateStreak(data);
-        
-        setJournalStats(prev => ({
-          ...prev,
-          totalReflections: data.length,
-          thisWeekReflections: thisWeek.length,
-          currentStreak,
-          longestStreak,
-        }));
-      }
+      // Use local storage instead of backend
+      const data = await LocalStorage.getDiaryEntries();
+      setEntries(data.slice(0, 5));
+      
+      // Calculate this week's reflections
+      const now = new Date();
+      const weekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
+      const thisWeek = data.filter((e: LocalStorage.LocalDiaryEntry) => new Date(e.createdAt) > weekAgo);
+      
+      // Calculate streak
+      const { currentStreak, longestStreak } = calculateStreak(data);
+      
+      setJournalStats(prev => ({
+        ...prev,
+        totalReflections: data.length,
+        thisWeekReflections: thisWeek.length,
+        currentStreak,
+        longestStreak,
+      }));
     } catch (e) {
       console.log('Failed to fetch entries:', e);
     }
   };
   
-  const calculateStreak = (entries: DiaryEntry[]): { currentStreak: number; longestStreak: number } => {
+  const calculateStreak = (entries: LocalStorage.LocalDiaryEntry[]): { currentStreak: number; longestStreak: number } => {
     if (entries.length === 0) return { currentStreak: 0, longestStreak: 0 };
     
     // Sort entries by date (newest first)
     const sortedEntries = [...entries].sort(
-      (a, b) => new Date(b.created_at).getTime() - new Date(a.created_at).getTime()
+      (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
     );
     
     // Get unique days with entries
     const uniqueDays = new Set<string>();
     sortedEntries.forEach(entry => {
-      const date = new Date(entry.created_at).toDateString();
+      const date = new Date(entry.createdAt).toDateString();
       uniqueDays.add(date);
     });
     
