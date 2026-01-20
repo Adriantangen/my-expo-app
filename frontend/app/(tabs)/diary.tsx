@@ -391,9 +391,11 @@ export default function DiaryScreen() {
 
   const getCoverFontStyle = () => {
     const font = FONT_OPTIONS.find(f => f.id === coverFont) || FONT_OPTIONS[0];
+    const fontSize = getCoverFontSize();
     return {
       fontFamily: font.fontFamily,
       fontStyle: font.style as 'normal' | 'italic',
+      fontSize: fontSize,
     };
   };
 
