@@ -7,6 +7,7 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 import * as LocalAuthentication from 'expo-local-authentication';
 import { Platform, Alert } from 'react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as LocalStorage from '../storage/LocalStorage';
 
 interface LocalUser {
