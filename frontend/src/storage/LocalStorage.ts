@@ -1,0 +1,388 @@
+/**
+ * LocalStorage - Håndterer all lokal datalagring for Mindary
+ * All brukerdata lagres kun på enheten - ingen server-kommunikasjon
+ */
+
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as SecureStore from 'expo-secure-store';
+import { Platform } from 'react-native';
+
+// Storage keys
+const KEYS = {
+  // Auth
+  USER_PROFILE: 'mindary_user_profile',
+  PIN_CODE: 'mindary_pin_code',
+  BIOMETRIC_ENABLED: 'mindary_biometric_enabled',
+  APP_SETUP_COMPLETE: 'mindary_setup_complete',
+  AUTO_LOCK_TIMEOUT: 'mindary_auto_lock_timeout',
+  
+  // Diary
+  DIARY_ENTRIES: 'mindary_diary_entries',
+  DIARY_SETTINGS: 'mindary_diary_settings',
+  
+  // Goals
+  GOALS: 'mindary_goals',
+  
+  // Life events
+  LIFE_EVENTS: 'mindary_life_events',
+  
+  // Game
+  GAME_PROGRESS: 'mindary_game_progress',
+  TROPHIES: 'mindary_trophies',
+  
+  // Settings
+  APP_SETTINGS: 'mindary_app_settings',
+  THEME: 'mindary_theme',
+  LANGUAGE: 'mindary_language',
+  NOTIFICATIONS: 'mindary_notifications',
+};
+
+// ============ SECURE STORAGE (for sensitive data) ============
+
+async function secureSet(key: string, value: string): Promise<void> {
+  if (Platform.OS === 'web') {
+    // Fallback for web - use localStorage with a warning
+    localStorage.setItem(key, value);
+  } else {
+    await SecureStore.setItemAsync(key, value);
+  }
+}
+
+async function secureGet(key: string): Promise<string | null> {
+  if (Platform.OS === 'web') {
+    return localStorage.getItem(key);
+  }
+  return await SecureStore.getItemAsync(key);
+}
+
+async function secureDelete(key: string): Promise<void> {
+  if (Platform.OS === 'web') {
+    localStorage.removeItem(key);
+  } else {
+    await SecureStore.deleteItemAsync(key);
+  }
+}
+
+// ============ USER PROFILE ============
+
+export interface LocalUserProfile {
+  id: string;
+  name: string;
+  avatar?: string;
+  gender?: string;
+  age?: number;
+  language: string;
+  createdAt: string;
+}
+
+export async function saveUserProfile(profile: LocalUserProfile): Promise<void> {
+  await AsyncStorage.setItem(KEYS.USER_PROFILE, JSON.stringify(profile));
+}
+
+export async function getUserProfile(): Promise<LocalUserProfile | null> {
+  const data = await AsyncStorage.getItem(KEYS.USER_PROFILE);
+  return data ? JSON.parse(data) : null;
+}
+
+export async function updateUserProfile(updates: Partial<LocalUserProfile>): Promise<LocalUserProfile | null> {
+  const current = await getUserProfile();
+  if (!current) return null;
+  const updated = { ...current, ...updates };
+  await saveUserProfile(updated);
+  return updated;
+}
+
+// ============ PIN & BIOMETRIC ============
+
+export async function setPinCode(pin: string): Promise<void> {
+  await secureSet(KEYS.PIN_CODE, pin);
+}
+
+export async function verifyPinCode(pin: string): Promise<boolean> {
+  const stored = await secureGet(KEYS.PIN_CODE);
+  return stored === pin;
+}
+
+export async function hasPinCode(): Promise<boolean> {
+  const pin = await secureGet(KEYS.PIN_CODE);
+  return pin !== null && pin.length > 0;
+}
+
+export async function removePinCode(): Promise<void> {
+  await secureDelete(KEYS.PIN_CODE);
+}
+
+export async function setBiometricEnabled(enabled: boolean): Promise<void> {
+  await AsyncStorage.setItem(KEYS.BIOMETRIC_ENABLED, JSON.stringify(enabled));
+}
+
+export async function isBiometricEnabled(): Promise<boolean> {
+  const data = await AsyncStorage.getItem(KEYS.BIOMETRIC_ENABLED);
+  return data ? JSON.parse(data) : false;
+}
+
+export async function setAppSetupComplete(complete: boolean): Promise<void> {
+  await AsyncStorage.setItem(KEYS.APP_SETUP_COMPLETE, JSON.stringify(complete));
+}
+
+export async function isAppSetupComplete(): Promise<boolean> {
+  const data = await AsyncStorage.getItem(KEYS.APP_SETUP_COMPLETE);
+  return data ? JSON.parse(data) : false;
+}
+
+// ============ DIARY ENTRIES ============
+
+export interface LocalDiaryEntry {
+  id: string;
+  date: string;
+  situation: string;
+  feelings: string[];
+  thoughts: string;
+  mood?: string;
+  images?: string[];
+  backgroundColor?: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export async function saveDiaryEntry(entry: LocalDiaryEntry): Promise<void> {
+  const entries = await getDiaryEntries();
+  const existingIndex = entries.findIndex(e => e.id === entry.id);
+  
+  if (existingIndex >= 0) {
+    entries[existingIndex] = { ...entry, updatedAt: new Date().toISOString() };
+  } else {
+    entries.push(entry);
+  }
+  
+  await AsyncStorage.setItem(KEYS.DIARY_ENTRIES, JSON.stringify(entries));
+}
+
+export async function getDiaryEntries(): Promise<LocalDiaryEntry[]> {
+  const data = await AsyncStorage.getItem(KEYS.DIARY_ENTRIES);
+  return data ? JSON.parse(data) : [];
+}
+
+export async function getDiaryEntry(id: string): Promise<LocalDiaryEntry | null> {
+  const entries = await getDiaryEntries();
+  return entries.find(e => e.id === id) || null;
+}
+
+export async function deleteDiaryEntry(id: string): Promise<void> {
+  const entries = await getDiaryEntries();
+  const filtered = entries.filter(e => e.id !== id);
+  await AsyncStorage.setItem(KEYS.DIARY_ENTRIES, JSON.stringify(filtered));
+}
+
+export async function getDiaryEntriesForDate(date: string): Promise<LocalDiaryEntry[]> {
+  const entries = await getDiaryEntries();
+  return entries.filter(e => e.date.startsWith(date.substring(0, 10)));
+}
+
+// ============ DIARY SETTINGS ============
+
+export interface LocalDiarySettings {
+  coverColor: string;
+  coverDesign: string;
+  coverDecoration: string;
+  coverFont: string;
+  coverFontSize: string;
+  coverPattern: string;
+}
+
+export async function saveDiarySettings(settings: LocalDiarySettings): Promise<void> {
+  await AsyncStorage.setItem(KEYS.DIARY_SETTINGS, JSON.stringify(settings));
+}
+
+export async function getDiarySettings(): Promise<LocalDiarySettings | null> {
+  const data = await AsyncStorage.getItem(KEYS.DIARY_SETTINGS);
+  return data ? JSON.parse(data) : null;
+}
+
+// ============ GOALS ============
+
+export interface LocalGoal {
+  id: string;
+  title: string;
+  description?: string;
+  category: string;
+  targetDate?: string;
+  progress: number;
+  milestones: { id: string; title: string; completed: boolean }[];
+  completed: boolean;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export async function saveGoal(goal: LocalGoal): Promise<void> {
+  const goals = await getGoals();
+  const existingIndex = goals.findIndex(g => g.id === goal.id);
+  
+  if (existingIndex >= 0) {
+    goals[existingIndex] = { ...goal, updatedAt: new Date().toISOString() };
+  } else {
+    goals.push(goal);
+  }
+  
+  await AsyncStorage.setItem(KEYS.GOALS, JSON.stringify(goals));
+}
+
+export async function getGoals(): Promise<LocalGoal[]> {
+  const data = await AsyncStorage.getItem(KEYS.GOALS);
+  return data ? JSON.parse(data) : [];
+}
+
+export async function deleteGoal(id: string): Promise<void> {
+  const goals = await getGoals();
+  const filtered = goals.filter(g => g.id !== id);
+  await AsyncStorage.setItem(KEYS.GOALS, JSON.stringify(filtered));
+}
+
+// ============ LIFE EVENTS ============
+
+export interface LocalLifeEvent {
+  id: string;
+  title: string;
+  description?: string;
+  date: string;
+  category: string;
+  importance: number;
+  images?: string[];
+  createdAt: string;
+}
+
+export async function saveLifeEvent(event: LocalLifeEvent): Promise<void> {
+  const events = await getLifeEvents();
+  const existingIndex = events.findIndex(e => e.id === event.id);
+  
+  if (existingIndex >= 0) {
+    events[existingIndex] = event;
+  } else {
+    events.push(event);
+  }
+  
+  await AsyncStorage.setItem(KEYS.LIFE_EVENTS, JSON.stringify(events));
+}
+
+export async function getLifeEvents(): Promise<LocalLifeEvent[]> {
+  const data = await AsyncStorage.getItem(KEYS.LIFE_EVENTS);
+  return data ? JSON.parse(data) : [];
+}
+
+export async function deleteLifeEvent(id: string): Promise<void> {
+  const events = await getLifeEvents();
+  const filtered = events.filter(e => e.id !== id);
+  await AsyncStorage.setItem(KEYS.LIFE_EVENTS, JSON.stringify(filtered));
+}
+
+// ============ GAME PROGRESS ============
+
+export interface LocalGameProgress {
+  totalPoints: number;
+  gamesPlayed: number;
+  correctAnswers: number;
+  streak: number;
+  lastPlayedAt?: string;
+  categoryProgress: Record<string, { played: number; correct: number }>;
+}
+
+export async function saveGameProgress(progress: LocalGameProgress): Promise<void> {
+  await AsyncStorage.setItem(KEYS.GAME_PROGRESS, JSON.stringify(progress));
+}
+
+export async function getGameProgress(): Promise<LocalGameProgress> {
+  const data = await AsyncStorage.getItem(KEYS.GAME_PROGRESS);
+  return data ? JSON.parse(data) : {
+    totalPoints: 0,
+    gamesPlayed: 0,
+    correctAnswers: 0,
+    streak: 0,
+    categoryProgress: {},
+  };
+}
+
+// ============ TROPHIES ============
+
+export interface LocalTrophy {
+  id: string;
+  unlockedAt: string;
+}
+
+export async function saveTrophy(trophy: LocalTrophy): Promise<void> {
+  const trophies = await getTrophies();
+  if (!trophies.find(t => t.id === trophy.id)) {
+    trophies.push(trophy);
+    await AsyncStorage.setItem(KEYS.TROPHIES, JSON.stringify(trophies));
+  }
+}
+
+export async function getTrophies(): Promise<LocalTrophy[]> {
+  const data = await AsyncStorage.getItem(KEYS.TROPHIES);
+  return data ? JSON.parse(data) : [];
+}
+
+// ============ APP SETTINGS ============
+
+export interface LocalAppSettings {
+  theme: 'light' | 'dark' | 'system';
+  language: string;
+  notificationsEnabled: boolean;
+  reminderTime?: string;
+  autoLockTimeout: number; // minutes, 0 = disabled
+}
+
+export async function saveAppSettings(settings: LocalAppSettings): Promise<void> {
+  await AsyncStorage.setItem(KEYS.APP_SETTINGS, JSON.stringify(settings));
+}
+
+export async function getAppSettings(): Promise<LocalAppSettings> {
+  const data = await AsyncStorage.getItem(KEYS.APP_SETTINGS);
+  return data ? JSON.parse(data) : {
+    theme: 'light',
+    language: 'no',
+    notificationsEnabled: false,
+    autoLockTimeout: 5,
+  };
+}
+
+// ============ CLEAR ALL DATA ============
+
+export async function clearAllData(): Promise<void> {
+  const allKeys = Object.values(KEYS);
+  await AsyncStorage.multiRemove(allKeys);
+  
+  // Also clear secure storage
+  await secureDelete(KEYS.PIN_CODE);
+}
+
+// ============ EXPORT / BACKUP ============
+
+export async function exportAllData(): Promise<object> {
+  return {
+    profile: await getUserProfile(),
+    diaryEntries: await getDiaryEntries(),
+    diarySettings: await getDiarySettings(),
+    goals: await getGoals(),
+    lifeEvents: await getLifeEvents(),
+    gameProgress: await getGameProgress(),
+    trophies: await getTrophies(),
+    settings: await getAppSettings(),
+    exportedAt: new Date().toISOString(),
+  };
+}
+
+export async function importData(data: any): Promise<void> {
+  if (data.profile) await saveUserProfile(data.profile);
+  if (data.diaryEntries) await AsyncStorage.setItem(KEYS.DIARY_ENTRIES, JSON.stringify(data.diaryEntries));
+  if (data.diarySettings) await saveDiarySettings(data.diarySettings);
+  if (data.goals) await AsyncStorage.setItem(KEYS.GOALS, JSON.stringify(data.goals));
+  if (data.lifeEvents) await AsyncStorage.setItem(KEYS.LIFE_EVENTS, JSON.stringify(data.lifeEvents));
+  if (data.gameProgress) await saveGameProgress(data.gameProgress);
+  if (data.trophies) await AsyncStorage.setItem(KEYS.TROPHIES, JSON.stringify(data.trophies));
+  if (data.settings) await saveAppSettings(data.settings);
+}
+
+// Generate unique ID
+export function generateId(): string {
+  return Date.now().toString(36) + Math.random().toString(36).substr(2);
+}
