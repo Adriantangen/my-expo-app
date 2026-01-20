@@ -407,6 +407,10 @@ export default function GamesScreen() {
             const progress = getCategoryProgress(category.id);
             const languageQuestions = getQuestionsForLanguage(category.questions, currentLanguage);
             
+            // Get translated title and description
+            const categoryTitle = t(category.titleKey);
+            const categoryDesc = t(category.descKey);
+            
             return (
               <TouchableOpacity
                 key={category.id}
@@ -416,8 +420,8 @@ export default function GamesScreen() {
                 <View style={[styles.categoryIcon, { backgroundColor: `${category.color}20` }]}>
                   <Ionicons name={category.icon as any} size={32} color={category.color} />
                 </View>
-                <Text style={styles.categoryName}>{category.name}</Text>
-                <Text style={styles.categoryDescription}>{category.description}</Text>
+                <Text style={styles.categoryName}>{categoryTitle}</Text>
+                <Text style={styles.categoryDescription}>{categoryDesc}</Text>
                 
                 {/* Progress */}
                 <View style={styles.categoryProgress}>
