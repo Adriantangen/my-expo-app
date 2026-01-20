@@ -1,7 +1,7 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode, useCallback } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useTranslation } from 'react-i18next';
-import { useAuth } from './AuthContext';
+import { useLocalAuth } from './LocalAuthContext';
 
 interface LanguageContextType {
   language: string;
@@ -15,21 +15,21 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguageState] = useState('no');
   const [forceRefresh, setForceRefresh] = useState(0);
   const { i18n } = useTranslation();
-  const { user, updateProfile } = useAuth();
+  const { user, updateProfile } = useLocalAuth();
 
   useEffect(() => {
     loadLanguage();
   }, []);
 
   useEffect(() => {
-    if (user?.preferred_language && user.preferred_language !== language) {
-      setLanguageState(user.preferred_language);
-      i18n.changeLanguage(user.preferred_language).then(() => {
+    if (user?.language && user.language !== language) {
+      setLanguageState(user.language);
+      i18n.changeLanguage(user.language).then(() => {
         // Force re-render of all components after language change
         setForceRefresh(prev => prev + 1);
       });
     }
-  }, [user?.preferred_language]);
+  }, [user?.language]);
 
   const loadLanguage = async () => {
     try {
@@ -54,7 +54,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     
     if (user) {
       try {
-        await updateProfile({ preferred_language: lang } as any);
+        await updateProfile({ language: lang });
       } catch (e) {
         console.log('Failed to update language preference:', e);
       }
