@@ -1139,7 +1139,11 @@ export default function DiaryScreen() {
                       ]}
                       onPress={() => handleCoverDecorationChange(s.id)}
                     >
-                      <Text style={styles.styleDecoration}>{s.decoration}</Text>
+                      {s.type === 'icon' ? (
+                        <Ionicons name={s.value as any} size={28} color={coverDecoration === s.id ? '#4A7C59' : '#666'} />
+                      ) : (
+                        <Text style={styles.styleDecoration}>{s.value || '—'}</Text>
+                      )}
                       <Text style={[
                         styles.styleName,
                         coverDecoration === s.id && styles.styleNameSelected,
