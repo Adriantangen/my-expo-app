@@ -35,6 +35,16 @@ import * as LocalAuthentication from 'expo-local-authentication';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
+// Security questions mapping
+const SECURITY_QUESTIONS_MAP: Record<string, string> = {
+  pet: 'Hva het ditt første kjæledyr?',
+  city: 'Hvilken by ble du født i?',
+  school: 'Hva het din barneskole?',
+  friend: 'Hva heter din beste barndomsvenn?',
+  movie: 'Hva er din favorittfilm?',
+  food: 'Hva er din favorittmat?',
+};
+
 export default function LockScreen() {
   const { 
     user, 
@@ -56,6 +66,9 @@ export default function LockScreen() {
   const [lockTimer, setLockTimer] = useState(0);
   const [biometricType, setBiometricType] = useState<'face' | 'fingerprint' | 'none'>('none');
   const [localBiometricAvailable, setLocalBiometricAvailable] = useState(false);
+  
+  // Stay logged in state
+  const [stayLoggedIn, setStayLoggedIn] = useState(false);
   
   // Forgot PIN state
   const [showForgotPin, setShowForgotPin] = useState(false);
@@ -135,12 +148,16 @@ export default function LockScreen() {
     try {
       // Call LocalAuthentication directly to ensure it works
       const result = await LocalAuthentication.authenticateAsync({
-        promptMessage: 'Logg inn med Face ID',
+        promptMessage: biometricType === 'face' ? 'Logg inn med Face ID' : 'Logg inn med fingeravtrykk',
         cancelLabel: 'Bruk PIN',
         disableDeviceFallback: true,
       });
       
       if (result.success) {
+        // If stay logged in is checked, save the preference
+        if (stayLoggedIn) {
+          await AsyncStorage.setItem('@stay_logged_in', 'true');
+        }
         router.replace('/(tabs)');
       }
     } catch (error) {
@@ -159,6 +176,10 @@ export default function LockScreen() {
     const success = await authenticateWithPin(pin);
     
     if (success) {
+      // If stay logged in is checked, save the preference
+      if (stayLoggedIn) {
+        await AsyncStorage.setItem('@stay_logged_in', 'true');
+      }
       setPin('');
       setError('');
       setAttempts(0);
@@ -214,6 +235,10 @@ export default function LockScreen() {
     const success = await authenticateWithPin(pinCode);
     
     if (success) {
+      // If stay logged in is checked, save the preference
+      if (stayLoggedIn) {
+        await AsyncStorage.setItem('@stay_logged_in', 'true');
+      }
       setPin('');
       setError('');
       setAttempts(0);
@@ -251,6 +276,73 @@ export default function LockScreen() {
     }
   };
 
+  const handleForgotPin = async () => {
+    // Check if security questions exist
+    const questions = await getSecurityQuestions();
+    if (questions) {
+      setSecurityQuestions(questions);
+      setShowForgotPin(true);
+      setForgotPinStep(1);
+      setForgotPinError('');
+    } else {
+      // No security questions - fall back to reset
+      if (Platform.OS === 'web') {
+        if (window.confirm('Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data. Er du sikker?')) {
+          localStorage.clear();
+          window.location.reload();
+        }
+      } else {
+        Alert.alert(
+          'Tilbakestill app',
+          'Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data og la deg starte på nytt. Er du sikker?',
+          [
+            { text: 'Avbryt', style: 'cancel' },
+            { 
+              text: 'Tilbakestill', 
+              style: 'destructive',
+              onPress: async () => {
+                await resetAllData();
+              }
+            },
+          ]
+        );
+      }
+    }
+  };
+
+  const handleVerifySecurityAnswers = async () => {
+    setForgotPinError('');
+    const isValid = await verifySecurityAnswers(securityAnswer1, securityAnswer2);
+    if (isValid) {
+      setForgotPinStep(2);
+    } else {
+      setForgotPinError('Svarene er ikke riktige. Prøv igjen.');
+    }
+  };
+
+  const handleSetNewPin = async () => {
+    if (newPin.length !== 6) {
+      setForgotPinError('PIN-koden må være 6 siffer');
+      return;
+    }
+    if (newPin !== confirmNewPin) {
+      setForgotPinError('PIN-kodene stemmer ikke overens');
+      return;
+    }
+    
+    try {
+      await resetPinWithSecurity(newPin);
+      setShowForgotPin(false);
+      setSecurityAnswer1('');
+      setSecurityAnswer2('');
+      setNewPin('');
+      setConfirmNewPin('');
+      Alert.alert('Suksess', 'Din PIN-kode er nå oppdatert!');
+    } catch (error) {
+      setForgotPinError('Kunne ikke oppdatere PIN-koden. Prøv igjen.');
+    }
+  };
+
   const renderPinDots = () => {
     const dots = [];
     for (let i = 0; i < 6; i++) {
@@ -280,8 +372,7 @@ export default function LockScreen() {
       <View key={rowIndex} style={styles.numberRow}>
         {row.map((item) => {
           if (item === 'bio') {
-            // Always show biometric button on mobile devices
-            // On web it won't work, but on mobile it should detect Face ID/Touch ID
+            // Show biometric button on mobile devices
             if (Platform.OS === 'web') {
               return <View key={item} style={styles.numberButtonEmpty} />;
             }
@@ -328,148 +419,6 @@ export default function LockScreen() {
         })}
       </View>
     ));
-  };
-
-  return (
-    <LinearGradient
-      colors={['#E8F5E9', '#C8E6C9', '#A5D6A7']}
-      style={styles.gradient}
-    >
-      <SafeAreaView style={styles.container}>
-        {/* Header with same logo as original app */}
-        <View style={styles.header}>
-          <Image 
-            source={require('../../assets/images/icon.png')} 
-            style={styles.logoImage}
-            resizeMode="contain"
-          />
-          <Text style={[styles.appName, fontsLoaded && { fontFamily: 'AmaticSC_700Bold' }]}>
-            Mindary
-          </Text>
-          {user && (
-            <Text style={styles.greeting}>Hei, {user.name}!</Text>
-          )}
-        </View>
-
-        {/* PIN Display */}
-        <Animated.View style={[styles.pinContainer, animatedStyle]}>
-          <Text style={styles.pinLabel}>
-            {locked 
-              ? `Låst i ${lockTimer} sekunder` 
-              : 'Skriv inn PIN-kode'}
-          </Text>
-          <View style={styles.pinDots}>
-            {renderPinDots()}
-          </View>
-          {error ? (
-            <Text style={styles.errorText}>{error}</Text>
-          ) : null}
-        </Animated.View>
-
-        {/* Number Pad */}
-        <View style={styles.numberPad}>
-          {renderNumberPad()}
-        </View>
-
-        {/* Biometric prompt - always show on mobile */}
-        {Platform.OS !== 'web' && (
-          <TouchableOpacity 
-            style={styles.biometricHint}
-            onPress={handleBiometric}
-          >
-            <Ionicons name={biometricType === 'face' ? 'scan' : 'finger-print'} size={24} color="#4A7C59" />
-            <Text style={styles.biometricHintText}>
-              Trykk for å bruke {biometricType === 'face' ? 'Face ID' : 'biometri'}
-            </Text>
-          </TouchableOpacity>
-        )}
-
-        {/* Forgot PIN option */}
-        <TouchableOpacity 
-          style={styles.forgotPin}
-          onPress={handleForgotPin}
-        >
-          <Text style={styles.forgotPinText}>Glemt PIN-kode?</Text>
-        </TouchableOpacity>
-      </SafeAreaView>
-    </LinearGradient>
-  );
-
-  // Security questions mapping
-  const SECURITY_QUESTIONS_MAP: Record<string, string> = {
-    pet: 'Hva het ditt første kjæledyr?',
-    city: 'Hvilken by ble du født i?',
-    school: 'Hva het din barneskole?',
-    friend: 'Hva heter din beste barndomsvenn?',
-    movie: 'Hva er din favorittfilm?',
-    food: 'Hva er din favorittmat?',
-  };
-
-  async function handleForgotPin() {
-    // Check if security questions exist
-    const questions = await getSecurityQuestions();
-    if (questions) {
-      setSecurityQuestions(questions);
-      setShowForgotPin(true);
-      setForgotPinStep(1);
-      setForgotPinError('');
-    } else {
-      // No security questions - fall back to reset
-      if (Platform.OS === 'web') {
-        if (window.confirm('Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data. Er du sikker?')) {
-          localStorage.clear();
-          window.location.reload();
-        }
-      } else {
-        Alert.alert(
-          'Tilbakestill app',
-          'Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data og la deg starte på nytt. Er du sikker?',
-          [
-            { text: 'Avbryt', style: 'cancel' },
-            { 
-              text: 'Tilbakestill', 
-              style: 'destructive',
-              onPress: async () => {
-                await resetAllData();
-              }
-            },
-          ]
-        );
-      }
-    }
-  }
-
-  const handleVerifySecurityAnswers = async () => {
-    setForgotPinError('');
-    const isValid = await verifySecurityAnswers(securityAnswer1, securityAnswer2);
-    if (isValid) {
-      setForgotPinStep(2);
-    } else {
-      setForgotPinError('Svarene er ikke riktige. Prøv igjen.');
-    }
-  };
-
-  const handleSetNewPin = async () => {
-    if (newPin.length !== 6) {
-      setForgotPinError('PIN-koden må være 6 siffer');
-      return;
-    }
-    if (newPin !== confirmNewPin) {
-      setForgotPinError('PIN-kodene stemmer ikke overens');
-      return;
-    }
-    
-    try {
-      await resetPinWithSecurity(newPin);
-      setShowForgotPin(false);
-      setSecurityAnswer1('');
-      setSecurityAnswer2('');
-      setNewPin('');
-      setConfirmNewPin('');
-      Alert.alert('Suksess', 'Din PIN-kode er nå oppdatert!');
-    } catch (error) {
-      setForgotPinError('Kunne ikke oppdatere PIN-koden. Prøv igjen.');
-    }
   };
 
   const renderForgotPinModal = () => (
@@ -595,6 +544,87 @@ export default function LockScreen() {
 
   return (
     <LinearGradient
+      colors={['#E8F5E9', '#C8E6C9', '#A5D6A7']}
+      style={styles.gradient}
+    >
+      <SafeAreaView style={styles.container}>
+        {/* Header with same logo as original app */}
+        <View style={styles.header}>
+          <Image 
+            source={require('../../assets/images/icon.png')} 
+            style={styles.logoImage}
+            resizeMode="contain"
+          />
+          <Text style={[styles.appName, fontsLoaded && { fontFamily: 'AmaticSC_700Bold' }]}>
+            Mindary
+          </Text>
+          {user && (
+            <Text style={styles.greeting}>Hei, {user.name}!</Text>
+          )}
+        </View>
+
+        {/* PIN Display */}
+        <Animated.View style={[styles.pinContainer, animatedStyle]}>
+          <Text style={styles.pinLabel}>
+            {locked 
+              ? `Låst i ${lockTimer} sekunder` 
+              : 'Skriv inn PIN-kode'}
+          </Text>
+          <View style={styles.pinDots}>
+            {renderPinDots()}
+          </View>
+          {error ? (
+            <Text style={styles.errorText}>{error}</Text>
+          ) : null}
+        </Animated.View>
+
+        {/* Number Pad */}
+        <View style={styles.numberPad}>
+          {renderNumberPad()}
+        </View>
+
+        {/* Stay logged in checkbox */}
+        <TouchableOpacity 
+          style={styles.stayLoggedInContainer}
+          onPress={() => setStayLoggedIn(!stayLoggedIn)}
+        >
+          <View style={[styles.checkbox, stayLoggedIn && styles.checkboxChecked]}>
+            {stayLoggedIn && (
+              <Ionicons name="checkmark" size={16} color="#fff" />
+            )}
+          </View>
+          <Text style={styles.stayLoggedInText}>Forbli pålogget</Text>
+        </TouchableOpacity>
+
+        {/* Biometric prompt - show on mobile */}
+        {Platform.OS !== 'web' && (
+          <TouchableOpacity 
+            style={styles.biometricHint}
+            onPress={handleBiometric}
+          >
+            <Ionicons name={biometricType === 'face' ? 'scan' : 'finger-print'} size={24} color="#4A7C59" />
+            <Text style={styles.biometricHintText}>
+              Trykk for å bruke {biometricType === 'face' ? 'Face ID' : 'biometri'}
+            </Text>
+          </TouchableOpacity>
+        )}
+
+        {/* Forgot PIN option */}
+        <TouchableOpacity 
+          style={styles.forgotPin}
+          onPress={handleForgotPin}
+        >
+          <Text style={styles.forgotPinText}>Glemt PIN-kode?</Text>
+        </TouchableOpacity>
+
+        {/* Forgot PIN Modal */}
+        {renderForgotPinModal()}
+      </SafeAreaView>
+    </LinearGradient>
+  );
+}
+
+const styles = StyleSheet.create({
   gradient: {
     flex: 1,
   },
@@ -606,7 +636,7 @@ export default function LockScreen() {
   header: {
     alignItems: 'center',
     marginTop: 20,
-    marginBottom: 40,
+    marginBottom: 30,
   },
   logoImage: {
     width: 80,
@@ -625,7 +655,7 @@ export default function LockScreen() {
   },
   pinContainer: {
     alignItems: 'center',
-    marginBottom: 40,
+    marginBottom: 30,
   },
   pinLabel: {
     fontSize: 16,
@@ -658,7 +688,6 @@ export default function LockScreen() {
     textAlign: 'center',
   },
   numberPad: {
-    flex: 1,
     justifyContent: 'center',
     maxWidth: 300,
     width: '100%',
@@ -696,22 +725,29 @@ export default function LockScreen() {
     marginTop: 2,
     fontWeight: '500',
   },
-  submitButton: {
-    backgroundColor: '#4A7C59',
-    borderRadius: 12,
-    padding: 16,
+  stayLoggedInContainer: {
     flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'center',
-    gap: 8,
-    marginBottom: 16,
-    width: '100%',
-    maxWidth: 300,
+    marginTop: 20,
+    gap: 10,
   },
-  submitButtonText: {
-    color: '#fff',
-    fontSize: 16,
-    fontWeight: '600',
+  checkbox: {
+    width: 24,
+    height: 24,
+    borderRadius: 6,
+    borderWidth: 2,
+    borderColor: '#4A7C59',
+    backgroundColor: 'transparent',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  checkboxChecked: {
+    backgroundColor: '#4A7C59',
+  },
+  stayLoggedInText: {
+    fontSize: 15,
+    color: '#4A7C59',
+    fontWeight: '500',
   },
   biometricHint: {
     flexDirection: 'row',
@@ -739,5 +775,74 @@ export default function LockScreen() {
     color: '#999',
     fontSize: 14,
     textDecorationLine: 'underline',
+  },
+  // Modal styles
+  modalContainer: {
+    flex: 1,
+    backgroundColor: '#fff',
+  },
+  modalHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    padding: 16,
+    borderBottomWidth: 1,
+    borderBottomColor: '#eee',
+  },
+  modalTitle: {
+    fontSize: 18,
+    fontWeight: '600',
+    color: '#333',
+  },
+  modalContent: {
+    flex: 1,
+  },
+  modalContentInner: {
+    padding: 24,
+  },
+  modalDescription: {
+    fontSize: 15,
+    color: '#666',
+    marginBottom: 24,
+    lineHeight: 22,
+  },
+  securityQuestionBlock: {
+    marginBottom: 20,
+  },
+  securityQuestionLabel: {
+    fontSize: 15,
+    fontWeight: '500',
+    color: '#333',
+    marginBottom: 8,
+  },
+  securityAnswerInput: {
+    borderWidth: 1,
+    borderColor: '#ddd',
+    borderRadius: 12,
+    padding: 16,
+    fontSize: 16,
+    backgroundColor: '#f9f9f9',
+  },
+  forgotPinErrorText: {
+    color: '#E53935',
+    fontSize: 14,
+    marginTop: 8,
+    marginBottom: 16,
+    textAlign: 'center',
+  },
+  verifyButton: {
+    backgroundColor: '#4A7C59',
+    borderRadius: 12,
+    padding: 16,
+    alignItems: 'center',
+    marginTop: 16,
+  },
+  verifyButtonDisabled: {
+    backgroundColor: '#ccc',
+  },
+  verifyButtonText: {
+    color: '#fff',
+    fontSize: 16,
+    fontWeight: '600',
   },
 });
