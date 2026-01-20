@@ -246,8 +246,15 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
     }
   };
 
-  const lockApp = () => {
+  const lockApp = async () => {
+    // Clear "stay logged in" when user explicitly locks the app
+    await AsyncStorage.removeItem('@stay_logged_in');
     setIsAuthenticated(false);
+  };
+
+  const loginSilently = async (): Promise<void> => {
+    // Log in without requiring PIN/biometric - used for "stay logged in"
+    setIsAuthenticated(true);
   };
 
   const updateProfile = async (updates: Partial<LocalUser>): Promise<void> => {
