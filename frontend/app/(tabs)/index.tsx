@@ -451,13 +451,12 @@ export default function HomeScreen() {
             
             <TouchableOpacity 
               style={styles.journalItem}
-              onPress={() => router.push('/(tabs)/chat')}
+              onPress={() => router.push('/chat')}
             >
-              <View style={[styles.journalItemIcon, { backgroundColor: '#F0E8F5' }]}>
-                <Ionicons name="chatbubbles" size={20} color="#9B8AC4" />
+              <View style={[styles.journalItemIcon, { backgroundColor: '#E8F5E9' }]}>
+                <Ionicons name="chatbubble-ellipses" size={20} color="#4A7C59" />
               </View>
-              <Text style={styles.journalItemNumber}>{journalStats.thisWeekReflections}</Text>
-              <Text style={styles.journalItemLabel}>{t('thisWeek')}</Text>
+              <Text style={styles.journalItemLabel}>{t('reflectionChat') || 'Chat'}</Text>
             </TouchableOpacity>
           </View>
         </View>
