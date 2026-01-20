@@ -10,8 +10,6 @@ import {
   FlatList,
   Alert,
   TextInput,
-  ActivityIndicator,
-  KeyboardAvoidingView,
   Platform,
   Image,
 } from 'react-native';
@@ -26,8 +24,6 @@ import { colors, typography, spacing, borderRadius, shadows } from '../../src/th
 import AvatarSelector from '../../src/components/AvatarSelector';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
-
 const GENDER_OPTIONS = [
   { value: 'male', labelKey: 'male' },
   { value: 'female', labelKey: 'female' },
@@ -35,35 +31,19 @@ const GENDER_OPTIONS = [
   { value: 'prefer_not_to_say', labelKey: 'preferNotToSay' },
 ];
 
-interface PremiumStatus {
-  is_premium: boolean;
-  premium_expires_at: string | null;
-  is_admin: boolean;
-}
-
 export default function SettingsScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { user, token, logout, updateProfile } = useAuth();
+  const { user, updateProfile, resetAllData, lockApp } = useLocalAuth();
   const { language, setLanguage } = useLanguage();
   const [showLanguagePicker, setShowLanguagePicker] = useState(false);
-  const [showFeedbackModal, setShowFeedbackModal] = useState(false);
   const [showAvatarPicker, setShowAvatarPicker] = useState(false);
   const [showGenderPicker, setShowGenderPicker] = useState(false);
   const [showAgeInput, setShowAgeInput] = useState(false);
-  const [showPromoCodeModal, setShowPromoCodeModal] = useState(false);
-  const [avatarId, setAvatarId] = useState<string | null>(null);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const [notificationsEnabled, setNotificationsEnabled] = useState(false);
-  const [feedbackText, setFeedbackText] = useState('');
-  const [sendingFeedback, setSendingFeedback] = useState(false);
   const [gender, setGender] = useState<string | null>(null);
   const [age, setAge] = useState<string>('');
-  const [savingProfile, setSavingProfile] = useState(false);
-  const [promoCode, setPromoCode] = useState('');
-  const [redeemingCode, setRedeemingCode] = useState(false);
-  const [premiumStatus, setPremiumStatus] = useState<PremiumStatus | null>(null);
-  const [adminModeEnabled, setAdminModeEnabled] = useState(true);
   const [showBackgroundPicker, setShowBackgroundPicker] = useState(false);
   const [selectedBackground, setSelectedBackground] = useState<string>('summer');
 
@@ -76,12 +56,9 @@ export default function SettingsScreen() {
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
 
-  // Load saved avatar and profile data on mount
   useEffect(() => {
     loadAvatar();
     loadProfileData();
-    loadPremiumStatus();
-    loadAdminMode();
     loadBackgroundPreference();
   }, [user]);
 
@@ -106,42 +83,6 @@ export default function SettingsScreen() {
     setShowBackgroundPicker(false);
   };
 
-  const loadAdminMode = async () => {
-    try {
-      const savedMode = await AsyncStorage.getItem('adminModeEnabled');
-      if (savedMode !== null) {
-        setAdminModeEnabled(savedMode === 'true');
-      }
-    } catch (e) {
-      console.log('Failed to load admin mode:', e);
-    }
-  };
-
-  const toggleAdminMode = async () => {
-    const newValue = !adminModeEnabled;
-    setAdminModeEnabled(newValue);
-    try {
-      await AsyncStorage.setItem('adminModeEnabled', newValue.toString());
-    } catch (e) {
-      console.log('Failed to save admin mode:', e);
-    }
-  };
-
-  const loadPremiumStatus = async () => {
-    if (!token) return;
-    try {
-      const response = await fetch(`${BACKEND_URL}/api/user/premium-status`, {
-        headers: { 'Authorization': `Bearer ${token}` },
-      });
-      if (response.ok) {
-        const data = await response.json();
-        setPremiumStatus(data);
-      }
-    } catch (e) {
-      console.log('Failed to load premium status:', e);
-    }
-  };
-
   const loadProfileData = () => {
     if (user) {
       setGender(user.gender || null);
@@ -150,18 +91,13 @@ export default function SettingsScreen() {
   };
 
   const loadAvatar = async () => {
-    if (!user?.user_id) return;
+    if (!user?.id) return;
     try {
-      // Try to load avatar ID and URL
-      const savedAvatarId = await AsyncStorage.getItem(`avatar_id_${user.user_id}`);
-      const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.user_id}`);
-      
-      if (savedAvatarId && savedAvatarUrl) {
-        setAvatarId(savedAvatarId);
+      const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.id}`);
+      if (savedAvatarUrl) {
         setAvatarUrl(savedAvatarUrl);
-      } else if (user.picture) {
-        // Fallback to user picture from backend
-        setAvatarUrl(user.picture);
+      } else if (user.avatar) {
+        setAvatarUrl(user.avatar);
       }
     } catch (e) {
       console.log('Failed to load avatar:', e);
@@ -169,28 +105,12 @@ export default function SettingsScreen() {
   };
 
   const handleAvatarSelect = async (newAvatarUrl: string, newAvatarId: string) => {
-    if (!user?.user_id) return;
+    if (!user?.id) return;
     setAvatarUrl(newAvatarUrl);
-    setAvatarId(newAvatarId);
     try {
-      // Save locally
-      await AsyncStorage.setItem(`avatar_id_${user.user_id}`, newAvatarId);
-      await AsyncStorage.setItem(`avatar_url_${user.user_id}`, newAvatarUrl);
-      
-      // Save to backend
-      const response = await fetch(`${BACKEND_URL}/api/user/avatar`, {
-        method: 'PUT',
-        headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${token}`,
-        },
-        body: JSON.stringify({ avatar_url: newAvatarUrl }),
-      });
-      
-      if (response.ok) {
-        // Update user in AuthContext
-        await updateProfile({ picture: newAvatarUrl } as any);
-      }
+      await AsyncStorage.setItem(`avatar_id_${user.id}`, newAvatarId);
+      await AsyncStorage.setItem(`avatar_url_${user.id}`, newAvatarUrl);
+      await updateProfile({ avatar: newAvatarUrl });
     } catch (e) {
       console.log('Failed to save avatar:', e);
     }
@@ -199,94 +119,56 @@ export default function SettingsScreen() {
   const handleSelectGender = async (selectedGender: string) => {
     setGender(selectedGender);
     setShowGenderPicker(false);
-    await saveProfileField({ gender: selectedGender });
+    try {
+      await updateProfile({ gender: selectedGender });
+    } catch (e) {
+      console.log('Failed to save gender:', e);
+    }
   };
 
   const handleSaveAge = async () => {
     const ageNum = parseInt(age);
     if (isNaN(ageNum) || ageNum < 1 || ageNum > 150) {
-      Alert.alert(t('error'), 'Vennligst skriv inn en gyldig alder');
+      Alert.alert('Feil', 'Vennligst skriv inn en gyldig alder');
       return;
     }
     setShowAgeInput(false);
-    await saveProfileField({ age: ageNum });
-  };
-
-  const saveProfileField = async (data: { gender?: string; age?: number }) => {
-    setSavingProfile(true);
     try {
-      await updateProfile(data as any);
+      await updateProfile({ age: ageNum });
     } catch (e) {
-      console.log('Failed to save profile:', e);
-    } finally {
-      setSavingProfile(false);
+      console.log('Failed to save age:', e);
     }
   };
 
   const getGenderLabel = (genderValue: string | null) => {
-    if (!genderValue) return t('selectGender');
+    if (!genderValue) return t('selectGender') || 'Velg kjønn';
     const option = GENDER_OPTIONS.find(o => o.value === genderValue);
     return option ? t(option.labelKey) : genderValue;
   };
 
-  const handleRedeemPromoCode = async () => {
-    if (!promoCode.trim()) return;
-    
-    setRedeemingCode(true);
-    try {
-      const response = await fetch(`${BACKEND_URL}/api/promo-codes/redeem`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${token}`,
-        },
-        body: JSON.stringify({ code: promoCode.trim() }),
-      });
-      
-      const data = await response.json();
-      
-      if (data.success) {
-        Alert.alert(t('promoCodeSuccess'), data.message);
-        setPromoCode('');
-        setShowPromoCodeModal(false);
-        loadPremiumStatus();
-      } else {
-        Alert.alert(t('promoCodeError'), data.message);
-      }
-    } catch (e) {
-      Alert.alert(t('error'), t('promoCodeError'));
-    } finally {
-      setRedeemingCode(false);
-    }
+  const handleLock = () => {
+    lockApp();
+    router.replace('/local-auth/lock');
   };
 
-  const formatExpiryDate = (dateStr: string | null) => {
-    if (!dateStr) return t('noExpiry');
-    const date = new Date(dateStr);
-    if (date.getFullYear() >= 2099) return 'Livstid';
-    return date.toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' });
-  };
-
-  const handleLogout = async () => {
+  const handleResetData = () => {
     if (Platform.OS === 'web') {
-      // Web doesn't support Alert.alert well, use confirm instead
-      const confirmed = window.confirm(t('logoutConfirm') || 'Er du sikker på at du vil logge ut?');
-      if (confirmed) {
-        await logout();
-        router.replace('/auth/login');
+      if (window.confirm('Er du sikker på at du vil slette all data? Dette kan ikke angres.')) {
+        resetAllData();
+        router.replace('/local-auth/setup');
       }
     } else {
       Alert.alert(
-        t('logout'),
-        t('logoutConfirm'),
+        'Slett all data',
+        'Er du sikker på at du vil slette all data? Dette kan ikke angres.',
         [
-          { text: t('cancel'), style: 'cancel' },
+          { text: 'Avbryt', style: 'cancel' },
           {
-            text: t('logout'),
+            text: 'Slett',
             style: 'destructive',
             onPress: async () => {
-              await logout();
-              router.replace('/auth/login');
+              await resetAllData();
+              router.replace('/local-auth/setup');
             },
           },
         ]
@@ -294,45 +176,16 @@ export default function SettingsScreen() {
     }
   };
 
-  const handleSendFeedback = async () => {
-    if (!feedbackText.trim()) return;
-    
-    setSendingFeedback(true);
-    try {
-      const response = await fetch(`${BACKEND_URL}/api/feedback`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${token}`,
-        },
-        body: JSON.stringify({ message: feedbackText.trim() }),
-      });
-      
-      if (response.ok) {
-        Alert.alert(
-          t('feedbackSent'),
-          t('feedbackThanks'),
-          [{ text: 'OK', onPress: () => setShowFeedbackModal(false) }]
-        );
-        setFeedbackText('');
-      }
-    } catch (error) {
-      Alert.alert(t('error'), t('feedbackError'));
-    } finally {
-      setSendingFeedback(false);
-    }
-  };
-
   return (
     <SafeAreaView style={styles.container}>
       <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
         <View style={styles.header}>
-          <Text style={styles.title}>{t('settings')}</Text>
+          <Text style={styles.title}>{t('settings') || 'Innstillinger'}</Text>
         </View>
 
         {/* Profile Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{t('profile')}</Text>
+          <Text style={styles.sectionTitle}>{t('profile') || 'Profil'}</Text>
           <TouchableOpacity 
             style={styles.profileCard}
             onPress={() => setShowAvatarPicker(true)}
@@ -348,15 +201,14 @@ export default function SettingsScreen() {
               )}
             </View>
             <View style={styles.profileInfo}>
-              <Text style={styles.profileName}>{user?.name || 'User'}</Text>
-              <Text style={styles.profileEmail}>{user?.email}</Text>
+              <Text style={styles.profileName}>{user?.name || 'Bruker'}</Text>
+              <Text style={styles.profileEmail}>Lokal bruker</Text>
             </View>
             <View style={styles.editAvatarBadge}>
               <Ionicons name="pencil" size={12} color={colors.text.inverse} />
             </View>
           </TouchableOpacity>
 
-          {/* Gender and Age */}
           <View style={{ height: spacing.md }} />
           <TouchableOpacity
             style={styles.settingRow}
@@ -366,7 +218,7 @@ export default function SettingsScreen() {
               <View style={[styles.settingIcon, { backgroundColor: '#F0E8F5' }]}>
                 <Ionicons name="person" size={20} color="#9B8AC4" />
               </View>
-              <Text style={styles.settingLabel}>{t('gender')}</Text>
+              <Text style={styles.settingLabel}>{t('gender') || 'Kjønn'}</Text>
             </View>
             <View style={styles.settingRight}>
               <Text style={styles.settingValue}>{getGenderLabel(gender)}</Text>
@@ -383,11 +235,11 @@ export default function SettingsScreen() {
               <View style={[styles.settingIcon, { backgroundColor: '#E6F0FE' }]}>
                 <Ionicons name="calendar" size={20} color="#5DADE2" />
               </View>
-              <Text style={styles.settingLabel}>{t('age')}</Text>
+              <Text style={styles.settingLabel}>{t('age') || 'Alder'}</Text>
             </View>
             <View style={styles.settingRight}>
               <Text style={styles.settingValue}>
-                {age ? `${age} ${t('years')}` : t('enterAge')}
+                {age ? `${age} år` : 'Angi alder'}
               </Text>
               <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
             </View>
@@ -396,7 +248,7 @@ export default function SettingsScreen() {
 
         {/* Language Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{t('language')}</Text>
+          <Text style={styles.sectionTitle}>{t('language') || 'Språk'}</Text>
           <TouchableOpacity
             style={styles.settingRow}
             onPress={() => setShowLanguagePicker(true)}
@@ -405,7 +257,7 @@ export default function SettingsScreen() {
               <View style={[styles.settingIcon, { backgroundColor: '#E8F0EB' }]}>
                 <Ionicons name="language" size={20} color={colors.accent.primary} />
               </View>
-              <Text style={styles.settingLabel}>{t('language')}</Text>
+              <Text style={styles.settingLabel}>{t('language') || 'Språk'}</Text>
             </View>
             <View style={styles.settingRight}>
               <Text style={styles.settingValue}>
@@ -438,106 +290,15 @@ export default function SettingsScreen() {
           </TouchableOpacity>
         </View>
 
-        {/* Premium & Promo Code Section */}
-        <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{t('subscription')}</Text>
-          
-          {/* Premium Status */}
-          <View style={styles.premiumStatusCard}>
-            <View style={styles.premiumStatusHeader}>
-              <Ionicons 
-                name={premiumStatus?.is_premium ? "star" : "star-outline"} 
-                size={24} 
-                color={premiumStatus?.is_premium ? "#FFD700" : colors.text.tertiary} 
-              />
-              <Text style={styles.premiumStatusTitle}>
-                {premiumStatus?.is_premium ? t('premiumActive') : t('notPremium')}
-              </Text>
-            </View>
-            {premiumStatus?.is_premium && premiumStatus.premium_expires_at && (
-              <Text style={styles.premiumExpiryText}>
-                {t('premiumExpires')}: {formatExpiryDate(premiumStatus.premium_expires_at)}
-              </Text>
-            )}
-          </View>
-
-          <View style={{ height: spacing.md }} />
-          
-          {/* Promo Code Button */}
-          <TouchableOpacity
-            style={styles.settingRow}
-            onPress={() => setShowPromoCodeModal(true)}
-          >
-            <View style={styles.settingLeft}>
-              <View style={[styles.settingIcon, { backgroundColor: '#F5E6FE' }]}>
-                <Ionicons name="gift" size={20} color="#9B59B6" />
-              </View>
-              <Text style={styles.settingLabel}>{t('promoCode')}</Text>
-            </View>
-            <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
-          </TouchableOpacity>
-
-          {/* Admin Panel Link (only for admins when admin mode is enabled) */}
-          {premiumStatus?.is_admin && adminModeEnabled && (
-            <>
-              <View style={{ height: spacing.sm }} />
-              <TouchableOpacity
-                style={styles.settingRow}
-                onPress={() => router.push('/admin/promo-codes')}
-              >
-                <View style={styles.settingLeft}>
-                  <View style={[styles.settingIcon, { backgroundColor: '#FCE6E6' }]}>
-                    <Ionicons name="settings" size={20} color="#E74C3C" />
-                  </View>
-                  <Text style={styles.settingLabel}>{t('adminPanel')}</Text>
-                </View>
-                <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
-              </TouchableOpacity>
-            </>
-          )}
-
-          {/* Admin Mode Toggle (only for admins) */}
-          {premiumStatus?.is_admin && (
-            <>
-              <View style={{ height: spacing.sm }} />
-              <View style={styles.adminModeContainer}>
-                <View style={styles.settingRow}>
-                  <View style={styles.settingLeft}>
-                    <View style={[styles.settingIcon, { backgroundColor: adminModeEnabled ? '#E8F5E9' : '#F5F5F5' }]}>
-                      <Ionicons 
-                        name={adminModeEnabled ? "eye" : "eye-off"} 
-                        size={20} 
-                        color={adminModeEnabled ? "#4CAF50" : "#9E9E9E"} 
-                      />
-                    </View>
-                    <View>
-                      <Text style={styles.settingLabel}>{t('adminMode')}</Text>
-                      <Text style={styles.adminModeHint}>
-                        {adminModeEnabled ? t('adminModeOnHint') : t('adminModeOffHint')}
-                      </Text>
-                    </View>
-                  </View>
-                  <Switch
-                    value={adminModeEnabled}
-                    onValueChange={toggleAdminMode}
-                    trackColor={{ false: colors.ui.border, true: '#4CAF50' }}
-                    thumbColor={colors.background.card}
-                  />
-                </View>
-              </View>
-            </>
-          )}
-        </View>
-
         {/* Notifications Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{t('notifications')}</Text>
+          <Text style={styles.sectionTitle}>{t('notifications') || 'Varsler'}</Text>
           <View style={styles.settingRow}>
             <View style={styles.settingLeft}>
               <View style={[styles.settingIcon, { backgroundColor: '#FEF3E6' }]}>
                 <Ionicons name="notifications" size={20} color={colors.accent.warm} />
               </View>
-              <Text style={styles.settingLabel}>{t('dailyReminder')}</Text>
+              <Text style={styles.settingLabel}>{t('dailyReminder') || 'Daglig påminnelse'}</Text>
             </View>
             <Switch
               value={notificationsEnabled}
@@ -548,56 +309,18 @@ export default function SettingsScreen() {
           </View>
         </View>
 
-        {/* Security Section - 2FA */}
+        {/* Security Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{t('security') || 'Sikkerhet'}</Text>
+          <Text style={styles.sectionTitle}>Sikkerhet</Text>
           <TouchableOpacity
             style={styles.settingRow}
-            onPress={() => router.push('/settings/security')}
+            onPress={handleLock}
           >
             <View style={styles.settingLeft}>
               <View style={[styles.settingIcon, { backgroundColor: '#E8F5E9' }]}>
-                <Ionicons name="shield-checkmark" size={20} color="#4CAF50" />
+                <Ionicons name="lock-closed" size={20} color="#4CAF50" />
               </View>
-              <View>
-                <Text style={styles.settingLabel}>{t('twoFactorAuth') || 'Tofaktorautentisering'}</Text>
-                <Text style={styles.securityHint}>
-                  {user?.two_fa_enabled 
-                    ? (t('twoFAEnabled') || 'Aktivert') 
-                    : (t('twoFADisabled') || 'Ikke aktivert')
-                  }
-                </Text>
-              </View>
-            </View>
-            <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
-          </TouchableOpacity>
-        </View>
-
-        {/* Support Section */}
-        <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{t('support')}</Text>
-          <TouchableOpacity
-            style={styles.settingRow}
-            onPress={() => router.push('/help')}
-          >
-            <View style={styles.settingLeft}>
-              <View style={[styles.settingIcon, { backgroundColor: '#E8EDF5' }]}>
-                <Ionicons name="help-circle" size={20} color="#5DADE2" />
-              </View>
-              <Text style={styles.settingLabel}>{t('help')}</Text>
-            </View>
-            <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
-          </TouchableOpacity>
-          <View style={{ height: spacing.sm }} />
-          <TouchableOpacity
-            style={styles.settingRow}
-            onPress={() => setShowFeedbackModal(true)}
-          >
-            <View style={styles.settingLeft}>
-              <View style={[styles.settingIcon, { backgroundColor: '#FEF0E6' }]}>
-                <Ionicons name="chatbox-ellipses" size={20} color={colors.accent.warm} />
-              </View>
-              <Text style={styles.settingLabel}>{t('sendFeedback')}</Text>
+              <Text style={styles.settingLabel}>Lås appen</Text>
             </View>
             <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
           </TouchableOpacity>
@@ -605,17 +328,19 @@ export default function SettingsScreen() {
 
         {/* Privacy Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{t('privacy')}</Text>
+          <Text style={styles.sectionTitle}>{t('privacy') || 'Personvern'}</Text>
           <View style={styles.privacyCard}>
             <Ionicons name="shield-checkmark" size={24} color={colors.accent.primary} />
-            <Text style={styles.privacyText}>{t('privacyNote')}</Text>
+            <Text style={styles.privacyText}>
+              All data lagres kun lokalt på din enhet. Ingen informasjon sendes til servere.
+            </Text>
           </View>
         </View>
 
-        {/* Logout */}
-        <TouchableOpacity style={styles.logoutButton} onPress={handleLogout}>
-          <Ionicons name="log-out-outline" size={22} color={colors.status.error} />
-          <Text style={styles.logoutText}>{t('logout')}</Text>
+        {/* Reset Data */}
+        <TouchableOpacity style={styles.logoutButton} onPress={handleResetData}>
+          <Ionicons name="trash-outline" size={22} color={colors.status.error} />
+          <Text style={styles.logoutText}>Slett all data</Text>
         </TouchableOpacity>
 
         <Text style={styles.version}>Mindary v1.0.0</Text>
@@ -631,7 +356,7 @@ export default function SettingsScreen() {
         <View style={styles.modalOverlay}>
           <View style={styles.modalContent}>
             <View style={styles.modalHeader}>
-              <Text style={styles.modalTitle}>{t('language')}</Text>
+              <Text style={styles.modalTitle}>{t('language') || 'Språk'}</Text>
               <TouchableOpacity onPress={() => setShowLanguagePicker(false)}>
                 <Ionicons name="close" size={24} color={colors.text.primary} />
               </TouchableOpacity>
@@ -702,54 +427,6 @@ export default function SettingsScreen() {
         </View>
       </Modal>
 
-      {/* Feedback Modal */}
-      <Modal
-        visible={showFeedbackModal}
-        animationType="slide"
-        presentationStyle="pageSheet"
-        onRequestClose={() => setShowFeedbackModal(false)}
-      >
-        <KeyboardAvoidingView
-          behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-          style={styles.feedbackContainer}
-        >
-          <SafeAreaView style={styles.feedbackContent}>
-            <View style={styles.modalHeader}>
-              <TouchableOpacity onPress={() => setShowFeedbackModal(false)}>
-                <Ionicons name="close" size={24} color={colors.text.primary} />
-              </TouchableOpacity>
-              <Text style={styles.modalTitle}>{t('sendFeedback')}</Text>
-              <TouchableOpacity
-                style={[styles.sendButton, !feedbackText.trim() && styles.sendButtonDisabled]}
-                onPress={handleSendFeedback}
-                disabled={!feedbackText.trim() || sendingFeedback}
-              >
-                {sendingFeedback ? (
-                  <ActivityIndicator size="small" color={colors.text.inverse} />
-                ) : (
-                  <Text style={styles.sendButtonText}>{t('send')}</Text>
-                )}
-              </TouchableOpacity>
-            </View>
-
-            <Text style={styles.feedbackDescription}>
-              {t('feedbackDescription')}
-            </Text>
-
-            <TextInput
-              style={styles.feedbackInput}
-              placeholder={t('feedbackPlaceholder')}
-              placeholderTextColor={colors.text.tertiary}
-              value={feedbackText}
-              onChangeText={setFeedbackText}
-              multiline
-              textAlignVertical="top"
-              autoFocus
-            />
-          </SafeAreaView>
-        </KeyboardAvoidingView>
-      </Modal>
-
       {/* Gender Picker Modal */}
       <Modal
         visible={showGenderPicker}
@@ -760,7 +437,7 @@ export default function SettingsScreen() {
         <View style={styles.modalOverlay}>
           <View style={styles.modalContent}>
             <View style={styles.modalHeader}>
-              <Text style={styles.modalTitle}>{t('gender')}</Text>
+              <Text style={styles.modalTitle}>{t('gender') || 'Kjønn'}</Text>
               <TouchableOpacity onPress={() => setShowGenderPicker(false)}>
                 <Ionicons name="close" size={24} color={colors.text.primary} />
               </TouchableOpacity>
@@ -799,91 +476,37 @@ export default function SettingsScreen() {
           activeOpacity={1} 
           onPress={() => setShowAgeInput(false)}
         >
-          <KeyboardAvoidingView
-            behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-            keyboardVerticalOffset={Platform.OS === 'ios' ? 40 : 0}
-          >
-            <TouchableOpacity activeOpacity={1} onPress={(e) => e.stopPropagation()}>
-              <View style={styles.centeredAgeModalContent}>
-                <View style={styles.modalHeader}>
-                  <Text style={styles.modalTitle}>{t('age')}</Text>
-                  <TouchableOpacity onPress={() => setShowAgeInput(false)}>
-                    <Ionicons name="close" size={24} color={colors.text.primary} />
-                  </TouchableOpacity>
-                </View>
-                <View style={styles.ageInputContainer}>
-                  <TextInput
-                    style={styles.ageInput}
-                    placeholder={t('enterAge')}
-                    placeholderTextColor={colors.text.tertiary}
-                    value={age}
-                    onChangeText={setAge}
-                    keyboardType="number-pad"
-                    autoFocus
-                    maxLength={3}
-                  />
-                  <Text style={styles.ageLabel}>{t('years')}</Text>
-                </View>
-                <TouchableOpacity
-                  style={[styles.saveAgeButton, !age && styles.sendButtonDisabled]}
-                  onPress={handleSaveAge}
-                  disabled={!age || savingProfile}
-                >
-                  {savingProfile ? (
-                    <ActivityIndicator size="small" color={colors.text.inverse} />
-                  ) : (
-                    <Text style={styles.sendButtonText}>{t('saveProfile')}</Text>
-                  )}
+          <TouchableOpacity activeOpacity={1} onPress={(e) => e.stopPropagation()}>
+            <View style={styles.centeredAgeModalContent}>
+              <View style={styles.modalHeader}>
+                <Text style={styles.modalTitle}>{t('age') || 'Alder'}</Text>
+                <TouchableOpacity onPress={() => setShowAgeInput(false)}>
+                  <Ionicons name="close" size={24} color={colors.text.primary} />
                 </TouchableOpacity>
               </View>
-            </TouchableOpacity>
-          </KeyboardAvoidingView>
-        </TouchableOpacity>
-      </Modal>
-
-      {/* Promo Code Modal */}
-      <Modal
-        visible={showPromoCodeModal}
-        transparent
-        animationType="slide"
-        onRequestClose={() => setShowPromoCodeModal(false)}
-      >
-        <KeyboardAvoidingView
-          behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-          style={styles.modalOverlay}
-        >
-          <View style={styles.promoModalContent}>
-            <View style={styles.modalHeader}>
-              <Text style={styles.modalTitle}>{t('promoCode')}</Text>
-              <TouchableOpacity onPress={() => setShowPromoCodeModal(false)}>
-                <Ionicons name="close" size={24} color={colors.text.primary} />
+              <View style={styles.ageInputContainer}>
+                <TextInput
+                  style={styles.ageInput}
+                  placeholder="Alder"
+                  placeholderTextColor={colors.text.tertiary}
+                  value={age}
+                  onChangeText={setAge}
+                  keyboardType="number-pad"
+                  autoFocus
+                  maxLength={3}
+                />
+                <Text style={styles.ageLabel}>år</Text>
+              </View>
+              <TouchableOpacity
+                style={[styles.saveAgeButton, !age && styles.sendButtonDisabled]}
+                onPress={handleSaveAge}
+                disabled={!age}
+              >
+                <Text style={styles.sendButtonText}>Lagre</Text>
               </TouchableOpacity>
             </View>
-            <Text style={styles.promoDescription}>
-              {t('enterPromoCode')}
-            </Text>
-            <TextInput
-              style={styles.promoInput}
-              placeholder={t('promoCodePlaceholder')}
-              placeholderTextColor={colors.text.tertiary}
-              value={promoCode}
-              onChangeText={setPromoCode}
-              autoCapitalize="characters"
-              autoCorrect={false}
-            />
-            <TouchableOpacity
-              style={[styles.redeemButton, !promoCode.trim() && styles.sendButtonDisabled]}
-              onPress={handleRedeemPromoCode}
-              disabled={!promoCode.trim() || redeemingCode}
-            >
-              {redeemingCode ? (
-                <ActivityIndicator size="small" color={colors.text.inverse} />
-              ) : (
-                <Text style={styles.redeemButtonText}>{t('redeemCode')}</Text>
-              )}
-            </TouchableOpacity>
-          </View>
-        </KeyboardAvoidingView>
+          </TouchableOpacity>
+        </TouchableOpacity>
       </Modal>
 
       {/* Avatar Selector Modal */}
@@ -891,7 +514,7 @@ export default function SettingsScreen() {
         visible={showAvatarPicker}
         onClose={() => setShowAvatarPicker(false)}
         onSelectAvatar={handleAvatarSelect}
-        currentAvatarId={avatarId || undefined}
+        currentAvatarId={undefined}
       />
     </SafeAreaView>
   );
@@ -912,7 +535,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: typography.sizes['2xl'],
-    fontWeight: typography.weights.bold,
+    fontWeight: typography.weights.bold as any,
     color: colors.text.primary,
   },
   section: {
@@ -921,7 +544,7 @@ const styles = StyleSheet.create({
   },
   sectionTitle: {
     fontSize: typography.sizes.xs,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.secondary,
     textTransform: 'uppercase',
     letterSpacing: 0.5,
@@ -950,7 +573,7 @@ const styles = StyleSheet.create({
   },
   avatarText: {
     fontSize: typography.sizes['2xl'],
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.inverse,
   },
   profileInfo: {
@@ -959,13 +582,24 @@ const styles = StyleSheet.create({
   },
   profileName: {
     fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
     marginBottom: spacing.xs,
   },
   profileEmail: {
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
+  },
+  editAvatarBadge: {
+    position: 'absolute',
+    bottom: spacing.base,
+    left: spacing.base + 40,
+    backgroundColor: colors.accent.primary,
+    borderRadius: 10,
+    width: 20,
+    height: 20,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
   settingRow: {
     flexDirection: 'row',
@@ -1029,7 +663,7 @@ const styles = StyleSheet.create({
   },
   logoutText: {
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.status.error,
     marginLeft: spacing.sm,
   },
@@ -1044,9 +678,6 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: colors.ui.overlay,
     justifyContent: 'flex-end',
-  },
-  modalDismissArea: {
-    flex: 1,
   },
   modalContent: {
     backgroundColor: colors.background.card,
@@ -1064,7 +695,7 @@ const styles = StyleSheet.create({
   },
   modalTitle: {
     fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
   },
   languageItem: {
@@ -1083,53 +714,20 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.base,
     color: colors.text.primary,
   },
-  feedbackContainer: {
+  centeredModalOverlay: {
     flex: 1,
-    backgroundColor: colors.background.primary,
-  },
-  feedbackContent: {
-    flex: 1,
-    padding: spacing.lg,
-  },
-  feedbackDescription: {
-    fontSize: typography.sizes.base,
-    color: colors.text.secondary,
-    marginBottom: spacing.base,
-    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
-  },
-  feedbackInput: {
-    flex: 1,
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    fontSize: typography.sizes.base,
-    color: colors.text.primary,
-    borderWidth: 1,
-    borderColor: colors.ui.border,
-    textAlignVertical: 'top',
-    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
-  },
-  sendButton: {
-    backgroundColor: colors.accent.primary,
-    paddingHorizontal: spacing.base,
-    paddingVertical: spacing.sm,
-    borderRadius: borderRadius.md,
-    minWidth: 70,
+    backgroundColor: colors.ui.overlay,
+    justifyContent: 'flex-start',
     alignItems: 'center',
+    paddingTop: 120,
+    paddingHorizontal: spacing.lg,
   },
-  sendButtonDisabled: {
-    opacity: 0.5,
-  },
-  sendButtonText: {
-    color: colors.text.inverse,
-    fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.semibold,
-  },
-  ageModalContent: {
+  centeredAgeModalContent: {
     backgroundColor: colors.background.card,
-    borderTopLeftRadius: borderRadius.xl,
-    borderTopRightRadius: borderRadius.xl,
+    borderRadius: borderRadius.xl,
     padding: spacing.lg,
+    width: 300,
+    maxWidth: '100%',
   },
   ageInputContainer: {
     flexDirection: 'row',
@@ -1139,7 +737,7 @@ const styles = StyleSheet.create({
   },
   ageInput: {
     fontSize: typography.sizes['4xl'],
-    fontWeight: typography.weights.bold,
+    fontWeight: typography.weights.bold as any,
     color: colors.text.primary,
     textAlign: 'center',
     minWidth: 80,
@@ -1159,95 +757,12 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginTop: spacing.md,
   },
-  centeredModalOverlay: {
-    flex: 1,
-    backgroundColor: colors.ui.overlay,
-    justifyContent: 'flex-start',
-    alignItems: 'center',
-    paddingTop: 120,
-    paddingHorizontal: spacing.lg,
+  sendButtonDisabled: {
+    opacity: 0.5,
   },
-  centeredAgeModalContent: {
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.xl,
-    padding: spacing.lg,
-    width: 300,
-    maxWidth: '100%',
-  },
-  premiumStatusCard: {
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    borderWidth: 1,
-    borderColor: colors.ui.border,
-  },
-  premiumStatusHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.sm,
-  },
-  premiumStatusTitle: {
-    fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
-    color: colors.text.primary,
-  },
-  premiumExpiryText: {
-    fontSize: typography.sizes.sm,
-    color: colors.text.secondary,
-    marginTop: spacing.xs,
-    marginLeft: 32,
-  },
-  adminModeContainer: {
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.lg,
-    borderWidth: 1,
-    borderColor: colors.ui.border,
-    borderStyle: 'dashed',
-  },
-  adminModeHint: {
-    fontSize: typography.sizes.xs,
-    color: colors.text.tertiary,
-    marginTop: 2,
-  },
-  securityHint: {
-    fontSize: typography.sizes.xs,
-    color: colors.text.tertiary,
-    marginTop: 2,
-  },
-  promoModalContent: {
-    backgroundColor: colors.background.card,
-    borderTopLeftRadius: borderRadius.xl,
-    borderTopRightRadius: borderRadius.xl,
-    padding: spacing.lg,
-  },
-  promoDescription: {
-    fontSize: typography.sizes.base,
-    color: colors.text.secondary,
-    marginBottom: spacing.lg,
-    marginTop: spacing.sm,
-  },
-  promoInput: {
-    backgroundColor: colors.background.primary,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
-    color: colors.text.primary,
-    textAlign: 'center',
-    letterSpacing: 2,
-    borderWidth: 1,
-    borderColor: colors.ui.border,
-  },
-  redeemButton: {
-    backgroundColor: colors.accent.primary,
-    paddingVertical: spacing.base,
-    borderRadius: borderRadius.lg,
-    alignItems: 'center',
-    marginTop: spacing.lg,
-  },
-  redeemButtonText: {
+  sendButtonText: {
     color: colors.text.inverse,
-    fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold as any,
   },
 });
