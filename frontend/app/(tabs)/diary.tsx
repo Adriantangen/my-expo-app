@@ -1643,6 +1643,52 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: '#fff',
   },
+  // New frame styles
+  coverFrameOuter: {
+    flex: 1,
+    margin: 16,
+    justifyContent: 'center',
+    alignItems: 'center',
+    position: 'relative',
+  },
+  coverFrameInner: {
+    position: 'absolute',
+    top: 6,
+    left: 6,
+    right: 6,
+    bottom: 6,
+    borderColor: 'rgba(255,255,255,0.3)',
+  },
+  frameCorner: {
+    position: 'absolute',
+    width: 25,
+    height: 25,
+    borderColor: 'rgba(255,255,255,0.6)',
+  },
+  frameCornerTL: {
+    top: -2,
+    left: -2,
+    borderTopWidth: 3,
+    borderLeftWidth: 3,
+  },
+  frameCornerTR: {
+    top: -2,
+    right: -2,
+    borderTopWidth: 3,
+    borderRightWidth: 3,
+  },
+  frameCornerBL: {
+    bottom: -2,
+    left: -2,
+    borderBottomWidth: 3,
+    borderLeftWidth: 3,
+  },
+  frameCornerBR: {
+    bottom: -2,
+    right: -2,
+    borderBottomWidth: 3,
+    borderRightWidth: 3,
+  },
   coverBorder: {
     flex: 1,
     margin: 16,
