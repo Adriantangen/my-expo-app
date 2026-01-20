@@ -50,26 +50,36 @@ export default function LockScreen() {
   const [locked, setLocked] = useState(false);
   const [lockTimer, setLockTimer] = useState(0);
   const [biometricType, setBiometricType] = useState<'face' | 'fingerprint' | 'none'>('none');
+  const [localBiometricAvailable, setLocalBiometricAvailable] = useState(false);
 
   const [fontsLoaded] = useFonts({
     AmaticSC_700Bold,
   });
 
-  // Check biometric type on mount
+  // Check biometric type and availability on mount
   useEffect(() => {
-    const checkBiometricType = async () => {
+    const checkBiometrics = async () => {
       try {
-        const types = await LocalAuthentication.supportedAuthenticationTypesAsync();
-        if (types.includes(LocalAuthentication.AuthenticationType.FACIAL_RECOGNITION)) {
-          setBiometricType('face');
-        } else if (types.includes(LocalAuthentication.AuthenticationType.FINGERPRINT)) {
-          setBiometricType('fingerprint');
+        // Check if device has biometric hardware
+        const compatible = await LocalAuthentication.hasHardwareAsync();
+        const enrolled = await LocalAuthentication.isEnrolledAsync();
+        
+        if (compatible && enrolled) {
+          setLocalBiometricAvailable(true);
+          
+          // Check which type
+          const types = await LocalAuthentication.supportedAuthenticationTypesAsync();
+          if (types.includes(LocalAuthentication.AuthenticationType.FACIAL_RECOGNITION)) {
+            setBiometricType('face');
+          } else if (types.includes(LocalAuthentication.AuthenticationType.FINGERPRINT)) {
+            setBiometricType('fingerprint');
+          }
         }
       } catch (e) {
-        console.log('Failed to check biometric type:', e);
+        console.log('Failed to check biometrics:', e);
       }
     };
-    checkBiometricType();
+    checkBiometrics();
   }, []);
 
   // Shake animation for wrong PIN
