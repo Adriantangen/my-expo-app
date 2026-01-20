@@ -837,6 +837,168 @@ export default function DiaryScreen() {
               <Text style={[styles.floralYear, coverFontStyle]}>{new Date().getFullYear()}</Text>
             </View>
           );
+        // Nye klassiske stiler
+        case 'antique':
+          return (
+            <View style={styles.antiqueBorder}>
+              <Text style={styles.antiqueCorners}>❦ ❦ ❦ ❦</Text>
+              <Text style={[styles.antiqueTitle, coverFontStyle]}>~ Dagbok ~</Text>
+              <Text style={styles.antiqueDecoration}>{getCoverDecoration()}</Text>
+              <Text style={[styles.antiqueYear, coverFontStyle]}>Anno {new Date().getFullYear()}</Text>
+            </View>
+          );
+        case 'royal':
+          return (
+            <View style={styles.royalBorder}>
+              <Text style={styles.royalCrown}>♕</Text>
+              <Text style={[styles.royalTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.royalDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.royalOrnament}>⚜ ⚜ ⚜</Text>
+            </View>
+          );
+        // Moderne stiler
+        case 'clean':
+          return (
+            <View style={styles.cleanContent}>
+              <View style={styles.cleanLine} />
+              <Text style={[styles.cleanTitle, coverFontStyle]}>{t('diary')}</Text>
+              <Text style={styles.cleanDecoration}>{getCoverDecoration()}</Text>
+              <View style={styles.cleanLine} />
+            </View>
+          );
+        case 'bold':
+          return (
+            <View style={styles.boldContent}>
+              <View style={styles.boldFrame}>
+                <Text style={[styles.boldTitle, coverFontStyle]}>{t('diary').toUpperCase()}</Text>
+                <Text style={styles.boldDecoration}>{getCoverDecoration()}</Text>
+              </View>
+            </View>
+          );
+        // Romantiske stiler
+        case 'lace':
+          return (
+            <View style={styles.laceContent}>
+              <Text style={styles.laceTop}>❋ ❋ ❋ ❋ ❋</Text>
+              <Text style={[styles.laceTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.laceDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.laceBottom}>❋ ❋ ❋ ❋ ❋</Text>
+            </View>
+          );
+        case 'ribbon':
+          return (
+            <View style={styles.ribbonContent}>
+              <Text style={styles.ribbonBow}>🎀</Text>
+              <Text style={[styles.ribbonTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.ribbonDecoration}>{getCoverDecoration()}</Text>
+              <Text style={[styles.ribbonYear, coverFontStyle]}>{new Date().getFullYear()}</Text>
+            </View>
+          );
+        // Naturstiler
+        case 'botanical':
+          return (
+            <View style={styles.botanicalBorder}>
+              <Text style={styles.botanicalTop}>🌿 ✿ 🍃 ✿ 🌿</Text>
+              <Text style={[styles.botanicalTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.botanicalDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.botanicalBottom}>🌿 ✿ 🍃 ✿ 🌿</Text>
+            </View>
+          );
+        case 'forest':
+          return (
+            <View style={styles.forestContent}>
+              <Text style={styles.forestTop}>🌲 🌳 🌲</Text>
+              <Text style={[styles.forestTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.forestDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.forestBottom}>🍂 🍁 🍂</Text>
+            </View>
+          );
+        case 'ocean':
+          return (
+            <View style={styles.oceanContent}>
+              <Text style={styles.oceanTop}>〰 🐚 〰</Text>
+              <Text style={[styles.oceanTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.oceanDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.oceanBottom}>〰 ⚓ 〰</Text>
+            </View>
+          );
+        // Himmelske stiler
+        case 'celestial':
+          return (
+            <View style={styles.celestialBorder}>
+              <Text style={styles.celestialTop}>☽ ✦ ☆ ✦ ☾</Text>
+              <Text style={[styles.celestialTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.celestialDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.celestialBottom}>✧ ☆ ✧</Text>
+            </View>
+          );
+        case 'moonlight':
+          return (
+            <View style={styles.moonContent}>
+              <Text style={styles.moonIcon}>🌙</Text>
+              <Text style={[styles.moonTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.moonDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.moonStars}>✦ ✧ ✦</Text>
+            </View>
+          );
+        case 'aurora':
+          return (
+            <View style={styles.auroraContent}>
+              <Text style={styles.auroraTop}>✨ ✨ ✨</Text>
+              <Text style={[styles.auroraTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.auroraDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.auroraBottom}>✧ ✦ ✧ ✦ ✧</Text>
+            </View>
+          );
+        // Geometriske stiler
+        case 'artdeco':
+          return (
+            <View style={styles.artdecoContent}>
+              <Text style={styles.artdecoTop}>◆ ◇ ◆ ◇ ◆</Text>
+              <View style={styles.artdecoFrame}>
+                <Text style={[styles.artdecoTitle, coverFontStyle]}>{t('diary').toUpperCase()}</Text>
+                <Text style={styles.artdecoDecoration}>{getCoverDecoration()}</Text>
+              </View>
+              <Text style={styles.artdecoBottom}>◆ ◇ ◆ ◇ ◆</Text>
+            </View>
+          );
+        case 'hexagon':
+          return (
+            <View style={styles.hexContent}>
+              <Text style={styles.hexTop}>⬡ ⬢ ⬡</Text>
+              <Text style={[styles.hexTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.hexDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.hexBottom}>⬡ ⬢ ⬡</Text>
+            </View>
+          );
+        // Spesielle stiler
+        case 'fairytale':
+          return (
+            <View style={styles.fairytaleBorder}>
+              <Text style={styles.fairytaleTop}>👑 ✨ 👑</Text>
+              <Text style={[styles.fairytaleTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.fairytaleDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.fairytaleBottom}>🏰 ✨ 🏰</Text>
+            </View>
+          );
+        case 'magic':
+          return (
+            <View style={styles.magicContent}>
+              <Text style={styles.magicTop}>✨ ⭐ ✨</Text>
+              <Text style={[styles.magicTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.magicDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.magicBottom}>🔮 ✨ 🔮</Text>
+            </View>
+          );
+        case 'dream':
+          return (
+            <View style={styles.dreamContent}>
+              <Text style={styles.dreamTop}>☁ ✨ ☁</Text>
+              <Text style={[styles.dreamTitle, coverFontStyle]}>Dagbok</Text>
+              <Text style={styles.dreamDecoration}>{getCoverDecoration()}</Text>
+              <Text style={styles.dreamBottom}>💫 ☁ 💫</Text>
+            </View>
+          );
         default: // classic
           return (
             <View style={[styles.coverBorder, { borderColor: 'rgba(255,255,255,0.3)' }]}>
