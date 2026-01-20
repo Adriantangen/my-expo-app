@@ -67,11 +67,16 @@ export default function SetupScreen() {
   const handleComplete = async () => {
     try {
       setLoading(true);
+      console.log('Starting setup...', { name: name.trim(), pin: pin.length });
       await setupAccount(name.trim(), pin, enableBiometric && biometricAvailable);
+      console.log('Setup complete!');
     } catch (error) {
       console.error('Setup failed:', error);
-      Alert.alert('Feil', 'Kunne ikke opprette kontoen. Prøv igjen.');
-    } finally {
+      if (Platform.OS === 'web') {
+        window.alert('Kunne ikke opprette kontoen. Prøv igjen.');
+      } else {
+        Alert.alert('Feil', 'Kunne ikke opprette kontoen. Prøv igjen.');
+      }
       setLoading(false);
     }
   };
