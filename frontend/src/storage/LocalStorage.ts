@@ -210,9 +210,11 @@ export interface LocalGoal {
   description?: string;
   category: string;
   targetDate?: string;
+  targetDays?: number;
   progress: number;
   milestones: { id: string; title: string; completed: boolean }[];
   completed: boolean;
+  completedAt?: string;
   createdAt: string;
   updatedAt: string;
 }
