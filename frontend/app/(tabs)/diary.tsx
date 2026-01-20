@@ -986,6 +986,39 @@ export default function DiaryScreen() {
                   ))}
                 </ScrollView>
 
+                {/* 2b. SKRIFTSTØRRELSE (Font Size) */}
+                <Text style={styles.customizeLabel}>Skriftstørrelse</Text>
+                <ScrollView 
+                  horizontal 
+                  showsHorizontalScrollIndicator={false}
+                  contentContainerStyle={styles.fontSizeScroll}
+                >
+                  {FONT_SIZE_OPTIONS.map((sizeOption) => (
+                    <TouchableOpacity
+                      key={sizeOption.id}
+                      style={[
+                        styles.fontSizeChip,
+                        coverFontSize === sizeOption.id && styles.fontSizeChipSelected,
+                      ]}
+                      onPress={() => handleCoverFontSizeChange(sizeOption.id)}
+                    >
+                      <Text style={[
+                        styles.fontSizePreview,
+                        { fontSize: sizeOption.size * 0.4 },
+                        coverFontSize === sizeOption.id && styles.fontSizePreviewSelected,
+                      ]}>
+                        A
+                      </Text>
+                      <Text style={[
+                        styles.fontSizeLabel,
+                        coverFontSize === sizeOption.id && styles.fontSizeLabelSelected,
+                      ]}>
+                        {sizeOption.name}
+                      </Text>
+                    </TouchableOpacity>
+                  ))}
+                </ScrollView>
+
                 {/* 3. MØNSTER (Pattern - covers entire background) */}
                 <Text style={styles.customizeLabel}>Mønster</Text>
                 <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.patternScroll}>
