@@ -109,9 +109,19 @@ export default function LockScreen() {
   }, [lockTimer, locked]);
 
   const handleBiometric = async () => {
-    const success = await authenticateWithBiometric();
-    if (success) {
-      router.replace('/(tabs)');
+    try {
+      // Call LocalAuthentication directly to ensure it works
+      const result = await LocalAuthentication.authenticateAsync({
+        promptMessage: 'Logg inn med Face ID',
+        cancelLabel: 'Bruk PIN',
+        disableDeviceFallback: true,
+      });
+      
+      if (result.success) {
+        router.replace('/(tabs)');
+      }
+    } catch (error) {
+      console.log('Biometric failed:', error);
     }
   };
 
