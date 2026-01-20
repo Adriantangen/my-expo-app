@@ -72,15 +72,17 @@ export default function SetupScreen() {
       setLoading(true);
       console.log('Starting setup...', { name: name.trim(), pin: pin.length });
       await setupAccount(name.trim(), pin, enableBiometric && biometricAvailable);
-      console.log('Setup complete!');
+      console.log('Setup complete! Navigating to main app...');
+      // Navigate to main app after successful setup
+      router.replace('/(tabs)');
     } catch (error) {
       console.error('Setup failed:', error);
+      setLoading(false);
       if (Platform.OS === 'web') {
         window.alert('Kunne ikke opprette kontoen. Prøv igjen.');
       } else {
         Alert.alert('Feil', 'Kunne ikke opprette kontoen. Prøv igjen.');
       }
-      setLoading(false);
     }
   };
 
