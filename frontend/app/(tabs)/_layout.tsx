@@ -11,6 +11,7 @@ const TAB_BAR_BG = '#E8F0EB';
 // Tab icon colors - harmonized with the new background
 const TAB_COLORS = {
   home: '#4A7C59',
+  chat: '#7B9E87',
   life: '#E07B67',
   goals: '#D47F4A',
   diary: '#5E9EB5',
