@@ -1543,10 +1543,14 @@ export const translations = {
     gameCategory_thoughtPatterns_desc: "Understand and challenge thought traps",
     gameCategory_stress_title: "Stress",
     gameCategory_stress_desc: "Understand and manage stress",
-    gameCategory_anxiety_title: "Anxiety",
-    gameCategory_anxiety_desc: "Learn about anxiety and what can help",
-    gameCategory_depression_title: "Depression",
-    gameCategory_depression_desc: "Understand depression and the path to recovery",
+    gameCategory_mindfulness_title: "Mindfulness",
+    gameCategory_mindfulness_desc: "Learn about mindful awareness",
+    gameCategory_selfCare_title: "Self-Care",
+    gameCategory_selfCare_desc: "Take care of yourself every day",
+    gameCategory_gratitude_title: "Gratitude",
+    gameCategory_gratitude_desc: "Practice appreciating the good",
+    gameCategory_boundaries_title: "Boundaries",
+    gameCategory_boundaries_desc: "Learn to set healthy boundaries",
     
     // Avatar
     chooseAvatar: "Choose avatar",
