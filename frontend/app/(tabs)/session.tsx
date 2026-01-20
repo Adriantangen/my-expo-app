@@ -314,6 +314,8 @@ export default function SessionScreen() {
   const [thoughts, setThoughts] = useState('');
   const [bodySensations, setBodySensations] = useState('');
   const [whyFeelThisWay, setWhyFeelThisWay] = useState('');
+  const [gratitude, setGratitude] = useState(''); // Ny: takknemlighet
+  const [todayHighlight, setTodayHighlight] = useState(''); // Ny: dagens høydepunkt
   const [reflection, setReflection] = useState('');
   const [exercise, setExercise] = useState<typeof EXERCISES_NO[0] | null>(null);
   const [isSaving, setIsSaving] = useState(false);
