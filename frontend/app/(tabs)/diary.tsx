@@ -313,7 +313,7 @@ export default function DiaryScreen() {
     }
   };
 
-  const saveCoverSettings = async (color: string, design: string, decoration: string, font: string, fontSize: string = coverFontSize, pattern: string = coverPattern) => {
+  const saveCoverSettings = async (color: string, design: string, decoration: string, font: string, fontSize: string = coverFontSize, pattern: string = coverPattern, titlePosition: string = coverTitlePosition) => {
     try {
       // Save locally only (no backend)
       await AsyncStorage.setItem('diaryCoverColor', color);
@@ -322,6 +322,7 @@ export default function DiaryScreen() {
       await AsyncStorage.setItem('diaryCoverFont', font);
       await AsyncStorage.setItem('diaryCoverFontSize', fontSize);
       await AsyncStorage.setItem('diaryCoverPattern', pattern);
+      await AsyncStorage.setItem('diaryCoverTitlePosition', titlePosition);
     } catch (e) {
       console.log('Failed to save cover settings:', e);
     }
