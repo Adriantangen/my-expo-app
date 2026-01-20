@@ -24,8 +24,7 @@ import { Ionicons } from '@expo/vector-icons';
 import * as ImagePicker from 'expo-image-picker';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-
-const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
+import * as LocalStorage from '../../src/storage/LocalStorage';
 const { width: SCREEN_WIDTH, height: SCREEN_HEIGHT } = Dimensions.get('window');
 
 interface DiaryEntry {
