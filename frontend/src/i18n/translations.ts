@@ -647,7 +647,7 @@ export const translations = {
         { heading: "💪 Slik håndterer du stress", text: "• Identifiser stressfaktorene dine\n• Prioriter og deleger - du trenger ikke gjøre alt\n• Ta pauser gjennom dagen\n• Beveg deg - fysisk aktivitet reduserer stresshormoner\n• Si nei - det er lov å sette grenser\n• Sørg for nok søvn (7-9 timer)\n\nSøk hjelp hvis stresset varer lenge eller du fungerer dårlig i hverdagen." }
       ]
     },
-    anxietyContent: {
+    mindfulnessContent: {
       title: "Mindfulness",
       sections: [
         { heading: "📖 Hva er mindfulness?", text: "Mindfulness handler om å være fullt tilstede i øyeblikket - uten å dømme det du opplever. Det er en måte å forholde seg til tanker og følelser på som reduserer stress og øker velvære.\n\nMindfulness kommer fra buddhistisk meditasjon, men er i dag evidensbasert og brukes i helsevesenet verden over." },
@@ -656,26 +656,6 @@ export const translations = {
         { heading: "👁️ 5-4-3-2-1 Forankring", text: "Denne teknikken bringer deg tilbake til nåtiden:\n\n• Se 5 ting rundt deg\n• Hør 4 lyder\n• Kjenn på 3 ting du berører\n• Lukt 2 ting (eller tenk på 2 lukter)\n• Smak 1 ting\n\nPerfekt når tankene spinner eller du føler deg overveldet." },
         { heading: "🚶 Mindful gange", text: "Å gå med full oppmerksomhet:\n\n• Kjenn føttene mot bakken\n• Merk hvordan kroppen beveger seg\n• Observer omgivelsene - farger, lyder, lukter\n• La tankene komme og gå\n\nDu trenger ikke meditere i stillhet - mindfulness kan praktiseres overalt." },
         { heading: "💡 Tips for å komme i gang", text: "• Start smått - 5 minutter er nok\n• Velg et fast tidspunkt hver dag\n• Bruk en app som Headspace eller Insight Timer\n• Vær tålmodig - det tar tid å bygge vanen\n• Husk: Det finnes ingen \"perfekt\" meditasjon" }
-      ]
-    },
-    depressionContent: {
-      title: "Resiliens",
-      sections: [
-        { heading: "📖 Hva er resiliens?", text: "Resiliens er evnen til å hente seg inn etter motgang, tilpasse seg endringer og fortsette fremover. Det er ikke å unngå vanskelige følelser, men å komme seg gjennom dem.\n\nGode nyheter: Resiliens er ikke en medfødt egenskap - det er en ferdighet som kan læres og styrkes gjennom hele livet." },
-        { heading: "🔑 Byggesteinene for resiliens", text: "• Sosial støtte - sterke relasjoner\n• Selvbevissthet - kjenne egne styrker\n• Fleksibilitet - tilpasse seg endringer\n• Optimisme - tro på at ting blir bedre\n• Mestring - verktøy for å håndtere stress\n• Mening - ha noe å kjempe for" },
-        { heading: "💪 Slik styrker du resiliens", text: "1. Bygg sterke relasjoner - be om hjelp når du trenger det\n2. Se utfordringer som muligheter til vekst\n3. Ta vare på grunnbehovene - søvn, mat, bevegelse\n4. Sett realistiske mål og ta steg mot dem\n5. Lær av tidligere motgang - hva hjalp deg da?\n6. Utvikle en positiv selvsnakk" },
-        { heading: "🌱 Vekst gjennom motgang", text: "Post-traumatisk vekst er fenomenet der mennesker ikke bare kommer seg etter kriser, men faktisk vokser:\n\n• Dypere relasjoner\n• Nye muligheter\n• Økt personlig styrke\n• Større verdsettelse av livet\n• Åndelig utvikling\n\nDette betyr ikke at motgang er bra - men at vi kan finne mening og vekst selv i det vanskelige." },
-        { heading: "🔄 Den resiliente tankemåten", text: "• \"Dette er vanskelig, men midlertidig\"\n• \"Jeg har klart vanskelige ting før\"\n• \"Hva kan jeg lære av dette?\"\n• \"Hvem kan hjelpe meg?\"\n• \"Hva er neste lille steg?\"\n\nResiliens handler ikke om å være tøff eller aldri føle smerte - det handler om å reise seg igjen, gang etter gang." }
-      ]
-    },
-    healthyRelationshipsContent: {
-      title: "Sunne relasjoner",
-      sections: [
-        { heading: "📖 Hva er sunne relasjoner?", text: "Sunne relasjoner bygger på gjensidig respekt, tillit og støtte. De gir energi i stedet for å tappe den, og begge parter føler seg verdsatt og hørt.\n\nGode relasjoner er en av de viktigste faktorene for god psykisk helse og lykke." },
-        { heading: "💚 Kjennetegn på sunne relasjoner", text: "• Gjensidig respekt og likeverd\n• Åpen og ærlig kommunikasjon\n• Støtte for hverandres mål og drømmer\n• Trygghet til å være seg selv\n• Evne til å løse konflikter konstruktivt\n• Respekt for hverandres grenser\n• Tillit og pålitelighet" },
-        { heading: "🗣️ God kommunikasjon", text: "• Lytt for å forstå, ikke for å svare\n• Bruk \"jeg\"-setninger: \"Jeg føler meg...\" i stedet for \"Du gjør alltid...\"\n• Vær nysgjerrig på den andres perspektiv\n• Ta pauser ved konflikter om nødvendig\n• Uttrykk verdsettelse regelmessig\n• Vær ærlig, men vennlig" },
-        { heading: "⚠️ Røde flagg", text: "• Konstant kritikk eller nedvurdering\n• Kontrollerende atferd\n• Mangel på respekt for grenser\n• Manipulering eller skyldfølelse-triks\n• Isolering fra venner og familie\n• Uforutsigbart humør som holder deg på tå hev\n\nDet er lov å avslutte relasjoner som ikke er gode for deg." },
-        { heading: "🌱 Styrk relasjonene dine", text: "• Prioriter kvalitetstid sammen\n• Vis interesse for den andres liv\n• Si \"takk\" og \"unnskyld\" når det trengs\n• Feir hverandres seiere\n• Vær tilstede - legg bort telefonen\n• Aksepter at alle har dårlige dager" }
       ]
     },
     selfCareContent: {
