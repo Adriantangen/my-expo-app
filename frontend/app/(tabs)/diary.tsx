@@ -352,14 +352,14 @@ export default function DiaryScreen() {
     return COVER_PATTERNS.find(p => p.id === coverPattern) || COVER_PATTERNS[0];
   };
 
-  // Generate pattern overlay for the cover
+  // Generate pattern overlay for the cover - covers entire background
   const renderPatternOverlay = () => {
     const pattern = getCurrentPattern();
     if (!pattern.pattern) return null;
     
-    // Create a grid of pattern symbols
-    const rows = 12;
-    const cols = 8;
+    // Create a dense grid of pattern symbols to cover entire background
+    const rows = 18;
+    const cols = 10;
     const symbols = [];
     for (let i = 0; i < rows * cols; i++) {
       symbols.push(
