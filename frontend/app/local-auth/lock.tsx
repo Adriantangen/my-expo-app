@@ -284,33 +284,32 @@ export default function LockScreen() {
       </SafeAreaView>
     </LinearGradient>
   );
-}
 
-const handleForgotPin = () => {
-  if (Platform.OS === 'web') {
-    if (window.confirm('Dette vil slette all data og la deg starte på nytt. Er du sikker?')) {
-      // Clear all local storage
-      localStorage.clear();
-      window.location.reload();
+  async function handleForgotPin() {
+    if (Platform.OS === 'web') {
+      if (window.confirm('Dette vil slette all data og la deg starte på nytt. Er du sikker?')) {
+        // Clear all local storage
+        localStorage.clear();
+        window.location.reload();
+      }
+    } else {
+      Alert.alert(
+        'Tilbakestill app',
+        'Dette vil slette all data og la deg starte på nytt. Er du sikker?',
+        [
+          { text: 'Avbryt', style: 'cancel' },
+          { 
+            text: 'Tilbakestill', 
+            style: 'destructive',
+            onPress: async () => {
+              await resetAllData();
+            }
+          },
+        ]
+      );
     }
-  } else {
-    Alert.alert(
-      'Tilbakestill app',
-      'Dette vil slette all data og la deg starte på nytt. Er du sikker?',
-      [
-        { text: 'Avbryt', style: 'cancel' },
-        { 
-          text: 'Tilbakestill', 
-          style: 'destructive',
-          onPress: async () => {
-            const { resetAllData } = useLocalAuth();
-            await resetAllData();
-          }
-        },
-      ]
-    );
   }
-};
+}
 
 const styles = StyleSheet.create({
   gradient: {
