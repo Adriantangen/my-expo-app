@@ -121,6 +121,7 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
     name: string, 
     pin: string, 
     enableBiometric: boolean,
+    securityData?: { q1: string; a1: string; q2: string; a2: string },
     language: string = 'no'
   ): Promise<void> => {
     try {
@@ -138,6 +139,11 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
       await LocalStorage.setBiometricEnabled(enableBiometric);
       await LocalStorage.setAppSetupComplete(true);
       
+      // Save security questions if provided
+      if (securityData) {
+        await AsyncStorage.setItem('@security_questions', JSON.stringify(securityData));
+      }
+      
       // Initialize default settings
       await LocalStorage.saveAppSettings({
         theme: 'light',
@@ -153,6 +159,44 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
       setIsAuthenticated(true);
     } catch (error) {
       console.error('Failed to setup account:', error);
+      throw error;
+    }
+  };
+
+  const verifySecurityAnswers = async (a1: string, a2: string): Promise<boolean> => {
+    try {
+      const stored = await AsyncStorage.getItem('@security_questions');
+      if (!stored) return false;
+      
+      const securityData = JSON.parse(stored);
+      return (
+        securityData.a1 === a1.trim().toLowerCase() &&
+        securityData.a2 === a2.trim().toLowerCase()
+      );
+    } catch (error) {
+      console.error('Failed to verify security answers:', error);
+      return false;
+    }
+  };
+
+  const getSecurityQuestions = async (): Promise<{ q1: string; q2: string } | null> => {
+    try {
+      const stored = await AsyncStorage.getItem('@security_questions');
+      if (!stored) return null;
+      
+      const securityData = JSON.parse(stored);
+      return { q1: securityData.q1, q2: securityData.q2 };
+    } catch (error) {
+      console.error('Failed to get security questions:', error);
+      return null;
+    }
+  };
+
+  const resetPinWithSecurity = async (newPin: string): Promise<void> => {
+    try {
+      await LocalStorage.setPinCode(newPin);
+    } catch (error) {
+      console.error('Failed to reset PIN:', error);
       throw error;
     }
   };
