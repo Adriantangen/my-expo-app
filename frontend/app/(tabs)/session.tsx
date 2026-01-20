@@ -6,7 +6,6 @@ import {
   ScrollView,
   TouchableOpacity,
   TextInput,
-  ActivityIndicator,
   Alert,
   KeyboardAvoidingView,
   Platform,
@@ -15,11 +14,227 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
-import { useAuth } from '../../src/context/AuthContext';
+import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
+import * as LocalStorage from '../../src/storage/LocalStorage';
 
-const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
+// ==================== FORHÅNDSUTFYLTE REFLEKSJONER (100 stk) ====================
+const REFLECTIONS_NO = [
+  // Oppmuntring og støtte (20)
+  "Det er modig av deg å ta deg tid til å reflektere over følelsene dine. Husk at alle følelser er gyldige.",
+  "Du gjør en fantastisk jobb ved å være bevisst på dine egne tanker og følelser.",
+  "Husk at det er helt normalt å ha blandede følelser. Du trenger ikke å ha alle svarene.",
+  "Ta deg tid til å puste. Du håndterer mer enn du kanskje gir deg selv kreditt for.",
+  "Dine følelser er verdifulle signaler. Takk for at du lytter til dem.",
+  "Det tar mot å se innover. Du er sterkere enn du tror.",
+  "Hvert øyeblikk av selvrefleksjon er et skritt mot bedre selvforståelse.",
+  "Du fortjener å føle deg hørt - også av deg selv.",
+  "Det er ok å ikke være ok. Det viktigste er at du er ærlig med deg selv.",
+  "Din reise mot selvforståelse er verdifull. Fortsett å være nysgjerrig på deg selv.",
+  "Følelser kommer og går som bølger. Du klarer å ri dem ut.",
+  "Det er en styrke å anerkjenne hvordan du har det.",
+  "Du er ikke alene med å føle dette. Mange har lignende opplevelser.",
+  "Takk for at du deler dette med deg selv. Det er første skritt mot positiv endring.",
+  "Husk at selvmedfølelse er like viktig som medfølelse for andre.",
+  "Du har kommet deg gjennom vanskelige tider før, og du vil gjøre det igjen.",
+  "Det er helt normalt å føle seg overveldet noen ganger.",
+  "Din evne til å reflektere viser emosjonell intelligens.",
+  "Vær tålmodig med deg selv. Vekst tar tid.",
+  "Du gjør det beste du kan med det du har akkurat nå.",
+  
+  // Praktiske råd (20)
+  "Prøv å ta tre dype åndedrag og kjenn etter hvordan kroppen din føles.",
+  "Kanskje en kort spasertur kan hjelpe deg å sortere tankene?",
+  "Vurder å skrive ned det som plager deg - det kan gi perspektiv.",
+  "Husk å drikke vann og ta vare på de grunnleggende behovene dine.",
+  "Noen ganger hjelper det å snakke med noen du stoler på.",
+  "Prøv å fokusere på én ting om gangen i stedet for alt på en gang.",
+  "Et varmt bad eller dusj kan hjelpe kroppen å slappe av.",
+  "Musikk kan være en god måte å bearbeide følelser på.",
+  "Vurder å ta en pause fra skjerm og sosiale medier.",
+  "Å komme seg ut i naturen kan gi ro i sinnet.",
+  "Prøv å legge deg til en fast tid for bedre søvnkvalitet.",
+  "Enkle pusteøvelser kan gjøre stor forskjell i stressende øyeblikk.",
+  "Husk at det er ok å si nei til ting som tapper deg for energi.",
+  "Vurder å sette av tid til noe du liker å gjøre.",
+  "Å hjelpe andre kan også hjelpe deg å føle deg bedre.",
+  "Prøv å finne tre ting du er takknemlig for akkurat nå.",
+  "Noen ganger trenger vi bare å akseptere at det er en vanskelig dag.",
+  "Vurder å begrense koffein og sukker hvis du føler deg urolig.",
+  "Å organisere omgivelsene dine kan gi en følelse av kontroll.",
+  "Husk at perfeksjon ikke er målet - fremgang er.",
+  
+  // Bekreftelse og validering (20)
+  "Det du føler er helt forståelig gitt situasjonen.",
+  "Dine følelser gir mening. Ikke avvis dem.",
+  "Det er menneskelig å føle seg slik du gjør nå.",
+  "Du har lov til å ta plass med følelsene dine.",
+  "Dine opplevelser og følelser er gyldige.",
+  "Det er ok å trenge tid til å prosessere ting.",
+  "Du trenger ikke å ha det bra hele tiden.",
+  "Følelsene dine prøver å fortelle deg noe viktig.",
+  "Det er modent av deg å anerkjenne disse følelsene.",
+  "Ingen følelse varer evig - dette vil også passere.",
+  "Du fortjener like mye omsorg som du gir til andre.",
+  "Det er en styrke, ikke en svakhet, å kjenne på følelser.",
+  "Dine reaksjoner er naturlige responser på det du opplever.",
+  "Du gjør det riktige ved å være ærlig med deg selv.",
+  "Det er ok å ikke vite hvorfor du føler som du gjør.",
+  "Dine følelser er en del av det som gjør deg menneskelig.",
+  "Du har lov til å prioritere din egen velvære.",
+  "Det tar tid å hele, og det er helt ok.",
+  "Dine grenser er gyldige og viktige.",
+  "Du er verdt å lytte til.",
+  
+  // Perspektiv og innsikt (20)
+  "Vanskelige følelser er ofte tegn på at noe er viktig for deg.",
+  "Denne utfordringen kan være en mulighet for vekst.",
+  "Husk at tanker ikke alltid er fakta.",
+  "Det som føles overveldende nå, kan se annerledes ut i morgen.",
+  "Dine følelser er informasjon, ikke instruksjoner.",
+  "Noen ganger er det i de vanskelige periodene vi lærer mest om oss selv.",
+  "Prøv å se på situasjonen fra et annet perspektiv.",
+  "Det som føles permanent nå, er ofte midlertidig.",
+  "Dine utfordringer definerer ikke hvem du er.",
+  "Vekst skjer ofte utenfor komfortsonen.",
+  "Det er i refleksjonen vi finner klarhet.",
+  "Kanskje det som føles som et tilbakeslag faktisk er en omdirigering.",
+  "Dine erfaringer, både gode og dårlige, former deg til den du er.",
+  "Husk at alle har sine kamper, selv om de ikke alltid vises.",
+  "Det tar mot å være sårbar, selv overfor deg selv.",
+  "Noen ganger må vi føle smerten for å komme gjennom den.",
+  "Dine følelser er en del av din visdom.",
+  "Det som er vanskelig nå kan bli din styrke senere.",
+  "Husk at du ser situasjonen med de øynene du har akkurat nå.",
+  "Endring begynner med bevissthet, og du har tatt første skritt.",
+  
+  // Håp og motivasjon (20)
+  "Hver dag er en ny mulighet til å begynne på nytt.",
+  "Du har kraften i deg til å komme gjennom dette.",
+  "Bedre dager kommer. Hold ut.",
+  "Du er mer motstandsdyktig enn du tror.",
+  "Små skritt fremover er fortsatt fremgang.",
+  "Det finnes lys selv i de mørkeste stunder.",
+  "Du har overlevd 100% av dine vanskelige dager så langt.",
+  "Fremtiden er ikke skrevet ennå. Du kan påvirke den.",
+  "Selv de minste positive endringene teller.",
+  "Du er på vei mot noe bedre, selv om det ikke føles slik nå.",
+  "Husk at etter regn kommer solskinn.",
+  "Du har ressurser i deg som du kanskje ikke er klar over ennå.",
+  "Hver utfordring du overvinner gjør deg sterkere.",
+  "Det finnes alltid muligheter, selv når de er vanskelige å se.",
+  "Du er ikke definert av dine verste øyeblikk.",
+  "Håp er alltid tilgjengelig hvis du velger å se etter det.",
+  "Du fortjener å være lykkelig.",
+  "Dine drømmer er verdt å kjempe for.",
+  "Det er aldri for sent å ta vare på deg selv.",
+  "Du har alt du trenger for å begynne å bygge noe bedre.",
+];
+
+// ==================== AVSPENNINGSØVELSER (20 stk) ====================
+const EXERCISES_NO = [
+  {
+    title: "4-7-8 Pusteøvelse",
+    description: "Pust inn gjennom nesen i 4 sekunder. Hold pusten i 7 sekunder. Pust ut gjennom munnen i 8 sekunder. Gjenta 3-4 ganger. Denne teknikken aktiverer det parasympatiske nervesystemet og fremmer avslapning.",
+    icon: "cloud-outline"
+  },
+  {
+    title: "Kroppsskanning",
+    description: "Lukk øynene og fokuser oppmerksomheten din fra tærne og oppover kroppen. Legg merke til spenninger og prøv å slappe av i hvert område. Bruk 5-10 minutter på denne øvelsen.",
+    icon: "body-outline"
+  },
+  {
+    title: "5-4-3-2-1 Grounding",
+    description: "Nevn 5 ting du kan se, 4 du kan ta på, 3 du kan høre, 2 du kan lukte, og 1 du kan smake. Dette bringer deg tilbake til nåtiden og reduserer angst.",
+    icon: "hand-left-outline"
+  },
+  {
+    title: "Progressiv muskelavslapning",
+    description: "Spenn musklene i føttene i 5 sekunder, så slapp av. Fortsett oppover kroppen: legger, lår, mage, hender, armer, skuldre, ansikt. Kjenn forskjellen mellom spent og avslappet.",
+    icon: "fitness-outline"
+  },
+  {
+    title: "Takknemlighetsøvelse",
+    description: "Skriv ned eller tenk på tre ting du er takknemlig for akkurat nå. Det kan være små ting som en varm kopp te eller et smil fra noen. Fokuser på følelsen av takknemlighet.",
+    icon: "heart-outline"
+  },
+  {
+    title: "Mindful spasertur",
+    description: "Ta en 10-minutters spasertur der du fokuserer på hvert skritt. Kjenn føttene mot bakken, luften mot huden, og lydene rundt deg. La tankene komme og gå uten å holde fast.",
+    icon: "walk-outline"
+  },
+  {
+    title: "Visualisering av trygt sted",
+    description: "Lukk øynene og forestill deg et sted der du føler deg helt trygg og rolig. Det kan være en strand, en skog, eller et rom. Se detaljene, hør lydene, kjenn på følelsen av trygghet.",
+    icon: "image-outline"
+  },
+  {
+    title: "Boksepust",
+    description: "Pust inn i 4 sekunder, hold i 4 sekunder, pust ut i 4 sekunder, hold i 4 sekunder. Gjenta 4-6 ganger. Forestill deg at du tegner en firkant med pusten din.",
+    icon: "square-outline"
+  },
+  {
+    title: "Selvmedfølelsespause",
+    description: "Legg hånden på hjertet. Si til deg selv: 'Dette er vanskelig akkurat nå. Alle har det vanskelig noen ganger. Må jeg gi meg selv den omsorgen jeg trenger.'",
+    icon: "heart-circle-outline"
+  },
+  {
+    title: "Strekkeøvelser",
+    description: "Stå oppreist og strekk armene over hodet. Bøy deg sakte til siden, hold i 15 sekunder på hver side. Rull skuldrene bakover 5 ganger. Drei hodet forsiktig fra side til side.",
+    icon: "accessibility-outline"
+  },
+  {
+    title: "Mindful te/kaffe",
+    description: "Lag en kopp varm drikke. Fokuser på hele prosessen: lyden av vannet, duften, varmen fra koppen. Drikk sakte og vær helt til stede med hver slurk.",
+    icon: "cafe-outline"
+  },
+  {
+    title: "Journalskriving",
+    description: "Skriv fritt i 5-10 minutter uten å stoppe. Ikke tenk på grammatikk eller mening. La tankene flyte ut på papiret. Dette hjelper med å bearbeide følelser.",
+    icon: "create-outline"
+  },
+  {
+    title: "Butterfly-hug",
+    description: "Kryss armene over brystet så hendene hviler på skuldrene. Klapp vekselvis med hendene, sakte og rytmisk. Dette er en selvbetryggende teknikk som kan roe ned nervesystemet.",
+    icon: "heart-half-outline"
+  },
+  {
+    title: "Kald vann teknikk",
+    description: "Hold kalde hender mot ansiktet eller håndleddene i 30 sekunder. Dette aktiverer dykkerrefleksen og kan raskt redusere hjertefrekvens og angst.",
+    icon: "water-outline"
+  },
+  {
+    title: "Positiv affirmering",
+    description: "Velg en positiv setning som 'Jeg er trygg', 'Jeg klarer dette', eller 'Jeg er god nok'. Gjenta den stille for deg selv 10 ganger mens du puster rolig.",
+    icon: "chatbubble-ellipses-outline"
+  },
+  {
+    title: "Naturlyder",
+    description: "Sett på lyder av regn, bølger, eller fugler i 5-10 minutter. Lukk øynene og la lydene fylle bevisstheten din. Fokuser bare på å lytte.",
+    icon: "musical-notes-outline"
+  },
+  {
+    title: "Smil-øvelse",
+    description: "Prøv å smile forsiktig i 60 sekunder, selv om du ikke føler for det. Forskning viser at selve smilebevegelsen kan påvirke hjernen til å føle seg litt bedre.",
+    icon: "happy-outline"
+  },
+  {
+    title: "Telling bakover",
+    description: "Tell sakte bakover fra 100 til 1. Fokuser helt på tallene. Hvis tankene vandrer, start fra det siste tallet du husker. Dette gir hjernen en pause fra bekymringer.",
+    icon: "calculator-outline"
+  },
+  {
+    title: "Håndmassasje",
+    description: "Massér forsiktig den ene hånden med den andre. Press tommelen inn i håndflaten og jobb deg ut mot fingrene. Bytt hender etter 2 minutter.",
+    icon: "hand-right-outline"
+  },
+  {
+    title: "Magepust",
+    description: "Legg hånden på magen. Pust inn så magen hever seg (ikke brystet). Pust ut sakte. Gjenta 10 ganger. Dyp magepust signaliserer til kroppen at det er trygt å slappe av.",
+    icon: "resize-outline"
+  },
+];
 
 // Expanded feelings list
 const FEELINGS = [
@@ -32,41 +247,65 @@ const FEELINGS = [
 ];
 
 const FEELING_COLORS: Record<string, string> = {
-  // Positive - warm/bright colors
-  happy: '#FFD93D',
-  grateful: '#98D8AA',
-  hopeful: '#F9C784',
-  calm: '#7c9a92',
-  content: '#88C9A1',
-  excited: '#FFB347',
-  proud: '#DDA0DD',
-  loved: '#FFB6C1',
-  relieved: '#98FB98',
-  peaceful: '#B0E0E6',
-  // Negative - cooler/muted colors
-  sad: '#6B8E9F',
-  anxious: '#C97B84',
-  angry: '#E85D5D',
-  frustrated: '#D4A574',
-  lonely: '#A394B8',
-  overwhelmed: '#9B7EBD',
-  confused: '#B4A5C9',
-  afraid: '#DEB887',
-  guilty: '#BC8F8F',
-  ashamed: '#C9A0DC',
-  // Neutral - gray tones
-  tired: '#A9A9A9',
-  stressed: '#CD853F',
-  bored: '#D3D3D3',
-  restless: '#DAA520',
-  numb: '#B0B0B0',
-  uncertain: '#C0C0C0',
+  happy: '#FFD93D', grateful: '#98D8AA', hopeful: '#F9C784', calm: '#7c9a92',
+  content: '#88C9A1', excited: '#FFB347', proud: '#DDA0DD', loved: '#FFB6C1',
+  relieved: '#98FB98', peaceful: '#B0E0E6', sad: '#6B8E9F', anxious: '#C97B84',
+  angry: '#E85D5D', frustrated: '#D4A574', lonely: '#A394B8', overwhelmed: '#9B7EBD',
+  confused: '#B4A5C9', afraid: '#DEB887', guilty: '#BC8F8F', ashamed: '#C9A0DC',
+  tired: '#A9A9A9', stressed: '#CD853F', bored: '#D3D3D3', restless: '#DAA520',
+  numb: '#B0B0B0', uncertain: '#C0C0C0',
+};
+
+// Helper function to get random item
+const getRandomItem = <T,>(array: T[]): T => {
+  return array[Math.floor(Math.random() * array.length)];
+};
+
+// Get reflection based on feelings (deterministic by day + feelings combination)
+const getReflectionForFeelings = (feelings: string[]): string => {
+  const today = new Date().toDateString();
+  const feelingKey = feelings.sort().join('-');
+  const seed = today + feelingKey;
+  let hash = 0;
+  for (let i = 0; i < seed.length; i++) {
+    hash = ((hash << 5) - hash) + seed.charCodeAt(i);
+    hash = hash & hash;
+  }
+  const index = Math.abs(hash) % REFLECTIONS_NO.length;
+  return REFLECTIONS_NO[index];
+};
+
+// Get exercise based on feelings
+const getExerciseForFeelings = (feelings: string[]): typeof EXERCISES_NO[0] => {
+  const hasNegative = feelings.some(f => 
+    ['sad', 'anxious', 'angry', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'afraid', 'guilty', 'ashamed', 'stressed'].includes(f)
+  );
+  
+  // Filter exercises based on mood
+  let suitableExercises = EXERCISES_NO;
+  if (hasNegative) {
+    // Prioritize calming exercises for negative emotions
+    suitableExercises = EXERCISES_NO.filter((_, i) => 
+      [0, 1, 2, 3, 7, 8, 13, 14, 19].includes(i)
+    );
+  }
+  
+  const today = new Date().toDateString();
+  const feelingKey = feelings.sort().join('-');
+  const seed = today + feelingKey + 'exercise';
+  let hash = 0;
+  for (let i = 0; i < seed.length; i++) {
+    hash = ((hash << 5) - hash) + seed.charCodeAt(i);
+    hash = hash & hash;
+  }
+  const index = Math.abs(hash) % suitableExercises.length;
+  return suitableExercises[index];
 };
 
 export default function SessionScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { token } = useAuth();
+  const { user } = useLocalAuth();
   const { language } = useLanguage();
 
   const [step, setStep] = useState(1);
@@ -76,10 +315,8 @@ export default function SessionScreen() {
   const [bodySensations, setBodySensations] = useState('');
   const [whyFeelThisWay, setWhyFeelThisWay] = useState('');
   const [reflection, setReflection] = useState('');
-  const [exercise, setExercise] = useState('');
-  const [isGenerating, setIsGenerating] = useState(false);
+  const [exercise, setExercise] = useState<typeof EXERCISES_NO[0] | null>(null);
   const [isSaving, setIsSaving] = useState(false);
-  const [entryId, setEntryId] = useState<string | null>(null);
 
   const totalSteps = 6;
 
@@ -100,123 +337,66 @@ export default function SessionScreen() {
       case 3:
         return thoughts.trim().length > 0;
       case 4:
-        return true; // Body sensations is optional
+        return true;
       case 5:
-        return true; // Why feel this way is optional
+        return true;
       default:
         return true;
     }
   };
 
-  const handleNext = async () => {
+  const handleNext = () => {
     if (step < 5) {
       setStep(step + 1);
     } else if (step === 5) {
-      // Generate AI reflection
+      // Generate local reflection and exercise
+      const newReflection = getReflectionForFeelings(selectedFeelings);
+      const newExercise = getExerciseForFeelings(selectedFeelings);
+      setReflection(newReflection);
+      setExercise(newExercise);
       setStep(6);
-      await generateReflection();
-    }
-  };
-
-  const generateReflection = async () => {
-    setIsGenerating(true);
-    try {
-      const response = await fetch(`${BACKEND_URL}/api/ai/reflection`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${token}`,
-        },
-        body: JSON.stringify({
-          situation: howAreYou,
-          feelings: selectedFeelings,
-          thoughts,
-          body_sensations: bodySensations || null,
-          language,
-        }),
-      });
-
-      if (response.ok) {
-        const data = await response.json();
-        setReflection(data.reflection);
-      }
-
-      // Generate exercise
-      const exerciseResponse = await fetch(`${BACKEND_URL}/api/ai/exercise`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${token}`,
-        },
-        body: JSON.stringify({
-          situation: howAreYou,
-          feelings: selectedFeelings,
-          thoughts,
-          language,
-        }),
-      });
-
-      if (exerciseResponse.ok) {
-        const data = await exerciseResponse.json();
-        setExercise(data.exercise);
-      }
-    } catch (e) {
-      console.log('Failed to generate reflection:', e);
-    } finally {
-      setIsGenerating(false);
     }
   };
 
   const handleSave = async () => {
     setIsSaving(true);
     try {
-      // Create diary entry
-      const response = await fetch(`${BACKEND_URL}/api/diary`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${token}`,
-        },
-        body: JSON.stringify({
-          situation: howAreYou,
-          feelings: selectedFeelings,
-          thoughts,
-          body_sensations: bodySensations || null,
-          language,
-        }),
-      });
+      // Create diary entry in local storage
+      const entry: LocalStorage.LocalDiaryEntry = {
+        id: LocalStorage.generateId(),
+        date: new Date().toISOString(),
+        situation: howAreYou,
+        feelings: selectedFeelings,
+        thoughts: thoughts,
+        mood: selectedFeelings[0] || 'neutral',
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString(),
+      };
 
-      if (response.ok) {
-        const entry = await response.json();
-        
-        // Save AI content
-        if (reflection || exercise) {
-          await fetch(`${BACKEND_URL}/api/diary/${entry.entry_id}/ai`, {
-            method: 'PUT',
-            headers: {
-              'Content-Type': 'application/json',
-              Authorization: `Bearer ${token}`,
-            },
-            body: JSON.stringify({
-              ai_reflection: reflection,
-              ai_exercise: exercise,
-            }),
-          });
-        }
+      await LocalStorage.saveDiaryEntry(entry);
 
-        Alert.alert(t('entrySaved'), '', [
-          {
-            text: 'OK',
-            onPress: () => {
-              resetForm();
-              router.replace('/(tabs)/diary');
+      if (Platform.OS === 'web') {
+        window.alert('Refleksjon lagret!');
+        resetForm();
+        router.replace('/(tabs)/diary');
+      } else {
+        Alert.alert(
+          'Lagret!', 
+          'Din refleksjon er nå lagret i dagboken din.',
+          [
+            {
+              text: 'OK',
+              onPress: () => {
+                resetForm();
+                router.replace('/(tabs)/diary');
+              },
             },
-          },
-        ]);
+          ]
+        );
       }
     } catch (e) {
       console.log('Failed to save entry:', e);
-      Alert.alert(t('errorOccurred'), t('tryAgain'));
+      Alert.alert('Feil', 'Kunne ikke lagre. Prøv igjen.');
     } finally {
       setIsSaving(false);
     }
@@ -230,8 +410,7 @@ export default function SessionScreen() {
     setBodySensations('');
     setWhyFeelThisWay('');
     setReflection('');
-    setExercise('');
-    setEntryId(null);
+    setExercise(null);
   };
 
   const renderStep = () => {
@@ -239,10 +418,10 @@ export default function SessionScreen() {
       case 1:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>{t('howAreYouToday')}</Text>
+            <Text style={styles.stepQuestion}>{t('howAreYouToday') || 'Hvordan har du det i dag?'}</Text>
             <TextInput
               style={styles.textArea}
-              placeholder={t('howAreYouPlaceholder')}
+              placeholder={t('howAreYouPlaceholder') || 'Beskriv hvordan du har det akkurat nå...'}
               placeholderTextColor={colors.text.tertiary}
               value={howAreYou}
               onChangeText={setHowAreYou}
@@ -255,41 +434,43 @@ export default function SessionScreen() {
       case 2:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>{t('whatDidYouFeel')}</Text>
-            <Text style={styles.stepSubtext}>{t('selectAllThatApply')}</Text>
-            <View style={styles.feelingsGrid}>
-              {FEELINGS.map((feeling) => (
-                <TouchableOpacity
-                  key={feeling}
-                  style={[
-                    styles.feelingChip,
-                    selectedFeelings.includes(feeling) && {
-                      backgroundColor: FEELING_COLORS[feeling],
-                      borderColor: FEELING_COLORS[feeling],
-                    },
-                  ]}
-                  onPress={() => toggleFeeling(feeling)}
-                >
-                  <Text
+            <Text style={styles.stepQuestion}>{t('whatDidYouFeel') || 'Hva føler du?'}</Text>
+            <Text style={styles.stepSubtext}>{t('selectAllThatApply') || 'Velg alle som passer'}</Text>
+            <ScrollView style={styles.feelingsScroll} showsVerticalScrollIndicator={false}>
+              <View style={styles.feelingsGrid}>
+                {FEELINGS.map((feeling) => (
+                  <TouchableOpacity
+                    key={feeling}
                     style={[
-                      styles.feelingText,
-                      selectedFeelings.includes(feeling) && styles.feelingTextSelected,
+                      styles.feelingChip,
+                      selectedFeelings.includes(feeling) && {
+                        backgroundColor: FEELING_COLORS[feeling],
+                        borderColor: FEELING_COLORS[feeling],
+                      },
                     ]}
+                    onPress={() => toggleFeeling(feeling)}
                   >
-                    {t(feeling)}
-                  </Text>
-                </TouchableOpacity>
-              ))}
-            </View>
+                    <Text
+                      style={[
+                        styles.feelingText,
+                        selectedFeelings.includes(feeling) && styles.feelingTextSelected,
+                      ]}
+                    >
+                      {t(feeling) || feeling}
+                    </Text>
+                  </TouchableOpacity>
+                ))}
+              </View>
+            </ScrollView>
           </View>
         );
       case 3:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>{t('whatThoughts')}</Text>
+            <Text style={styles.stepQuestion}>{t('whatThoughts') || 'Hvilke tanker har du?'}</Text>
             <TextInput
               style={styles.textArea}
-              placeholder={t('whatThoughtsPlaceholder')}
+              placeholder={t('whatThoughtsPlaceholder') || 'Beskriv tankene som går gjennom hodet ditt...'}
               placeholderTextColor={colors.text.tertiary}
               value={thoughts}
               onChangeText={setThoughts}
@@ -302,10 +483,10 @@ export default function SessionScreen() {
       case 4:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>{t('bodyFeeling')}</Text>
+            <Text style={styles.stepQuestion}>{t('bodyFeeling') || 'Hvordan kjennes kroppen din?'}</Text>
             <TextInput
               style={styles.textArea}
-              placeholder={t('bodyFeelingPlaceholder')}
+              placeholder={t('bodyFeelingPlaceholder') || 'F.eks. spent i skuldrene, sommerfugler i magen...'}
               placeholderTextColor={colors.text.tertiary}
               value={bodySensations}
               onChangeText={setBodySensations}
@@ -318,10 +499,10 @@ export default function SessionScreen() {
       case 5:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>{t('whyDoYouFeelThisWay')}</Text>
+            <Text style={styles.stepQuestion}>{t('whyDoYouFeelThisWay') || 'Hvorfor tror du at du føler det slik?'}</Text>
             <TextInput
               style={styles.textArea}
-              placeholder={t('whyDoYouFeelPlaceholder')}
+              placeholder={t('whyDoYouFeelPlaceholder') || 'Reflekter over hva som kan ha utløst disse følelsene...'}
               placeholderTextColor={colors.text.tertiary}
               value={whyFeelThisWay}
               onChangeText={setWhyFeelThisWay}
@@ -335,29 +516,38 @@ export default function SessionScreen() {
         return (
           <ScrollView style={styles.reflectionScroll} showsVerticalScrollIndicator={false}>
             <View style={styles.stepContent}>
-              <Text style={styles.reflectionTitle}>{t('summary')}</Text>
-              <Text style={styles.reflectionTitle}>{t('reflection')}</Text>
-              {isGenerating && !reflection ? (
-                <View style={styles.loadingContainer}>
-                  <ActivityIndicator size="large" color={colors.accent.primary} />
-                  <Text style={styles.loadingText}>{t('generatingReflection')}</Text>
+              {/* Summary */}
+              <Text style={styles.reflectionTitle}>📝 Oppsummering</Text>
+              <View style={styles.summaryCard}>
+                <View style={styles.summaryRow}>
+                  <Text style={styles.summaryLabel}>Følelser:</Text>
+                  <View style={styles.feelingDotsRow}>
+                    {selectedFeelings.map((f, i) => (
+                      <View 
+                        key={i} 
+                        style={[styles.feelingDot, { backgroundColor: FEELING_COLORS[f] }]} 
+                      />
+                    ))}
+                  </View>
                 </View>
-              ) : (
-                <View style={styles.reflectionCard}>
-                  <Text style={styles.reflectionText}>{reflection}</Text>
-                </View>
-              )}
+                <Text style={styles.summaryText} numberOfLines={3}>{howAreYou}</Text>
+              </View>
 
-              <Text style={styles.reflectionTitle}>{t('suggestedExercise')}</Text>
-              {isGenerating && !exercise ? (
-                <View style={styles.loadingContainer}>
-                  <ActivityIndicator size="small" color={colors.accent.primary} />
-                  <Text style={styles.loadingText}>{t('generatingExercise')}</Text>
-                </View>
-              ) : (
+              {/* Reflection */}
+              <Text style={styles.reflectionTitle}>💭 Refleksjon</Text>
+              <View style={styles.reflectionCard}>
+                <Text style={styles.reflectionText}>{reflection}</Text>
+              </View>
+
+              {/* Exercise */}
+              <Text style={styles.reflectionTitle}>🧘 Avspenningsøvelse</Text>
+              {exercise && (
                 <View style={styles.exerciseCard}>
-                  <Ionicons name="bulb" size={24} color={colors.accent.warm} />
-                  <Text style={styles.exerciseText}>{exercise}</Text>
+                  <View style={styles.exerciseHeader}>
+                    <Ionicons name={exercise.icon as any} size={28} color={colors.accent.primary} />
+                    <Text style={styles.exerciseTitle}>{exercise.title}</Text>
+                  </View>
+                  <Text style={styles.exerciseText}>{exercise.description}</Text>
                 </View>
               )}
             </View>
@@ -381,7 +571,7 @@ export default function SessionScreen() {
           </TouchableOpacity>
           <View style={styles.progress}>
             <Text style={styles.progressText}>
-              {t('step')} {step} {t('of')} {totalSteps}
+              Steg {step} av {totalSteps}
             </Text>
             <View style={styles.progressBar}>
               <View
@@ -402,7 +592,7 @@ export default function SessionScreen() {
                   style={styles.skipButton}
                   onPress={handleNext}
                 >
-                  <Text style={styles.skipButtonText}>{t('skip')}</Text>
+                  <Text style={styles.skipButtonText}>Hopp over</Text>
                 </TouchableOpacity>
               )}
               <TouchableOpacity
@@ -413,24 +603,20 @@ export default function SessionScreen() {
                 onPress={handleNext}
                 disabled={!canProceed()}
               >
-                <Text style={styles.nextButtonText}>{t('next')}</Text>
+                <Text style={styles.nextButtonText}>Neste</Text>
                 <Ionicons name="arrow-forward" size={20} color="#fff" />
               </TouchableOpacity>
             </>
           ) : (
             <TouchableOpacity
-              style={[styles.saveButton, (isSaving || isGenerating) && styles.buttonDisabled]}
+              style={[styles.saveButton, isSaving && styles.buttonDisabled]}
               onPress={handleSave}
-              disabled={isSaving || isGenerating}
+              disabled={isSaving}
             >
-              {isSaving ? (
-                <ActivityIndicator color="#fff" />
-              ) : (
-                <>
-                  <Ionicons name="checkmark" size={20} color="#fff" />
-                  <Text style={styles.saveButtonText}>{t('saveEntry')}</Text>
-                </>
-              )}
+              <Ionicons name="checkmark" size={20} color="#fff" />
+              <Text style={styles.saveButtonText}>
+                {isSaving ? 'Lagrer...' : 'Lagre refleksjon'}
+              </Text>
             </TouchableOpacity>
           )}
         </View>
@@ -491,7 +677,7 @@ const styles = StyleSheet.create({
   },
   stepQuestion: {
     fontSize: typography.sizes.xl,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
     marginBottom: spacing.sm,
   },
@@ -513,11 +699,15 @@ const styles = StyleSheet.create({
     lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
     ...shadows.sm,
   },
+  feelingsScroll: {
+    flex: 1,
+  },
   feelingsGrid: {
     flexDirection: 'row',
     flexWrap: 'wrap',
     marginTop: spacing.sm,
     gap: spacing.sm,
+    paddingBottom: spacing.xl,
   },
   feelingChip: {
     paddingHorizontal: spacing.base,
@@ -531,33 +721,52 @@ const styles = StyleSheet.create({
   feelingText: {
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
-    fontWeight: typography.weights.medium,
+    fontWeight: typography.weights.medium as any,
   },
   feelingTextSelected: {
     color: colors.text.primary,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
   },
   reflectionScroll: {
     flex: 1,
   },
   reflectionTitle: {
     fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
     marginBottom: spacing.md,
     marginTop: spacing.base,
   },
-  loadingContainer: {
-    alignItems: 'center',
-    padding: spacing['2xl'],
+  summaryCard: {
     backgroundColor: colors.background.card,
     borderRadius: borderRadius.lg,
+    padding: spacing.lg,
+    marginBottom: spacing.base,
     ...shadows.sm,
   },
-  loadingText: {
-    marginTop: spacing.md,
-    color: colors.text.secondary,
+  summaryRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: spacing.sm,
+  },
+  summaryLabel: {
     fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginRight: spacing.sm,
+  },
+  feelingDotsRow: {
+    flexDirection: 'row',
+    gap: spacing.xs,
+  },
+  feelingDot: {
+    width: 12,
+    height: 12,
+    borderRadius: 6,
+  },
+  summaryText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    fontStyle: 'italic',
   },
   reflectionCard: {
     backgroundColor: colors.background.card,
@@ -574,16 +783,23 @@ const styles = StyleSheet.create({
     lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
   },
   exerciseCard: {
-    backgroundColor: colors.accent.warmLight,
+    backgroundColor: '#E8F5E9',
     borderRadius: borderRadius.lg,
     padding: spacing.lg,
+    marginBottom: spacing.xl,
+  },
+  exerciseHeader: {
     flexDirection: 'row',
-    alignItems: 'flex-start',
-    marginBottom: spacing.base,
+    alignItems: 'center',
+    marginBottom: spacing.md,
+  },
+  exerciseTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.accent.primary,
+    marginLeft: spacing.sm,
   },
   exerciseText: {
-    flex: 1,
-    marginLeft: spacing.md,
     fontSize: typography.sizes.base,
     color: colors.text.primary,
     lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
@@ -604,7 +820,7 @@ const styles = StyleSheet.create({
   skipButtonText: {
     color: colors.text.secondary,
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.medium,
+    fontWeight: typography.weights.medium as any,
   },
   nextButton: {
     flex: 1,
@@ -622,7 +838,7 @@ const styles = StyleSheet.create({
   nextButtonText: {
     color: colors.text.inverse,
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
   },
   saveButton: {
     flex: 1,
@@ -640,6 +856,6 @@ const styles = StyleSheet.create({
   saveButtonText: {
     color: colors.text.inverse,
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
   },
 });
