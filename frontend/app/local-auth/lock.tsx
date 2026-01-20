@@ -294,17 +294,6 @@ export default function LockScreen() {
           {renderNumberPad()}
         </View>
 
-        {/* Submit button (only needed if PIN is 4+ digits) */}
-        {pin.length >= 4 && !locked && (
-          <TouchableOpacity 
-            style={styles.submitButton}
-            onPress={handlePinSubmit}
-          >
-            <Text style={styles.submitButtonText}>Lås opp</Text>
-            <Ionicons name="lock-open" size={20} color="#fff" />
-          </TouchableOpacity>
-        )}
-
         {/* Biometric prompt */}
         {biometricEnabled && biometricAvailable && (
           <TouchableOpacity 
