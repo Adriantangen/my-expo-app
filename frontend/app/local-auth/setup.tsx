@@ -384,7 +384,8 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     marginBottom: 24,
     width: '100%',
-    outlineStyle: 'none',
+    borderWidth: 0,
+    ...(Platform.OS === 'web' ? { outlineStyle: 'none', outlineWidth: 0 } : {}),
   },
   pinInputWrapper: {
     flexDirection: 'row',
