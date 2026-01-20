@@ -35,7 +35,8 @@ interface LocalAuthContextType {
   // Authentication
   authenticateWithBiometric: () => Promise<boolean>;
   authenticateWithPin: (pin: string) => Promise<boolean>;
-  lockApp: () => void;
+  loginSilently: () => Promise<void>;
+  lockApp: () => Promise<void>;
   
   // Profile
   updateProfile: (updates: Partial<LocalUser>) => Promise<void>;
