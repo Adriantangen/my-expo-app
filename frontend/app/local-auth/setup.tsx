@@ -390,7 +390,7 @@ export default function SetupScreen() {
             
             {/* Progress dots */}
             <View style={styles.progressContainer}>
-              {[1, 2, 3, 4].map((s) => (
+              {[1, 2, 3, 4, 5].map((s) => (
                 <View 
                   key={s} 
                   style={[
@@ -407,6 +407,7 @@ export default function SetupScreen() {
             {step === 2 && renderStep2()}
             {step === 3 && renderStep3()}
             {step === 4 && renderStep4()}
+            {step === 5 && renderStep5()}
             
             {/* Back button */}
             {step > 1 && (
