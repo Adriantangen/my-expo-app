@@ -907,6 +907,38 @@ export default function DiaryScreen() {
                   ))}
                 </View>
 
+                {/* Pattern selection */}
+                <Text style={styles.customizeLabel}>Mønster</Text>
+                <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.patternScroll}>
+                  {COVER_PATTERNS.map((p) => (
+                    <TouchableOpacity
+                      key={p.id}
+                      style={[
+                        styles.patternOption,
+                        { backgroundColor: coverColor },
+                        coverPattern === p.id && styles.patternOptionSelected,
+                      ]}
+                      onPress={() => handleCoverPatternChange(p.id)}
+                    >
+                      {p.pattern ? (
+                        <View style={styles.patternPreview}>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                        </View>
+                      ) : (
+                        <View style={styles.patternPreviewNone}>
+                          <Ionicons name="close" size={20} color="rgba(255,255,255,0.5)" />
+                        </View>
+                      )}
+                      <Text style={styles.patternName}>{p.name}</Text>
+                    </TouchableOpacity>
+                  ))}
+                </ScrollView>
+
                 {/* Font selection for cover */}
                 <Text style={styles.customizeLabel}>Skrifttype</Text>
                 <ScrollView 
