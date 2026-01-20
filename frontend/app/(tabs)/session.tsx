@@ -320,7 +320,7 @@ export default function SessionScreen() {
   const [exercise, setExercise] = useState<typeof EXERCISES_NO[0] | null>(null);
   const [isSaving, setIsSaving] = useState(false);
 
-  const totalSteps = 6;
+  const totalSteps = 8; // Økt fra 6 til 8 med nye spørsmål
 
   const toggleFeeling = (feeling: string) => {
     setSelectedFeelings((prev) =>
@@ -339,24 +339,28 @@ export default function SessionScreen() {
       case 3:
         return thoughts.trim().length > 0;
       case 4:
-        return true;
+        return true; // Kropp - valgfritt
       case 5:
-        return true;
+        return true; // Hvorfor - valgfritt
+      case 6:
+        return true; // Takknemlighet - valgfritt
+      case 7:
+        return true; // Dagens høydepunkt - valgfritt
       default:
         return true;
     }
   };
 
   const handleNext = () => {
-    if (step < 5) {
+    if (step < 7) {
       setStep(step + 1);
-    } else if (step === 5) {
+    } else if (step === 7) {
       // Generate local reflection and exercise
       const newReflection = getReflectionForFeelings(selectedFeelings);
       const newExercise = getExerciseForFeelings(selectedFeelings);
       setReflection(newReflection);
       setExercise(newExercise);
-      setStep(6);
+      setStep(8);
     }
   };
 
@@ -371,6 +375,8 @@ export default function SessionScreen() {
         feelings: selectedFeelings,
         thoughts: thoughts,
         mood: selectedFeelings[0] || 'neutral',
+        gratitude: gratitude.trim() || undefined,
+        highlight: todayHighlight.trim() || undefined,
         createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString(),
       };
