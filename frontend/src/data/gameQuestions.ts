@@ -3608,14 +3608,6 @@ export const GAME_CATEGORIES: GameCategory[] = [
     questions: selfEsteemQuestions,
   },
   {
-    id: 'coping',
-    titleKey: 'gameCategory_coping_title',
-    descKey: 'gameCategory_coping_desc',
-    icon: 'shield-checkmark',
-    color: '#7B9E87',
-    questions: copingQuestions,
-  },
-  {
     id: 'thoughtPatterns',
     titleKey: 'gameCategory_thoughtPatterns_title',
     descKey: 'gameCategory_thoughtPatterns_desc',
@@ -3630,6 +3622,14 @@ export const GAME_CATEGORIES: GameCategory[] = [
     icon: 'flash',
     color: '#CD853F',
     questions: stressQuestions,
+  },
+  {
+    id: 'coping',
+    titleKey: 'gameCategory_coping_title',
+    descKey: 'gameCategory_coping_desc',
+    icon: 'shield-checkmark',
+    color: '#7B9E87',
+    questions: copingQuestions,
   },
   {
     id: 'mindfulness',
