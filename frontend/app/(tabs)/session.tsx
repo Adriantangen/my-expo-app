@@ -237,23 +237,30 @@ const EXERCISES_NO = [
 ];
 
 // Expanded feelings list
+// Følelser organisert etter kategorier for god psykisk helse
 const FEELINGS = [
-  // Positive
+  // Positive følelser
   'happy', 'grateful', 'hopeful', 'calm', 'content', 'excited', 'proud', 'loved', 'relieved', 'peaceful',
-  // Negative
-  'sad', 'anxious', 'angry', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'afraid', 'guilty', 'ashamed',
-  // Neutral/Mixed
-  'tired', 'stressed', 'bored', 'restless', 'numb', 'uncertain',
+  'inspired', 'curious', 'energized', 'connected', 'confident',
+  // Utfordrende følelser (normale menneskelige følelser)
+  'sad', 'worried', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'irritated', 'disappointed', 'vulnerable',
+  // Nøytrale/Kroppslige tilstander  
+  'tired', 'restless', 'unfocused', 'drained', 'sensitive', 'reflective',
 ];
 
 const FEELING_COLORS: Record<string, string> = {
+  // Positive - varme og lyse farger
   happy: '#FFD93D', grateful: '#98D8AA', hopeful: '#F9C784', calm: '#7c9a92',
   content: '#88C9A1', excited: '#FFB347', proud: '#DDA0DD', loved: '#FFB6C1',
-  relieved: '#98FB98', peaceful: '#B0E0E6', sad: '#6B8E9F', anxious: '#C97B84',
-  angry: '#E85D5D', frustrated: '#D4A574', lonely: '#A394B8', overwhelmed: '#9B7EBD',
-  confused: '#B4A5C9', afraid: '#DEB887', guilty: '#BC8F8F', ashamed: '#C9A0DC',
-  tired: '#A9A9A9', stressed: '#CD853F', bored: '#D3D3D3', restless: '#DAA520',
-  numb: '#B0B0B0', uncertain: '#C0C0C0',
+  relieved: '#98FB98', peaceful: '#B0E0E6', inspired: '#87CEEB', curious: '#DDA0DD',
+  energized: '#FF6B6B', connected: '#FF8FAB', confident: '#4ECDC4',
+  // Utfordrende - dempede farger
+  sad: '#6B8E9F', worried: '#B8A9C9', frustrated: '#D4A574', lonely: '#A394B8', 
+  overwhelmed: '#9B7EBD', confused: '#B4A5C9', irritated: '#E8A87C', 
+  disappointed: '#BC8F8F', vulnerable: '#D5B4B4',
+  // Nøytrale - grå/beige toner
+  tired: '#A9A9A9', restless: '#C4B39A', unfocused: '#C0C0C0', 
+  drained: '#B0B0B0', sensitive: '#D4C4B0', reflective: '#A8BDB9',
 };
 
 // Helper function to get random item
