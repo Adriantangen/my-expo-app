@@ -644,23 +644,24 @@ export const translations = {
       ]
     },
     anxietyContent: {
-      title: "Angst",
+      title: "Mindfulness",
       sections: [
-        { heading: "📖 Hva er angst?", text: "Angst er kroppens naturlige alarmsystem. Det har hjulpet mennesker å overleve i tusenvis av år ved å gjøre oss oppmerksomme på farer.\n\nAngst blir et problem når den oppstår uten reell trussel, er mye sterkere enn situasjonen tilsier, eller hindrer deg i daglige aktiviteter." },
-        { heading: "💓 Hvordan angst føles", text: "Når angsten slår inn, aktiveres \"fight or flight\":\n\n• Hjertet slår fortere\n• Pusten blir raskere\n• Du svetter\n• Magen blir urolig\n• Du skjelver eller føler deg svimmel\n\nDette er ubehagelig, men ikke farlig. Kroppen prøver å beskytte deg." },
-        { heading: "📋 Typer angst", text: "• Generalisert angst: Konstant bekymring om mange ting\n• Sosial angst: Intens frykt for andres vurdering\n• Panikklidelse: Plutselige, intense angstanfall\n• Spesifikke fobier: Sterk frykt for bestemte ting\n• Helseangst: Overdreven bekymring for sykdom" },
-        { heading: "⚠️ Vanlige tankefeller ved angst", text: "• \"Jeg kommer til å besvime\" → Angst fører sjelden til besvimelse\n• \"Jeg holder på å få hjerteinfarkt\" → Hjertebank ved angst er ufarlig\n• \"Alle ser at jeg er nervøs\" → De fleste er opptatt av seg selv\n• \"Dette kommer aldri til å gå over\" → Angst går alltid over med tid" },
-        { heading: "💪 Hva hjelper?", text: "🌬️ Pusteteknikk 4-7-8: Pust inn i 4 sek, hold i 7 sek, ut i 8 sek.\n\n👁️ Forankring 5-4-3-2-1: Se 5 ting, hør 4 lyder, kjenn 3 ting, lukt 2, smak 1.\n\n🚶 Gradvis eksponering: Møt det du frykter i små, overkommelige steg.\n\nAngst er svært behandlingsbart. Søk hjelp hvis angsten hindrer deg i hverdagen." }
+        { heading: "📖 Hva er mindfulness?", text: "Mindfulness handler om å være fullt tilstede i øyeblikket - uten å dømme det du opplever. Det er en måte å forholde seg til tanker og følelser på som reduserer stress og øker velvære.\n\nMindfulness kommer fra buddhistisk meditasjon, men er i dag evidensbasert og brukes i helsevesenet verden over." },
+        { heading: "🧠 Hvorfor mindfulness virker", text: "Forskning viser at regelmessig mindfulness-praksis:\n\n• Reduserer stress og bekymring\n• Forbedrer konsentrasjon og fokus\n• Styrker immunforsvaret\n• Øker emosjonell regulering\n• Fremmer bedre søvn\n• Reduserer blodtrykk" },
+        { heading: "🌬️ Grunnleggende pusteteknikk", text: "1. Sett deg komfortabelt og lukk øynene\n2. Fokuser på pusten - kjenn luften strømme inn og ut\n3. Når tankene vandrer (og det vil de!), før oppmerksomheten forsiktig tilbake til pusten\n4. Start med 5 minutter daglig\n\nDet handler ikke om å tømme hodet for tanker, men om å observere dem uten å bli fanget." },
+        { heading: "👁️ 5-4-3-2-1 Forankring", text: "Denne teknikken bringer deg tilbake til nåtiden:\n\n• Se 5 ting rundt deg\n• Hør 4 lyder\n• Kjenn på 3 ting du berører\n• Lukt 2 ting (eller tenk på 2 lukter)\n• Smak 1 ting\n\nPerfekt når tankene spinner eller du føler deg overveldet." },
+        { heading: "🚶 Mindful gange", text: "Å gå med full oppmerksomhet:\n\n• Kjenn føttene mot bakken\n• Merk hvordan kroppen beveger seg\n• Observer omgivelsene - farger, lyder, lukter\n• La tankene komme og gå\n\nDu trenger ikke meditere i stillhet - mindfulness kan praktiseres overalt." },
+        { heading: "💡 Tips for å komme i gang", text: "• Start smått - 5 minutter er nok\n• Velg et fast tidspunkt hver dag\n• Bruk en app som Headspace eller Insight Timer\n• Vær tålmodig - det tar tid å bygge vanen\n• Husk: Det finnes ingen \"perfekt\" meditasjon" }
       ]
     },
     depressionContent: {
-      title: "Depresjon",
+      title: "Resiliens",
       sections: [
-        { heading: "📖 Hva er depresjon?", text: "Depresjon er mer enn å være trist eller ha en dårlig dag. Det er en tilstand som påvirker hvordan du tenker, føler og fungerer i hverdagen.\n\nDepresjon er ikke din feil - det er en sykdom som kan behandles effektivt. Omtrent 1 av 5 vil oppleve depresjon i løpet av livet." },
-        { heading: "😢 Tristhet vs. depresjon", text: "Tristhet:\n• Normal reaksjon på tap eller skuffelse\n• Går over med tid\n• Du kan fortsatt glede deg over andre ting\n\nDepresjon:\n• Varer minst 2 uker\n• Påvirker evnen til å fungere\n• Lite eller ingenting gir glede\n• Kan komme uten tydelig årsak" },
-        { heading: "⚠️ Tegn på depresjon", text: "Følelsesmessig: Vedvarende tristhet, mistet interesse for ting du pleide å like, håpløshet, følelse av verdiløshet.\n\nFysisk: Søvnproblemer, konstant tretthet, endret appetitt, smerter uten klar årsak.\n\nMentalt: Konsentrasjonsvansker, negativt tankemønster, vanskelig å ta beslutninger." },
-        { heading: "💚 Viktig å vite", text: "• Depresjon er ikke din feil - det er en sykdom\n• Det kan behandles - de fleste blir betydelig bedre\n• Du er ikke alene\n• Det er håp - selv om det ikke føles slik nå" },
-        { heading: "💪 Hva kan hjelpe?", text: "• Prøv å komme deg ut - selv en kort tur hjelper\n• Ikke isoler deg - la andre hjelpe deg\n• Oppretthold rutiner - faste tidspunkter gir struktur\n• Vær snill mot deg selv - unngå selvkritikk\n\nSøk hjelp hvis symptomene varer mer enn to uker eller du har tanker om å skade deg selv.\n\nVed akutte tanker om selvmord: Ring Mental Helse 116 123" }
+        { heading: "📖 Hva er resiliens?", text: "Resiliens er evnen til å hente seg inn etter motgang, tilpasse seg endringer og fortsette fremover. Det er ikke å unngå vanskelige følelser, men å komme seg gjennom dem.\n\nGode nyheter: Resiliens er ikke en medfødt egenskap - det er en ferdighet som kan læres og styrkes gjennom hele livet." },
+        { heading: "🔑 Byggesteinene for resiliens", text: "• Sosial støtte - sterke relasjoner\n• Selvbevissthet - kjenne egne styrker\n• Fleksibilitet - tilpasse seg endringer\n• Optimisme - tro på at ting blir bedre\n• Mestring - verktøy for å håndtere stress\n• Mening - ha noe å kjempe for" },
+        { heading: "💪 Slik styrker du resiliens", text: "1. Bygg sterke relasjoner - be om hjelp når du trenger det\n2. Se utfordringer som muligheter til vekst\n3. Ta vare på grunnbehovene - søvn, mat, bevegelse\n4. Sett realistiske mål og ta steg mot dem\n5. Lær av tidligere motgang - hva hjalp deg da?\n6. Utvikle en positiv selvsnakk" },
+        { heading: "🌱 Vekst gjennom motgang", text: "Post-traumatisk vekst er fenomenet der mennesker ikke bare kommer seg etter kriser, men faktisk vokser:\n\n• Dypere relasjoner\n• Nye muligheter\n• Økt personlig styrke\n• Større verdsettelse av livet\n• Åndelig utvikling\n\nDette betyr ikke at motgang er bra - men at vi kan finne mening og vekst selv i det vanskelige." },
+        { heading: "🔄 Den resiliente tankemåten", text: "• \"Dette er vanskelig, men midlertidig\"\n• \"Jeg har klart vanskelige ting før\"\n• \"Hva kan jeg lære av dette?\"\n• \"Hvem kan hjelpe meg?\"\n• \"Hva er neste lille steg?\"\n\nResiliens handler ikke om å være tøff eller aldri føle smerte - det handler om å reise seg igjen, gang etter gang." }
       ]
     },
     shameContent: {
