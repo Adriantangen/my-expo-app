@@ -243,7 +243,14 @@ export default function LockScreen() {
                 style={styles.numberButton}
                 onPress={handleBiometric}
               >
-                <Ionicons name="finger-print" size={32} color="#4A7C59" />
+                <Ionicons 
+                  name={biometricType === 'face' ? 'scan' : 'finger-print'} 
+                  size={32} 
+                  color="#4A7C59" 
+                />
+                <Text style={styles.biometricLabel}>
+                  {biometricType === 'face' ? 'Face ID' : 'Touch ID'}
+                </Text>
               </TouchableOpacity>
             ) : (
               <View key={item} style={styles.numberButtonEmpty} />
