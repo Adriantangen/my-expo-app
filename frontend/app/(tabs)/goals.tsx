@@ -53,6 +53,67 @@ const QUICK_DURATION_OPTIONS = [
   { id: 'halfyear', days: 180, label: '6 måneder' },
 ];
 
+// Celebratory messages when completing goals
+const CELEBRATION_MESSAGES = [
+  { emoji: '🎉', title: 'Fantastisk!', message: 'Du har gjort det! Det er ikke lite å fullføre et mål. Ta deg tid til å feire denne seieren!' },
+  { emoji: '🌟', title: 'Strålende!', message: 'Du beviser gang på gang at du kan oppnå det du setter deg fore. Fortsett slik!' },
+  { emoji: '🏆', title: 'Du er en vinner!', message: 'Å fullføre mål krever utholdenhet og besluttsomhet. Du har begge deler!' },
+  { emoji: '💪', title: 'Imponerende!', message: 'Hver gang du fullfører et mål, bygger du opp troen på deg selv. Flott jobbet!' },
+  { emoji: '🚀', title: 'Du tar av!', message: 'Dette viser at du har det som trengs. Neste mål venter - du klarer det også!' },
+  { emoji: '✨', title: 'Magisk!', message: 'Du har transformert en drøm til virkelighet. Det er virkelig noe å være stolt av!' },
+  { emoji: '🎯', title: 'Blink!', message: 'Nok et mål i boks! Din målrettethet er inspirerende. Hva blir neste eventyr?' },
+  { emoji: '🌈', title: 'Nydelig!', message: 'Du har bevist at du kan sette deg mål og faktisk nå dem. Det er en superkraft!' },
+];
+
+// Category-specific celebration messages
+const CATEGORY_CELEBRATIONS: Record<string, string[]> = {
+  work: [
+    'Din karriereutvikling tar nye steg! Dette vil åpne dører.',
+    'Profesjonell vekst er en livslang reise, og du er på god vei!',
+  ],
+  relationships: [
+    'Investering i relasjoner er det viktigste vi kan gjøre. Flott prioritering!',
+    'Sterke bånd bygges med bevisste handlinger som denne. Fantastisk!',
+  ],
+  health: [
+    'Helsen din er fundamentet for alt annet. Du tar vare på det viktigste - deg selv!',
+    'Hver sunne vane du bygger, gir deg mer energi og livskvalitet. Imponerende!',
+  ],
+  finances: [
+    'Økonomisk trygghet gir frihet. Du bygger en solid fremtid!',
+    'Smart pengehåndtering er en ferdighet som vil tjene deg hele livet. Godt jobbet!',
+  ],
+  social: [
+    'Vennskap og fellesskap beriker livet. Du prioriterer det som virkelig betyr noe!',
+    'Et rikt sosialt liv er en av nøklene til lykke. Flott at du investerer i det!',
+  ],
+  hobbies: [
+    'Hobbyer gir oss glede og balanse. Du fortjener tid til det du elsker!',
+    'Å dyrke interessene dine er en gave til deg selv. Nyt det!',
+  ],
+  spirituality: [
+    'Indre ro og mening er uvurderlige gaver du gir deg selv. Vakker reise!',
+    'Å pleie din åndelige side gir dybde og perspektiv til livet. Vakkert!',
+  ],
+  personalGrowth: [
+    'Personlig vekst er den ultimate investeringen. Du blir en bedre versjon av deg selv!',
+    'Å jobbe med seg selv krever mot. Du viser at du har det som trengs!',
+  ],
+};
+
+const getRandomCelebration = (category?: string): { emoji: string; title: string; message: string; categoryMessage?: string } => {
+  const randomIndex = Math.floor(Math.random() * CELEBRATION_MESSAGES.length);
+  const celebration = CELEBRATION_MESSAGES[randomIndex];
+  
+  let categoryMessage: string | undefined;
+  if (category && CATEGORY_CELEBRATIONS[category]) {
+    const categoryMessages = CATEGORY_CELEBRATIONS[category];
+    categoryMessage = categoryMessages[Math.floor(Math.random() * categoryMessages.length)];
+  }
+  
+  return { ...celebration, categoryMessage };
+};
+
 interface Goal {
   id: string;
   title: string;
