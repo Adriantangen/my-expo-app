@@ -284,14 +284,14 @@ const getReflectionForFeelings = (feelings: string[]): string => {
 
 // Get exercise based on feelings
 const getExerciseForFeelings = (feelings: string[]): typeof EXERCISES_NO[0] => {
-  const hasNegative = feelings.some(f => 
-    ['sad', 'anxious', 'angry', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'afraid', 'guilty', 'ashamed', 'stressed'].includes(f)
+  const hasChallengingFeelings = feelings.some(f => 
+    ['sad', 'worried', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'irritated', 'disappointed', 'vulnerable', 'tired', 'drained'].includes(f)
   );
   
   // Filter exercises based on mood
   let suitableExercises = EXERCISES_NO;
-  if (hasNegative) {
-    // Prioritize calming exercises for negative emotions
+  if (hasChallengingFeelings) {
+    // Prioritize calming exercises for challenging emotions
     suitableExercises = EXERCISES_NO.filter((_, i) => 
       [0, 1, 2, 3, 7, 8, 13, 14, 19].includes(i)
     );
