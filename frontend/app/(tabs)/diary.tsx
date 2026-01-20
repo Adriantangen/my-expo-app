@@ -1686,6 +1686,18 @@ const styles = StyleSheet.create({
   },
   coverTitleArea: {
     alignItems: 'center',
+    position: 'absolute',
+    left: 0,
+    right: 0,
+  },
+  coverTitleAreaTop: {
+    top: 40,
+  },
+  coverTitleAreaCenter: {
+    top: '35%',
+  },
+  coverTitleAreaBottom: {
+    bottom: 60,
   },
   coverTitle: {
     fontSize: 42,
