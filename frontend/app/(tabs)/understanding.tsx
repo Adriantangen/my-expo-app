@@ -35,7 +35,7 @@ const TOPICS: Topic[] = [
   { id: 'stress', key: 'stress', icon: 'flash', color: '#CD853F' },
   { id: 'mindfulness', key: 'mindfulness', icon: 'leaf', color: '#66BB6A' },
   { id: 'selfCare', key: 'selfCare', icon: 'heart', color: '#E57373' },
-  { id: 'gratitude', key: 'gratitudePractice', icon: 'sunny', color: '#FFD54F' },
+  { id: 'gratitudePractice', key: 'gratitudePractice', icon: 'sunny', color: '#FFD54F' },
   { id: 'boundaries', key: 'boundaries', icon: 'hand-left', color: '#4DB6AC' },
 ];
 
