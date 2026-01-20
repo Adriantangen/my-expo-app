@@ -158,6 +158,9 @@ const FONT_OPTIONS = [
   { id: 'default', name: 'Standard', fontFamily: undefined, style: 'normal', preview: 'Aa' },
   { id: 'system', name: 'System', fontFamily: Platform.OS === 'ios' ? 'San Francisco' : 'Roboto', style: 'normal', preview: 'Aa' },
   
+  // Handwritten & Fun (same as Home page title)
+  { id: 'amatic', name: 'Amatic', fontFamily: 'AmaticSC_700Bold', style: 'normal', preview: 'Aa' },
+  
   // Elegant & Classic
   { id: 'serif', name: 'Elegant', fontFamily: 'serif', style: 'normal', preview: 'Aa' },
   { id: 'georgia', name: 'Georgia', fontFamily: Platform.OS === 'ios' ? 'Georgia' : 'serif', style: 'normal', preview: 'Aa' },
@@ -185,6 +188,16 @@ const FONT_OPTIONS = [
   { id: 'copperplate', name: 'Gravør', fontFamily: Platform.OS === 'ios' ? 'Copperplate' : 'serif', style: 'normal', preview: 'Aa' },
   { id: 'didot', name: 'Didot', fontFamily: Platform.OS === 'ios' ? 'Didot' : 'serif', style: 'italic', preview: 'Aa' },
   { id: 'papyrus', name: 'Papyrus', fontFamily: Platform.OS === 'ios' ? 'Papyrus' : 'fantasy', style: 'normal', preview: 'Aa' },
+];
+
+// Font size options for cover title
+const FONT_SIZE_OPTIONS = [
+  { id: 'xs', name: 'Mini', size: 18 },
+  { id: 'sm', name: 'Liten', size: 22 },
+  { id: 'md', name: 'Medium', size: 28 },
+  { id: 'lg', name: 'Stor', size: 34 },
+  { id: 'xl', name: 'Ekstra stor', size: 42 },
+  { id: 'xxl', name: 'Mega', size: 52 },
 ];
 
 // Mood options
