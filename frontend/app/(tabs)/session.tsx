@@ -417,6 +417,8 @@ export default function SessionScreen() {
     setThoughts('');
     setBodySensations('');
     setWhyFeelThisWay('');
+    setGratitude('');
+    setTodayHighlight('');
     setReflection('');
     setExercise(null);
   };
