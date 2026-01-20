@@ -1505,14 +1505,14 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingHorizontal: 10,
     paddingVertical: 20,
-    opacity: 0.15,
+    opacity: 0.25,
     zIndex: 0,
   },
   patternOverlaySymbol: {
-    fontSize: 20,
+    fontSize: 24,
     color: '#fff',
-    marginHorizontal: 8,
-    marginVertical: 10,
+    marginHorizontal: 6,
+    marginVertical: 12,
   },
   coverBorder: {
     flex: 1,
