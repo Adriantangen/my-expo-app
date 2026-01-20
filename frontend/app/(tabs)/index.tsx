@@ -262,30 +262,20 @@ export default function HomeScreen() {
 
   const fetchJournalStats = async () => {
     try {
-      // Fetch goals
-      const goalsRes = await fetch(`${BACKEND_URL}/api/goals`, {
-        headers: { Authorization: `Bearer ${token}` },
-      });
-      if (goalsRes.ok) {
-        const goals = await goalsRes.json();
-        setJournalStats(prev => ({
-          ...prev,
-          totalGoals: goals.length,
-          completedGoals: goals.filter((g: any) => g.completed).length,
-        }));
-      }
+      // Fetch goals from local storage
+      const goals = await LocalStorage.getGoals();
+      setJournalStats(prev => ({
+        ...prev,
+        totalGoals: goals.length,
+        completedGoals: goals.filter((g) => g.completed).length,
+      }));
 
-      // Fetch life entries
-      const lifeRes = await fetch(`${BACKEND_URL}/api/life`, {
-        headers: { Authorization: `Bearer ${token}` },
-      });
-      if (lifeRes.ok) {
-        const lifeEntries = await lifeRes.json();
-        setJournalStats(prev => ({
-          ...prev,
-          totalLifeEntries: lifeEntries.length,
-        }));
-      }
+      // Fetch life entries from local storage
+      const lifeEntries = await LocalStorage.getLifeEvents();
+      setJournalStats(prev => ({
+        ...prev,
+        totalLifeEntries: lifeEntries.length,
+      }));
     } catch (e) {
       console.log('Failed to fetch journal stats:', e);
     }
