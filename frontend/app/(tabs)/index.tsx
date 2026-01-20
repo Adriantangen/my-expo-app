@@ -86,7 +86,7 @@ interface JournalStats {
 export default function HomeScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { user, token } = useAuth();
+  const { user } = useLocalAuth();
   const { language } = useLanguage();
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
@@ -141,11 +141,11 @@ export default function HomeScreen() {
   useFocusEffect(
     useCallback(() => {
       loadAvatar();
-    }, [user?.user_id])
+    }, [user?.id])
   );
 
   const loadAvatar = async () => {
-    if (!user?.user_id) return;
+    if (!user?.id) return;
     try {
       // First check AsyncStorage (most up-to-date after selection)
       const savedAvatarUrl = await AsyncStorage.getItem(`avatar_url_${user.user_id}`);
