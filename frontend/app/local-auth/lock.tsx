@@ -470,6 +470,12 @@ const styles = StyleSheet.create({
     fontWeight: '600',
     color: '#333',
   },
+  biometricLabel: {
+    fontSize: 9,
+    color: '#4A7C59',
+    marginTop: 2,
+    fontWeight: '500',
+  },
   submitButton: {
     backgroundColor: '#4A7C59',
     borderRadius: 12,
