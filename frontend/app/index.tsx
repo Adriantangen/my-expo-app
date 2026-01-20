@@ -1,64 +1,35 @@
+/**
+ * Index - Entry point for Mindary
+ * Routes to setup, lock screen, or main app based on auth state
+ */
+
 import React, { useEffect } from 'react';
-import { View, ActivityIndicator, StyleSheet, Platform } from 'react-native';
+import { View, ActivityIndicator, StyleSheet } from 'react-native';
 import { useRouter } from 'expo-router';
-import { useAuth } from '../src/context/AuthContext';
-import * as Linking from 'expo-linking';
+import { useLocalAuth } from '../src/context/LocalAuthContext';
 
 export default function Index() {
-  const { user, isLoading, loginWithGoogle } = useAuth();
+  const { isLoading, isSetupComplete, isAuthenticated } = useLocalAuth();
   const router = useRouter();
 
   useEffect(() => {
-    // Handle deep link session_id on web
-    if (Platform.OS === 'web' && typeof window !== 'undefined') {
-      const hash = window.location.hash;
-      if (hash && hash.includes('session_id=')) {
-        handleGoogleCallback(hash.split('session_id=')[1]);
-        return;
-      }
-    }
-
-    // Handle deep link on mobile (cold start)
-    Linking.getInitialURL().then((url) => {
-      if (url) {
-        const sessionId = extractSessionId(url);
-        if (sessionId) {
-          handleGoogleCallback(sessionId);
-        }
-      }
-    });
-  }, []);
-
-  useEffect(() => {
     if (!isLoading) {
-      if (user) {
-        router.replace('/(tabs)');
+      if (!isSetupComplete) {
+        // First time user - show setup
+        router.replace('/local-auth/setup');
+      } else if (!isAuthenticated) {
+        // App is set up but locked - show lock screen
+        router.replace('/local-auth/lock');
       } else {
-        router.replace('/auth/login');
+        // Authenticated - go to main app
+        router.replace('/(tabs)');
       }
     }
-  }, [user, isLoading]);
-
-  const extractSessionId = (url: string): string | null => {
-    try {
-      const urlObj = new URL(url);
-      return urlObj.hash?.split('session_id=')[1] || urlObj.searchParams.get('session_id');
-    } catch {
-      return null;
-    }
-  };
-
-  const handleGoogleCallback = async (sessionId: string) => {
-    // This will be handled by AuthContext's loginWithGoogle flow
-    // Clear the URL hash
-    if (Platform.OS === 'web' && typeof window !== 'undefined') {
-      window.history.replaceState(null, '', window.location.pathname);
-    }
-  };
+  }, [isLoading, isSetupComplete, isAuthenticated]);
 
   return (
     <View style={styles.container}>
-      <ActivityIndicator size="large" color="#7c9a92" />
+      <ActivityIndicator size="large" color="#4A7C59" />
     </View>
   );
 }
@@ -66,8 +37,8 @@ export default function Index() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1a1f2e',
     justifyContent: 'center',
     alignItems: 'center',
+    backgroundColor: '#E8F5E9',
   },
 });
