@@ -281,27 +281,11 @@ export default function DiaryScreen() {
   // Load cover settings on mount
   useEffect(() => {
     loadCoverSettings();
-  }, [token]);
+  }, []);
 
   const loadCoverSettings = async () => {
     try {
-      // First try to load from backend
-      if (token) {
-        const response = await fetch(`${BACKEND_URL}/api/user/diary-settings`, {
-          headers: { Authorization: `Bearer ${token}` },
-        });
-        if (response.ok) {
-          const data = await response.json();
-          if (data.cover_color) setCoverColor(data.cover_color);
-          if (data.cover_design) setCoverDesign(data.cover_design);
-          if (data.cover_decoration) setCoverDecoration(data.cover_decoration);
-          if (data.cover_font) setCoverFont(data.cover_font);
-          if (data.cover_font_size) setCoverFontSize(data.cover_font_size);
-          if (data.cover_pattern) setCoverPattern(data.cover_pattern);
-          return;
-        }
-      }
-      // Fallback to local storage
+      // Load from local storage only (no backend)
       const savedColor = await AsyncStorage.getItem('diaryCoverColor');
       const savedDesign = await AsyncStorage.getItem('diaryCoverDesign');
       const savedDecoration = await AsyncStorage.getItem('diaryCoverDecoration');
@@ -321,18 +305,7 @@ export default function DiaryScreen() {
 
   const saveCoverSettings = async (color: string, design: string, decoration: string, font: string, fontSize: string = coverFontSize, pattern: string = coverPattern) => {
     try {
-      // Save to backend
-      if (token) {
-        await fetch(`${BACKEND_URL}/api/user/diary-settings`, {
-          method: 'PUT',
-          headers: {
-            'Content-Type': 'application/json',
-            Authorization: `Bearer ${token}`,
-          },
-          body: JSON.stringify({ cover_color: color, cover_design: design, cover_decoration: decoration, cover_font: font, cover_font_size: fontSize, cover_pattern: pattern }),
-        });
-      }
-      // Also save locally as backup
+      // Save locally only (no backend)
       await AsyncStorage.setItem('diaryCoverColor', color);
       await AsyncStorage.setItem('diaryCoverDesign', design);
       await AsyncStorage.setItem('diaryCoverDecoration', decoration);
