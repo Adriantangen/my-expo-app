@@ -1,0 +1,393 @@
+/**
+ * Lock Screen - Låseskjerm for appen
+ * Krever biometri eller PIN for å låse opp
+ */
+
+import React, { useState, useEffect } from 'react';
+import {
+  View,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  StyleSheet,
+  Platform,
+  Alert,
+  Vibration,
+} from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { Ionicons } from '@expo/vector-icons';
+import { useLocalAuth } from '../../src/context/LocalAuthContext';
+import { LinearGradient } from 'expo-linear-gradient';
+import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
+import Animated, { 
+  useSharedValue, 
+  useAnimatedStyle, 
+  withSequence, 
+  withTiming,
+  withSpring 
+} from 'react-native-reanimated';
+
+export default function LockScreen() {
+  const { 
+    user, 
+    biometricAvailable, 
+    biometricEnabled,
+    authenticateWithBiometric, 
+    authenticateWithPin 
+  } = useLocalAuth();
+  
+  const [pin, setPin] = useState('');
+  const [error, setError] = useState('');
+  const [attempts, setAttempts] = useState(0);
+  const [locked, setLocked] = useState(false);
+  const [lockTimer, setLockTimer] = useState(0);
+
+  const [fontsLoaded] = useFonts({
+    AmaticSC_700Bold,
+  });
+
+  // Shake animation for wrong PIN
+  const shakeX = useSharedValue(0);
+  const animatedStyle = useAnimatedStyle(() => ({
+    transform: [{ translateX: shakeX.value }],
+  }));
+
+  // Try biometric on mount if available
+  useEffect(() => {
+    if (biometricEnabled && biometricAvailable) {
+      handleBiometric();
+    }
+  }, []);
+
+  // Countdown timer for lockout
+  useEffect(() => {
+    if (lockTimer > 0) {
+      const timer = setTimeout(() => {
+        setLockTimer(lockTimer - 1);
+      }, 1000);
+      return () => clearTimeout(timer);
+    } else if (lockTimer === 0 && locked) {
+      setLocked(false);
+      setAttempts(0);
+    }
+  }, [lockTimer, locked]);
+
+  const handleBiometric = async () => {
+    const success = await authenticateWithBiometric();
+    if (!success) {
+      // User cancelled or failed - show PIN input
+    }
+  };
+
+  const handlePinSubmit = async () => {
+    if (locked) return;
+    
+    if (pin.length < 4) {
+      setError('PIN-koden må være minst 4 siffer');
+      return;
+    }
+
+    const success = await authenticateWithPin(pin);
+    
+    if (success) {
+      setPin('');
+      setError('');
+      setAttempts(0);
+    } else {
+      // Wrong PIN
+      const newAttempts = attempts + 1;
+      setAttempts(newAttempts);
+      setPin('');
+      
+      // Shake animation
+      shakeX.value = withSequence(
+        withTiming(-10, { duration: 50 }),
+        withTiming(10, { duration: 50 }),
+        withTiming(-10, { duration: 50 }),
+        withTiming(10, { duration: 50 }),
+        withTiming(0, { duration: 50 })
+      );
+      
+      // Vibrate
+      if (Platform.OS !== 'web') {
+        Vibration.vibrate(200);
+      }
+      
+      // Lock after 5 failed attempts
+      if (newAttempts >= 5) {
+        setLocked(true);
+        setLockTimer(30); // 30 seconds lockout
+        setError('For mange forsøk. Prøv igjen om 30 sekunder.');
+      } else {
+        setError(`Feil PIN-kode. ${5 - newAttempts} forsøk igjen.`);
+      }
+    }
+  };
+
+  const handleNumberPress = (num: string) => {
+    if (locked || pin.length >= 6) return;
+    setPin(pin + num);
+    setError('');
+  };
+
+  const handleDelete = () => {
+    if (pin.length > 0) {
+      setPin(pin.slice(0, -1));
+    }
+  };
+
+  const renderPinDots = () => {
+    const dots = [];
+    for (let i = 0; i < 6; i++) {
+      dots.push(
+        <View 
+          key={i} 
+          style={[
+            styles.pinDot,
+            i < pin.length && styles.pinDotFilled,
+            error && styles.pinDotError,
+          ]} 
+        />
+      );
+    }
+    return dots;
+  };
+
+  const renderNumberPad = () => {
+    const numbers = [
+      ['1', '2', '3'],
+      ['4', '5', '6'],
+      ['7', '8', '9'],
+      ['bio', '0', 'del'],
+    ];
+
+    return numbers.map((row, rowIndex) => (
+      <View key={rowIndex} style={styles.numberRow}>
+        {row.map((item) => {
+          if (item === 'bio') {
+            return biometricEnabled && biometricAvailable ? (
+              <TouchableOpacity
+                key={item}
+                style={styles.numberButton}
+                onPress={handleBiometric}
+              >
+                <Ionicons name="finger-print" size={32} color="#4A7C59" />
+              </TouchableOpacity>
+            ) : (
+              <View key={item} style={styles.numberButtonEmpty} />
+            );
+          }
+          if (item === 'del') {
+            return (
+              <TouchableOpacity
+                key={item}
+                style={styles.numberButton}
+                onPress={handleDelete}
+                onLongPress={() => setPin('')}
+              >
+                <Ionicons name="backspace-outline" size={28} color="#666" />
+              </TouchableOpacity>
+            );
+          }
+          return (
+            <TouchableOpacity
+              key={item}
+              style={styles.numberButton}
+              onPress={() => handleNumberPress(item)}
+              disabled={locked}
+            >
+              <Text style={styles.numberText}>{item}</Text>
+            </TouchableOpacity>
+          );
+        })}
+      </View>
+    ));
+  };
+
+  return (
+    <LinearGradient
+      colors={['#E8F5E9', '#C8E6C9', '#A5D6A7']}
+      style={styles.gradient}
+    >
+      <SafeAreaView style={styles.container}>
+        {/* Header */}
+        <View style={styles.header}>
+          <Text style={styles.logo}>🌿</Text>
+          <Text style={[styles.appName, fontsLoaded && { fontFamily: 'AmaticSC_700Bold' }]}>
+            Mindary
+          </Text>
+          {user && (
+            <Text style={styles.greeting}>Hei, {user.name}!</Text>
+          )}
+        </View>
+
+        {/* PIN Display */}
+        <Animated.View style={[styles.pinContainer, animatedStyle]}>
+          <Text style={styles.pinLabel}>
+            {locked 
+              ? `Låst i ${lockTimer} sekunder` 
+              : 'Skriv inn PIN-kode'}
+          </Text>
+          <View style={styles.pinDots}>
+            {renderPinDots()}
+          </View>
+          {error ? (
+            <Text style={styles.errorText}>{error}</Text>
+          ) : null}
+        </Animated.View>
+
+        {/* Number Pad */}
+        <View style={styles.numberPad}>
+          {renderNumberPad()}
+        </View>
+
+        {/* Submit button (only needed if PIN is 4+ digits) */}
+        {pin.length >= 4 && !locked && (
+          <TouchableOpacity 
+            style={styles.submitButton}
+            onPress={handlePinSubmit}
+          >
+            <Text style={styles.submitButtonText}>Lås opp</Text>
+            <Ionicons name="lock-open" size={20} color="#fff" />
+          </TouchableOpacity>
+        )}
+
+        {/* Biometric prompt */}
+        {biometricEnabled && biometricAvailable && (
+          <TouchableOpacity 
+            style={styles.biometricHint}
+            onPress={handleBiometric}
+          >
+            <Ionicons name="finger-print" size={20} color="#4A7C59" />
+            <Text style={styles.biometricHintText}>
+              Trykk for å bruke {Platform.OS === 'ios' ? 'Face ID' : 'fingeravtrykk'}
+            </Text>
+          </TouchableOpacity>
+        )}
+      </SafeAreaView>
+    </LinearGradient>
+  );
+}
+
+const styles = StyleSheet.create({
+  gradient: {
+    flex: 1,
+  },
+  container: {
+    flex: 1,
+    padding: 24,
+  },
+  header: {
+    alignItems: 'center',
+    marginTop: 20,
+    marginBottom: 40,
+  },
+  logo: {
+    fontSize: 48,
+    marginBottom: 4,
+  },
+  appName: {
+    fontSize: 36,
+    color: '#2E7D32',
+    letterSpacing: 2,
+  },
+  greeting: {
+    fontSize: 16,
+    color: '#666',
+    marginTop: 8,
+  },
+  pinContainer: {
+    alignItems: 'center',
+    marginBottom: 40,
+  },
+  pinLabel: {
+    fontSize: 16,
+    color: '#666',
+    marginBottom: 16,
+  },
+  pinDots: {
+    flexDirection: 'row',
+    gap: 12,
+  },
+  pinDot: {
+    width: 16,
+    height: 16,
+    borderRadius: 8,
+    borderWidth: 2,
+    borderColor: '#4A7C59',
+    backgroundColor: 'transparent',
+  },
+  pinDotFilled: {
+    backgroundColor: '#4A7C59',
+  },
+  pinDotError: {
+    borderColor: '#E53935',
+    backgroundColor: '#E53935',
+  },
+  errorText: {
+    color: '#E53935',
+    fontSize: 14,
+    marginTop: 12,
+    textAlign: 'center',
+  },
+  numberPad: {
+    flex: 1,
+    justifyContent: 'center',
+    maxWidth: 300,
+    alignSelf: 'center',
+    width: '100%',
+  },
+  numberRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginBottom: 16,
+  },
+  numberButton: {
+    width: 72,
+    height: 72,
+    borderRadius: 36,
+    backgroundColor: '#fff',
+    justifyContent: 'center',
+    alignItems: 'center',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 3,
+  },
+  numberButtonEmpty: {
+    width: 72,
+    height: 72,
+  },
+  numberText: {
+    fontSize: 28,
+    fontWeight: '600',
+    color: '#333',
+  },
+  submitButton: {
+    backgroundColor: '#4A7C59',
+    borderRadius: 12,
+    padding: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    marginBottom: 16,
+  },
+  submitButtonText: {
+    color: '#fff',
+    fontSize: 16,
+    fontWeight: '600',
+  },
+  biometricHint: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    padding: 12,
+  },
+  biometricHintText: {
+    color: '#4A7C59',
+    fontSize: 14,
+  },
+});
