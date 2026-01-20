@@ -772,6 +772,7 @@ export default function DiaryScreen() {
             onPress={() => setCurrentView('calendar')}
             activeOpacity={0.9}
           >
+            {renderPatternOverlay()}
             {renderCoverContent()}
             {/* Book spine effect */}
             <View style={[styles.bookSpine, { backgroundColor: 'rgba(0,0,0,0.2)' }]} />
