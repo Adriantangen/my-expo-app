@@ -81,8 +81,8 @@ export default function LockScreen() {
 
   const handleBiometric = async () => {
     const success = await authenticateWithBiometric();
-    if (!success) {
-      // User cancelled or failed - show PIN input
+    if (success) {
+      router.replace('/(tabs)');
     }
   };
 
@@ -100,6 +100,7 @@ export default function LockScreen() {
       setPin('');
       setError('');
       setAttempts(0);
+      router.replace('/(tabs)');
     } else {
       // Wrong PIN
       const newAttempts = attempts + 1;
