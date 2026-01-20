@@ -241,45 +241,23 @@ export default function SetupScreen() {
     </View>
   );
 
-  const getQuestionText = (questionId: string) => {
-    return SECURITY_QUESTIONS.find(q => q.id === questionId)?.question || '';
-  };
-
-  const getAvailableQuestions = (excludeId: string) => {
-    return SECURITY_QUESTIONS.filter(q => q.id !== excludeId);
-  };
-
   const renderStep5 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>Sikkerhetsspørsmål</Text>
       <Text style={styles.stepSubtitle}>
-        Disse brukes hvis du glemmer PIN-koden din
+        Skriv inn to spørsmål som bare du vet svaret på. Disse brukes hvis du glemmer PIN-koden.
       </Text>
       
       {/* Spørsmål 1 */}
       <View style={styles.securityQuestionContainer}>
         <Text style={styles.questionLabel}>Spørsmål 1</Text>
-        <View style={styles.questionPicker}>
-          <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-            {SECURITY_QUESTIONS.filter(q => q.id !== selectedQuestion2).map((q) => (
-              <TouchableOpacity
-                key={q.id}
-                style={[
-                  styles.questionOption,
-                  selectedQuestion1 === q.id && styles.questionOptionSelected
-                ]}
-                onPress={() => setSelectedQuestion1(q.id)}
-              >
-                <Text style={[
-                  styles.questionOptionText,
-                  selectedQuestion1 === q.id && styles.questionOptionTextSelected
-                ]} numberOfLines={2}>
-                  {q.question}
-                </Text>
-              </TouchableOpacity>
-            ))}
-          </ScrollView>
-        </View>
+        <TextInput
+          style={styles.questionInput}
+          placeholder="Skriv inn ditt eget spørsmål..."
+          placeholderTextColor="#999"
+          value={customQuestion1}
+          onChangeText={setCustomQuestion1}
+        />
         <TextInput
           style={styles.answerInput}
           placeholder="Ditt svar..."
@@ -293,27 +271,13 @@ export default function SetupScreen() {
       {/* Spørsmål 2 */}
       <View style={styles.securityQuestionContainer}>
         <Text style={styles.questionLabel}>Spørsmål 2</Text>
-        <View style={styles.questionPicker}>
-          <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-            {SECURITY_QUESTIONS.filter(q => q.id !== selectedQuestion1).map((q) => (
-              <TouchableOpacity
-                key={q.id}
-                style={[
-                  styles.questionOption,
-                  selectedQuestion2 === q.id && styles.questionOptionSelected
-                ]}
-                onPress={() => setSelectedQuestion2(q.id)}
-              >
-                <Text style={[
-                  styles.questionOptionText,
-                  selectedQuestion2 === q.id && styles.questionOptionTextSelected
-                ]} numberOfLines={2}>
-                  {q.question}
-                </Text>
-              </TouchableOpacity>
-            ))}
-          </ScrollView>
-        </View>
+        <TextInput
+          style={styles.questionInput}
+          placeholder="Skriv inn ditt eget spørsmål..."
+          placeholderTextColor="#999"
+          value={customQuestion2}
+          onChangeText={setCustomQuestion2}
+        />
         <TextInput
           style={styles.answerInput}
           placeholder="Ditt svar..."
@@ -329,10 +293,10 @@ export default function SetupScreen() {
           styles.completeButton,
           pressed && styles.completeButtonPressed,
           loading && styles.completeButtonDisabled,
-          (!answer1.trim() || !answer2.trim()) && styles.completeButtonDisabled,
+          (!customQuestion1.trim() || !answer1.trim() || !customQuestion2.trim() || !answer2.trim()) && styles.completeButtonDisabled,
         ]}
         onPress={handleComplete}
-        disabled={loading || !answer1.trim() || !answer2.trim()}
+        disabled={loading || !customQuestion1.trim() || !answer1.trim() || !customQuestion2.trim() || !answer2.trim()}
       >
         {loading ? (
           <Text style={styles.completeButtonText}>Setter opp...</Text>
