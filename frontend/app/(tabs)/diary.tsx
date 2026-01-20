@@ -269,6 +269,7 @@ export default function DiaryScreen() {
   const [coverFont, setCoverFont] = useState(FONT_OPTIONS[0].id); // Default font for cover
   const [coverFontSize, setCoverFontSize] = useState(FONT_SIZE_OPTIONS[2].id); // Default medium size
   const [coverPattern, setCoverPattern] = useState(COVER_PATTERNS[0].id); // Default no pattern
+  const [coverTitlePosition, setCoverTitlePosition] = useState('center'); // Default center position
   const [showCoverCustomize, setShowCoverCustomize] = useState(false);
   
   // Write state
