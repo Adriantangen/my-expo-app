@@ -522,6 +522,40 @@ export default function SessionScreen() {
         );
       case 6:
         return (
+          <View style={styles.stepContent}>
+            <Text style={styles.stepQuestion}>🙏 Hva er du takknemlig for i dag?</Text>
+            <Text style={styles.stepSubtext}>Selv små ting teller - et smil, en god kopp kaffe, eller bare at du puster.</Text>
+            <TextInput
+              style={styles.textArea}
+              placeholder="Skriv ned 1-3 ting du setter pris på akkurat nå..."
+              placeholderTextColor={colors.text.tertiary}
+              value={gratitude}
+              onChangeText={setGratitude}
+              multiline
+              numberOfLines={5}
+              textAlignVertical="top"
+            />
+          </View>
+        );
+      case 7:
+        return (
+          <View style={styles.stepContent}>
+            <Text style={styles.stepQuestion}>✨ Hva var dagens høydepunkt?</Text>
+            <Text style={styles.stepSubtext}>Det kan være noe stort eller noe helt vanlig som ga deg glede.</Text>
+            <TextInput
+              style={styles.textArea}
+              placeholder="Beskriv et øyeblikk som gjorde dagen din litt bedre..."
+              placeholderTextColor={colors.text.tertiary}
+              value={todayHighlight}
+              onChangeText={setTodayHighlight}
+              multiline
+              numberOfLines={5}
+              textAlignVertical="top"
+            />
+          </View>
+        );
+      case 8:
+        return (
           <ScrollView style={styles.reflectionScroll} showsVerticalScrollIndicator={false}>
             <View style={styles.stepContent}>
               {/* Summary */}
@@ -540,6 +574,26 @@ export default function SessionScreen() {
                 </View>
                 <Text style={styles.summaryText} numberOfLines={3}>{howAreYou}</Text>
               </View>
+
+              {/* Gratitude */}
+              {gratitude.trim() && (
+                <>
+                  <Text style={styles.reflectionTitle}>🙏 Takknemlighet</Text>
+                  <View style={styles.gratitudeCard}>
+                    <Text style={styles.gratitudeText}>{gratitude}</Text>
+                  </View>
+                </>
+              )}
+
+              {/* Highlight */}
+              {todayHighlight.trim() && (
+                <>
+                  <Text style={styles.reflectionTitle}>✨ Dagens høydepunkt</Text>
+                  <View style={styles.highlightCard}>
+                    <Text style={styles.highlightText}>{todayHighlight}</Text>
+                  </View>
+                </>
+              )}
 
               {/* Reflection */}
               <Text style={styles.reflectionTitle}>💭 Refleksjon</Text>
