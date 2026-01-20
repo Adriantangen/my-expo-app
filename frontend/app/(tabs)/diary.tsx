@@ -711,13 +711,110 @@ export default function DiaryScreen() {
     const design = getCurrentDesign();
     const coverFontStyle = getCoverFontStyle();
     
-    // Render different cover designs
+    // Get border style based on design
+    const getBorderStyle = () => {
+      const baseColor = 'rgba(255,255,255,0.5)';
+      const borderWidth = design.borderWidth || 0;
+      
+      switch (design.borderStyle) {
+        case 'none':
+          return { borderWidth: 0 };
+        case 'solid':
+          return { 
+            borderWidth, 
+            borderColor: baseColor,
+            borderStyle: 'solid' as const,
+          };
+        case 'double':
+          return { 
+            borderWidth, 
+            borderColor: baseColor,
+            // Simuler dobbel ramme med to Views
+          };
+        case 'dashed':
+          return { 
+            borderWidth, 
+            borderColor: baseColor,
+            borderStyle: 'dashed' as const,
+          };
+        case 'dotted':
+          return { 
+            borderWidth, 
+            borderColor: baseColor,
+            borderStyle: 'dotted' as const,
+          };
+        case 'corners':
+        case 'ornate':
+        case 'elegant':
+        case 'vintage':
+          return { 
+            borderWidth, 
+            borderColor: baseColor,
+          };
+        case 'rounded':
+          return { 
+            borderWidth, 
+            borderColor: baseColor,
+            borderRadius: 15,
+          };
+        default:
+          return { borderWidth: 0 };
+      }
+    };
+    
+    // Check if design has decorative corners
+    const hasCorners = ['corners', 'cornersThick', 'ornate', 'elegant', 'vintage'].includes(design.borderStyle);
+    const isDouble = ['double', 'doubleThick'].includes(design.borderStyle);
+    
+    // Render the cover content with real borders
     const renderCoverContent = () => {
-      switch (design.id) {
-        case 'modern':
-          return (
+      const borderStyle = getBorderStyle();
+      
+      return (
+        <View style={[styles.coverFrameOuter, borderStyle]}>
+          {/* Double border inner frame */}
+          {isDouble && (
+            <View style={[styles.coverFrameInner, { borderWidth: design.borderWidth, borderColor: 'rgba(255,255,255,0.4)' }]} />
+          )}
+          
+          {/* Decorative corners */}
+          {hasCorners && (
             <>
-              <View style={styles.modernCoverContent}>
+              <View style={[styles.frameCorner, styles.frameCornerTL]} />
+              <View style={[styles.frameCorner, styles.frameCornerTR]} />
+              <View style={[styles.frameCorner, styles.frameCornerBL]} />
+              <View style={[styles.frameCorner, styles.frameCornerBR]} />
+            </>
+          )}
+          
+          {/* Title area */}
+          <View style={[
+            styles.coverTitleArea, 
+            coverTitlePosition === 'top' && styles.coverTitleAreaTop,
+            coverTitlePosition === 'center' && styles.coverTitleAreaCenter,
+            coverTitlePosition === 'bottom' && styles.coverTitleAreaBottom,
+          ]}>
+            <Text style={[styles.coverTitle, { color: 'rgba(255,255,255,0.95)' }, coverFontStyle]}>
+              {t('diary')}
+            </Text>
+            <View style={[styles.coverLine, { backgroundColor: 'rgba(255,255,255,0.4)' }]} />
+            <Text style={[styles.coverYear, { color: 'rgba(255,255,255,0.8)' }, coverFontStyle]}>
+              {new Date().getFullYear()}
+            </Text>
+          </View>
+          
+          {/* Decoration */}
+          <View style={[
+            styles.coverDecoration,
+            coverTitlePosition === 'bottom' && styles.coverDecorationTop,
+          ]}>
+            <Text style={[styles.coverDecorationText, { color: 'rgba(255,255,255,0.5)' }]}>
+              {getCoverDecoration()}
+            </Text>
+          </View>
+        </View>
+      );
+    };
                 <Text style={[styles.modernTitle, coverFontStyle]}>{t('diary').toUpperCase()}</Text>
                 <View style={styles.modernLine} />
                 <Text style={[styles.modernYear, coverFontStyle]}>{new Date().getFullYear()}</Text>
