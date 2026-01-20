@@ -99,16 +99,40 @@ const COVER_PATTERNS = [
 
 // Cover designs - different visual layouts for the cover
 const COVER_DESIGNS = [
+  // Klassiske stiler
   { id: 'classic', name: 'Klassisk', borderStyle: 'double', hasCorners: true, titlePosition: 'center' },
-  { id: 'modern', name: 'Moderne', borderStyle: 'none', hasCorners: false, titlePosition: 'top' },
   { id: 'vintage', name: 'Vintage', borderStyle: 'ornate', hasCorners: true, titlePosition: 'center' },
-  { id: 'minimal', name: 'Minimalistisk', borderStyle: 'thin', hasCorners: false, titlePosition: 'bottom' },
   { id: 'elegant', name: 'Elegant', borderStyle: 'gold', hasCorners: true, titlePosition: 'center' },
+  { id: 'antique', name: 'Antikk', borderStyle: 'antique', hasCorners: true, titlePosition: 'center' },
+  { id: 'royal', name: 'Kongelig', borderStyle: 'royal', hasCorners: true, titlePosition: 'center' },
+  // Moderne stiler
+  { id: 'modern', name: 'Moderne', borderStyle: 'none', hasCorners: false, titlePosition: 'top' },
+  { id: 'minimal', name: 'Minimalistisk', borderStyle: 'thin', hasCorners: false, titlePosition: 'bottom' },
+  { id: 'clean', name: 'Ren', borderStyle: 'single', hasCorners: false, titlePosition: 'center' },
+  { id: 'bold', name: 'Dristig', borderStyle: 'thick', hasCorners: false, titlePosition: 'center' },
+  // Romantiske stiler
   { id: 'romantic', name: 'Romantisk', borderStyle: 'hearts', hasCorners: false, titlePosition: 'center' },
-  { id: 'nature', name: 'Natur', borderStyle: 'leaves', hasCorners: false, titlePosition: 'center' },
-  { id: 'geometric', name: 'Geometrisk', borderStyle: 'geo', hasCorners: true, titlePosition: 'center' },
-  { id: 'stars', name: 'Stjerner', borderStyle: 'stars', hasCorners: false, titlePosition: 'center' },
   { id: 'floral', name: 'Blomster', borderStyle: 'floral', hasCorners: true, titlePosition: 'center' },
+  { id: 'lace', name: 'Blonde', borderStyle: 'lace', hasCorners: false, titlePosition: 'center' },
+  { id: 'ribbon', name: 'Sløyfe', borderStyle: 'ribbon', hasCorners: false, titlePosition: 'center' },
+  // Naturstiler
+  { id: 'nature', name: 'Natur', borderStyle: 'leaves', hasCorners: false, titlePosition: 'center' },
+  { id: 'botanical', name: 'Botanisk', borderStyle: 'botanical', hasCorners: true, titlePosition: 'center' },
+  { id: 'forest', name: 'Skog', borderStyle: 'forest', hasCorners: false, titlePosition: 'center' },
+  { id: 'ocean', name: 'Hav', borderStyle: 'waves', hasCorners: false, titlePosition: 'center' },
+  // Himmel & magiske stiler
+  { id: 'stars', name: 'Stjerner', borderStyle: 'stars', hasCorners: false, titlePosition: 'center' },
+  { id: 'celestial', name: 'Himmelsk', borderStyle: 'celestial', hasCorners: true, titlePosition: 'center' },
+  { id: 'moonlight', name: 'Månelys', borderStyle: 'moon', hasCorners: false, titlePosition: 'center' },
+  { id: 'aurora', name: 'Nordlys', borderStyle: 'aurora', hasCorners: false, titlePosition: 'center' },
+  // Geometriske stiler
+  { id: 'geometric', name: 'Geometrisk', borderStyle: 'geo', hasCorners: true, titlePosition: 'center' },
+  { id: 'artdeco', name: 'Art Deco', borderStyle: 'artdeco', hasCorners: true, titlePosition: 'center' },
+  { id: 'hexagon', name: 'Sekskant', borderStyle: 'hexagon', hasCorners: false, titlePosition: 'center' },
+  // Spesielle stiler
+  { id: 'fairytale', name: 'Eventyr', borderStyle: 'fairytale', hasCorners: true, titlePosition: 'center' },
+  { id: 'magic', name: 'Magi', borderStyle: 'magic', hasCorners: false, titlePosition: 'center' },
+  { id: 'dream', name: 'Drøm', borderStyle: 'dream', hasCorners: false, titlePosition: 'center' },
 ];
 
 // Decoration icons for the cover
