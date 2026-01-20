@@ -435,4 +435,13 @@ const styles = StyleSheet.create({
     color: '#4A7C59',
     fontSize: 14,
   },
+  forgotPin: {
+    marginTop: 16,
+    padding: 12,
+  },
+  forgotPinText: {
+    color: '#999',
+    fontSize: 14,
+    textDecorationLine: 'underline',
+  },
 });
