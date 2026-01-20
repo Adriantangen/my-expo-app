@@ -247,8 +247,8 @@ export default function LockScreen() {
       <View key={rowIndex} style={styles.numberRow}>
         {row.map((item) => {
           if (item === 'bio') {
-            // Show biometric button if available on device, regardless of whether enabled during setup
-            return biometricAvailable && biometricType !== 'none' ? (
+            // Show biometric button if available on device
+            return localBiometricAvailable && biometricType !== 'none' ? (
               <TouchableOpacity
                 key={item}
                 style={styles.numberButton}
