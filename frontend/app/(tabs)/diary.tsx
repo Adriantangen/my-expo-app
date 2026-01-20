@@ -833,9 +833,17 @@ export default function DiaryScreen() {
             styles.coverDecoration,
             coverTitlePosition === 'bottom' && styles.coverDecorationTop,
           ]}>
-            <Text style={[styles.coverDecorationText, { color: 'rgba(255,255,255,0.5)' }]}>
-              {getCoverDecoration()}
-            </Text>
+            {getCoverDecorationData().type === 'icon' ? (
+              <Ionicons 
+                name={getCoverDecorationData().value as any} 
+                size={48} 
+                color="rgba(255,255,255,0.5)" 
+              />
+            ) : (
+              <Text style={[styles.coverDecorationText, { color: 'rgba(255,255,255,0.5)' }]}>
+                {getCoverDecorationData().value}
+              </Text>
+            )}
           </View>
         </View>
       );
