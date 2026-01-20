@@ -48,10 +48,28 @@ export default function LockScreen() {
   const [attempts, setAttempts] = useState(0);
   const [locked, setLocked] = useState(false);
   const [lockTimer, setLockTimer] = useState(0);
+  const [biometricType, setBiometricType] = useState<'face' | 'fingerprint' | 'none'>('none');
 
   const [fontsLoaded] = useFonts({
     AmaticSC_700Bold,
   });
+
+  // Check biometric type on mount
+  useEffect(() => {
+    const checkBiometricType = async () => {
+      try {
+        const types = await LocalAuthentication.supportedAuthenticationTypesAsync();
+        if (types.includes(LocalAuthentication.AuthenticationType.FACIAL_RECOGNITION)) {
+          setBiometricType('face');
+        } else if (types.includes(LocalAuthentication.AuthenticationType.FINGERPRINT)) {
+          setBiometricType('fingerprint');
+        }
+      } catch (e) {
+        console.log('Failed to check biometric type:', e);
+      }
+    };
+    checkBiometricType();
+  }, []);
 
   // Shake animation for wrong PIN
   const shakeX = useSharedValue(0);
