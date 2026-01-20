@@ -407,9 +407,9 @@ export default function DiaryScreen() {
     return size ? size.size : FONT_SIZE_OPTIONS[2].size;
   };
 
-  const getCoverDecoration = () => {
+  const getCoverDecorationData = () => {
     const dec = COVER_DECORATIONS.find(d => d.id === coverDecoration);
-    return dec ? dec.decoration : '✿';
+    return dec || COVER_DECORATIONS[0];
   };
 
   const getCurrentDesign = () => {
