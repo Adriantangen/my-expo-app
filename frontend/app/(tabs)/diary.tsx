@@ -219,6 +219,7 @@ export default function DiaryScreen() {
   const [coverDesign, setCoverDesign] = useState(COVER_DESIGNS[0].id); // Default classic design
   const [coverDecoration, setCoverDecoration] = useState(COVER_DECORATIONS[0].id); // Default decoration
   const [coverFont, setCoverFont] = useState(FONT_OPTIONS[0].id); // Default font for cover
+  const [coverPattern, setCoverPattern] = useState(COVER_PATTERNS[0].id); // Default no pattern
   const [showCoverCustomize, setShowCoverCustomize] = useState(false);
   
   // Write state
