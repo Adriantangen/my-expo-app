@@ -356,15 +356,15 @@ export default function LockScreen() {
           {renderNumberPad()}
         </View>
 
-        {/* Biometric prompt */}
-        {biometricEnabled && biometricAvailable && (
+        {/* Biometric prompt - always show on mobile */}
+        {Platform.OS !== 'web' && (
           <TouchableOpacity 
             style={styles.biometricHint}
             onPress={handleBiometric}
           >
-            <Ionicons name="finger-print" size={20} color="#4A7C59" />
+            <Ionicons name={biometricType === 'face' ? 'scan' : 'finger-print'} size={24} color="#4A7C59" />
             <Text style={styles.biometricHintText}>
-              Trykk for å bruke {Platform.OS === 'ios' ? 'Face ID' : 'fingeravtrykk'}
+              Trykk for å bruke {biometricType === 'face' ? 'Face ID' : 'biometri'}
             </Text>
           </TouchableOpacity>
         )}
