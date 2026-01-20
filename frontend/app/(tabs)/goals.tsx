@@ -218,24 +218,49 @@ export default function GoalsScreen() {
       const goal = goals.find(g => g.id === goalId);
       if (!goal) return;
       
+      const isCompleting = !goal.completed;
+      
       const updatedGoal: LocalStorage.LocalGoal = {
         id: goal.id,
         title: goal.title,
         description: goal.description,
         category: goal.category,
-        completed: !goal.completed,
+        completed: isCompleting,
         targetDays: goal.durationDays,
         targetDate: goal.targetDate,
-        completedAt: !goal.completed ? new Date().toISOString() : undefined,
+        completedAt: isCompleting ? new Date().toISOString() : undefined,
         createdAt: goal.createdAt,
         updatedAt: new Date().toISOString(),
+        progress: isCompleting ? 100 : 0,
+        milestones: [],
       };
       
       await LocalStorage.saveGoal(updatedGoal);
       fetchGoals();
       
-      if (!goal.completed) {
-        Alert.alert('🎉 Gratulerer!', 'Du har fullført målet ditt!');
+      if (isCompleting) {
+        // Get personalized celebration
+        const celebration = getRandomCelebration(goal.category);
+        const cat = getCategoryInfo(goal.category);
+        
+        const fullMessage = celebration.categoryMessage 
+          ? `${celebration.message}\n\n${celebration.categoryMessage}`
+          : celebration.message;
+        
+        if (Platform.OS === 'web') {
+          window.alert(`${celebration.emoji} ${celebration.title}\n\n${fullMessage}`);
+        } else {
+          Alert.alert(
+            `${celebration.emoji} ${celebration.title}`,
+            fullMessage,
+            [
+              { 
+                text: 'Takk! 🙏', 
+                style: 'default',
+              }
+            ]
+          );
+        }
       }
     } catch (e) {
       console.log('Failed to toggle goal:', e);
