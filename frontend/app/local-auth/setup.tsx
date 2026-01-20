@@ -15,12 +15,16 @@ import {
   ScrollView,
   Switch,
   Alert,
+  Image,
+  Dimensions,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
+
+const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 export default function SetupScreen() {
   const { setupAccount, biometricAvailable } = useLocalAuth();
@@ -103,10 +107,10 @@ export default function SetupScreen() {
       <Text style={styles.stepTitle}>Velg PIN-kode</Text>
       <Text style={styles.stepSubtitle}>Brukes for å låse opp appen</Text>
       
-      <View style={styles.pinContainer}>
+      <View style={styles.pinInputWrapper}>
         <TextInput
           style={styles.pinInput}
-          placeholder="••••"
+          placeholder="• • • •"
           placeholderTextColor="#999"
           value={pin}
           onChangeText={setPin}
@@ -114,6 +118,7 @@ export default function SetupScreen() {
           secureTextEntry={!showPin}
           maxLength={6}
           autoFocus
+          textAlign="center"
         />
         <TouchableOpacity onPress={() => setShowPin(!showPin)} style={styles.eyeButton}>
           <Ionicons name={showPin ? 'eye-off' : 'eye'} size={24} color="#666" />
@@ -138,17 +143,20 @@ export default function SetupScreen() {
       <Text style={styles.stepTitle}>Bekreft PIN-kode</Text>
       <Text style={styles.stepSubtitle}>Skriv inn PIN-koden igjen</Text>
       
-      <TextInput
-        style={styles.pinInput}
-        placeholder="••••"
-        placeholderTextColor="#999"
-        value={confirmPin}
-        onChangeText={setConfirmPin}
-        keyboardType="numeric"
-        secureTextEntry
-        maxLength={6}
-        autoFocus
-      />
+      <View style={styles.pinInputWrapper}>
+        <TextInput
+          style={styles.pinInput}
+          placeholder="• • • •"
+          placeholderTextColor="#999"
+          value={confirmPin}
+          onChangeText={setConfirmPin}
+          keyboardType="numeric"
+          secureTextEntry
+          maxLength={6}
+          autoFocus
+          textAlign="center"
+        />
+      </View>
       
       <TouchableOpacity 
         style={[styles.nextButton, confirmPin.length < 4 && styles.nextButtonDisabled]}
@@ -218,10 +226,15 @@ export default function SetupScreen() {
           <ScrollView 
             contentContainerStyle={styles.scrollContent}
             showsVerticalScrollIndicator={false}
+            keyboardShouldPersistTaps="handled"
           >
-            {/* Logo */}
+            {/* Logo - Same as original app */}
             <View style={styles.logoContainer}>
-              <Text style={styles.logo}>🌿</Text>
+              <Image 
+                source={require('../../assets/images/icon.png')} 
+                style={styles.logoImage}
+                resizeMode="contain"
+              />
               <Text style={[styles.appName, fontsLoaded && { fontFamily: 'AmaticSC_700Bold' }]}>
                 Mindary
               </Text>
@@ -286,13 +299,15 @@ const styles = StyleSheet.create({
     flexGrow: 1,
     padding: 24,
     justifyContent: 'center',
+    alignItems: 'center',
   },
   logoContainer: {
     alignItems: 'center',
     marginBottom: 32,
   },
-  logo: {
-    fontSize: 64,
+  logoImage: {
+    width: 100,
+    height: 100,
     marginBottom: 8,
   },
   appName: {
@@ -323,11 +338,14 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
     borderRadius: 20,
     padding: 24,
+    width: SCREEN_WIDTH - 48,
+    maxWidth: 400,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.1,
     shadowRadius: 12,
     elevation: 5,
+    alignItems: 'center',
   },
   stepTitle: {
     fontSize: 24,
@@ -349,20 +367,23 @@ const styles = StyleSheet.create({
     fontSize: 18,
     textAlign: 'center',
     marginBottom: 24,
+    width: '100%',
   },
-  pinContainer: {
+  pinInputWrapper: {
     flexDirection: 'row',
     alignItems: 'center',
+    justifyContent: 'center',
     backgroundColor: '#F5F5F5',
     borderRadius: 12,
     marginBottom: 8,
+    width: '100%',
   },
   pinInput: {
     flex: 1,
     padding: 16,
-    fontSize: 24,
+    fontSize: 32,
+    letterSpacing: 12,
     textAlign: 'center',
-    letterSpacing: 8,
   },
   eyeButton: {
     padding: 16,
@@ -381,6 +402,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     gap: 8,
+    width: '100%',
   },
   nextButtonDisabled: {
     backgroundColor: '#ccc',
@@ -420,6 +442,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     gap: 8,
+    width: '100%',
   },
   completeButtonText: {
     color: '#fff',
@@ -447,6 +470,8 @@ const styles = StyleSheet.create({
     padding: 12,
     backgroundColor: 'rgba(255,255,255,0.5)',
     borderRadius: 12,
+    width: '100%',
+    maxWidth: 400,
   },
   privacyText: {
     fontSize: 12,
