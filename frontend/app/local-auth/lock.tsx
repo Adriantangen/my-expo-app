@@ -41,6 +41,7 @@ export default function LockScreen() {
     authenticateWithPin,
     resetAllData,
   } = useLocalAuth();
+  const router = useRouter();
   
   const [pin, setPin] = useState('');
   const [error, setError] = useState('');
