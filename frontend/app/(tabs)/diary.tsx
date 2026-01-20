@@ -799,8 +799,8 @@ export default function DiaryScreen() {
               </View>
 
               <ScrollView showsVerticalScrollIndicator={false}>
-                {/* Design selection with mini previews */}
-                <Text style={styles.customizeLabel}>Design</Text>
+                {/* 1. RAMME (Frame/Border design) */}
+                <Text style={styles.customizeLabel}>Ramme</Text>
                 <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.designScroll}>
                   {COVER_DESIGNS.map((d) => (
                     <TouchableOpacity
@@ -894,80 +894,7 @@ export default function DiaryScreen() {
                   ))}
                 </ScrollView>
 
-                {/* Color selection */}
-                <Text style={styles.customizeLabel}>Farge</Text>
-                <View style={styles.colorGrid}>
-                  {COVER_COLORS.map((c) => (
-                    <TouchableOpacity
-                      key={c.id}
-                      style={[
-                        styles.colorOption,
-                        { backgroundColor: c.color },
-                        coverColor === c.color && styles.colorOptionSelected,
-                      ]}
-                      onPress={() => handleCoverColorChange(c.color)}
-                    >
-                      {coverColor === c.color && (
-                        <Ionicons name="checkmark" size={20} color="#fff" />
-                      )}
-                    </TouchableOpacity>
-                  ))}
-                </View>
-
-                {/* Decoration selection */}
-                <Text style={styles.customizeLabel}>Dekorasjon</Text>
-                <View style={styles.styleGrid}>
-                  {COVER_DECORATIONS.map((s) => (
-                    <TouchableOpacity
-                      key={s.id}
-                      style={[
-                        styles.styleOption,
-                        coverDecoration === s.id && styles.styleOptionSelected,
-                      ]}
-                      onPress={() => handleCoverDecorationChange(s.id)}
-                    >
-                      <Text style={styles.styleDecoration}>{s.decoration}</Text>
-                      <Text style={[
-                        styles.styleName,
-                        coverDecoration === s.id && styles.styleNameSelected,
-                      ]}>{s.name}</Text>
-                    </TouchableOpacity>
-                  ))}
-                </View>
-
-                {/* Pattern selection */}
-                <Text style={styles.customizeLabel}>Mønster</Text>
-                <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.patternScroll}>
-                  {COVER_PATTERNS.map((p) => (
-                    <TouchableOpacity
-                      key={p.id}
-                      style={[
-                        styles.patternOption,
-                        { backgroundColor: coverColor },
-                        coverPattern === p.id && styles.patternOptionSelected,
-                      ]}
-                      onPress={() => handleCoverPatternChange(p.id)}
-                    >
-                      {p.pattern ? (
-                        <View style={styles.patternPreview}>
-                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
-                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
-                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
-                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
-                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
-                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
-                        </View>
-                      ) : (
-                        <View style={styles.patternPreviewNone}>
-                          <Ionicons name="close" size={20} color="rgba(255,255,255,0.5)" />
-                        </View>
-                      )}
-                      <Text style={styles.patternName}>{p.name}</Text>
-                    </TouchableOpacity>
-                  ))}
-                </ScrollView>
-
-                {/* Font selection for cover */}
+                {/* 2. SKRIFTTYPE (Font) */}
                 <Text style={styles.customizeLabel}>Skrifttype</Text>
                 <ScrollView 
                   horizontal 
@@ -1002,6 +929,82 @@ export default function DiaryScreen() {
                     </TouchableOpacity>
                   ))}
                 </ScrollView>
+
+                {/* 3. MØNSTER (Pattern - covers entire background) */}
+                <Text style={styles.customizeLabel}>Mønster</Text>
+                <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.patternScroll}>
+                  {COVER_PATTERNS.map((p) => (
+                    <TouchableOpacity
+                      key={p.id}
+                      style={[
+                        styles.patternOption,
+                        { backgroundColor: coverColor },
+                        coverPattern === p.id && styles.patternOptionSelected,
+                      ]}
+                      onPress={() => handleCoverPatternChange(p.id)}
+                    >
+                      {p.pattern ? (
+                        <View style={styles.patternPreview}>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                          <Text style={styles.patternSymbol}>{p.pattern}</Text>
+                        </View>
+                      ) : (
+                        <View style={styles.patternPreviewNone}>
+                          <Ionicons name="close" size={20} color="rgba(255,255,255,0.5)" />
+                        </View>
+                      )}
+                      <Text style={styles.patternName}>{p.name}</Text>
+                    </TouchableOpacity>
+                  ))}
+                </ScrollView>
+
+                {/* 4. DEKOR (Decoration icon) */}
+                <Text style={styles.customizeLabel}>Dekor</Text>
+                <View style={styles.styleGrid}>
+                  {COVER_DECORATIONS.map((s) => (
+                    <TouchableOpacity
+                      key={s.id}
+                      style={[
+                        styles.styleOption,
+                        coverDecoration === s.id && styles.styleOptionSelected,
+                      ]}
+                      onPress={() => handleCoverDecorationChange(s.id)}
+                    >
+                      <Text style={styles.styleDecoration}>{s.decoration}</Text>
+                      <Text style={[
+                        styles.styleName,
+                        coverDecoration === s.id && styles.styleNameSelected,
+                      ]}>{s.name}</Text>
+                    </TouchableOpacity>
+                  ))}
+                </View>
+
+                {/* 5. FARGE (Color) */}
+                <Text style={styles.customizeLabel}>Farge</Text>
+                <View style={styles.colorGrid}>
+                  {COVER_COLORS.map((c) => (
+                    <TouchableOpacity
+                      key={c.id}
+                      style={[
+                        styles.colorOption,
+                        { backgroundColor: c.color },
+                        coverColor === c.color && styles.colorOptionSelected,
+                      ]}
+                      onPress={() => handleCoverColorChange(c.color)}
+                    >
+                      {coverColor === c.color && (
+                        <Ionicons name="checkmark" size={20} color="#fff" />
+                      )}
+                    </TouchableOpacity>
+                  ))}
+                </View>
               </ScrollView>
             </View>
           </View>
