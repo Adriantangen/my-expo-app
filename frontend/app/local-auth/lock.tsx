@@ -393,33 +393,206 @@ export default function LockScreen() {
     </LinearGradient>
   );
 
+  // Security questions mapping
+  const SECURITY_QUESTIONS_MAP: Record<string, string> = {
+    pet: 'Hva het ditt første kjæledyr?',
+    city: 'Hvilken by ble du født i?',
+    school: 'Hva het din barneskole?',
+    friend: 'Hva heter din beste barndomsvenn?',
+    movie: 'Hva er din favorittfilm?',
+    food: 'Hva er din favorittmat?',
+  };
+
   async function handleForgotPin() {
-    if (Platform.OS === 'web') {
-      if (window.confirm('Dette vil slette all data og la deg starte på nytt. Er du sikker?')) {
-        // Clear all local storage
-        localStorage.clear();
-        window.location.reload();
-      }
+    // Check if security questions exist
+    const questions = await getSecurityQuestions();
+    if (questions) {
+      setSecurityQuestions(questions);
+      setShowForgotPin(true);
+      setForgotPinStep(1);
+      setForgotPinError('');
     } else {
-      Alert.alert(
-        'Tilbakestill app',
-        'Dette vil slette all data og la deg starte på nytt. Er du sikker?',
-        [
-          { text: 'Avbryt', style: 'cancel' },
-          { 
-            text: 'Tilbakestill', 
-            style: 'destructive',
-            onPress: async () => {
-              await resetAllData();
-            }
-          },
-        ]
-      );
+      // No security questions - fall back to reset
+      if (Platform.OS === 'web') {
+        if (window.confirm('Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data. Er du sikker?')) {
+          localStorage.clear();
+          window.location.reload();
+        }
+      } else {
+        Alert.alert(
+          'Tilbakestill app',
+          'Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data og la deg starte på nytt. Er du sikker?',
+          [
+            { text: 'Avbryt', style: 'cancel' },
+            { 
+              text: 'Tilbakestill', 
+              style: 'destructive',
+              onPress: async () => {
+                await resetAllData();
+              }
+            },
+          ]
+        );
+      }
     }
   }
-}
 
-const styles = StyleSheet.create({
+  const handleVerifySecurityAnswers = async () => {
+    setForgotPinError('');
+    const isValid = await verifySecurityAnswers(securityAnswer1, securityAnswer2);
+    if (isValid) {
+      setForgotPinStep(2);
+    } else {
+      setForgotPinError('Svarene er ikke riktige. Prøv igjen.');
+    }
+  };
+
+  const handleSetNewPin = async () => {
+    if (newPin.length !== 6) {
+      setForgotPinError('PIN-koden må være 6 siffer');
+      return;
+    }
+    if (newPin !== confirmNewPin) {
+      setForgotPinError('PIN-kodene stemmer ikke overens');
+      return;
+    }
+    
+    try {
+      await resetPinWithSecurity(newPin);
+      setShowForgotPin(false);
+      setSecurityAnswer1('');
+      setSecurityAnswer2('');
+      setNewPin('');
+      setConfirmNewPin('');
+      Alert.alert('Suksess', 'Din PIN-kode er nå oppdatert!');
+    } catch (error) {
+      setForgotPinError('Kunne ikke oppdatere PIN-koden. Prøv igjen.');
+    }
+  };
+
+  const renderForgotPinModal = () => (
+    <Modal
+      visible={showForgotPin}
+      animationType="slide"
+      presentationStyle="pageSheet"
+      onRequestClose={() => setShowForgotPin(false)}
+    >
+      <SafeAreaView style={styles.modalContainer}>
+        <View style={styles.modalHeader}>
+          <TouchableOpacity onPress={() => setShowForgotPin(false)}>
+            <Ionicons name="close" size={24} color="#333" />
+          </TouchableOpacity>
+          <Text style={styles.modalTitle}>
+            {forgotPinStep === 1 ? 'Gjenopprett PIN' : 'Ny PIN-kode'}
+          </Text>
+          <View style={{ width: 24 }} />
+        </View>
+
+        <ScrollView style={styles.modalContent} contentContainerStyle={styles.modalContentInner}>
+          {forgotPinStep === 1 ? (
+            <>
+              <Text style={styles.modalDescription}>
+                Svar på sikkerhetsspørsmålene dine for å tilbakestille PIN-koden.
+              </Text>
+              
+              {securityQuestions && (
+                <>
+                  <View style={styles.securityQuestionBlock}>
+                    <Text style={styles.securityQuestionLabel}>
+                      {SECURITY_QUESTIONS_MAP[securityQuestions.q1]}
+                    </Text>
+                    <TextInput
+                      style={styles.securityAnswerInput}
+                      placeholder="Ditt svar"
+                      placeholderTextColor="#999"
+                      value={securityAnswer1}
+                      onChangeText={setSecurityAnswer1}
+                      autoCapitalize="none"
+                    />
+                  </View>
+
+                  <View style={styles.securityQuestionBlock}>
+                    <Text style={styles.securityQuestionLabel}>
+                      {SECURITY_QUESTIONS_MAP[securityQuestions.q2]}
+                    </Text>
+                    <TextInput
+                      style={styles.securityAnswerInput}
+                      placeholder="Ditt svar"
+                      placeholderTextColor="#999"
+                      value={securityAnswer2}
+                      onChangeText={setSecurityAnswer2}
+                      autoCapitalize="none"
+                    />
+                  </View>
+                </>
+              )}
+
+              {forgotPinError ? (
+                <Text style={styles.forgotPinErrorText}>{forgotPinError}</Text>
+              ) : null}
+
+              <TouchableOpacity 
+                style={[styles.verifyButton, (!securityAnswer1 || !securityAnswer2) && styles.verifyButtonDisabled]}
+                onPress={handleVerifySecurityAnswers}
+                disabled={!securityAnswer1 || !securityAnswer2}
+              >
+                <Text style={styles.verifyButtonText}>Bekreft svar</Text>
+              </TouchableOpacity>
+            </>
+          ) : (
+            <>
+              <Text style={styles.modalDescription}>
+                Flott! Nå kan du sette en ny 6-sifret PIN-kode.
+              </Text>
+              
+              <View style={styles.securityQuestionBlock}>
+                <Text style={styles.securityQuestionLabel}>Ny PIN-kode</Text>
+                <TextInput
+                  style={styles.securityAnswerInput}
+                  placeholder="6 siffer"
+                  placeholderTextColor="#999"
+                  value={newPin}
+                  onChangeText={(text) => setNewPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
+                  keyboardType="number-pad"
+                  maxLength={6}
+                  secureTextEntry
+                />
+              </View>
+
+              <View style={styles.securityQuestionBlock}>
+                <Text style={styles.securityQuestionLabel}>Bekreft PIN-kode</Text>
+                <TextInput
+                  style={styles.securityAnswerInput}
+                  placeholder="Gjenta PIN-koden"
+                  placeholderTextColor="#999"
+                  value={confirmNewPin}
+                  onChangeText={(text) => setConfirmNewPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
+                  keyboardType="number-pad"
+                  maxLength={6}
+                  secureTextEntry
+                />
+              </View>
+
+              {forgotPinError ? (
+                <Text style={styles.forgotPinErrorText}>{forgotPinError}</Text>
+              ) : null}
+
+              <TouchableOpacity 
+                style={[styles.verifyButton, (newPin.length !== 6 || confirmNewPin.length !== 6) && styles.verifyButtonDisabled]}
+                onPress={handleSetNewPin}
+                disabled={newPin.length !== 6 || confirmNewPin.length !== 6}
+              >
+                <Text style={styles.verifyButtonText}>Lagre ny PIN</Text>
+              </TouchableOpacity>
+            </>
+          )}
+        </ScrollView>
+      </SafeAreaView>
+    </Modal>
+  );
+
+  return (
+    <LinearGradient
   gradient: {
     flex: 1,
   },
