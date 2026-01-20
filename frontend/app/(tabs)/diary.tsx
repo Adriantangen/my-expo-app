@@ -243,7 +243,7 @@ type ViewState = 'cover' | 'calendar' | 'write' | 'view';
 
 export default function DiaryScreen() {
   const { t, i18n } = useTranslation();
-  const { token } = useAuth();
+  const { user } = useLocalAuth();
   
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
   const [loading, setLoading] = useState(true);

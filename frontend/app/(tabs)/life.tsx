@@ -138,7 +138,7 @@ const LIFE_AREAS: LifeArea[] = [
 
 export default function LifeScreen() {
   const { t } = useTranslation();
-  const { token } = useAuth();
+  const { user } = useLocalAuth();
   
   const [lifeEntries, setLifeEntries] = useState<Record<string, { entry: string; updated_at: string }>>({});
   const [selectedArea, setSelectedArea] = useState<LifeArea | null>(null);

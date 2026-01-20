@@ -36,7 +36,7 @@ interface GameProgressData {
 export default function GamesScreen() {
   const { t, i18n } = useTranslation();
   const router = useRouter();
-  const { token } = useAuth();
+  const { user } = useLocalAuth();
   
   const currentLanguage = i18n.language || 'no';
   

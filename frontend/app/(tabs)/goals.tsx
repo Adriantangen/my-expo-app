@@ -85,7 +85,7 @@ interface Badge {
 
 export default function GoalsScreen() {
   const { t } = useTranslation();
-  const { token } = useAuth();
+  const { user } = useLocalAuth();
   const [goals, setGoals] = useState<Goal[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [showAddModal, setShowAddModal] = useState(false);

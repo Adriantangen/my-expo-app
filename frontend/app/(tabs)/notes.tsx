@@ -30,7 +30,7 @@ interface DiaryEntry {
 export default function NotesScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { token } = useAuth();
+  const { user } = useLocalAuth();
   const { language } = useLanguage();
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
   const [searchQuery, setSearchQuery] = useState('');
