@@ -357,11 +357,10 @@ export default function DiaryScreen() {
     const pattern = getCurrentPattern();
     if (!pattern.pattern) return null;
     
-    // Create a dense grid of pattern symbols to cover entire background
-    const rows = 18;
-    const cols = 10;
+    // Create a very dense grid of pattern symbols to cover entire background
+    const totalSymbols = 200;
     const symbols = [];
-    for (let i = 0; i < rows * cols; i++) {
+    for (let i = 0; i < totalSymbols; i++) {
       symbols.push(
         <Text key={i} style={styles.patternOverlaySymbol}>
           {pattern.pattern}
