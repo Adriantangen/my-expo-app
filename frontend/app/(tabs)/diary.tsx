@@ -93,32 +93,22 @@ const COVER_PATTERNS = [
   // Bølger & kurver
   { id: 'waves', name: 'Bølger', pattern: '〰' },
   { id: 'swirl', name: 'Virvler', pattern: '❂' },
-  { id: 'spiral', name: 'Spiral', pattern: '๑' },
   // Romantisk
   { id: 'hearts', name: 'Hjerter', pattern: '♡' },
-  { id: 'kisses', name: 'Kyss', pattern: '✗' },
-  { id: 'love', name: 'Kjærlighet', pattern: '❤' },
   // Natur
   { id: 'flowers', name: 'Blomster', pattern: '✿' },
-  { id: 'leaves', name: 'Blader', pattern: '🌿' },
   { id: 'petals', name: 'Kronblader', pattern: '❀' },
   { id: 'vines', name: 'Slynger', pattern: '❧' },
   // Himmel
   { id: 'stars', name: 'Stjerner', pattern: '✦' },
-  { id: 'sparkles', name: 'Gnister', pattern: '✨' },
-  { id: 'moons', name: 'Måner', pattern: '☽' },
-  { id: 'suns', name: 'Soler', pattern: '☀' },
+  { id: 'sparkles', name: 'Gnister', pattern: '✧' },
   // Geometrisk
   { id: 'diamonds', name: 'Diamanter', pattern: '◇' },
   { id: 'circles', name: 'Sirkler', pattern: '○' },
   { id: 'triangles', name: 'Trekanter', pattern: '△' },
   { id: 'squares', name: 'Firkanter', pattern: '□' },
-  { id: 'hexagons', name: 'Sekskanter', pattern: '⬡' },
   // Spesielle
-  { id: 'confetti', name: 'Konfetti', pattern: '✴' },
   { id: 'snowflakes', name: 'Snøfnugg', pattern: '❄' },
-  { id: 'butterflies', name: 'Sommerfugler', pattern: '🦋' },
-  { id: 'feathers', name: 'Fjær', pattern: '🪶' },
 ];
 
 // Cover designs - different visual layouts for the cover
