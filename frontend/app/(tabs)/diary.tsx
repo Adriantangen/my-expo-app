@@ -111,42 +111,31 @@ const COVER_PATTERNS = [
   { id: 'snowflakes', name: 'Snøfnugg', pattern: '❄' },
 ];
 
-// Cover designs - different visual layouts for the cover
+// Cover designs - ekte rammer rundt kantene
 const COVER_DESIGNS = [
-  // Klassiske stiler
-  { id: 'classic', name: 'Klassisk', borderStyle: 'double', hasCorners: true, titlePosition: 'center' },
-  { id: 'vintage', name: 'Vintage', borderStyle: 'ornate', hasCorners: true, titlePosition: 'center' },
-  { id: 'elegant', name: 'Elegant', borderStyle: 'gold', hasCorners: true, titlePosition: 'center' },
-  { id: 'antique', name: 'Antikk', borderStyle: 'antique', hasCorners: true, titlePosition: 'center' },
-  { id: 'royal', name: 'Kongelig', borderStyle: 'royal', hasCorners: true, titlePosition: 'center' },
-  // Moderne stiler
-  { id: 'modern', name: 'Moderne', borderStyle: 'none', hasCorners: false, titlePosition: 'top' },
-  { id: 'minimal', name: 'Minimalistisk', borderStyle: 'thin', hasCorners: false, titlePosition: 'bottom' },
-  { id: 'clean', name: 'Ren', borderStyle: 'single', hasCorners: false, titlePosition: 'center' },
-  { id: 'bold', name: 'Dristig', borderStyle: 'thick', hasCorners: false, titlePosition: 'center' },
-  // Romantiske stiler
-  { id: 'romantic', name: 'Romantisk', borderStyle: 'hearts', hasCorners: false, titlePosition: 'center' },
-  { id: 'floral', name: 'Blomster', borderStyle: 'floral', hasCorners: true, titlePosition: 'center' },
-  { id: 'lace', name: 'Blonde', borderStyle: 'lace', hasCorners: false, titlePosition: 'center' },
-  { id: 'ribbon', name: 'Sløyfe', borderStyle: 'ribbon', hasCorners: false, titlePosition: 'center' },
-  // Naturstiler
-  { id: 'nature', name: 'Natur', borderStyle: 'leaves', hasCorners: false, titlePosition: 'center' },
-  { id: 'botanical', name: 'Botanisk', borderStyle: 'botanical', hasCorners: true, titlePosition: 'center' },
-  { id: 'forest', name: 'Skog', borderStyle: 'forest', hasCorners: false, titlePosition: 'center' },
-  { id: 'ocean', name: 'Hav', borderStyle: 'waves', hasCorners: false, titlePosition: 'center' },
-  // Himmel & magiske stiler
-  { id: 'stars', name: 'Stjerner', borderStyle: 'stars', hasCorners: false, titlePosition: 'center' },
-  { id: 'celestial', name: 'Himmelsk', borderStyle: 'celestial', hasCorners: true, titlePosition: 'center' },
-  { id: 'moonlight', name: 'Månelys', borderStyle: 'moon', hasCorners: false, titlePosition: 'center' },
-  { id: 'aurora', name: 'Nordlys', borderStyle: 'aurora', hasCorners: false, titlePosition: 'center' },
-  // Geometriske stiler
-  { id: 'geometric', name: 'Geometrisk', borderStyle: 'geo', hasCorners: true, titlePosition: 'center' },
-  { id: 'artdeco', name: 'Art Deco', borderStyle: 'artdeco', hasCorners: true, titlePosition: 'center' },
-  { id: 'hexagon', name: 'Sekskant', borderStyle: 'hexagon', hasCorners: false, titlePosition: 'center' },
-  // Spesielle stiler
-  { id: 'fairytale', name: 'Eventyr', borderStyle: 'fairytale', hasCorners: true, titlePosition: 'center' },
-  { id: 'magic', name: 'Magi', borderStyle: 'magic', hasCorners: false, titlePosition: 'center' },
-  { id: 'dream', name: 'Drøm', borderStyle: 'dream', hasCorners: false, titlePosition: 'center' },
+  // Ingen ramme
+  { id: 'none', name: 'Ingen ramme', borderWidth: 0, borderStyle: 'none' },
+  // Enkle rammer
+  { id: 'thin', name: 'Tynn', borderWidth: 1, borderStyle: 'solid' },
+  { id: 'medium', name: 'Medium', borderWidth: 2, borderStyle: 'solid' },
+  { id: 'thick', name: 'Tykk', borderWidth: 4, borderStyle: 'solid' },
+  { id: 'bold', name: 'Bred', borderWidth: 6, borderStyle: 'solid' },
+  // Doble rammer
+  { id: 'double', name: 'Dobbel', borderWidth: 2, borderStyle: 'double' },
+  { id: 'doubleThick', name: 'Dobbel tykk', borderWidth: 4, borderStyle: 'double' },
+  // Stiplet/prikket
+  { id: 'dashed', name: 'Stiplet', borderWidth: 2, borderStyle: 'dashed' },
+  { id: 'dotted', name: 'Prikket', borderWidth: 2, borderStyle: 'dotted' },
+  // Med hjørner
+  { id: 'corners', name: 'Med hjørner', borderWidth: 2, borderStyle: 'corners' },
+  { id: 'cornersThick', name: 'Tykke hjørner', borderWidth: 4, borderStyle: 'corners' },
+  // Dekorative
+  { id: 'ornate', name: 'Ornament', borderWidth: 3, borderStyle: 'ornate' },
+  { id: 'elegant', name: 'Elegant', borderWidth: 2, borderStyle: 'elegant' },
+  { id: 'vintage', name: 'Vintage', borderWidth: 3, borderStyle: 'vintage' },
+  // Avrundede
+  { id: 'rounded', name: 'Avrundet', borderWidth: 2, borderStyle: 'rounded' },
+  { id: 'roundedThick', name: 'Avrundet tykk', borderWidth: 4, borderStyle: 'rounded' },
 ];
 
 // Decoration icons for the cover (kun enkle symboler, ingen fargerike emojier)
