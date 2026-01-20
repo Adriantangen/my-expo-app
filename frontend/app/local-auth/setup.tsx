@@ -613,6 +613,49 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: '600',
   },
+  // Security question styles
+  securityQuestionContainer: {
+    marginBottom: 20,
+    width: '100%',
+  },
+  questionLabel: {
+    fontSize: 14,
+    fontWeight: '600',
+    color: '#333',
+    marginBottom: 8,
+  },
+  questionPicker: {
+    marginBottom: 10,
+  },
+  questionOption: {
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    backgroundColor: '#F5F5F5',
+    borderRadius: 10,
+    marginRight: 8,
+    borderWidth: 2,
+    borderColor: 'transparent',
+    maxWidth: 150,
+  },
+  questionOptionSelected: {
+    backgroundColor: '#E8F5E9',
+    borderColor: '#4A7C59',
+  },
+  questionOptionText: {
+    fontSize: 12,
+    color: '#666',
+  },
+  questionOptionTextSelected: {
+    color: '#2E7D32',
+    fontWeight: '600',
+  },
+  answerInput: {
+    backgroundColor: '#F5F5F5',
+    borderRadius: 10,
+    padding: 14,
+    fontSize: 16,
+    color: '#333',
+  },
   backButton: {
     flexDirection: 'row',
     alignItems: 'center',
