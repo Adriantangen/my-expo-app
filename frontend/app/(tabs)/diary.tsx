@@ -48,6 +48,14 @@ const COVER_COLORS = [
   { id: 'brown', color: '#5D4037', name: 'Brun' },
   { id: 'forest', color: '#228B22', name: 'Skoggrønn' },
   { id: 'black', color: '#1A1A1A', name: 'Sort' },
+  // Neutral & beige tones
+  { id: 'beige', color: '#C8B896', name: 'Beige' },
+  { id: 'cream', color: '#E8DCC4', name: 'Krem' },
+  { id: 'sand', color: '#C2A66B', name: 'Sand' },
+  { id: 'taupe', color: '#8B7E74', name: 'Taupe' },
+  { id: 'ivory', color: '#D4C9B0', name: 'Elfenben' },
+  { id: 'latte', color: '#A67B5B', name: 'Latte' },
+  { id: 'mocha', color: '#7B6455', name: 'Mokka' },
   // Rich colors
   { id: 'purple', color: '#4A235A', name: 'Lilla' },
   { id: 'teal', color: '#1A5F5A', name: 'Turkis' },
@@ -60,12 +68,34 @@ const COVER_COLORS = [
   { id: 'caramel', color: '#8B6914', name: 'Karamell' },
   { id: 'wine', color: '#5E2750', name: 'Vin' },
   { id: 'coral', color: '#CD5C5C', name: 'Korall' },
+  // Soft pastels
+  { id: 'blush', color: '#D4A5A5', name: 'Blush' },
+  { id: 'lavender', color: '#9B8AA5', name: 'Lavendel' },
+  { id: 'mint', color: '#7BA893', name: 'Mynte' },
+  { id: 'peach', color: '#DEBB9B', name: 'Fersken' },
+  { id: 'dustyrose', color: '#C9A9A6', name: 'Gammelrosa' },
   // Cool colors
   { id: 'slate', color: '#4A5568', name: 'Skifergrå' },
   { id: 'ocean', color: '#2E4A62', name: 'Hav' },
   { id: 'plum', color: '#6B3A6B', name: 'Plomme' },
   { id: 'sage', color: '#4A6741', name: 'Salvie' },
   { id: 'charcoal', color: '#36454F', name: 'Kull' },
+];
+
+// Background patterns for the cover
+const COVER_PATTERNS = [
+  { id: 'none', name: 'Ingen', pattern: null },
+  { id: 'dots', name: 'Prikker', pattern: '•' },
+  { id: 'lines', name: 'Linjer', pattern: '─' },
+  { id: 'grid', name: 'Rutenett', pattern: '▦' },
+  { id: 'diagonal', name: 'Diagonal', pattern: '╱' },
+  { id: 'waves', name: 'Bølger', pattern: '〰' },
+  { id: 'hearts', name: 'Hjerter', pattern: '♡' },
+  { id: 'stars', name: 'Stjerner', pattern: '✦' },
+  { id: 'flowers', name: 'Blomster', pattern: '✿' },
+  { id: 'leaves', name: 'Blader', pattern: '🌿' },
+  { id: 'diamonds', name: 'Diamanter', pattern: '◇' },
+  { id: 'circles', name: 'Sirkler', pattern: '○' },
 ];
 
 // Cover designs - different visual layouts for the cover
