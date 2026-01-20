@@ -19,7 +19,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
-import { useAuth } from '../../src/context/AuthContext';
+import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
 import { LANGUAGES } from '../../src/i18n/translations';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';

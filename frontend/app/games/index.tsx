@@ -15,7 +15,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
 import { GAME_CATEGORIES, getRandomQuestions, GameQuestion, GameCategory, shuffleArray, getQuestionsForLanguage } from '../../src/data/gameQuestions';
-import { useAuth } from '../../src/context/AuthContext';
+import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import Constants from 'expo-constants';
 
 const EXPO_BACKEND_URL = Constants.expoConfig?.extra?.EXPO_PUBLIC_BACKEND_URL || process.env.EXPO_PUBLIC_BACKEND_URL || '';
