@@ -457,6 +457,14 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 8,
     width: '100%',
+    cursor: 'pointer',
+  },
+  completeButtonPressed: {
+    backgroundColor: '#1B5E20',
+    transform: [{ scale: 0.98 }],
+  },
+  completeButtonDisabled: {
+    backgroundColor: '#ccc',
   },
   completeButtonText: {
     color: '#fff',
