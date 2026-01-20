@@ -566,38 +566,25 @@ export default function LockScreen() {
           {error ? (
             <Text style={styles.errorText}>{error}</Text>
           ) : null}
+          
+          {/* Stay logged in checkbox - placed right under PIN dots */}
+          <TouchableOpacity 
+            style={styles.stayLoggedInContainer}
+            onPress={() => setStayLoggedIn(!stayLoggedIn)}
+          >
+            <View style={[styles.checkbox, stayLoggedIn && styles.checkboxChecked]}>
+              {stayLoggedIn && (
+                <Ionicons name="checkmark" size={14} color="#fff" />
+              )}
+            </View>
+            <Text style={styles.stayLoggedInText}>Forbli pålogget</Text>
+          </TouchableOpacity>
         </Animated.View>
 
         {/* Number Pad */}
         <View style={styles.numberPad}>
           {renderNumberPad()}
         </View>
-
-        {/* Stay logged in checkbox */}
-        <TouchableOpacity 
-          style={styles.stayLoggedInContainer}
-          onPress={() => setStayLoggedIn(!stayLoggedIn)}
-        >
-          <View style={[styles.checkbox, stayLoggedIn && styles.checkboxChecked]}>
-            {stayLoggedIn && (
-              <Ionicons name="checkmark" size={16} color="#fff" />
-            )}
-          </View>
-          <Text style={styles.stayLoggedInText}>Forbli pålogget</Text>
-        </TouchableOpacity>
-
-        {/* Biometric prompt - show on mobile */}
-        {Platform.OS !== 'web' && (
-          <TouchableOpacity 
-            style={styles.biometricHint}
-            onPress={handleBiometric}
-          >
-            <Ionicons name={biometricType === 'face' ? 'scan' : 'finger-print'} size={24} color="#4A7C59" />
-            <Text style={styles.biometricHintText}>
-              Trykk for å bruke {biometricType === 'face' ? 'Face ID' : 'biometri'}
-            </Text>
-          </TouchableOpacity>
-        )}
 
         {/* Forgot PIN option */}
         <TouchableOpacity 
