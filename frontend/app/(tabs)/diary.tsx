@@ -348,6 +348,33 @@ export default function DiaryScreen() {
     };
   };
 
+  const getCurrentPattern = () => {
+    return COVER_PATTERNS.find(p => p.id === coverPattern) || COVER_PATTERNS[0];
+  };
+
+  // Generate pattern overlay for the cover
+  const renderPatternOverlay = () => {
+    const pattern = getCurrentPattern();
+    if (!pattern.pattern) return null;
+    
+    // Create a grid of pattern symbols
+    const rows = 12;
+    const cols = 8;
+    const symbols = [];
+    for (let i = 0; i < rows * cols; i++) {
+      symbols.push(
+        <Text key={i} style={styles.patternOverlaySymbol}>
+          {pattern.pattern}
+        </Text>
+      );
+    }
+    return (
+      <View style={styles.patternOverlay} pointerEvents="none">
+        {symbols}
+      </View>
+    );
+  };
+
   const fetchEntries = async () => {
     try {
       const response = await fetch(`${BACKEND_URL}/api/diary`, {
