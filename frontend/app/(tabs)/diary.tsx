@@ -300,12 +300,14 @@ export default function DiaryScreen() {
       const savedFont = await AsyncStorage.getItem('diaryCoverFont');
       const savedFontSize = await AsyncStorage.getItem('diaryCoverFontSize');
       const savedPattern = await AsyncStorage.getItem('diaryCoverPattern');
+      const savedTitlePosition = await AsyncStorage.getItem('diaryCoverTitlePosition');
       if (savedColor) setCoverColor(savedColor);
       if (savedDesign) setCoverDesign(savedDesign);
       if (savedDecoration) setCoverDecoration(savedDecoration);
       if (savedFont) setCoverFont(savedFont);
       if (savedFontSize) setCoverFontSize(savedFontSize);
       if (savedPattern) setCoverPattern(savedPattern);
+      if (savedTitlePosition) setCoverTitlePosition(savedTitlePosition);
     } catch (e) {
       console.log('Failed to load cover settings:', e);
     }
