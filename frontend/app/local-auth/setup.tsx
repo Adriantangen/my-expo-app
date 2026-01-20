@@ -28,6 +28,16 @@ import { useRouter } from 'expo-router';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
+// Sikkerhetsspørsmål for å gjenopprette PIN
+const SECURITY_QUESTIONS = [
+  { id: 'pet', question: 'Hva het ditt første kjæledyr?' },
+  { id: 'city', question: 'Hvilken by ble du født i?' },
+  { id: 'school', question: 'Hva het din barneskole?' },
+  { id: 'friend', question: 'Hva heter din beste barndomsvenn?' },
+  { id: 'movie', question: 'Hva er din favorittfilm?' },
+  { id: 'food', question: 'Hva er din favorittmat?' },
+];
+
 export default function SetupScreen() {
   const { setupAccount, biometricAvailable } = useLocalAuth();
   const router = useRouter();
@@ -39,6 +49,12 @@ export default function SetupScreen() {
   const [enableBiometric, setEnableBiometric] = useState(true);
   const [loading, setLoading] = useState(false);
   const [showPin, setShowPin] = useState(false);
+  
+  // Sikkerhetsspørsmål
+  const [selectedQuestion1, setSelectedQuestion1] = useState(SECURITY_QUESTIONS[0].id);
+  const [answer1, setAnswer1] = useState('');
+  const [selectedQuestion2, setSelectedQuestion2] = useState(SECURITY_QUESTIONS[1].id);
+  const [answer2, setAnswer2] = useState('');
 
   const [fontsLoaded] = useFonts({
     AmaticSC_700Bold,
