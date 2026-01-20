@@ -35,16 +35,6 @@ import * as LocalAuthentication from 'expo-local-authentication';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
-// Security questions mapping
-const SECURITY_QUESTIONS_MAP: Record<string, string> = {
-  pet: 'Hva het ditt første kjæledyr?',
-  city: 'Hvilken by ble du født i?',
-  school: 'Hva het din barneskole?',
-  friend: 'Hva heter din beste barndomsvenn?',
-  movie: 'Hva er din favorittfilm?',
-  food: 'Hva er din favorittmat?',
-};
-
 export default function LockScreen() {
   const { 
     user, 
