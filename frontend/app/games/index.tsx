@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   View,
   Text,
@@ -7,31 +7,29 @@ import {
   TouchableOpacity,
   Modal,
   ActivityIndicator,
-  Alert,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
-import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
-import { GAME_CATEGORIES, getRandomQuestions, GameQuestion, GameCategory, shuffleArray, getQuestionsForLanguage } from '../../src/data/gameQuestions';
+import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
+import { GAME_CATEGORIES, getQuestionsForLanguage, GameQuestion } from '../../src/data/gameQuestions';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
-import Constants from 'expo-constants';
-
-const EXPO_BACKEND_URL = Constants.expoConfig?.extra?.EXPO_PUBLIC_BACKEND_URL || process.env.EXPO_PUBLIC_BACKEND_URL || '';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Number of questions per game session
 const QUESTIONS_PER_SESSION = 10;
 
 interface GameProgressData {
-  category_id: string;
-  question_ids_answered: string[];
-  total_correct: number;
-  total_answered: number;
-  best_score: number;
-  best_score_total: number;
-  sessions_played: number;
+  categoryId: string;
+  questionsAnswered: string[];
+  totalCorrect: number;
+  totalAnswered: number;
+  bestScore: number;
+  sessionsPlayed: number;
 }
+
+const GAME_PROGRESS_KEY = 'mindary_game_progress';
 
 export default function GamesScreen() {
   const { t, i18n } = useTranslation();
@@ -49,20 +47,16 @@ export default function GamesScreen() {
   const [gameComplete, setGameComplete] = useState(false);
   const [progressData, setProgressData] = useState<Record<string, GameProgressData>>({});
   const [loadingProgress, setLoadingProgress] = useState(true);
-  const [savingProgress, setSavingProgress] = useState(false);
 
   // Function to shuffle options and track the new correct answer index
   const shuffleOptionsWithCorrect = (options: string[], correctIndex: number): { shuffledOptions: string[]; shuffledCorrect: number } => {
-    // Create array of option objects with original index
     const optionObjects = options.map((opt, idx) => ({ text: opt, isCorrect: idx === correctIndex }));
     
-    // Shuffle the options
     for (let i = optionObjects.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [optionObjects[i], optionObjects[j]] = [optionObjects[j], optionObjects[i]];
     }
     
-    // Find new correct index
     const shuffledCorrect = optionObjects.findIndex(opt => opt.isCorrect);
     const shuffledOptions = optionObjects.map(opt => opt.text);
     
@@ -72,72 +66,60 @@ export default function GamesScreen() {
   // Fetch user progress on mount
   useEffect(() => {
     fetchAllProgress();
-  }, [token]);
+  }, []);
 
   const fetchAllProgress = async () => {
-    if (!token) {
-      setLoadingProgress(false);
-      return;
-    }
-    
     try {
-      const response = await fetch(`${EXPO_BACKEND_URL}/api/game/progress`, {
-        headers: {
-          'Authorization': `Bearer ${token}`,
-        },
-      });
-      
-      if (response.ok) {
-        const data = await response.json();
-        const progressMap: Record<string, GameProgressData> = {};
-        (data.progress || []).forEach((p: GameProgressData) => {
-          progressMap[p.category_id] = p;
-        });
-        setProgressData(progressMap);
+      const stored = await AsyncStorage.getItem(GAME_PROGRESS_KEY);
+      if (stored) {
+        const data = JSON.parse(stored);
+        setProgressData(data);
       }
     } catch (error) {
-      console.error('Failed to fetch progress:', error);
+      console.log('Failed to fetch progress:', error);
     } finally {
       setLoadingProgress(false);
     }
   };
 
   const saveProgress = async (categoryId: string, answeredIds: string[], correct: number, total: number) => {
-    if (!token) return;
-    
-    setSavingProgress(true);
     try {
-      const response = await fetch(`${EXPO_BACKEND_URL}/api/game/progress`, {
-        method: 'POST',
-        headers: {
-          'Authorization': `Bearer ${token}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          category_id: categoryId,
-          question_ids_answered: answeredIds,
-          correct_count: correct,
-          total_count: total,
-        }),
-      });
+      const existingProgress = progressData[categoryId] || {
+        categoryId,
+        questionsAnswered: [],
+        totalCorrect: 0,
+        totalAnswered: 0,
+        bestScore: 0,
+        sessionsPlayed: 0,
+      };
+
+      // Merge new answered questions with existing
+      const allAnswered = [...new Set([...existingProgress.questionsAnswered, ...answeredIds])];
       
-      if (response.ok) {
-        const updated = await response.json();
-        setProgressData(prev => ({
-          ...prev,
-          [categoryId]: updated,
-        }));
-      }
+      const updated: GameProgressData = {
+        categoryId,
+        questionsAnswered: allAnswered,
+        totalCorrect: existingProgress.totalCorrect + correct,
+        totalAnswered: existingProgress.totalAnswered + total,
+        bestScore: Math.max(existingProgress.bestScore, correct),
+        sessionsPlayed: existingProgress.sessionsPlayed + 1,
+      };
+
+      const newProgressData = {
+        ...progressData,
+        [categoryId]: updated,
+      };
+
+      setProgressData(newProgressData);
+      await AsyncStorage.setItem(GAME_PROGRESS_KEY, JSON.stringify(newProgressData));
     } catch (error) {
-      console.error('Failed to save progress:', error);
-    } finally {
-      setSavingProgress(false);
+      console.log('Failed to save progress:', error);
     }
   };
 
   const startGame = (category: typeof GAME_CATEGORIES[0]) => {
     const categoryProgress = progressData[category.id];
-    const answeredIds = new Set(categoryProgress?.question_ids_answered || []);
+    const answeredIds = new Set(categoryProgress?.questionsAnswered || []);
     
     // Get questions for current language
     const languageQuestions = getQuestionsForLanguage(category.questions, currentLanguage);
@@ -148,116 +130,105 @@ export default function GamesScreen() {
       id: `${category.id}_q${i}`,
     }));
     
-    // Separate unanswered and answered questions
+    // Prioritize unanswered questions, but include some answered if needed
     const unanswered = questionsWithIds.filter(q => !answeredIds.has(q.id));
     const answered = questionsWithIds.filter(q => answeredIds.has(q.id));
     
-    // Shuffle both arrays
+    // Shuffle both pools
+    const shuffleArray = <T,>(arr: T[]): T[] => {
+      const newArr = [...arr];
+      for (let i = newArr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [newArr[i], newArr[j]] = [newArr[j], newArr[i]];
+      }
+      return newArr;
+    };
+    
     const shuffledUnanswered = shuffleArray(unanswered);
     const shuffledAnswered = shuffleArray(answered);
     
-    // Prioritize unanswered, then fill with answered if needed
-    let selectedQuestions: (GameQuestion & { id: string })[];
-    if (shuffledUnanswered.length >= QUESTIONS_PER_SESSION) {
-      selectedQuestions = shuffledUnanswered.slice(0, QUESTIONS_PER_SESSION);
-    } else {
-      // Take all unanswered + some answered to fill
-      const needed = QUESTIONS_PER_SESSION - shuffledUnanswered.length;
-      selectedQuestions = [...shuffledUnanswered, ...shuffledAnswered.slice(0, needed)];
+    // Take unanswered first, then fill with answered
+    let selectedQuestions = [
+      ...shuffledUnanswered.slice(0, QUESTIONS_PER_SESSION),
+    ];
+    
+    if (selectedQuestions.length < QUESTIONS_PER_SESSION) {
+      const needed = QUESTIONS_PER_SESSION - selectedQuestions.length;
+      selectedQuestions = [...selectedQuestions, ...shuffledAnswered.slice(0, needed)];
     }
     
-    // Final shuffle for variety
-    selectedQuestions = shuffleArray(selectedQuestions);
+    // Final shuffle
+    selectedQuestions = shuffleArray(selectedQuestions).slice(0, QUESTIONS_PER_SESSION);
     
-    // Shuffle answer options for each question so correct answer isn't always in same position
+    // Shuffle options for each question
     const questionsWithShuffledOptions = selectedQuestions.map(q => {
       const { shuffledOptions, shuffledCorrect } = shuffleOptionsWithCorrect(q.options, q.correct);
-      return {
-        ...q,
-        shuffledOptions,
-        shuffledCorrect,
-      };
+      return { ...q, shuffledOptions, shuffledCorrect };
     });
     
     setSelectedCategory(category);
     setSessionQuestions(questionsWithShuffledOptions);
     setCurrentQuestion(0);
+    setScore(0);
     setSelectedAnswer(null);
     setShowExplanation(false);
-    setScore(0);
     setGameComplete(false);
   };
 
-
-  const handleAnswer = (answerIndex: number) => {
+  const handleAnswer = (index: number) => {
     if (selectedAnswer !== null) return;
-    setSelectedAnswer(answerIndex);
     
-    if (sessionQuestions[currentQuestion] && answerIndex === sessionQuestions[currentQuestion].shuffledCorrect) {
-      setScore(score + 1);
+    setSelectedAnswer(index);
+    
+    const question = sessionQuestions[currentQuestion];
+    const isCorrect = index === question.shuffledCorrect;
+    
+    if (isCorrect) {
+      setScore(prev => prev + 1);
     }
     
     setShowExplanation(true);
   };
 
-  const nextQuestion = async () => {
-    if (!selectedCategory) return;
-    
+  const nextQuestion = () => {
     if (currentQuestion < sessionQuestions.length - 1) {
-      setCurrentQuestion(currentQuestion + 1);
+      setCurrentQuestion(prev => prev + 1);
       setSelectedAnswer(null);
       setShowExplanation(false);
     } else {
-      // Game complete - save progress
-      // Note: score is already updated in handleAnswer, so we use it directly
-      const answeredIds = sessionQuestions.map(q => q.id);
-      
-      await saveProgress(
-        selectedCategory.id,
-        answeredIds,
-        score,
-        sessionQuestions.length
-      );
-      
+      // Game complete
       setGameComplete(true);
+      if (selectedCategory) {
+        const answeredIds = sessionQuestions.map(q => q.id);
+        saveProgress(selectedCategory.id, answeredIds, score, sessionQuestions.length);
+      }
     }
   };
 
-  const closeGame = () => {
+  const exitGame = () => {
     setSelectedCategory(null);
     setSessionQuestions([]);
     setCurrentQuestion(0);
+    setScore(0);
     setSelectedAnswer(null);
     setShowExplanation(false);
-    setScore(0);
     setGameComplete(false);
   };
 
-  const getScoreEmoji = () => {
-    if (sessionQuestions.length === 0) return '🎯';
-    const percentage = (score / sessionQuestions.length) * 100;
-    if (percentage === 100) return '🏆';
-    if (percentage >= 80) return '🌟';
-    if (percentage >= 60) return '⭐';
-    if (percentage >= 40) return '👍';
-    return '💪';
-  };
-
-  const getProgressPercentage = (categoryId: string) => {
-    const category = GAME_CATEGORIES.find(c => c.id === categoryId);
+  const getCategoryProgress = (categoryId: string) => {
     const progress = progressData[categoryId];
-    if (!category || !progress) return 0;
-    const questions = getQuestionsForLanguage(category.questions, currentLanguage);
-    return Math.round((progress.question_ids_answered.length / questions.length) * 100);
-  };
-
-  const getProgressText = (categoryId: string) => {
+    if (!progress) return { answered: 0, total: 0, percentage: 0 };
+    
     const category = GAME_CATEGORIES.find(c => c.id === categoryId);
-    const progress = progressData[categoryId];
-    if (!category) return '';
-    const questions = getQuestionsForLanguage(category.questions, currentLanguage);
-    const answered = progress?.question_ids_answered?.length || 0;
-    return `${answered}/${questions.length} ${t('completed') || 'fullført'}`;
+    const languageQuestions = category ? getQuestionsForLanguage(category.questions, currentLanguage) : [];
+    const total = languageQuestions.length;
+    const answered = progress.questionsAnswered.length;
+    
+    return {
+      answered,
+      total,
+      percentage: total > 0 ? Math.round((answered / total) * 100) : 0,
+    };
   };
 
   if (loadingProgress) {
@@ -265,267 +236,214 @@ export default function GamesScreen() {
       <SafeAreaView style={styles.container}>
         <View style={styles.loadingContainer}>
           <ActivityIndicator size="large" color={colors.accent.primary} />
-          <Text style={styles.loadingText}>{t('loadingProgress') || 'Laster fremgang...'}</Text>
+          <Text style={styles.loadingText}>Laster...</Text>
         </View>
       </SafeAreaView>
     );
   }
 
+  // Game in progress
+  if (selectedCategory && sessionQuestions.length > 0) {
+    if (gameComplete) {
+      // Show results
+      const percentage = Math.round((score / sessionQuestions.length) * 100);
+      let message = '';
+      let emoji = '';
+      
+      if (percentage === 100) {
+        message = 'Perfekt! Du er en mester!';
+        emoji = '🏆';
+      } else if (percentage >= 80) {
+        message = 'Veldig bra! Flott innsats!';
+        emoji = '🌟';
+      } else if (percentage >= 60) {
+        message = 'Bra jobba! Fortsett å lære!';
+        emoji = '👍';
+      } else if (percentage >= 40) {
+        message = 'Ikke verst! Prøv igjen for å forbedre deg!';
+        emoji = '💪';
+      } else {
+        message = 'Øvelse gjør mester! Prøv på nytt!';
+        emoji = '📚';
+      }
+      
+      return (
+        <SafeAreaView style={styles.container}>
+          <View style={styles.resultsContainer}>
+            <Text style={styles.resultsEmoji}>{emoji}</Text>
+            <Text style={styles.resultsTitle}>Spill ferdig!</Text>
+            <Text style={styles.resultsScore}>{score} av {sessionQuestions.length}</Text>
+            <Text style={styles.resultsPercentage}>{percentage}% riktig</Text>
+            <Text style={styles.resultsMessage}>{message}</Text>
+            
+            <View style={styles.resultsButtons}>
+              <TouchableOpacity style={styles.playAgainButton} onPress={() => startGame(selectedCategory)}>
+                <Ionicons name="refresh" size={20} color="#FFF" />
+                <Text style={styles.playAgainText}>Spill igjen</Text>
+              </TouchableOpacity>
+              <TouchableOpacity style={styles.exitButton} onPress={exitGame}>
+                <Text style={styles.exitButtonText}>Tilbake til kategorier</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </SafeAreaView>
+      );
+    }
+
+    const question = sessionQuestions[currentQuestion];
+    
+    return (
+      <SafeAreaView style={styles.container}>
+        {/* Header */}
+        <View style={styles.gameHeader}>
+          <TouchableOpacity onPress={exitGame} style={styles.exitGameButton}>
+            <Ionicons name="close" size={24} color={colors.text.primary} />
+          </TouchableOpacity>
+          <View style={styles.progressInfo}>
+            <Text style={styles.progressText}>
+              Spørsmål {currentQuestion + 1} av {sessionQuestions.length}
+            </Text>
+            <View style={styles.progressBar}>
+              <View 
+                style={[
+                  styles.progressFill, 
+                  { width: `${((currentQuestion + 1) / sessionQuestions.length) * 100}%` }
+                ]} 
+              />
+            </View>
+          </View>
+          <View style={styles.scoreContainer}>
+            <Text style={styles.scoreText}>{score}</Text>
+          </View>
+        </View>
+
+        {/* Question */}
+        <ScrollView style={styles.gameContent} contentContainerStyle={styles.gameContentContainer}>
+          <View style={[styles.categoryBadge, { backgroundColor: `${selectedCategory.color}20` }]}>
+            <Ionicons name={selectedCategory.icon as any} size={20} color={selectedCategory.color} />
+            <Text style={[styles.categoryBadgeText, { color: selectedCategory.color }]}>
+              {selectedCategory.name}
+            </Text>
+          </View>
+          
+          <Text style={styles.questionText}>{question.question}</Text>
+          
+          {/* Options */}
+          <View style={styles.optionsContainer}>
+            {question.shuffledOptions.map((option, index) => {
+              let optionStyle = styles.optionButton;
+              let textStyle = styles.optionText;
+              
+              if (selectedAnswer !== null) {
+                if (index === question.shuffledCorrect) {
+                  optionStyle = { ...styles.optionButton, ...styles.optionCorrect };
+                  textStyle = { ...styles.optionText, ...styles.optionTextCorrect };
+                } else if (index === selectedAnswer) {
+                  optionStyle = { ...styles.optionButton, ...styles.optionWrong };
+                  textStyle = { ...styles.optionText, ...styles.optionTextWrong };
+                }
+              }
+              
+              return (
+                <TouchableOpacity
+                  key={index}
+                  style={optionStyle}
+                  onPress={() => handleAnswer(index)}
+                  disabled={selectedAnswer !== null}
+                >
+                  <Text style={textStyle}>{option}</Text>
+                  {selectedAnswer !== null && index === question.shuffledCorrect && (
+                    <Ionicons name="checkmark-circle" size={24} color="#4CAF50" />
+                  )}
+                  {selectedAnswer !== null && index === selectedAnswer && index !== question.shuffledCorrect && (
+                    <Ionicons name="close-circle" size={24} color="#F44336" />
+                  )}
+                </TouchableOpacity>
+              );
+            })}
+          </View>
+          
+          {/* Explanation */}
+          {showExplanation && question.explanation && (
+            <View style={styles.explanationCard}>
+              <Text style={styles.explanationTitle}>Forklaring</Text>
+              <Text style={styles.explanationText}>{question.explanation}</Text>
+            </View>
+          )}
+        </ScrollView>
+
+        {/* Next Button */}
+        {showExplanation && (
+          <View style={styles.gameFooter}>
+            <TouchableOpacity style={styles.nextButton} onPress={nextQuestion}>
+              <Text style={styles.nextButtonText}>
+                {currentQuestion < sessionQuestions.length - 1 ? 'Neste spørsmål' : 'Se resultater'}
+              </Text>
+              <Ionicons name="arrow-forward" size={20} color="#FFF" />
+            </TouchableOpacity>
+          </View>
+        )}
+      </SafeAreaView>
+    );
+  }
+
+  // Category selection screen
   return (
-    <SafeAreaView style={styles.container}>
-      <ScrollView style={styles.scrollView} showsVerticalScrollIndicator={false}>
+    <SafeAreaView style={styles.container} edges={['top']}>
+      <ScrollView style={styles.scrollView} contentContainerStyle={styles.scrollContent}>
         {/* Header */}
         <View style={styles.header}>
-          <TouchableOpacity style={styles.backButton} onPress={() => router.back()}>
+          <TouchableOpacity onPress={() => router.back()} style={styles.backButton}>
             <Ionicons name="arrow-back" size={24} color={colors.text.primary} />
           </TouchableOpacity>
-          <Text style={styles.title}>{t('learningGames') || 'Lær og lek'}</Text>
-          <View style={{ width: 40 }} />
+          <Text style={styles.title}>Lek & Lær</Text>
         </View>
 
-        {/* Intro */}
-        <View style={styles.introCard}>
-          <Text style={styles.introText}>
-            🎮 {t('gamesIntro') || 'Lær om psykisk helse gjennom morsomme quizer! Velg en kategori og test kunnskapen din. Progresjonen din lagres automatisk.'}
-          </Text>
-        </View>
+        <Text style={styles.subtitle}>Velg en kategori og test kunnskapene dine!</Text>
 
-        {/* Game Categories */}
-        <View style={styles.categoriesSection}>
+        {/* Categories */}
+        <View style={styles.categoriesGrid}>
           {GAME_CATEGORIES.map((category) => {
-            const progressPct = getProgressPercentage(category.id);
-            const progressText = getProgressText(category.id);
-            const progress = progressData[category.id];
-            
-            // Use translated title and description from titleKey and descKey
-            const translatedTitle = t(category.titleKey);
-            const translatedDescription = t(category.descKey);
+            const progress = getCategoryProgress(category.id);
+            const languageQuestions = getQuestionsForLanguage(category.questions, currentLanguage);
             
             return (
               <TouchableOpacity
                 key={category.id}
-                style={styles.categoryCard}
+                style={[styles.categoryCard, { borderColor: category.color }]}
                 onPress={() => startGame(category)}
-                activeOpacity={0.8}
               >
-                <View style={[styles.categoryIcon, { backgroundColor: category.color }]}>
-                  <Ionicons name={category.icon as any} size={28} color="#FFF" />
+                <View style={[styles.categoryIcon, { backgroundColor: `${category.color}20` }]}>
+                  <Ionicons name={category.icon as any} size={32} color={category.color} />
                 </View>
-                <View style={styles.categoryContent}>
-                  <Text style={styles.categoryTitle}>{translatedTitle}</Text>
-                  <Text style={styles.categoryDescription}>{translatedDescription}</Text>
-                  
-                  {/* Progress bar - only show the bar, not the count */}
-                  <View style={styles.progressBarContainer}>
-                    <View style={styles.progressBarBg}>
-                      <View 
-                        style={[
-                          styles.progressBarFill, 
-                          { 
-                            width: `${progressPct}%`,
-                            backgroundColor: category.color,
-                          }
-                        ]} 
-                      />
-                    </View>
+                <Text style={styles.categoryName}>{category.name}</Text>
+                <Text style={styles.categoryDescription}>{category.description}</Text>
+                
+                {/* Progress */}
+                <View style={styles.categoryProgress}>
+                  <View style={styles.categoryProgressBar}>
+                    <View 
+                      style={[
+                        styles.categoryProgressFill, 
+                        { width: `${progress.percentage}%`, backgroundColor: category.color }
+                      ]} 
+                    />
                   </View>
-                  
-                  {/* Best score */}
-                  {progress && progress.best_score > 0 && (
-                    <View style={styles.bestScoreContainer}>
-                      <Ionicons name="trophy" size={12} color={colors.accent.warm} />
-                      <Text style={styles.bestScoreText}>
-                        Beste: {progress.best_score}/{progress.best_score_total}
-                      </Text>
-                    </View>
-                  )}
+                  <Text style={styles.categoryProgressText}>
+                    {progress.answered}/{progress.total} spørsmål
+                  </Text>
                 </View>
-                <Ionicons name="play-circle" size={32} color={category.color} />
+                
+                {/* Play button */}
+                <View style={[styles.playButton, { backgroundColor: category.color }]}>
+                  <Ionicons name="play" size={20} color="#FFF" />
+                  <Text style={styles.playButtonText}>Spill</Text>
+                </View>
               </TouchableOpacity>
             );
           })}
         </View>
-
-        {/* Tips section */}
-        <View style={styles.tipsSection}>
-          <Text style={styles.tipsSectionTitle}>💡 {t('didYouKnow') || 'Visste du at...'}</Text>
-          <Text style={styles.tipsText}>
-            {t('gamesTip') || 'Å lære om psykisk helse gjør det lettere å forstå både deg selv og andre. Spillet prioriterer spørsmål du ikke har svart på enda!'}
-          </Text>
-        </View>
       </ScrollView>
-
-      {/* Game Modal */}
-      <Modal
-        visible={selectedCategory !== null}
-        animationType="slide"
-        presentationStyle="fullScreen"
-        onRequestClose={closeGame}
-      >
-        <SafeAreaView style={styles.gameContainer}>
-          {selectedCategory && !gameComplete && sessionQuestions.length > 0 && (
-            <>
-              {/* Game Header */}
-              <View style={styles.gameHeader}>
-                <TouchableOpacity onPress={closeGame} style={styles.headerButton}>
-                  <Ionicons name="close" size={24} color={colors.text.primary} />
-                </TouchableOpacity>
-                <View style={styles.progressIndicator}>
-                  <Text style={styles.progressTextGame}>
-                    {currentQuestion + 1} / {sessionQuestions.length}
-                  </Text>
-                  <View style={styles.progressBar}>
-                    <View 
-                      style={[
-                        styles.progressFill, 
-                        { 
-                          width: `${((currentQuestion + 1) / sessionQuestions.length) * 100}%`,
-                          backgroundColor: selectedCategory.color,
-                        }
-                      ]} 
-                    />
-                  </View>
-                </View>
-                <TouchableOpacity 
-                  onPress={() => {
-                    if (currentQuestion > 0 && selectedAnswer === null) {
-                      setCurrentQuestion(currentQuestion - 1);
-                    }
-                  }}
-                  style={[styles.headerButton, { opacity: currentQuestion > 0 && selectedAnswer === null ? 1 : 0.3 }]}
-                  disabled={currentQuestion === 0 || selectedAnswer !== null}
-                >
-                  <Ionicons name="arrow-back" size={22} color={colors.text.primary} />
-                </TouchableOpacity>
-              </View>
-
-              {/* Question */}
-              <ScrollView style={styles.questionScroll} contentContainerStyle={styles.questionContent}>
-                <View style={[styles.questionCard, { borderTopColor: selectedCategory.color }]}>
-                  <Text style={styles.questionText}>
-                    {sessionQuestions[currentQuestion].question}
-                  </Text>
-                </View>
-
-                {/* Options */}
-                <View style={styles.optionsContainer}>
-                  {sessionQuestions[currentQuestion].shuffledOptions.map((option, index) => {
-                    const isSelected = selectedAnswer === index;
-                    const isCorrect = index === sessionQuestions[currentQuestion].shuffledCorrect;
-                    const showResult = selectedAnswer !== null;
-                    
-                    let optionStyle = styles.optionButton;
-                    let textStyle = styles.optionText;
-                    
-                    if (showResult) {
-                      if (isCorrect) {
-                        optionStyle = { ...styles.optionButton, ...styles.optionCorrect };
-                        textStyle = { ...styles.optionText, ...styles.optionTextCorrect };
-                      } else if (isSelected && !isCorrect) {
-                        optionStyle = { ...styles.optionButton, ...styles.optionWrong };
-                        textStyle = { ...styles.optionText, ...styles.optionTextWrong };
-                      }
-                    } else if (isSelected) {
-                      optionStyle = { ...styles.optionButton, ...styles.optionSelected };
-                    }
-                    
-                    return (
-                      <TouchableOpacity
-                        key={index}
-                        style={optionStyle}
-                        onPress={() => handleAnswer(index)}
-                        disabled={selectedAnswer !== null}
-                      >
-                        <Text style={textStyle}>{option}</Text>
-                        {showResult && isCorrect && (
-                          <Ionicons name="checkmark-circle" size={24} color="#4CAF50" />
-                        )}
-                        {showResult && isSelected && !isCorrect && (
-                          <Ionicons name="close-circle" size={24} color="#E57373" />
-                        )}
-                      </TouchableOpacity>
-                    );
-                  })}
-                </View>
-
-                {/* Explanation */}
-                {showExplanation && (
-                  <View style={styles.explanationCard}>
-                    <View style={styles.explanationHeader}>
-                      <Ionicons 
-                        name={selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? "checkmark-circle" : "information-circle"} 
-                        size={24} 
-                        color={selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? "#4CAF50" : "#5DADE2"} 
-                      />
-                      <Text style={styles.explanationTitle}>
-                        {selectedAnswer === sessionQuestions[currentQuestion].shuffledCorrect ? (t('correct') || 'Riktig!') : (t('learnMore') || 'Lær mer')}
-                      </Text>
-                    </View>
-                    <Text style={styles.explanationText}>
-                      {sessionQuestions[currentQuestion].explanation}
-                    </Text>
-                    <TouchableOpacity style={styles.nextButton} onPress={nextQuestion}>
-                      <Text style={styles.nextButtonText}>
-                        {currentQuestion < sessionQuestions.length - 1 ? (t('nextQuestion') || 'Neste spørsmål') : (t('seeResult') || 'Se resultat')}
-                      </Text>
-                      <Ionicons name="arrow-forward" size={20} color="#FFF" />
-                    </TouchableOpacity>
-                  </View>
-                )}
-              </ScrollView>
-            </>
-          )}
-
-          {/* Game Complete */}
-          {gameComplete && selectedCategory && (
-            <View style={styles.completeContainer}>
-              {savingProgress && (
-                <ActivityIndicator size="small" color={colors.accent.primary} style={{ marginBottom: spacing.md }} />
-              )}
-              <Text style={styles.completeEmoji}>{getScoreEmoji()}</Text>
-              <Text style={styles.completeTitle}>{t('quizComplete') || 'Quiz fullført!'}</Text>
-              <Text style={styles.completeScore}>
-                {t('youGot') || 'Du fikk'} {score} {t('of') || 'av'} {sessionQuestions.length} {t('correctAnswers') || 'riktige'}
-              </Text>
-              <View style={styles.completeScoreBar}>
-                <View 
-                  style={[
-                    styles.completeScoreFill,
-                    { width: `${(score / sessionQuestions.length) * 100}%` }
-                  ]} 
-                />
-              </View>
-              <Text style={styles.completeMessage}>
-                {score === sessionQuestions.length 
-                  ? (t('perfectScore') || 'Fantastisk! Du mestrer dette temaet! 🌟')
-                  : score >= sessionQuestions.length * 0.8
-                    ? (t('greatScore') || 'Imponerende! Du har god kunnskap! 🎯')
-                    : score >= sessionQuestions.length * 0.5
-                      ? (t('goodScore') || 'Bra jobbet! Du er på god vei! 💪')
-                      : (t('keepTrying') || 'Øvelse gjør mester! Prøv gjerne igjen 📚')}
-              </Text>
-              
-              {/* Progress summary - removed detailed count */}
-              
-              <View style={styles.completeButtons}>
-                <TouchableOpacity 
-                  style={styles.retryButton}
-                  onPress={() => startGame(selectedCategory)}
-                >
-                  <Ionicons name="refresh" size={20} color={colors.accent.primary} />
-                  <Text style={styles.retryButtonText}>{t('playAgain') || 'Spill igjen'}</Text>
-                </TouchableOpacity>
-                <TouchableOpacity 
-                  style={styles.doneButton}
-                  onPress={closeGame}
-                >
-                  <Text style={styles.doneButtonText}>{t('done') || 'Ferdig'}</Text>
-                </TouchableOpacity>
-              </View>
-            </View>
-          )}
-        </SafeAreaView>
-      </Modal>
     </SafeAreaView>
   );
 }
@@ -542,350 +460,286 @@ const styles = StyleSheet.create({
   },
   loadingText: {
     marginTop: spacing.md,
-    fontSize: typography.sizes.base,
     color: colors.text.secondary,
   },
   scrollView: {
     flex: 1,
   },
+  scrollContent: {
+    paddingBottom: 100,
+  },
   header: {
     flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingHorizontal: spacing.lg,
-    paddingVertical: spacing.md,
+    padding: spacing.lg,
   },
   backButton: {
-    width: 40,
-    height: 40,
-    justifyContent: 'center',
+    marginRight: spacing.md,
   },
   title: {
-    fontSize: typography.sizes.xl,
-    fontWeight: typography.weights.bold,
-    fontFamily: fontFamilies.heading,
+    fontSize: typography.sizes['2xl'],
+    fontWeight: typography.weights.bold as any,
     color: colors.text.primary,
   },
-  introCard: {
-    marginHorizontal: spacing.lg,
-    backgroundColor: colors.accent.tertiary,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    marginBottom: spacing.xl,
-  },
-  introText: {
+  subtitle: {
     fontSize: typography.sizes.base,
-    color: colors.text.primary,
-    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
+    color: colors.text.secondary,
+    paddingHorizontal: spacing.lg,
+    marginBottom: spacing.lg,
   },
-  categoriesSection: {
+  categoriesGrid: {
     paddingHorizontal: spacing.lg,
     gap: spacing.md,
   },
   categoryCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
     backgroundColor: colors.background.card,
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-    ...shadows.sm,
+    borderRadius: borderRadius.xl,
+    padding: spacing.lg,
+    borderWidth: 2,
+    ...shadows.md,
   },
   categoryIcon: {
-    width: 56,
-    height: 56,
-    borderRadius: borderRadius.md,
+    width: 64,
+    height: 64,
+    borderRadius: 32,
     justifyContent: 'center',
     alignItems: 'center',
-    marginRight: spacing.md,
+    marginBottom: spacing.md,
   },
-  categoryContent: {
-    flex: 1,
-  },
-  categoryTitle: {
+  categoryName: {
     fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
     marginBottom: spacing.xs,
   },
   categoryDescription: {
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
-    marginBottom: spacing.sm,
+    marginBottom: spacing.md,
   },
-  progressBarContainer: {
-    marginBottom: spacing.xs,
+  categoryProgress: {
+    marginBottom: spacing.md,
   },
-  progressBarBg: {
+  categoryProgressBar: {
     height: 6,
-    backgroundColor: colors.background.secondary,
+    backgroundColor: colors.ui.border,
     borderRadius: 3,
-    overflow: 'hidden',
     marginBottom: spacing.xs,
   },
-  progressBarFill: {
+  categoryProgressFill: {
     height: '100%',
     borderRadius: 3,
   },
-  progressText: {
+  categoryProgressText: {
     fontSize: typography.sizes.xs,
     color: colors.text.tertiary,
   },
-  bestScoreContainer: {
+  playButton: {
     flexDirection: 'row',
     alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.md,
     gap: spacing.xs,
   },
-  bestScoreText: {
-    fontSize: typography.sizes.xs,
-    color: colors.accent.warm,
-    fontWeight: typography.weights.medium,
-  },
-  tipsSection: {
-    marginHorizontal: spacing.lg,
-    marginTop: spacing.xl,
-    marginBottom: spacing['3xl'],
-    backgroundColor: '#FEF9E7',
-    borderRadius: borderRadius.lg,
-    padding: spacing.base,
-  },
-  tipsSectionTitle: {
+  playButtonText: {
+    color: '#FFF',
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
-    color: colors.text.primary,
-    marginBottom: spacing.sm,
+    fontWeight: typography.weights.semibold as any,
   },
-  tipsText: {
-    fontSize: typography.sizes.sm,
-    color: colors.text.secondary,
-    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
-  },
-  // Game Modal Styles
-  gameContainer: {
-    flex: 1,
-    backgroundColor: colors.background.primary,
-  },
+  // Game screens
   gameHeader: {
     flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingHorizontal: spacing.lg,
-    paddingVertical: spacing.md,
+    padding: spacing.md,
     borderBottomWidth: 1,
     borderBottomColor: colors.ui.border,
   },
-  progressIndicator: {
+  exitGameButton: {
+    padding: spacing.sm,
+  },
+  progressInfo: {
     flex: 1,
     marginHorizontal: spacing.md,
   },
-  progressTextGame: {
-    fontSize: typography.sizes.xs,
-    color: colors.text.tertiary,
-    textAlign: 'center',
+  progressText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
     marginBottom: spacing.xs,
   },
   progressBar: {
     height: 4,
-    backgroundColor: colors.background.secondary,
+    backgroundColor: colors.ui.border,
     borderRadius: 2,
-    overflow: 'hidden',
   },
   progressFill: {
     height: '100%',
+    backgroundColor: colors.accent.primary,
     borderRadius: 2,
   },
-  scoreDisplay: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.xs,
+  scoreContainer: {
+    backgroundColor: colors.accent.primary,
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.md,
   },
   scoreText: {
+    color: '#FFF',
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
-    color: colors.accent.warm,
+    fontWeight: typography.weights.bold as any,
   },
-  headerButton: {
-    width: 44,
-    height: 44,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  questionScroll: {
+  gameContent: {
     flex: 1,
   },
-  questionContent: {
+  gameContentContainer: {
     padding: spacing.lg,
   },
-  questionCard: {
-    backgroundColor: colors.background.card,
-    borderRadius: borderRadius.lg,
-    padding: spacing.xl,
-    marginBottom: spacing.xl,
-    borderTopWidth: 4,
-    ...shadows.md,
+  categoryBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    alignSelf: 'flex-start',
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderRadius: borderRadius.full,
+    gap: spacing.xs,
+    marginBottom: spacing.lg,
+  },
+  categoryBadgeText: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.medium as any,
   },
   questionText: {
-    fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.medium,
+    fontSize: typography.sizes.xl,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
-    lineHeight: typography.sizes.lg * typography.lineHeights.relaxed,
+    marginBottom: spacing.xl,
+    lineHeight: typography.sizes.xl * 1.4,
   },
   optionsContainer: {
-    gap: spacing.md,
+    gap: spacing.sm,
   },
   optionButton: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
     backgroundColor: colors.background.card,
+    padding: spacing.md,
     borderRadius: borderRadius.lg,
-    padding: spacing.base,
     borderWidth: 2,
     borderColor: colors.ui.border,
-  },
-  optionSelected: {
-    borderColor: colors.accent.primary,
-    backgroundColor: colors.accent.tertiary,
   },
   optionCorrect: {
     borderColor: '#4CAF50',
     backgroundColor: '#E8F5E9',
   },
   optionWrong: {
-    borderColor: '#E57373',
+    borderColor: '#F44336',
     backgroundColor: '#FFEBEE',
   },
   optionText: {
     flex: 1,
     fontSize: typography.sizes.base,
     color: colors.text.primary,
-    marginRight: spacing.sm,
   },
   optionTextCorrect: {
     color: '#2E7D32',
-    fontWeight: typography.weights.medium,
   },
   optionTextWrong: {
     color: '#C62828',
   },
   explanationCard: {
-    backgroundColor: '#F0F8FF',
+    backgroundColor: colors.accent.tertiary,
+    padding: spacing.md,
     borderRadius: borderRadius.lg,
-    padding: spacing.lg,
-    marginTop: spacing.xl,
-  },
-  explanationHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.sm,
-    marginBottom: spacing.md,
+    marginTop: spacing.lg,
   },
   explanationTitle: {
-    fontSize: typography.sizes.lg,
-    fontWeight: typography.weights.semibold,
-    color: colors.text.primary,
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.accent.primary,
+    marginBottom: spacing.xs,
   },
   explanationText: {
-    fontSize: typography.sizes.base,
-    color: colors.text.secondary,
-    lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
-    marginBottom: spacing.lg,
+    fontSize: typography.sizes.sm,
+    color: colors.text.primary,
+    lineHeight: typography.sizes.sm * 1.5,
+  },
+  gameFooter: {
+    padding: spacing.lg,
+    borderTopWidth: 1,
+    borderTopColor: colors.ui.border,
   },
   nextButton: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: colors.accent.primary,
-    borderRadius: borderRadius.md,
     paddingVertical: spacing.md,
+    borderRadius: borderRadius.lg,
     gap: spacing.sm,
   },
   nextButtonText: {
-    fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
     color: '#FFF',
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
   },
-  // Complete screen
-  completeContainer: {
+  // Results
+  resultsContainer: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
     padding: spacing.xl,
   },
-  completeEmoji: {
-    fontSize: 64,
+  resultsEmoji: {
+    fontSize: 80,
     marginBottom: spacing.lg,
   },
-  completeTitle: {
+  resultsTitle: {
     fontSize: typography.sizes['2xl'],
-    fontWeight: typography.weights.bold,
-    fontFamily: fontFamilies.heading,
+    fontWeight: typography.weights.bold as any,
     color: colors.text.primary,
-    marginBottom: spacing.sm,
+    marginBottom: spacing.md,
   },
-  completeScore: {
+  resultsScore: {
+    fontSize: typography.sizes['4xl'],
+    fontWeight: typography.weights.bold as any,
+    color: colors.accent.primary,
+  },
+  resultsPercentage: {
     fontSize: typography.sizes.lg,
     color: colors.text.secondary,
-    marginBottom: spacing.lg,
+    marginBottom: spacing.md,
   },
-  completeScoreBar: {
-    width: '80%',
-    height: 8,
-    backgroundColor: colors.background.secondary,
-    borderRadius: 4,
-    overflow: 'hidden',
-    marginBottom: spacing.lg,
-  },
-  completeScoreFill: {
-    height: '100%',
-    backgroundColor: colors.accent.primary,
-    borderRadius: 4,
-  },
-  completeMessage: {
+  resultsMessage: {
     fontSize: typography.sizes.base,
     color: colors.text.secondary,
     textAlign: 'center',
-    marginBottom: spacing.md,
-  },
-  progressSummary: {
-    backgroundColor: colors.accent.tertiary,
-    paddingHorizontal: spacing.lg,
-    paddingVertical: spacing.sm,
-    borderRadius: borderRadius.md,
     marginBottom: spacing.xl,
   },
-  progressSummaryText: {
-    fontSize: typography.sizes.sm,
-    color: colors.accent.primary,
-    fontWeight: typography.weights.medium,
-  },
-  completeButtons: {
-    flexDirection: 'row',
+  resultsButtons: {
+    width: '100%',
     gap: spacing.md,
   },
-  retryButton: {
+  playAgainButton: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: spacing.lg,
+    justifyContent: 'center',
+    backgroundColor: colors.accent.primary,
     paddingVertical: spacing.md,
-    borderRadius: borderRadius.md,
-    borderWidth: 2,
-    borderColor: colors.accent.primary,
+    borderRadius: borderRadius.lg,
     gap: spacing.sm,
   },
-  retryButtonText: {
-    fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
-    color: colors.accent.primary,
-  },
-  doneButton: {
-    paddingHorizontal: spacing.xl,
-    paddingVertical: spacing.md,
-    borderRadius: borderRadius.md,
-    backgroundColor: colors.accent.primary,
-  },
-  doneButtonText: {
-    fontSize: typography.sizes.base,
-    fontWeight: typography.weights.semibold,
+  playAgainText: {
     color: '#FFF',
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+  },
+  exitButton: {
+    alignItems: 'center',
+    paddingVertical: spacing.md,
+  },
+  exitButtonText: {
+    color: colors.text.secondary,
+    fontSize: typography.sizes.base,
   },
 });
