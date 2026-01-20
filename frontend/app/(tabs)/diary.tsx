@@ -589,28 +589,28 @@ export default function DiaryScreen() {
     
     setSaving(true);
     try {
-      const response = await fetch(`${BACKEND_URL}/api/diary`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${token}`,
-        },
-        body: JSON.stringify({
-          situation: diaryText.trim(),
-          feelings: selectedMood ? [selectedMood] : ['content'],
-          thoughts: selectedColor,
-          body_sensations: '',
-          images: selectedImages,
-        }),
-      });
+      // Save to local storage
+      const entry: LocalStorage.LocalDiaryEntry = {
+        id: LocalStorage.generateId(),
+        date: new Date().toISOString(),
+        situation: diaryText.trim(),
+        feelings: selectedMood ? [selectedMood] : ['content'],
+        thoughts: selectedColor, // Using thoughts to store color as before
+        mood: selectedMood || 'content',
+        images: selectedImages.length > 0 ? selectedImages : undefined,
+        backgroundColor: selectedColor,
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString(),
+      };
       
-      if (response.ok) {
-        resetWriteState();
-        fetchEntries();
-        setCurrentView('calendar');
-      }
+      await LocalStorage.saveDiaryEntry(entry);
+      
+      resetWriteState();
+      fetchEntries();
+      setCurrentView('calendar');
     } catch (error) {
       console.log('Failed to save entry:', error);
+      Alert.alert('Feil', 'Kunne ikke lagre. Prøv igjen.');
     } finally {
       setSaving(false);
     }
