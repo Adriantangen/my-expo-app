@@ -2599,6 +2599,487 @@ const styles = StyleSheet.create({
     color: 'rgba(255,255,255,0.6)',
     marginTop: 10,
   },
+  
+  // Antique design styles
+  antiqueBorder: {
+    flex: 1,
+    margin: 15,
+    borderWidth: 3,
+    borderColor: 'rgba(255,255,255,0.25)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  antiqueCorners: {
+    fontSize: 16,
+    color: 'rgba(255,255,255,0.4)',
+    letterSpacing: 12,
+    marginBottom: 15,
+  },
+  antiqueTitle: {
+    fontSize: 22,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+    fontStyle: 'italic',
+  },
+  antiqueDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  antiqueYear: {
+    fontSize: 12,
+    color: 'rgba(255,255,255,0.6)',
+    fontStyle: 'italic',
+    marginTop: 10,
+  },
+  
+  // Royal design styles
+  royalBorder: {
+    flex: 1,
+    margin: 15,
+    borderWidth: 2,
+    borderColor: 'rgba(255,215,0,0.4)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  royalCrown: {
+    fontSize: 40,
+    color: 'rgba(255,215,0,0.7)',
+    marginBottom: 10,
+  },
+  royalTitle: {
+    fontSize: 26,
+    fontWeight: '600',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  royalDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,215,0,0.5)',
+    marginVertical: 10,
+  },
+  royalOrnament: {
+    fontSize: 18,
+    color: 'rgba(255,215,0,0.5)',
+    letterSpacing: 10,
+    marginTop: 10,
+  },
+  
+  // Clean design styles
+  cleanContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 30,
+  },
+  cleanLine: {
+    width: 60,
+    height: 2,
+    backgroundColor: 'rgba(255,255,255,0.4)',
+    marginVertical: 15,
+  },
+  cleanTitle: {
+    fontSize: 22,
+    fontWeight: '300',
+    color: 'rgba(255,255,255,0.95)',
+    letterSpacing: 4,
+  },
+  cleanDecoration: {
+    fontSize: 28,
+    color: 'rgba(255,255,255,0.4)',
+    marginTop: 15,
+  },
+  
+  // Bold design styles
+  boldContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 20,
+  },
+  boldFrame: {
+    borderWidth: 4,
+    borderColor: 'rgba(255,255,255,0.5)',
+    padding: 25,
+    alignItems: 'center',
+  },
+  boldTitle: {
+    fontSize: 28,
+    fontWeight: '800',
+    color: 'rgba(255,255,255,0.95)',
+    letterSpacing: 6,
+  },
+  boldDecoration: {
+    fontSize: 36,
+    color: 'rgba(255,255,255,0.5)',
+    marginTop: 15,
+  },
+  
+  // Lace design styles
+  laceContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  laceTop: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.4)',
+    letterSpacing: 6,
+    marginBottom: 20,
+  },
+  laceTitle: {
+    fontSize: 24,
+    fontWeight: '400',
+    color: 'rgba(255,255,255,0.95)',
+    fontStyle: 'italic',
+  },
+  laceDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  laceBottom: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.4)',
+    letterSpacing: 6,
+    marginTop: 20,
+  },
+  
+  // Ribbon design styles
+  ribbonContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  ribbonBow: {
+    fontSize: 40,
+    marginBottom: 10,
+  },
+  ribbonTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  ribbonDecoration: {
+    fontSize: 30,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  ribbonYear: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.6)',
+    marginTop: 10,
+  },
+  
+  // Botanical design styles
+  botanicalBorder: {
+    flex: 1,
+    margin: 15,
+    borderWidth: 2,
+    borderColor: 'rgba(255,255,255,0.25)',
+    borderRadius: 15,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  botanicalTop: {
+    fontSize: 16,
+    marginBottom: 15,
+  },
+  botanicalTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  botanicalDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  botanicalBottom: {
+    fontSize: 16,
+    marginTop: 15,
+  },
+  
+  // Forest design styles
+  forestContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  forestTop: {
+    fontSize: 24,
+    marginBottom: 15,
+  },
+  forestTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  forestDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  forestBottom: {
+    fontSize: 20,
+    marginTop: 15,
+  },
+  
+  // Ocean design styles
+  oceanContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  oceanTop: {
+    fontSize: 20,
+    marginBottom: 15,
+  },
+  oceanTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  oceanDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  oceanBottom: {
+    fontSize: 20,
+    marginTop: 15,
+  },
+  
+  // Celestial design styles
+  celestialBorder: {
+    flex: 1,
+    margin: 15,
+    borderWidth: 2,
+    borderColor: 'rgba(255,255,255,0.25)',
+    borderRadius: 20,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  celestialTop: {
+    fontSize: 18,
+    color: 'rgba(255,255,255,0.6)',
+    marginBottom: 15,
+  },
+  celestialTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  celestialDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  celestialBottom: {
+    fontSize: 16,
+    color: 'rgba(255,255,255,0.5)',
+    marginTop: 15,
+  },
+  
+  // Moonlight design styles
+  moonContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  moonIcon: {
+    fontSize: 50,
+    marginBottom: 10,
+  },
+  moonTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  moonDecoration: {
+    fontSize: 30,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  moonStars: {
+    fontSize: 18,
+    color: 'rgba(255,255,255,0.5)',
+    letterSpacing: 8,
+    marginTop: 10,
+  },
+  
+  // Aurora design styles
+  auroraContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  auroraTop: {
+    fontSize: 20,
+    marginBottom: 15,
+  },
+  auroraTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  auroraDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  auroraBottom: {
+    fontSize: 16,
+    color: 'rgba(255,255,255,0.6)',
+    letterSpacing: 4,
+    marginTop: 15,
+  },
+  
+  // Art Deco design styles
+  artdecoContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 20,
+  },
+  artdecoTop: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.5)',
+    letterSpacing: 6,
+    marginBottom: 15,
+  },
+  artdecoFrame: {
+    borderWidth: 2,
+    borderColor: 'rgba(255,255,255,0.4)',
+    padding: 20,
+    alignItems: 'center',
+  },
+  artdecoTitle: {
+    fontSize: 22,
+    fontWeight: '600',
+    color: 'rgba(255,255,255,0.95)',
+    letterSpacing: 8,
+  },
+  artdecoDecoration: {
+    fontSize: 30,
+    color: 'rgba(255,255,255,0.5)',
+    marginTop: 10,
+  },
+  artdecoBottom: {
+    fontSize: 14,
+    color: 'rgba(255,255,255,0.5)',
+    letterSpacing: 6,
+    marginTop: 15,
+  },
+  
+  // Hexagon design styles
+  hexContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  hexTop: {
+    fontSize: 22,
+    color: 'rgba(255,255,255,0.5)',
+    letterSpacing: 8,
+    marginBottom: 15,
+  },
+  hexTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  hexDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  hexBottom: {
+    fontSize: 22,
+    color: 'rgba(255,255,255,0.5)',
+    letterSpacing: 8,
+    marginTop: 15,
+  },
+  
+  // Fairytale design styles
+  fairytaleBorder: {
+    flex: 1,
+    margin: 15,
+    borderWidth: 2,
+    borderColor: 'rgba(255,215,0,0.3)',
+    borderRadius: 15,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  fairytaleTop: {
+    fontSize: 22,
+    marginBottom: 10,
+  },
+  fairytaleTitle: {
+    fontSize: 26,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+    fontStyle: 'italic',
+  },
+  fairytaleDecoration: {
+    fontSize: 34,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  fairytaleBottom: {
+    fontSize: 20,
+    marginTop: 10,
+  },
+  
+  // Magic design styles
+  magicContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  magicTop: {
+    fontSize: 22,
+    marginBottom: 10,
+  },
+  magicTitle: {
+    fontSize: 24,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.95)',
+  },
+  magicDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  magicBottom: {
+    fontSize: 22,
+    marginTop: 10,
+  },
+  
+  // Dream design styles
+  dreamContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  dreamTop: {
+    fontSize: 22,
+    marginBottom: 10,
+  },
+  dreamTitle: {
+    fontSize: 24,
+    fontWeight: '400',
+    color: 'rgba(255,255,255,0.95)',
+    fontStyle: 'italic',
+  },
+  dreamDecoration: {
+    fontSize: 32,
+    color: 'rgba(255,255,255,0.5)',
+    marginVertical: 10,
+  },
+  dreamBottom: {
+    fontSize: 20,
+    marginTop: 10,
+  },
 
   // ============ DIARY PAGE STYLES ============
   diaryPage: {
