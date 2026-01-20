@@ -105,15 +105,15 @@ export default function SetupScreen() {
   const renderStep2 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>Velg PIN-kode</Text>
-      <Text style={styles.stepSubtitle}>Brukes for å låse opp appen</Text>
+      <Text style={styles.stepSubtitle}>Velg en 6-sifret kode</Text>
       
       <View style={styles.pinInputWrapper}>
         <TextInput
           style={styles.pinInput}
-          placeholder="• • • •"
+          placeholder="• • • • • •"
           placeholderTextColor="#999"
           value={pin}
-          onChangeText={setPin}
+          onChangeText={(text) => setPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
           keyboardType="numeric"
           secureTextEntry={!showPin}
           maxLength={6}
@@ -125,12 +125,12 @@ export default function SetupScreen() {
         </TouchableOpacity>
       </View>
       
-      <Text style={styles.pinHint}>Minst 4 siffer</Text>
+      <Text style={styles.pinHint}>{pin.length}/6 siffer</Text>
       
       <TouchableOpacity 
-        style={[styles.nextButton, pin.length < 4 && styles.nextButtonDisabled]}
+        style={[styles.nextButton, pin.length !== 6 && styles.nextButtonDisabled]}
         onPress={handleNext}
-        disabled={pin.length < 4}
+        disabled={pin.length !== 6}
       >
         <Text style={styles.nextButtonText}>Neste</Text>
         <Ionicons name="arrow-forward" size={20} color="#fff" />
@@ -146,10 +146,10 @@ export default function SetupScreen() {
       <View style={styles.pinInputWrapper}>
         <TextInput
           style={styles.pinInput}
-          placeholder="• • • •"
+          placeholder="• • • • • •"
           placeholderTextColor="#999"
           value={confirmPin}
-          onChangeText={setConfirmPin}
+          onChangeText={(text) => setConfirmPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
           keyboardType="numeric"
           secureTextEntry
           maxLength={6}
@@ -157,11 +157,13 @@ export default function SetupScreen() {
           textAlign="center"
         />
       </View>
+
+      <Text style={styles.pinHint}>{confirmPin.length}/6 siffer</Text>
       
       <TouchableOpacity 
-        style={[styles.nextButton, confirmPin.length < 4 && styles.nextButtonDisabled]}
+        style={[styles.nextButton, confirmPin.length !== 6 && styles.nextButtonDisabled]}
         onPress={handleNext}
-        disabled={confirmPin.length < 4}
+        disabled={confirmPin.length !== 6}
       >
         <Text style={styles.nextButtonText}>Neste</Text>
         <Ionicons name="arrow-forward" size={20} color="#fff" />
