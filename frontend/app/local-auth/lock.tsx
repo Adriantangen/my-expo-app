@@ -41,6 +41,9 @@ export default function LockScreen() {
     authenticateWithBiometric, 
     authenticateWithPin,
     resetAllData,
+    verifySecurityAnswers,
+    getSecurityQuestions,
+    resetPinWithSecurity,
   } = useLocalAuth();
   const router = useRouter();
   
@@ -51,6 +54,16 @@ export default function LockScreen() {
   const [lockTimer, setLockTimer] = useState(0);
   const [biometricType, setBiometricType] = useState<'face' | 'fingerprint' | 'none'>('none');
   const [localBiometricAvailable, setLocalBiometricAvailable] = useState(false);
+  
+  // Forgot PIN state
+  const [showForgotPin, setShowForgotPin] = useState(false);
+  const [securityQuestions, setSecurityQuestions] = useState<{ q1: string; q2: string } | null>(null);
+  const [securityAnswer1, setSecurityAnswer1] = useState('');
+  const [securityAnswer2, setSecurityAnswer2] = useState('');
+  const [newPin, setNewPin] = useState('');
+  const [confirmNewPin, setConfirmNewPin] = useState('');
+  const [forgotPinStep, setForgotPinStep] = useState(1); // 1=questions, 2=new pin
+  const [forgotPinError, setForgotPinError] = useState('');
 
   const [fontsLoaded] = useFonts({
     AmaticSC_700Bold,
