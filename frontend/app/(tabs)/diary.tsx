@@ -731,7 +731,7 @@ export default function DiaryScreen() {
               </View>
 
               <ScrollView showsVerticalScrollIndicator={false}>
-                {/* Design selection */}
+                {/* Design selection with mini previews */}
                 <Text style={styles.customizeLabel}>Design</Text>
                 <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.designScroll}>
                   {COVER_DESIGNS.map((d) => (
@@ -744,7 +744,83 @@ export default function DiaryScreen() {
                       ]}
                       onPress={() => handleCoverDesignChange(d.id)}
                     >
-                      <Text style={styles.designPreviewText}>Aa</Text>
+                      {/* Mini preview of each design */}
+                      {d.id === 'classic' && (
+                        <View style={styles.miniClassic}>
+                          <View style={styles.miniClassicBorder}>
+                            <View style={[styles.miniCorner, styles.miniCornerTL]} />
+                            <View style={[styles.miniCorner, styles.miniCornerTR]} />
+                            <View style={[styles.miniCorner, styles.miniCornerBL]} />
+                            <View style={[styles.miniCorner, styles.miniCornerBR]} />
+                            <Text style={styles.miniTitle}>Dagbok</Text>
+                            <View style={styles.miniLine} />
+                          </View>
+                        </View>
+                      )}
+                      {d.id === 'modern' && (
+                        <View style={styles.miniModern}>
+                          <Text style={styles.miniModernTitle}>DAGBOK</Text>
+                          <View style={styles.miniModernLine} />
+                          <Text style={styles.miniModernYear}>2025</Text>
+                        </View>
+                      )}
+                      {d.id === 'vintage' && (
+                        <View style={styles.miniVintage}>
+                          <View style={styles.miniVintageBorder}>
+                            <Text style={styles.miniVintageTitle}>~ Dagbok ~</Text>
+                            <Text style={styles.miniVintageIcon}>✿</Text>
+                          </View>
+                        </View>
+                      )}
+                      {d.id === 'minimal' && (
+                        <View style={styles.miniMinimal}>
+                          <View style={styles.miniMinimalTop} />
+                          <Text style={styles.miniMinimalTitle}>dagbok</Text>
+                        </View>
+                      )}
+                      {d.id === 'elegant' && (
+                        <View style={styles.miniElegant}>
+                          <View style={styles.miniElegantBorder}>
+                            <Text style={styles.miniElegantTitle}>Dagbok</Text>
+                            <Text style={styles.miniElegantIcon}>❧</Text>
+                          </View>
+                        </View>
+                      )}
+                      {d.id === 'romantic' && (
+                        <View style={styles.miniRomantic}>
+                          <Text style={styles.miniRomanticHearts}>♡ ♡ ♡</Text>
+                          <Text style={styles.miniRomanticTitle}>Dagbok</Text>
+                          <Text style={styles.miniRomanticHearts}>♡ ♡ ♡</Text>
+                        </View>
+                      )}
+                      {d.id === 'nature' && (
+                        <View style={styles.miniNature}>
+                          <Text style={styles.miniNatureLeaves}>🌿 ✿ 🌿</Text>
+                          <Text style={styles.miniNatureTitle}>Dagbok</Text>
+                        </View>
+                      )}
+                      {d.id === 'geometric' && (
+                        <View style={styles.miniGeo}>
+                          <View style={styles.miniGeoBorder}>
+                            <Text style={styles.miniGeoTitle}>DAGBOK</Text>
+                            <Text style={styles.miniGeoIcon}>◇</Text>
+                          </View>
+                        </View>
+                      )}
+                      {d.id === 'stars' && (
+                        <View style={styles.miniStars}>
+                          <Text style={styles.miniStarsTop}>✦ ✧ ✦</Text>
+                          <Text style={styles.miniStarsTitle}>Dagbok</Text>
+                          <Text style={styles.miniStarsTop}>✦ ✧ ✦</Text>
+                        </View>
+                      )}
+                      {d.id === 'floral' && (
+                        <View style={styles.miniFloral}>
+                          <Text style={styles.miniFloralCorners}>❀ ❀</Text>
+                          <Text style={styles.miniFloralTitle}>Dagbok</Text>
+                          <Text style={styles.miniFloralCorners}>❀ ❀</Text>
+                        </View>
+                      )}
                       <Text style={styles.designName}>{d.name}</Text>
                     </TouchableOpacity>
                   ))}
