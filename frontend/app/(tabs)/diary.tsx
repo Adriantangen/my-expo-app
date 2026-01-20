@@ -1892,6 +1892,51 @@ const styles = StyleSheet.create({
     color: 'rgba(255,255,255,0.9)',
     marginVertical: 2,
   },
+  // Pattern selection styles
+  patternScroll: {
+    marginBottom: 12,
+  },
+  patternOption: {
+    width: 70,
+    height: 70,
+    borderRadius: 8,
+    marginRight: 10,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderWidth: 3,
+    borderColor: 'transparent',
+    overflow: 'hidden',
+  },
+  patternOptionSelected: {
+    borderColor: '#FFD700',
+  },
+  patternPreview: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'center',
+    alignItems: 'center',
+    width: 50,
+    height: 40,
+    overflow: 'hidden',
+  },
+  patternPreviewNone: {
+    width: 50,
+    height: 40,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  patternSymbol: {
+    fontSize: 10,
+    color: 'rgba(255,255,255,0.5)',
+    marginHorizontal: 2,
+    marginVertical: 1,
+  },
+  patternName: {
+    fontSize: 9,
+    color: 'rgba(255,255,255,0.8)',
+    textAlign: 'center',
+    marginTop: 4,
+  },
   // Modern design styles
   modernCoverContent: {
     flex: 1,
