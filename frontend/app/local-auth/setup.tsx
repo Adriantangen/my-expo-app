@@ -1,0 +1,456 @@
+/**
+ * Setup Screen - Første gang brukeren åpner appen
+ * Oppretter lokal konto med navn, PIN og biometri
+ */
+
+import React, { useState } from 'react';
+import {
+  View,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  StyleSheet,
+  KeyboardAvoidingView,
+  Platform,
+  ScrollView,
+  Switch,
+  Alert,
+} from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { Ionicons } from '@expo/vector-icons';
+import { useLocalAuth } from '../../src/context/LocalAuthContext';
+import { LinearGradient } from 'expo-linear-gradient';
+import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
+
+export default function SetupScreen() {
+  const { setupAccount, biometricAvailable } = useLocalAuth();
+  
+  const [step, setStep] = useState(1);
+  const [name, setName] = useState('');
+  const [pin, setPin] = useState('');
+  const [confirmPin, setConfirmPin] = useState('');
+  const [enableBiometric, setEnableBiometric] = useState(true);
+  const [loading, setLoading] = useState(false);
+  const [showPin, setShowPin] = useState(false);
+
+  const [fontsLoaded] = useFonts({
+    AmaticSC_700Bold,
+  });
+
+  const handleNext = () => {
+    if (step === 1) {
+      if (!name.trim()) {
+        Alert.alert('Feil', 'Vennligst skriv inn navnet ditt');
+        return;
+      }
+      setStep(2);
+    } else if (step === 2) {
+      if (pin.length < 4) {
+        Alert.alert('Feil', 'PIN-koden må være minst 4 siffer');
+        return;
+      }
+      setStep(3);
+    } else if (step === 3) {
+      if (pin !== confirmPin) {
+        Alert.alert('Feil', 'PIN-kodene stemmer ikke overens');
+        setConfirmPin('');
+        return;
+      }
+      setStep(4);
+    }
+  };
+
+  const handleComplete = async () => {
+    try {
+      setLoading(true);
+      await setupAccount(name.trim(), pin, enableBiometric && biometricAvailable);
+    } catch (error) {
+      console.error('Setup failed:', error);
+      Alert.alert('Feil', 'Kunne ikke opprette kontoen. Prøv igjen.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const renderStep1 = () => (
+    <View style={styles.stepContainer}>
+      <Text style={styles.stepTitle}>Hva heter du?</Text>
+      <Text style={styles.stepSubtitle}>Dette brukes kun lokalt på din enhet</Text>
+      
+      <TextInput
+        style={styles.nameInput}
+        placeholder="Ditt navn"
+        placeholderTextColor="#999"
+        value={name}
+        onChangeText={setName}
+        autoFocus
+        autoCapitalize="words"
+      />
+      
+      <TouchableOpacity 
+        style={[styles.nextButton, !name.trim() && styles.nextButtonDisabled]}
+        onPress={handleNext}
+        disabled={!name.trim()}
+      >
+        <Text style={styles.nextButtonText}>Neste</Text>
+        <Ionicons name="arrow-forward" size={20} color="#fff" />
+      </TouchableOpacity>
+    </View>
+  );
+
+  const renderStep2 = () => (
+    <View style={styles.stepContainer}>
+      <Text style={styles.stepTitle}>Velg PIN-kode</Text>
+      <Text style={styles.stepSubtitle}>Brukes for å låse opp appen</Text>
+      
+      <View style={styles.pinContainer}>
+        <TextInput
+          style={styles.pinInput}
+          placeholder="••••"
+          placeholderTextColor="#999"
+          value={pin}
+          onChangeText={setPin}
+          keyboardType="numeric"
+          secureTextEntry={!showPin}
+          maxLength={6}
+          autoFocus
+        />
+        <TouchableOpacity onPress={() => setShowPin(!showPin)} style={styles.eyeButton}>
+          <Ionicons name={showPin ? 'eye-off' : 'eye'} size={24} color="#666" />
+        </TouchableOpacity>
+      </View>
+      
+      <Text style={styles.pinHint}>Minst 4 siffer</Text>
+      
+      <TouchableOpacity 
+        style={[styles.nextButton, pin.length < 4 && styles.nextButtonDisabled]}
+        onPress={handleNext}
+        disabled={pin.length < 4}
+      >
+        <Text style={styles.nextButtonText}>Neste</Text>
+        <Ionicons name="arrow-forward" size={20} color="#fff" />
+      </TouchableOpacity>
+    </View>
+  );
+
+  const renderStep3 = () => (
+    <View style={styles.stepContainer}>
+      <Text style={styles.stepTitle}>Bekreft PIN-kode</Text>
+      <Text style={styles.stepSubtitle}>Skriv inn PIN-koden igjen</Text>
+      
+      <TextInput
+        style={styles.pinInput}
+        placeholder="••••"
+        placeholderTextColor="#999"
+        value={confirmPin}
+        onChangeText={setConfirmPin}
+        keyboardType="numeric"
+        secureTextEntry
+        maxLength={6}
+        autoFocus
+      />
+      
+      <TouchableOpacity 
+        style={[styles.nextButton, confirmPin.length < 4 && styles.nextButtonDisabled]}
+        onPress={handleNext}
+        disabled={confirmPin.length < 4}
+      >
+        <Text style={styles.nextButtonText}>Neste</Text>
+        <Ionicons name="arrow-forward" size={20} color="#fff" />
+      </TouchableOpacity>
+    </View>
+  );
+
+  const renderStep4 = () => (
+    <View style={styles.stepContainer}>
+      <Text style={styles.stepTitle}>Biometrisk innlogging</Text>
+      <Text style={styles.stepSubtitle}>
+        {biometricAvailable 
+          ? 'Bruk Face ID eller fingeravtrykk for raskere tilgang'
+          : 'Biometri er ikke tilgjengelig på denne enheten'}
+      </Text>
+      
+      {biometricAvailable && (
+        <View style={styles.biometricOption}>
+          <View style={styles.biometricIconContainer}>
+            <Ionicons name="finger-print" size={48} color="#4A7C59" />
+          </View>
+          
+          <View style={styles.biometricToggle}>
+            <Text style={styles.biometricLabel}>Aktiver biometrisk innlogging</Text>
+            <Switch
+              value={enableBiometric}
+              onValueChange={setEnableBiometric}
+              trackColor={{ false: '#ddd', true: '#4A7C59' }}
+              thumbColor="#fff"
+            />
+          </View>
+        </View>
+      )}
+      
+      <TouchableOpacity 
+        style={styles.completeButton}
+        onPress={handleComplete}
+        disabled={loading}
+      >
+        {loading ? (
+          <Text style={styles.completeButtonText}>Setter opp...</Text>
+        ) : (
+          <>
+            <Text style={styles.completeButtonText}>Fullfør oppsett</Text>
+            <Ionicons name="checkmark-circle" size={20} color="#fff" />
+          </>
+        )}
+      </TouchableOpacity>
+    </View>
+  );
+
+  return (
+    <LinearGradient
+      colors={['#E8F5E9', '#C8E6C9', '#A5D6A7']}
+      style={styles.gradient}
+    >
+      <SafeAreaView style={styles.container}>
+        <KeyboardAvoidingView 
+          behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+          style={styles.keyboardView}
+        >
+          <ScrollView 
+            contentContainerStyle={styles.scrollContent}
+            showsVerticalScrollIndicator={false}
+          >
+            {/* Logo */}
+            <View style={styles.logoContainer}>
+              <Text style={styles.logo}>🌿</Text>
+              <Text style={[styles.appName, fontsLoaded && { fontFamily: 'AmaticSC_700Bold' }]}>
+                Mindary
+              </Text>
+            </View>
+            
+            {/* Progress dots */}
+            <View style={styles.progressContainer}>
+              {[1, 2, 3, 4].map((s) => (
+                <View 
+                  key={s} 
+                  style={[
+                    styles.progressDot,
+                    s === step && styles.progressDotActive,
+                    s < step && styles.progressDotCompleted,
+                  ]} 
+                />
+              ))}
+            </View>
+            
+            {/* Step content */}
+            {step === 1 && renderStep1()}
+            {step === 2 && renderStep2()}
+            {step === 3 && renderStep3()}
+            {step === 4 && renderStep4()}
+            
+            {/* Back button */}
+            {step > 1 && (
+              <TouchableOpacity 
+                style={styles.backButton}
+                onPress={() => setStep(step - 1)}
+              >
+                <Ionicons name="arrow-back" size={20} color="#666" />
+                <Text style={styles.backButtonText}>Tilbake</Text>
+              </TouchableOpacity>
+            )}
+            
+            {/* Privacy note */}
+            <View style={styles.privacyNote}>
+              <Ionicons name="shield-checkmark" size={16} color="#4A7C59" />
+              <Text style={styles.privacyText}>
+                All data lagres kun på din enhet. Ingen informasjon sendes til servere.
+              </Text>
+            </View>
+          </ScrollView>
+        </KeyboardAvoidingView>
+      </SafeAreaView>
+    </LinearGradient>
+  );
+}
+
+const styles = StyleSheet.create({
+  gradient: {
+    flex: 1,
+  },
+  container: {
+    flex: 1,
+  },
+  keyboardView: {
+    flex: 1,
+  },
+  scrollContent: {
+    flexGrow: 1,
+    padding: 24,
+    justifyContent: 'center',
+  },
+  logoContainer: {
+    alignItems: 'center',
+    marginBottom: 32,
+  },
+  logo: {
+    fontSize: 64,
+    marginBottom: 8,
+  },
+  appName: {
+    fontSize: 48,
+    color: '#2E7D32',
+    letterSpacing: 2,
+  },
+  progressContainer: {
+    flexDirection: 'row',
+    justifyContent: 'center',
+    gap: 8,
+    marginBottom: 32,
+  },
+  progressDot: {
+    width: 10,
+    height: 10,
+    borderRadius: 5,
+    backgroundColor: '#ddd',
+  },
+  progressDotActive: {
+    backgroundColor: '#4A7C59',
+    width: 24,
+  },
+  progressDotCompleted: {
+    backgroundColor: '#81C784',
+  },
+  stepContainer: {
+    backgroundColor: '#fff',
+    borderRadius: 20,
+    padding: 24,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.1,
+    shadowRadius: 12,
+    elevation: 5,
+  },
+  stepTitle: {
+    fontSize: 24,
+    fontWeight: '700',
+    color: '#333',
+    textAlign: 'center',
+    marginBottom: 8,
+  },
+  stepSubtitle: {
+    fontSize: 14,
+    color: '#666',
+    textAlign: 'center',
+    marginBottom: 24,
+  },
+  nameInput: {
+    backgroundColor: '#F5F5F5',
+    borderRadius: 12,
+    padding: 16,
+    fontSize: 18,
+    textAlign: 'center',
+    marginBottom: 24,
+  },
+  pinContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#F5F5F5',
+    borderRadius: 12,
+    marginBottom: 8,
+  },
+  pinInput: {
+    flex: 1,
+    padding: 16,
+    fontSize: 24,
+    textAlign: 'center',
+    letterSpacing: 8,
+  },
+  eyeButton: {
+    padding: 16,
+  },
+  pinHint: {
+    fontSize: 12,
+    color: '#999',
+    textAlign: 'center',
+    marginBottom: 24,
+  },
+  nextButton: {
+    backgroundColor: '#4A7C59',
+    borderRadius: 12,
+    padding: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+  },
+  nextButtonDisabled: {
+    backgroundColor: '#ccc',
+  },
+  nextButtonText: {
+    color: '#fff',
+    fontSize: 16,
+    fontWeight: '600',
+  },
+  biometricOption: {
+    alignItems: 'center',
+    marginBottom: 24,
+  },
+  biometricIconContainer: {
+    width: 80,
+    height: 80,
+    borderRadius: 40,
+    backgroundColor: '#E8F5E9',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 16,
+  },
+  biometricToggle: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+  },
+  biometricLabel: {
+    fontSize: 16,
+    color: '#333',
+  },
+  completeButton: {
+    backgroundColor: '#2E7D32',
+    borderRadius: 12,
+    padding: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+  },
+  completeButtonText: {
+    color: '#fff',
+    fontSize: 16,
+    fontWeight: '600',
+  },
+  backButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 4,
+    marginTop: 16,
+    padding: 12,
+  },
+  backButtonText: {
+    color: '#666',
+    fontSize: 14,
+  },
+  privacyNote: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    marginTop: 24,
+    padding: 12,
+    backgroundColor: 'rgba(255,255,255,0.5)',
+    borderRadius: 12,
+  },
+  privacyText: {
+    fontSize: 12,
+    color: '#4A7C59',
+    flex: 1,
+  },
+});
