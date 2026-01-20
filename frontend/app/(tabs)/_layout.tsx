@@ -15,7 +15,6 @@ const TAB_COLORS = {
   goals: '#D47F4A',
   diary: '#5E9EB5',
   understanding: '#4A7C59',
-  chat: '#9B8AC4',
 };
 
 export default function TabLayout() {
