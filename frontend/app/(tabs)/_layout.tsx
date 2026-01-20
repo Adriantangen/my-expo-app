@@ -62,7 +62,20 @@ export default function TabLayout() {
           tabBarActiveTintColor: TAB_COLORS.home,
         }}
       />
-      {/* 2. Livet */}
+      {/* 2. Chat */}
+      <Tabs.Screen
+        name="chat"
+        options={{
+          title: t('chat') || 'Chat',
+          tabBarIcon: ({ focused }) => (
+            <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.chat }]}>
+              <Ionicons name={focused ? "chatbubble-ellipses" : "chatbubble-ellipses-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.chat} />
+            </View>
+          ),
+          tabBarActiveTintColor: TAB_COLORS.chat,
+        }}
+      />
+      {/* 3. Livet */}
       <Tabs.Screen
         name="life"
         options={{
@@ -75,7 +88,7 @@ export default function TabLayout() {
           tabBarActiveTintColor: TAB_COLORS.life,
         }}
       />
-      {/* 3. Mål */}
+      {/* 4. Mål */}
       <Tabs.Screen
         name="goals"
         options={{
@@ -88,7 +101,7 @@ export default function TabLayout() {
           tabBarActiveTintColor: TAB_COLORS.goals,
         }}
       />
-      {/* 4. Dagbok */}
+      {/* 5. Dagbok */}
       <Tabs.Screen
         name="diary"
         options={{
@@ -101,7 +114,7 @@ export default function TabLayout() {
           tabBarActiveTintColor: TAB_COLORS.diary,
         }}
       />
-      {/* 5. Forståelse - using shorter label */}
+      {/* 6. Forståelse - using shorter label */}
       <Tabs.Screen
         name="understanding"
         options={{
@@ -115,7 +128,6 @@ export default function TabLayout() {
         }}
       />
       {/* Hidden screens - accessible via navigation but not in tab bar */}
-      <Tabs.Screen name="chat" options={{ href: null }} />
       <Tabs.Screen name="settings" options={{ href: null }} />
       <Tabs.Screen name="session" options={{ href: null }} />
       <Tabs.Screen name="notes" options={{ href: null }} />
