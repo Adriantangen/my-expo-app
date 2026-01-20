@@ -3336,6 +3336,144 @@ const depressionQuestions: Record<string, GameQuestion[]> = {
 };
 
 // ============================================
+// CATEGORY: MINDFULNESS - Oppmerksomt nærvær
+// ============================================
+
+const mindfulnessQuestions: Record<string, GameQuestion[]> = {
+  no: [
+    { question: 'Hva er mindfulness?', options: ['Å tenke på fremtiden', 'Å være fullt til stede i øyeblikket', 'Å meditere i timer', 'Å tømme hodet helt'], correct: 1, explanation: 'Mindfulness handler om å være fullt til stede i nåværende øyeblikk.' },
+    { question: 'Hva er fokuset i mindfulness?', options: ['Fortiden', 'Nåtiden', 'Fremtiden', 'Andre mennesker'], correct: 1, explanation: 'Mindfulness fokuserer på nåtiden - det som skjer akkurat nå.' },
+    { question: 'Trenger man å sitte stille for å praktisere mindfulness?', options: ['Ja, alltid', 'Nei, det kan gjøres i alle aktiviteter', 'Bare om morgenen', 'Bare om kvelden'], correct: 1, explanation: 'Mindfulness kan praktiseres i alle aktiviteter - spising, gåing, samtale osv.' },
+    { question: 'Hva er en enkel mindfulness-øvelse?', options: ['Planlegge dagen', 'Fokusere på pusten', 'Se på TV', 'Sjekke mobilen'], correct: 1, explanation: 'Å fokusere på pusten er en grunnleggende og effektiv mindfulness-øvelse.' },
+    { question: 'Hvordan kan mindfulness hjelpe med stress?', options: ['Ved å unngå problemer', 'Ved å roe ned nervesystemet', 'Ved å ignorere følelser', 'Ved å jobbe mer'], correct: 1, explanation: 'Mindfulness aktiverer det parasympatiske nervesystemet som roer kroppen.' },
+    { question: 'Hva betyr det å observere tanker uten å dømme?', options: ['Å stoppe alle tanker', 'Å legge merke til tanker uten å vurdere dem', 'Å bare tenke positive tanker', 'Å ignorere negative tanker'], correct: 1, explanation: 'Ikke-dømmende observasjon betyr å legge merke til tanker uten å kategorisere dem som gode eller dårlige.' },
+    { question: 'Hvor lang tid tar en mindfulness-øvelse?', options: ['Minst 1 time', 'Fra noen sekunder til timer', 'Nøyaktig 20 minutter', 'Hele dagen'], correct: 1, explanation: 'Mindfulness kan praktiseres i alt fra noen sekunder til lengre økter.' },
+    { question: 'Hva er kroppsskanning?', options: ['En medisinsk test', 'Å rette oppmerksomhet gjennom kroppen', 'En treningsøvelse', 'Å telle kalorier'], correct: 1, explanation: 'Kroppsskanning er en mindfulness-øvelse der du retter oppmerksomhet systematisk gjennom kroppen.' },
+    { question: 'Kan mindfulness hjelpe med søvn?', options: ['Nei', 'Ja, det kan roe sinnet før leggetid', 'Bare om natten', 'Det holder deg våken'], correct: 1, explanation: 'Mindfulness kan hjelpe med å roe sinnet og gjøre det lettere å sovne.' },
+    { question: 'Hva er oppmerksom spising?', options: ['Å spise fort', 'Å spise sakte og med full oppmerksomhet', 'Å telle kalorier', 'Å spise mens man ser TV'], correct: 1, explanation: 'Oppmerksom spising handler om å være fullt til stede mens man spiser.' },
+    { question: 'Hvorfor vandrer tankene under meditasjon?', options: ['Fordi du gjør det feil', 'Det er helt naturlig for hjernen', 'Du er ikke konsentrert nok', 'Du bør slutte'], correct: 1, explanation: 'Det er helt naturlig at tankene vandrer - øvelsen er å legge merke til det og komme tilbake.' },
+    { question: 'Hva er formålet med å fokusere på pusten?', options: ['Å puste raskere', 'Å forankre oppmerksomheten i nåtiden', 'Å holde pusten', 'Å hyperventilere'], correct: 1, explanation: 'Pusten fungerer som et anker som holder oppmerksomheten i nåtiden.' },
+    { question: 'Er mindfulness det samme som å slappe av?', options: ['Ja, helt likt', 'Nei, men avslapning kan være en bieffekt', 'Mindfulness er mer anstrengende', 'Avslapning er bedre'], correct: 1, explanation: 'Mindfulness handler om bevissthet, ikke avslapning, selv om avslapning ofte er en bonus.' },
+    { question: 'Hvordan kan mindfulness påvirke følelser?', options: ['Det fjerner alle følelser', 'Det hjelper deg å observere følelser uten å reagere impulsivt', 'Det forsterker negative følelser', 'Det har ingen effekt'], correct: 1, explanation: 'Mindfulness gir deg rom til å observere følelser før du velger hvordan du vil respondere.' },
+    { question: 'Hva er en autopilot-modus?', options: ['En meditasjonsteknikk', 'Å gjøre ting uten å være bevisst på det', 'En form for mindfulness', 'En søvnteknikk'], correct: 1, explanation: 'Autopilot er når vi gjør ting automatisk uten å være bevisst til stede.' },
+    { question: 'Hvorfor er regelmessig praksis viktig?', options: ['Det er ikke viktig', 'Det bygger nye nervebaner i hjernen', 'Du trenger bare gjøre det én gang', 'Det er tidsløsing'], correct: 1, explanation: 'Regelmessig praksis styrker hjernens evne til oppmerksomhet og tilstedeværelse.' },
+    { question: 'Kan barn lære mindfulness?', options: ['Nei, de er for unge', 'Ja, det kan tilpasses alle aldre', 'Bare tenåringer', 'Bare voksne'], correct: 1, explanation: 'Mindfulness kan tilpasses og læres av mennesker i alle aldre.' },
+    { question: 'Hva betyr det å være ikke-reaktiv?', options: ['Å ikke bry seg', 'Å velge respons i stedet for automatisk reaksjon', 'Å ignorere alt', 'Å aldri reagere'], correct: 1, explanation: 'Ikke-reaktivitet betyr å ha et øyeblikk til å velge respons i stedet for å reagere automatisk.' },
+    { question: 'Hvordan kan mindfulness hjelpe med bekymring?', options: ['Ved å bekymre seg mer', 'Ved å bringe fokus tilbake til nåtiden', 'Ved å ignorere problemer', 'Det hjelper ikke'], correct: 1, explanation: 'Mindfulness hjelper ved å bringe oppmerksomheten tilbake fra bekymringer til nåtiden.' },
+    { question: 'Hva er en god start på mindfulness-praksis?', options: ['1 time daglig', 'Noen minutter daglig', 'Bare på søndager', 'Bare når du er stresset'], correct: 1, explanation: 'Å starte med noen minutter daglig er en bærekraftig måte å bygge en praksis på.' },
+  ],
+  en: [
+    { question: 'What is mindfulness?', options: ['Thinking about the future', 'Being fully present in the moment', 'Meditating for hours', 'Emptying your mind completely'], correct: 1, explanation: 'Mindfulness is about being fully present in the current moment.' },
+    { question: 'What is the focus of mindfulness?', options: ['The past', 'The present', 'The future', 'Other people'], correct: 1, explanation: 'Mindfulness focuses on the present - what is happening right now.' },
+    { question: 'Do you need to sit still to practice mindfulness?', options: ['Yes, always', 'No, it can be done during any activity', 'Only in the morning', 'Only at night'], correct: 1, explanation: 'Mindfulness can be practiced during any activity - eating, walking, talking, etc.' },
+    { question: 'What is a simple mindfulness exercise?', options: ['Planning your day', 'Focusing on your breath', 'Watching TV', 'Checking your phone'], correct: 1, explanation: 'Focusing on your breath is a basic and effective mindfulness exercise.' },
+    { question: 'How can mindfulness help with stress?', options: ['By avoiding problems', 'By calming the nervous system', 'By ignoring feelings', 'By working more'], correct: 1, explanation: 'Mindfulness activates the parasympathetic nervous system which calms the body.' },
+  ],
+};
+
+// ============================================
+// CATEGORY: SELF-CARE - Egenomsorg
+// ============================================
+
+const selfCareQuestions: Record<string, GameQuestion[]> = {
+  no: [
+    { question: 'Hva er egenomsorg?', options: ['Egoisme', 'Å ta vare på egne behov for bedre helse', 'Å ignorere andre', 'Spa-behandling'], correct: 1, explanation: 'Egenomsorg handler om å ta vare på dine egne fysiske, mentale og emosjonelle behov.' },
+    { question: 'Er egenomsorg egoistisk?', options: ['Ja, alltid', 'Nei, det er nødvendig for å fungere godt', 'Bare noen ganger', 'Det avhenger av situasjonen'], correct: 1, explanation: 'Egenomsorg er nødvendig for å ha energi og kapasitet til å ta vare på andre.' },
+    { question: 'Hva er et eksempel på fysisk egenomsorg?', options: ['Å jobbe overtid', 'Å få nok søvn', 'Å sjekke e-post', 'Å se på nyhetene'], correct: 1, explanation: 'Søvn er grunnleggende fysisk egenomsorg som påvirker hele kroppen.' },
+    { question: 'Hva er emosjonell egenomsorg?', options: ['Å undertrykke følelser', 'Å anerkjenne og bearbeide følelser', 'Å ignorere følelser', 'Å alltid være glad'], correct: 1, explanation: 'Emosjonell egenomsorg handler om å gi plass til og bearbeide følelsene dine.' },
+    { question: 'Hvorfor er grenser viktig for egenomsorg?', options: ['De er ikke viktige', 'De beskytter tid og energi', 'De gjør deg upopulær', 'De er egoistiske'], correct: 1, explanation: 'Sunne grenser beskytter din tid og energi så du kan ta vare på deg selv.' },
+    { question: 'Hva er mental egenomsorg?', options: ['Å aldri tenke', 'Aktiviteter som stimulerer og hviler hjernen', 'Å jobbe konstant', 'Å unngå utfordringer'], correct: 1, explanation: 'Mental egenomsorg inkluderer aktiviteter som både stimulerer og gir hjernen hvile.' },
+    { question: 'Hvordan kan natur være egenomsorg?', options: ['Det kan det ikke', 'Tid i naturen reduserer stress', 'Bare for noen', 'Naturen er farlig'], correct: 1, explanation: 'Forskning viser at tid i naturen reduserer stress og forbedrer humøret.' },
+    { question: 'Er det egenomsorg å si nei?', options: ['Nei, det er uhøflig', 'Ja, det beskytter dine grenser', 'Bare til fremmede', 'Aldri'], correct: 1, explanation: 'Å si nei når det er nødvendig er en viktig del av egenomsorg.' },
+    { question: 'Hva er sosial egenomsorg?', options: ['Å være alene alltid', 'Å pleie relasjoner som gir energi', 'Å ha flest mulig venner', 'Å være med alle'], correct: 1, explanation: 'Sosial egenomsorg handler om å ha meningsfulle relasjoner som støtter deg.' },
+    { question: 'Hvorfor er rutiner viktige for egenomsorg?', options: ['De er kjedelige', 'De skaper struktur og forutsigbarhet', 'De begrenser frihet', 'De er unødvendige'], correct: 1, explanation: 'Rutiner gir struktur som gjør det lettere å inkludere egenomsorg i hverdagen.' },
+    { question: 'Hva er spirituell egenomsorg?', options: ['Bare religion', 'Aktiviteter som gir mening og formål', 'Meditasjon kun', 'Ikke en ting'], correct: 1, explanation: 'Spirituell egenomsorg handler om å koble til det som gir deg mening og formål.' },
+    { question: 'Hvordan påvirker kosthold egenomsorg?', options: ['Det gjør det ikke', 'Næringsrik mat støtter kropp og sinn', 'Bare vekten', 'Mat er ikke viktig'], correct: 1, explanation: 'Det du spiser påvirker energinivå, humør og generell helse.' },
+    { question: 'Er hvile en form for egenomsorg?', options: ['Nei, det er latskap', 'Ja, kropp og sinn trenger hvile', 'Bare når du er syk', 'Hvile er overvurdert'], correct: 1, explanation: 'Hvile er essensielt for at kropp og sinn skal fungere optimalt.' },
+    { question: 'Hva betyr det å lytte til kroppen?', options: ['Ignorere signaler', 'Være oppmerksom på kroppens behov', 'Bare når du er syk', 'Det er ikke mulig'], correct: 1, explanation: 'Å lytte til kroppen betyr å være oppmerksom på signaler om sult, tretthet osv.' },
+    { question: 'Hvorfor er hobbyer viktig for egenomsorg?', options: ['De er tidsløsing', 'De gir glede og avkobling', 'Bare for barn', 'De er produktive'], correct: 1, explanation: 'Hobbyer gir glede, kreativ utfoldelse og mental avkobling.' },
+    { question: 'Kan egenomsorg være gratis?', options: ['Nei, det koster alltid', 'Ja, mange aktiviteter er gratis', 'Bare de dårlige tingene', 'Det meste koster'], correct: 1, explanation: 'Mange former for egenomsorg er gratis: gåturer, pust, søvn, tid med venner.' },
+    { question: 'Hva er et tegn på at du trenger mer egenomsorg?', options: ['Masse energi', 'Konstant utmattelse eller irritabilitet', 'Godt humør', 'Produktivitet'], correct: 1, explanation: 'Utmattelse og irritabilitet kan være tegn på at du forsømmer egen omsorg.' },
+    { question: 'Hvordan kan journalføring være egenomsorg?', options: ['Det kan det ikke', 'Det hjelper med å bearbeide tanker og følelser', 'Bare for forfattere', 'Det er kjedelig'], correct: 1, explanation: 'Journalføring gir rom for refleksjon og bearbeiding av opplevelser.' },
+    { question: 'Er det viktig å planlegge egenomsorg?', options: ['Nei, det skjer naturlig', 'Ja, ellers prioriteres det bort', 'Bare for travle', 'Planlegging er stressende'], correct: 1, explanation: 'Å planlegge egenomsorg sikrer at det faktisk blir prioritert.' },
+    { question: 'Hva er profesjonell egenomsorg?', options: ['Jobbe mer', 'Sette grenser på jobb og unngå utbrenthet', 'Være tilgjengelig alltid', 'Ignorere stress'], correct: 1, explanation: 'Profesjonell egenomsorg handler om sunne arbeidsgrenser og forebygging av utbrenthet.' },
+  ],
+  en: [
+    { question: 'What is self-care?', options: ['Selfishness', 'Taking care of your own needs for better health', 'Ignoring others', 'Spa treatment'], correct: 1, explanation: 'Self-care is about taking care of your physical, mental and emotional needs.' },
+    { question: 'Is self-care selfish?', options: ['Yes, always', 'No, it is necessary to function well', 'Only sometimes', 'It depends'], correct: 1, explanation: 'Self-care is necessary to have energy and capacity to care for others.' },
+    { question: 'What is an example of physical self-care?', options: ['Working overtime', 'Getting enough sleep', 'Checking email', 'Watching news'], correct: 1, explanation: 'Sleep is fundamental physical self-care that affects the whole body.' },
+  ],
+};
+
+// ============================================
+// CATEGORY: GRATITUDE - Takknemlighet
+// ============================================
+
+const gratitudeQuestions: Record<string, GameQuestion[]> = {
+  no: [
+    { question: 'Hva er takknemlighet?', options: ['Å late som alt er bra', 'Å verdsette det gode i livet', 'Å ignorere problemer', 'Å være høflig'], correct: 1, explanation: 'Takknemlighet handler om å aktivt legge merke til og verdsette det positive.' },
+    { question: 'Hvordan påvirker takknemlighet hjernen?', options: ['Ingen effekt', 'Frigjør dopamin og serotonin', 'Gjør deg trøtt', 'Reduserer hjerneaktivitet'], correct: 1, explanation: 'Takknemlighet aktiverer belønningssenteret og frigjør velværehormoner.' },
+    { question: 'Hva er en takknemlighetsjournal?', options: ['En vanlig dagbok', 'En logg over ting du er takknemlig for', 'En ønskeliste', 'En klagebok'], correct: 1, explanation: 'En takknemlighetsjournal er en daglig praksis med å skrive ned ting du er takknemlig for.' },
+    { question: 'Hvor ofte bør man praktisere takknemlighet?', options: ['Bare på bursdagen', 'Regelmessig, gjerne daglig', 'Én gang i året', 'Bare når alt er bra'], correct: 1, explanation: 'Regelmessig praksis gir best effekt på velvære og livskvalitet.' },
+    { question: 'Kan takknemlighet forbedre søvn?', options: ['Nei', 'Ja, det kan roe sinnet før leggetid', 'Bare noen ganger', 'Det holder deg våken'], correct: 1, explanation: 'Forskning viser at takknemlighet før sengetid kan forbedre søvnkvaliteten.' },
+    { question: 'Er det mulig å være takknemlig i vanskelige tider?', options: ['Nei', 'Ja, for de små tingene', 'Bare for positive ting', 'Det er falskt'], correct: 1, explanation: 'Selv i vanskelige tider kan man finne små ting å være takknemlig for.' },
+    { question: 'Hvordan påvirker takknemlighet relasjoner?', options: ['Ingen effekt', 'Det styrker bånd og øker tilfredshet', 'Det gjør deg avhengig', 'Det svekker relasjoner'], correct: 1, explanation: 'Å uttrykke takknemlighet styrker relasjoner og øker gjensidig tilfredshet.' },
+    { question: 'Hva er en enkel takknemlighetsøvelse?', options: ['Å klage mindre', 'Å liste opp tre ting du er takknemlig for', 'Å tenke på hva du mangler', 'Å sammenligne med andre'], correct: 1, explanation: 'En enkel øvelse er å daglig notere tre ting du er takknemlig for.' },
+    { question: 'Kan takknemlighet redusere stress?', options: ['Nei', 'Ja, ved å skifte fokus til det positive', 'Det øker stress', 'Bare midlertidig'], correct: 1, explanation: 'Takknemlighet hjelper med å skifte fokus fra det negative til det positive.' },
+    { question: 'Hvorfor er det bra å uttrykke takknemlighet til andre?', options: ['Det er ikke bra', 'Det styrker både giver og mottaker', 'Bare for mottakeren', 'Det er pinlig'], correct: 1, explanation: 'Å uttrykke takknemlighet øker velvære for både den som gir og mottar.' },
+    { question: 'Hva er forskjellen på takknemlighet og positivitet?', options: ['De er det samme', 'Takknemlighet er mer spesifikk og forankret', 'Positivitet er bedre', 'Ingen forskjell'], correct: 1, explanation: 'Takknemlighet er spesifikk verdsettelse, mens positivitet er mer generell.' },
+    { question: 'Kan barn lære takknemlighet?', options: ['Nei, de er for unge', 'Ja, det kan læres i alle aldre', 'Bare tenåringer', 'Bare voksne'], correct: 1, explanation: 'Takknemlighet kan læres og praktiseres fra ung alder.' },
+    { question: 'Hvordan påvirker takknemlighet mental helse?', options: ['Ingen effekt', 'Reduserer angst og depresjon', 'Forverrer mental helse', 'Bare kortsiktig effekt'], correct: 1, explanation: 'Forskning viser at takknemlighet kan redusere symptomer på angst og depresjon.' },
+    { question: 'Hva betyr det å ta ting for gitt?', options: ['Å være takknemlig', 'Å ikke verdsette det du har', 'Å være fornøyd', 'Å være realistisk'], correct: 1, explanation: 'Å ta ting for gitt betyr å ikke legge merke til eller verdsette det gode.' },
+    { question: 'Hvordan kan takknemlighet praktiseres i hverdagen?', options: ['Bare på spesielle dager', 'Ved å legge merke til små positive ting', 'Bare når alt går bra', 'Det er for vanskelig'], correct: 1, explanation: 'Takknemlighet kan praktiseres ved å aktivt legge merke til hverdagslige gleder.' },
+    { question: 'Er takknemlighet det samme som å ignorere problemer?', options: ['Ja', 'Nei, det handler om å også se det positive', 'De er relatert', 'Bare noen ganger'], correct: 1, explanation: 'Takknemlighet betyr ikke å ignorere problemer, men å også anerkjenne det gode.' },
+    { question: 'Kan takknemlighet forbedre fysisk helse?', options: ['Nei', 'Ja, forskning viser positive helseeffekter', 'Bare mental helse', 'Det er en myte'], correct: 1, explanation: 'Forskning viser at takknemlighet er knyttet til bedre søvn, lavere blodtrykk og sterkere immunforsvar.' },
+    { question: 'Hva er best: å tenke eller skrive takknemlighet?', options: ['Bare tenke', 'Å skrive har sterkere effekt', 'De er like', 'Ingen virker'], correct: 1, explanation: 'Forskning viser at å skrive ned takknemlighet har sterkere positiv effekt.' },
+    { question: 'Hvorfor er det viktig å være spesifikk med takknemlighet?', options: ['Det er ikke viktig', 'Spesifikke ting gir sterkere følelse', 'Generelt er bedre', 'Det tar for lang tid'], correct: 1, explanation: 'Å være spesifikk hjelper hjernen å virkelig føle og verdsette det gode.' },
+    { question: 'Hva er en takknemlighetsmeditasjon?', options: ['Vanlig meditasjon', 'Meditasjon med fokus på det du er takknemlig for', 'En bønneform', 'Ikke en ting'], correct: 1, explanation: 'Takknemlighetsmeditasjon kombinerer meditasjon med refleksjon over det gode i livet.' },
+  ],
+  en: [
+    { question: 'What is gratitude?', options: ['Pretending everything is fine', 'Appreciating the good things in life', 'Ignoring problems', 'Being polite'], correct: 1, explanation: 'Gratitude is about actively noticing and appreciating the positive.' },
+    { question: 'How does gratitude affect the brain?', options: ['No effect', 'Releases dopamine and serotonin', 'Makes you tired', 'Reduces brain activity'], correct: 1, explanation: 'Gratitude activates the reward center and releases feel-good hormones.' },
+    { question: 'What is a gratitude journal?', options: ['A regular diary', 'A log of things you are grateful for', 'A wish list', 'A complaint book'], correct: 1, explanation: 'A gratitude journal is a daily practice of writing down things you are grateful for.' },
+  ],
+};
+
+// ============================================
+// CATEGORY: BOUNDARIES - Grenser
+// ============================================
+
+const boundariesQuestions: Record<string, GameQuestion[]> = {
+  no: [
+    { question: 'Hva er personlige grenser?', options: ['Fysiske vegger', 'Regler du setter for hvordan andre kan behandle deg', 'Å være uhøflig', 'Å unngå alle'], correct: 1, explanation: 'Personlige grenser er de retningslinjene du setter for akseptabel atferd fra andre.' },
+    { question: 'Hvorfor er grenser viktige?', options: ['De er ikke viktige', 'De beskytter din mentale helse og relasjoner', 'De gjør deg upopulær', 'De skaper konflikter'], correct: 1, explanation: 'Sunne grenser beskytter deg og skaper sunnere relasjoner.' },
+    { question: 'Er det egoistisk å sette grenser?', options: ['Ja, alltid', 'Nei, det er sunn selvforsorg', 'Bare noen ganger', 'Det avhenger av grensen'], correct: 1, explanation: 'Å sette grenser er en form for selvrespekt og selvforsorg, ikke egoisme.' },
+    { question: 'Hva er et eksempel på en fysisk grense?', options: ['Å dele alle følelser', 'Å be om ikke å bli berørt uten samtykke', 'Å alltid si ja', 'Å aldri være alene'], correct: 1, explanation: 'Fysiske grenser handler om din kropp og ditt personlige rom.' },
+    { question: 'Hva er en emosjonell grense?', options: ['Å aldri føle noe', 'Å beskytte deg mot andres negative energi', 'Å dele alt med alle', 'Å være kald'], correct: 1, explanation: 'Emosjonelle grenser beskytter deg mot å ta på deg andres følelser.' },
+    { question: 'Hvordan kommuniserer man grenser?', options: ['Ved å ignorere andre', 'Tydelig og respektfullt', 'Ved å bli sint', 'Ved å unngå konfrontasjon'], correct: 1, explanation: 'Grenser kommuniseres best på en klar, rolig og respektfull måte.' },
+    { question: 'Er det greit å si nei?', options: ['Nei, det er uhøflig', 'Ja, det er en grunnleggende rettighet', 'Bare til fremmede', 'Bare i nødsituasjoner'], correct: 1, explanation: 'Å si nei er en grunnleggende rettighet og viktig for sunne grenser.' },
+    { question: 'Hva kan skje uten sunne grenser?', options: ['Bedre relasjoner', 'Utbrenthet og utnyttelse', 'Mer popularitet', 'Ingen konsekvenser'], correct: 1, explanation: 'Uten grenser risikerer man utbrenthet, stress og å bli utnyttet.' },
+    { question: 'Hvordan vet man at en grense er krysset?', options: ['Du føler deg ubehagelig, sint eller utnyttet', 'Du føler deg lykkelig', 'Du merker ingenting', 'Andre forteller deg'], correct: 0, explanation: 'Følelser som ubehag, sinne eller å føle seg utnyttet signaliserer at en grense er krysset.' },
+    { question: 'Kan grenser endres over tid?', options: ['Nei, de er faste', 'Ja, de kan justeres etter behov', 'Bare en gang', 'Bare i kriser'], correct: 1, explanation: 'Grenser kan og bør justeres etter hvert som du og situasjoner endres.' },
+    { question: 'Hva er en tidsgrense?', options: ['Å aldri ha tid', 'Å sette grenser for hvor mye tid du gir til ulike ting', 'Å alltid ha det travelt', 'Å jobbe konstant'], correct: 1, explanation: 'Tidsgrenser handler om å beskytte tiden din og prioritere det viktige.' },
+    { question: 'Hvordan reagerer noen på nye grenser?', options: ['Alle aksepterer med en gang', 'Noen kan reagere negativt i starten', 'Ingen merker det', 'Alle blir glade'], correct: 1, explanation: 'Folk som er vant til å krysse grensene dine kan reagere negativt når du setter dem.' },
+    { question: 'Hva er en digital grense?', options: ['Å aldri bruke teknologi', 'Regler for teknologibruk og tilgjengelighet', 'Å være online alltid', 'Å blokkere alle'], correct: 1, explanation: 'Digitale grenser handler om når og hvordan du er tilgjengelig digitalt.' },
+    { question: 'Er det viktig å respektere andres grenser?', options: ['Nei', 'Ja, det er essensielt for sunne relasjoner', 'Bare noen ganger', 'Bare for noen mennesker'], correct: 1, explanation: 'Å respektere andres grenser er like viktig som å sette egne.' },
+    { question: 'Hvordan bygger man selvtillit til å sette grenser?', options: ['Det kommer av seg selv', 'Gjennom praksis og erfaring', 'Ved å unngå alle', 'Det er umulig'], correct: 1, explanation: 'Selvtillit til å sette grenser bygges gradvis gjennom praksis.' },
+    { question: 'Hva er konsekvenser?', options: ['Straff', 'Det som skjer hvis grenser ikke respekteres', 'Tomme trusler', 'Unødvendige'], correct: 1, explanation: 'Konsekvenser er hva du vil gjøre hvis noen ikke respekterer grensene dine.' },
+    { question: 'Kan man sette grenser på jobb?', options: ['Nei, det er uprofesjonelt', 'Ja, det er viktig for å unngå utbrenthet', 'Bare for sjefer', 'Bare i alvorlige saker'], correct: 1, explanation: 'Arbeidsgrenser er viktige for å opprettholde balanse og unngå utbrenthet.' },
+    { question: 'Hva er skyld i forhold til grenser?', options: ['Tegn på at grensen er feil', 'En vanlig følelse som kan jobbes med', 'Bevis på egoisme', 'Noe som alltid bør følges'], correct: 1, explanation: 'Skyld er vanlig når man setter nye grenser, men betyr ikke at grensen er feil.' },
+    { question: 'Hvorfor er selvkjennskap viktig for grenser?', options: ['Det er ikke viktig', 'Du må kjenne dine behov for å sette grenser', 'Bare for terapi', 'Det tar for lang tid'], correct: 1, explanation: 'Å kjenne dine egne behov og verdier hjelper deg å vite hvilke grenser du trenger.' },
+    { question: 'Hva betyr det å holde en grense?', options: ['Å aldri endre den', 'Å følge opp med konsekvenser når den brytes', 'Å skrike på folk', 'Å gi opp'], correct: 1, explanation: 'Å holde en grense betyr å konsekvent følge opp når den ikke respekteres.' },
+  ],
+  en: [
+    { question: 'What are personal boundaries?', options: ['Physical walls', 'Rules you set for how others can treat you', 'Being rude', 'Avoiding everyone'], correct: 1, explanation: 'Personal boundaries are the guidelines you set for acceptable behavior from others.' },
+    { question: 'Why are boundaries important?', options: ['They are not important', 'They protect your mental health and relationships', 'They make you unpopular', 'They create conflicts'], correct: 1, explanation: 'Healthy boundaries protect you and create healthier relationships.' },
+    { question: 'Is it selfish to set boundaries?', options: ['Yes, always', 'No, it is healthy self-care', 'Only sometimes', 'It depends on the boundary'], correct: 1, explanation: 'Setting boundaries is a form of self-respect and self-care, not selfishness.' },
+  ],
+};
+
+// ============================================
 // GAME CATEGORIES - matching Forståelse section
 // ============================================
 
@@ -3344,8 +3482,8 @@ export const GAME_CATEGORIES: GameCategory[] = [
     id: 'selfEsteem',
     titleKey: 'gameCategory_selfEsteem_title',
     descKey: 'gameCategory_selfEsteem_desc',
-    icon: 'heart',
-    color: '#E8B4B8',
+    icon: 'star',
+    color: '#F5B041',
     questions: selfEsteemQuestions,
   },
   {
@@ -3353,15 +3491,15 @@ export const GAME_CATEGORIES: GameCategory[] = [
     titleKey: 'gameCategory_coping_title',
     descKey: 'gameCategory_coping_desc',
     icon: 'shield-checkmark',
-    color: '#A8D5BA',
+    color: '#7B9E87',
     questions: copingQuestions,
   },
   {
     id: 'thoughtPatterns',
     titleKey: 'gameCategory_thoughtPatterns_title',
     descKey: 'gameCategory_thoughtPatterns_desc',
-    icon: 'bulb',
-    color: '#B4C7E8',
+    icon: 'git-branch',
+    color: '#9B7EBD',
     questions: thoughtPatternsQuestions,
   },
   {
@@ -3369,24 +3507,40 @@ export const GAME_CATEGORIES: GameCategory[] = [
     titleKey: 'gameCategory_stress_title',
     descKey: 'gameCategory_stress_desc',
     icon: 'flash',
-    color: '#F5D6BA',
+    color: '#CD853F',
     questions: stressQuestions,
   },
   {
-    id: 'anxiety',
-    titleKey: 'gameCategory_anxiety_title',
-    descKey: 'gameCategory_anxiety_desc',
-    icon: 'cloud',
-    color: '#D4B8E8',
-    questions: anxietyQuestions,
+    id: 'mindfulness',
+    titleKey: 'gameCategory_mindfulness_title',
+    descKey: 'gameCategory_mindfulness_desc',
+    icon: 'leaf',
+    color: '#66BB6A',
+    questions: mindfulnessQuestions,
   },
   {
-    id: 'depression',
-    titleKey: 'gameCategory_depression_title',
-    descKey: 'gameCategory_depression_desc',
-    icon: 'rainy',
-    color: '#B8D4E8',
-    questions: depressionQuestions,
+    id: 'selfCare',
+    titleKey: 'gameCategory_selfCare_title',
+    descKey: 'gameCategory_selfCare_desc',
+    icon: 'heart',
+    color: '#E57373',
+    questions: selfCareQuestions,
+  },
+  {
+    id: 'gratitude',
+    titleKey: 'gameCategory_gratitude_title',
+    descKey: 'gameCategory_gratitude_desc',
+    icon: 'sunny',
+    color: '#FFD54F',
+    questions: gratitudeQuestions,
+  },
+  {
+    id: 'boundaries',
+    titleKey: 'gameCategory_boundaries_title',
+    descKey: 'gameCategory_boundaries_desc',
+    icon: 'hand-left',
+    color: '#4DB6AC',
+    questions: boundariesQuestions,
   },
 ];
 
