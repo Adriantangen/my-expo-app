@@ -228,6 +228,13 @@ const FONT_SIZE_OPTIONS = [
   { id: 'xxl', name: 'Mega', size: 52 },
 ];
 
+// Title position options for cover
+const TITLE_POSITION_OPTIONS = [
+  { id: 'top', name: 'Øverst', icon: 'arrow-up' },
+  { id: 'center', name: 'Midtstilt', icon: 'remove' },
+  { id: 'bottom', name: 'Nederst', icon: 'arrow-down' },
+];
+
 // Mood options
 const MOODS = [
   { id: 'amazing', emoji: '🌟', label: 'Fantastisk' },
