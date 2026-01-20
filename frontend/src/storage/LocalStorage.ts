@@ -141,6 +141,9 @@ export interface LocalDiaryEntry {
   mood?: string;
   images?: string[];
   backgroundColor?: string;
+  gratitude?: string;
+  highlight?: string;
+  bodySensations?: string;
   createdAt: string;
   updatedAt: string;
 }
