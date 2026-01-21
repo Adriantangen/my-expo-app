@@ -397,3 +397,59 @@ export async function importData(data: any): Promise<void> {
 export function generateId(): string {
   return Date.now().toString(36) + Math.random().toString(36).substr(2);
 }
+
+// ============ DAILY REFLECTIONS ============
+
+export interface DailyReflection {
+  id: string;
+  date: string;
+  category: string;
+  gratitude?: string;
+  highlight?: string;
+  learning?: string;
+  responses: Record<string, string>;
+  createdAt: string;
+}
+
+export async function getDailyReflections(): Promise<DailyReflection[]> {
+  const data = await AsyncStorage.getItem(KEYS.DAILY_REFLECTIONS);
+  return data ? JSON.parse(data) : [];
+}
+
+export async function saveDailyReflection(reflection: DailyReflection): Promise<void> {
+  const reflections = await getDailyReflections();
+  reflections.unshift(reflection); // Add to beginning
+  await AsyncStorage.setItem(KEYS.DAILY_REFLECTIONS, JSON.stringify(reflections));
+}
+
+export async function deleteDailyReflection(id: string): Promise<void> {
+  const reflections = await getDailyReflections();
+  const filtered = reflections.filter(r => r.id !== id);
+  await AsyncStorage.setItem(KEYS.DAILY_REFLECTIONS, JSON.stringify(filtered));
+}
+
+// ============ SAVED CHAT MESSAGES ============
+
+export interface SavedChatMessage {
+  id: string;
+  message: string;
+  savedAt: string;
+  note?: string;
+}
+
+export async function getSavedChatMessages(): Promise<SavedChatMessage[]> {
+  const data = await AsyncStorage.getItem(KEYS.SAVED_CHAT_MESSAGES);
+  return data ? JSON.parse(data) : [];
+}
+
+export async function saveChatMessage(message: SavedChatMessage): Promise<void> {
+  const messages = await getSavedChatMessages();
+  messages.unshift(message); // Add to beginning
+  await AsyncStorage.setItem(KEYS.SAVED_CHAT_MESSAGES, JSON.stringify(messages));
+}
+
+export async function deleteSavedChatMessage(id: string): Promise<void> {
+  const messages = await getSavedChatMessages();
+  const filtered = messages.filter(m => m.id !== id);
+  await AsyncStorage.setItem(KEYS.SAVED_CHAT_MESSAGES, JSON.stringify(filtered));
+}
