@@ -374,36 +374,37 @@ export default function SessionScreen() {
   const handleSave = async () => {
     setIsSaving(true);
     try {
-      // Create diary entry in local storage
-      const entry: LocalStorage.LocalDiaryEntry = {
+      // Create daily reflection entry (separate from diary)
+      const reflection: LocalStorage.DailyReflection = {
         id: LocalStorage.generateId(),
         date: new Date().toISOString(),
-        situation: howAreYou,
-        feelings: selectedFeelings,
-        thoughts: thoughts,
-        mood: selectedFeelings[0] || 'neutral',
+        category: selectedCategory,
         gratitude: gratitude.trim() || undefined,
         highlight: todayHighlight.trim() || undefined,
+        responses: {
+          howAreYou,
+          feelings: selectedFeelings.join(', '),
+          thoughts,
+        },
         createdAt: new Date().toISOString(),
-        updatedAt: new Date().toISOString(),
       };
 
-      await LocalStorage.saveDiaryEntry(entry);
+      await LocalStorage.saveDailyReflection(reflection);
 
       if (Platform.OS === 'web') {
         window.alert('Refleksjon lagret!');
         resetForm();
-        router.replace('/(tabs)/diary');
+        router.replace('/(tabs)');
       } else {
         Alert.alert(
           'Lagret!', 
-          'Din refleksjon er nå lagret i dagboken din.',
+          'Din daglige refleksjon er nå lagret.',
           [
             {
               text: 'OK',
               onPress: () => {
                 resetForm();
-                router.replace('/(tabs)/diary');
+                router.replace('/(tabs)');
               },
             },
           ]
