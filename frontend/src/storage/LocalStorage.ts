@@ -20,6 +20,12 @@ const KEYS = {
   DIARY_ENTRIES: 'mindary_diary_entries',
   DIARY_SETTINGS: 'mindary_diary_settings',
   
+  // Daily Reflections (separate from diary)
+  DAILY_REFLECTIONS: 'mindary_daily_reflections',
+  
+  // Saved Chat Messages
+  SAVED_CHAT_MESSAGES: 'mindary_saved_chat_messages',
+  
   // Goals
   GOALS: 'mindary_goals',
   
