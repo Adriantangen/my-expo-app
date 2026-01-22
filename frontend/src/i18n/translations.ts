@@ -1113,6 +1113,8 @@ export const translations = {
     lockResetApp: "Tilbakestill app",
     lockReset: "Tilbakestill",
     lockPinResetError: "Kunne ikke oppdatere PIN-koden. Prøv igjen.",
+    lockRecoverWithQuestionsDesc: "Svar på sikkerhetsspørsmålene dine for å tilbakestille PIN-koden.",
+    lockEnterNewPinDesc: "Flott! Nå kan du sette en ny 6-sifret PIN-kode.",
     
     // === CHAT SCREEN ===
     chatTitle: "Refleksjonschat",
