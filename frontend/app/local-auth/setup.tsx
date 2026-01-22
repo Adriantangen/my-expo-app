@@ -279,14 +279,14 @@ export default function SetupScreen() {
         <Text style={styles.questionLabel}>{t('setupQuestion1')}</Text>
         <TextInput
           style={styles.questionInput}
-          placeholder="Skriv inn ditt eget spørsmål..."
+          placeholder={t('setupEnterYourQuestion')}
           placeholderTextColor="#999"
           value={customQuestion1}
           onChangeText={setCustomQuestion1}
         />
         <TextInput
           style={styles.answerInput}
-          placeholder="Ditt svar..."
+          placeholder={t('setupYourAnswer')}
           placeholderTextColor="#999"
           value={answer1}
           onChangeText={setAnswer1}
@@ -296,17 +296,17 @@ export default function SetupScreen() {
 
       {/* Spørsmål 2 */}
       <View style={styles.securityQuestionContainer}>
-        <Text style={styles.questionLabel}>Spørsmål 2</Text>
+        <Text style={styles.questionLabel}>{t('setupQuestion2')}</Text>
         <TextInput
           style={styles.questionInput}
-          placeholder="Skriv inn ditt eget spørsmål..."
+          placeholder={t('setupEnterYourQuestion')}
           placeholderTextColor="#999"
           value={customQuestion2}
           onChangeText={setCustomQuestion2}
         />
         <TextInput
           style={styles.answerInput}
-          placeholder="Ditt svar..."
+          placeholder={t('setupYourAnswer')}
           placeholderTextColor="#999"
           value={answer2}
           onChangeText={setAnswer2}
@@ -325,10 +325,10 @@ export default function SetupScreen() {
         disabled={loading || !customQuestion1.trim() || !answer1.trim() || !customQuestion2.trim() || !answer2.trim()}
       >
         {loading ? (
-          <Text style={styles.completeButtonText}>Setter opp...</Text>
+          <Text style={styles.completeButtonText}>{t('setupSettingUp')}</Text>
         ) : (
           <>
-            <Text style={styles.completeButtonText}>Fullfør oppsett</Text>
+            <Text style={styles.completeButtonText}>{t('setupComplete')}</Text>
             <Ionicons name="checkmark-circle" size={20} color="#fff" />
           </>
         )}
