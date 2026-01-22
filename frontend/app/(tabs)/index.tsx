@@ -461,6 +461,22 @@ export default function HomeScreen() {
           </View>
         </View>
 
+        {/* Daglige refleksjoner - egen logg */}
+        <TouchableOpacity
+          style={styles.reflectionsCard}
+          onPress={() => router.push('/reflections')}
+          activeOpacity={0.9}
+        >
+          <View style={styles.reflectionsIcon}>
+            <Ionicons name="journal" size={24} color="#9B7EBD" />
+          </View>
+          <View style={styles.reflectionsText}>
+            <Text style={styles.reflectionsTitle}>Daglige refleksjoner</Text>
+            <Text style={styles.reflectionsSubtitle}>Se dine lagrede tanker og innsikter</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+        </TouchableOpacity>
+
         {/* Recent Entries */}
         {entries.length > 0 && (
           <View style={styles.section}>
