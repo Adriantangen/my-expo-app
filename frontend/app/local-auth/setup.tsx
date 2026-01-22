@@ -105,7 +105,7 @@ export default function SetupScreen() {
   const handleComplete = async () => {
     // Valider sikkerhetsspørsmål
     if (!customQuestion1.trim() || !answer1.trim() || !customQuestion2.trim() || !answer2.trim()) {
-      Alert.alert('Feil', 'Vennligst fyll ut begge sikkerhetsspørsmålene og svarene');
+      Alert.alert(t('commonError'), t('setupErrorSecurityQuestions'));
       return;
     }
     
@@ -128,9 +128,9 @@ export default function SetupScreen() {
       console.error('Setup failed:', error);
       setLoading(false);
       if (Platform.OS === 'web') {
-        window.alert('Kunne ikke opprette kontoen. Prøv igjen.');
+        window.alert(t('setupErrorGeneric'));
       } else {
-        Alert.alert('Feil', 'Kunne ikke opprette kontoen. Prøv igjen.');
+        Alert.alert(t('commonError'), t('setupErrorGeneric'));
       }
     }
   };
