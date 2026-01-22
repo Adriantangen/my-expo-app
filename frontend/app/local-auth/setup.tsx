@@ -163,8 +163,8 @@ export default function SetupScreen() {
 
   const renderStep2 = () => (
     <View style={styles.stepContainer}>
-      <Text style={styles.stepTitle}>Velg PIN-kode</Text>
-      <Text style={styles.stepSubtitle}>Velg en 6-sifret kode</Text>
+      <Text style={styles.stepTitle}>{t('setupChoosePin')}</Text>
+      <Text style={styles.stepSubtitle}>{t('setupChoose6DigitPin')}</Text>
       
       <View style={styles.pinInputWrapper}>
         <TextInput
@@ -184,14 +184,14 @@ export default function SetupScreen() {
         </TouchableOpacity>
       </View>
       
-      <Text style={styles.pinHint}>{pin.length}/6 siffer</Text>
+      <Text style={styles.pinHint}>{pin.length}/6 {t('setupDigits')}</Text>
       
       <TouchableOpacity 
         style={[styles.nextButton, pin.length !== 6 && styles.nextButtonDisabled]}
         onPress={handleNext}
         disabled={pin.length !== 6}
       >
-        <Text style={styles.nextButtonText}>Neste</Text>
+        <Text style={styles.nextButtonText}>{t('commonNext')}</Text>
         <Ionicons name="arrow-forward" size={20} color="#fff" />
       </TouchableOpacity>
     </View>
@@ -199,8 +199,8 @@ export default function SetupScreen() {
 
   const renderStep3 = () => (
     <View style={styles.stepContainer}>
-      <Text style={styles.stepTitle}>Bekreft PIN-kode</Text>
-      <Text style={styles.stepSubtitle}>Skriv inn PIN-koden igjen</Text>
+      <Text style={styles.stepTitle}>{t('setupConfirmPin')}</Text>
+      <Text style={styles.stepSubtitle}>{t('setupEnterPinAgain')}</Text>
       
       <View style={styles.pinInputWrapper}>
         <TextInput
