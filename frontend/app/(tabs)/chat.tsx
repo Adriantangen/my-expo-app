@@ -789,4 +789,17 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.md,
     color: colors.text.tertiary,
   },
+  messageWrapper: {
+    flex: 1,
+    flexDirection: 'column',
+    alignItems: 'flex-end',
+  },
+  saveButton: {
+    padding: spacing.xs,
+    marginTop: 4,
+    opacity: 0.7,
+  },
+  saveButtonSaved: {
+    opacity: 1,
+  },
 });
