@@ -26,12 +26,14 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 import { useRouter } from 'expo-router';
 import * as LocalAuthentication from 'expo-local-authentication';
+import { useTranslation } from 'react-i18next';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 export default function SetupScreen() {
   const { setupAccount, biometricAvailable: contextBiometricAvailable } = useLocalAuth();
   const router = useRouter();
+  const { t } = useTranslation();
   
   const [step, setStep] = useState(1);
   const [name, setName] = useState('');
