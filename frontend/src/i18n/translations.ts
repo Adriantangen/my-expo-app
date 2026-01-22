@@ -4545,7 +4545,7 @@ export const translations = {
     chatSubtitle: "Bezpieczny i prywatny",
     chatPrivacyNotice: "Wiadomości usuwane przy wyjściu",
     chatPlaceholder: "Napisz co masz na sercu...",
-    chatWelcome: "Cześć! 👋 Jestem tu, żeby słuchać. Wszystko usuwane przy wyjściu.",
+    chatWelcome: "Cześć! 👋 Jestem tu, żeby słuchać i zadawać pytania do refleksji. Możesz pisać swobodnie o tym, co masz na sercu. Wszystko, co tu napiszesz, jest usuwane po wyjściu - to bezpieczna przestrzeń tylko dla Ciebie.",
     chatDeleteConversation: "Usuń rozmowę",
     chatDeleteConfirm: "Usunąć całą rozmowę?",
     chatMessageSaved: "Zapisano!",
