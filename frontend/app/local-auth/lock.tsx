@@ -435,7 +435,7 @@ export default function LockScreen() {
           {forgotPinStep === 1 ? (
             <>
               <Text style={styles.modalDescription}>
-                Svar på sikkerhetsspørsmålene dine for å tilbakestille PIN-koden.
+                {t('lockRecoverWithQuestionsDesc') || 'Svar på sikkerhetsspørsmålene dine for å tilbakestille PIN-koden.'}
               </Text>
               
               {securityQuestions && (
@@ -446,7 +446,7 @@ export default function LockScreen() {
                     </Text>
                     <TextInput
                       style={styles.securityAnswerInput}
-                      placeholder="Ditt svar"
+                      placeholder={t('lockAnswer')}
                       placeholderTextColor="#999"
                       value={securityAnswer1}
                       onChangeText={setSecurityAnswer1}
@@ -460,7 +460,7 @@ export default function LockScreen() {
                     </Text>
                     <TextInput
                       style={styles.securityAnswerInput}
-                      placeholder="Ditt svar"
+                      placeholder={t('lockAnswer')}
                       placeholderTextColor="#999"
                       value={securityAnswer2}
                       onChangeText={setSecurityAnswer2}
@@ -479,13 +479,13 @@ export default function LockScreen() {
                 onPress={handleVerifySecurityAnswers}
                 disabled={!securityAnswer1 || !securityAnswer2}
               >
-                <Text style={styles.verifyButtonText}>Bekreft svar</Text>
+                <Text style={styles.verifyButtonText}>{t('lockVerify')}</Text>
               </TouchableOpacity>
             </>
           ) : (
             <>
               <Text style={styles.modalDescription}>
-                Flott! Nå kan du sette en ny 6-sifret PIN-kode.
+                {t('lockEnterNewPinDesc') || 'Flott! Nå kan du sette en ny 6-sifret PIN-kode.'}
               </Text>
               
               <View style={styles.securityQuestionBlock}>
