@@ -279,18 +279,18 @@ export default function LockScreen() {
     } else {
       // No security questions - fall back to reset
       if (Platform.OS === 'web') {
-        if (window.confirm('Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data. Er du sikker?')) {
+        if (window.confirm(t('lockNoSecurityQuestionsReset') || 'Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data. Er du sikker?')) {
           localStorage.clear();
           window.location.reload();
         }
       } else {
         Alert.alert(
-          'Tilbakestill app',
-          'Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data og la deg starte på nytt. Er du sikker?',
+          t('lockResetApp') || 'Tilbakestill app',
+          t('lockNoSecurityQuestionsResetDesc') || 'Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data og la deg starte på nytt. Er du sikker?',
           [
-            { text: 'Avbryt', style: 'cancel' },
+            { text: t('commonCancel'), style: 'cancel' },
             { 
-              text: 'Tilbakestill', 
+              text: t('lockReset') || 'Tilbakestill', 
               style: 'destructive',
               onPress: async () => {
                 await resetAllData();
