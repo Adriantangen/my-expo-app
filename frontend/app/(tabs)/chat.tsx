@@ -378,9 +378,9 @@ export default function ChatScreen() {
         m.id === message.id ? { ...m, saved: true } : m
       ));
       
-      Alert.alert('Lagret!', 'Meldingen er lagret i "Daglige refleksjoner".');
+      Alert.alert(t('chatMessageSaved'), t('chatMessageSavedDesc'));
     } catch (error) {
-      Alert.alert('Feil', 'Kunne ikke lagre meldingen.');
+      Alert.alert(t('commonError'), t('chatSaveError'));
     }
   };
 
