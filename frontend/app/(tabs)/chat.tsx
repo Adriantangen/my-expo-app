@@ -250,6 +250,7 @@ const WELCOME_MESSAGE: Message = {
 };
 
 export default function ChatScreen() {
+  const { t } = useTranslation();
   const scrollViewRef = useRef<ScrollView>(null);
   const [messages, setMessages] = useState<Message[]>([WELCOME_MESSAGE]);
   const [inputText, setInputText] = useState('');
