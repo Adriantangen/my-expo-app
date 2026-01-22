@@ -362,6 +362,26 @@ export default function ChatScreen() {
     );
   };
 
+  const handleSaveMessage = async (message: Message) => {
+    try {
+      const savedMessage: LocalStorage.SavedChatMessage = {
+        id: LocalStorage.generateId(),
+        message: message.text,
+        savedAt: new Date().toISOString(),
+      };
+      await LocalStorage.saveChatMessage(savedMessage);
+      
+      // Oppdater meldingen til å vise at den er lagret
+      setMessages(prev => prev.map(m => 
+        m.id === message.id ? { ...m, saved: true } : m
+      ));
+      
+      Alert.alert('Lagret!', 'Meldingen er lagret i "Daglige refleksjoner".');
+    } catch (error) {
+      Alert.alert('Feil', 'Kunne ikke lagre meldingen.');
+    }
+  };
+
   const handleCallHelpline = () => {
     Linking.openURL('tel:116123');
   };
