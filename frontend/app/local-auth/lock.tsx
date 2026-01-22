@@ -308,17 +308,17 @@ export default function LockScreen() {
     if (isValid) {
       setForgotPinStep(2);
     } else {
-      setForgotPinError('Svarene er ikke riktige. Prøv igjen.');
+      setForgotPinError(t('lockWrongAnswersDesc'));
     }
   };
 
   const handleSetNewPin = async () => {
     if (newPin.length !== 6) {
-      setForgotPinError('PIN-koden må være 6 siffer');
+      setForgotPinError(t('setupErrorPin6Digits'));
       return;
     }
     if (newPin !== confirmNewPin) {
-      setForgotPinError('PIN-kodene stemmer ikke overens');
+      setForgotPinError(t('setupErrorPinMismatch'));
       return;
     }
     
@@ -329,9 +329,9 @@ export default function LockScreen() {
       setSecurityAnswer2('');
       setNewPin('');
       setConfirmNewPin('');
-      Alert.alert('Suksess', 'Din PIN-kode er nå oppdatert!');
+      Alert.alert(t('lockPinReset'), t('lockPinResetSuccess'));
     } catch (error) {
-      setForgotPinError('Kunne ikke oppdatere PIN-koden. Prøv igjen.');
+      setForgotPinError(t('lockPinResetError') || 'Kunne ikke oppdatere PIN-koden. Prøv igjen.');
     }
   };
 
