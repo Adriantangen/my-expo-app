@@ -3,7 +3,7 @@
  * Oppretter lokal konto med navn, PIN og biometri
  */
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   View,
   Text,
@@ -25,6 +25,7 @@ import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 import { useRouter } from 'expo-router';
+import * as LocalAuthentication from 'expo-local-authentication';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
