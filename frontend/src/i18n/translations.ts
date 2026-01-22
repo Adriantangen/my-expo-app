@@ -2990,7 +2990,7 @@ export const translations = {
     chatSubtitle: "Sûr et privé",
     chatPrivacyNotice: "Vos messages sont supprimés quand vous partez",
     chatPlaceholder: "Écrivez ce qui vous tient à cœur...",
-    chatWelcome: "Bonjour! 👋 Je suis là pour écouter. Tout est supprimé quand vous quittez.",
+    chatWelcome: "Bonjour! 👋 Je suis là pour écouter et poser des questions de réflexion. Vous pouvez écrire librement sur ce qui vous tient à cœur. Tout ce que vous écrivez ici est supprimé quand vous quittez - c'est un espace sûr juste pour vous.",
     chatDeleteConversation: "Supprimer la conversation",
     chatDeleteConfirm: "Supprimer toute la conversation?",
     chatMessageSaved: "Sauvegardé!",
