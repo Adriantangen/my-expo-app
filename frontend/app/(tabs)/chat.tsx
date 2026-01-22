@@ -400,17 +400,17 @@ export default function ChatScreen() {
         <View style={styles.crisisModal}>
           <View style={styles.crisisHeader}>
             <Ionicons name="heart" size={40} color="#E53935" />
-            <Text style={styles.crisisTitle}>Du er ikke alene</Text>
+            <Text style={styles.crisisTitle}>{t('crisisTitle')}</Text>
           </View>
           
           <Text style={styles.crisisText}>
-            Det høres ut som du har det veldig vanskelig akkurat nå. Det finnes mennesker som ønsker å hjelpe deg.
+            {t('crisisMessage')}
           </Text>
           
           <View style={styles.helplineBox}>
-            <Text style={styles.helplineLabel}>Mental Helse Hjelpetelefonen</Text>
-            <Text style={styles.helplineNumber}>116 123</Text>
-            <Text style={styles.helplineInfo}>Åpent 24 timer, hele året</Text>
+            <Text style={styles.helplineLabel}>{t('crisisHelpline')}</Text>
+            <Text style={styles.helplineNumber}>{t('crisisHelplineNumber')}</Text>
+            <Text style={styles.helplineInfo}>{t('crisisHelplineHours')}</Text>
           </View>
           
           <TouchableOpacity 
@@ -418,7 +418,7 @@ export default function ChatScreen() {
             onPress={handleCallHelpline}
           >
             <Ionicons name="call" size={24} color="#FFF" />
-            <Text style={styles.callButtonText}>Ring nå</Text>
+            <Text style={styles.callButtonText}>{t('crisisCallNow')}</Text>
           </TouchableOpacity>
           
           <Text style={styles.otherResources}>Andre ressurser:</Text>
