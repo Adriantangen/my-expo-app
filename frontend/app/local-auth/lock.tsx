@@ -200,9 +200,9 @@ export default function LockScreen() {
       if (newAttempts >= 5) {
         setLocked(true);
         setLockTimer(30); // 30 seconds lockout
-        setError('For mange forsøk. Prøv igjen om 30 sekunder.');
+        setError(t('lockTooManyAttempts') || 'For mange forsøk. Prøv igjen om 30 sekunder.');
       } else {
-        setError(`Feil PIN-kode. ${5 - newAttempts} forsøk igjen.`);
+        setError(t('lockWrongPinAttempts', { remaining: 5 - newAttempts }) || `Feil PIN-kode. ${5 - newAttempts} forsøk igjen.`);
       }
     }
   };
@@ -255,9 +255,9 @@ export default function LockScreen() {
       if (newAttempts >= 5) {
         setLocked(true);
         setLockTimer(30);
-        setError('For mange forsøk. Prøv igjen om 30 sekunder.');
+        setError(t('lockTooManyAttempts') || 'For mange forsøk. Prøv igjen om 30 sekunder.');
       } else {
-        setError(`Feil PIN-kode. ${5 - newAttempts} forsøk igjen.`);
+        setError(t('lockWrongPinAttempts', { remaining: 5 - newAttempts }) || `Feil PIN-kode. ${5 - newAttempts} forsøk igjen.`);
       }
     }
   };
