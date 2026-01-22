@@ -4915,7 +4915,7 @@ export const translations = {
     chatSubtitle: "Säker och privat",
     chatPrivacyNotice: "Meddelanden raderas när du lämnar",
     chatPlaceholder: "Skriv vad du har på hjärtat...",
-    chatWelcome: "Hej! 👋 Jag är här för att lyssna. Allt raderas när du lämnar.",
+    chatWelcome: "Hej! 👋 Jag är här för att lyssna och ställa reflektionsfrågor. Du kan skriva fritt om vad du har på hjärtat. Allt du skriver här raderas när du lämnar - detta är ett säkert utrymme bara för dig.",
     chatDeleteConversation: "Radera konversation",
     chatDeleteConfirm: "Radera hela konversationen?",
     chatMessageSaved: "Sparat!",
