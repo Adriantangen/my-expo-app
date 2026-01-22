@@ -137,12 +137,12 @@ export default function SetupScreen() {
 
   const renderStep1 = () => (
     <View style={styles.stepContainer}>
-      <Text style={styles.stepTitle}>Hva heter du?</Text>
-      <Text style={styles.stepSubtitle}>Dette brukes kun lokalt på din enhet</Text>
+      <Text style={styles.stepTitle}>{t('setupWhatIsYourName')}</Text>
+      <Text style={styles.stepSubtitle}>{t('setupNameUsedLocally')}</Text>
       
       <TextInput
         style={styles.nameInput}
-        placeholder="Ditt navn"
+        placeholder={t('setupYourName')}
         placeholderTextColor="#999"
         value={name}
         onChangeText={setName}
@@ -155,7 +155,7 @@ export default function SetupScreen() {
         onPress={handleNext}
         disabled={!name.trim()}
       >
-        <Text style={styles.nextButtonText}>Neste</Text>
+        <Text style={styles.nextButtonText}>{t('commonNext')}</Text>
         <Ionicons name="arrow-forward" size={20} color="#fff" />
       </TouchableOpacity>
     </View>
