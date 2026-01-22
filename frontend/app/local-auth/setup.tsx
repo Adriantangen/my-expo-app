@@ -30,7 +30,7 @@ import * as LocalAuthentication from 'expo-local-authentication';
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 export default function SetupScreen() {
-  const { setupAccount, biometricAvailable } = useLocalAuth();
+  const { setupAccount, biometricAvailable: contextBiometricAvailable } = useLocalAuth();
   const router = useRouter();
   
   const [step, setStep] = useState(1);
@@ -40,6 +40,7 @@ export default function SetupScreen() {
   const [enableBiometric, setEnableBiometric] = useState(true);
   const [loading, setLoading] = useState(false);
   const [showPin, setShowPin] = useState(false);
+  const [localBiometricAvailable, setLocalBiometricAvailable] = useState(false);
   
   // Egendefinerte sikkerhetsspørsmål
   const [customQuestion1, setCustomQuestion1] = useState('');
@@ -47,6 +48,28 @@ export default function SetupScreen() {
   const [customQuestion2, setCustomQuestion2] = useState('');
   const [answer2, setAnswer2] = useState('');
 
+  // Sjekk biometri tilgjengelighet direkte ved mount
+  useEffect(() => {
+    const checkBiometric = async () => {
+      if (Platform.OS === 'web') {
+        setLocalBiometricAvailable(false);
+        return;
+      }
+      try {
+        const compatible = await LocalAuthentication.hasHardwareAsync();
+        const enrolled = await LocalAuthentication.isEnrolledAsync();
+        console.log('Biometric check - compatible:', compatible, 'enrolled:', enrolled);
+        setLocalBiometricAvailable(compatible && enrolled);
+      } catch (error) {
+        console.error('Biometric check error:', error);
+        setLocalBiometricAvailable(false);
+      }
+    };
+    checkBiometric();
+  }, []);
+
+  // Bruk lokal sjekk eller context
+  const biometricAvailable = localBiometricAvailable || contextBiometricAvailable;
   const [fontsLoaded] = useFonts({
     AmaticSC_700Bold,
   });
