@@ -32,10 +32,12 @@ import Animated, {
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useRouter } from 'expo-router';
 import * as LocalAuthentication from 'expo-local-authentication';
+import { useTranslation } from 'react-i18next';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 export default function LockScreen() {
+  const { t } = useTranslation();
   const { 
     user, 
     biometricAvailable, 
