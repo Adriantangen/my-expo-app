@@ -2109,6 +2109,13 @@ export const translations = {
     lockWrongAnswersDesc: "The answers are incorrect. Please try again.",
     lockNoSecurityQuestions: "No security questions",
     lockNoSecurityQuestionsDesc: "Please contact support for help.",
+    lockTooManyAttempts: "Too many attempts. Try again in 30 seconds.",
+    lockWrongPinAttempts: "Wrong PIN code. {{remaining}} attempts left.",
+    lockNoSecurityQuestionsReset: "No security questions set up. This will delete all data. Are you sure?",
+    lockNoSecurityQuestionsResetDesc: "No security questions set up. This will delete all data and let you start over. Are you sure?",
+    lockResetApp: "Reset app",
+    lockReset: "Reset",
+    lockPinResetError: "Could not update PIN code. Please try again.",
     
     // === CHAT SCREEN ===
     chatTitle: "Reflection Chat",
