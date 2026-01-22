@@ -79,19 +79,19 @@ export default function SetupScreen() {
   const handleNext = () => {
     if (step === 1) {
       if (!name.trim()) {
-        Alert.alert('Feil', 'Vennligst skriv inn navnet ditt');
+        Alert.alert(t('commonError'), t('setupErrorEnterName'));
         return;
       }
       setStep(2);
     } else if (step === 2) {
       if (pin.length !== 6) {
-        Alert.alert('Feil', 'PIN-koden må være nøyaktig 6 siffer');
+        Alert.alert(t('commonError'), t('setupErrorPin6Digits'));
         return;
       }
       setStep(3);
     } else if (step === 3) {
       if (pin !== confirmPin) {
-        Alert.alert('Feil', 'PIN-kodene stemmer ikke overens');
+        Alert.alert(t('commonError'), t('setupErrorPinMismatch'));
         setConfirmPin('');
         return;
       }
