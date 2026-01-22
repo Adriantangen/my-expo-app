@@ -17,11 +17,9 @@ import { useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
-import { useTranslation } from '../../src/i18n/useTranslation';
 
 export default function ReflectionsScreen() {
   const router = useRouter();
-  const { t } = useTranslation();
   const [reflections, setReflections] = useState<LocalStorage.DailyReflection[]>([]);
   const [savedMessages, setSavedMessages] = useState<LocalStorage.SavedChatMessage[]>([]);
   const [refreshing, setRefreshing] = useState(false);
