@@ -3375,7 +3375,7 @@ export const translations = {
     chatSubtitle: "Seguro y privado",
     chatPrivacyNotice: "Tus mensajes se eliminan cuando sales",
     chatPlaceholder: "Escribe lo que sientes...",
-    chatWelcome: "¡Hola! 👋 Estoy aquí para escuchar. Todo se elimina cuando sales.",
+    chatWelcome: "¡Hola! 👋 Estoy aquí para escuchar y hacer preguntas de reflexión. Puedes escribir libremente sobre lo que tienes en el corazón. Todo lo que escribas aquí se elimina cuando sales - este es un espacio seguro solo para ti.",
     chatDeleteConversation: "Eliminar conversación",
     chatDeleteConfirm: "¿Eliminar toda la conversación?",
     chatMessageSaved: "¡Guardado!",
