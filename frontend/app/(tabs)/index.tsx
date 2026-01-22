@@ -857,4 +857,36 @@ const styles = StyleSheet.create({
     color: colors.text.secondary,
     textAlign: 'center',
   },
+  reflectionsCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.md,
+    marginBottom: spacing.lg,
+    borderWidth: 1,
+    borderColor: 'rgba(155, 126, 189, 0.3)',
+  },
+  reflectionsIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: borderRadius.md,
+    backgroundColor: 'rgba(155, 126, 189, 0.15)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.md,
+  },
+  reflectionsText: {
+    flex: 1,
+  },
+  reflectionsTitle: {
+    fontSize: typography.sizes.md,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    marginBottom: 2,
+  },
+  reflectionsSubtitle: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+  },
 });
