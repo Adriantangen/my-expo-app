@@ -217,14 +217,14 @@ export default function SetupScreen() {
         />
       </View>
 
-      <Text style={styles.pinHint}>{confirmPin.length}/6 siffer</Text>
+      <Text style={styles.pinHint}>{confirmPin.length}/6 {t('setupDigits')}</Text>
       
       <TouchableOpacity 
         style={[styles.nextButton, confirmPin.length !== 6 && styles.nextButtonDisabled]}
         onPress={handleNext}
         disabled={confirmPin.length !== 6}
       >
-        <Text style={styles.nextButtonText}>Neste</Text>
+        <Text style={styles.nextButtonText}>{t('commonNext')}</Text>
         <Ionicons name="arrow-forward" size={20} color="#fff" />
       </TouchableOpacity>
     </View>
@@ -232,11 +232,11 @@ export default function SetupScreen() {
 
   const renderStep4 = () => (
     <View style={styles.stepContainer}>
-      <Text style={styles.stepTitle}>Biometrisk innlogging</Text>
+      <Text style={styles.stepTitle}>{t('setupBiometricLogin')}</Text>
       <Text style={styles.stepSubtitle}>
         {biometricAvailable 
-          ? 'Bruk Face ID eller fingeravtrykk for raskere tilgang'
-          : 'Biometri er ikke tilgjengelig på denne enheten'}
+          ? t('setupBiometricAvailable')
+          : t('setupBiometricNotAvailable')}
       </Text>
       
       {biometricAvailable && (
@@ -246,7 +246,7 @@ export default function SetupScreen() {
           </View>
           
           <View style={styles.biometricToggle}>
-            <Text style={styles.biometricLabel}>Aktiver biometrisk innlogging</Text>
+            <Text style={styles.biometricLabel}>{t('setupEnableBiometric')}</Text>
             <Switch
               value={enableBiometric}
               onValueChange={setEnableBiometric}
@@ -261,7 +261,7 @@ export default function SetupScreen() {
         style={styles.nextButton}
         onPress={handleNext}
       >
-        <Text style={styles.nextButtonText}>Neste</Text>
+        <Text style={styles.nextButtonText}>{t('commonNext')}</Text>
         <Ionicons name="arrow-forward" size={20} color="#fff" />
       </TouchableOpacity>
     </View>
@@ -269,14 +269,14 @@ export default function SetupScreen() {
 
   const renderStep5 = () => (
     <View style={styles.stepContainer}>
-      <Text style={styles.stepTitle}>Sikkerhetsspørsmål</Text>
+      <Text style={styles.stepTitle}>{t('setupSecurityQuestions')}</Text>
       <Text style={styles.stepSubtitle}>
-        Skriv inn to spørsmål som bare du vet svaret på. Disse brukes hvis du glemmer PIN-koden.
+        {t('setupSecurityQuestionsDesc')}
       </Text>
       
       {/* Spørsmål 1 */}
       <View style={styles.securityQuestionContainer}>
-        <Text style={styles.questionLabel}>Spørsmål 1</Text>
+        <Text style={styles.questionLabel}>{t('setupQuestion1')}</Text>
         <TextInput
           style={styles.questionInput}
           placeholder="Skriv inn ditt eget spørsmål..."
