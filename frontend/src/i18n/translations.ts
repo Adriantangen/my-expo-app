@@ -5305,7 +5305,7 @@ export const translations = {
     chatSubtitle: "Sikker og privat",
     chatPrivacyNotice: "Beskeder slettes når du forlader",
     chatPlaceholder: "Skriv hvad du har på hjertet...",
-    chatWelcome: "Hej! 👋 Jeg er her for at lytte. Alt slettes når du forlader.",
+    chatWelcome: "Hej! 👋 Jeg er her for at lytte og stille refleksionsspørgsmål. Du kan skrive frit om det, du har på hjertet. Alt hvad du skriver her, slettes når du forlader - dette er et trygt rum kun for dig.",
     chatDeleteConversation: "Slet samtale",
     chatDeleteConfirm: "Slet hele samtalen?",
     chatMessageSaved: "Gemt!",
