@@ -1106,6 +1106,13 @@ export const translations = {
     lockWrongAnswersDesc: "Svarene stemmer ikke. Prøv igjen.",
     lockNoSecurityQuestions: "Ingen sikkerhetsspørsmål",
     lockNoSecurityQuestionsDesc: "Kontakt support for hjelp.",
+    lockTooManyAttempts: "For mange forsøk. Prøv igjen om 30 sekunder.",
+    lockWrongPinAttempts: "Feil PIN-kode. {{remaining}} forsøk igjen.",
+    lockNoSecurityQuestionsReset: "Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data. Er du sikker?",
+    lockNoSecurityQuestionsResetDesc: "Ingen sikkerhetsspørsmål er satt opp. Dette vil slette all data og la deg starte på nytt. Er du sikker?",
+    lockResetApp: "Tilbakestill app",
+    lockReset: "Tilbakestill",
+    lockPinResetError: "Kunne ikke oppdatere PIN-koden. Prøv igjen.",
     
     // === CHAT SCREEN ===
     chatTitle: "Refleksjonschat",
