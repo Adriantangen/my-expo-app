@@ -21,6 +21,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
+import { useTranslation } from 'react-i18next';
 
 interface Message {
   id: string;
