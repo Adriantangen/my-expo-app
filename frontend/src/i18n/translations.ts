@@ -4155,7 +4155,7 @@ export const translations = {
     chatSubtitle: "آمن وخاص",
     chatPrivacyNotice: "تُحذف الرسائل عند الخروج",
     chatPlaceholder: "اكتب ما في قلبك...",
-    chatWelcome: "مرحباً! 👋 أنا هنا للاستماع. كل شيء يُحذف عند الخروج.",
+    chatWelcome: "مرحباً! 👋 أنا هنا للاستماع وطرح أسئلة للتأمل. يمكنك الكتابة بحرية عما في قلبك. كل ما تكتبه هنا يُحذف عند الخروج - هذا مكان آمن لك وحدك.",
     chatDeleteConversation: "حذف المحادثة",
     chatDeleteConfirm: "حذف كل المحادثة؟",
     chatMessageSaved: "تم الحفظ!",
