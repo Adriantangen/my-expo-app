@@ -479,16 +479,35 @@ export default function ChatScreen() {
                   <Ionicons name="leaf" size={20} color="#4A7C59" />
                 </View>
               )}
-              <View style={[
-                styles.messageContent,
-                message.isUser ? styles.userContent : styles.botContent,
-              ]}>
-                <Text style={[
-                  styles.messageText,
-                  message.isUser ? styles.userText : styles.botText,
+              <View style={styles.messageWrapper}>
+                <View style={[
+                  styles.messageContent,
+                  message.isUser ? styles.userContent : styles.botContent,
                 ]}>
-                  {message.text}
-                </Text>
+                  <Text style={[
+                    styles.messageText,
+                    message.isUser ? styles.userText : styles.botText,
+                  ]}>
+                    {message.text}
+                  </Text>
+                </View>
+                {/* Lagre-knapp - vises ikke på velkomstmeldingen */}
+                {message.id !== 'welcome' && (
+                  <TouchableOpacity 
+                    style={[
+                      styles.saveButton,
+                      message.saved && styles.saveButtonSaved,
+                    ]}
+                    onPress={() => !message.saved && handleSaveMessage(message)}
+                    disabled={message.saved}
+                  >
+                    <Ionicons 
+                      name={message.saved ? "bookmark" : "bookmark-outline"} 
+                      size={16} 
+                      color={message.saved ? "#4A7C59" : colors.text.tertiary} 
+                    />
+                  </TouchableOpacity>
+                )}
               </View>
             </View>
           ))}
