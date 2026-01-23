@@ -467,37 +467,54 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
     ],
   },
 ];
+
 // Standardsvar når ingen nøkkelord matches - mer varierte og naturlige
 const DEFAULT_RESPONSES = [
-  'Takk for at du deler. Kan du fortelle meg litt mer?',
-  'Jeg hører deg. Hvordan føler du deg med dette?',
-  'Det høres ut som det er mye på hjertet ditt. Jeg er her.',
-  'Kan du utdype litt mer om hva du tenker på?',
-  'Jeg er her for å lytte. Ta den tiden du trenger.',
-  'Det er fint at du deler dette med meg. Fortsett gjerne.',
-  'Mm, jeg forstår. Fortell meg mer om det.',
-  'Det du deler er viktig. Hva mer ligger bak dette?',
-  'Jeg setter pris på at du åpner deg. Hvordan påvirker dette deg?',
-  'Ta den tiden du trenger. Jeg lytter.',
-  'Det høres ut som noe som opptar deg. Hva tenker du mest på?',
-  'Jeg er nysgjerrig på å forstå mer. Kan du beskrive det nærmere?',
+  'Takk for at du deler det med meg. Kan du fortelle litt mer?',
+  'Jeg hører deg. Hvordan føles det å si det høyt?',
+  'Det høres ut som det er mye på hjertet ditt. Jeg er her for deg.',
+  'Kan du utdype litt? Jeg vil gjerne forstå bedre.',
+  'Jeg lytter. Ta den tiden du trenger.',
+  'Det er fint at du åpner deg. Fortsett gjerne.',
+  'Mm, jeg forstår. Fortell meg mer.',
+  'Det du deler er viktig. Hva ligger bak dette?',
+  'Jeg setter pris på tilliten din. Hvordan påvirker dette deg?',
+  'Ta tiden du trenger. Jeg går ingen steder.',
+  'Det høres ut som noe som opptar deg mye. Hva tenker du mest på?',
+  'Jeg er nysgjerrig på å forstå deg bedre. Kan du beskrive det nærmere?',
+  'Det høres betydningsfullt ut. Vil du fortelle mer?',
+  'Jeg merker at dette betyr mye for deg. Hva er det viktigste her?',
+  'Tusen takk for at du deler. Hvordan har dette påvirket deg?',
 ];
 
 const DEFAULT_QUESTIONS = [
   'Hva er det viktigste for deg akkurat nå?',
   'Hvordan har du det egentlig - helt ærlig?',
   'Hva ville hjulpet deg å føle deg bedre?',
-  'Er det noe spesielt du vil snakke om?',
+  'Er det noe spesielt du har lyst til å snakke om?',
   'Hva trenger du mest akkurat nå?',
   'Hvis du kunne endre én ting i livet ditt, hva ville det vært?',
   'Hva gjør deg glad for tiden?',
   'Er det noe som holder deg våken om natten?',
   'Hva drømmer du om?',
-  'Hvordan tar du vare på deg selv i hverdagen?',
+  'Hvordan tar du vare på deg selv?',
   'Hva har gitt deg energi i det siste?',
-  'Er det noe du har lyst til å si, men ikke har sagt til noen?',
+  'Er det noe du har lyst til å si, men aldri har sagt til noen?',
   'Hva ville du ønsket at noen spurte deg om?',
   'Hvis denne følelsen kunne snakke, hva ville den sagt?',
+  'Hva ville du fortalt deg selv for fem år siden?',
+  'Hva er én ting du er stolt av ved deg selv?',
+  'Hvordan ville den ideelle dagen din sett ut?',
+  'Hva gjør deg... deg?',
+];
+
+// Empatiske responser som kan legges til
+const EMPATHY_PHRASES = [
+  'Det høres virkelig ut som...',
+  'Jeg kan forstå at...',
+  'Det gir mening at du føler...',
+  'Det er helt forståelig at...',
+  'Mange ville følt det samme i din situasjon.',
 ];
 
 // Velkomstmelding
