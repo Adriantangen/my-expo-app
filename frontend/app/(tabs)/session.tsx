@@ -185,15 +185,19 @@ export default function SessionScreen() {
       };
 
       await LocalStorage.saveDailyReflection(reflectionEntry);
+      
+      // Award temple points for completing reflection
+      await addPoints('reflection');
+      await updateStreak();
 
       if (Platform.OS === 'web') {
-        window.alert('Refleksjon lagret!');
+        window.alert('Refleksjon lagret! +10 tempelpoeng 🏛️');
         resetForm();
         router.replace('/(tabs)');
       } else {
         Alert.alert(
           'Lagret!', 
-          'Din daglige refleksjon er nå lagret.',
+          'Din daglige refleksjon er nå lagret.\n+10 tempelpoeng 🏛️',
           [
             {
               text: 'OK',
