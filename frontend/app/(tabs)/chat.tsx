@@ -35,29 +35,20 @@ interface ResponsePattern {
   keywords: string[];
   responses: string[];
   reflectionQuestions: string[];
+  followUp?: string[]; // Oppfølgingssvar for dypere samtaler
 }
 
 // KRISE-nøkkelord som trigger hjelpetelefon-popup
 const CRISIS_KEYWORDS = [
-  'vil ikke leve',
-  'vil dø',
-  'ta livet mitt',
-  'ta mitt eget liv',
-  'hater livet',
-  'vil ikke være her',
-  'vil forsvinne',
-  'selvmord',
-  'suicid',
-  'ende livet',
-  'orker ikke mer',
-  'ingen vits',
-  'gir opp',
-  'vil bare sove for alltid',
-  'ingen savner meg',
-  'bedre uten meg',
-  'vil skade meg selv',
-  'kutte meg',
-  'skade meg',
+  'vil ikke leve', 'vil dø', 'ta livet mitt', 'ta mitt eget liv',
+  'hater livet', 'vil ikke være her', 'vil forsvinne', 'selvmord',
+  'suicid', 'ende livet', 'orker ikke mer', 'ingen vits', 'gir opp',
+  'vil bare sove for alltid', 'ingen savner meg', 'bedre uten meg',
+  'vil skade meg selv', 'kutte meg', 'skade meg', 'dø', 'ta mitt liv',
+  'ikke orke', 'gi opp alt', 'avslutte alt', 'vil ikke våkne',
+  'hvorfor leve', 'ingen grunn til å leve', 'slutte å eksistere',
+  'ønske jeg var død', 'tenker på døden', 'vil bare at det skal stoppe',
+];
   'dø',
   'ta mitt liv',
   'ikke orke',
