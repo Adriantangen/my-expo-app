@@ -155,9 +155,9 @@ export default function SessionScreen() {
     if (step < 7) {
       setStep(step + 1);
     } else if (step === 7) {
-      // Generate local reflection and exercise
-      const newReflection = getReflectionForFeelings(selectedFeelings);
-      const newExercise = getExerciseForFeelings(selectedFeelings);
+      // Generate local reflection and exercise based on language
+      const newReflection = getReflectionForFeelings(selectedFeelings, language);
+      const newExercise = getExerciseForFeelings(selectedFeelings, language);
       setReflection(newReflection);
       setExercise(newExercise);
       setStep(8);
