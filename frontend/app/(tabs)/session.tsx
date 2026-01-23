@@ -399,14 +399,33 @@ export default function SessionScreen() {
               </View>
 
               {/* Exercise */}
-              <Text style={styles.reflectionTitle}>🧘 Avspenningsøvelse</Text>
+              <Text style={styles.reflectionTitle}>🧘 Foreslått øvelse</Text>
               {exercise && (
                 <View style={styles.exerciseCard}>
                   <View style={styles.exerciseHeader}>
                     <Ionicons name={exercise.icon as any} size={28} color={colors.accent.primary} />
-                    <Text style={styles.exerciseTitle}>{exercise.title}</Text>
+                    <View style={styles.exerciseTitleContainer}>
+                      <Text style={styles.exerciseTitle}>{exercise.title}</Text>
+                      {exercise.duration && (
+                        <View style={styles.durationBadge}>
+                          <Ionicons name="time-outline" size={12} color={colors.text.secondary} />
+                          <Text style={styles.durationText}>{exercise.duration}</Text>
+                        </View>
+                      )}
+                    </View>
                   </View>
                   <Text style={styles.exerciseText}>{exercise.description}</Text>
+                  {exercise.category && (
+                    <View style={styles.categoryBadge}>
+                      <Text style={styles.categoryText}>
+                        {exercise.category === 'pust' ? '🌬️ Pusteøvelse' : 
+                         exercise.category === 'grounding' ? '🌍 Grounding' :
+                         exercise.category === 'kropp' ? '🤸 Kroppsøvelse' :
+                         exercise.category === 'emosjonell' ? '💝 Emosjonell' :
+                         exercise.category === 'kreativ' ? '🎨 Kreativ' : ''}
+                      </Text>
+                    </View>
+                  )}
                 </View>
               )}
             </View>
