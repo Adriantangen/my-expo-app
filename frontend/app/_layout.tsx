@@ -4,6 +4,7 @@ import { StatusBar } from 'expo-status-bar';
 import { View, ActivityIndicator, StyleSheet } from 'react-native';
 import { LocalAuthProvider } from '../src/context/LocalAuthContext';
 import { LanguageProvider } from '../src/context/LanguageContext';
+import { TempleProvider } from '../src/contexts/TempleContext';
 import { useFonts, Poppins_600SemiBold, Poppins_700Bold } from '@expo-google-fonts/poppins';
 import { DancingScript_700Bold } from '@expo-google-fonts/dancing-script';
 import { AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
@@ -28,14 +29,16 @@ export default function RootLayout() {
   return (
     <LocalAuthProvider>
       <LanguageProvider>
-        <StatusBar style="light" />
-        <Stack
-          screenOptions={{
-            headerShown: false,
-            contentStyle: { backgroundColor: '#1a1f2e' },
-            animation: 'slide_from_right',
-          }}
-        />
+        <TempleProvider>
+          <StatusBar style="light" />
+          <Stack
+            screenOptions={{
+              headerShown: false,
+              contentStyle: { backgroundColor: '#1a1f2e' },
+              animation: 'slide_from_right',
+            }}
+          />
+        </TempleProvider>
       </LanguageProvider>
     </LocalAuthProvider>
   );
