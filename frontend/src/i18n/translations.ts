@@ -16,9 +16,6 @@ export const translations = {
     welcomeSubtext: "Husk at hver dag er en ny mulighet til å ta vare på deg selv. Du gjør en fantastisk jobb ved å reflektere over dine tanker og følelser.",
     dailyEncouragement: "Dagens oppmuntring",
     
-    // Temple
-    temple: "Tempel",
-    
     // Diary - redesigned
     diary: "Dagbok",
     myDiary: "Min dagbok",
