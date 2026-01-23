@@ -111,7 +111,7 @@ export default function SessionScreen() {
   const [gratitude, setGratitude] = useState(''); // Ny: takknemlighet
   const [todayHighlight, setTodayHighlight] = useState(''); // Ny: dagens høydepunkt
   const [reflection, setReflection] = useState('');
-  const [exercise, setExercise] = useState<typeof EXERCISES_NO[0] | null>(null);
+  const [exercise, setExercise] = useState<typeof REFLECTION_EXERCISES[0] | null>(null);
   const [isSaving, setIsSaving] = useState(false);
 
   const totalSteps = 8; // Økt fra 6 til 8 med nye spørsmål
