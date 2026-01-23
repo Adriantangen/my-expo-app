@@ -20,9 +20,7 @@ import { colors, typography, spacing, borderRadius, shadows } from '../../src/th
 import * as LocalStorage from '../../src/storage/LocalStorage';
 import { 
   REFLECTION_RESPONSES, 
-  REFLECTION_EXERCISES, 
-  getRandomReflectionResponse, 
-  getRandomExercise 
+  REFLECTION_EXERCISES
 } from '../../src/data/reflectionData';
 
 // ==================== FORHÅNDSUTFYLTE REFLEKSJONER (100 stk) ====================
