@@ -397,21 +397,37 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
   },
 ];
 
-// Standardsvar når ingen nøkkelord matches
+// Standardsvar når ingen nøkkelord matches - mer varierte og naturlige
 const DEFAULT_RESPONSES = [
-  'Takk for at du deler. Kan du fortelle meg mer?',
+  'Takk for at du deler. Kan du fortelle meg litt mer?',
   'Jeg hører deg. Hvordan føler du deg med dette?',
-  'Det høres ut som det er mye på hjertet ditt.',
+  'Det høres ut som det er mye på hjertet ditt. Jeg er her.',
   'Kan du utdype litt mer om hva du tenker på?',
   'Jeg er her for å lytte. Ta den tiden du trenger.',
+  'Det er fint at du deler dette med meg. Fortsett gjerne.',
+  'Mm, jeg forstår. Fortell meg mer om det.',
+  'Det du deler er viktig. Hva mer ligger bak dette?',
+  'Jeg setter pris på at du åpner deg. Hvordan påvirker dette deg?',
+  'Ta den tiden du trenger. Jeg lytter.',
+  'Det høres ut som noe som opptar deg. Hva tenker du mest på?',
+  'Jeg er nysgjerrig på å forstå mer. Kan du beskrive det nærmere?',
 ];
 
 const DEFAULT_QUESTIONS = [
   'Hva er det viktigste for deg akkurat nå?',
-  'Hvordan har du det egentlig?',
+  'Hvordan har du det egentlig - helt ærlig?',
   'Hva ville hjulpet deg å føle deg bedre?',
   'Er det noe spesielt du vil snakke om?',
   'Hva trenger du mest akkurat nå?',
+  'Hvis du kunne endre én ting i livet ditt, hva ville det vært?',
+  'Hva gjør deg glad for tiden?',
+  'Er det noe som holder deg våken om natten?',
+  'Hva drømmer du om?',
+  'Hvordan tar du vare på deg selv i hverdagen?',
+  'Hva har gitt deg energi i det siste?',
+  'Er det noe du har lyst til å si, men ikke har sagt til noen?',
+  'Hva ville du ønsket at noen spurte deg om?',
+  'Hvis denne følelsen kunne snakke, hva ville den sagt?',
 ];
 
 // Velkomstmelding
