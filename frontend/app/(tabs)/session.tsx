@@ -50,12 +50,7 @@ const FEELING_COLORS: Record<string, string> = {
   drained: '#B0B0B0', sensitive: '#D4C4B0', reflective: '#A8BDB9',
 };
 
-// Helper function to get random item
-const getRandomItem = <T,>(array: T[]): T => {
-  return array[Math.floor(Math.random() * array.length)];
-};
-
-// Get reflection based on feelings (deterministic by day + feelings combination)
+// Get reflection based on feelings (with randomness for variety)
 // Now uses the large dataset from reflectionData.ts (~1000 responses)
 const getReflectionForFeelings = (feelings: string[]): string => {
   const today = new Date().toDateString();
