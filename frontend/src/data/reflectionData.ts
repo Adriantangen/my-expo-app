@@ -4,7 +4,7 @@
  * Støtter: no, en, de, fr, es, ru, ar, pl, sv, da, it, fi, nl
  */
 
-import i18n from '../../src/i18n';
+import i18n from '../i18n';
 
 // Type definitions
 export interface ReflectionExercise {
