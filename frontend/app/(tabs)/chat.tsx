@@ -56,7 +56,6 @@ const CRISIS_KEYWORDS = [
   'avslutte alt',
 ];
 
-// Nøkkelord og svar-mønstre - utvidet versjon
 // Nøkkelord og svar-mønstre - SUPER UTVIDET versjon
 const RESPONSE_PATTERNS: ResponsePattern[] = [
   // ============ TRISTHET OG SORG ============
