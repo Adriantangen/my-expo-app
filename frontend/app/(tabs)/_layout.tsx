@@ -75,17 +75,17 @@ export default function TabLayout() {
           tabBarActiveTintColor: TAB_COLORS.chat,
         }}
       />
-      {/* 3. Livet */}
+      {/* 3. Mitt Tempel */}
       <Tabs.Screen
-        name="life"
+        name="temple"
         options={{
-          title: t('life'),
+          title: t('temple') || 'Tempel',
           tabBarIcon: ({ focused }) => (
-            <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.life }]}>
-              <Ionicons name={focused ? "heart" : "heart-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.life} />
+            <View style={[styles.iconWrapper, focused && { ...styles.iconWrapperActive, backgroundColor: TAB_COLORS.temple }]}>
+              <Ionicons name={focused ? "sparkles" : "sparkles-outline"} size={24} color={focused ? '#FFFFFF' : TAB_COLORS.temple} />
             </View>
           ),
-          tabBarActiveTintColor: TAB_COLORS.life,
+          tabBarActiveTintColor: TAB_COLORS.temple,
         }}
       />
       {/* 4. Mål */}
