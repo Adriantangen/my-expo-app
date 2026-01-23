@@ -52,33 +52,38 @@ const FEELING_COLORS: Record<string, string> = {
 };
 
 // Get reflection based on feelings (with randomness for variety)
-// Now uses the large dataset from reflectionData.ts (~1000 responses)
-const getReflectionForFeelings = (feelings: string[]): string => {
+// Now uses the large multilingual dataset from reflectionData.ts
+const getReflectionForFeelings = (feelings: string[], lang: string): string => {
+  const responses = getReflectionResponses(lang);
   const today = new Date().toDateString();
   const feelingKey = feelings.sort().join('-');
-  const seed = today + feelingKey + Math.random().toString(); // Add randomness for variety
+  const seed = today + feelingKey + Math.random().toString();
   let hash = 0;
   for (let i = 0; i < seed.length; i++) {
     hash = ((hash << 5) - hash) + seed.charCodeAt(i);
     hash = hash & hash;
   }
-  const index = Math.abs(hash) % REFLECTION_RESPONSES.length;
-  return REFLECTION_RESPONSES[index];
+  const index = Math.abs(hash) % responses.length;
+  return responses[index];
 };
 
 // Get exercise based on feelings
-// Now uses the large dataset from reflectionData.ts (~100 exercises)
-const getExerciseForFeelings = (feelings: string[]): typeof REFLECTION_EXERCISES[0] => {
+// Now uses the large multilingual dataset from reflectionData.ts
+const getExerciseForFeelings = (feelings: string[], lang: string): ReflectionExercise => {
+  const allExercises = getReflectionExercises(lang);
   const hasChallengingFeelings = feelings.some(f => 
     ['sad', 'worried', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'irritated', 'disappointed', 'vulnerable', 'tired', 'drained'].includes(f)
   );
   
   // Filter exercises based on mood - prefer calming exercises for challenging emotions
-  let suitableExercises = REFLECTION_EXERCISES;
+  let suitableExercises = allExercises;
   if (hasChallengingFeelings) {
-    // Prioritize calming exercises: pust (breathing) and grounding categories
-    const calmingExercises = REFLECTION_EXERCISES.filter(ex => 
-      ex.category === 'pust' || ex.category === 'grounding' || ex.category === 'emosjonell'
+    // Prioritize calming exercises: breathing, grounding, emotional categories
+    const calmingCategories = ['pust', 'breathing', 'atmung', 'respiration', 'respiración', 'andning', 'vejrtrækning', 
+                               'grounding', 'erdung', 'ancrage', 'anclaje', 'jordning',
+                               'emosjonell', 'emotional', 'émotionnel', 'emocional', 'emotionell', 'emotionel'];
+    const calmingExercises = allExercises.filter(ex => 
+      calmingCategories.some(cat => ex.category?.toLowerCase().includes(cat))
     );
     if (calmingExercises.length > 0) {
       suitableExercises = calmingExercises;
@@ -87,7 +92,7 @@ const getExerciseForFeelings = (feelings: string[]): typeof REFLECTION_EXERCISES
   
   const today = new Date().toDateString();
   const feelingKey = feelings.sort().join('-');
-  const seed = today + feelingKey + 'exercise' + Math.random().toString(); // Add randomness for variety
+  const seed = today + feelingKey + 'exercise' + Math.random().toString();
   let hash = 0;
   for (let i = 0; i < seed.length; i++) {
     hash = ((hash << 5) - hash) + seed.charCodeAt(i);
