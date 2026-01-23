@@ -459,6 +459,314 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
       'Har du vært i kontakt med noen profesjonelle om dette?',
     ],
   },
+  // ============ SPESIFIKKE LIVSSITUASJONER ============
+  // --- GRAVIDITET OG BABY ---
+  {
+    keywords: ['gravid', 'graviditet', 'baby', 'barn', 'fødsel', 'mor', 'mamma', 'ammende', 'fødseldepresjon', 'nybakt', 'spedbarn', 'svangerskapskvalme'],
+    responses: [
+      'Graviditet og den første tiden med baby er en enorm omveltning. Det er normalt å ha blandede følelser.',
+      'Å bli forelder endrer alt. Det er lov å kjenne på både glede og overveldelse samtidig.',
+      'Hormoner og søvnmangel gjør denne tiden ekstra intens. Du gjør så godt du kan.',
+      'Mange nybakte mødre sliter i stillhet. Du er modig som snakker om det.',
+      'Fødselsdepresjon er vanligere enn folk tror. Det er ikke din feil, og det finnes hjelp.',
+    ],
+    reflectionQuestions: [
+      'Hvordan tar du vare på deg selv i alt dette?',
+      'Har du noen som kan avlaste deg litt?',
+      'Hva hadde du trengt mest akkurat nå - søvn, selskap, eller hjelp?',
+      'Føler du at du kan være ærlig med noen om hvordan du egentlig har det?',
+    ],
+  },
+  // --- MOBBING ---
+  {
+    keywords: ['mobbet', 'mobbing', 'plaget', 'ertet', 'utestengt', 'baksnakket', 'rykter', 'nettmobbing', 'hater meg', 'alle hater'],
+    responses: [
+      'Mobbing er aldri din feil. Det sier alt om dem som mobber, og ingenting om din verdi.',
+      'Å bli mobbet er så vondt. Du fortjener å bli behandlet med respekt.',
+      'Det du opplever er ikke greit. Ingen fortjener å bli behandlet slik.',
+      'Mobbing kan etterlate dype sår. Det er forståelig at det påvirker deg.',
+      'Du er ikke alene, selv om det kan føles sånn. Det finnes folk som bryr seg om deg.',
+    ],
+    reflectionQuestions: [
+      'Har du fortalt noen voksne om dette?',
+      'Hva gjør deg til en god person, uavhengig av hva mobberne sier?',
+      'Er det noen trygge steder eller mennesker i livet ditt?',
+      'Hvordan kan du beskytte deg selv fra dette?',
+    ],
+  },
+  // --- ØKONOMI OG PENGER ---
+  {
+    keywords: ['penger', 'økonomi', 'fattig', 'gjeld', 'konkurs', 'regninger', 'råd til', 'ikke råd', 'lån', 'inkasso', 'pengeproblemer', 'økonomisk'],
+    responses: [
+      'Økonomisk stress påvirker hele livet. Det er tungt å bekymre seg for penger.',
+      'Pengeproblemer kan føles skamfulle, men du er langt fra alene om dette.',
+      'Økonomiske utfordringer er midlertidige, selv om det ikke føles slik nå.',
+      'Det er modig å innrømme at økonomien er tøff. Det er første steg mot løsning.',
+      'Stress rundt økonomi er noe av det mest belastende vi kan oppleve.',
+    ],
+    reflectionQuestions: [
+      'Har du snakket med noen om situasjonen - bank, NAV, eller en rådgiver?',
+      'Hva er den mest presserende regningen akkurat nå?',
+      'Er det noen utgifter du kan kutte midlertidig?',
+      'Hvordan påvirker dette hverdagen din og humøret ditt?',
+    ],
+  },
+  // --- RUS OG AVHENGIGHET ---
+  {
+    keywords: ['drikker', 'alkohol', 'full', 'rus', 'narkotika', 'avhengig', 'avhengighet', 'piller', 'gambling', 'spill', 'spillavhengig', 'røyker', 'snuser'],
+    responses: [
+      'Avhengighet er en sykdom, ikke en svakhet. Du fortjener hjelp og støtte.',
+      'Det tar enormt mot å innrømme at man sliter med rus eller avhengighet.',
+      'Mange bruker rus for å døyve vanskelige følelser. Hva er det du prøver å flykte fra?',
+      'Du er mer enn avhengigheten din. Den definerer ikke hvem du er.',
+      'Å kjempe mot avhengighet er hardt. Små steg er fortsatt steg.',
+    ],
+    reflectionQuestions: [
+      'Når begynte dette å bli et problem?',
+      'Hva trigger lysten til å ruse deg / spille / osv?',
+      'Har du vurdert å snakke med noen profesjonelle?',
+      'Hva ville livet ditt sett ut uten denne avhengigheten?',
+      'Er det noen som vet om dette?',
+    ],
+  },
+  // --- TRAUMER OG OVERGREP ---
+  {
+    keywords: ['overgrep', 'voldtekt', 'misbruk', 'traume', 'traumatisert', 'ptsd', 'flashback', 'mareritt', 'vold', 'slått', 'skadet meg', 'tvunget'],
+    responses: [
+      'Det du har opplevd skulle aldri ha skjedd. Det var ikke din feil. 💙',
+      'Traumer setter dype spor. Det er forståelig at du fortsatt påvirkes.',
+      'Du overlevde noe forferdelig. Det vitner om en utrolig styrke.',
+      'Å snakke om overgrep er utrolig modig. Du trenger ikke bære dette alene.',
+      'Det som skjedde med deg var galt. Du fortjente det ikke.',
+    ],
+    reflectionQuestions: [
+      'Har du fått profesjonell hjelp til å bearbeide dette?',
+      'Føler du deg trygg nå?',
+      'Hva hjelper deg når minnene kommer?',
+      'Er det noen du stoler på som vet om dette?',
+    ],
+  },
+  // --- SEKSUALITET OG IDENTITET ---
+  {
+    keywords: ['homofil', 'lesbisk', 'bifil', 'skeiv', 'trans', 'kjønnsidentitet', 'komme ut', 'skapet', 'legning', 'lhbt', 'pride', 'ikke normal'],
+    responses: [
+      'Din identitet er gyldig og verdifull, akkurat som du er. 🏳️‍🌈',
+      'Å utforske hvem du er kan være både spennende og skremmende.',
+      'Du fortjener å bli elsket og akseptert for den du er.',
+      'Å komme ut er en personlig reise. Du bestemmer tempoet.',
+      'Det finnes ingenting galt med deg. Du er perfekt som du er.',
+    ],
+    reflectionQuestions: [
+      'Føler du deg trygg der du er nå?',
+      'Har du noen du kan være helt deg selv med?',
+      'Hva ville det bety for deg å bli fullt ut akseptert?',
+      'Hva stopper deg fra å være åpen om hvem du er?',
+    ],
+  },
+  // --- SPISEFORSTYRRELSER ---
+  {
+    keywords: ['spiser ikke', 'kaster opp', 'bulimi', 'anoreksi', 'overspising', 'mat', 'vekt', 'tykk', 'tynn', 'feit', 'kroppen min', 'hater kroppen', 'spiseforstyrrelse'],
+    responses: [
+      'Forholdet til mat og kropp kan være så komplisert. Du er ikke alene om dette.',
+      'Spiseforstyrrelser handler sjelden om maten - det er følelsene under som trenger oppmerksomhet.',
+      'Kroppen din fortjener kjærlighet og næring. Du fortjener det også.',
+      'Det er modig å snakke om dette. Spiseforstyrrelser trives i hemmelighet.',
+      'Du er så mye mer enn kroppen din eller hva du spiser.',
+    ],
+    reflectionQuestions: [
+      'Når startet disse tankene om mat og kropp?',
+      'Hva føler du når du tenker på å spise?',
+      'Har du snakket med noen profesjonelle om dette?',
+      'Hva sier du til deg selv når du ser deg i speilet?',
+    ],
+  },
+  // --- PRESTASJONSANGST ---
+  {
+    keywords: ['nervøs for', 'redd for å feile', 'prestere', 'presentasjon', 'eksamen', 'jobbintervju', 'black out', 'fryser', 'ikke klarer', 'lammet'],
+    responses: [
+      'Prestasjonsangst kan være lammende. Det er en veldig vanlig opplevelse.',
+      'Kroppen din prøver å forberede deg, selv om det føles som sabotasje.',
+      'Du har klart ting før som du trodde du ikke skulle klare. Husk det.',
+      'Perfeksjon er umulig. Godt nok er faktisk godt nok.',
+      'Hva om du feiler? Verden går ikke under. Du er fortsatt verdifull.',
+    ],
+    reflectionQuestions: [
+      'Hva er det verste som realistisk kan skje?',
+      'Hva ville du sagt til en venn i samme situasjon?',
+      'Hvordan har du mestret lignende situasjoner før?',
+      'Hva kan du gjøre for å føle deg litt mer forberedt?',
+    ],
+  },
+  // --- SJALUSI OG UTRYGGHET I FORHOLD ---
+  {
+    keywords: ['sjalu', 'sjalusi', 'mistenker', 'stoler ikke', 'kontrollerer', 'usikker i forhold', 'redd for å miste', 'klengete', 'trenger bekreftelse'],
+    responses: [
+      'Sjalusi handler ofte om egen usikkerhet mer enn partnerens oppførsel.',
+      'Å føle seg utrygg i et forhold er vondt. Det spiser opp energien din.',
+      'Behovet for bekreftelse er menneskelig. Men det er viktig å finne roen inni deg selv også.',
+      'Sjalusi kan ødelegge det du prøver å beskytte. Det er et vanskelig paradoks.',
+      'Tidligere erfaringer kan gjøre oss ekstra vaktsomme. Er det noe fra fortiden som spiller inn?',
+    ],
+    reflectionQuestions: [
+      'Hva trigger sjalusien din konkret?',
+      'Har du opplevd svik tidligere som kan påvirke deg nå?',
+      'Hva trenger du fra partneren din for å føle deg tryggere?',
+      'Hvordan kan du jobbe med egen selvfølelse uavhengig av forholdet?',
+    ],
+  },
+  // --- PROKRASTINERING OG UTSETTELSE ---
+  {
+    keywords: ['utsetter', 'prokrastinerer', 'kommer ikke i gang', 'lat', 'umotivert', 'starter aldri', 'distrahert', 'fokus', 'konsentrasjon', 'adhd'],
+    responses: [
+      'Prokrastinering er sjelden latskap - det handler ofte om følelser som frykt eller overveldelse.',
+      'Å komme i gang er ofte det vanskeligste. Kan du gjøre bare de første 5 minuttene?',
+      'Når alt føles overveldende, er det naturlig å ville flykte.',
+      'Du er ikke lat. Du er kanskje redd, overveldet, eller utmattet.',
+      'Noen ganger er prokrastinering et tegn på at noe ikke føles riktig. Hva sier magefølelsen?',
+    ],
+    reflectionQuestions: [
+      'Hva er det med denne oppgaven som gjør at du utsetter den?',
+      'Hva er det minste steget du kunne tatt akkurat nå?',
+      'Er du redd for å feile, eller redd for å lykkes?',
+      'Hvordan snakker du til deg selv når du utsetter ting?',
+    ],
+  },
+  // --- PERFEKSJONISME ---
+  {
+    keywords: ['perfekt', 'perfeksjonist', 'aldri bra nok', 'feil', 'må være best', 'kontroll', 'kan ikke slappe av', 'aldri fornøyd'],
+    responses: [
+      'Perfeksjonisme er ofte en forkledning for frykt. Frykt for å bli avslørt eller avvist.',
+      'Du er allerede bra nok. Du trenger ikke bevise det for noen.',
+      'Perfeksjon finnes ikke. Jakten på den er utmattende og ensom.',
+      'Hva om 80% var godt nok? Tenk på all energien du ville spart.',
+      'Perfeksjonisme stjeler gleden fra det du gjør bra.',
+    ],
+    reflectionQuestions: [
+      'Hvem prøver du egentlig å imponere?',
+      'Hva ville skjedd om du tillot deg selv å være middelmådig noen ganger?',
+      'Hvor lærte du at du må være perfekt?',
+      'Hva ville du gjort annerledes hvis ingen så på?',
+    ],
+  },
+  // --- LIVSKRISER OG OVERGANGER ---
+  {
+    keywords: ['fyller år', 'bursdag', 'midtlivskrise', 'gammel', 'ung', 'starter på nytt', 'flytter', 'skilsmisse', 'separasjon', 'nytt kapittel', 'livet mitt'],
+    responses: [
+      'Store overganger i livet kan føles som å miste fotfeste. Det er normalt.',
+      'Å starte på nytt er skummelt, men det er også en mulighet for vekst.',
+      'Noen ganger må ting falle fra hverandre for at noe nytt kan bygges.',
+      'Det er lov å sørge over det som var, samtidig som du ser fremover.',
+      'Endring er ukomfortabelt. Men du har klart endringer før.',
+    ],
+    reflectionQuestions: [
+      'Hva er du mest redd for med denne endringen?',
+      'Hva håper du å finne på den andre siden?',
+      'Hva vil du ta med deg videre, og hva vil du legge igjen?',
+      'Hvem kan støtte deg gjennom denne overgangen?',
+    ],
+  },
+  // --- NATUR OG EKSISTENSIELLE TANKER ---
+  {
+    keywords: ['meningen med livet', 'hvorfor er vi her', 'døden', 'hva skjer når vi dør', 'universet', 'alene i verden', 'eksistens', 'tomt', 'ingenting betyr noe'],
+    responses: [
+      'Eksistensielle spørsmål kan føles overveldende. Det er tegn på et reflektert sinn.',
+      'Mange av historiens største tenkere har stilt de samme spørsmålene du gjør nå.',
+      'Å søke mening er dypt menneskelig. Du er ikke alene om å lure.',
+      'Noen ganger handler det ikke om å finne svaret, men om å leve godt med spørsmålet.',
+      'Det at du tenker på disse tingene viser at du er engasjert i livet, selv når det føles meningsløst.',
+    ],
+    reflectionQuestions: [
+      'Hva gir deg små glimt av mening i hverdagen?',
+      'Hva ville gjort livet mer meningsfullt for deg?',
+      'Hvordan vil du at andre skal huske deg?',
+      'Hva er du nysgjerrig på i livet?',
+    ],
+  },
+  // --- LENGSEL OG SAVN ---
+  {
+    keywords: ['savner', 'lengter', 'hjemlengsel', 'vil hjem', 'ensomhet', 'isolert', 'borte fra', 'langt unna', 'reist fra'],
+    responses: [
+      'Savn kan føles fysisk vondt. Det er kroppens måte å si at noen betyr noe.',
+      'Å lengte etter noe eller noen er både vakkert og smertefullt.',
+      'Hjemlengsel handler ofte om mer enn et sted - det handler om tilhørighet.',
+      'Det er lov å savne det som var, selv om du valgte å gå videre.',
+      'Lengsel viser at du har elsket dypt. Det er verdifullt.',
+    ],
+    reflectionQuestions: [
+      'Hva er det du savner mest - en person, et sted, eller en følelse?',
+      'Er det mulig å ta kontakt med det/den du savner?',
+      'Hva kan gi deg en følelse av hjem akkurat her du er?',
+      'Hva ville trøstet deg mest akkurat nå?',
+    ],
+  },
+  // --- FYSISK AKTIVITET OG MOTIVASJON ---
+  {
+    keywords: ['trening', 'trener', 'slutter å trene', 'orker ikke trene', 'kropp', 'komme i form', 'gå ned i vekt', 'gå opp i vekt'],
+    responses: [
+      'Forholdet til trening kan være komplisert. Det skal være noe som gir, ikke tar.',
+      'Kroppen din fortjener bevegelse som føles god, ikke straff.',
+      'Motivasjon kommer og går. Rutiner bærer deg når motivasjonen svikter.',
+      'Noen ganger handler det om å bare ta på seg treningstøyet. Resten følger ofte.',
+      'Trening er ikke bare for utseende. Det handler om å ta vare på deg selv.',
+    ],
+    reflectionQuestions: [
+      'Hva liker du egentlig å gjøre med kroppen din?',
+      'Trener du for deg selv, eller for andres forventninger?',
+      'Hva stopper deg fra å bevege deg mer?',
+      'Hvordan føler du deg etter at du har beveget deg?',
+    ],
+  },
+  // --- KREATIVITET OG BLOKKERING ---
+  {
+    keywords: ['kreativ', 'skrive', 'kunst', 'musikk', 'blokkert', 'inspirasjon', 'tom for ideer', 'skrivesperre', 'maler', 'tegner'],
+    responses: [
+      'Kreative blokkeringer er frustrerende. Men de er ofte midlertidige.',
+      'Noen ganger trenger kreativiteten hvile for å komme tilbake sterkere.',
+      'Perfeksjonisme er kreativitetens fiende. Tillat deg selv å lage noe "dårlig".',
+      'Kreativitet handler ikke bare om resultat - prosessen har også verdi.',
+      'Hva om du lekte litt uten forventninger? Bare for å leke?',
+    ],
+    reflectionQuestions: [
+      'Hva inspirerte deg til å begynne med dette i utgangspunktet?',
+      'Når følte du deg sist virkelig kreativ?',
+      'Hva er du redd for at andre skal tenke om det du skaper?',
+      'Kan du gi deg selv tillatelse til å lage noe "ufullkomment"?',
+    ],
+  },
+  // --- HVERDAGSFRUSTRASJON ---
+  {
+    keywords: ['irriterende', 'masete', 'dritt', 'drittdag', 'alt går galt', 'murphy', 'stress', 'kaotisk', 'rotete', 'kjedelig', 'monotont'],
+    responses: [
+      'Noen dager er bare... dritt. Det er lov å innrømme det.',
+      'Hverdagsfrustrasjon samler seg opp. Noen ganger trenger man bare å lufte.',
+      'Når alt går galt på en gang, kan det føles uendelig. Men det går over.',
+      'Det er helt normalt å ha dager der ingenting fungerer. Alle har det.',
+      'Pust ut. Denne dagen tar også slutt.',
+    ],
+    reflectionQuestions: [
+      'Hva var dråpen som fikk begeret til å renne over?',
+      'Er det noe du kan gjøre for å redde resten av dagen?',
+      'Hva ville gjort deg glad akkurat nå, selv om det er småting?',
+      'Trenger du å skrike inn i en pute? Det hjelper faktisk noen ganger.',
+    ],
+  },
+  // --- TAKKNEMLIGHET OG REFLEKSJON ---
+  {
+    keywords: ['takknemlig for', 'heldig', 'sette pris på', 'verdsetter', 'god dag', 'fin opplevelse', 'noe fint', 'glad for'],
+    responses: [
+      'Så fint å høre! ✨ Takknemlighet er en superkraft for mental helse.',
+      'Det at du legger merke til det gode, sier mye om deg.',
+      'Positive øyeblikk fortjener å bli markert og husket.',
+      'Herlig! Hold fast i den følelsen.',
+      'Det gleder meg å høre! Fortell meg mer om det.',
+    ],
+    reflectionQuestions: [
+      'Hva var det som gjorde dette øyeblikket spesielt?',
+      'Hvem vil du dele denne gleden med?',
+      'Hvordan kan du skape flere slike øyeblikk?',
+      'Hva lærer dette deg om hva som er viktig for deg?',
+    ],
+  },
 ];
 
 // Standardsvar når ingen nøkkelord matches - mer varierte og naturlige
