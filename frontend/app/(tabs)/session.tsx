@@ -16,6 +16,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
+import { useTemple } from '../../src/contexts/TempleContext';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
 import { 
