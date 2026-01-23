@@ -696,14 +696,39 @@ const styles = StyleSheet.create({
   },
   exerciseHeader: {
     flexDirection: 'row',
-    alignItems: 'center',
+    alignItems: 'flex-start',
     marginBottom: spacing.md,
+  },
+  exerciseTitleContainer: {
+    flex: 1,
+    marginLeft: spacing.sm,
   },
   exerciseTitle: {
     fontSize: typography.sizes.lg,
     fontWeight: typography.weights.semibold as any,
     color: colors.accent.primary,
-    marginLeft: spacing.sm,
+  },
+  durationBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginTop: spacing.xs,
+    gap: 4,
+  },
+  durationText: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.secondary,
+  },
+  categoryBadge: {
+    marginTop: spacing.md,
+    alignSelf: 'flex-start',
+    backgroundColor: 'rgba(0,0,0,0.05)',
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: borderRadius.sm,
+  },
+  categoryText: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.secondary,
   },
   exerciseText: {
     fontSize: typography.sizes.base,
