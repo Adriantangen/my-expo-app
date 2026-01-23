@@ -49,12 +49,6 @@ const CRISIS_KEYWORDS = [
   'hvorfor leve', 'ingen grunn til å leve', 'slutte å eksistere',
   'ønske jeg var død', 'tenker på døden', 'vil bare at det skal stoppe',
 ];
-  'dø',
-  'ta mitt liv',
-  'ikke orke',
-  'gi opp alt',
-  'avslutte alt',
-];
 
 // Nøkkelord og svar-mønstre - SUPER UTVIDET versjon
 const RESPONSE_PATTERNS: ResponsePattern[] = [
