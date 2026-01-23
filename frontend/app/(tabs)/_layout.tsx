@@ -132,7 +132,6 @@ export default function TabLayout() {
       <Tabs.Screen name="session" options={{ href: null }} />
       <Tabs.Screen name="notes" options={{ href: null }} />
       <Tabs.Screen name="today" options={{ href: null }} />
-      <Tabs.Screen name="life" options={{ href: null }} />
     </Tabs>
   );
 }
