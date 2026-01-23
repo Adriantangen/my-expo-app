@@ -162,10 +162,10 @@ export default function SessionScreen() {
     setIsSaving(true);
     try {
       // Create daily reflection entry (separate from diary)
-      const reflection: LocalStorage.DailyReflection = {
+      const reflectionEntry: LocalStorage.DailyReflection = {
         id: LocalStorage.generateId(),
         date: new Date().toISOString(),
-        category: selectedCategory,
+        category: 'daily',
         gratitude: gratitude.trim() || undefined,
         highlight: todayHighlight.trim() || undefined,
         responses: {
@@ -176,7 +176,7 @@ export default function SessionScreen() {
         createdAt: new Date().toISOString(),
       };
 
-      await LocalStorage.saveDailyReflection(reflection);
+      await LocalStorage.saveDailyReflection(reflectionEntry);
 
       if (Platform.OS === 'web') {
         window.alert('Refleksjon lagret!');
