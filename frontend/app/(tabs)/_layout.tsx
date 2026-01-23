@@ -12,7 +12,7 @@ const TAB_BAR_BG = '#E8F0EB';
 const TAB_COLORS = {
   home: '#4A7C59',
   chat: '#7B9E87',
-  life: '#E07B67',
+  temple: '#9B7BB8', // Purple for temple
   goals: '#D47F4A',
   diary: '#5E9EB5',
   understanding: '#4A7C59',
