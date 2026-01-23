@@ -18,6 +18,12 @@ import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
+import { 
+  REFLECTION_RESPONSES, 
+  REFLECTION_EXERCISES, 
+  getRandomReflectionResponse, 
+  getRandomExercise 
+} from '../../src/data/reflectionData';
 
 // ==================== FORHÅNDSUTFYLTE REFLEKSJONER (100 stk) ====================
 const REFLECTIONS_NO = [
