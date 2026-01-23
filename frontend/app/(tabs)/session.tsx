@@ -19,8 +19,9 @@ import { useLanguage } from '../../src/context/LanguageContext';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
 import { 
-  REFLECTION_RESPONSES, 
-  REFLECTION_EXERCISES
+  getReflectionResponses, 
+  getReflectionExercises,
+  ReflectionExercise
 } from '../../src/data/reflectionData';
 
 // Feelings list (kept locally for display purposes)
