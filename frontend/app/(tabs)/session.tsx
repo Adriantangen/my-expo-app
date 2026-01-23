@@ -108,6 +108,7 @@ export default function SessionScreen() {
   const router = useRouter();
   const { user } = useLocalAuth();
   const { language } = useLanguage();
+  const { addPoints, updateStreak } = useTemple();
 
   const [step, setStep] = useState(1);
   const [howAreYou, setHowAreYou] = useState('');
