@@ -1195,9 +1195,6 @@ export const translations = {
     todaysReflections: "Today's Reflections",
     noReflectionsToday: "No reflections today yet",
     
-    // Temple
-    temple: "Temple",
-    
     // Diary - redesigned
     diary: "Diary",
     allYourReflections: "All your reflections",
