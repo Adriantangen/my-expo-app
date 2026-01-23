@@ -273,37 +273,42 @@ const getRandomItem = <T,>(array: T[]): T => {
 };
 
 // Get reflection based on feelings (deterministic by day + feelings combination)
+// Now uses the large dataset from reflectionData.ts (~1000 responses)
 const getReflectionForFeelings = (feelings: string[]): string => {
   const today = new Date().toDateString();
   const feelingKey = feelings.sort().join('-');
-  const seed = today + feelingKey;
+  const seed = today + feelingKey + Math.random().toString(); // Add randomness for variety
   let hash = 0;
   for (let i = 0; i < seed.length; i++) {
     hash = ((hash << 5) - hash) + seed.charCodeAt(i);
     hash = hash & hash;
   }
-  const index = Math.abs(hash) % REFLECTIONS_NO.length;
-  return REFLECTIONS_NO[index];
+  const index = Math.abs(hash) % REFLECTION_RESPONSES.length;
+  return REFLECTION_RESPONSES[index];
 };
 
 // Get exercise based on feelings
-const getExerciseForFeelings = (feelings: string[]): typeof EXERCISES_NO[0] => {
+// Now uses the large dataset from reflectionData.ts (~100 exercises)
+const getExerciseForFeelings = (feelings: string[]): typeof REFLECTION_EXERCISES[0] => {
   const hasChallengingFeelings = feelings.some(f => 
     ['sad', 'worried', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'irritated', 'disappointed', 'vulnerable', 'tired', 'drained'].includes(f)
   );
   
-  // Filter exercises based on mood
-  let suitableExercises = EXERCISES_NO;
+  // Filter exercises based on mood - prefer calming exercises for challenging emotions
+  let suitableExercises = REFLECTION_EXERCISES;
   if (hasChallengingFeelings) {
-    // Prioritize calming exercises for challenging emotions
-    suitableExercises = EXERCISES_NO.filter((_, i) => 
-      [0, 1, 2, 3, 7, 8, 13, 14, 19].includes(i)
+    // Prioritize calming exercises: pust (breathing) and grounding categories
+    const calmingExercises = REFLECTION_EXERCISES.filter(ex => 
+      ex.category === 'pust' || ex.category === 'grounding' || ex.category === 'emosjonell'
     );
+    if (calmingExercises.length > 0) {
+      suitableExercises = calmingExercises;
+    }
   }
   
   const today = new Date().toDateString();
   const feelingKey = feelings.sort().join('-');
-  const seed = today + feelingKey + 'exercise';
+  const seed = today + feelingKey + 'exercise' + Math.random().toString(); // Add randomness for variety
   let hash = 0;
   for (let i = 0; i < seed.length; i++) {
     hash = ((hash << 5) - hash) + seed.charCodeAt(i);
