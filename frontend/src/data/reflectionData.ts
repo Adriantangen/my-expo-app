@@ -1190,13 +1190,89 @@ const EXERCISES_DA: ReflectionExercise[] = [
   { title: "Mellemgulvsvejrtrækning", description: "Læg hånden på maven. Træk vejret dybt ind, så maven hæver sig. Pust langsomt ud.", duration: "5 min", category: "vejrtrækning", icon: "fitness-outline" },
 ];
 
-// Empty arrays for remaining languages (to be populated)
-const EXERCISES_RU: ReflectionExercise[] = [];
-const EXERCISES_AR: ReflectionExercise[] = [];
-const EXERCISES_PL: ReflectionExercise[] = [];
-const EXERCISES_IT: ReflectionExercise[] = [];
-const EXERCISES_FI: ReflectionExercise[] = [];
-const EXERCISES_NL: ReflectionExercise[] = [];
+// Russian exercises
+const EXERCISES_RU: ReflectionExercise[] = [
+  { title: "Дыхание 4-7-8", description: "Вдохните через нос на 4 секунды. Задержите дыхание на 7 секунд. Выдохните через рот на 8 секунд. Повторите 3-4 раза.", duration: "3-5 мин", category: "дыхание", icon: "cloud-outline" },
+  { title: "Квадратное дыхание", description: "Вдох 4 секунды, задержка 4 секунды, выдох 4 секунды, задержка 4 секунды. Повторите 4-5 раз.", duration: "3-4 мин", category: "дыхание", icon: "square-outline" },
+  { title: "5-4-3-2-1 Заземление", description: "Назовите 5 вещей, которые видите, 4 которые можете потрогать, 3 которые слышите, 2 которые чувствуете запах, 1 которую можете попробовать на вкус.", duration: "3-5 мин", category: "заземление", icon: "hand-left-outline" },
+  { title: "Сканирование тела", description: "Закройте глаза. Начните с пальцев ног и медленно переместите внимание вверх по телу. Замечайте напряжение без осуждения.", duration: "10-15 мин", category: "заземление", icon: "body-outline" },
+  { title: "Упражнение благодарности", description: "Запишите 3-5 вещей, за которые вы благодарны прямо сейчас. Они могут быть маленькими или большими.", duration: "5 мин", category: "эмоциональное", icon: "heart-outline" },
+  { title: "Осознанная прогулка", description: "Идите медленно и чувствуйте каждое движение - пятка касается земли, вес переносится, пальцы поднимаются.", duration: "5-10 мин", category: "заземление", icon: "walk-outline" },
+  { title: "Визуализация безопасного места", description: "Закройте глаза и представьте место, где вы чувствуете себя полностью в безопасности и спокойно. Увидьте, услышьте, почувствуйте это.", duration: "5-10 мин", category: "заземление", icon: "home-outline" },
+  { title: "Пауза самосострадания", description: "Положите руку на сердце. Скажите: 'Этот момент труден. Я заслуживаю сострадания. Пусть я буду добр к себе.'", duration: "3 мин", category: "эмоциональное", icon: "heart-circle-outline" },
+  { title: "Диафрагмальное дыхание", description: "Положите руку на живот. Глубоко вдохните, чтобы живот поднялся. Медленно выдохните.", duration: "5 мин", category: "дыхание", icon: "fitness-outline" },
+  { title: "Позитивные аффирмации", description: "Повторяйте: 'Я достаточен.' 'Я заслуживаю любви.' 'Я справлюсь.' Говорите вслух или про себя.", duration: "3 мин", category: "эмоциональное", icon: "mic-outline" },
+];
+
+// Arabic exercises
+const EXERCISES_AR: ReflectionExercise[] = [
+  { title: "تمرين التنفس 4-7-8", description: "تنفس من الأنف لمدة 4 ثوانٍ. احبس نفسك لمدة 7 ثوانٍ. أخرج الهواء من الفم لمدة 8 ثوانٍ. كرر 3-4 مرات.", duration: "3-5 دقائق", category: "تنفس", icon: "cloud-outline" },
+  { title: "التنفس المربع", description: "تنفس لمدة 4 ثوانٍ، احبس 4 ثوانٍ، أخرج الهواء 4 ثوانٍ، احبس 4 ثوانٍ. كرر 4-5 جولات.", duration: "3-4 دقائق", category: "تنفس", icon: "square-outline" },
+  { title: "تمرين التأريض 5-4-3-2-1", description: "سمّ 5 أشياء يمكنك رؤيتها، 4 يمكنك لمسها، 3 يمكنك سماعها، 2 يمكنك شمها، و1 يمكنك تذوقها.", duration: "3-5 دقائق", category: "تأريض", icon: "hand-left-outline" },
+  { title: "مسح الجسم", description: "أغلق عينيك. ابدأ من أصابع القدم وانقل انتباهك ببطء إلى أعلى الجسم. لاحظ التوتر دون حكم.", duration: "10-15 دقيقة", category: "تأريض", icon: "body-outline" },
+  { title: "تمرين الامتنان", description: "اكتب 3-5 أشياء تشعر بالامتنان لها الآن. يمكن أن تكون صغيرة أو كبيرة.", duration: "5 دقائق", category: "عاطفي", icon: "heart-outline" },
+  { title: "المشي الواعي", description: "امشِ ببطء واشعر بكل حركة - الكعب يلمس الأرض، الوزن ينتقل، أصابع القدم ترتفع.", duration: "5-10 دقائق", category: "تأريض", icon: "walk-outline" },
+  { title: "تصور المكان الآمن", description: "أغلق عينيك وتخيل مكاناً تشعر فيه بالأمان والهدوء التام. انظر إليه، اسمعه، اشعر به.", duration: "5-10 دقائق", category: "تأريض", icon: "home-outline" },
+  { title: "وقفة التعاطف مع الذات", description: "ضع يدك على قلبك. قل: 'هذه اللحظة صعبة. أستحق التعاطف. لأكن لطيفاً مع نفسي.'", duration: "3 دقائق", category: "عاطفي", icon: "heart-circle-outline" },
+  { title: "التنفس البطني", description: "ضع يدك على بطنك. تنفس بعمق بحيث يرتفع البطن. أخرج الهواء ببطء.", duration: "5 دقائق", category: "تنفس", icon: "fitness-outline" },
+  { title: "التأكيدات الإيجابية", description: "كرر: 'أنا كافٍ.' 'أستحق الحب.' 'يمكنني فعل هذا.' قلها بصوت عالٍ أو لنفسك.", duration: "3 دقائق", category: "عاطفي", icon: "mic-outline" },
+];
+
+// Polish exercises
+const EXERCISES_PL: ReflectionExercise[] = [
+  { title: "Oddychanie 4-7-8", description: "Wdech przez nos przez 4 sekundy. Zatrzymaj oddech na 7 sekund. Wydech przez usta przez 8 sekund. Powtórz 3-4 razy.", duration: "3-5 min", category: "oddychanie", icon: "cloud-outline" },
+  { title: "Oddychanie pudełkowe", description: "Wdech 4 sekundy, zatrzymanie 4 sekundy, wydech 4 sekundy, zatrzymanie 4 sekundy. Powtórz 4-5 rund.", duration: "3-4 min", category: "oddychanie", icon: "square-outline" },
+  { title: "Uziemienie 5-4-3-2-1", description: "Wymień 5 rzeczy, które widzisz, 4 które możesz dotknąć, 3 które słyszysz, 2 które czujesz zapach, 1 którą możesz posmakować.", duration: "3-5 min", category: "uziemienie", icon: "hand-left-outline" },
+  { title: "Skanowanie ciała", description: "Zamknij oczy. Zacznij od palców stóp i powoli przenoś uwagę w górę ciała. Zauważ napięcie bez oceniania.", duration: "10-15 min", category: "uziemienie", icon: "body-outline" },
+  { title: "Ćwiczenie wdzięczności", description: "Zapisz 3-5 rzeczy, za które jesteś wdzięczny teraz. Mogą być małe lub duże.", duration: "5 min", category: "emocjonalne", icon: "heart-outline" },
+  { title: "Uważny spacer", description: "Idź powoli i poczuj każdy ruch - pięta dotyka ziemi, ciężar się przenosi, palce się unoszą.", duration: "5-10 min", category: "uziemienie", icon: "walk-outline" },
+  { title: "Wizualizacja bezpiecznego miejsca", description: "Zamknij oczy i wyobraź sobie miejsce, gdzie czujesz się całkowicie bezpiecznie i spokojnie.", duration: "5-10 min", category: "uziemienie", icon: "home-outline" },
+  { title: "Przerwa na samowspółczucie", description: "Połóż rękę na sercu. Powiedz: 'Ten moment jest trudny. Zasługuję na współczucie. Niech będę dla siebie dobry.'", duration: "3 min", category: "emocjonalne", icon: "heart-circle-outline" },
+  { title: "Oddech przeponowy", description: "Połóż rękę na brzuchu. Weź głęboki wdech, aby brzuch się uniósł. Powoli wydychaj.", duration: "5 min", category: "oddychanie", icon: "fitness-outline" },
+  { title: "Pozytywne afirmacje", description: "Powtarzaj: 'Jestem wystarczający.' 'Zasługuję na miłość.' 'Dam radę.' Mów głośno lub w myślach.", duration: "3 min", category: "emocjonalne", icon: "mic-outline" },
+];
+
+// Italian exercises
+const EXERCISES_IT: ReflectionExercise[] = [
+  { title: "Respirazione 4-7-8", description: "Inspira dal naso per 4 secondi. Trattieni il respiro per 7 secondi. Espira dalla bocca per 8 secondi. Ripeti 3-4 volte.", duration: "3-5 min", category: "respirazione", icon: "cloud-outline" },
+  { title: "Respirazione quadrata", description: "Inspira 4 secondi, trattieni 4 secondi, espira 4 secondi, trattieni 4 secondi. Ripeti 4-5 cicli.", duration: "3-4 min", category: "respirazione", icon: "square-outline" },
+  { title: "Radicamento 5-4-3-2-1", description: "Nomina 5 cose che vedi, 4 che puoi toccare, 3 che senti, 2 che puoi annusare, 1 che puoi gustare.", duration: "3-5 min", category: "radicamento", icon: "hand-left-outline" },
+  { title: "Scansione corporea", description: "Chiudi gli occhi. Parti dalle dita dei piedi e sposta lentamente l'attenzione verso l'alto. Nota la tensione senza giudicare.", duration: "10-15 min", category: "radicamento", icon: "body-outline" },
+  { title: "Esercizio di gratitudine", description: "Scrivi 3-5 cose per cui sei grato adesso. Possono essere piccole o grandi.", duration: "5 min", category: "emotivo", icon: "heart-outline" },
+  { title: "Camminata consapevole", description: "Cammina lentamente e senti ogni movimento - il tallone che tocca terra, il peso che si sposta.", duration: "5-10 min", category: "radicamento", icon: "walk-outline" },
+  { title: "Visualizzazione luogo sicuro", description: "Chiudi gli occhi e immagina un posto dove ti senti completamente al sicuro e calmo.", duration: "5-10 min", category: "radicamento", icon: "home-outline" },
+  { title: "Pausa di auto-compassione", description: "Metti la mano sul cuore. Dì: 'Questo momento è difficile. Merito compassione. Che io sia gentile con me stesso.'", duration: "3 min", category: "emotivo", icon: "heart-circle-outline" },
+  { title: "Respirazione diaframmatica", description: "Metti la mano sulla pancia. Inspira profondamente facendo alzare la pancia. Espira lentamente.", duration: "5 min", category: "respirazione", icon: "fitness-outline" },
+  { title: "Affermazioni positive", description: "Ripeti: 'Sono abbastanza.' 'Merito amore.' 'Ce la posso fare.' Dillo ad alta voce o a te stesso.", duration: "3 min", category: "emotivo", icon: "mic-outline" },
+];
+
+// Finnish exercises
+const EXERCISES_FI: ReflectionExercise[] = [
+  { title: "4-7-8 Hengitysharjoitus", description: "Hengitä sisään nenän kautta 4 sekuntia. Pidätä 7 sekuntia. Hengitä ulos suun kautta 8 sekuntia. Toista 3-4 kertaa.", duration: "3-5 min", category: "hengitys", icon: "cloud-outline" },
+  { title: "Laatikkohengitys", description: "Sisäänhengitys 4 sekuntia, pidätä 4 sekuntia, uloshengitys 4 sekuntia, pidätä 4 sekuntia. Toista 4-5 kierrosta.", duration: "3-4 min", category: "hengitys", icon: "square-outline" },
+  { title: "5-4-3-2-1 Maadoitus", description: "Nimeä 5 asiaa, jotka näet, 4 joita voit koskettaa, 3 joita kuulet, 2 joita haistat, 1 jonka voit maistaa.", duration: "3-5 min", category: "maadoitus", icon: "hand-left-outline" },
+  { title: "Kehon skannaus", description: "Sulje silmät. Aloita varpaista ja siirrä huomio hitaasti ylöspäin kehossa. Huomaa jännitys tuomitsematta.", duration: "10-15 min", category: "maadoitus", icon: "body-outline" },
+  { title: "Kiitollisuusharjoitus", description: "Kirjoita 3-5 asiaa, joista olet kiitollinen juuri nyt. Ne voivat olla pieniä tai suuria.", duration: "5 min", category: "emotionaalinen", icon: "heart-outline" },
+  { title: "Tietoinen kävely", description: "Kävele hitaasti ja tunne jokainen liike - kantapää osuu maahan, paino siirtyy, varpaat nousevat.", duration: "5-10 min", category: "maadoitus", icon: "walk-outline" },
+  { title: "Turvallisen paikan visualisointi", description: "Sulje silmät ja kuvittele paikka, jossa tunnet olosi täysin turvalliseksi ja rauhalliseksi.", duration: "5-10 min", category: "maadoitus", icon: "home-outline" },
+  { title: "Itsemyötätuntotauko", description: "Laita käsi sydämelle. Sano: 'Tämä hetki on vaikea. Ansaitsen myötätuntoa. Olkoon minulle lempeä.'", duration: "3 min", category: "emotionaalinen", icon: "heart-circle-outline" },
+  { title: "Palleahengitys", description: "Laita käsi vatsalle. Hengitä syvään niin, että vatsa nousee. Hengitä hitaasti ulos.", duration: "5 min", category: "hengitys", icon: "fitness-outline" },
+  { title: "Positiiviset vakuutukset", description: "Toista: 'Olen tarpeeksi.' 'Ansaitsen rakkautta.' 'Pystyn tähän.' Sano ääneen tai itsellesi.", duration: "3 min", category: "emotionaalinen", icon: "mic-outline" },
+];
+
+// Dutch exercises
+const EXERCISES_NL: ReflectionExercise[] = [
+  { title: "4-7-8 Ademhaling", description: "Adem in door je neus gedurende 4 seconden. Houd vast gedurende 7 seconden. Adem uit door je mond gedurende 8 seconden. Herhaal 3-4 keer.", duration: "3-5 min", category: "ademhaling", icon: "cloud-outline" },
+  { title: "Vierkant ademhalen", description: "Adem in 4 seconden, houd 4 seconden, adem uit 4 seconden, houd 4 seconden. Herhaal 4-5 rondes.", duration: "3-4 min", category: "ademhaling", icon: "square-outline" },
+  { title: "5-4-3-2-1 Grounding", description: "Noem 5 dingen die je ziet, 4 die je kunt aanraken, 3 die je hoort, 2 die je ruikt, 1 die je kunt proeven.", duration: "3-5 min", category: "grounding", icon: "hand-left-outline" },
+  { title: "Lichaamsscan", description: "Sluit je ogen. Begin bij je tenen en verplaats je aandacht langzaam omhoog door je lichaam. Merk spanning op zonder te oordelen.", duration: "10-15 min", category: "grounding", icon: "body-outline" },
+  { title: "Dankbaarheidsoefening", description: "Schrijf 3-5 dingen op waar je nu dankbaar voor bent. Ze kunnen klein of groot zijn.", duration: "5 min", category: "emotioneel", icon: "heart-outline" },
+  { title: "Mindful wandelen", description: "Loop langzaam en voel elke beweging - de hiel raakt de grond, het gewicht verschuift, de tenen komen omhoog.", duration: "5-10 min", category: "grounding", icon: "walk-outline" },
+  { title: "Veilige plek visualisatie", description: "Sluit je ogen en stel je een plek voor waar je je volledig veilig en kalm voelt.", duration: "5-10 min", category: "grounding", icon: "home-outline" },
+  { title: "Zelfcompassie pauze", description: "Leg je hand op je hart. Zeg: 'Dit moment is moeilijk. Ik verdien compassie. Moge ik vriendelijk voor mezelf zijn.'", duration: "3 min", category: "emotioneel", icon: "heart-circle-outline" },
+  { title: "Buikademhaling", description: "Leg je hand op je buik. Adem diep in zodat je buik omhoog komt. Adem langzaam uit.", duration: "5 min", category: "ademhaling", icon: "fitness-outline" },
+  { title: "Positieve affirmaties", description: "Herhaal: 'Ik ben genoeg.' 'Ik verdien liefde.' 'Ik kan dit.' Zeg het hardop of tegen jezelf.", duration: "3 min", category: "emotioneel", icon: "mic-outline" },
+];
 
 // Map all exercises by language code
 const EXERCISES_BY_LANG: Record<string, ReflectionExercise[]> = {
