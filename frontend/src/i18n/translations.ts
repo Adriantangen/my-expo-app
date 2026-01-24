@@ -1619,7 +1619,7 @@ export const translations = {
     newBadge: "New Trophy!",
     
     // Learning Games
-    learningGames: "Play & Learn",
+    learningGames: "Test Your Knowledge",
     learningGamesDesc: "Test your knowledge with fun quizzes!",
     gamesIntro: "Learn about mental health through fun quizzes! Choose a category and test your knowledge. Your progress is saved automatically.",
     completed: "completed",
