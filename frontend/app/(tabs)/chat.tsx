@@ -868,35 +868,35 @@ export default function ChatScreen() {
     const pattern = findMatchingPattern(userText);
     
     if (pattern) {
-      // Velg respons - men fjern eventuelle spørsmål fra responsen
+      // Velg en tilfeldig respons
       let response = getRandomItem(pattern.responses);
-      // Fjern spørsmål fra responsen (setninger som ender med ?)
-      response = response.split(/[.!]/).filter(sentence => !sentence.trim().endsWith('?')).join('. ').trim();
-      if (response && !response.endsWith('.') && !response.endsWith('!')) {
-        response += '.';
-      }
       
-      // Legg til ETT refleksjonsspørsmål
+      // Fjern alle spørsmål fra responsen (tekst som ender med ?)
+      // Split på setninger og behold kun de som IKKE er spørsmål
+      const sentences = response.split(/(?<=[.!?])\s+/);
+      const statementsOnly = sentences.filter(s => !s.trim().endsWith('?'));
+      response = statementsOnly.join(' ').trim();
+      
+      // Velg ETT refleksjonsspørsmål
       const question = getRandomItem(pattern.reflectionQuestions);
       
-      // Returner respons + kun ETT spørsmål
-      if (response) {
+      // Kombiner - respons først, deretter ETT spørsmål
+      if (response.length > 0) {
         return `${response}\n\n💭 ${question}`;
       } else {
         return `💭 ${question}`;
       }
     } else {
-      // Default respons uten spørsmål + ETT spørsmål
+      // Default - velg respons og fjern eventuelle spørsmål
       let response = getRandomItem(DEFAULT_RESPONSES);
-      // Fjern eventuelle spørsmål fra default responsen også
-      response = response.split(/[.!]/).filter(sentence => !sentence.trim().endsWith('?')).join('. ').trim();
-      if (response && !response.endsWith('.') && !response.endsWith('!')) {
-        response += '.';
-      }
+      const sentences = response.split(/(?<=[.!?])\s+/);
+      const statementsOnly = sentences.filter(s => !s.trim().endsWith('?'));
+      response = statementsOnly.join(' ').trim();
       
+      // Velg ETT spørsmål
       const question = getRandomItem(DEFAULT_QUESTIONS);
       
-      if (response) {
+      if (response.length > 0) {
         return `${response}\n\n💭 ${question}`;
       } else {
         return `💭 ${question}`;
