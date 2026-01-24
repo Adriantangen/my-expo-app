@@ -3725,7 +3725,7 @@ export const translations = {
     badge_mental_health_pro: "Эксперт псих. здоровья",
     badge_diary_starter: "Начало дневника",
     badge_reflection_master: "Мастер рефлексии",
-    learningGames: "Обучение и игры",
+    learningGames: "Проверь свои знания",
     learningGamesDesc: "Проверьте свои знания с веселыми викторинами!",
     goalDuration: "Длительность (опционально)",
     thoughtPatterns: "Мыслительные паттерны",
