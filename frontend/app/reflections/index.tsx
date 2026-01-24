@@ -377,6 +377,40 @@ const styles = StyleSheet.create({
     fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
   },
+  // Chart styles
+  chartSection: {
+    marginBottom: spacing.lg,
+  },
+  chartTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    marginBottom: spacing.sm,
+    textAlign: 'center',
+  },
+  chartContainer: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.md,
+    alignItems: 'center',
+    ...shadows.sm,
+  },
+  chartSubtext: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: spacing.xs,
+  },
+  chartPlaceholder: {
+    padding: spacing.xl,
+    alignItems: 'center',
+  },
+  chartPlaceholderText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    textAlign: 'center',
+    marginTop: spacing.sm,
+    lineHeight: typography.sizes.sm * 1.5,
+  },
   tabContainer: {
     flexDirection: 'row',
     paddingHorizontal: spacing.md,
