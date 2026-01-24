@@ -70,13 +70,12 @@ export default function UnderstandingScreen() {
           activeOpacity={0.8}
         >
           <View style={styles.gamesIcon}>
-            <Ionicons name="game-controller" size={24} color="#4A90D9" />
+            <Ionicons name="game-controller" size={24} color="#3D9A8B" />
           </View>
           <View style={styles.gamesContent}>
             <Text style={styles.gamesTitle}>{t('learningGames')}</Text>
-            <Text style={styles.gamesDescription}>{t('learningGamesDesc')}</Text>
           </View>
-          <Ionicons name="chevron-forward" size={24} color={colors.accent.primary} />
+          <Ionicons name="chevron-forward" size={24} color="#3D9A8B" />
         </TouchableOpacity>
 
         <View style={styles.topicsGrid}>
