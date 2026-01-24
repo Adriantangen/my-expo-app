@@ -45,85 +45,38 @@ export default function BackupScreen() {
   };
 
   const handleExport = async () => {
-    // Vis bekreftelsesdialog først
-    Alert.alert(
-      'Ta sikkerhetskopi',
-      'Vil du eksportere all din data til en fil?',
-      [
-        { text: 'Avbryt', style: 'cancel' },
-        {
-          text: 'Eksporter',
-          onPress: async () => {
-            console.log('Starting backup export...');
-            setIsExporting(true);
-            try {
-              // Eksporter all data
-              console.log('Getting data from LocalStorage...');
-              const jsonData = await LocalStorage.exportAllData();
-              console.log('Data exported, length:', jsonData.length);
-              
-              // Lag filnavn med dato
-              const date = new Date().toISOString().split('T')[0];
-              const fileName = `mindary_backup_${date}.json`;
-              
-              // Sjekk om FileSystem er tilgjengelig
-              if (!FileSystem.documentDirectory) {
-                console.log('FileSystem not available, using Share API directly');
-                // Fallback: Bruk Share API direkte
-                if (Platform.OS !== 'web') {
-                  await Share.share({
-                    message: jsonData,
-                    title: fileName,
-                  });
-                }
-                Alert.alert('Suksess! ✅', 'Backup er opprettet.');
-                return;
-              }
-              
-              // Lagre til midlertidig fil
-              const fileUri = `${FileSystem.documentDirectory}${fileName}`;
-              console.log('Writing to file:', fileUri);
-              await FileSystem.writeAsStringAsync(fileUri, jsonData, {
-                encoding: FileSystem.EncodingType.UTF8,
-              });
-              console.log('File written successfully');
+    console.log('Starting backup export...');
+    setIsExporting(true);
+    try {
+      // Eksporter all data
+      const jsonData = await LocalStorage.exportAllData();
+      console.log('Data exported, length:', jsonData.length);
+      
+      // Lag filnavn med dato
+      const date = new Date().toISOString().split('T')[0];
+      const fileName = `mindary_backup_${date}.json`;
+      
+      // Lagre tidspunkt for backup
+      await LocalStorage.setLastBackupTime();
+      await loadStats();
 
-              // Lagre tidspunkt for backup
-              await LocalStorage.setLastBackupTime();
-              await loadStats();
-
-              // Sjekk om Sharing er tilgjengelig
-              const sharingAvailable = await Sharing.isAvailableAsync();
-              console.log('Sharing available:', sharingAvailable);
-              
-              if (sharingAvailable) {
-                console.log('Opening share dialog...');
-                await Sharing.shareAsync(fileUri, {
-                  mimeType: 'application/json',
-                  dialogTitle: 'Lagre backup-fil',
-                  UTI: 'public.json',
-                });
-                console.log('Share dialog closed');
-              } else {
-                // Fallback - bruk Share API
-                console.log('Sharing not available, using Share.share...');
-                await Share.share({
-                  message: jsonData,
-                  title: fileName,
-                });
-              }
-              
-              Alert.alert('Suksess! ✅', 'Backup er klar til lagring.');
-            } catch (error: any) {
-              console.error('Export error:', error);
-              Alert.alert('Feil', `Kunne ikke opprette backup: ${error?.message || 'Ukjent feil'}`);
-            } finally {
-              setIsExporting(false);
-            }
-          },
-        },
-      ]
-    );
+      // Bruk React Native Share API som fungerer overalt
+      await Share.share({
+        message: jsonData,
+        title: fileName,
+      });
+      
+    } catch (error: any) {
+      console.error('Export error:', error);
+      // Hvis Share feiler, vis dataen i en alert som fallback
+      if (error?.message?.includes('canceled') || error?.message?.includes('dismiss')) {
+        // Bruker avbrøt - ikke vis feil
+        return;
+      }
+      Alert.alert('Feil', `Kunne ikke opprette backup: ${error?.message || 'Ukjent feil'}`);
+    } finally {
+      setIsExporting(false);
+    }
   };
 
   const handleImport = async () => {
