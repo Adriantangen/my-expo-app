@@ -148,7 +148,7 @@ export default function SessionScreen() {
   const canProceed = () => {
     switch (step) {
       case 1:
-        return howAreYou.trim().length > 0;
+        return moodRating >= 1 && moodRating <= 10; // Mood rating is always valid
       case 2:
         return selectedFeelings.length > 0;
       case 3:
