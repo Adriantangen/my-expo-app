@@ -646,6 +646,11 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.base,
     color: colors.text.primary,
   },
+  settingSubLabel: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: 2,
+  },
   settingRight: {
     flexDirection: 'row',
     alignItems: 'center',
