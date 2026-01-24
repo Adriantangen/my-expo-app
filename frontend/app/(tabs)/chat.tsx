@@ -1144,8 +1144,7 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: colors.background.primary,
-    maxWidth: 500,
-    alignSelf: 'center',
+    ...(Platform.OS === 'web' ? { maxWidth: 500, alignSelf: 'center' } : {}),
     width: '100%',
   },
   header: {
