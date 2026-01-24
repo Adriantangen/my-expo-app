@@ -401,13 +401,20 @@ export default function HomeScreen() {
             <Text style={styles.statNumber}>{journalStats.totalReflections}</Text>
             <Text style={styles.statLabel}>{t('totalReflections') || 'Totale refleksjoner'}</Text>
           </View>
-          <View style={styles.statCard}>
-            <View style={[styles.statIconContainer, { backgroundColor: '#FEF0E6' }]}>
-              <Ionicons name="sunny-outline" size={24} color={colors.accent.warm} />
+          <TouchableOpacity 
+            style={styles.statCard}
+            onPress={() => router.push('/reflections')}
+            activeOpacity={0.8}
+          >
+            <View style={[styles.statIconContainer, { backgroundColor: '#F0E6FE' }]}>
+              <Ionicons name="journal-outline" size={24} color="#9B7EBD" />
             </View>
             <Text style={styles.statNumber}>{journalStats.thisWeekReflections}</Text>
-            <Text style={styles.statLabel}>{t('reflectionsThisWeek') || 'Denne uken'}</Text>
-          </View>
+            <Text style={styles.statLabel}>Daglige refleksjoner</Text>
+            <View style={styles.statArrow}>
+              <Ionicons name="chevron-forward" size={14} color={colors.text.tertiary} />
+            </View>
+          </TouchableOpacity>
         </View>
 
         {/* Journal Summary */}
