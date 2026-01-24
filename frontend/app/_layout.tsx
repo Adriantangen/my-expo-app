@@ -17,19 +17,26 @@ export default function RootLayout() {
     AmaticSC_700Bold,
   });
 
-  console.log('RootLayout - fontsLoaded:', fontsLoaded, 'fontError:', fontError);
+  // Allow app to continue even if fonts fail to load after timeout
+  const [fontTimeout, setFontTimeout] = React.useState(false);
+  
+  React.useEffect(() => {
+    const timer = setTimeout(() => {
+      if (!fontsLoaded) {
+        console.log('Font loading timeout - continuing without custom fonts');
+        setFontTimeout(true);
+      }
+    }, 5000);
+    return () => clearTimeout(timer);
+  }, [fontsLoaded]);
 
-  if (!fontsLoaded && !fontError) {
+  if (!fontsLoaded && !fontError && !fontTimeout) {
     return (
       <View style={styles.loadingContainer}>
         <ActivityIndicator size="large" color="#4A7C59" />
-        <Text style={{ marginTop: 10 }}>Laster skrifter...</Text>
+        <Text style={{ marginTop: 10, color: '#666' }}>Laster...</Text>
       </View>
     );
-  }
-
-  if (fontError) {
-    console.error('Font loading error:', fontError);
   }
 
   return (
