@@ -4902,7 +4902,7 @@ export const translations = {
     earnedBadges: "Intjänade märken",
     newBadge: "Nytt märke!",
     myBadges: "Mina märken",
-    learningGames: "Lär och lek",
+    learningGames: "Testa din kunskap",
     learningGamesDesc: "Testa dina kunskaper med roliga frågesporter!",
     goalDuration: "Varaktighet (valfritt)",
     thoughtPatterns: "Tankemönster",
