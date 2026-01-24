@@ -426,6 +426,71 @@ export default function SessionScreen() {
         return (
           <ScrollView style={styles.reflectionScroll} showsVerticalScrollIndicator={false}>
             <View style={styles.stepContent}>
+              {/* Today's Mood Rating */}
+              <Text style={styles.reflectionTitle}>📊 Dagens humør</Text>
+              <View style={styles.moodSummaryCard}>
+                <View style={styles.moodSummaryRow}>
+                  <Text style={styles.moodSummaryEmoji}>
+                    {moodRating <= 2 ? '😢' : 
+                     moodRating <= 4 ? '😔' : 
+                     moodRating <= 6 ? '😐' : 
+                     moodRating <= 8 ? '🙂' : '😊'}
+                  </Text>
+                  <Text style={styles.moodSummaryNumber}>{moodRating}/10</Text>
+                </View>
+              </View>
+
+              {/* Mood History Chart */}
+              {moodHistory.length > 1 && (
+                <>
+                  <Text style={styles.reflectionTitle}>📈 Din humørutvikling</Text>
+                  <View style={styles.chartContainer}>
+                    <LineChart
+                      data={{
+                        labels: moodHistory.map(h => h.date),
+                        datasets: [{
+                          data: moodHistory.map(h => h.rating),
+                          color: (opacity = 1) => `rgba(74, 124, 89, ${opacity})`,
+                          strokeWidth: 3,
+                        }],
+                      }}
+                      width={screenWidth - 64}
+                      height={180}
+                      yAxisSuffix=""
+                      yAxisInterval={1}
+                      chartConfig={{
+                        backgroundColor: '#ffffff',
+                        backgroundGradientFrom: '#ffffff',
+                        backgroundGradientTo: '#f5f5f0',
+                        decimalPlaces: 0,
+                        color: (opacity = 1) => `rgba(74, 124, 89, ${opacity})`,
+                        labelColor: (opacity = 1) => `rgba(102, 102, 102, ${opacity})`,
+                        style: {
+                          borderRadius: 16,
+                        },
+                        propsForDots: {
+                          r: '6',
+                          strokeWidth: '2',
+                          stroke: '#4A7C59',
+                        },
+                        propsForBackgroundLines: {
+                          strokeDasharray: '',
+                          stroke: '#e0e0e0',
+                        },
+                      }}
+                      bezier
+                      style={{
+                        marginVertical: 8,
+                        borderRadius: 16,
+                      }}
+                      fromZero={false}
+                      segments={5}
+                    />
+                    <Text style={styles.chartSubtext}>Siste {moodHistory.length} refleksjoner</Text>
+                  </View>
+                </>
+              )}
+
               {/* Summary */}
               <Text style={styles.reflectionTitle}>📝 Oppsummering</Text>
               <View style={styles.summaryCard}>
@@ -440,7 +505,6 @@ export default function SessionScreen() {
                     ))}
                   </View>
                 </View>
-                <Text style={styles.summaryText} numberOfLines={3}>{howAreYou}</Text>
               </View>
 
               {/* Gratitude */}
