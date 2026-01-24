@@ -375,7 +375,7 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
   },
   // ============ JOBB OG KARRIERE ============
   {
-    keywords: ['jobb', 'arbeid', 'sjefen', 'kollega', 'karriere', 'oppsigelse', 'arbeidsledig', 'jobbsøking', 'lønning', 'forfremmelse', 'møte', 'deadline', 'prosjekt'],
+    keywords: ['jobb', 'arbeid', 'sjefen', 'kollega', 'karriere', 'oppsigelse', 'arbeidsledig', 'jobbsøking', 'lønning', 'forfremmelse', 'møte', 'deadline', 'prosjekt', 'jobbe', 'jobben', 'arbeidsplassen', 'kontoret', 'hjemmekontor', 'kollegaer', 'stress på jobb', 'dritt sjef', 'toxic arbeidsplass', 'overtid', 'underbetalt', 'spark', 'sparket', 'fyren', 'fyra', 'nedbemanning', 'permittering', 'permitert', 'konflikt på jobb', 'mobbing på jobb'],
     responses: [
       'Jobb tar så mye av tiden og energien vår. Det er naturlig at det påvirker oss.',
       'Arbeidslivet kan være utfordrende på så mange måter.',
