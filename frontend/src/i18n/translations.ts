@@ -1792,6 +1792,7 @@ export const translations = {
     goodEvening: "Good evening",
     totalReflections: "Total reflections",
     reflectionsToday: "Reflections today",
+    reflectionsThisWeek: "This week",
     diaryEntries: "Diary entries",
     chatHistory: "Chat history",
     noChatHistory: "No chat history yet",
