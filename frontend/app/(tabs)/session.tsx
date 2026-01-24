@@ -870,6 +870,115 @@ const styles = StyleSheet.create({
     color: colors.text.primary,
     lineHeight: typography.sizes.base * typography.lineHeights.relaxed,
   },
+  // Mood Rating Styles (Step 1)
+  moodDisplayContainer: {
+    alignItems: 'center',
+    marginVertical: spacing.xl,
+  },
+  moodRatingNumber: {
+    fontSize: 72,
+    fontWeight: typography.weights.bold as any,
+    color: colors.accent.primary,
+  },
+  moodEmoji: {
+    fontSize: 48,
+    marginTop: spacing.sm,
+  },
+  ratingButtonsContainer: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'center',
+    gap: spacing.sm,
+    marginVertical: spacing.lg,
+  },
+  ratingButton: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    backgroundColor: colors.background.card,
+    borderWidth: 2,
+    borderColor: colors.ui.border,
+    justifyContent: 'center',
+    alignItems: 'center',
+    ...shadows.sm,
+  },
+  ratingButtonSelected: {
+    borderWidth: 3,
+    transform: [{ scale: 1.1 }],
+  },
+  ratingButtonLow: {
+    borderColor: '#E57373',
+  },
+  ratingButtonMedLow: {
+    borderColor: '#FFB74D',
+  },
+  ratingButtonMed: {
+    borderColor: '#FFD54F',
+  },
+  ratingButtonMedHigh: {
+    borderColor: '#AED581',
+  },
+  ratingButtonHigh: {
+    borderColor: '#81C784',
+  },
+  ratingButtonText: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.secondary,
+  },
+  ratingButtonTextSelected: {
+    color: colors.text.primary,
+    fontWeight: typography.weights.bold as any,
+  },
+  moodDescriptionContainer: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.lg,
+    marginTop: spacing.md,
+    ...shadows.sm,
+  },
+  moodDescription: {
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
+    textAlign: 'center',
+    fontStyle: 'italic',
+  },
+  // Mood Summary Styles (Step 8)
+  moodSummaryCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.lg,
+    marginBottom: spacing.base,
+    alignItems: 'center',
+    ...shadows.sm,
+  },
+  moodSummaryRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.md,
+  },
+  moodSummaryEmoji: {
+    fontSize: 40,
+  },
+  moodSummaryNumber: {
+    fontSize: typography.sizes.xxl,
+    fontWeight: typography.weights.bold as any,
+    color: colors.accent.primary,
+  },
+  // Chart Styles
+  chartContainer: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.md,
+    marginBottom: spacing.base,
+    alignItems: 'center',
+    ...shadows.sm,
+  },
+  chartSubtext: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: spacing.sm,
+  },
   footer: {
     flexDirection: 'row',
     padding: spacing.lg,
