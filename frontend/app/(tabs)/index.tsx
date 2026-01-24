@@ -388,30 +388,21 @@ export default function HomeScreen() {
           </Text>
         </View>
 
-        {/* Quick Stats - moved up */}
-        <View style={styles.statsRow}>
-          <View style={styles.statCard}>
-            <View style={styles.statIconContainer}>
-              <Ionicons name="book-outline" size={24} color={colors.accent.primary} />
-            </View>
-            <Text style={styles.statNumber}>{journalStats.totalReflections}</Text>
-            <Text style={styles.statLabel}>{t('totalReflections') || 'Totale refleksjoner'}</Text>
+        {/* Daglige refleksjoner - clickable card */}
+        <TouchableOpacity 
+          style={styles.dailyReflectionsCard}
+          onPress={() => router.push('/reflections')}
+          activeOpacity={0.8}
+        >
+          <View style={[styles.statIconContainer, { backgroundColor: '#F0E6FE' }]}>
+            <Ionicons name="journal-outline" size={24} color="#9B7EBD" />
           </View>
-          <TouchableOpacity 
-            style={styles.statCard}
-            onPress={() => router.push('/reflections')}
-            activeOpacity={0.8}
-          >
-            <View style={[styles.statIconContainer, { backgroundColor: '#F0E6FE' }]}>
-              <Ionicons name="journal-outline" size={24} color="#9B7EBD" />
-            </View>
-            <Text style={styles.statNumber}>{journalStats.thisWeekReflections}</Text>
-            <Text style={styles.statLabel}>Daglige refleksjoner</Text>
-            <View style={styles.statArrow}>
-              <Ionicons name="chevron-forward" size={14} color={colors.text.tertiary} />
-            </View>
-          </TouchableOpacity>
-        </View>
+          <View style={styles.dailyReflectionsText}>
+            <Text style={styles.dailyReflectionsTitle}>Daglige refleksjoner</Text>
+            <Text style={styles.dailyReflectionsCount}>{journalStats.thisWeekReflections} refleksjoner</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+        </TouchableOpacity>
 
         {/* Journal Summary */}
         <View style={styles.journalSummary}>
