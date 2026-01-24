@@ -5961,6 +5961,7 @@ export const translations = {
     myGoals: "Mijn doelen",
     understanding: "Begrip",
     games: "Spellen",
+    learningGames: "Test je kennis",
     settings: "Instellingen",
     
     // === SETUP SCREEN ===
