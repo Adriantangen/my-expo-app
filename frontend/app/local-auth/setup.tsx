@@ -44,11 +44,9 @@ export default function SetupScreen() {
   const [showPin, setShowPin] = useState(false);
   const [localBiometricAvailable, setLocalBiometricAvailable] = useState(false);
   
-  // Egendefinerte sikkerhetsspørsmål
-  const [customQuestion1, setCustomQuestion1] = useState('');
-  const [answer1, setAnswer1] = useState('');
-  const [customQuestion2, setCustomQuestion2] = useState('');
-  const [answer2, setAnswer2] = useState('');
+  // Kun ETT sikkerhetsspørsmål
+  const [customQuestion, setCustomQuestion] = useState('');
+  const [answer, setAnswer] = useState('');
 
   // Sjekk biometri tilgjengelighet direkte ved mount
   useEffect(() => {
@@ -60,7 +58,8 @@ export default function SetupScreen() {
       try {
         const compatible = await LocalAuthentication.hasHardwareAsync();
         const enrolled = await LocalAuthentication.isEnrolledAsync();
-        console.log('Biometric check - compatible:', compatible, 'enrolled:', enrolled);
+        const supportedTypes = await LocalAuthentication.supportedAuthenticationTypesAsync();
+        console.log('Biometric check - compatible:', compatible, 'enrolled:', enrolled, 'types:', supportedTypes);
         setLocalBiometricAvailable(compatible && enrolled);
       } catch (error) {
         console.error('Biometric check error:', error);
@@ -103,9 +102,9 @@ export default function SetupScreen() {
   };
 
   const handleComplete = async () => {
-    // Valider sikkerhetsspørsmål
-    if (!customQuestion1.trim() || !answer1.trim() || !customQuestion2.trim() || !answer2.trim()) {
-      Alert.alert(t('commonError'), t('setupErrorSecurityQuestions'));
+    // Valider sikkerhetsspørsmål - kun ett spørsmål nå
+    if (!customQuestion.trim() || !answer.trim()) {
+      Alert.alert(t('commonError'), 'Fyll inn sikkerhetsspørsmål og svar');
       return;
     }
     
@@ -113,12 +112,12 @@ export default function SetupScreen() {
       setLoading(true);
       console.log('Starting setup...', { name: name.trim(), pin: pin.length });
       
-      // Lagre sikkerhetsspørsmål (nå med egendefinerte spørsmål)
+      // Lagre sikkerhetsspørsmål (kun ett nå)
       const securityData = {
-        q1: customQuestion1.trim(),
-        a1: answer1.trim().toLowerCase(),
-        q2: customQuestion2.trim(),
-        a2: answer2.trim().toLowerCase(),
+        q1: customQuestion.trim(),
+        a1: answer.trim().toLowerCase(),
+        q2: '', // Tom - brukes ikke lenger
+        a2: '',
       };
       
       await setupAccount(name.trim(), pin, enableBiometric && biometricAvailable, securityData);
