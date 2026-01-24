@@ -1249,13 +1249,14 @@ const styles = StyleSheet.create({
   },
   inputContainer: {
     flexDirection: 'row',
-    alignItems: 'flex-end',
+    alignItems: 'center',
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
     borderTopWidth: 1,
     borderTopColor: colors.ui.border,
     backgroundColor: colors.background.primary,
     gap: spacing.sm,
+    minHeight: 60,
   },
   input: {
     flex: 1,
