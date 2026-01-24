@@ -72,14 +72,19 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const initializeAuth = async () => {
+    console.log('initializeAuth started');
     try {
       setIsLoading(true);
       
       // Check if biometric is available on device
+      console.log('Checking biometric availability...');
       const isBioAvailable = await checkBiometricAvailability();
+      console.log('Biometric available:', isBioAvailable);
       
       // Check if app has been set up
+      console.log('Checking if app is set up...');
       const setupComplete = await LocalStorage.isAppSetupComplete();
+      console.log('Setup complete:', setupComplete);
       setIsSetupComplete(setupComplete);
       
       if (setupComplete) {
