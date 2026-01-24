@@ -175,6 +175,10 @@ export default function SessionScreen() {
       const newExercise = getExerciseForFeelings(selectedFeelings, language);
       setReflection(newReflection);
       setExercise(newExercise);
+      
+      // Reload mood history to include any recent entries before showing chart
+      loadMoodHistory();
+      
       setStep(8);
     }
   };
