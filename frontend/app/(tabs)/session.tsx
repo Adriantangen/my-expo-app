@@ -182,6 +182,15 @@ export default function SessionScreen() {
   const handleSave = async () => {
     setIsSaving(true);
     try {
+      // Save mood rating to history
+      const moodEntry: LocalStorage.MoodEntry = {
+        id: LocalStorage.generateId(),
+        date: new Date().toISOString(),
+        rating: moodRating,
+        createdAt: new Date().toISOString(),
+      };
+      await LocalStorage.saveMoodEntry(moodEntry);
+
       // Create daily reflection entry (separate from diary)
       const reflectionEntry: LocalStorage.DailyReflection = {
         id: LocalStorage.generateId(),
@@ -190,6 +199,7 @@ export default function SessionScreen() {
         gratitude: gratitude.trim() || undefined,
         highlight: todayHighlight.trim() || undefined,
         responses: {
+          moodRating: moodRating.toString(),
           howAreYou,
           feelings: selectedFeelings.join(', '),
           thoughts,
