@@ -121,19 +121,22 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
     }
   };
 
-  const checkBiometricAvailability = async () => {
+  const checkBiometricAvailability = async (): Promise<boolean> => {
     try {
       if (Platform.OS === 'web') {
         setBiometricAvailable(false);
-        return;
+        return false;
       }
       
       const compatible = await LocalAuthentication.hasHardwareAsync();
       const enrolled = await LocalAuthentication.isEnrolledAsync();
-      setBiometricAvailable(compatible && enrolled);
+      const isAvailable = compatible && enrolled;
+      setBiometricAvailable(isAvailable);
+      return isAvailable;
     } catch (error) {
       console.error('Failed to check biometric:', error);
       setBiometricAvailable(false);
+      return false;
     }
   };
 
