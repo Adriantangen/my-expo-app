@@ -1186,6 +1186,7 @@ const styles = StyleSheet.create({
   },
   chatContainer: {
     flex: 1,
+    overflow: 'hidden',
   },
   messagesContainer: {
     flex: 1,
@@ -1193,6 +1194,7 @@ const styles = StyleSheet.create({
   messagesContent: {
     padding: spacing.md,
     paddingBottom: spacing.xl,
+    flexGrow: 1,
   },
   messageBubble: {
     flexDirection: 'row',
