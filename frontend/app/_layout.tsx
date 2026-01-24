@@ -1,7 +1,7 @@
 import React from 'react';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import { View, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, ActivityIndicator, StyleSheet, Text } from 'react-native';
 import { LocalAuthProvider } from '../src/context/LocalAuthContext';
 import { LanguageProvider } from '../src/context/LanguageContext';
 import { useFonts, Poppins_600SemiBold, Poppins_700Bold } from '@expo-google-fonts/poppins';
@@ -10,19 +10,26 @@ import { AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 import '../src/i18n';
 
 export default function RootLayout() {
-  const [fontsLoaded] = useFonts({
+  const [fontsLoaded, fontError] = useFonts({
     Poppins_600SemiBold,
     Poppins_700Bold,
     DancingScript_700Bold,
     AmaticSC_700Bold,
   });
 
-  if (!fontsLoaded) {
+  console.log('RootLayout - fontsLoaded:', fontsLoaded, 'fontError:', fontError);
+
+  if (!fontsLoaded && !fontError) {
     return (
       <View style={styles.loadingContainer}>
         <ActivityIndicator size="large" color="#4A7C59" />
+        <Text style={{ marginTop: 10 }}>Laster skrifter...</Text>
       </View>
     );
+  }
+
+  if (fontError) {
+    console.error('Font loading error:', fontError);
   }
 
   return (
