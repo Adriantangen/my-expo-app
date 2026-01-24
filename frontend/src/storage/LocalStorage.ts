@@ -23,6 +23,9 @@ const KEYS = {
   // Daily Reflections (separate from diary)
   DAILY_REFLECTIONS: 'mindary_daily_reflections',
   
+  // Mood History (for tracking 1-10 scale ratings)
+  MOOD_HISTORY: 'mindary_mood_history',
+  
   // Saved Chat Messages
   SAVED_CHAT_MESSAGES: 'mindary_saved_chat_messages',
   
