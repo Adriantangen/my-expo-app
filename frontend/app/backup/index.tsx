@@ -100,51 +100,45 @@ export default function BackupScreen() {
   };
 
   const handleConfirmImport = async () => {
+    console.log('handleConfirmImport called, text length:', importText.length);
+    
     if (!importText.trim()) {
       Alert.alert('Feil', 'Lim inn backup-data først');
       return;
     }
 
     // Valider at det er gyldig JSON
+    let parsedData;
     try {
-      JSON.parse(importText);
-    } catch {
+      parsedData = JSON.parse(importText);
+      console.log('JSON parsed successfully, version:', parsedData.version);
+    } catch (e) {
+      console.error('JSON parse error:', e);
       Alert.alert('Feil', 'Ugyldig backup-format. Sjekk at du har limt inn hele backup-teksten.');
       return;
     }
 
-    Alert.alert(
-      'Gjenopprett fra backup?',
-      'Dette vil erstatte all eksisterende data. Denne handlingen kan ikke angres.',
-      [
-        { text: 'Avbryt', style: 'cancel' },
-        {
-          text: 'Gjenopprett',
-          style: 'destructive',
-          onPress: async () => {
-            setIsImporting(true);
-            try {
-              const result = await LocalStorage.importAllData(importText);
+    // Gjenopprett direkte uten ekstra dialog
+    setIsImporting(true);
+    try {
+      console.log('Calling importAllData...');
+      const result = await LocalStorage.importAllData(importText);
+      console.log('Import result:', result);
 
-              if (result.success) {
-                setShowImportModal(false);
-                setImportText('');
-                Alert.alert('Suksess! ✅', result.message, [
-                  { text: 'OK', onPress: () => loadStats() }
-                ]);
-              } else {
-                Alert.alert('Feil', result.message);
-              }
-            } catch (error) {
-              console.error('Import error:', error);
-              Alert.alert('Feil', 'Kunne ikke gjenopprette. Sjekk at backup-dataen er gyldig.');
-            } finally {
-              setIsImporting(false);
-            }
-          },
-        },
-      ]
-    );
+      if (result.success) {
+        setShowImportModal(false);
+        setImportText('');
+        await loadStats();
+        Alert.alert('Suksess! ✅', 'Dataene dine er gjenopprettet!');
+      } else {
+        Alert.alert('Feil', result.message);
+      }
+    } catch (error: any) {
+      console.error('Import error:', error);
+      Alert.alert('Feil', `Kunne ikke gjenopprette: ${error?.message || 'Ukjent feil'}`);
+    } finally {
+      setIsImporting(false);
+    }
   };
 
   const formatLastBackup = (dateString: string | null) => {
