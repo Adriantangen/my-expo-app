@@ -4124,7 +4124,7 @@ export const translations = {
     badge_mental_health_pro: "خبير صحة نفسية",
     badge_diary_starter: "بداية اليوميات",
     badge_reflection_master: "سيد التأمل",
-    learningGames: "التعلم واللعب",
+    learningGames: "اختبر معرفتك",
     learningGamesDesc: "اختبر معرفتك مع اختبارات ممتعة!",
     goalDuration: "المدة (اختياري)",
     thoughtPatterns: "أنماط التفكير",
