@@ -13,13 +13,14 @@ import {
   Platform,
   Share,
   ActivityIndicator,
+  Modal,
+  TextInput,
+  KeyboardAvoidingView,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import * as FileSystem from 'expo-file-system';
-import * as Sharing from 'expo-sharing';
-import * as DocumentPicker from 'expo-document-picker';
+import * as Clipboard from 'expo-clipboard';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
 
@@ -27,6 +28,8 @@ export default function BackupScreen() {
   const router = useRouter();
   const [isExporting, setIsExporting] = useState(false);
   const [isImporting, setIsImporting] = useState(false);
+  const [showImportModal, setShowImportModal] = useState(false);
+  const [importText, setImportText] = useState('');
   const [stats, setStats] = useState<{
     diaryCount: number;
     reflectionCount: number;
