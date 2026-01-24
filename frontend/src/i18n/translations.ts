@@ -2473,7 +2473,7 @@ export const translations = {
     badge_mental_health_pro: "Psychische Gesundheitsprofi",
     badge_diary_starter: "Tagebuch-Start",
     badge_reflection_master: "Reflexionsmeister",
-    learningGames: "Lernen & Spielen",
+    learningGames: "Teste dein Wissen",
     learningGamesDesc: "Teste dein Wissen mit unterhaltsamen Quiz!",
     goalDuration: "Dauer (optional)",
     goalFlexibilityNote: "Denke daran: Du kannst dein Ziel jederzeit anpassen. Fokussiere dich auf Fortschritt, nicht auf Perfektion!",
