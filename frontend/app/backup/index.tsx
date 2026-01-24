@@ -299,8 +299,8 @@ export default function BackupScreen() {
               <Text style={[styles.stepNumberText, { color: '#E07B67' }]}>1</Text>
             </View>
             <View style={styles.stepContent}>
-              <Text style={styles.stepTitle}>Installer appen på ny enhet</Text>
-              <Text style={styles.stepText}>Last ned Mindary og opprett en ny konto.</Text>
+              <Text style={styles.stepTitle}>Finn backup-teksten</Text>
+              <Text style={styles.stepText}>Åpne meldingen/notatet hvor du lagret backup og kopier all teksten.</Text>
             </View>
           </View>
 
@@ -309,20 +309,8 @@ export default function BackupScreen() {
               <Text style={[styles.stepNumberText, { color: '#E07B67' }]}>2</Text>
             </View>
             <View style={styles.stepContent}>
-              <Text style={styles.stepTitle}>Gå til Sikkerhetskopi</Text>
-              <Text style={styles.stepText}>Finn denne siden under Innstillinger.</Text>
-            </View>
-          </View>
-
-          <View style={styles.step}>
-            <View style={[styles.stepNumber, { backgroundColor: '#FEF0E6' }]}>
-              <Text style={[styles.stepNumberText, { color: '#E07B67' }]}>3</Text>
-            </View>
-            <View style={styles.stepContent}>
               <Text style={styles.stepTitle}>Trykk "Gjenopprett fra backup"</Text>
-              <Text style={styles.stepText}>
-                Velg backup-filen fra iCloud Drive, Google Drive eller der du lagret den.
-              </Text>
+              <Text style={styles.stepText}>Lim inn backup-teksten og trykk gjenopprett.</Text>
             </View>
           </View>
         </View>
@@ -337,6 +325,78 @@ export default function BackupScreen() {
 
         <View style={{ height: 40 }} />
       </ScrollView>
+
+      {/* Import Modal */}
+      <Modal
+        visible={showImportModal}
+        animationType="slide"
+        presentationStyle="pageSheet"
+        onRequestClose={() => setShowImportModal(false)}
+      >
+        <SafeAreaView style={styles.modalContainer}>
+          <View style={styles.modalHeader}>
+            <TouchableOpacity onPress={() => setShowImportModal(false)}>
+              <Ionicons name="close" size={24} color={colors.text.primary} />
+            </TouchableOpacity>
+            <Text style={styles.modalTitle}>Gjenopprett backup</Text>
+            <View style={{ width: 24 }} />
+          </View>
+
+          <KeyboardAvoidingView 
+            behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+            style={{ flex: 1 }}
+          >
+            <ScrollView style={styles.modalContent}>
+              <Text style={styles.modalDescription}>
+                Lim inn backup-teksten du tidligere har lagret. Du kan trykke "Lim inn" for å lime inn fra utklippstavlen.
+              </Text>
+
+              <TouchableOpacity 
+                style={styles.pasteButton}
+                onPress={handlePasteFromClipboard}
+              >
+                <Ionicons name="clipboard-outline" size={20} color="#4A7C59" />
+                <Text style={styles.pasteButtonText}>Lim inn fra utklippstavle</Text>
+              </TouchableOpacity>
+
+              <TextInput
+                style={styles.importTextInput}
+                placeholder='Lim inn backup-data her (starter med {"version"...)'
+                placeholderTextColor="#999"
+                value={importText}
+                onChangeText={setImportText}
+                multiline
+                numberOfLines={10}
+                textAlignVertical="top"
+              />
+
+              {importText.length > 0 && (
+                <Text style={styles.charCount}>
+                  {importText.length} tegn limt inn
+                </Text>
+              )}
+
+              <TouchableOpacity
+                style={[
+                  styles.confirmImportButton,
+                  (!importText.trim() || isImporting) && styles.confirmImportButtonDisabled
+                ]}
+                onPress={handleConfirmImport}
+                disabled={!importText.trim() || isImporting}
+              >
+                {isImporting ? (
+                  <ActivityIndicator color="#FFF" />
+                ) : (
+                  <>
+                    <Ionicons name="checkmark-circle" size={20} color="#FFF" />
+                    <Text style={styles.confirmImportButtonText}>Gjenopprett data</Text>
+                  </>
+                )}
+              </TouchableOpacity>
+            </ScrollView>
+          </KeyboardAvoidingView>
+        </SafeAreaView>
+      </Modal>
     </SafeAreaView>
   );
 }
