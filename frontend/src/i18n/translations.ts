@@ -4516,7 +4516,7 @@ export const translations = {
     badge_mental_health_pro: "Ekspert zdrowia psych.",
     badge_diary_starter: "Początek dziennika",
     badge_reflection_master: "Mistrz refleksji",
-    learningGames: "Nauka i zabawa",
+    learningGames: "Sprawdź swoją wiedzę",
     learningGamesDesc: "Sprawdź swoją wiedzę z zabawnymi quizami!",
     goalDuration: "Czas trwania (opcjonalnie)",
     thoughtPatterns: "Wzorce myślowe",
