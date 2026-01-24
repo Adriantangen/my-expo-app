@@ -82,52 +82,69 @@ export default function BackupScreen() {
     }
   };
 
-  const handleImport = async () => {
+  const handleImport = () => {
+    // Åpne modal for å lime inn backup-tekst
+    setShowImportModal(true);
+    setImportText('');
+  };
+
+  const handlePasteFromClipboard = async () => {
     try {
-      // Velg fil
-      const result = await DocumentPicker.getDocumentAsync({
-        type: 'application/json',
-        copyToCacheDirectory: true,
-      });
-
-      if (result.canceled) {
-        return;
+      const text = await Clipboard.getStringAsync();
+      if (text) {
+        setImportText(text);
       }
+    } catch (error) {
+      console.error('Clipboard error:', error);
+    }
+  };
 
-      const file = result.assets[0];
-      
-      // Bekreft import
-      Alert.alert(
-        'Gjenopprett fra backup?',
-        'Dette vil erstatte all eksisterende data med dataene fra backup-filen. Denne handlingen kan ikke angres.',
-        [
-          { text: 'Avbryt', style: 'cancel' },
-          {
-            text: 'Gjenopprett',
-            style: 'destructive',
-            onPress: async () => {
-              setIsImporting(true);
-              try {
-                // Les fil
-                const jsonData = await FileSystem.readAsStringAsync(file.uri, {
-                  encoding: FileSystem.EncodingType.UTF8,
-                });
+  const handleConfirmImport = async () => {
+    if (!importText.trim()) {
+      Alert.alert('Feil', 'Lim inn backup-data først');
+      return;
+    }
 
-                // Importer data
-                const result = await LocalStorage.importAllData(jsonData);
+    // Valider at det er gyldig JSON
+    try {
+      JSON.parse(importText);
+    } catch {
+      Alert.alert('Feil', 'Ugyldig backup-format. Sjekk at du har limt inn hele backup-teksten.');
+      return;
+    }
 
-                if (result.success) {
-                  Alert.alert('Suksess! ✅', result.message, [
-                    { text: 'OK', onPress: () => loadStats() }
-                  ]);
-                } else {
-                  Alert.alert('Feil', result.message);
-                }
-              } catch (error) {
-                console.error('Import error:', error);
-                Alert.alert('Feil', 'Kunne ikke lese backup-filen. Sjekk at filen er gyldig.');
-              } finally {
-                setIsImporting(false);
+    Alert.alert(
+      'Gjenopprett fra backup?',
+      'Dette vil erstatte all eksisterende data. Denne handlingen kan ikke angres.',
+      [
+        { text: 'Avbryt', style: 'cancel' },
+        {
+          text: 'Gjenopprett',
+          style: 'destructive',
+          onPress: async () => {
+            setIsImporting(true);
+            try {
+              const result = await LocalStorage.importAllData(importText);
+
+              if (result.success) {
+                setShowImportModal(false);
+                setImportText('');
+                Alert.alert('Suksess! ✅', result.message, [
+                  { text: 'OK', onPress: () => loadStats() }
+                ]);
+              } else {
+                Alert.alert('Feil', result.message);
+              }
+            } catch (error) {
+              console.error('Import error:', error);
+              Alert.alert('Feil', 'Kunne ikke gjenopprette. Sjekk at backup-dataen er gyldig.');
+            } finally {
+              setIsImporting(false);
+            }
+          },
+        },
+      ]
+    );
               }
             },
           },
