@@ -1113,7 +1113,10 @@ export default function ChatScreen() {
             onChangeText={setInputText}
             multiline
             maxLength={1000}
+            blurOnSubmit={false}
+            returnKeyType="send"
             onSubmitEditing={handleSend}
+            enablesReturnKeyAutomatically={true}
           />
           <TouchableOpacity 
             onPress={handleSend}
