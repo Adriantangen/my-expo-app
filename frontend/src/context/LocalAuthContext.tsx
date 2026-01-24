@@ -197,10 +197,17 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
       if (!stored) return false;
       
       const securityData = JSON.parse(stored);
-      return (
-        securityData.a1 === a1.trim().toLowerCase() &&
-        securityData.a2 === a2.trim().toLowerCase()
-      );
+      // Støtter både ett og to spørsmål (bakoverkompatibelt)
+      if (securityData.q2 && securityData.a2) {
+        // Gammel versjon med to spørsmål
+        return (
+          securityData.a1 === a1.trim().toLowerCase() &&
+          securityData.a2 === a2.trim().toLowerCase()
+        );
+      } else {
+        // Ny versjon med kun ett spørsmål
+        return securityData.a1 === a1.trim().toLowerCase();
+      }
     } catch (error) {
       console.error('Failed to verify security answers:', error);
       return false;
