@@ -497,6 +497,29 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
       'Hva er du ellers takknemlig for akkurat nå?',
     ],
   },
+  // ============ HILSNINGER OG SMÅPRAT ============
+  {
+    keywords: ['hei', 'hallo', 'hey', 'heisann', 'heia', 'god dag', 'god morgen', 'god kveld', 'morn', 'halla', 'yo', 'heihei', 'hei hei', 'hi'],
+    responses: [
+      'Hei! 😊 Så fint at du er her. Hvordan har du det i dag?',
+      'Hei du! 👋 Så hyggelig å høre fra deg. Har du en fin dag?',
+      'Hei! Så bra at du tar deg tid til å reflektere. Hva tenker du på i dag?',
+      'Hallo! 😊 Hvordan går det med deg?',
+      'Hei! Fint å se deg. Er det noe spesielt du vil snakke om i dag?',
+      'Heisann! 🌟 Jeg er her for deg. Hva har du på hjertet?',
+      'Hei! Så koselig at du stikker innom. Hvordan har dagen din vært?',
+      'Hei du! Godt å høre fra deg. Hva fyller tankene dine akkurat nå?',
+      'Hallo der! 👋 Håper du har det bra. Hva vil du snakke om?',
+      'Hei! Jeg er klar til å lytte. Del gjerne det som er på hjertet ditt.',
+    ],
+    reflectionQuestions: [
+      'Hva er det første som kommer til tankene dine akkurat nå?',
+      'Hvordan vil du beskrive dagen din så langt?',
+      'Er det noe du har tenkt på i det siste?',
+      'Hva bringer deg hit i dag?',
+      'Hvordan har du det egentlig?',
+    ],
+  },
 ];
 
 // Standardsvar når ingen nøkkelord matches - mer varierte og naturlige
