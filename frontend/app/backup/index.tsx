@@ -45,42 +45,80 @@ export default function BackupScreen() {
   };
 
   const handleExport = async () => {
+    console.log('Starting backup export...');
     setIsExporting(true);
     try {
       // Eksporter all data
+      console.log('Getting data from LocalStorage...');
       const jsonData = await LocalStorage.exportAllData();
+      console.log('Data exported, length:', jsonData.length);
       
       // Lag filnavn med dato
       const date = new Date().toISOString().split('T')[0];
       const fileName = `mindary_backup_${date}.json`;
       
+      // Sjekk om FileSystem er tilgjengelig
+      if (!FileSystem.documentDirectory) {
+        console.log('FileSystem not available, using Share API directly');
+        // Fallback: Bruk Share API direkte
+        if (Platform.OS !== 'web') {
+          await Share.share({
+            message: jsonData,
+            title: fileName,
+          });
+        } else {
+          // Web fallback - last ned fil
+          const blob = new Blob([jsonData], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = fileName;
+          a.click();
+          URL.revokeObjectURL(url);
+          Alert.alert('Suksess', 'Backup-filen er lastet ned.');
+        }
+        return;
+      }
+      
       // Lagre til midlertidig fil
       const fileUri = `${FileSystem.documentDirectory}${fileName}`;
+      console.log('Writing to file:', fileUri);
       await FileSystem.writeAsStringAsync(fileUri, jsonData, {
         encoding: FileSystem.EncodingType.UTF8,
       });
+      console.log('File written successfully');
 
       // Lagre tidspunkt for backup
       await LocalStorage.setLastBackupTime();
       await loadStats();
 
-      // Del filen
-      if (await Sharing.isAvailableAsync()) {
+      // Sjekk om Sharing er tilgjengelig
+      const sharingAvailable = await Sharing.isAvailableAsync();
+      console.log('Sharing available:', sharingAvailable);
+      
+      if (sharingAvailable) {
+        console.log('Opening share dialog...');
         await Sharing.shareAsync(fileUri, {
           mimeType: 'application/json',
           dialogTitle: 'Lagre backup-fil',
           UTI: 'public.json',
         });
+        console.log('Share dialog closed');
       } else {
-        // Fallback for web eller enheter uten deling
-        Alert.alert(
-          'Backup opprettet',
-          'Backup-filen er klar. Du kan nå lagre den i iCloud, Google Drive eller en annen skylagringstjeneste.',
-        );
+        // Fallback - bruk Share API
+        console.log('Sharing not available, using Share.share...');
+        await Share.share({
+          message: jsonData,
+          title: fileName,
+        });
       }
-    } catch (error) {
+      
+      Alert.alert('Suksess! ✅', 'Backup er klar til lagring.');
+    } catch (error: any) {
       console.error('Export error:', error);
-      Alert.alert('Feil', 'Kunne ikke opprette backup. Prøv igjen.');
+      console.error('Error message:', error?.message);
+      console.error('Error stack:', error?.stack);
+      Alert.alert('Feil', `Kunne ikke opprette backup: ${error?.message || 'Ukjent feil'}`);
     } finally {
       setIsExporting(false);
     }
