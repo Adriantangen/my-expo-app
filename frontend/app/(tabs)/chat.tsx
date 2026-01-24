@@ -868,13 +868,39 @@ export default function ChatScreen() {
     const pattern = findMatchingPattern(userText);
     
     if (pattern) {
-      const response = getRandomItem(pattern.responses);
+      // Velg respons - men fjern eventuelle spørsmål fra responsen
+      let response = getRandomItem(pattern.responses);
+      // Fjern spørsmål fra responsen (setninger som ender med ?)
+      response = response.split(/[.!]/).filter(sentence => !sentence.trim().endsWith('?')).join('. ').trim();
+      if (response && !response.endsWith('.') && !response.endsWith('!')) {
+        response += '.';
+      }
+      
+      // Legg til ETT refleksjonsspørsmål
       const question = getRandomItem(pattern.reflectionQuestions);
-      return `${response}\n\n💭 ${question}`;
+      
+      // Returner respons + kun ETT spørsmål
+      if (response) {
+        return `${response}\n\n💭 ${question}`;
+      } else {
+        return `💭 ${question}`;
+      }
     } else {
-      const response = getRandomItem(DEFAULT_RESPONSES);
+      // Default respons uten spørsmål + ETT spørsmål
+      let response = getRandomItem(DEFAULT_RESPONSES);
+      // Fjern eventuelle spørsmål fra default responsen også
+      response = response.split(/[.!]/).filter(sentence => !sentence.trim().endsWith('?')).join('. ').trim();
+      if (response && !response.endsWith('.') && !response.endsWith('!')) {
+        response += '.';
+      }
+      
       const question = getRandomItem(DEFAULT_QUESTIONS);
-      return `${response}\n\n💭 ${question}`;
+      
+      if (response) {
+        return `${response}\n\n💭 ${question}`;
+      } else {
+        return `💭 ${question}`;
+      }
     }
   };
 
