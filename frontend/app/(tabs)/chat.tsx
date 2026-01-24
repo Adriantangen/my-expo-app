@@ -1255,8 +1255,7 @@ const styles = StyleSheet.create({
   },
   input: {
     flex: 1,
-    minHeight: 44,
-    maxHeight: 120,
+    height: 44,
     backgroundColor: colors.background.card,
     borderRadius: borderRadius.xl,
     paddingHorizontal: spacing.md,
