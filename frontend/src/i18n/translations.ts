@@ -853,6 +853,7 @@ export const translations = {
     goodEvening: "God kveld",
     totalReflections: "Totale refleksjoner",
     reflectionsToday: "Refleksjoner i dag",
+    reflectionsThisWeek: "Denne uken",
     diaryEntries: "Dagbokinnlegg",
     chatHistory: "Chathistorikk",
     noChatHistory: "Ingen chathistorikk ennå",
