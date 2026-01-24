@@ -111,6 +111,8 @@ export default function SessionScreen() {
   const { language } = useLanguage();
 
   const [step, setStep] = useState(1);
+  const [moodRating, setMoodRating] = useState<number>(5); // 1-10 scale
+  const [moodHistory, setMoodHistory] = useState<{ date: string; rating: number }[]>([]);
   const [howAreYou, setHowAreYou] = useState('');
   const [selectedFeelings, setSelectedFeelings] = useState<string[]>([]);
   const [thoughts, setThoughts] = useState('');
@@ -123,6 +125,17 @@ export default function SessionScreen() {
   const [isSaving, setIsSaving] = useState(false);
 
   const totalSteps = 8; // Økt fra 6 til 8 med nye spørsmål
+  const screenWidth = Dimensions.get('window').width;
+
+  // Load mood history on mount
+  useEffect(() => {
+    loadMoodHistory();
+  }, []);
+
+  const loadMoodHistory = async () => {
+    const history = await LocalStorage.getMoodHistoryForChart();
+    setMoodHistory(history);
+  };
 
   const toggleFeeling = (feeling: string) => {
     setSelectedFeelings((prev) =>
