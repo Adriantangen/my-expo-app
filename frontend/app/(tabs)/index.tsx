@@ -412,7 +412,10 @@ export default function HomeScreen() {
           <View style={styles.journalGrid}>
             <TouchableOpacity 
               style={styles.journalItem}
-              onPress={() => router.push('/(tabs)/diary')}
+              onPress={async () => {
+                await AsyncStorage.setItem('diary_direct_to_entries', 'true');
+                router.push('/(tabs)/diary');
+              }}
             >
               <View style={[styles.journalItemIcon, { backgroundColor: '#E3F0E8' }]}>
                 <Ionicons name="journal" size={20} color={colors.accent.primary} />
