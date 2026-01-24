@@ -11,12 +11,16 @@ import {
   TouchableOpacity,
   Alert,
   RefreshControl,
+  Dimensions,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { colors, typography, spacing, borderRadius } from '../../src/theme';
+import { LineChart } from 'react-native-chart-kit';
+import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
+
+const screenWidth = Dimensions.get('window').width;
 
 export default function ReflectionsScreen() {
   const router = useRouter();
