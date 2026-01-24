@@ -525,6 +525,89 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
       'Jeg lytter når du er klar.',
     ],
   },
+  // ============ KJIP DAG / DÅRLIG DAG ============
+  {
+    keywords: ['kjip dag', 'dårlig dag', 'tung dag', 'hard dag', 'vanskelig dag', 'slitsom dag', 'lang dag', 'trasig dag', 'drittdag', 'kjipt', 'dritt', 'elendig dag', 'forferdelig dag', 'grusom dag', 'tough dag'],
+    responses: [
+      'Å, det er kjipt å høre. Noen dager er bare tunge, og det er helt okay.',
+      'Det høres ut som en skikkelig tøff dag. Du fortjener å bli hørt.',
+      'Kjipe dager er det verste. Jeg er her hvis du vil snakke om det.',
+      'Beklager at dagen har vært så tung. Det er lov å være sliten av det.',
+      'Noen dager går bare ikke som man håper. Det er helt menneskelig.',
+      'Det suger når dagene er sånn. Hvordan holder du ut?',
+      'Uff, det høres virkelig slitsomt ut. Du trenger ikke late som alt er bra her.',
+      'Kjipe dager føles uendelige, men de går over. Jeg er her nå.',
+      'Det er lov å innrømme at dagen har vært dritt. Takk for at du deler.',
+      'Noen dager er bare... nei. Og det er greit å si det høyt.',
+    ],
+    reflectionQuestions: [
+      'Var det noe spesielt som gjorde dagen kjip?',
+      'Hva hadde hjulpet deg akkurat nå?',
+      'Har du fått tid til å puste i dag?',
+      'Er det noe du kan gjøre for deg selv i kveld?',
+      'Vil du fortelle mer om hva som skjedde?',
+    ],
+    followUp: [
+      'Hvordan føles det å få det ut?',
+      'Er det noe som kunne gjort resten av dagen litt bedre?',
+    ],
+  },
+  // ============ SLITEN / UTMATTET ============
+  {
+    keywords: ['sliten', 'utmattet', 'trøtt', 'trett', 'energiløs', 'utslitt', 'utbrent', 'tom for energi', 'orker ikke', 'ingen energi', 'dødstrøtt', 'kjører på tomgang', 'tomt batteri'],
+    responses: [
+      'Det høres ut som du er skikkelig sliten. Det er tungt å gå på tomgang.',
+      'Utmattelse er så drainende. Kroppen din prøver kanskje å si noe.',
+      'Å være sliten påvirker alt. Du fortjener hvile.',
+      'Det er lov å være tom. Du trenger ikke prestere hele tiden.',
+      'Sliten er sliten - det trenger ingen unnskyldning.',
+      'Kroppen din ber om en pause. Lytter du til den?',
+      'Utmattelse er reelt og tungt. Jeg hører deg.',
+      'Noen ganger er det eneste man kan gjøre å innrømme at man er sliten.',
+    ],
+    reflectionQuestions: [
+      'Har du fått nok søvn i det siste?',
+      'Hva tapper deg mest for energi om dagen?',
+      'Når hviler du egentlig - helt ordentlig?',
+      'Er det noe du kan si nei til for å spare krefter?',
+    ],
+  },
+  // ============ BRA DAG / POSITIV ============
+  {
+    keywords: ['bra dag', 'fin dag', 'god dag', 'flott dag', 'fantastisk dag', 'super dag', 'herlig dag', 'deilig dag', 'har det bra', 'har det fint', 'går bra', 'går fint', 'topp', 'strålende'],
+    responses: [
+      'Så fint å høre! Det varmer å vite at du har en god dag. 😊',
+      'Herlig! Hva har gjort dagen bra?',
+      'Det gleder meg å høre! Gode dager fortjener å feires.',
+      'Så bra! Det er viktig å legge merke til de fine dagene også.',
+      'Fantastisk! Hva har vært høydepunktet?',
+      'Det er deilig å høre at ting går bra. 🌟',
+      'Fine dager er gull verdt. Kos deg med den!',
+      'Så flott! Håper resten av dagen blir like fin.',
+    ],
+    reflectionQuestions: [
+      'Hva tror du bidro til at dagen ble så fin?',
+      'Er det noe du vil ta med deg fra denne dagen?',
+      'Hvem ville du delt denne gode følelsen med?',
+    ],
+  },
+  // ============ GREIT / NØYTRAL ============
+  {
+    keywords: ['greit', 'helt ok', 'okay', 'ok', 'sånn passe', 'middels', 'verken eller', 'ikke noe spesielt', 'som vanlig', 'det går', 'joa', 'joда', 'går greit'],
+    responses: [
+      'Noen dager er bare... helt greie. Og det er også helt greit.',
+      'Okay-dager er også dager. Ikke alt trenger å være fantastisk.',
+      'Det høres ut som en rolig dag. Noen ganger er det akkurat det man trenger.',
+      'Greit er undervurdert. Det er lov å bare være.',
+      'Ikke alle dager trenger å være minneverdig. Noen bare er.',
+      'Høres ut som en dag uten de store opp- eller nedturene.',
+    ],
+    reflectionQuestions: [
+      'Er det noe du har lyst til å snakke om likevel?',
+      'Hva ville løftet dagen fra "greit" til "bra"?',
+      'Er det noe på hjertet selv om dagen er okay?',
+    ],
+  },
 ];
 
 // Standardsvar når ingen nøkkelord matches - mer varierte og naturlige
