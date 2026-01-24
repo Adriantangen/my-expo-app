@@ -125,7 +125,7 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
   },
   // ============ ANGST OG PANIKK ============
   {
-    keywords: ['angst', 'panikk', 'panikkangst', 'panikanfall', 'redd', 'engstelig', 'nervøs', 'urolig', 'bekymret', 'hjertebank', 'hyperventilerer', 'svimmel', 'kvalm av angst', 'skjelver', 'frykt', 'skremt', 'redd for'],
+    keywords: ['angst', 'panikk', 'panikkangst', 'panikanfall', 'redd', 'engstelig', 'nervøs', 'urolig', 'bekymret', 'hjertebank', 'hyperventilerer', 'svimmel', 'kvalm av angst', 'skjelver', 'frykt', 'skremt', 'redd for', 'stresset', 'stressa', 'stress', 'spent', 'anspent', 'på kanten', 'på bristepunktet', 'klump i halsen', 'klump i magen', 'sommerfugler', 'kribling', 'uro', 'rastløs', 'kan ikke slappe av', 'hvileløs', 'grubler', 'grubleri', 'tanker som spinner', 'tankekjør', 'katastrofetanker', 'worst case', 'hva hvis'],
     responses: [
       'Angst er så ubehagelig. Men husk - kroppen din prøver å beskytte deg, selv om det ikke føles slik.',
       'Pust med meg. Inn... 1, 2, 3, 4... Ut... 1, 2, 3, 4... Du er trygg akkurat nå.',
