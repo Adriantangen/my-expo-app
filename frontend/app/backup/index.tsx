@@ -145,15 +145,6 @@ export default function BackupScreen() {
         },
       ]
     );
-              }
-            },
-          },
-        ]
-      );
-    } catch (error) {
-      console.error('Document picker error:', error);
-      Alert.alert('Feil', 'Kunne ikke velge fil.');
-    }
   };
 
   const formatLastBackup = (dateString: string | null) => {
