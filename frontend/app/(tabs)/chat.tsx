@@ -213,7 +213,7 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
   },
   // ============ SINNE OG FRUSTRASJON ============
   {
-    keywords: ['sint', 'irritert', 'frustrert', 'rasende', 'forbannet', 'drittlei', 'forbanna', 'hater', 'raseri', 'arg', 'provosert', 'eksplodere', 'koker', 'fly i flansen'],
+    keywords: ['sint', 'irritert', 'frustrert', 'rasende', 'forbannet', 'drittlei', 'forbanna', 'hater', 'raseri', 'arg', 'provosert', 'eksplodere', 'koker', 'fly i flansen', 'gal', 'oppgitt', 'lei', 'lei av', 'fed up', 'sur', 'gretten', 'ergerlig', 'ergrer', 'muggen', 'tverr', 'i dårlig humør', 'bitter', 'aggressiv', 'wack', 'triggered', 'pisset', 'pissed'],
     responses: [
       'Sinne er en viktig følelse. Det forteller deg at noe er galt eller urettferdig.',
       'Det høres ut som noe virkelig har truffet en nerve. Det er forståelig.',
