@@ -1110,13 +1110,13 @@ export default function ChatScreen() {
             placeholder="Skriv det som er på hjertet ditt..."
             placeholderTextColor={colors.text.tertiary}
             value={inputText}
-            onChangeText={setInputText}
-            multiline
-            maxLength={1000}
-            blurOnSubmit={false}
+            onChangeText={(text) => setInputText(text)}
+            multiline={false}
+            maxLength={500}
             returnKeyType="send"
             onSubmitEditing={handleSend}
-            enablesReturnKeyAutomatically={true}
+            autoCorrect={true}
+            autoCapitalize="sentences"
           />
           <TouchableOpacity 
             onPress={handleSend}
