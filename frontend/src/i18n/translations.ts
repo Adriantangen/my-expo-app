@@ -3318,7 +3318,7 @@ export const translations = {
     badge_mental_health_pro: "Experto en salud mental",
     badge_diary_starter: "Inicio de diario",
     badge_reflection_master: "Maestro de reflexión",
-    learningGames: "Aprender y Jugar",
+    learningGames: "Pon a prueba tus conocimientos",
     learningGamesDesc: "¡Pon a prueba tus conocimientos con divertidos cuestionarios!",
     goalDuration: "Duración (opcional)",
     goalFlexibilityNote: "Recuerda: Siempre puedes ajustar tus metas. ¡Enfócate en el progreso!",
