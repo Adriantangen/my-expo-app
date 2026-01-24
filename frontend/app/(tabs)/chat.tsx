@@ -238,7 +238,7 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
   },
   // ============ ENSOMHET ============
   {
-    keywords: ['ensom', 'alene', 'isolert', 'ingen venner', 'utenfor', 'forlatt', 'usynlig', 'ingen bryr seg', 'ekskludert', 'ingen å snakke med', 'helt alene', 'føler meg alene'],
+    keywords: ['ensom', 'alene', 'isolert', 'ingen venner', 'utenfor', 'forlatt', 'usynlig', 'ingen bryr seg', 'ekskludert', 'ingen å snakke med', 'helt alene', 'føler meg alene', 'sosialt', 'sosial angst', 'utstøtt', 'outcast', 'mobbet', 'mobbing', 'utestengt', 'ikke invitert', 'ignorert', 'oversett', 'glemt', 'ingen ser meg', 'ingen forstår', 'uønsket', 'unwanted', 'null venner', 'venneløs'],
     responses: [
       'Ensomhet er så smertefullt. Du fortjener å føle tilhørighet og nærhet.',
       'Å føle seg alene, selv i et rom fullt av folk, er en av de tøffeste følelsene.',
