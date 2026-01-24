@@ -959,11 +959,19 @@ const styles = StyleSheet.create({
     fontStyle: 'italic',
   },
   // Mood Summary Styles (Step 8)
+  moodSectionTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    marginBottom: spacing.md,
+    marginTop: spacing.base,
+    textAlign: 'center',
+  },
   moodSummaryCard: {
     backgroundColor: colors.background.card,
     borderRadius: borderRadius.lg,
-    padding: spacing.lg,
-    marginBottom: spacing.base,
+    padding: spacing.xl,
+    marginBottom: spacing.lg,
     alignItems: 'center',
     ...shadows.sm,
   },
@@ -973,12 +981,20 @@ const styles = StyleSheet.create({
     gap: spacing.md,
   },
   moodSummaryEmoji: {
-    fontSize: 40,
+    fontSize: 56,
+    marginBottom: spacing.sm,
   },
   moodSummaryNumber: {
-    fontSize: typography.sizes.xxl,
+    fontSize: 48,
     fontWeight: typography.weights.bold as any,
     color: colors.accent.primary,
+    marginBottom: spacing.sm,
+  },
+  moodSummaryDescription: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    textAlign: 'center',
+    fontStyle: 'italic',
   },
   // Chart Styles
   chartContainer: {
