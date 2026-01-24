@@ -238,6 +238,7 @@ export default function SessionScreen() {
 
   const resetForm = () => {
     setStep(1);
+    setMoodRating(5);
     setHowAreYou('');
     setSelectedFeelings([]);
     setThoughts('');
