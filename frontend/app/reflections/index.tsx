@@ -26,16 +26,19 @@ export default function ReflectionsScreen() {
   const router = useRouter();
   const [reflections, setReflections] = useState<LocalStorage.DailyReflection[]>([]);
   const [savedMessages, setSavedMessages] = useState<LocalStorage.SavedChatMessage[]>([]);
+  const [moodHistory, setMoodHistory] = useState<{ date: string; rating: number }[]>([]);
   const [refreshing, setRefreshing] = useState(false);
   const [activeTab, setActiveTab] = useState<'reflections' | 'chat'>('reflections');
 
   const loadData = async () => {
-    const [r, m] = await Promise.all([
+    const [r, m, mood] = await Promise.all([
       LocalStorage.getDailyReflections(),
       LocalStorage.getSavedChatMessages(),
+      LocalStorage.getMoodHistoryForChart(),
     ]);
     setReflections(r);
     setSavedMessages(m);
+    setMoodHistory(mood);
   };
 
   useEffect(() => {
