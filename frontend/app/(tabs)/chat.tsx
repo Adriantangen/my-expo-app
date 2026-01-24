@@ -554,7 +554,7 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
   },
   // ============ SLITEN / UTMATTET ============
   {
-    keywords: ['sliten', 'utmattet', 'trøtt', 'trett', 'energiløs', 'utslitt', 'utbrent', 'tom for energi', 'orker ikke', 'ingen energi', 'dødstrøtt', 'kjører på tomgang', 'tomt batteri'],
+    keywords: ['sliten', 'utmattet', 'trøtt', 'trett', 'energiløs', 'utslitt', 'utbrent', 'tom for energi', 'orker ikke', 'ingen energi', 'dødstrøtt', 'kjører på tomgang', 'tomt batteri', 'ferdig', 'helt ferdig', 'gidder ikke', 'orker ingenting', 'null energi', 'kraftløs', 'utladet', 'på felgen', 'på knærne', 'drukner', 'overveldet', 'for mye', 'klarer ikke mer', 'holder ikke ut', 'mye å gjøre', 'travel', 'hektisk', 'fullstappet', 'kaotisk'],
     responses: [
       'Det høres ut som du er skikkelig sliten. Det er tungt å gå på tomgang.',
       'Utmattelse er så drainende. Kroppen din prøver kanskje å si noe.',
