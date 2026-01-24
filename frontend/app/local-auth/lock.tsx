@@ -435,7 +435,7 @@ export default function LockScreen() {
           {forgotPinStep === 1 ? (
             <>
               <Text style={styles.modalDescription}>
-                {t('lockRecoverWithQuestionsDesc') || 'Svar på sikkerhetsspørsmålene dine for å tilbakestille PIN-koden.'}
+                Svar på sikkerhetsspørsmålet ditt for å tilbakestille PIN-koden.
               </Text>
               
               {securityQuestions && (
@@ -446,7 +446,7 @@ export default function LockScreen() {
                     </Text>
                     <TextInput
                       style={styles.securityAnswerInput}
-                      placeholder={t('lockAnswer')}
+                      placeholder="Ditt svar"
                       placeholderTextColor="#999"
                       value={securityAnswer1}
                       onChangeText={setSecurityAnswer1}
@@ -454,19 +454,22 @@ export default function LockScreen() {
                     />
                   </View>
 
-                  <View style={styles.securityQuestionBlock}>
-                    <Text style={styles.securityQuestionLabel}>
-                      {securityQuestions.q2}
-                    </Text>
-                    <TextInput
-                      style={styles.securityAnswerInput}
-                      placeholder={t('lockAnswer')}
-                      placeholderTextColor="#999"
-                      value={securityAnswer2}
-                      onChangeText={setSecurityAnswer2}
-                      autoCapitalize="none"
-                    />
-                  </View>
+                  {/* Vis kun spørsmål 2 hvis det finnes (bakoverkompatibilitet) */}
+                  {securityQuestions.q2 && securityQuestions.q2.trim() !== '' && (
+                    <View style={styles.securityQuestionBlock}>
+                      <Text style={styles.securityQuestionLabel}>
+                        {securityQuestions.q2}
+                      </Text>
+                      <TextInput
+                        style={styles.securityAnswerInput}
+                        placeholder="Ditt svar"
+                        placeholderTextColor="#999"
+                        value={securityAnswer2}
+                        onChangeText={setSecurityAnswer2}
+                        autoCapitalize="none"
+                      />
+                    </View>
+                  )}
                 </>
               )}
 
@@ -475,17 +478,17 @@ export default function LockScreen() {
               ) : null}
 
               <TouchableOpacity 
-                style={[styles.verifyButton, (!securityAnswer1 || !securityAnswer2) && styles.verifyButtonDisabled]}
+                style={[styles.verifyButton, !securityAnswer1 && styles.verifyButtonDisabled]}
                 onPress={handleVerifySecurityAnswers}
-                disabled={!securityAnswer1 || !securityAnswer2}
+                disabled={!securityAnswer1}
               >
-                <Text style={styles.verifyButtonText}>{t('lockVerify')}</Text>
+                <Text style={styles.verifyButtonText}>Bekreft</Text>
               </TouchableOpacity>
             </>
           ) : (
             <>
               <Text style={styles.modalDescription}>
-                {t('lockEnterNewPinDesc') || 'Flott! Nå kan du sette en ny 6-sifret PIN-kode.'}
+                Flott! Nå kan du sette en ny 6-sifret PIN-kode.
               </Text>
               
               <View style={styles.securityQuestionBlock}>
