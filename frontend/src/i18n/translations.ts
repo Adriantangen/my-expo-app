@@ -481,7 +481,7 @@ export const translations = {
     newBadge: "Nytt trofé!",
     
     // Learning Games
-    learningGames: "Lek og lær",
+    learningGames: "Test kunnskapen din",
     learningGamesDesc: "Test kunnskapen din med morsomme quizer!",
     gamesIntro: "Lær om psykisk helse gjennom morsomme quizer! Velg en kategori og test kunnskapen din. Progresjonen din lagres automatisk.",
     completed: "fullført",
