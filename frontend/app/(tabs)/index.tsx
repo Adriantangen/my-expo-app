@@ -680,6 +680,30 @@ const styles = StyleSheet.create({
     top: spacing.sm,
     right: spacing.sm,
   },
+  // Daglige refleksjoner card
+  dailyReflectionsCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.lg,
+    marginBottom: spacing.lg,
+    flexDirection: 'row',
+    alignItems: 'center',
+    ...shadows.sm,
+  },
+  dailyReflectionsText: {
+    flex: 1,
+    marginLeft: spacing.md,
+  },
+  dailyReflectionsTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+  },
+  dailyReflectionsCount: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginTop: 2,
+  },
   // Dagens oppmuntring - title with quote
   encouragementCard: {
     backgroundColor: colors.background.card,
