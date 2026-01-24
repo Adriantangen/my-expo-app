@@ -55,18 +55,61 @@ const FEELING_COLORS: Record<string, string> = {
 
 // Get reflection based on feelings (with randomness for variety)
 // Now uses the large multilingual dataset from reflectionData.ts
+// Returns multiple paragraphs for richer, longer reflections
 const getReflectionForFeelings = (feelings: string[], lang: string): string => {
   const responses = getReflectionResponses(lang);
   const today = new Date().toDateString();
   const feelingKey = feelings.sort().join('-');
-  const seed = today + feelingKey + Math.random().toString();
-  let hash = 0;
-  for (let i = 0; i < seed.length; i++) {
-    hash = ((hash << 5) - hash) + seed.charCodeAt(i);
-    hash = hash & hash;
+  
+  // Get 2-3 different reflections and combine them
+  const reflections: string[] = [];
+  for (let i = 0; i < 3; i++) {
+    const seed = today + feelingKey + i.toString() + Math.random().toString();
+    let hash = 0;
+    for (let j = 0; j < seed.length; j++) {
+      hash = ((hash << 5) - hash) + seed.charCodeAt(j);
+      hash = hash & hash;
+    }
+    const index = Math.abs(hash) % responses.length;
+    const reflection = responses[index];
+    // Avoid duplicates
+    if (!reflections.includes(reflection)) {
+      reflections.push(reflection);
+    }
   }
-  const index = Math.abs(hash) % responses.length;
-  return responses[index];
+  
+  // Add a personalized closing based on feelings
+  const hasPositive = feelings.some(f => 
+    ['happy', 'grateful', 'hopeful', 'calm', 'content', 'excited', 'proud', 'loved', 'relieved', 'peaceful', 'inspired', 'confident'].includes(f)
+  );
+  const hasChallenging = feelings.some(f => 
+    ['sad', 'worried', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'irritated', 'disappointed', 'vulnerable'].includes(f)
+  );
+  
+  let closing = '';
+  if (lang === 'no' || lang === 'nb' || lang === 'nn') {
+    if (hasPositive && !hasChallenging) {
+      closing = '\n\nDet er fint å se at du har positive følelser i dag. Hold fast ved dem og la dem gi deg styrke videre.';
+    } else if (hasChallenging && !hasPositive) {
+      closing = '\n\nDet er helt normalt å ha utfordrende følelser. Husk at dette er midlertidig, og at du fortjener omsorg og forståelse - både fra andre og fra deg selv.';
+    } else if (hasPositive && hasChallenging) {
+      closing = '\n\nDu opplever en blanding av følelser, og det er helt menneskelig. La de positive følelsene gi deg styrke, mens du anerkjenner de utfordrende uten å dømme dem.';
+    } else {
+      closing = '\n\nTa med deg denne refleksjonen videre i dagen, og vær snill mot deg selv.';
+    }
+  } else {
+    if (hasPositive && !hasChallenging) {
+      closing = '\n\nIt\'s wonderful to see you experiencing positive emotions today. Hold onto them and let them give you strength.';
+    } else if (hasChallenging && !hasPositive) {
+      closing = '\n\nIt\'s completely normal to have challenging feelings. Remember this is temporary, and you deserve care and understanding - from others and from yourself.';
+    } else if (hasPositive && hasChallenging) {
+      closing = '\n\nYou\'re experiencing a mix of emotions, and that\'s completely human. Let the positive feelings give you strength while acknowledging the challenging ones without judgment.';
+    } else {
+      closing = '\n\nCarry this reflection with you through the day, and be kind to yourself.';
+    }
+  }
+  
+  return reflections.join('\n\n') + closing;
 };
 
 // Get exercise based on feelings
