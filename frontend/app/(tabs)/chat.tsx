@@ -498,26 +498,8 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
     ],
   },
 ];
-    ],
-  },
-  // ============ JOBB OG ARBEIDSLIV ============
-  {
-    keywords: ['jobben', 'jobb', 'arbeid', 'sjef', 'kollega', 'kollegaer', 'møte', 'deadline', 'oppsigelse', 'sparket', 'arbeidsledig', 'jobbsøking', 'karriere', 'lønning'],
-    responses: [
-      'Jobb tar så mye av tiden og energien vår. Det er ikke rart det påvirker deg.',
-      'Arbeidslivet kan være krevende. Husk at du er mer enn jobben din.',
-      'Det høres ut som jobbsituasjonen tynger deg. Vil du fortelle mer?',
-      'Problemer på jobb kan føles altoppslukende. Men det finnes løsninger.',
-      'Å føle seg mislykket på jobb betyr ikke at du er mislykket som person.',
-    ],
-    reflectionQuestions: [
-      'Hva er det som tynger deg mest med jobben akkurat nå?',
-      'Hva ville drømmejobben din sett ut?',
-      'Er det noen på jobb du kan snakke med om dette?',
-      'Hva er grensen mellom jobb og privatliv for deg?',
-      'Hva gir deg energi i arbeidshverdagen? Og hva tapper deg?',
-    ],
-  },
+
+// Standardsvar når ingen nøkkelord matches - mer varierte og naturlige
   // ============ STUDIER OG SKOLE ============
   {
     keywords: ['skole', 'studier', 'eksamen', 'karakterer', 'lekser', 'studerer', 'universitet', 'student', 'fag', 'forelesning', 'prøve', 'test'],
