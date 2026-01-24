@@ -460,43 +460,7 @@ export default function HomeScreen() {
           </View>
         </View>
 
-        {/* Recent Entries */}
-        {entries.length > 0 && (
-          <View style={styles.section}>
-            <View style={styles.sectionHeader}>
-              <Text style={styles.sectionTitle}>{t('recentReflections')}</Text>
-              <TouchableOpacity onPress={() => router.push('/(tabs)/notes')}>
-                <Text style={styles.seeAllText}>{t('seeAll')}</Text>
-              </TouchableOpacity>
-            </View>
-            
-            {entries.slice(0, 3).map((entry) => (
-              <TouchableOpacity
-                key={entry.entry_id}
-                style={styles.entryCard}
-                onPress={() => router.push(`/entry/${entry.entry_id}`)}
-              >
-                <View style={styles.entryHeader}>
-                  <Text style={styles.entryDate}>{formatDate(entry.created_at)}</Text>
-                  <View style={styles.feelingDots}>
-                    {entry.feelings.slice(0, 3).map((feeling, index) => (
-                      <View
-                        key={index}
-                        style={[
-                          styles.feelingDot,
-                          { backgroundColor: colors.feelings[feeling as keyof typeof colors.feelings] || colors.accent.secondary }
-                        ]}
-                      />
-                    ))}
-                  </View>
-                </View>
-                <Text style={styles.entrySituation} numberOfLines={2}>
-                  {entry.situation}
-                </Text>
-              </TouchableOpacity>
-            ))}
-          </View>
-        )}
+        <View style={{ height: spacing.xl }} />
 
         {/* Empty State */}
         {entries.length === 0 && (
