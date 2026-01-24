@@ -445,52 +445,80 @@ export default function SessionScreen() {
               </View>
 
               {/* Mood History Chart */}
-              {moodHistory.length > 1 && (
+              {(moodHistory.length > 0 || moodRating) && (
                 <>
                   <Text style={styles.reflectionTitle}>📈 Din humørutvikling</Text>
                   <View style={styles.chartContainer}>
-                    <LineChart
-                      data={{
-                        labels: moodHistory.map(h => h.date),
-                        datasets: [{
-                          data: moodHistory.map(h => h.rating),
-                          color: (opacity = 1) => `rgba(74, 124, 89, ${opacity})`,
-                          strokeWidth: 3,
-                        }],
-                      }}
-                      width={screenWidth - 64}
-                      height={180}
-                      yAxisSuffix=""
-                      yAxisInterval={1}
-                      chartConfig={{
-                        backgroundColor: '#ffffff',
-                        backgroundGradientFrom: '#ffffff',
-                        backgroundGradientTo: '#f5f5f0',
-                        decimalPlaces: 0,
-                        color: (opacity = 1) => `rgba(74, 124, 89, ${opacity})`,
-                        labelColor: (opacity = 1) => `rgba(102, 102, 102, ${opacity})`,
-                        style: {
-                          borderRadius: 16,
-                        },
-                        propsForDots: {
-                          r: '6',
-                          strokeWidth: '2',
-                          stroke: '#4A7C59',
-                        },
-                        propsForBackgroundLines: {
-                          strokeDasharray: '',
-                          stroke: '#e0e0e0',
-                        },
-                      }}
-                      bezier
-                      style={{
-                        marginVertical: 8,
-                        borderRadius: 16,
-                      }}
-                      fromZero={false}
-                      segments={5}
-                    />
-                    <Text style={styles.chartSubtext}>Siste {moodHistory.length} refleksjoner</Text>
+                    {(() => {
+                      // Create chart data: history + current rating
+                      const today = new Date().toLocaleDateString('no-NO', { weekday: 'short' });
+                      const chartDataWithCurrent = [
+                        ...moodHistory,
+                        { date: today, rating: moodRating }
+                      ];
+                      
+                      // Need at least 2 data points for a chart
+                      if (chartDataWithCurrent.length >= 2) {
+                        return (
+                          <>
+                            <LineChart
+                              data={{
+                                labels: chartDataWithCurrent.map(h => h.date),
+                                datasets: [{
+                                  data: chartDataWithCurrent.map(h => h.rating),
+                                  color: (opacity = 1) => `rgba(74, 124, 89, ${opacity})`,
+                                  strokeWidth: 3,
+                                }],
+                              }}
+                              width={screenWidth - 64}
+                              height={180}
+                              yAxisSuffix=""
+                              yAxisInterval={1}
+                              chartConfig={{
+                                backgroundColor: '#ffffff',
+                                backgroundGradientFrom: '#ffffff',
+                                backgroundGradientTo: '#f5f5f0',
+                                decimalPlaces: 0,
+                                color: (opacity = 1) => `rgba(74, 124, 89, ${opacity})`,
+                                labelColor: (opacity = 1) => `rgba(102, 102, 102, ${opacity})`,
+                                style: {
+                                  borderRadius: 16,
+                                },
+                                propsForDots: {
+                                  r: '6',
+                                  strokeWidth: '2',
+                                  stroke: '#4A7C59',
+                                },
+                                propsForBackgroundLines: {
+                                  strokeDasharray: '',
+                                  stroke: '#e0e0e0',
+                                },
+                              }}
+                              bezier
+                              style={{
+                                marginVertical: 8,
+                                borderRadius: 16,
+                              }}
+                              fromZero={false}
+                              segments={5}
+                            />
+                            <Text style={styles.chartSubtext}>
+                              {moodHistory.length === 0 
+                                ? 'Start din andre refleksjon for å se grafen!' 
+                                : `Siste ${chartDataWithCurrent.length} refleksjoner`}
+                            </Text>
+                          </>
+                        );
+                      } else {
+                        return (
+                          <View style={styles.chartPlaceholder}>
+                            <Text style={styles.chartPlaceholderText}>
+                              📊 Etter din andre refleksjon vil du se en graf over humørutviklingen din her!
+                            </Text>
+                          </View>
+                        );
+                      }
+                    })()}
                   </View>
                 </>
               )}
