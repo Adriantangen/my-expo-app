@@ -76,7 +76,7 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
       setIsLoading(true);
       
       // Check if biometric is available on device
-      await checkBiometricAvailability();
+      const isBioAvailable = await checkBiometricAvailability();
       
       // Check if app has been set up
       const setupComplete = await LocalStorage.isAppSetupComplete();
@@ -94,10 +94,23 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
         setBiometricEnabled(bioEnabled);
         
         // On mobile, try biometric auth automatically if enabled
-        if (bioEnabled && biometricAvailable && Platform.OS !== 'web') {
-          const success = await authenticateWithBiometric();
-          if (success) {
-            setIsAuthenticated(true);
+        // Use the returned value from checkBiometricAvailability, not state
+        if (bioEnabled && isBioAvailable && Platform.OS !== 'web') {
+          try {
+            // Add timeout to prevent infinite waiting
+            const timeoutPromise = new Promise<boolean>((_, reject) => 
+              setTimeout(() => reject(new Error('Biometric timeout')), 5000)
+            );
+            const success = await Promise.race([
+              authenticateWithBiometric(),
+              timeoutPromise
+            ]);
+            if (success) {
+              setIsAuthenticated(true);
+            }
+          } catch (bioError) {
+            console.log('Biometric auth skipped or timed out:', bioError);
+            // Don't block app loading if biometric fails
           }
         }
       }
