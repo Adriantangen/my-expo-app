@@ -263,7 +263,7 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
   },
   // ============ SELVFØLELSE OG SELVKRITIKK ============
   {
-    keywords: ['hater meg selv', 'er verdiløs', 'dum', 'stygg', 'flink nok', 'mislykket', 'taper', 'skammer meg', 'flau', 'ikke bra nok', 'dårlig', 'feil med meg', 'ubrukelig', 'ikke verdt'],
+    keywords: ['hater meg selv', 'er verdiløs', 'dum', 'stygg', 'flink nok', 'mislykket', 'taper', 'skammer meg', 'flau', 'ikke bra nok', 'feil med meg', 'ubrukelig', 'ikke verdt', 'hater kroppen', 'stygg kropp'],
     responses: [
       'Den indre kritikeren din høres brutal ut. Du fortjener mer medfølelse fra deg selv. 💙',
       'Ville du sagt de samme tingene til en venn? Du fortjener samme vennlighet.',
