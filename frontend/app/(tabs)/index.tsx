@@ -684,6 +684,11 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
   },
+  statArrow: {
+    position: 'absolute',
+    top: spacing.sm,
+    right: spacing.sm,
+  },
   // Dagens oppmuntring - title with quote
   encouragementCard: {
     backgroundColor: colors.background.card,
