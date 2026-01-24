@@ -516,63 +516,6 @@ export interface BackupData {
 }
 
 /**
- * Eksporterer all brukerdata til en JSON-streng
- * Inkluderer ikke PIN-kode eller biometriske innstillinger av sikkerhetsgrunner
- */
-export async function exportAllData(): Promise<string> {
-  try {
-    const [
-      userProfile,
-      diaryEntries,
-      dailyReflections,
-      moodHistory,
-      savedChatMessages,
-      goals,
-      lifeEvents,
-      theme,
-      language,
-      notifications,
-      diarySettings,
-    ] = await Promise.all([
-      getUserProfile(),
-      getDiaryEntries(),
-      getDailyReflections(),
-      getMoodHistory(),
-      getSavedChatMessages(),
-      getGoals(),
-      getLifeEvents(),
-      AsyncStorage.getItem(KEYS.THEME),
-      AsyncStorage.getItem(KEYS.LANGUAGE),
-      AsyncStorage.getItem(KEYS.NOTIFICATIONS),
-      AsyncStorage.getItem(KEYS.DIARY_SETTINGS),
-    ]);
-
-    const backupData: BackupData = {
-      version: '1.0',
-      createdAt: new Date().toISOString(),
-      userProfile,
-      diaryEntries,
-      dailyReflections,
-      moodHistory,
-      savedChatMessages,
-      goals,
-      lifeEvents,
-      settings: {
-        theme,
-        language,
-        notifications: notifications ? JSON.parse(notifications) : null,
-        diarySettings: diarySettings ? JSON.parse(diarySettings) : null,
-      },
-    };
-
-    return JSON.stringify(backupData, null, 2);
-  } catch (error) {
-    console.error('Error exporting data:', error);
-    throw new Error('Kunne ikke eksportere data');
-  }
-}
-
-/**
  * Importerer brukerdata fra en backup-fil
  * Overskriver eksisterende data
  */
