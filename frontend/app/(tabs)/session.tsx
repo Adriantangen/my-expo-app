@@ -255,17 +255,56 @@ export default function SessionScreen() {
       case 1:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>{t('howAreYouToday') || 'Hvordan har du det i dag?'}</Text>
-            <TextInput
-              style={styles.textArea}
-              placeholder={t('howAreYouPlaceholder') || 'Beskriv hvordan du har det akkurat nå...'}
-              placeholderTextColor={colors.text.tertiary}
-              value={howAreYou}
-              onChangeText={setHowAreYou}
-              multiline
-              numberOfLines={6}
-              textAlignVertical="top"
-            />
+            <Text style={styles.stepQuestion}>På en skala fra 1-10, hvordan har du det i dag?</Text>
+            <Text style={styles.stepSubtext}>1 = Veldig dårlig • 10 = Fantastisk</Text>
+            
+            {/* Mood Rating Display */}
+            <View style={styles.moodDisplayContainer}>
+              <Text style={styles.moodRatingNumber}>{moodRating}</Text>
+              <Text style={styles.moodEmoji}>
+                {moodRating <= 2 ? '😢' : 
+                 moodRating <= 4 ? '😔' : 
+                 moodRating <= 6 ? '😐' : 
+                 moodRating <= 8 ? '🙂' : '😊'}
+              </Text>
+            </View>
+            
+            {/* Rating Buttons */}
+            <View style={styles.ratingButtonsContainer}>
+              {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((num) => (
+                <TouchableOpacity
+                  key={num}
+                  style={[
+                    styles.ratingButton,
+                    moodRating === num && styles.ratingButtonSelected,
+                    num <= 2 && styles.ratingButtonLow,
+                    num >= 3 && num <= 4 && styles.ratingButtonMedLow,
+                    num >= 5 && num <= 6 && styles.ratingButtonMed,
+                    num >= 7 && num <= 8 && styles.ratingButtonMedHigh,
+                    num >= 9 && styles.ratingButtonHigh,
+                  ]}
+                  onPress={() => setMoodRating(num)}
+                >
+                  <Text style={[
+                    styles.ratingButtonText,
+                    moodRating === num && styles.ratingButtonTextSelected
+                  ]}>
+                    {num}
+                  </Text>
+                </TouchableOpacity>
+              ))}
+            </View>
+            
+            {/* Mood Description */}
+            <View style={styles.moodDescriptionContainer}>
+              <Text style={styles.moodDescription}>
+                {moodRating <= 2 ? 'Det er helt greit å ha det vanskelig. Du er modig som er her.' : 
+                 moodRating <= 4 ? 'Du er ikke alene. Små steg teller også.' : 
+                 moodRating <= 6 ? 'En helt vanlig dag - det er også verdifullt.' : 
+                 moodRating <= 8 ? 'Flott! Du har det bra i dag.' : 
+                 'Fantastisk! Nyt denne gode følelsen.'}
+              </Text>
+            </View>
           </View>
         );
       case 2:
