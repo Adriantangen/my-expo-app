@@ -392,6 +392,25 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
       'Er det noe du kan endre på jobben, eller er det tid for noe nytt?',
     ],
   },
+  // ============ SKOLE OG STUDIER ============
+  {
+    keywords: ['skole', 'skolen', 'studier', 'studere', 'eksamen', 'prøve', 'tentamen', 'karakterer', 'lekser', 'oppgave', 'innlevering', 'universitet', 'høyskole', 'student', 'lærer', 'læreren', 'klassen', 'klasserom', 'medstudenter', 'pensum', 'forelesning', 'stryk', 'strøk', 'dumpet', 'bestått', 'ikke bestått', 'master', 'bachelor', 'doktorgrad', 'avhandling', 'thesis'],
+    responses: [
+      'Skole og studier kan være veldig stressende. Du er ikke alene om det.',
+      'Presset med eksamener og karakterer er reelt. Det er lov å kjenne på det.',
+      'Utdanning er viktig, men husk at det ikke definerer hvem du er.',
+      'Det er mye press i skolesystemet. Husk å ta vare på deg selv også.',
+      'Dårlige karakterer betyr ikke at du er dum. Systemet passer ikke alle likt.',
+      'Det er lov å ta pauser fra lesingen. Hjernen trenger hvile for å lære.',
+    ],
+    reflectionQuestions: [
+      'Hva stresser deg mest med studiene akkurat nå?',
+      'Har du noen å studere sammen med?',
+      'Hvordan tar du vare på deg selv i eksamensperioden?',
+      'Hva motiverer deg til å fullføre utdanningen?',
+      'Er det noe du kan gjøre annerledes for å redusere stresset?',
+    ],
+  },
   // ============ SELVSKADING OG KRISE ============
   {
     keywords: ['selvmord', 'ta livet mitt', 'vil dø', 'orker ikke leve', 'ende det', 'ingen vits', 'vil forsvinne', 'selvskading', 'kutter meg', 'skade meg selv'],
