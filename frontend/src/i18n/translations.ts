@@ -5834,6 +5834,7 @@ export const translations = {
     myGoals: "Tavoitteeni",
     understanding: "Ymmärrys",
     games: "Pelit",
+    learningGames: "Testaa tietosi",
     settings: "Asetukset",
     
     // === SETUP SCREEN ===
