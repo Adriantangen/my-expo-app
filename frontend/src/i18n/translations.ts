@@ -5687,7 +5687,7 @@ export const translations = {
     earnedBadges: "Badge guadagnati",
     newBadge: "Nuovo badge!",
     myBadges: "I miei badge",
-    learningGames: "Impara e gioca",
+    learningGames: "Metti alla prova le tue conoscenze",
     learningGamesDesc: "Metti alla prova le tue conoscenze con quiz divertenti!",
     goalDuration: "Durata (opzionale)",
     thoughtPatterns: "Schemi di pensiero",
