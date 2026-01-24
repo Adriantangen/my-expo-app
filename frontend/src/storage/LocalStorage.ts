@@ -456,3 +456,39 @@ export async function deleteSavedChatMessage(id: string): Promise<void> {
   const filtered = messages.filter(m => m.id !== id);
   await AsyncStorage.setItem(KEYS.SAVED_CHAT_MESSAGES, JSON.stringify(filtered));
 }
+
+
+// ============ MOOD HISTORY (1-10 Scale Tracking) ============
+
+export interface MoodEntry {
+  id: string;
+  date: string;
+  rating: number; // 1-10 scale
+  createdAt: string;
+}
+
+export async function getMoodHistory(): Promise<MoodEntry[]> {
+  const data = await AsyncStorage.getItem(KEYS.MOOD_HISTORY);
+  return data ? JSON.parse(data) : [];
+}
+
+export async function saveMoodEntry(entry: MoodEntry): Promise<void> {
+  const history = await getMoodHistory();
+  history.unshift(entry); // Add to beginning (most recent first)
+  // Keep last 30 days of entries
+  const thirtyDaysAgo = Date.now() - (30 * 24 * 60 * 60 * 1000);
+  const filtered = history.filter(h => new Date(h.createdAt).getTime() > thirtyDaysAgo);
+  await AsyncStorage.setItem(KEYS.MOOD_HISTORY, JSON.stringify(filtered));
+}
+
+export async function getMoodHistoryForChart(): Promise<{ date: string; rating: number }[]> {
+  const history = await getMoodHistory();
+  // Get last 7 entries, reversed for chronological order (oldest first)
+  return history
+    .slice(0, 7)
+    .reverse()
+    .map(h => ({
+      date: new Date(h.createdAt).toLocaleDateString('no-NO', { weekday: 'short' }),
+      rating: h.rating,
+    }));
+}
