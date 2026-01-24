@@ -268,47 +268,27 @@ export default function SetupScreen() {
 
   const renderStep5 = () => (
     <View style={styles.stepContainer}>
-      <Text style={styles.stepTitle}>{t('setupSecurityQuestions')}</Text>
+      <Text style={styles.stepTitle}>Sikkerhetsspørsmål</Text>
       <Text style={styles.stepSubtitle}>
-        {t('setupSecurityQuestionsDesc')}
+        Lag et spørsmål du kan svare på hvis du glemmer PIN-koden
       </Text>
       
-      {/* Spørsmål 1 */}
+      {/* Kun ETT spørsmål */}
       <View style={styles.securityQuestionContainer}>
-        <Text style={styles.questionLabel}>{t('setupQuestion1')}</Text>
+        <Text style={styles.questionLabel}>Ditt sikkerhetsspørsmål</Text>
         <TextInput
           style={styles.questionInput}
-          placeholder={t('setupEnterYourQuestion')}
+          placeholder="F.eks: Hva heter katten min?"
           placeholderTextColor="#999"
-          value={customQuestion1}
-          onChangeText={setCustomQuestion1}
+          value={customQuestion}
+          onChangeText={setCustomQuestion}
         />
         <TextInput
           style={styles.answerInput}
-          placeholder={t('setupYourAnswer')}
+          placeholder="Ditt svar"
           placeholderTextColor="#999"
-          value={answer1}
-          onChangeText={setAnswer1}
-          autoCapitalize="none"
-        />
-      </View>
-
-      {/* Spørsmål 2 */}
-      <View style={styles.securityQuestionContainer}>
-        <Text style={styles.questionLabel}>{t('setupQuestion2')}</Text>
-        <TextInput
-          style={styles.questionInput}
-          placeholder={t('setupEnterYourQuestion')}
-          placeholderTextColor="#999"
-          value={customQuestion2}
-          onChangeText={setCustomQuestion2}
-        />
-        <TextInput
-          style={styles.answerInput}
-          placeholder={t('setupYourAnswer')}
-          placeholderTextColor="#999"
-          value={answer2}
-          onChangeText={setAnswer2}
+          value={answer}
+          onChangeText={setAnswer}
           autoCapitalize="none"
         />
       </View>
@@ -318,10 +298,10 @@ export default function SetupScreen() {
           styles.completeButton,
           pressed && styles.completeButtonPressed,
           loading && styles.completeButtonDisabled,
-          (!customQuestion1.trim() || !answer1.trim() || !customQuestion2.trim() || !answer2.trim()) && styles.completeButtonDisabled,
+          (!customQuestion.trim() || !answer.trim()) && styles.completeButtonDisabled,
         ]}
         onPress={handleComplete}
-        disabled={loading || !customQuestion1.trim() || !answer1.trim() || !customQuestion2.trim() || !answer2.trim()}
+        disabled={loading || !customQuestion.trim() || !answer.trim()}
       >
         {loading ? (
           <Text style={styles.completeButtonText}>{t('setupSettingUp')}</Text>
