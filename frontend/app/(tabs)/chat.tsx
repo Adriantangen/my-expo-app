@@ -1264,7 +1264,7 @@ const styles = StyleSheet.create({
     borderRadius: borderRadius.xl,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
-    fontSize: typography.sizes.md,
+    fontSize: 16, // Må være minst 16px for å unngå zoom på iOS
     color: colors.text.primary,
     borderWidth: 1,
     borderColor: colors.ui.border,
