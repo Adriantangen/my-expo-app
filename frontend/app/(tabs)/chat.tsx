@@ -527,7 +527,7 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
   },
   // ============ KJIP DAG / DÅRLIG DAG ============
   {
-    keywords: ['kjip dag', 'dårlig dag', 'tung dag', 'hard dag', 'vanskelig dag', 'slitsom dag', 'lang dag', 'trasig dag', 'drittdag', 'kjipt', 'dritt', 'elendig dag', 'forferdelig dag', 'grusom dag', 'tough dag'],
+    keywords: ['kjip dag', 'dårlig dag', 'tung dag', 'hard dag', 'vanskelig dag', 'slitsom dag', 'lang dag', 'trasig dag', 'drittdag', 'kjipt', 'dritt', 'elendig dag', 'forferdelig dag', 'grusom dag', 'tough dag', 'ræva dag', 'shitty', 'pyton', 'krise', 'katastrofe', 'helvete', 'jævlig', 'møkkadag', 'drittsekk dag', 'alt går galt', 'en av de dagene', 'ikke min dag', 'fæl dag', 'ille dag', 'horribel', 'forferdelig', 'tragisk', 'kaos'],
     responses: [
       'Å, det er kjipt å høre. Noen dager er bare tunge, og det er helt okay.',
       'Det høres ut som en skikkelig tøff dag. Du fortjener å bli hørt.',
