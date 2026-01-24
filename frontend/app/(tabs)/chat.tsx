@@ -572,6 +572,27 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
       'Er det noe du kan si nei til for å spare krefter?',
     ],
   },
+  // ============ SØVN OG SØVNPROBLEMER ============
+  {
+    keywords: ['søvn', 'sove', 'sover', 'sovet', 'våken', 'insomni', 'sovne', 'søvnløs', 'mareritt', 'drømmer', 'våkner', 'trøtt om morgenen', 'sover dårlig', 'dårlig søvn', 'lite søvn', 'ikke sovet'],
+    responses: [
+      'Søvnproblemer er så slitsomt. Det påvirker virkelig alt annet.',
+      'Dårlig søvn er tungt. Kroppen og hodet trenger hvile.',
+      'Søvn er så viktig, og det er frustrerende når den ikke kommer.',
+      'Jeg forstår at det er slitsomt. Netter uten god søvn er harde.',
+      'Søvnmangel gjør alt vanskeligere. Du er ikke lat - du er sliten.',
+      'Det er tøft når nettene ikke gir den hvilen du trenger.',
+      'Dårlig søvn påvirker humøret, energien og tankene. Det er reelt.',
+      'Mange sliter med søvn. Du er ikke alene om dette.',
+    ],
+    reflectionQuestions: [
+      'Har det vært noe spesielt som har holdt deg våken?',
+      'Hvordan er kveldene dine før du legger deg?',
+      'Er det bekymringer som holder deg våken?',
+      'Har du prøvd noe for å forbedre søvnen?',
+      'Hvor lenge har du slitt med dette?',
+    ],
+  },
   // ============ BRA DAG / POSITIV ============
   {
     keywords: ['bra dag', 'fin dag', 'god dag', 'flott dag', 'fantastisk dag', 'super dag', 'herlig dag', 'deilig dag', 'har det bra', 'har det fint', 'går bra', 'går fint', 'topp', 'strålende'],
