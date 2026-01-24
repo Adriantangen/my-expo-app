@@ -1011,6 +1011,16 @@ const styles = StyleSheet.create({
     color: colors.text.tertiary,
     marginTop: spacing.sm,
   },
+  chartPlaceholder: {
+    padding: spacing.lg,
+    alignItems: 'center',
+  },
+  chartPlaceholderText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    textAlign: 'center',
+    lineHeight: typography.sizes.sm * typography.lineHeights.relaxed,
+  },
   footer: {
     flexDirection: 'row',
     padding: spacing.lg,
