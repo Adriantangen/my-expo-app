@@ -54,7 +54,7 @@ const CRISIS_KEYWORDS = [
 const RESPONSE_PATTERNS: ResponsePattern[] = [
   // ============ TRISTHET OG SORG ============
   {
-    keywords: ['trist', 'lei meg', 'nedfor', 'deprimert', 'ulykkelig', 'gråter', 'gråt', 'sorg', 'miste', 'mistet', 'dødsfall', 'død', 'tom', 'håpløs', 'melankolsk', 'vondt i hjertet', 'knust', 'ødelagt innvendig', 'gråte', 'tårer'],
+    keywords: ['trist', 'lei meg', 'nedfor', 'deprimert', 'ulykkelig', 'gråter', 'gråt', 'sorg', 'miste', 'mistet', 'dødsfall', 'død', 'tom', 'håpløs', 'melankolsk', 'vondt i hjertet', 'knust', 'ødelagt innvendig', 'gråte', 'tårer', 'deppa', 'nede', 'i kjelleren', 'føler meg nede', 'tungt', 'tung', 'mørkt', 'nedenfor', 'lei av alt', 'lei livet', 'nedstemhet', 'nedstemthet', 'svart', 'grått', 'gledeløs', 'flat', 'emptyness', 'tomhet'],
     responses: [
       'Det høres ut som du har det vanskelig akkurat nå. Det er helt greit å føle seg trist. 💙',
       'Jeg hører deg. Tristhet er tungt å bære, men du trenger ikke bære det alene.',
