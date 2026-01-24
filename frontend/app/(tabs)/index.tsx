@@ -384,27 +384,21 @@ export default function HomeScreen() {
           </Text>
         </View>
 
-        {/* Quick Stats */}
+        {/* Quick Stats - moved up */}
         <View style={styles.statsRow}>
           <View style={styles.statCard}>
             <View style={styles.statIconContainer}>
               <Ionicons name="book-outline" size={24} color={colors.accent.primary} />
             </View>
-            <Text style={styles.statNumber}>{entries.length}</Text>
+            <Text style={styles.statNumber}>{journalStats.totalReflections}</Text>
             <Text style={styles.statLabel}>{t('totalReflections') || 'Totale refleksjoner'}</Text>
           </View>
           <View style={styles.statCard}>
             <View style={[styles.statIconContainer, { backgroundColor: '#FEF0E6' }]}>
               <Ionicons name="sunny-outline" size={24} color={colors.accent.warm} />
             </View>
-            <Text style={styles.statNumber}>
-              {entries.filter(e => {
-                const date = new Date(e.created_at);
-                const today = new Date();
-                return date.toDateString() === today.toDateString();
-              }).length}
-            </Text>
-            <Text style={styles.statLabel}>{t('reflectionsToday') || 'Refleksjoner i dag'}</Text>
+            <Text style={styles.statNumber}>{journalStats.thisWeekReflections}</Text>
+            <Text style={styles.statLabel}>{t('reflectionsThisWeek') || 'Denne uken'}</Text>
           </View>
         </View>
 
