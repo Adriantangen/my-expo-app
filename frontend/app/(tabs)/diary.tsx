@@ -294,12 +294,26 @@ export default function DiaryScreen() {
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   
-  // View state
+  // View state - check for initial view from navigation
   const [currentView, setCurrentView] = useState<ViewState>('cover');
+  const [initialViewSet, setInitialViewSet] = useState(false);
   const [selectedDate, setSelectedDate] = useState<Date>(new Date());
   const [selectedEntry, setSelectedEntry] = useState<DiaryEntry | null>(null);
   const [showImageViewer, setShowImageViewer] = useState(false);
   const [viewingImage, setViewingImage] = useState<string | null>(null);
+  
+  // Check for direct navigation to entries
+  useEffect(() => {
+    const checkDirectNavigation = async () => {
+      const directToEntries = await AsyncStorage.getItem('diary_direct_to_entries');
+      if (directToEntries === 'true' && !initialViewSet) {
+        setCurrentView('calendar');
+        await AsyncStorage.removeItem('diary_direct_to_entries');
+        setInitialViewSet(true);
+      }
+    };
+    checkDirectNavigation();
+  }, [initialViewSet]);
   
   // Cover customization state
   const [coverColor, setCoverColor] = useState(COVER_COLORS[3].color); // Default brown
