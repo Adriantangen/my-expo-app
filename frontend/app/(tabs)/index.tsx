@@ -171,12 +171,8 @@ export default function HomeScreen() {
       // Calculate total reflections (diary entries + daily reflections)
       const totalReflections = data.length + dailyReflections.length;
       
-      // Calculate this week's reflections (from both sources)
-      const now = new Date();
-      const weekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
-      const thisWeekDiary = data.filter((e: LocalStorage.LocalDiaryEntry) => new Date(e.createdAt) > weekAgo);
-      const thisWeekDaily = dailyReflections.filter((e: LocalStorage.DailyReflection) => new Date(e.createdAt) > weekAgo);
-      const thisWeekTotal = thisWeekDiary.length + thisWeekDaily.length;
+      // Count daily reflections for the "Daglige refleksjoner" card
+      const dailyReflectionsCount = dailyReflections.length;
       
       // Calculate streak
       const { currentStreak, longestStreak } = calculateStreak(data);
@@ -184,7 +180,7 @@ export default function HomeScreen() {
       setJournalStats(prev => ({
         ...prev,
         totalReflections: totalReflections,
-        thisWeekReflections: thisWeekTotal,
+        thisWeekReflections: dailyReflectionsCount,
         currentStreak,
         longestStreak,
       }));
