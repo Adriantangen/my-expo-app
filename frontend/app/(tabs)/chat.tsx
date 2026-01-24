@@ -648,6 +648,45 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
       'Er det noe på hjertet selv om dagen er okay?',
     ],
   },
+  // ============ VET IKKE / USIKKER ============
+  {
+    keywords: ['vet ikke', 'usikker', 'aner ikke', 'ingen anelse', 'kanskje', 'vet egentlig ikke', 'ikke sikker', 'vanskelig å si', 'tja', 'hmm', 'eh', 'æh', 'boh', 'nja', 'jaa', 'neei', 'pff', 'mja'],
+    responses: [
+      'Det er helt greit å ikke vite. Noen ganger er usikkerheten selve svaret.',
+      'Helt ok å være usikker. Du trenger ikke ha alle svarene.',
+      'Det er lov å ikke vite. Kanskje vi kan utforske det sammen?',
+      'Usikkerhet er menneskelig. Ta den tiden du trenger.',
+      'Noen ganger er "vet ikke" det mest ærlige svaret man kan gi.',
+      'Det er greit. Ikke alt trenger et klart svar.',
+      'Kanskje svaret kommer etter hvert. Ingen stress.',
+      'Det er ok å sitte med usikkerheten en stund.',
+    ],
+    reflectionQuestions: [
+      'Hva føler du i kroppen akkurat nå?',
+      'Er det noe annet du har lyst til å snakke om?',
+      'Hva er det første som dukker opp i tankene?',
+      'Hvis du måtte gjette, hva ville du sagt?',
+      'Er det noe som gjør det vanskelig å vite?',
+    ],
+  },
+  // ============ KORTE SVAR / MINIMALE RESPONSER ============
+  {
+    keywords: ['ja', 'nei', 'jo', 'nope', 'jepp', 'jep', 'yep', 'nah', 'mhm', 'ok', 'okay', 'okei', 'greit', 'fint', 'joda', 'neida', 'sant', 'enig', 'stemmer'],
+    responses: [
+      'Greit! Vil du utdype litt mer?',
+      'Ok. Er det noe mer du vil dele?',
+      'Skjønner. Fortell gjerne mer hvis du vil.',
+      'Mhm. Jeg lytter hvis du vil fortsette.',
+      'Jeg hører deg. Ta den tiden du trenger.',
+      'Ok! Er det noe annet på hjertet?',
+    ],
+    reflectionQuestions: [
+      'Vil du fortelle mer om det?',
+      'Hva tenker du på akkurat nå?',
+      'Er det noe som opptar deg?',
+      'Hvordan har du det egentlig?',
+    ],
+  },
 ];
 
 // Standardsvar når ingen nøkkelord matches - mer varierte og naturlige
