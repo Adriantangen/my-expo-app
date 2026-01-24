@@ -5301,7 +5301,7 @@ export const translations = {
     badge_mental_health_pro: "Psykisk sundhedsekspert",
     badge_diary_starter: "Dagbog-start",
     badge_reflection_master: "Refleksionsmester",
-    learningGames: "Lær og leg",
+    learningGames: "Test din viden",
     learningGamesDesc: "Test din viden med sjove quizzer!",
     goalDuration: "Varighed (valgfrit)",
     thoughtPatterns: "Tankemønstre",
