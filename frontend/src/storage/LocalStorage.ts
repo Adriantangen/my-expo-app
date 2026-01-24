@@ -371,7 +371,8 @@ export async function clearAllData(): Promise<void> {
 
 // ============ EXPORT / BACKUP ============
 
-export async function exportAllData(): Promise<object> {
+// Old export function - kept for backward compatibility
+export async function exportData(): Promise<object> {
   return {
     profile: await getUserProfile(),
     diaryEntries: await getDiaryEntries(),
