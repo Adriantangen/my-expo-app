@@ -1,0 +1,535 @@
+/**
+ * Backup & Gjenopprett - Sikkerhetskopi av dagboken
+ */
+
+import React, { useState, useEffect } from 'react';
+import {
+  View,
+  Text,
+  StyleSheet,
+  ScrollView,
+  TouchableOpacity,
+  Alert,
+  Platform,
+  Share,
+  ActivityIndicator,
+} from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { useRouter } from 'expo-router';
+import { Ionicons } from '@expo/vector-icons';
+import * as FileSystem from 'expo-file-system';
+import * as Sharing from 'expo-sharing';
+import * as DocumentPicker from 'expo-document-picker';
+import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
+import * as LocalStorage from '../../src/storage/LocalStorage';
+
+export default function BackupScreen() {
+  const router = useRouter();
+  const [isExporting, setIsExporting] = useState(false);
+  const [isImporting, setIsImporting] = useState(false);
+  const [stats, setStats] = useState<{
+    diaryCount: number;
+    reflectionCount: number;
+    moodCount: number;
+    goalsCount: number;
+    lastBackup: string | null;
+  } | null>(null);
+
+  useEffect(() => {
+    loadStats();
+  }, []);
+
+  const loadStats = async () => {
+    const data = await LocalStorage.getDataStatistics();
+    setStats(data);
+  };
+
+  const handleExport = async () => {
+    setIsExporting(true);
+    try {
+      // Eksporter all data
+      const jsonData = await LocalStorage.exportAllData();
+      
+      // Lag filnavn med dato
+      const date = new Date().toISOString().split('T')[0];
+      const fileName = `mindary_backup_${date}.json`;
+      
+      // Lagre til midlertidig fil
+      const fileUri = `${FileSystem.documentDirectory}${fileName}`;
+      await FileSystem.writeAsStringAsync(fileUri, jsonData, {
+        encoding: FileSystem.EncodingType.UTF8,
+      });
+
+      // Lagre tidspunkt for backup
+      await LocalStorage.setLastBackupTime();
+      await loadStats();
+
+      // Del filen
+      if (await Sharing.isAvailableAsync()) {
+        await Sharing.shareAsync(fileUri, {
+          mimeType: 'application/json',
+          dialogTitle: 'Lagre backup-fil',
+          UTI: 'public.json',
+        });
+      } else {
+        // Fallback for web eller enheter uten deling
+        Alert.alert(
+          'Backup opprettet',
+          'Backup-filen er klar. Du kan nå lagre den i iCloud, Google Drive eller en annen skylagringstjeneste.',
+        );
+      }
+    } catch (error) {
+      console.error('Export error:', error);
+      Alert.alert('Feil', 'Kunne ikke opprette backup. Prøv igjen.');
+    } finally {
+      setIsExporting(false);
+    }
+  };
+
+  const handleImport = async () => {
+    try {
+      // Velg fil
+      const result = await DocumentPicker.getDocumentAsync({
+        type: 'application/json',
+        copyToCacheDirectory: true,
+      });
+
+      if (result.canceled) {
+        return;
+      }
+
+      const file = result.assets[0];
+      
+      // Bekreft import
+      Alert.alert(
+        'Gjenopprett fra backup?',
+        'Dette vil erstatte all eksisterende data med dataene fra backup-filen. Denne handlingen kan ikke angres.',
+        [
+          { text: 'Avbryt', style: 'cancel' },
+          {
+            text: 'Gjenopprett',
+            style: 'destructive',
+            onPress: async () => {
+              setIsImporting(true);
+              try {
+                // Les fil
+                const jsonData = await FileSystem.readAsStringAsync(file.uri, {
+                  encoding: FileSystem.EncodingType.UTF8,
+                });
+
+                // Importer data
+                const result = await LocalStorage.importAllData(jsonData);
+
+                if (result.success) {
+                  Alert.alert('Suksess! ✅', result.message, [
+                    { text: 'OK', onPress: () => loadStats() }
+                  ]);
+                } else {
+                  Alert.alert('Feil', result.message);
+                }
+              } catch (error) {
+                console.error('Import error:', error);
+                Alert.alert('Feil', 'Kunne ikke lese backup-filen. Sjekk at filen er gyldig.');
+              } finally {
+                setIsImporting(false);
+              }
+            },
+          },
+        ]
+      );
+    } catch (error) {
+      console.error('Document picker error:', error);
+      Alert.alert('Feil', 'Kunne ikke velge fil.');
+    }
+  };
+
+  const formatLastBackup = (dateString: string | null) => {
+    if (!dateString) return 'Aldri';
+    const date = new Date(dateString);
+    return date.toLocaleDateString('no-NO', {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+    });
+  };
+
+  return (
+    <SafeAreaView style={styles.container}>
+      {/* Header */}
+      <View style={styles.header}>
+        <TouchableOpacity onPress={() => router.back()} style={styles.backButton}>
+          <Ionicons name="arrow-back" size={24} color={colors.text.primary} />
+        </TouchableOpacity>
+        <Text style={styles.headerTitle}>Sikkerhetskopi</Text>
+        <View style={{ width: 40 }} />
+      </View>
+
+      <ScrollView style={styles.content} showsVerticalScrollIndicator={false}>
+        {/* Info Card */}
+        <View style={styles.infoCard}>
+          <View style={styles.infoIconContainer}>
+            <Ionicons name="cloud-upload-outline" size={32} color="#4A7C59" />
+          </View>
+          <Text style={styles.infoTitle}>Sikre dagboken din</Text>
+          <Text style={styles.infoText}>
+            Ta en sikkerhetskopi av all data og lagre den trygt i iCloud, Google Drive eller en annen skylagringstjeneste.
+          </Text>
+        </View>
+
+        {/* Statistics */}
+        {stats && (
+          <View style={styles.statsCard}>
+            <Text style={styles.statsTitle}>Din data</Text>
+            <View style={styles.statsGrid}>
+              <View style={styles.statItem}>
+                <Text style={styles.statNumber}>{stats.diaryCount}</Text>
+                <Text style={styles.statLabel}>Dagbokinnlegg</Text>
+              </View>
+              <View style={styles.statItem}>
+                <Text style={styles.statNumber}>{stats.reflectionCount}</Text>
+                <Text style={styles.statLabel}>Refleksjoner</Text>
+              </View>
+              <View style={styles.statItem}>
+                <Text style={styles.statNumber}>{stats.moodCount}</Text>
+                <Text style={styles.statLabel}>Humør-logg</Text>
+              </View>
+              <View style={styles.statItem}>
+                <Text style={styles.statNumber}>{stats.goalsCount}</Text>
+                <Text style={styles.statLabel}>Mål</Text>
+              </View>
+            </View>
+            <View style={styles.lastBackupRow}>
+              <Ionicons name="time-outline" size={16} color={colors.text.tertiary} />
+              <Text style={styles.lastBackupText}>
+                Siste backup: {formatLastBackup(stats.lastBackup)}
+              </Text>
+            </View>
+          </View>
+        )}
+
+        {/* Export Button */}
+        <TouchableOpacity
+          style={[styles.actionButton, styles.exportButton]}
+          onPress={handleExport}
+          disabled={isExporting}
+        >
+          {isExporting ? (
+            <ActivityIndicator color="#FFF" />
+          ) : (
+            <>
+              <Ionicons name="download-outline" size={24} color="#FFF" />
+              <View style={styles.actionTextContainer}>
+                <Text style={styles.actionButtonText}>Ta sikkerhetskopi</Text>
+                <Text style={styles.actionButtonSubtext}>Eksporter all data til en fil</Text>
+              </View>
+            </>
+          )}
+        </TouchableOpacity>
+
+        {/* Import Button */}
+        <TouchableOpacity
+          style={[styles.actionButton, styles.importButton]}
+          onPress={handleImport}
+          disabled={isImporting}
+        >
+          {isImporting ? (
+            <ActivityIndicator color="#4A7C59" />
+          ) : (
+            <>
+              <Ionicons name="upload-outline" size={24} color="#4A7C59" />
+              <View style={styles.actionTextContainer}>
+                <Text style={styles.importButtonText}>Gjenopprett fra backup</Text>
+                <Text style={styles.importButtonSubtext}>Importer data fra en fil</Text>
+              </View>
+            </>
+          )}
+        </TouchableOpacity>
+
+        {/* Instructions */}
+        <View style={styles.instructionsCard}>
+          <Text style={styles.instructionsTitle}>📖 Slik tar du backup</Text>
+          
+          <View style={styles.step}>
+            <View style={styles.stepNumber}>
+              <Text style={styles.stepNumberText}>1</Text>
+            </View>
+            <View style={styles.stepContent}>
+              <Text style={styles.stepTitle}>Trykk "Ta sikkerhetskopi"</Text>
+              <Text style={styles.stepText}>En fil med all din data blir opprettet.</Text>
+            </View>
+          </View>
+
+          <View style={styles.step}>
+            <View style={styles.stepNumber}>
+              <Text style={styles.stepNumberText}>2</Text>
+            </View>
+            <View style={styles.stepContent}>
+              <Text style={styles.stepTitle}>Velg hvor du vil lagre</Text>
+              <Text style={styles.stepText}>
+                Velg "Lagre i Filer" og deretter iCloud Drive, Google Drive, Dropbox eller en annen tjeneste.
+              </Text>
+            </View>
+          </View>
+
+          <View style={styles.step}>
+            <View style={styles.stepNumber}>
+              <Text style={styles.stepNumberText}>3</Text>
+            </View>
+            <View style={styles.stepContent}>
+              <Text style={styles.stepTitle}>Ferdig!</Text>
+              <Text style={styles.stepText}>
+                Dataene dine er nå trygt lagret i skyen. Husk å ta ny backup etter viktige endringer.
+              </Text>
+            </View>
+          </View>
+        </View>
+
+        {/* Restore Instructions */}
+        <View style={styles.instructionsCard}>
+          <Text style={styles.instructionsTitle}>🔄 Slik gjenoppretter du</Text>
+          
+          <View style={styles.step}>
+            <View style={[styles.stepNumber, { backgroundColor: '#FEF0E6' }]}>
+              <Text style={[styles.stepNumberText, { color: '#E07B67' }]}>1</Text>
+            </View>
+            <View style={styles.stepContent}>
+              <Text style={styles.stepTitle}>Installer appen på ny enhet</Text>
+              <Text style={styles.stepText}>Last ned Mindary og opprett en ny konto.</Text>
+            </View>
+          </View>
+
+          <View style={styles.step}>
+            <View style={[styles.stepNumber, { backgroundColor: '#FEF0E6' }]}>
+              <Text style={[styles.stepNumberText, { color: '#E07B67' }]}>2</Text>
+            </View>
+            <View style={styles.stepContent}>
+              <Text style={styles.stepTitle}>Gå til Sikkerhetskopi</Text>
+              <Text style={styles.stepText}>Finn denne siden under Innstillinger.</Text>
+            </View>
+          </View>
+
+          <View style={styles.step}>
+            <View style={[styles.stepNumber, { backgroundColor: '#FEF0E6' }]}>
+              <Text style={[styles.stepNumberText, { color: '#E07B67' }]}>3</Text>
+            </View>
+            <View style={styles.stepContent}>
+              <Text style={styles.stepTitle}>Trykk "Gjenopprett fra backup"</Text>
+              <Text style={styles.stepText}>
+                Velg backup-filen fra iCloud Drive, Google Drive eller der du lagret den.
+              </Text>
+            </View>
+          </View>
+        </View>
+
+        {/* Warning */}
+        <View style={styles.warningCard}>
+          <Ionicons name="information-circle" size={20} color="#D4A574" />
+          <Text style={styles.warningText}>
+            PIN-koden din lagres ikke i backup av sikkerhetsgrunner. Du må opprette en ny PIN på ny enhet.
+          </Text>
+        </View>
+
+        <View style={{ height: 40 }} />
+      </ScrollView>
+    </SafeAreaView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: colors.background.primary,
+  },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: spacing.md,
+    paddingVertical: spacing.sm,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.ui.border,
+  },
+  backButton: {
+    padding: spacing.xs,
+  },
+  headerTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+  },
+  content: {
+    flex: 1,
+    padding: spacing.md,
+  },
+  infoCard: {
+    backgroundColor: 'rgba(74, 124, 89, 0.1)',
+    borderRadius: borderRadius.xl,
+    padding: spacing.xl,
+    alignItems: 'center',
+    marginBottom: spacing.lg,
+  },
+  infoIconContainer: {
+    width: 64,
+    height: 64,
+    borderRadius: 32,
+    backgroundColor: 'rgba(74, 124, 89, 0.15)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: spacing.md,
+  },
+  infoTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    marginBottom: spacing.sm,
+  },
+  infoText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    textAlign: 'center',
+    lineHeight: typography.sizes.sm * 1.5,
+  },
+  statsCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.lg,
+    marginBottom: spacing.lg,
+    ...shadows.sm,
+  },
+  statsTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    marginBottom: spacing.md,
+  },
+  statsGrid: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginBottom: spacing.md,
+  },
+  statItem: {
+    alignItems: 'center',
+  },
+  statNumber: {
+    fontSize: typography.sizes.xl,
+    fontWeight: typography.weights.bold as any,
+    color: '#4A7C59',
+  },
+  statLabel: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: 2,
+  },
+  lastBackupRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.xs,
+    paddingTop: spacing.sm,
+    borderTopWidth: 1,
+    borderTopColor: colors.ui.border,
+  },
+  lastBackupText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.tertiary,
+  },
+  actionButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    padding: spacing.lg,
+    borderRadius: borderRadius.lg,
+    marginBottom: spacing.md,
+    gap: spacing.md,
+  },
+  exportButton: {
+    backgroundColor: '#4A7C59',
+  },
+  importButton: {
+    backgroundColor: colors.background.card,
+    borderWidth: 2,
+    borderColor: '#4A7C59',
+  },
+  actionTextContainer: {
+    flex: 1,
+  },
+  actionButtonText: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+    color: '#FFF',
+  },
+  actionButtonSubtext: {
+    fontSize: typography.sizes.sm,
+    color: 'rgba(255,255,255,0.8)',
+    marginTop: 2,
+  },
+  importButtonText: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+    color: '#4A7C59',
+  },
+  importButtonSubtext: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginTop: 2,
+  },
+  instructionsCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.lg,
+    padding: spacing.lg,
+    marginBottom: spacing.lg,
+    ...shadows.sm,
+  },
+  instructionsTitle: {
+    fontSize: typography.sizes.base,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    marginBottom: spacing.lg,
+  },
+  step: {
+    flexDirection: 'row',
+    marginBottom: spacing.md,
+  },
+  stepNumber: {
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    backgroundColor: 'rgba(74, 124, 89, 0.15)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: spacing.md,
+  },
+  stepNumberText: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.bold as any,
+    color: '#4A7C59',
+  },
+  stepContent: {
+    flex: 1,
+  },
+  stepTitle: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    marginBottom: 2,
+  },
+  stepText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    lineHeight: typography.sizes.sm * 1.4,
+  },
+  warningCard: {
+    flexDirection: 'row',
+    backgroundColor: 'rgba(212, 165, 116, 0.15)',
+    borderRadius: borderRadius.lg,
+    padding: spacing.md,
+    gap: spacing.sm,
+    alignItems: 'flex-start',
+  },
+  warningText: {
+    flex: 1,
+    fontSize: typography.sizes.sm,
+    color: '#8B6914',
+    lineHeight: typography.sizes.sm * 1.4,
+  },
+});
