@@ -492,3 +492,176 @@ export async function getMoodHistoryForChart(): Promise<{ date: string; rating: 
       rating: h.rating,
     }));
 }
+
+
+// ============ BACKUP & RESTORE ============
+
+export interface BackupData {
+  version: string;
+  createdAt: string;
+  userProfile: any;
+  diaryEntries: LocalDiaryEntry[];
+  dailyReflections: DailyReflection[];
+  moodHistory: MoodEntry[];
+  savedChatMessages: SavedChatMessage[];
+  goals: any[];
+  lifeEvents: any[];
+  settings: {
+    theme: string | null;
+    language: string | null;
+    notifications: any;
+    diarySettings: any;
+  };
+}
+
+/**
+ * Eksporterer all brukerdata til en JSON-streng
+ * Inkluderer ikke PIN-kode eller biometriske innstillinger av sikkerhetsgrunner
+ */
+export async function exportAllData(): Promise<string> {
+  try {
+    const [
+      userProfile,
+      diaryEntries,
+      dailyReflections,
+      moodHistory,
+      savedChatMessages,
+      goals,
+      lifeEvents,
+      theme,
+      language,
+      notifications,
+      diarySettings,
+    ] = await Promise.all([
+      getUserProfile(),
+      getDiaryEntries(),
+      getDailyReflections(),
+      getMoodHistory(),
+      getSavedChatMessages(),
+      getGoals(),
+      getLifeEvents(),
+      AsyncStorage.getItem(KEYS.THEME),
+      AsyncStorage.getItem(KEYS.LANGUAGE),
+      AsyncStorage.getItem(KEYS.NOTIFICATIONS),
+      AsyncStorage.getItem(KEYS.DIARY_SETTINGS),
+    ]);
+
+    const backupData: BackupData = {
+      version: '1.0',
+      createdAt: new Date().toISOString(),
+      userProfile,
+      diaryEntries,
+      dailyReflections,
+      moodHistory,
+      savedChatMessages,
+      goals,
+      lifeEvents,
+      settings: {
+        theme,
+        language,
+        notifications: notifications ? JSON.parse(notifications) : null,
+        diarySettings: diarySettings ? JSON.parse(diarySettings) : null,
+      },
+    };
+
+    return JSON.stringify(backupData, null, 2);
+  } catch (error) {
+    console.error('Error exporting data:', error);
+    throw new Error('Kunne ikke eksportere data');
+  }
+}
+
+/**
+ * Importerer brukerdata fra en backup-fil
+ * Overskriver eksisterende data
+ */
+export async function importAllData(jsonString: string): Promise<{ success: boolean; message: string }> {
+  try {
+    const backupData: BackupData = JSON.parse(jsonString);
+
+    // Valider at det er en gyldig backup
+    if (!backupData.version || !backupData.createdAt) {
+      return { success: false, message: 'Ugyldig backup-fil' };
+    }
+
+    // Importer all data
+    await Promise.all([
+      // User profile (uten å overskrive PIN)
+      backupData.userProfile && saveUserProfile(backupData.userProfile),
+      
+      // Diary entries
+      backupData.diaryEntries && AsyncStorage.setItem(KEYS.DIARY_ENTRIES, JSON.stringify(backupData.diaryEntries)),
+      
+      // Daily reflections
+      backupData.dailyReflections && AsyncStorage.setItem(KEYS.DAILY_REFLECTIONS, JSON.stringify(backupData.dailyReflections)),
+      
+      // Mood history
+      backupData.moodHistory && AsyncStorage.setItem(KEYS.MOOD_HISTORY, JSON.stringify(backupData.moodHistory)),
+      
+      // Saved chat messages
+      backupData.savedChatMessages && AsyncStorage.setItem(KEYS.SAVED_CHAT_MESSAGES, JSON.stringify(backupData.savedChatMessages)),
+      
+      // Goals
+      backupData.goals && AsyncStorage.setItem(KEYS.GOALS, JSON.stringify(backupData.goals)),
+      
+      // Life events
+      backupData.lifeEvents && AsyncStorage.setItem(KEYS.LIFE_EVENTS, JSON.stringify(backupData.lifeEvents)),
+      
+      // Settings
+      backupData.settings?.theme && AsyncStorage.setItem(KEYS.THEME, backupData.settings.theme),
+      backupData.settings?.language && AsyncStorage.setItem(KEYS.LANGUAGE, backupData.settings.language),
+      backupData.settings?.notifications && AsyncStorage.setItem(KEYS.NOTIFICATIONS, JSON.stringify(backupData.settings.notifications)),
+      backupData.settings?.diarySettings && AsyncStorage.setItem(KEYS.DIARY_SETTINGS, JSON.stringify(backupData.settings.diarySettings)),
+    ]);
+
+    const backupDate = new Date(backupData.createdAt).toLocaleDateString('no-NO', {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit',
+    });
+
+    return { 
+      success: true, 
+      message: `Data gjenopprettet fra backup (${backupDate})` 
+    };
+  } catch (error) {
+    console.error('Error importing data:', error);
+    return { success: false, message: 'Kunne ikke lese backup-filen. Sjekk at filen er gyldig.' };
+  }
+}
+
+/**
+ * Henter statistikk om lagret data for visning til bruker
+ */
+export async function getDataStatistics(): Promise<{
+  diaryCount: number;
+  reflectionCount: number;
+  moodCount: number;
+  goalsCount: number;
+  lastBackup: string | null;
+}> {
+  const [diary, reflections, mood, goals, lastBackup] = await Promise.all([
+    getDiaryEntries(),
+    getDailyReflections(),
+    getMoodHistory(),
+    getGoals(),
+    AsyncStorage.getItem('mindary_last_backup'),
+  ]);
+
+  return {
+    diaryCount: diary.length,
+    reflectionCount: reflections.length,
+    moodCount: mood.length,
+    goalsCount: goals.length,
+    lastBackup,
+  };
+}
+
+/**
+ * Lagrer tidspunkt for siste backup
+ */
+export async function setLastBackupTime(): Promise<void> {
+  await AsyncStorage.setItem('mindary_last_backup', new Date().toISOString());
+}
