@@ -165,18 +165,26 @@ export default function HomeScreen() {
       const data = await LocalStorage.getDiaryEntries();
       setEntries(data.slice(0, 5));
       
-      // Calculate this week's reflections
+      // Get daily reflections as well
+      const dailyReflections = await LocalStorage.getDailyReflections();
+      
+      // Calculate total reflections (diary entries + daily reflections)
+      const totalReflections = data.length + dailyReflections.length;
+      
+      // Calculate this week's reflections (from both sources)
       const now = new Date();
       const weekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
-      const thisWeek = data.filter((e: LocalStorage.LocalDiaryEntry) => new Date(e.createdAt) > weekAgo);
+      const thisWeekDiary = data.filter((e: LocalStorage.LocalDiaryEntry) => new Date(e.createdAt) > weekAgo);
+      const thisWeekDaily = dailyReflections.filter((e: LocalStorage.DailyReflection) => new Date(e.createdAt) > weekAgo);
+      const thisWeekTotal = thisWeekDiary.length + thisWeekDaily.length;
       
       // Calculate streak
       const { currentStreak, longestStreak } = calculateStreak(data);
       
       setJournalStats(prev => ({
         ...prev,
-        totalReflections: data.length,
-        thisWeekReflections: thisWeek.length,
+        totalReflections: totalReflections,
+        thisWeekReflections: thisWeekTotal,
         currentStreak,
         longestStreak,
       }));
