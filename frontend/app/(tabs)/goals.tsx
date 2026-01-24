@@ -247,6 +247,9 @@ export default function GoalsScreen() {
           ? `${celebration.message}\n\n${celebration.categoryMessage}`
           : celebration.message;
         
+        // Check and award trophies for goals
+        await checkAndAwardGoalTrophies();
+        
         if (Platform.OS === 'web') {
           window.alert(`${celebration.emoji} ${celebration.title}\n\n${fullMessage}`);
         } else {
@@ -264,6 +267,51 @@ export default function GoalsScreen() {
       }
     } catch (e) {
       console.log('Failed to toggle goal:', e);
+    }
+  };
+
+  // Check and award goal-related trophies
+  const checkAndAwardGoalTrophies = async () => {
+    try {
+      const allGoals = await LocalStorage.getGoals();
+      const completedGoals = allGoals.filter(g => g.completed);
+      const completedCount = completedGoals.length;
+      
+      // Trophy IDs for goal milestones
+      const trophyMilestones = [
+        { count: 1, id: 'first_goal', title: '🏆 Første steg!', message: 'Du fullførte ditt første mål!' },
+        { count: 5, id: 'five_goals', title: '🌟 Målbevisst!', message: 'Du har fullført 5 mål!' },
+        { count: 10, id: 'ten_goals', title: '💪 Tidobbelt!', message: 'Du har fullført 10 mål!' },
+        { count: 20, id: 'twenty_goals', title: '🏅 Mester!', message: 'Du har fullført 20 mål!' },
+      ];
+      
+      for (const milestone of trophyMilestones) {
+        if (completedCount >= milestone.count) {
+          const existingTrophies = await LocalStorage.getTrophies();
+          const alreadyHas = existingTrophies.some(t => t.id === milestone.id);
+          
+          if (!alreadyHas) {
+            // Award the trophy
+            await LocalStorage.saveTrophy({
+              id: milestone.id,
+              earnedAt: new Date().toISOString(),
+            });
+            
+            // Show trophy notification
+            setTimeout(() => {
+              if (Platform.OS === 'web') {
+                window.alert(`${milestone.title}\n\n${milestone.message}\n\nSjekk trofé-samlingen din!`);
+              } else {
+                Alert.alert(milestone.title, `${milestone.message}\n\nSjekk trofé-samlingen din! 🏆`);
+              }
+            }, 1500);
+            
+            break; // Only show one trophy at a time
+          }
+        }
+      }
+    } catch (e) {
+      console.error('Failed to check trophies:', e);
     }
   };
 
