@@ -337,6 +337,26 @@ export default function SettingsScreen() {
           </View>
         </View>
 
+        {/* Backup Section */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Sikkerhetskopi</Text>
+          <TouchableOpacity
+            style={styles.settingRow}
+            onPress={() => router.push('/backup')}
+          >
+            <View style={styles.settingLeft}>
+              <View style={[styles.settingIcon, { backgroundColor: '#E3F2FD' }]}>
+                <Ionicons name="cloud-upload-outline" size={20} color="#2196F3" />
+              </View>
+              <View>
+                <Text style={styles.settingLabel}>Backup & Gjenopprett</Text>
+                <Text style={styles.settingSubLabel}>Lagre dagboken din i skyen</Text>
+              </View>
+            </View>
+            <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+          </TouchableOpacity>
+        </View>
+
         {/* Reset Data */}
         <TouchableOpacity style={styles.logoutButton} onPress={handleResetData}>
           <Ionicons name="trash-outline" size={22} color={colors.status.error} />
