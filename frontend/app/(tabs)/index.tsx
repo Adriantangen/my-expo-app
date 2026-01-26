@@ -23,6 +23,7 @@ import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 import { LinearGradient } from 'expo-linear-gradient';
 import AmbientSoundPlayer from '../../src/components/AmbientSoundPlayer';
 import * as LocalStorage from '../../src/storage/LocalStorage';
+import { getDailyAffirmation } from '../../src/data/dailyAffirmations';
 
 // Zen nature background - Beautiful calm nature
 const ZEN_BACKGROUND = 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80';
