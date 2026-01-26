@@ -650,7 +650,7 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
   },
   // ============ VET IKKE / USIKKER ============
   {
-    keywords: ['vet ikke', 'usikker', 'aner ikke', 'ingen anelse', 'kanskje', 'vet egentlig ikke', 'ikke sikker', 'vanskelig å si', 'tja', 'hmm', 'eh', 'æh', 'boh', 'nja', 'jaa', 'neei', 'pff', 'mja'],
+    keywords: ['vet ikke', 'usikker', 'aner ikke', 'ingen anelse', 'vet egentlig ikke', 'ikke sikker', 'vanskelig å si'],
     responses: [
       'Det er helt greit å ikke vite. Noen ganger er usikkerheten selve svaret.',
       'Helt ok å være usikker. Du trenger ikke ha alle svarene.',
@@ -667,6 +667,24 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
       'Hva er det første som dukker opp i tankene?',
       'Hvis du måtte gjette, hva ville du sagt?',
       'Er det noe som gjør det vanskelig å vite?',
+    ],
+  },
+  // ============ VENNER OG SOSIALT ============
+  {
+    keywords: ['venninne', 'venn', 'venner', 'kompis', 'kamerat', 'bestevenn', 'vennskap', 'besøk', 'besøkt', 'hos', 'sammen med', 'hang med', 'møtte', 'traff'],
+    responses: [
+      'Så fint at du har vært sosial! Hvordan var det?',
+      'Herlig! Det er godt å tilbringe tid med venner.',
+      'Fint å høre! Hvordan har du det etter besøket?',
+      'Så bra at du har folk rundt deg. Gjorde det godt?',
+      'Venner er viktige. Hvordan var tiden sammen?',
+      'Det høres hyggelig ut! Fortell gjerne mer.',
+    ],
+    reflectionQuestions: [
+      'Hvordan føltes det å være sammen med dem?',
+      'Hva gjorde dere sammen?',
+      'Føler du deg ladet opp eller sliten etterpå?',
+      'Er det noe dere snakket om som sitter igjen?',
     ],
   },
   // ============ KORTE SVAR / MINIMALE RESPONSER ============
