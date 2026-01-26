@@ -101,8 +101,9 @@ export default function HomeScreen() {
     longestStreak: 0,
   });
   const [isRefreshing, setIsRefreshing] = useState(false);
-  const dailyQuoteKey = getDailyQuoteKey();
-  const dailyQuote = t(dailyQuoteKey) || t('dailyQuote1');
+  
+  // Hent dagens oppmuntring (365 unike)
+  const dailyQuote = getDailyAffirmation();
   const greeting = getGreeting(user?.name || '', t);
 
   // Load background preference when screen comes into focus
