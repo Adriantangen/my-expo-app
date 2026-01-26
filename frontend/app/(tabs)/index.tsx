@@ -54,6 +54,8 @@ const getGreeting = (name: string, t: (key: string) => string): { main: string; 
 };
 
 // Friendly greetings based on time of day - now uses translation keys
+
+interface DiaryEntry {
   entry_id: string;
   situation: string;
   feelings: string[];
