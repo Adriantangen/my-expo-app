@@ -53,17 +53,7 @@ const getGreeting = (name: string, t: (key: string) => string): { main: string; 
   }
 };
 
-const getDailyQuoteKey = (): string => {
-  const today = new Date();
-  const dayOfYear = Math.floor(
-    (today.getTime() - new Date(today.getFullYear(), 0, 0).getTime()) / (1000 * 60 * 60 * 24)
-  );
-  // Use quote index 1-10 for translation keys
-  const quoteIndex = (dayOfYear % 10) + 1;
-  return `dailyQuote${quoteIndex}`;
-};
-
-interface DiaryEntry {
+// Friendly greetings based on time of day - now uses translation keys
   entry_id: string;
   situation: string;
   feelings: string[];
