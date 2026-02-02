@@ -790,7 +790,6 @@ const DEFAULT_QUESTIONS = [
   'Hva betyr kjærlighet for deg?',
   'Hvordan vet du at noen bryr seg om deg?',
   'Hva får deg til å føle deg trygg?',
-  'Hva er du redd for å miste?',
   'Hva holder deg tilbake?',
   'Hva ville du gjort annerledes hvis du kunne starte på nytt?',
   'Hva er din største styrke?',
