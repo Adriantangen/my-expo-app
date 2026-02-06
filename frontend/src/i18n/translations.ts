@@ -1251,6 +1251,27 @@ export const translations = {
     reflectionChat: "Chat",
     homeDailyReflections: "Daily reflections",
     
+    // Goals
+    myGoals: "My Goals",
+    setAndTrackGoals: "Set and track your goals",
+    all: "All",
+    activeGoals: "Active goals",
+    completedGoals: "Completed goals",
+    noGoalsYet: "No goals yet",
+    startAddingGoals: "Start by adding your first goal to stay motivated!",
+    addGoal: "Add goal",
+    newGoal: "New goal",
+    goalTitle: "Goal",
+    goalDescription: "Description",
+    category: "Category",
+    duration: "Duration",
+    health: "Health",
+    personal: "Personal",
+    work: "Work",
+    social: "Social",
+    creative: "Creative",
+    learning: "Learning",
+    
     // Diary - redesigned
     diary: "Diary",
     myDiary: "My Diary",
