@@ -713,6 +713,19 @@ const styles = StyleSheet.create({
   header: {
     padding: spacing.lg,
   },
+  headerTop: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'flex-start',
+  },
+  trophyButton: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    backgroundColor: 'rgba(245, 176, 65, 0.15)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
   title: {
     fontSize: typography.sizes['2xl'],
     fontWeight: typography.weights.bold as any,
