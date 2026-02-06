@@ -48,6 +48,12 @@ const CRISIS_KEYWORDS = [
   'ikke orke', 'gi opp alt', 'avslutte alt', 'vil ikke våkne',
   'hvorfor leve', 'ingen grunn til å leve', 'slutte å eksistere',
   'ønske jeg var død', 'tenker på døden', 'vil bare at det skal stoppe',
+  'ikke leve lenger', 'leve lenger', 'ikke leve mer', 'ikke vil leve',
+  'orker ikke leve', 'gidder ikke leve', 'vil ikke eksistere',
+  'vil forsvinne for alltid', 'vil bort', 'vil vekk for alltid',
+  'ta livet av meg', 'drepe meg', 'gjøre slutt', 'ende det hele',
+  'ingen mening', 'meningsløst', 'tomt liv', 'ferdig med livet',
+  'håpløst', 'gir opp livet', 'ikke verdt å leve', 'lyst til å dø',
 ];
 
 // Nøkkelord og svar-mønstre - SUPER UTVIDET versjon
