@@ -11,6 +11,7 @@ import {
   Platform,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import { useTranslation } from 'react-i18next';
 import { colors, typography, spacing, borderRadius, shadows } from '../theme';
 import { AMBIENT_SOUNDS } from '../data/ambientSounds';
 
