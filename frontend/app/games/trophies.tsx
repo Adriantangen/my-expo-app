@@ -88,7 +88,7 @@ export default function TrophiesScreen() {
         >
           <Ionicons name="arrow-back" size={24} color={colors.text.primary} />
         </TouchableOpacity>
-        <Text style={styles.title}>Trofésamling</Text>
+        <Text style={styles.title}>{t('trophyCollection') || 'Trophy Collection'}</Text>
         <View style={{ width: 40 }} />
       </View>
 
@@ -97,7 +97,7 @@ export default function TrophiesScreen() {
         <Ionicons name="trophy" size={40} color="#F5B041" />
         <View style={styles.statsText}>
           <Text style={styles.statsNumber}>{earnedCount} / {allTrophies.length}</Text>
-          <Text style={styles.statsLabel}>trofeer opptjent</Text>
+          <Text style={styles.statsLabel}>{t('trophiesEarned') || 'trophies earned'}</Text>
         </View>
       </View>
 
@@ -109,7 +109,7 @@ export default function TrophiesScreen() {
         {/* Earned Trophies */}
         {earnedCount > 0 && (
           <View style={styles.section}>
-            <Text style={styles.sectionTitle}>🏆 Dine trofeer</Text>
+            <Text style={styles.sectionTitle}>🏆 {t('yourTrophies') || 'Your trophies'}</Text>
             {allTrophies.filter(t => t.earned).map((trophy) => (
               <View key={trophy.id} style={styles.trophyCard}>
                 <View style={[styles.trophyIcon, { backgroundColor: `${trophy.color}20` }]}>
