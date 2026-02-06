@@ -508,6 +508,55 @@ export default function SettingsScreen() {
         </View>
       </Modal>
 
+      {/* Name Input Modal */}
+      <Modal
+        visible={showNameInput}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowNameInput(false)}
+      >
+        <TouchableOpacity 
+          style={styles.centeredModalOverlay} 
+          activeOpacity={1} 
+          onPress={() => setShowNameInput(false)}
+        >
+          <TouchableOpacity activeOpacity={1} onPress={(e) => e.stopPropagation()}>
+            <View style={styles.centeredAgeModalContent}>
+              <View style={styles.modalHeader}>
+                <Text style={styles.modalTitle}>{t('name') || 'Navn'}</Text>
+                <TouchableOpacity onPress={() => setShowNameInput(false)}>
+                  <Ionicons name="close" size={24} color={colors.text.primary} />
+                </TouchableOpacity>
+              </View>
+              <View style={styles.ageInputContainer}>
+                <TextInput
+                  style={[styles.ageInput, { flex: 1, textAlign: 'left' }]}
+                  placeholder={t('enterName') || 'Skriv inn navn'}
+                  placeholderTextColor={colors.text.tertiary}
+                  value={newName}
+                  onChangeText={setNewName}
+                  autoFocus
+                  maxLength={50}
+                />
+              </View>
+              <TouchableOpacity
+                style={[styles.saveAgeButton, !newName.trim() && styles.sendButtonDisabled]}
+                onPress={async () => {
+                  if (newName.trim()) {
+                    await updateProfile({ name: newName.trim() });
+                    setShowNameInput(false);
+                    Alert.alert(t('success') || 'Suksess', t('nameUpdated') || 'Navnet er oppdatert!');
+                  }
+                }}
+                disabled={!newName.trim()}
+              >
+                <Text style={styles.sendButtonText}>{t('save') || 'Lagre'}</Text>
+              </TouchableOpacity>
+            </View>
+          </TouchableOpacity>
+        </TouchableOpacity>
+      </Modal>
+
       {/* Age Input Modal */}
       <Modal
         visible={showAgeInput}
