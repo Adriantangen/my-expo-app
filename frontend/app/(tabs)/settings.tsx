@@ -204,7 +204,7 @@ export default function SettingsScreen() {
             </View>
             <View style={styles.profileInfo}>
               <Text style={styles.profileName}>{user?.name || 'Bruker'}</Text>
-              <Text style={styles.profileEmail}>Lokal bruker</Text>
+              <Text style={styles.profileEmail}>{t('localUser') || 'Lokal bruker'}</Text>
             </View>
             <View style={styles.editAvatarBadge}>
               <Ionicons name="pencil" size={12} color={colors.text.inverse} />
@@ -212,6 +212,28 @@ export default function SettingsScreen() {
           </TouchableOpacity>
 
           <View style={{ height: spacing.md }} />
+          
+          {/* Endre navn */}
+          <TouchableOpacity
+            style={styles.settingRow}
+            onPress={() => {
+              setNewName(user?.name || '');
+              setShowNameInput(true);
+            }}
+          >
+            <View style={styles.settingLeft}>
+              <View style={[styles.settingIcon, { backgroundColor: '#E8F5E9' }]}>
+                <Ionicons name="text" size={20} color="#4A7C59" />
+              </View>
+              <Text style={styles.settingLabel}>{t('name') || 'Navn'}</Text>
+            </View>
+            <View style={styles.settingRight}>
+              <Text style={styles.settingValue}>{user?.name || '-'}</Text>
+              <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
+            </View>
+          </TouchableOpacity>
+
+          <View style={{ height: spacing.sm }} />
           <TouchableOpacity
             style={styles.settingRow}
             onPress={() => setShowGenderPicker(true)}
