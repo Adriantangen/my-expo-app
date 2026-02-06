@@ -130,7 +130,7 @@ export default function TrophiesScreen() {
 
         {/* Locked Trophies */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>🔒 Låste trofeer</Text>
+          <Text style={styles.sectionTitle}>🔒 {t('lockedTrophies') || 'Locked trophies'}</Text>
           {allTrophies.filter(t => !t.earned).map((trophy) => (
             <View key={trophy.id} style={[styles.trophyCard, styles.trophyCardLocked]}>
               <View style={[styles.trophyIcon, styles.trophyIconLocked]}>
