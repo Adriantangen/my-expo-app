@@ -865,21 +865,22 @@ export default function ChatScreen() {
       // Velg en tilfeldig respons
       let response = getRandomItem(pattern.responses);
       
-      // Fjern alle spørsmål fra responsen (tekst som ender med ?)
-      // Split på setninger og behold kun de som IKKE er spørsmål
-      const sentences = response.split(/(?<=[.!?])\s+/);
-      const statementsOnly = sentences.filter(s => !s.trim().endsWith('?'));
-      response = statementsOnly.join(' ').trim();
+      // Sjekk om responsen allerede inneholder et spørsmål
+      const hasQuestion = response.includes('?');
       
-      // Velg ETT refleksjonsspørsmål
-      const question = getRandomItem(pattern.reflectionQuestions);
-      
-      // Kombiner - respons først, deretter ETT spørsmål
-      if (response.length > 0) {
-        return `${response}\n\n💭 ${question}`;
-      } else {
-        return `💭 ${question}`;
+      // Hvis responsen allerede har spørsmål, returner den direkte
+      if (hasQuestion) {
+        return response;
       }
+      
+      // Hvis det finnes refleksjonsspørsmål, legg til ett
+      if (pattern.reflectionQuestions && pattern.reflectionQuestions.length > 0) {
+        const question = getRandomItem(pattern.reflectionQuestions);
+        return `${response}\n\n💭 ${question}`;
+      }
+      
+      // Hvis ingen refleksjonsspørsmål, returner bare responsen
+      return response;
     } else {
       // Default - velg respons og fjern eventuelle spørsmål
       let response = getRandomItem(DEFAULT_RESPONSES);
