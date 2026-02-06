@@ -542,15 +542,15 @@ export default function GoalsScreen() {
         {goals.length === 0 && (
           <View style={styles.emptyState}>
             <Ionicons name="flag-outline" size={64} color={colors.text.tertiary} />
-            <Text style={styles.emptyStateTitle}>Ingen mål ennå</Text>
+            <Text style={styles.emptyStateTitle}>{t('noGoalsYet') || 'No goals yet'}</Text>
             <Text style={styles.emptyStateText}>
-              Start med å legge til ditt første mål for å holde deg motivert!
+              {t('startAddingGoals') || 'Start by adding your first goal to stay motivated!'}
             </Text>
             <TouchableOpacity 
               style={styles.emptyStateButton}
               onPress={() => setShowAddModal(true)}
             >
-              <Text style={styles.emptyStateButtonText}>Legg til mål</Text>
+              <Text style={styles.emptyStateButtonText}>{t('addGoal') || 'Add goal'}</Text>
             </TouchableOpacity>
           </View>
         )}
