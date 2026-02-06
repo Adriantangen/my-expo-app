@@ -1770,6 +1770,23 @@ export const translations = {
     iUnderstand: "I understand",
     importantInfo: "Important information",
     
+    // Background music
+    chooseBackgroundMusic: "Choose background music",
+    rain: "Rain",
+    ocean: "Ocean",
+    forest: "Forest",
+    birds: "Birds",
+    fireplace: "Fireplace",
+    wind: "Wind",
+    thunderstorm: "Thunderstorm",
+    river: "River",
+    nightSounds: "Night sounds",
+    piano: "Piano",
+    guitar: "Guitar",
+    meditation: "Meditation",
+    stopMusic: "Stop music",
+    nowPlaying: "Now playing",
+    
     // Understanding section
     understanding: "Understanding",
     learnShort: "Learn",
