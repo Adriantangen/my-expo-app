@@ -94,8 +94,8 @@ export default function HomeScreen() {
   });
   const [isRefreshing, setIsRefreshing] = useState(false);
   
-  // Hent dagens oppmuntring (365 unike)
-  const dailyQuote = getDailyAffirmation();
+  // Hent dagens oppmuntring (365 unike) - basert på språk
+  const dailyQuote = getDailyAffirmation(language);
   const greeting = getGreeting(user?.name || '', t);
 
   // Load background preference when screen comes into focus
