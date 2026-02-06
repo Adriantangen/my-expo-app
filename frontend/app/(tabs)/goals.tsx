@@ -392,8 +392,8 @@ export default function GoalsScreen() {
         <View style={styles.header}>
           <View style={styles.headerTop}>
             <View>
-              <Text style={styles.title}>Mine Mål</Text>
-              <Text style={styles.subtitle}>Sett og følg opp målene dine</Text>
+              <Text style={styles.title}>{t('myGoals') || 'My Goals'}</Text>
+              <Text style={styles.subtitle}>{t('setAndTrackGoals') || 'Set and track your goals'}</Text>
             </View>
             <TouchableOpacity 
               style={styles.trophyButton}
@@ -410,7 +410,7 @@ export default function GoalsScreen() {
             style={[styles.filterChip, !filter && styles.filterChipActive]}
             onPress={() => setFilter(null)}
           >
-            <Text style={[styles.filterChipText, !filter && styles.filterChipTextActive]}>Alle</Text>
+            <Text style={[styles.filterChipText, !filter && styles.filterChipTextActive]}>{t('all') || 'All'}</Text>
           </TouchableOpacity>
           {GOAL_CATEGORIES.map((cat) => (
             <TouchableOpacity
