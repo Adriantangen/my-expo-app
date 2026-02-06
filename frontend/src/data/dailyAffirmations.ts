@@ -394,17 +394,76 @@ export const DAILY_AFFIRMATIONS: string[] = [
   "Det er lov å tro på deg selv.",
 ];
 
+// English affirmations (subset - 50 for now, will cycle)
+export const DAILY_AFFIRMATIONS_EN: string[] = [
+  "You are stronger than you think. 💪",
+  "Every day is a new opportunity to grow.",
+  "You deserve love and respect.",
+  "It's okay to take things at your own pace.",
+  "You're doing the best you can, and that's enough.",
+  "Small progress is still progress.",
+  "You matter to more people than you know.",
+  "It's okay to ask for help when you need it.",
+  "You've overcome difficult things before.",
+  "Your worth doesn't depend on your productivity.",
+  "You deserve breaks and rest.",
+  "Your feelings are valid.",
+  "You're on the right path, even if it doesn't feel like it.",
+  "It's brave to show vulnerability.",
+  "You bring something unique to the world.",
+  "It's okay to set boundaries.",
+  "You are more than your mistakes.",
+  "Not every day needs to be perfect.",
+  "You're allowed to prioritize yourself.",
+  "Progress isn't about perfection.",
+  "You are worthy just as you are.",
+  "There's strength in being kind to yourself.",
+  "You can do more than you think.",
+  "Your dreams are worth fighting for.",
+  "You are loved, even on difficult days.",
+  "It's okay to celebrate small wins.",
+  "You make a difference in others' lives.",
+  "Self-compassion is not selfishness.",
+  "You have the right to take up space.",
+  "Every day is a chance to start fresh.",
+  "You are enough, just as you are.",
+  "It's okay not to have all the answers.",
+  "You deserve peace of mind.",
+  "Your emotions make you human, not weak.",
+  "You've come a long way. Be proud of that.",
+  "It's okay to take one day at a time.",
+  "You're worth more than others' opinions of you.",
+  "Courage isn't the absence of fear, but acting despite it.",
+  "You deserve to be heard.",
+  "It's okay to change your mind.",
+  "You are unique, and that's your superpower.",
+  "Rest is productive.",
+  "You're allowed to say no.",
+  "Your boundaries deserve respect.",
+  "You are stronger than yesterday's worries.",
+  "It's okay to be a work in progress.",
+  "You deserve people who lift you up.",
+  "Mistakes are learning in disguise.",
+  "You have a lot to offer the world.",
+  "It's okay to not always be happy.",
+];
+
 /**
- * Hent dagens oppmuntring basert på dag i året
+ * Get daily affirmation based on day of year and language
  */
-export function getDailyAffirmation(): string {
+export function getDailyAffirmation(language: string = 'no'): string {
   const now = new Date();
   const start = new Date(now.getFullYear(), 0, 0);
   const diff = now.getTime() - start.getTime();
   const oneDay = 1000 * 60 * 60 * 24;
   const dayOfYear = Math.floor(diff / oneDay);
   
-  // Bruk dag i året som indeks (0-364)
+  if (language === 'en') {
+    const index = (dayOfYear - 1) % DAILY_AFFIRMATIONS_EN.length;
+    return DAILY_AFFIRMATIONS_EN[index];
+  }
+  
+  // Default to Norwegian
   const index = (dayOfYear - 1) % DAILY_AFFIRMATIONS.length;
   return DAILY_AFFIRMATIONS[index];
 }
