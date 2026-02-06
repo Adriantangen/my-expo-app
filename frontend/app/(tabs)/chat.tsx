@@ -728,6 +728,11 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
       'Jeg hører deg. Ta den tiden du trenger.',
       'Ok! Er det noe annet på hjertet?',
     ],
+    reflectionQuestions: [
+      'Vil du fortelle mer om det?',
+      'Hva tenker du på akkurat nå?',
+    ],
+  },
   // ============ AVSLUTTE SAMTALEN ============
   {
     keywords: [
