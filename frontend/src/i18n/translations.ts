@@ -1851,6 +1851,28 @@ export const translations = {
     stopMusic: "Stop music",
     nowPlaying: "Now playing",
     
+    // Trophies
+    trophyCollection: "Trophy Collection",
+    trophiesEarned: "trophies earned",
+    yourTrophies: "Your trophies",
+    lockedTrophies: "Locked trophies",
+    earned: "Earned",
+    
+    // Common
+    save: "Save",
+    cancel: "Cancel",
+    delete: "Delete",
+    edit: "Edit",
+    done: "Done",
+    close: "Close",
+    confirm: "Confirm",
+    success: "Success",
+    error: "Error",
+    loading: "Loading...",
+    name: "Name",
+    enterName: "Enter name",
+    nameUpdated: "Name updated!",
+    
     // Understanding section
     understanding: "Understanding",
     learnShort: "Learn",
