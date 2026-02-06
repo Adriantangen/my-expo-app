@@ -129,6 +129,7 @@ interface Goal {
 export default function GoalsScreen() {
   const { t } = useTranslation();
   const { user } = useLocalAuth();
+  const router = useRouter();
   const [goals, setGoals] = useState<Goal[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [showAddModal, setShowAddModal] = useState(false);
