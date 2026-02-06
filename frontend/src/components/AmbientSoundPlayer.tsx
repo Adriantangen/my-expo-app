@@ -22,6 +22,7 @@ interface AmbientSoundPlayerProps {
 }
 
 export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlayerProps) {
+  const { t } = useTranslation();
   const [modalVisible, setModalVisible] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTrack, setCurrentTrack] = useState<string | null>(null);
