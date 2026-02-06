@@ -390,8 +390,18 @@ export default function GoalsScreen() {
       >
         {/* Header */}
         <View style={styles.header}>
-          <Text style={styles.title}>Mine Mål</Text>
-          <Text style={styles.subtitle}>Sett og følg opp målene dine</Text>
+          <View style={styles.headerTop}>
+            <View>
+              <Text style={styles.title}>Mine Mål</Text>
+              <Text style={styles.subtitle}>Sett og følg opp målene dine</Text>
+            </View>
+            <TouchableOpacity 
+              style={styles.trophyButton}
+              onPress={() => router.push('/games/trophies')}
+            >
+              <Ionicons name="trophy" size={24} color="#F5B041" />
+            </TouchableOpacity>
+          </View>
         </View>
 
         {/* Category Filter */}
