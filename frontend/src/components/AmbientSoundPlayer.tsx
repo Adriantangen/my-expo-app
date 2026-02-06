@@ -229,7 +229,7 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
             {/* Header */}
             <View style={styles.modalHeader}>
               <View style={styles.modalHandle} />
-              <Text style={styles.modalTitle}>Velg bakgrunnsmusikk</Text>
+              <Text style={styles.modalTitle}>{t('chooseBackgroundMusic') || 'Velg bakgrunnsmusikk'}</Text>
               <Text style={styles.modalSubtitle}>Rolig musikk mens du reflekterer</Text>
             </View>
 
