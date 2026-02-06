@@ -392,8 +392,8 @@ export default function HomeScreen() {
             <Ionicons name="journal-outline" size={24} color="#9B7EBD" />
           </View>
           <View style={styles.dailyReflectionsText}>
-            <Text style={styles.dailyReflectionsTitle}>Daglige refleksjoner</Text>
-            <Text style={styles.dailyReflectionsCount}>{journalStats.thisWeekReflections} refleksjoner</Text>
+            <Text style={styles.dailyReflectionsTitle}>{t('homeDailyReflections') || 'Daily reflections'}</Text>
+            <Text style={styles.dailyReflectionsCount}>{journalStats.thisWeekReflections} {t('reflections') || 'reflections'}</Text>
           </View>
           <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
         </TouchableOpacity>
