@@ -1,5 +1,5 @@
 /**
- * Trofésamling - Se alle trofeer du har tjent
+ * Trophy Collection - View all trophies you've earned
  */
 
 import React, { useState, useCallback } from 'react';
@@ -13,6 +13,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useFocusEffect } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
+import { useTranslation } from 'react-i18next';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
 import { TROPHIES } from '../../src/data/trophies';
@@ -24,6 +25,7 @@ interface EarnedTrophy {
 
 export default function TrophiesScreen() {
   const router = useRouter();
+  const { t } = useTranslation();
   const [earnedTrophies, setEarnedTrophies] = useState<EarnedTrophy[]>([]);
 
   useFocusEffect(
