@@ -449,7 +449,7 @@ export default function GoalsScreen() {
         {/* Active Goals */}
         {activeGoals.length > 0 && (
           <View style={styles.section}>
-            <Text style={styles.sectionTitle}>Aktive mål ({activeGoals.length})</Text>
+            <Text style={styles.sectionTitle}>{t('activeGoals') || 'Active goals'} ({activeGoals.length})</Text>
             {activeGoals.map((goal) => {
               const cat = getCategoryInfo(goal.category);
               const daysRemaining = getDaysRemaining(goal.targetDate);
