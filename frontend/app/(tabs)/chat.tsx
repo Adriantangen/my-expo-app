@@ -765,13 +765,6 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
     ],
     reflectionQuestions: [],
   },
-    reflectionQuestions: [
-      'Vil du fortelle mer om det?',
-      'Hva tenker du på akkurat nå?',
-      'Er det noe som opptar deg?',
-      'Hvordan har du det egentlig?',
-    ],
-  },
 ];
 
 // Standardsvar når ingen nøkkelord matches - mer varierte og naturlige
