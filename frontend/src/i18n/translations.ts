@@ -591,6 +591,23 @@ export const translations = {
     iUnderstand: "Jeg forstår",
     importantInfo: "Viktig informasjon",
     
+    // Background music
+    chooseBackgroundMusic: "Velg bakgrunnsmusikk",
+    rain: "Regn",
+    ocean: "Hav",
+    forest: "Skog",
+    birds: "Fugler",
+    fireplace: "Peisild",
+    wind: "Vind",
+    thunderstorm: "Tordenvær",
+    river: "Elv",
+    nightSounds: "Nattelyder",
+    piano: "Piano",
+    guitar: "Gitar",
+    meditation: "Meditasjon",
+    stopMusic: "Stopp musikk",
+    nowPlaying: "Spiller nå",
+    
     // Understanding section
     understanding: "Forståelse",
     learnShort: "Forståelse",
