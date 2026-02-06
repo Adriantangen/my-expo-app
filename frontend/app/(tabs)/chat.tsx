@@ -638,21 +638,22 @@ const RESPONSE_PATTERNS: ResponsePattern[] = [
     reflectionQuestions: [
       'Hva tror du bidro til at dagen ble så fin?',
       'Er det noe du vil ta med deg fra denne dagen?',
-  // ============ IKKE HAR DET BRA ============
-  {
-    keywords: ['ikke har det bra', 'har det ikke bra', 'ikke så bra', 'ikke bra', 'har det dårlig', 'ikke så fint', 'ikke helt bra', 'kunne vært bedre', 'ikke topp', 'ikke så greit', 'sliter litt', 'tung periode', 'vanskelig periode', 'går ikke så bra', 'ikke så greit'],
-    responses: [
-      'Det var ikke godt å høre. Vet du hvorfor?',
-      'Det er jeg lei for å høre. Vil du fortelle mer?',
-      'Takk for at du deler det med meg. Hva tror du det handler om?',
-      'Det høres tungt ut. Vet du hva som gjør at du føler det sånn?',
-      'Jeg hører deg. Har du noen tanker om hvorfor?',
-      'Det er ikke alltid lett. Vet du hva som tynger deg mest?',
-    ],
-    reflectionQuestions: [],
-  },
       'Hvem ville du delt denne gode følelsen med?',
     ],
+  },
+  // ============ IKKE HAR DET BRA ============
+  {
+    keywords: ['ikke har det bra', 'har det ikke bra', 'ikke så bra', 'ikke bra', 'har det dårlig', 'ikke så fint', 'ikke helt bra', 'kunne vært bedre', 'ikke topp', 'ikke så greit', 'sliter litt', 'tung periode', 'vanskelig periode', 'går ikke så bra', 'ikke videre', 'litt ned', 'litt nede', 'ikke på topp', 'under pari', 'ganske dårlig', 'føler meg ikke bra', 'ikke hundre', 'ikke helt hundre'],
+    responses: [
+      'Takk for at du deler dette. Vet du hva som gjør at du ikke har det bra?',
+      'Det var ikke godt å høre. Vet du hvorfor du føler det sånn?',
+      'Det er jeg lei for å høre. Vil du fortelle mer om hva som skjer?',
+      'Takk for at du er ærlig med meg. Hva tror du det handler om?',
+      'Det høres tungt ut. Har du noen tanker om hva som tynger deg?',
+      'Jeg hører deg. Er det noe spesielt som har skjedd?',
+      'Det er ikke alltid lett. Vet du hva som påvirker deg mest akkurat nå?',
+    ],
+    reflectionQuestions: [],
   },
   // ============ GREIT / NØYTRAL ============
   {
