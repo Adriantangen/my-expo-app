@@ -40,6 +40,8 @@ export default function SettingsScreen() {
   const [showAvatarPicker, setShowAvatarPicker] = useState(false);
   const [showGenderPicker, setShowGenderPicker] = useState(false);
   const [showAgeInput, setShowAgeInput] = useState(false);
+  const [showNameInput, setShowNameInput] = useState(false);
+  const [newName, setNewName] = useState('');
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const [notificationsEnabled, setNotificationsEnabled] = useState(false);
   const [gender, setGender] = useState<string | null>(null);
