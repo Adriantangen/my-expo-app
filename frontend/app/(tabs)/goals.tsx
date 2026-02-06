@@ -505,7 +505,7 @@ export default function GoalsScreen() {
         {/* Completed Goals */}
         {completedGoals.length > 0 && (
           <View style={styles.section}>
-            <Text style={styles.sectionTitle}>Fullførte mål ({completedGoals.length})</Text>
+            <Text style={styles.sectionTitle}>{t('completedGoals') || 'Completed goals'} ({completedGoals.length})</Text>
             {completedGoals.map((goal) => {
               const cat = getCategoryInfo(goal.category);
               return (
