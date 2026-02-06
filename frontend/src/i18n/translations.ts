@@ -96,6 +96,27 @@ export const translations = {
     myNotes: "Mine notater",
     settings: "Innstillinger",
     
+    // Goals
+    myGoals: "Mine Mål",
+    setAndTrackGoals: "Sett og følg opp målene dine",
+    all: "Alle",
+    activeGoals: "Aktive mål",
+    completedGoals: "Fullførte mål",
+    noGoalsYet: "Ingen mål ennå",
+    startAddingGoals: "Start med å legge til ditt første mål for å holde deg motivert!",
+    addGoal: "Legg til mål",
+    newGoal: "Nytt mål",
+    goalTitle: "Mål",
+    goalDescription: "Beskrivelse",
+    category: "Kategori",
+    duration: "Varighet",
+    health: "Helse",
+    personal: "Personlig",
+    work: "Jobb",
+    social: "Sosialt",
+    creative: "Kreativt",
+    learning: "Læring",
+    
     // Home
     hi: "Hei",
     howAreYou: "Hvordan har du det i dag?",
