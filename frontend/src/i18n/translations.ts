@@ -629,6 +629,28 @@ export const translations = {
     stopMusic: "Stopp musikk",
     nowPlaying: "Spiller nå",
     
+    // Trophies
+    trophyCollection: "Trofésamling",
+    trophiesEarned: "trofeer opptjent",
+    yourTrophies: "Dine trofeer",
+    lockedTrophies: "Låste trofeer",
+    earned: "Opptjent",
+    
+    // Common
+    save: "Lagre",
+    cancel: "Avbryt",
+    delete: "Slett",
+    edit: "Rediger",
+    done: "Ferdig",
+    close: "Lukk",
+    confirm: "Bekreft",
+    success: "Suksess",
+    error: "Feil",
+    loading: "Laster...",
+    name: "Navn",
+    enterName: "Skriv inn navn",
+    nameUpdated: "Navnet er oppdatert!",
+    
     // Understanding section
     understanding: "Forståelse",
     learnShort: "Forståelse",
