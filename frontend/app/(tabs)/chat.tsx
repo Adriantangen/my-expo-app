@@ -866,7 +866,7 @@ const EMPATHY_PHRASES = [
 // Velkomstmelding
 const WELCOME_MESSAGE: Message = {
   id: 'welcome',
-  text: 'Hei! 👋 Jeg er her for å lytte og stille refleksjonsspørsmål. Du kan skrive fritt om det som er på hjertet ditt. Alt du skriver her slettes når du forlater chatten - dette er et trygt rom bare for deg.',
+  text: '', // Will be set dynamically with translation
   isUser: false,
   timestamp: new Date(),
 };
@@ -874,10 +874,21 @@ const WELCOME_MESSAGE: Message = {
 export default function ChatScreen() {
   const { t } = useTranslation();
   const scrollViewRef = useRef<ScrollView>(null);
-  const [messages, setMessages] = useState<Message[]>([WELCOME_MESSAGE]);
+  const [messages, setMessages] = useState<Message[]>([]);
   const [inputText, setInputText] = useState('');
   const [isTyping, setIsTyping] = useState(false);
   const [showCrisisModal, setShowCrisisModal] = useState(false);
+
+  // Initialize welcome message with translation
+  useEffect(() => {
+    const welcomeMsg: Message = {
+      id: 'welcome',
+      text: t('chatWelcome'),
+      isUser: false,
+      timestamp: new Date(),
+    };
+    setMessages([welcomeMsg]);
+  }, [t]);
 
   // Auto-scroll til bunnen når nye meldinger kommer
   useEffect(() => {
