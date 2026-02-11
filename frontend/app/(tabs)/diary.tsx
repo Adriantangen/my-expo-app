@@ -1203,7 +1203,7 @@ export default function DiaryScreen() {
             <TouchableOpacity onPress={() => setCurrentView('cover')} style={styles.backButton}>
               <Ionicons name="book-outline" size={24} color="#5D4037" />
             </TouchableOpacity>
-            <Text style={styles.pageTitle}>Min Dagbok</Text>
+            <Text style={styles.pageTitle}>{t('myDiary')}</Text>
             <View style={{ width: 40 }} />
           </View>
 
@@ -1273,7 +1273,7 @@ export default function DiaryScreen() {
             {/* Write button */}
             <TouchableOpacity style={styles.writeButton} onPress={goToWrite}>
               <Ionicons name="pencil" size={22} color="#FFF" />
-              <Text style={styles.writeButtonText}>Skriv nytt innlegg</Text>
+              <Text style={styles.writeButtonText}>{t('writeNewEntry')}</Text>
             </TouchableOpacity>
 
             {/* Recent entries preview */}
@@ -1283,9 +1283,9 @@ export default function DiaryScreen() {
                   style={styles.recentTitleRow}
                   onPress={() => setShowAllEntries(true)}
                 >
-                  <Text style={styles.recentTitle}>Siste innlegg</Text>
+                  <Text style={styles.recentTitle}>{t('latestEntries')}</Text>
                   <View style={styles.seeAllButton}>
-                    <Text style={styles.seeAllText}>Se alle ({entries.length})</Text>
+                    <Text style={styles.seeAllText}>{t('seeAll')} ({entries.length})</Text>
                     <Ionicons name="chevron-forward" size={16} color="#8B4513" />
                   </View>
                 </TouchableOpacity>
@@ -1328,7 +1328,7 @@ export default function DiaryScreen() {
           <View style={styles.allEntriesOverlay}>
             <View style={styles.allEntriesModal}>
               <View style={styles.allEntriesHeader}>
-                <Text style={styles.allEntriesTitle}>Alle innlegg ({entries.length})</Text>
+                <Text style={styles.allEntriesTitle}>{t('allEntries')} ({entries.length})</Text>
                 <TouchableOpacity onPress={() => setShowAllEntries(false)}>
                   <Ionicons name="close" size={24} color="#333" />
                 </TouchableOpacity>
@@ -1341,8 +1341,8 @@ export default function DiaryScreen() {
                 {entries.length === 0 ? (
                   <View style={styles.emptyEntries}>
                     <Ionicons name="book-outline" size={48} color="#A1887F" />
-                    <Text style={styles.emptyEntriesText}>Ingen innlegg ennå</Text>
-                    <Text style={styles.emptyEntriesSubtext}>Start å skrive i dagboken din!</Text>
+                    <Text style={styles.emptyEntriesText}>{t('noEntriesYet')}</Text>
+                    <Text style={styles.emptyEntriesSubtext}>{t('startWritingDiary')}</Text>
                   </View>
                 ) : (
                   entries.map((entry) => {
@@ -1398,7 +1398,7 @@ export default function DiaryScreen() {
             <TouchableOpacity onPress={() => setCurrentView('calendar')} style={styles.backButton}>
               <Ionicons name="chevron-back" size={24} color="#5D4037" />
             </TouchableOpacity>
-            <Text style={styles.pageTitle}>Nytt innlegg</Text>
+            <Text style={styles.pageTitle}>{t('newEntry')}</Text>
             <TouchableOpacity 
               onPress={saveEntry}
               disabled={(!diaryText.trim() && selectedImages.length === 0) || saving}
@@ -1440,7 +1440,7 @@ export default function DiaryScreen() {
 
             {/* Color selection */}
             <View style={styles.colorSection}>
-              <Text style={styles.sectionLabel}>Velg bakgrunnsfarge</Text>
+              <Text style={styles.sectionLabel}>{t('selectBackgroundColor')}</Text>
               <ScrollView horizontal showsHorizontalScrollIndicator={false}>
                 <View style={styles.colorRow}>
                   {ENTRY_COLORS.map((colorOption) => (
@@ -1468,7 +1468,7 @@ export default function DiaryScreen() {
                 style={styles.fontSectionHeader}
                 onPress={() => setShowFontPicker && setShowFontPicker(true)}
               >
-                <Text style={styles.sectionLabel}>Velg skrifttype</Text>
+                <Text style={styles.sectionLabel}>{t('selectFont')}</Text>
                 <Text style={styles.selectedFontLabel}>
                   {FONT_OPTIONS.find(f => f.id === selectedFont)?.name || 'Standard'}
                 </Text>

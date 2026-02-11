@@ -988,7 +988,7 @@ export default function ChatScreen() {
         // Legg til en støttende melding
         const crisisResponse: Message = {
           id: (Date.now() + 1).toString(),
-          text: 'Jeg ser at du har det veldig vanskelig akkurat nå. Det er modige av deg å dele dette. Du fortjener hjelp og støtte. Vennligst snakk med noen som kan hjelpe deg. ❤️',
+          text: t('crisisSupportMessage'),
           isUser: false,
           timestamp: new Date(),
         };
