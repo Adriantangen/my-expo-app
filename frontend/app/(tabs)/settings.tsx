@@ -335,7 +335,7 @@ export default function SettingsScreen() {
 
         {/* Security Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Sikkerhet</Text>
+          <Text style={styles.sectionTitle}>{t('security')}</Text>
           <TouchableOpacity
             style={styles.settingRow}
             onPress={handleLock}
@@ -344,7 +344,7 @@ export default function SettingsScreen() {
               <View style={[styles.settingIcon, { backgroundColor: '#E8F5E9' }]}>
                 <Ionicons name="lock-closed" size={20} color="#4CAF50" />
               </View>
-              <Text style={styles.settingLabel}>Lås appen</Text>
+              <Text style={styles.settingLabel}>{t('lockApp')}</Text>
             </View>
             <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
           </TouchableOpacity>
