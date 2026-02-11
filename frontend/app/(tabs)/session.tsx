@@ -345,11 +345,11 @@ export default function SessionScreen() {
             {/* Mood Description */}
             <View style={styles.moodDescriptionContainer}>
               <Text style={styles.moodDescription}>
-                {moodRating <= 2 ? 'Det er helt greit å ha det vanskelig. Du er modig som er her.' : 
-                 moodRating <= 4 ? 'Du er ikke alene. Små steg teller også.' : 
-                 moodRating <= 6 ? 'En helt vanlig dag - det er også verdifullt.' : 
-                 moodRating <= 8 ? 'Flott! Du har det bra i dag.' : 
-                 'Fantastisk! Nyt denne gode følelsen.'}
+                {moodRating <= 2 ? t('sessionMoodDesc1') : 
+                 moodRating <= 4 ? t('sessionMoodDesc2') : 
+                 moodRating <= 6 ? t('sessionMoodDesc3') : 
+                 moodRating <= 8 ? t('sessionMoodDesc4') : 
+                 t('sessionMoodDesc5')}
               </Text>
             </View>
           </View>
