@@ -131,7 +131,7 @@ export default function SettingsScreen() {
   const handleSaveAge = async () => {
     const ageNum = parseInt(age);
     if (isNaN(ageNum) || ageNum < 1 || ageNum > 150) {
-      Alert.alert('Feil', 'Vennligst skriv inn en gyldig alder');
+      Alert.alert(t('commonError'), t('invalidAge'));
       return;
     }
     setShowAgeInput(false);
