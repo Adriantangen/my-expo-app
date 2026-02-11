@@ -294,7 +294,7 @@ export default function SettingsScreen() {
 
         {/* Appearance Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Utseende</Text>
+          <Text style={styles.sectionTitle}>{t('appearance')}</Text>
           <TouchableOpacity
             style={styles.settingRow}
             onPress={() => setShowBackgroundPicker(true)}
