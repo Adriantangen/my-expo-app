@@ -3382,6 +3382,157 @@ export const translations = {
     personalGrowth: "Persönliche Entwicklung",
     lifeYes: "Ja",
     lifeNo: "Nein",
+    
+    // Life area questions
+    lifeStatus: "Status",
+    lifeWorkplace: "Wo arbeitest du?",
+    lifeWorkplacePlaceholder: "Arbeitsplatz eingeben...",
+    lifeSatisfied: "Bist du zufrieden?",
+    lifeFutureGoals: "Wie sieht dieser Lebensbereich in 5 Jahren aus?",
+    lifeFuturePlaceholder: "Beschreibe deine Zukunft...",
+    
+    // Work questions
+    workSatisfiedQuestion: "Bist du mit deiner Karrieresituation zufrieden?",
+    
+    // Relationship questions and labels
+    relationStatusLabel: "Beziehungsstatus",
+    livingSituationLabel: "Wohnsituation",
+    relationSatisfiedQuestion: "Bist du mit deinen engen Beziehungen zufrieden?",
+    
+    // Health questions and labels
+    healthPhysicalLabel: "Körperliche Gesundheit",
+    healthExerciseLabel: "Trainingsgewohnheiten",
+    healthSleepLabel: "Schlafqualität",
+    
+    // Finance questions and labels
+    financeSituationLabel: "Finanzielle Situation",
+    financeSavingQuestion: "Sparst du regelmäßig Geld?",
+    financeDebtLabel: "Schuldensituation",
+    
+    // Social questions and labels
+    socialFrequencyLabel: "Wie oft triffst du Freunde?",
+    socialQualityLabel: "Qualität der Freundschaften",
+    socialSatisfiedQuestion: "Bist du mit deinem sozialen Leben zufrieden?",
+    
+    // Hobby questions and labels
+    hobbyTimeLabel: "Zeit für Hobbys",
+    
+    // Spirituality questions and labels
+    spiritPracticeLabel: "Spirituelle/bedeutungsvolle Praxis",
+    
+    // Work status options
+    workFullTime: "Vollzeitbeschäftigt",
+    workPartTime: "Teilzeitbeschäftigt",
+    workFreelance: "Freiberufler",
+    workStudent: "Student",
+    workJobSeeking: "Arbeitssuchend",
+    workFurloughed: "Beurlaubt",
+    workRetired: "Im Ruhestand",
+    workOther: "Andere",
+    
+    // Relationship status options
+    relationSingle: "Single",
+    relationInRelationship: "In einer Beziehung",
+    relationCohabiting: "Zusammenlebend",
+    relationMarried: "Verheiratet",
+    relationEngaged: "Verlobt",
+    relationDivorced: "Geschieden",
+    relationWidowed: "Verwitwet",
+    relationComplicated: "Es ist kompliziert",
+    
+    // Living situation options
+    livingAlone: "Allein lebend",
+    livingPartner: "Mit Partner lebend",
+    livingFamily: "Mit Familie lebend",
+    livingFriends: "Mit Freunden lebend",
+    livingParents: "Mit Eltern lebend",
+    
+    // Health options
+    healthVeryGood: "Sehr gut",
+    healthGood: "Gut",
+    healthMedium: "Mittel",
+    healthCouldBeBetter: "Könnte besser sein",
+    healthStruggling: "Kämpfend",
+    
+    // Exercise options
+    exerciseDaily: "Tägliches Training",
+    exerciseMultipleWeek: "Mehrmals pro Woche",
+    exerciseWeekly: "Wöchentlich",
+    exerciseSometimes: "Manchmal",
+    exerciseRarely: "Selten",
+    exerciseNever: "Nie",
+    
+    // Sleep options
+    sleepVeryWell: "Schlafe sehr gut",
+    sleepWell: "Schlafe gut",
+    sleepOk: "Schlafe okay",
+    sleepBadly: "Schlafe schlecht",
+    sleepStruggling: "Schlafprobleme",
+    
+    // Finance options
+    financeVeryGood: "Sehr gut",
+    financeGood: "Gut",
+    financeStable: "Stabil",
+    financeTight: "Knapp",
+    financeDifficult: "Schwierig",
+    
+    // Debt options
+    debtNone: "Keine Schulden",
+    debtMortgageOnly: "Nur Hypothek",
+    debtSome: "Einige Schulden",
+    debtPayingOff: "Abbezahlen",
+    debtStruggling: "Schuldenprobleme",
+    
+    // Social frequency options
+    socialMultipleWeek: "Mehrmals pro Woche",
+    socialWeekly: "Wöchentlich",
+    socialFewTimesMonth: "Ein paar Mal im Monat",
+    socialMonthly: "Monatlich",
+    socialRarely: "Selten",
+    
+    // Friendship quality options
+    friendsManyClose: "Viele enge Freunde",
+    friendsSomeGood: "Einige gute Freunde",
+    friendsFewGood: "Wenige aber gute Freunde",
+    friendsWantMore: "Möchte mehr Freunde",
+    friendsLonely: "Fühle mich einsam",
+    
+    // Hobby time options
+    hobbyLotsTime: "Viel Zeit",
+    hobbyEnoughTime: "Genug Zeit",
+    hobbyMoreTime: "Könnte mehr Zeit haben",
+    hobbyLittleTime: "Wenig Zeit",
+    hobbyNoTime: "Keine Zeit",
+    hobbyActivitiesQuestion: "Was machst du gerne in deiner Freizeit?",
+    hobbyActivitiesPlaceholder: "Z.B. lesen, trainieren, spielen...",
+    hobbyEnoughTimeQuestion: "Verbringst du genug Zeit mit Dingen, die du magst?",
+    
+    // Spirituality options
+    spiritMeditation: "Meditation",
+    spiritReligion: "Religion/Glaube",
+    spiritYoga: "Yoga",
+    spiritNature: "Natur",
+    spiritArt: "Kunst/Kreativität",
+    spiritNone: "Keine bestimmte",
+    spiritFrequencyQuestion: "Wie oft?",
+    spiritDaily: "Täglich",
+    spiritMultipleWeek: "Mehrmals pro Woche",
+    spiritWeekly: "Wöchentlich",
+    spiritSometimes: "Manchmal",
+    spiritRarely: "Selten",
+    spiritMeaningQuestion: "Fühlst du, dass das Leben einen Sinn hat?",
+    
+    // Personal growth options
+    growthLearningQuestion: "Lernst du neue Dinge?",
+    growthAlways: "Ja, ständig",
+    growthOften: "Ja, oft",
+    growthSometimes: "Manchmal",
+    growthRarely: "Selten",
+    growthNo: "Nein",
+    growthTherapyQuestion: "Gehst du zur Therapie oder Coaching?",
+    growthReadingQuestion: "Liest du Bücher/Artikel zur Selbstverbesserung?",
+    growthReadRegularly: "Ja, regelmäßig",
+    growthReadSometimes: "Ja, manchmal",
   },
 
   fr: {
