@@ -8007,6 +8007,21 @@ export const translations = {
     moodOkay: "W porządku",
     moodSad: "Smutny",
     moodAnxious: "Niespokojny",
+    
+    // Diary UI labels
+    fontType: "Czcionka",
+    fontSize: "Rozmiar czcionki",
+    titlePosition: "Pozycja tytułu",
+    pattern: "Wzór",
+    decoration: "Dekoracja",
+    coverColor: "Kolor",
+    frameStyle: "Ramka",
+    customizeDiary: "Dostosuj dziennik",
+    addImages: "Dodaj zdjęcia",
+    gallery: "Galeria",
+    camera: "Aparat",
+    selectBackgroundColor: "Wybierz kolor tła",
+    selectFont: "Wybierz czcionkę",
   },
 
   sv: {
