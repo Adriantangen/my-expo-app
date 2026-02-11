@@ -873,12 +873,15 @@ const WELCOME_MESSAGE: Message = {
 };
 
 export default function ChatScreen() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const scrollViewRef = useRef<ScrollView>(null);
   const [messages, setMessages] = useState<Message[]>([]);
   const [inputText, setInputText] = useState('');
   const [isTyping, setIsTyping] = useState(false);
   const [showCrisisModal, setShowCrisisModal] = useState(false);
+  
+  // Get chat responses for current language
+  const chatData = getChatResponses(i18n.language);
 
   // Initialize welcome message with translation
   useEffect(() => {
@@ -898,16 +901,16 @@ export default function ChatScreen() {
     }, 100);
   }, [messages]);
 
-  // Sjekk om teksten inneholder krise-nøkkelord
+  // Sjekk om teksten inneholder krise-nøkkelord (bruker språk-spesifikke nøkkelord)
   const checkForCrisis = (text: string): boolean => {
     const lowerText = text.toLowerCase();
-    return CRISIS_KEYWORDS.some(keyword => lowerText.includes(keyword));
+    return chatData.crisisKeywords.some(keyword => lowerText.includes(keyword));
   };
 
-  const findMatchingPattern = (text: string): ResponsePattern | null => {
+  const findMatchingPattern = (text: string) => {
     const lowerText = text.toLowerCase();
     
-    for (const pattern of RESPONSE_PATTERNS) {
+    for (const pattern of chatData.responsePatterns) {
       for (const keyword of pattern.keywords) {
         if (lowerText.includes(keyword)) {
           return pattern;
@@ -946,13 +949,13 @@ export default function ChatScreen() {
       return response;
     } else {
       // Default - velg respons og fjern eventuelle spørsmål
-      let response = getRandomItem(DEFAULT_RESPONSES);
+      let response = getRandomItem(chatData.defaultResponses);
       const sentences = response.split(/(?<=[.!?])\s+/);
       const statementsOnly = sentences.filter(s => !s.trim().endsWith('?'));
       response = statementsOnly.join(' ').trim();
       
       // Velg ETT spørsmål
-      const question = getRandomItem(DEFAULT_QUESTIONS);
+      const question = getRandomItem(chatData.defaultQuestions);
       
       if (response.length > 0) {
         return `${response}\n\n💭 ${question}`;
