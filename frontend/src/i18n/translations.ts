@@ -5143,6 +5143,43 @@ export const translations = {
     // Feelings
     peaceful: "مسالم",
     afraid: "خائف",
+    
+    // === SETTINGS SCREEN ===
+    appearance: "المظهر",
+    backgroundImage: "صورة الخلفية",
+    selectBackground: "اختر الخلفية",
+    backgroundSummer: "الصيف",
+    backgroundAutumn: "الخريف",
+    backgroundWinter: "الشتاء",
+    backgroundSpring: "الربيع",
+    security: "الأمان",
+    lockApp: "قفل التطبيق",
+    privacyMessage: "جميع البيانات مخزنة محلياً فقط على جهازك. لا يتم إرسال أي معلومات إلى الخوادم.",
+    backup: "النسخ الاحتياطي",
+    backupRestore: "النسخ الاحتياطي والاستعادة",
+    backupSubtext: "احفظ يومياتك في السحابة",
+    deleteAllData: "حذف جميع البيانات",
+    deleteAllDataConfirm: "هل أنت متأكد من حذف جميع البيانات؟ لا يمكن التراجع عن هذا الإجراء.",
+    delete: "حذف",
+    years: "سنوات",
+    setAge: "تحديد العمر",
+    invalidAge: "يرجى إدخال عمر صحيح",
+    enterName: "أدخل الاسم",
+    nameUpdated: "تم تحديث الاسم!",
+    success: "نجاح",
+    
+    // === LIFE AREAS SCREEN ===
+    lifeOverview: "مجالات الحياة",
+    lifeSubtitle: "تتبع مختلف مجالات حياتك",
+    notYetAnswered: "لم يتم الإجابة بعد",
+    edit: "تعديل",
+    relationships: "العلاقات",
+    finances: "المالية",
+    hobbies: "الهوايات",
+    spirituality: "الروحانية",
+    personalGrowth: "النمو الشخصي",
+    lifeYes: "نعم",
+    lifeNo: "لا",
   },
 
   pl: {
