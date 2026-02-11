@@ -1070,16 +1070,16 @@ export default function ChatScreen() {
             <Text style={styles.callButtonText}>{t('crisisCallNow')}</Text>
           </TouchableOpacity>
           
-          <Text style={styles.otherResources}>Andre ressurser:</Text>
-          <Text style={styles.resourceItem}>• Kirkens SOS: 22 40 00 40</Text>
-          <Text style={styles.resourceItem}>• Røde Kors: 800 33 321</Text>
-          <Text style={styles.resourceItem}>• Alarmtelefonen for barn: 116 111</Text>
+          <Text style={styles.otherResources}>{t('crisisOtherResources')}</Text>
+          <Text style={styles.resourceItem}>• {t('crisisKirkensSOS')}</Text>
+          <Text style={styles.resourceItem}>• {t('crisisRodeKors')}</Text>
+          <Text style={styles.resourceItem}>• {t('crisisBarnetelefon')}</Text>
           
           <TouchableOpacity 
             style={styles.closeModalButton}
             onPress={() => setShowCrisisModal(false)}
           >
-            <Text style={styles.closeModalText}>Lukk</Text>
+            <Text style={styles.closeModalText}>{t('crisisClose')}</Text>
           </TouchableOpacity>
         </View>
       </View>
