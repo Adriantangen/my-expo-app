@@ -155,18 +155,18 @@ export default function SettingsScreen() {
 
   const handleResetData = () => {
     if (Platform.OS === 'web') {
-      if (window.confirm('Er du sikker på at du vil slette all data? Dette kan ikke angres.')) {
+      if (window.confirm(t('deleteAllDataConfirm'))) {
         resetAllData();
         router.replace('/local-auth/setup');
       }
     } else {
       Alert.alert(
-        'Slett all data',
-        'Er du sikker på at du vil slette all data? Dette kan ikke angres.',
+        t('deleteAllData'),
+        t('deleteAllDataConfirm'),
         [
-          { text: 'Avbryt', style: 'cancel' },
+          { text: t('cancel'), style: 'cancel' },
           {
-            text: 'Slett',
+            text: t('delete'),
             style: 'destructive',
             onPress: async () => {
               await resetAllData();
