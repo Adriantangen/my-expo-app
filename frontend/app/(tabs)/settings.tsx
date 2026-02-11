@@ -352,18 +352,18 @@ export default function SettingsScreen() {
 
         {/* Privacy Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{t('privacy') || 'Personvern'}</Text>
+          <Text style={styles.sectionTitle}>{t('privacy')}</Text>
           <View style={styles.privacyCard}>
             <Ionicons name="shield-checkmark" size={24} color={colors.accent.primary} />
             <Text style={styles.privacyText}>
-              All data lagres kun lokalt på din enhet. Ingen informasjon sendes til servere.
+              {t('privacyMessage')}
             </Text>
           </View>
         </View>
 
         {/* Backup Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Sikkerhetskopi</Text>
+          <Text style={styles.sectionTitle}>{t('backup')}</Text>
           <TouchableOpacity
             style={styles.settingRow}
             onPress={() => router.push('/backup')}
@@ -373,8 +373,8 @@ export default function SettingsScreen() {
                 <Ionicons name="cloud-upload-outline" size={20} color="#2196F3" />
               </View>
               <View>
-                <Text style={styles.settingLabel}>Backup & Gjenopprett</Text>
-                <Text style={styles.settingSubLabel}>Lagre dagboken din i skyen</Text>
+                <Text style={styles.settingLabel}>{t('backupRestore')}</Text>
+                <Text style={styles.settingSubLabel}>{t('backupSubtext')}</Text>
               </View>
             </View>
             <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
@@ -384,7 +384,7 @@ export default function SettingsScreen() {
         {/* Reset Data */}
         <TouchableOpacity style={styles.logoutButton} onPress={handleResetData}>
           <Ionicons name="trash-outline" size={22} color={colors.status.error} />
-          <Text style={styles.logoutText}>Slett all data</Text>
+          <Text style={styles.logoutText}>{t('deleteAllData')}</Text>
         </TouchableOpacity>
 
         <Text style={styles.version}>Mindary v1.0.0</Text>
