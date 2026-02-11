@@ -580,7 +580,7 @@ export default function SettingsScreen() {
               <View style={styles.ageInputContainer}>
                 <TextInput
                   style={styles.ageInput}
-                  placeholder="Alder"
+                  placeholder={t('age')}
                   placeholderTextColor={colors.text.tertiary}
                   value={age}
                   onChangeText={setAge}
@@ -588,14 +588,14 @@ export default function SettingsScreen() {
                   autoFocus
                   maxLength={3}
                 />
-                <Text style={styles.ageLabel}>år</Text>
+                <Text style={styles.ageLabel}>{t('years')}</Text>
               </View>
               <TouchableOpacity
                 style={[styles.saveAgeButton, !age && styles.sendButtonDisabled]}
                 onPress={handleSaveAge}
                 disabled={!age}
               >
-                <Text style={styles.sendButtonText}>Lagre</Text>
+                <Text style={styles.sendButtonText}>{t('save')}</Text>
               </TouchableOpacity>
             </View>
           </TouchableOpacity>
