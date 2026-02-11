@@ -5667,6 +5667,21 @@ export const translations = {
     moodOkay: "Regular",
     moodSad: "Triste",
     moodAnxious: "Ansioso",
+    
+    // Diary UI labels
+    fontType: "Fuente",
+    fontSize: "Tamaño de fuente",
+    titlePosition: "Posición del título",
+    pattern: "Patrón",
+    decoration: "Decoración",
+    coverColor: "Color",
+    frameStyle: "Marco",
+    customizeDiary: "Personalizar diario",
+    addImages: "Añadir imágenes",
+    gallery: "Galería",
+    camera: "Cámara",
+    selectBackgroundColor: "Seleccionar color de fondo",
+    selectFont: "Seleccionar fuente",
   },
 
   ru: {
