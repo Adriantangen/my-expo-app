@@ -6042,6 +6042,43 @@ export const translations = {
     // Feelings
     peaceful: "Fridfull",
     afraid: "Rädd",
+    
+    // === SETTINGS SCREEN ===
+    appearance: "Utseende",
+    backgroundImage: "Bakgrundsbild",
+    selectBackground: "Välj bakgrund",
+    backgroundSummer: "Sommar",
+    backgroundAutumn: "Höst",
+    backgroundWinter: "Vinter",
+    backgroundSpring: "Vår",
+    security: "Säkerhet",
+    lockApp: "Lås appen",
+    privacyMessage: "All data lagras endast lokalt på din enhet. Ingen information skickas till servrar.",
+    backup: "Säkerhetskopia",
+    backupRestore: "Säkerhetskopia & Återställning",
+    backupSubtext: "Spara din dagbok i molnet",
+    deleteAllData: "Radera all data",
+    deleteAllDataConfirm: "Är du säker på att du vill radera all data? Detta kan inte ångras.",
+    delete: "Radera",
+    years: "år",
+    setAge: "Ange ålder",
+    invalidAge: "Vänligen ange en giltig ålder",
+    enterName: "Ange namn",
+    nameUpdated: "Namnet har uppdaterats!",
+    success: "Lyckat",
+    
+    // === LIFE AREAS SCREEN ===
+    lifeOverview: "Livsområden",
+    lifeSubtitle: "Håll koll på olika områden i ditt liv",
+    notYetAnswered: "Inte besvarad ännu",
+    edit: "Redigera",
+    relationships: "Relationer",
+    finances: "Ekonomi",
+    hobbies: "Hobbyer",
+    spirituality: "Andlighet",
+    personalGrowth: "Personlig utveckling",
+    lifeYes: "Ja",
+    lifeNo: "Nej",
   },
 
   da: {
