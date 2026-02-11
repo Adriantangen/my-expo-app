@@ -206,81 +206,81 @@ const COVER_DECORATIONS = [
   { id: 'textFlower', nameKey: 'decoFlowerText', type: 'text', value: '✿' },
 ];
 
-// Background colors for entries
+// Background colors for entries (using translation keys)
 const ENTRY_COLORS = [
-  { id: 'cream', color: '#FFFEF9', name: 'Krem' },
-  { id: 'rose', color: '#FFF0F3', name: 'Rosa' },
-  { id: 'lavender', color: '#F3F0FF', name: 'Lavendel' },
-  { id: 'mint', color: '#F0FFF4', name: 'Mynte' },
-  { id: 'peach', color: '#FFF5EB', name: 'Fersken' },
-  { id: 'sky', color: '#F0F8FF', name: 'Himmel' },
-  { id: 'butter', color: '#FFFDE7', name: 'Smør' },
-  { id: 'blush', color: '#FCE4EC', name: 'Blush' },
+  { id: 'cream', color: '#FFFEF9', nameKey: 'colorCream' },
+  { id: 'rose', color: '#FFF0F3', nameKey: 'colorRose' },
+  { id: 'lavender', color: '#F3F0FF', nameKey: 'colorLavender' },
+  { id: 'mint', color: '#F0FFF4', nameKey: 'colorMint' },
+  { id: 'peach', color: '#FFF5EB', nameKey: 'colorPeach' },
+  { id: 'sky', color: '#F0F8FF', nameKey: 'colorSky' },
+  { id: 'butter', color: '#FFFDE7', nameKey: 'colorButter' },
+  { id: 'blush', color: '#FCE4EC', nameKey: 'colorBlush' },
 ];
 
-// Font options for diary entries
+// Font options for diary entries (using translation keys)
 const FONT_OPTIONS = [
   // Standard & Clean
-  { id: 'default', name: 'Standard', fontFamily: undefined, style: 'normal', preview: 'Aa' },
-  { id: 'system', name: 'System', fontFamily: Platform.OS === 'ios' ? 'San Francisco' : 'Roboto', style: 'normal', preview: 'Aa' },
+  { id: 'default', nameKey: 'fontDefault', fontFamily: undefined, style: 'normal', preview: 'Aa' },
+  { id: 'system', nameKey: 'fontSystem', fontFamily: Platform.OS === 'ios' ? 'San Francisco' : 'Roboto', style: 'normal', preview: 'Aa' },
   
   // Handwritten & Fun (same as Home page title)
-  { id: 'amatic', name: 'Amatic', fontFamily: 'AmaticSC_700Bold', style: 'normal', preview: 'Aa' },
+  { id: 'amatic', nameKey: 'fontAmatic', fontFamily: 'AmaticSC_700Bold', style: 'normal', preview: 'Aa' },
   
   // Elegant & Classic
-  { id: 'serif', name: 'Elegant', fontFamily: 'serif', style: 'normal', preview: 'Aa' },
-  { id: 'georgia', name: 'Georgia', fontFamily: Platform.OS === 'ios' ? 'Georgia' : 'serif', style: 'normal', preview: 'Aa' },
-  { id: 'times', name: 'Times', fontFamily: Platform.OS === 'ios' ? 'Times New Roman' : 'serif', style: 'normal', preview: 'Aa' },
-  { id: 'palatino', name: 'Palatino', fontFamily: Platform.OS === 'ios' ? 'Palatino' : 'serif', style: 'normal', preview: 'Aa' },
-  { id: 'baskerville', name: 'Baskerville', fontFamily: Platform.OS === 'ios' ? 'Baskerville' : 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'serif', nameKey: 'fontElegant', fontFamily: 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'georgia', nameKey: 'fontGeorgia', fontFamily: Platform.OS === 'ios' ? 'Georgia' : 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'times', nameKey: 'fontTimes', fontFamily: Platform.OS === 'ios' ? 'Times New Roman' : 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'palatino', nameKey: 'fontPalatino', fontFamily: Platform.OS === 'ios' ? 'Palatino' : 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'baskerville', nameKey: 'fontBaskerville', fontFamily: Platform.OS === 'ios' ? 'Baskerville' : 'serif', style: 'normal', preview: 'Aa' },
   
   // Handwriting & Script
-  { id: 'cursive', name: 'Håndskrift', fontFamily: Platform.OS === 'ios' ? 'Snell Roundhand' : 'cursive', style: 'italic', preview: 'Aa' },
-  { id: 'noteworthy', name: 'Notat', fontFamily: Platform.OS === 'ios' ? 'Noteworthy' : 'cursive', style: 'normal', preview: 'Aa' },
-  { id: 'marker', name: 'Tusj', fontFamily: Platform.OS === 'ios' ? 'Marker Felt' : 'cursive', style: 'normal', preview: 'Aa' },
-  { id: 'chalkboard', name: 'Kritt', fontFamily: Platform.OS === 'ios' ? 'Chalkboard SE' : 'cursive', style: 'normal', preview: 'Aa' },
+  { id: 'cursive', nameKey: 'fontHandwriting', fontFamily: Platform.OS === 'ios' ? 'Snell Roundhand' : 'cursive', style: 'italic', preview: 'Aa' },
+  { id: 'noteworthy', nameKey: 'fontNote', fontFamily: Platform.OS === 'ios' ? 'Noteworthy' : 'cursive', style: 'normal', preview: 'Aa' },
+  { id: 'marker', nameKey: 'fontMarker', fontFamily: Platform.OS === 'ios' ? 'Marker Felt' : 'cursive', style: 'normal', preview: 'Aa' },
+  { id: 'chalkboard', nameKey: 'fontChalk', fontFamily: Platform.OS === 'ios' ? 'Chalkboard SE' : 'cursive', style: 'normal', preview: 'Aa' },
   
   // Modern & Technical
-  { id: 'monospace', name: 'Maskinskrift', fontFamily: 'monospace', style: 'normal', preview: 'Aa' },
-  { id: 'courier', name: 'Courier', fontFamily: Platform.OS === 'ios' ? 'Courier New' : 'monospace', style: 'normal', preview: 'Aa' },
-  { id: 'menlo', name: 'Kode', fontFamily: Platform.OS === 'ios' ? 'Menlo' : 'monospace', style: 'normal', preview: 'Aa' },
+  { id: 'monospace', nameKey: 'fontTypewriter', fontFamily: 'monospace', style: 'normal', preview: 'Aa' },
+  { id: 'courier', nameKey: 'fontCourier', fontFamily: Platform.OS === 'ios' ? 'Courier New' : 'monospace', style: 'normal', preview: 'Aa' },
+  { id: 'menlo', nameKey: 'fontCode', fontFamily: Platform.OS === 'ios' ? 'Menlo' : 'monospace', style: 'normal', preview: 'Aa' },
   
   // Fun & Rounded
-  { id: 'avenir', name: 'Avrundet', fontFamily: Platform.OS === 'ios' ? 'Avenir Next' : 'sans-serif', style: 'normal', preview: 'Aa' },
-  { id: 'futura', name: 'Futura', fontFamily: Platform.OS === 'ios' ? 'Futura' : 'sans-serif', style: 'normal', preview: 'Aa' },
-  { id: 'trebuchet', name: 'Trebuchet', fontFamily: Platform.OS === 'ios' ? 'Trebuchet MS' : 'sans-serif', style: 'normal', preview: 'Aa' },
+  { id: 'avenir', nameKey: 'fontRounded', fontFamily: Platform.OS === 'ios' ? 'Avenir Next' : 'sans-serif', style: 'normal', preview: 'Aa' },
+  { id: 'futura', nameKey: 'fontFutura', fontFamily: Platform.OS === 'ios' ? 'Futura' : 'sans-serif', style: 'normal', preview: 'Aa' },
+  { id: 'trebuchet', nameKey: 'fontTrebuchet', fontFamily: Platform.OS === 'ios' ? 'Trebuchet MS' : 'sans-serif', style: 'normal', preview: 'Aa' },
   
   // Decorative
-  { id: 'copperplate', name: 'Gravør', fontFamily: Platform.OS === 'ios' ? 'Copperplate' : 'serif', style: 'normal', preview: 'Aa' },
-  { id: 'didot', name: 'Didot', fontFamily: Platform.OS === 'ios' ? 'Didot' : 'serif', style: 'italic', preview: 'Aa' },
-  { id: 'papyrus', name: 'Papyrus', fontFamily: Platform.OS === 'ios' ? 'Papyrus' : 'fantasy', style: 'normal', preview: 'Aa' },
+  { id: 'copperplate', nameKey: 'fontEngraver', fontFamily: Platform.OS === 'ios' ? 'Copperplate' : 'serif', style: 'normal', preview: 'Aa' },
+  { id: 'didot', nameKey: 'fontDidot', fontFamily: Platform.OS === 'ios' ? 'Didot' : 'serif', style: 'italic', preview: 'Aa' },
+  { id: 'papyrus', nameKey: 'fontPapyrus', fontFamily: Platform.OS === 'ios' ? 'Papyrus' : 'fantasy', style: 'normal', preview: 'Aa' },
 ];
 
-// Font size options for cover title
+// Font size options for cover title (using translation keys)
 const FONT_SIZE_OPTIONS = [
-  { id: 'xs', name: 'Mini', size: 18 },
-  { id: 'sm', name: 'Liten', size: 22 },
-  { id: 'md', name: 'Medium', size: 28 },
-  { id: 'lg', name: 'Stor', size: 34 },
-  { id: 'xl', name: 'Ekstra stor', size: 42 },
-  { id: 'xxl', name: 'Mega', size: 52 },
+  { id: 'xs', nameKey: 'sizeMini', size: 18 },
+  { id: 'sm', nameKey: 'sizeSmall', size: 22 },
+  { id: 'md', nameKey: 'sizeMedium', size: 28 },
+  { id: 'lg', nameKey: 'sizeLarge', size: 34 },
+  { id: 'xl', nameKey: 'sizeExtraLarge', size: 42 },
+  { id: 'xxl', nameKey: 'sizeMega', size: 52 },
 ];
 
-// Title position options for cover
+// Title position options for cover (using translation keys)
 const TITLE_POSITION_OPTIONS = [
-  { id: 'top', name: 'Øverst', icon: 'arrow-up' },
-  { id: 'center', name: 'Midtstilt', icon: 'remove' },
-  { id: 'bottom', name: 'Nederst', icon: 'arrow-down' },
+  { id: 'top', nameKey: 'positionTop', icon: 'arrow-up' },
+  { id: 'center', nameKey: 'positionCenter', icon: 'remove' },
+  { id: 'bottom', nameKey: 'positionBottom', icon: 'arrow-down' },
 ];
 
-// Mood options
+// Mood options (using translation keys)
 const MOODS = [
-  { id: 'amazing', emoji: '🌟', label: 'Fantastisk' },
-  { id: 'happy', emoji: '😊', label: 'Glad' },
-  { id: 'good', emoji: '🙂', label: 'Bra' },
-  { id: 'okay', emoji: '😐', label: 'Greit' },
-  { id: 'sad', emoji: '😔', label: 'Trist' },
-  { id: 'anxious', emoji: '😰', label: 'Urolig' },
+  { id: 'amazing', emoji: '🌟', labelKey: 'moodAmazing' },
+  { id: 'happy', emoji: '😊', labelKey: 'moodHappy' },
+  { id: 'good', emoji: '🙂', labelKey: 'moodGood' },
+  { id: 'okay', emoji: '😐', labelKey: 'moodOkay' },
+  { id: 'sad', emoji: '😔', labelKey: 'moodSad' },
+  { id: 'anxious', emoji: '😰', labelKey: 'moodAnxious' },
 ];
 
 type ViewState = 'cover' | 'calendar' | 'write' | 'view';
