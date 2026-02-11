@@ -1299,6 +1299,165 @@ export const translations = {
     gamesBackToCategories: "Tilbake til kategorier",
     gamesQuestions: "spørsmål",
     gamesPlay: "Spill",
+    
+    // === SETTINGS SCREEN ===
+    appearance: "Utseende",
+    backgroundImage: "Bakgrunnsbilde",
+    selectBackground: "Velg bakgrunn",
+    backgroundSummer: "Sommer",
+    backgroundAutumn: "Høst",
+    backgroundWinter: "Vinter",
+    backgroundSpring: "Vår",
+    security: "Sikkerhet",
+    lockApp: "Lås appen",
+    privacyMessage: "All data lagres kun lokalt på din enhet. Ingen informasjon sendes til servere.",
+    backup: "Sikkerhetskopi",
+    backupRestore: "Backup & Gjenopprett",
+    backupSubtext: "Lagre dagboken din i skyen",
+    deleteAllData: "Slett all data",
+    deleteAllDataConfirm: "Er du sikker på at du vil slette all data? Dette kan ikke angres.",
+    delete: "Slett",
+    years: "år",
+    setAge: "Angi alder",
+    invalidAge: "Vennligst skriv inn en gyldig alder",
+    enterName: "Skriv inn navn",
+    nameUpdated: "Navnet er oppdatert!",
+    success: "Suksess",
+    
+    // === LIFE AREAS SCREEN ===
+    lifeOverview: "Livsområder",
+    lifeSubtitle: "Hold oversikt over ulike områder i livet ditt",
+    notYetAnswered: "Ikke besvart",
+    edit: "Rediger",
+    relationships: "Relasjoner",
+    finances: "Økonomi",
+    hobbies: "Hobbyer",
+    spirituality: "Åndelig",
+    personalGrowth: "Personlig utvikling",
+    
+    // Life area questions
+    lifeStatus: "Status",
+    lifeWorkplace: "Hvor jobber du?",
+    lifeWorkplacePlaceholder: "Skriv arbeidssted...",
+    lifeSatisfied: "Er du fornøyd?",
+    lifeFutureGoals: "Hvordan ser det ut på dette området i livet ditt om 5 år?",
+    lifeFuturePlaceholder: "Beskriv fremtiden din...",
+    lifeYes: "Ja",
+    lifeNo: "Nei",
+    
+    // Work status options
+    workFullTime: "Fast ansatt",
+    workPartTime: "Deltidsansatt",
+    workFreelance: "Frilanser",
+    workStudent: "Student",
+    workJobSeeking: "Arbeidssøkende",
+    workFurloughed: "Permittert",
+    workRetired: "Pensjonist",
+    workOther: "Annet",
+    
+    // Relationship status options
+    relationSingle: "Singel",
+    relationInRelationship: "I et forhold",
+    relationCohabiting: "Samboer",
+    relationMarried: "Gift",
+    relationEngaged: "Forlovet",
+    relationDivorced: "Skilt",
+    relationWidowed: "Enke/Enkemann",
+    relationComplicated: "Det er komplisert",
+    
+    // Living situation options
+    livingAlone: "Bor alene",
+    livingPartner: "Bor med partner",
+    livingFamily: "Bor med familie",
+    livingFriends: "Bor med venner",
+    livingParents: "Bor med foreldre",
+    
+    // Health options
+    healthVeryGood: "Veldig god",
+    healthGood: "God",
+    healthMedium: "Middels",
+    healthCouldBeBetter: "Kunne vært bedre",
+    healthStruggling: "Sliter",
+    
+    // Exercise options
+    exerciseDaily: "Trener daglig",
+    exerciseMultipleWeek: "Trener flere ganger i uken",
+    exerciseWeekly: "Trener ukentlig",
+    exerciseSometimes: "Trener av og til",
+    exerciseRarely: "Trener sjelden",
+    exerciseNever: "Trener ikke",
+    
+    // Sleep options
+    sleepVeryWell: "Sover veldig godt",
+    sleepWell: "Sover godt",
+    sleepOk: "Sover ok",
+    sleepBadly: "Sover dårlig",
+    sleepStruggling: "Sliter med søvn",
+    
+    // Finance options
+    financeVeryGood: "Veldig god",
+    financeGood: "God",
+    financeStable: "Stabil",
+    financeTight: "Stramt",
+    financeDifficult: "Vanskelig",
+    
+    // Debt options
+    debtNone: "Ingen gjeld",
+    debtMortgageOnly: "Kun boliglån",
+    debtSome: "Har noe gjeld",
+    debtPayingOff: "Jobber med å betale ned",
+    debtStruggling: "Sliter med gjeld",
+    
+    // Social frequency options
+    socialMultipleWeek: "Flere ganger i uken",
+    socialWeekly: "Ukentlig",
+    socialFewTimesMonth: "Et par ganger i måneden",
+    socialMonthly: "Månedlig",
+    socialRarely: "Sjelden",
+    
+    // Friendship quality options
+    friendsManyClose: "Har mange nære venner",
+    friendsSomeGood: "Har noen gode venner",
+    friendsFewGood: "Har få men gode venner",
+    friendsWantMore: "Ønsker flere venner",
+    friendsLonely: "Føler meg ensom",
+    
+    // Hobby time options
+    hobbyLotsTime: "Masse tid",
+    hobbyEnoughTime: "Nok tid",
+    hobbyMoreTime: "Kunne hatt mer tid",
+    hobbyLittleTime: "Lite tid",
+    hobbyNoTime: "Ingen tid",
+    hobbyActivitiesQuestion: "Hva liker du å gjøre på fritiden?",
+    hobbyActivitiesPlaceholder: "F.eks. lese, trene, spille...",
+    hobbyEnoughTimeQuestion: "Bruker du nok tid på ting du liker?",
+    
+    // Spirituality options
+    spiritMeditation: "Meditasjon",
+    spiritReligion: "Religion/tro",
+    spiritYoga: "Yoga",
+    spiritNature: "Naturen",
+    spiritArt: "Kunst/kreativitet",
+    spiritNone: "Ingen spesiell",
+    spiritFrequencyQuestion: "Hvor ofte?",
+    spiritDaily: "Daglig",
+    spiritMultipleWeek: "Flere ganger i uken",
+    spiritWeekly: "Ukentlig",
+    spiritSometimes: "Av og til",
+    spiritRarely: "Sjelden",
+    spiritMeaningQuestion: "Føler du at livet har mening?",
+    
+    // Personal growth options
+    growthLearningQuestion: "Lærer du nye ting?",
+    growthAlways: "Ja, hele tiden",
+    growthOften: "Ja, ofte",
+    growthSometimes: "Av og til",
+    growthRarely: "Sjelden",
+    growthNo: "Nei",
+    growthTherapyQuestion: "Går du i terapi eller coaching?",
+    growthReadingQuestion: "Leser du bøker/artikler for selvutvikling?",
+    growthReadRegularly: "Ja, regelmessig",
+    growthReadSometimes: "Ja, av og til",
   },
   
   en: {
