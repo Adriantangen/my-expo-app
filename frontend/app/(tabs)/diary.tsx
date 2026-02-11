@@ -1166,7 +1166,7 @@ export default function DiaryScreen() {
                 </View>
 
                 {/* 5. FARGE (Color) */}
-                <Text style={styles.customizeLabel}>Farge</Text>
+                <Text style={styles.customizeLabel}>{t('coverColor') || 'Farge'}</Text>
                 <View style={styles.colorGrid}>
                   {COVER_COLORS.map((c) => (
                     <TouchableOpacity
