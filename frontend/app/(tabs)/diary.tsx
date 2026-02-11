@@ -138,73 +138,72 @@ const COVER_DESIGNS = [
   { id: 'roundedThick', nameKey: 'frameRoundedThick', borderWidth: 4, borderStyle: 'rounded' },
 ];
 
-// Decoration icons for the cover (bruker Ionicons for bedre grafikk)
-// type: 'icon' = Ionicons, 'text' = tekstsymbol
+// Decoration icons for the cover (using translation keys)
 const COVER_DECORATIONS = [
-  // Ingen
-  { id: 'none', name: 'Ingen', type: 'text', value: '' },
-  // Natur & Planter
-  { id: 'leaf', name: 'Blad', type: 'icon', value: 'leaf-outline' },
-  { id: 'flower', name: 'Blomst', type: 'icon', value: 'flower-outline' },
-  { id: 'rose', name: 'Rose', type: 'icon', value: 'rose-outline' },
-  // Himmel & Vær
-  { id: 'sunny', name: 'Sol', type: 'icon', value: 'sunny-outline' },
-  { id: 'moon', name: 'Måne', type: 'icon', value: 'moon-outline' },
-  { id: 'star', name: 'Stjerne', type: 'icon', value: 'star-outline' },
-  { id: 'sparkles', name: 'Gnister', type: 'icon', value: 'sparkles-outline' },
-  { id: 'cloud', name: 'Sky', type: 'icon', value: 'cloud-outline' },
-  { id: 'rainy', name: 'Regn', type: 'icon', value: 'rainy-outline' },
-  { id: 'snow', name: 'Snø', type: 'icon', value: 'snow-outline' },
-  // Hjerter & Kjærlighet
-  { id: 'heart', name: 'Hjerte', type: 'icon', value: 'heart-outline' },
-  { id: 'heartFilled', name: 'Fylt hjerte', type: 'icon', value: 'heart' },
-  { id: 'hearts', name: 'Hjerter', type: 'icon', value: 'heart-half-outline' },
-  // Dyr & Natur
-  { id: 'butterfly', name: 'Sommerfugl', type: 'icon', value: 'butterfly-outline' },
-  { id: 'paw', name: 'Pote', type: 'icon', value: 'paw-outline' },
-  { id: 'fish', name: 'Fisk', type: 'icon', value: 'fish-outline' },
-  // Symboler
-  { id: 'diamond', name: 'Diamant', type: 'icon', value: 'diamond-outline' },
-  { id: 'ribbon', name: 'Sløyfe', type: 'icon', value: 'ribbon-outline' },
-  { id: 'gift', name: 'Gave', type: 'icon', value: 'gift-outline' },
-  { id: 'key', name: 'Nøkkel', type: 'icon', value: 'key-outline' },
-  // Musikk & Kunst
-  { id: 'musical', name: 'Note', type: 'icon', value: 'musical-note-outline' },
-  { id: 'brush', name: 'Pensel', type: 'icon', value: 'brush-outline' },
-  { id: 'color', name: 'Palett', type: 'icon', value: 'color-palette-outline' },
-  // Reise & Eventyr
-  { id: 'compass', name: 'Kompass', type: 'icon', value: 'compass-outline' },
-  { id: 'boat', name: 'Båt', type: 'icon', value: 'boat-outline' },
-  { id: 'airplane', name: 'Fly', type: 'icon', value: 'airplane-outline' },
-  { id: 'globe', name: 'Globus', type: 'icon', value: 'globe-outline' },
-  // Lys & Magi
-  { id: 'flashlight', name: 'Lommelykt', type: 'icon', value: 'flashlight-outline' },
-  { id: 'flame', name: 'Flamme', type: 'icon', value: 'flame-outline' },
-  { id: 'flash', name: 'Lyn', type: 'icon', value: 'flash-outline' },
-  // Tid & Skrivning
-  { id: 'time', name: 'Klokke', type: 'icon', value: 'time-outline' },
-  { id: 'hourglass', name: 'Timeglass', type: 'icon', value: 'hourglass-outline' },
-  { id: 'book', name: 'Bok', type: 'icon', value: 'book-outline' },
-  { id: 'journal', name: 'Journal', type: 'icon', value: 'journal-outline' },
-  { id: 'pencil', name: 'Blyant', type: 'icon', value: 'pencil-outline' },
-  // Kropp & Sinn
-  { id: 'eye', name: 'Øye', type: 'icon', value: 'eye-outline' },
-  { id: 'hand', name: 'Hånd', type: 'icon', value: 'hand-left-outline' },
-  { id: 'fitness', name: 'Fitness', type: 'icon', value: 'fitness-outline' },
-  // Spirituelt
-  { id: 'infinite', name: 'Uendelig', type: 'icon', value: 'infinite-outline' },
-  { id: 'prism', name: 'Prisme', type: 'icon', value: 'prism-outline' },
-  { id: 'planet', name: 'Planet', type: 'icon', value: 'planet-outline' },
-  // Enkle former
-  { id: 'triangle', name: 'Trekant', type: 'icon', value: 'triangle-outline' },
-  { id: 'square', name: 'Firkant', type: 'icon', value: 'square-outline' },
-  { id: 'ellipse', name: 'Ellipse', type: 'icon', value: 'ellipse-outline' },
-  { id: 'shapes', name: 'Former', type: 'icon', value: 'shapes-outline' },
-  // Klassiske tekstsymboler (for de som vil ha det)
-  { id: 'textFleur', name: 'Lilje (tekst)', type: 'text', value: '⚜' },
-  { id: 'textStar', name: 'Stjerne (tekst)', type: 'text', value: '✦' },
-  { id: 'textHeart', name: 'Hjerte (tekst)', type: 'text', value: '♡' },
-  { id: 'textFlower', name: 'Blomst (tekst)', type: 'text', value: '✿' },
+  // None
+  { id: 'none', nameKey: 'decoNone', type: 'text', value: '' },
+  // Nature & Plants
+  { id: 'leaf', nameKey: 'decoLeaf', type: 'icon', value: 'leaf-outline' },
+  { id: 'flower', nameKey: 'decoFlower', type: 'icon', value: 'flower-outline' },
+  { id: 'rose', nameKey: 'decoRose', type: 'icon', value: 'rose-outline' },
+  // Sky & Weather
+  { id: 'sunny', nameKey: 'decoSun', type: 'icon', value: 'sunny-outline' },
+  { id: 'moon', nameKey: 'decoMoon', type: 'icon', value: 'moon-outline' },
+  { id: 'star', nameKey: 'decoStar', type: 'icon', value: 'star-outline' },
+  { id: 'sparkles', nameKey: 'decoSparkles', type: 'icon', value: 'sparkles-outline' },
+  { id: 'cloud', nameKey: 'decoCloud', type: 'icon', value: 'cloud-outline' },
+  { id: 'rainy', nameKey: 'decoRain', type: 'icon', value: 'rainy-outline' },
+  { id: 'snow', nameKey: 'decoSnow', type: 'icon', value: 'snow-outline' },
+  // Hearts & Love
+  { id: 'heart', nameKey: 'decoHeart', type: 'icon', value: 'heart-outline' },
+  { id: 'heartFilled', nameKey: 'decoHeartFilled', type: 'icon', value: 'heart' },
+  { id: 'hearts', nameKey: 'decoHearts', type: 'icon', value: 'heart-half-outline' },
+  // Animals & Nature
+  { id: 'butterfly', nameKey: 'decoButterfly', type: 'icon', value: 'butterfly-outline' },
+  { id: 'paw', nameKey: 'decoPaw', type: 'icon', value: 'paw-outline' },
+  { id: 'fish', nameKey: 'decoFish', type: 'icon', value: 'fish-outline' },
+  // Symbols
+  { id: 'diamond', nameKey: 'decoDiamond', type: 'icon', value: 'diamond-outline' },
+  { id: 'ribbon', nameKey: 'decoRibbon', type: 'icon', value: 'ribbon-outline' },
+  { id: 'gift', nameKey: 'decoGift', type: 'icon', value: 'gift-outline' },
+  { id: 'key', nameKey: 'decoKey', type: 'icon', value: 'key-outline' },
+  // Music & Art
+  { id: 'musical', nameKey: 'decoNote', type: 'icon', value: 'musical-note-outline' },
+  { id: 'brush', nameKey: 'decoBrush', type: 'icon', value: 'brush-outline' },
+  { id: 'color', nameKey: 'decoPalette', type: 'icon', value: 'color-palette-outline' },
+  // Travel & Adventure
+  { id: 'compass', nameKey: 'decoCompass', type: 'icon', value: 'compass-outline' },
+  { id: 'boat', nameKey: 'decoBoat', type: 'icon', value: 'boat-outline' },
+  { id: 'airplane', nameKey: 'decoAirplane', type: 'icon', value: 'airplane-outline' },
+  { id: 'globe', nameKey: 'decoGlobe', type: 'icon', value: 'globe-outline' },
+  // Light & Magic
+  { id: 'flashlight', nameKey: 'decoFlashlight', type: 'icon', value: 'flashlight-outline' },
+  { id: 'flame', nameKey: 'decoFlame', type: 'icon', value: 'flame-outline' },
+  { id: 'flash', nameKey: 'decoLightning', type: 'icon', value: 'flash-outline' },
+  // Time & Writing
+  { id: 'time', nameKey: 'decoClock', type: 'icon', value: 'time-outline' },
+  { id: 'hourglass', nameKey: 'decoHourglass', type: 'icon', value: 'hourglass-outline' },
+  { id: 'book', nameKey: 'decoBook', type: 'icon', value: 'book-outline' },
+  { id: 'journal', nameKey: 'decoJournal', type: 'icon', value: 'journal-outline' },
+  { id: 'pencil', nameKey: 'decoPencil', type: 'icon', value: 'pencil-outline' },
+  // Body & Mind
+  { id: 'eye', nameKey: 'decoEye', type: 'icon', value: 'eye-outline' },
+  { id: 'hand', nameKey: 'decoHand', type: 'icon', value: 'hand-left-outline' },
+  { id: 'fitness', nameKey: 'decoFitness', type: 'icon', value: 'fitness-outline' },
+  // Spiritual
+  { id: 'infinite', nameKey: 'decoInfinite', type: 'icon', value: 'infinite-outline' },
+  { id: 'prism', nameKey: 'decoPrism', type: 'icon', value: 'prism-outline' },
+  { id: 'planet', nameKey: 'decoPlanet', type: 'icon', value: 'planet-outline' },
+  // Simple shapes
+  { id: 'triangle', nameKey: 'decoTriangle', type: 'icon', value: 'triangle-outline' },
+  { id: 'square', nameKey: 'decoSquare', type: 'icon', value: 'square-outline' },
+  { id: 'ellipse', nameKey: 'decoEllipse', type: 'icon', value: 'ellipse-outline' },
+  { id: 'shapes', nameKey: 'decoShapes', type: 'icon', value: 'shapes-outline' },
+  // Classic text symbols
+  { id: 'textFleur', nameKey: 'decoLily', type: 'text', value: '⚜' },
+  { id: 'textStar', nameKey: 'decoStarText', type: 'text', value: '✦' },
+  { id: 'textHeart', nameKey: 'decoHeartText', type: 'text', value: '♡' },
+  { id: 'textFlower', nameKey: 'decoFlowerText', type: 'text', value: '✿' },
 ];
 
 // Background colors for entries
