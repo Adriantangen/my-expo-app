@@ -1406,7 +1406,7 @@ export default function DiaryScreen() {
               {saving ? (
                 <ActivityIndicator size="small" color="#FFF" />
               ) : (
-                <Text style={styles.saveButtonText}>Lagre</Text>
+                <Text style={styles.saveButtonText}>{t('save') || 'Lagre'}</Text>
               )}
             </TouchableOpacity>
           </View>
