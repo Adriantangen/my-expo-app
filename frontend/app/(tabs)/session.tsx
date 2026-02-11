@@ -438,11 +438,11 @@ export default function SessionScreen() {
       case 6:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>🙏 Hva er du takknemlig for i dag?</Text>
-            <Text style={styles.stepSubtext}>Selv små ting teller - et smil, en god kopp kaffe, eller bare at du puster.</Text>
+            <Text style={styles.stepQuestion}>{t('sessionGratitudeQuestion')}</Text>
+            <Text style={styles.stepSubtext}>{t('sessionGratitudeSubtext')}</Text>
             <TextInput
               style={styles.textArea}
-              placeholder="Skriv ned 1-3 ting du setter pris på akkurat nå..."
+              placeholder={t('sessionGratitudePlaceholder')}
               placeholderTextColor={colors.text.tertiary}
               value={gratitude}
               onChangeText={setGratitude}
@@ -455,11 +455,11 @@ export default function SessionScreen() {
       case 7:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>✨ Hva var dagens høydepunkt?</Text>
-            <Text style={styles.stepSubtext}>Det kan være noe stort eller noe helt vanlig som ga deg glede.</Text>
+            <Text style={styles.stepQuestion}>{t('sessionHighlightQuestion')}</Text>
+            <Text style={styles.stepSubtext}>{t('sessionHighlightSubtext')}</Text>
             <TextInput
               style={styles.textArea}
-              placeholder="Beskriv et øyeblikk som gjorde dagen din litt bedre..."
+              placeholder={t('sessionHighlightPlaceholder')}
               placeholderTextColor={colors.text.tertiary}
               value={todayHighlight}
               onChangeText={setTodayHighlight}
