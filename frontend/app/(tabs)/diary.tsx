@@ -39,46 +39,46 @@ interface DiaryEntry {
   created_at: string;
 }
 
-// Cover colors for the diary - 20 colors
+// Cover colors for the diary - 20 colors (using translation keys)
 const COVER_COLORS = [
   // Classic colors
-  { id: 'burgundy', color: '#722F37', name: 'Burgunder' },
-  { id: 'navy', color: '#1C3A5F', name: 'Marine' },
-  { id: 'brown', color: '#5D4037', name: 'Brun' },
-  { id: 'forest', color: '#228B22', name: 'Skoggrønn' },
-  { id: 'black', color: '#1A1A1A', name: 'Sort' },
+  { id: 'burgundy', color: '#722F37', nameKey: 'colorBurgundy' },
+  { id: 'navy', color: '#1C3A5F', nameKey: 'colorNavy' },
+  { id: 'brown', color: '#5D4037', nameKey: 'colorBrown' },
+  { id: 'forest', color: '#228B22', nameKey: 'colorForest' },
+  { id: 'black', color: '#1A1A1A', nameKey: 'colorBlack' },
   // Neutral & beige tones
-  { id: 'beige', color: '#C8B896', name: 'Beige' },
-  { id: 'cream', color: '#E8DCC4', name: 'Krem' },
-  { id: 'sand', color: '#C2A66B', name: 'Sand' },
-  { id: 'taupe', color: '#8B7E74', name: 'Taupe' },
-  { id: 'ivory', color: '#D4C9B0', name: 'Elfenben' },
-  { id: 'latte', color: '#A67B5B', name: 'Latte' },
-  { id: 'mocha', color: '#7B6455', name: 'Mokka' },
+  { id: 'beige', color: '#C8B896', nameKey: 'colorBeige' },
+  { id: 'cream', color: '#E8DCC4', nameKey: 'colorCream' },
+  { id: 'sand', color: '#C2A66B', nameKey: 'colorSand' },
+  { id: 'taupe', color: '#8B7E74', nameKey: 'colorTaupe' },
+  { id: 'ivory', color: '#D4C9B0', nameKey: 'colorIvory' },
+  { id: 'latte', color: '#A67B5B', nameKey: 'colorLatte' },
+  { id: 'mocha', color: '#7B6455', nameKey: 'colorMocha' },
   // Rich colors
-  { id: 'purple', color: '#4A235A', name: 'Lilla' },
-  { id: 'teal', color: '#1A5F5A', name: 'Turkis' },
-  { id: 'rose', color: '#8B4557', name: 'Rosa' },
-  { id: 'midnight', color: '#191970', name: 'Midnatt' },
-  { id: 'olive', color: '#556B2F', name: 'Oliven' },
+  { id: 'purple', color: '#4A235A', nameKey: 'colorPurple' },
+  { id: 'teal', color: '#1A5F5A', nameKey: 'colorTeal' },
+  { id: 'rose', color: '#8B4557', nameKey: 'colorRose' },
+  { id: 'midnight', color: '#191970', nameKey: 'colorMidnight' },
+  { id: 'olive', color: '#556B2F', nameKey: 'colorOlive' },
   // Warm colors
-  { id: 'rust', color: '#8B4513', name: 'Rust' },
-  { id: 'terracotta', color: '#C35831', name: 'Terrakotta' },
-  { id: 'caramel', color: '#8B6914', name: 'Karamell' },
-  { id: 'wine', color: '#5E2750', name: 'Vin' },
-  { id: 'coral', color: '#CD5C5C', name: 'Korall' },
+  { id: 'rust', color: '#8B4513', nameKey: 'colorRust' },
+  { id: 'terracotta', color: '#C35831', nameKey: 'colorTerracotta' },
+  { id: 'caramel', color: '#8B6914', nameKey: 'colorCaramel' },
+  { id: 'wine', color: '#5E2750', nameKey: 'colorWine' },
+  { id: 'coral', color: '#CD5C5C', nameKey: 'colorCoral' },
   // Soft pastels
-  { id: 'blush', color: '#D4A5A5', name: 'Blush' },
-  { id: 'lavender', color: '#9B8AA5', name: 'Lavendel' },
-  { id: 'mint', color: '#7BA893', name: 'Mynte' },
-  { id: 'peach', color: '#DEBB9B', name: 'Fersken' },
-  { id: 'dustyrose', color: '#C9A9A6', name: 'Gammelrosa' },
+  { id: 'blush', color: '#D4A5A5', nameKey: 'colorBlush' },
+  { id: 'lavender', color: '#9B8AA5', nameKey: 'colorLavender' },
+  { id: 'mint', color: '#7BA893', nameKey: 'colorMint' },
+  { id: 'peach', color: '#DEBB9B', nameKey: 'colorPeach' },
+  { id: 'dustyrose', color: '#C9A9A6', nameKey: 'colorDustyRose' },
   // Cool colors
-  { id: 'slate', color: '#4A5568', name: 'Skifergrå' },
-  { id: 'ocean', color: '#2E4A62', name: 'Hav' },
-  { id: 'plum', color: '#6B3A6B', name: 'Plomme' },
-  { id: 'sage', color: '#4A6741', name: 'Salvie' },
-  { id: 'charcoal', color: '#36454F', name: 'Kull' },
+  { id: 'slate', color: '#4A5568', nameKey: 'colorSlate' },
+  { id: 'ocean', color: '#2E4A62', nameKey: 'colorOcean' },
+  { id: 'plum', color: '#6B3A6B', nameKey: 'colorPlum' },
+  { id: 'sage', color: '#4A6741', nameKey: 'colorSage' },
+  { id: 'charcoal', color: '#36454F', nameKey: 'colorCharcoal' },
 ];
 
 // Background patterns for the cover
