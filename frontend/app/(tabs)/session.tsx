@@ -302,8 +302,8 @@ export default function SessionScreen() {
       case 1:
         return (
           <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>På en skala fra 1-10, hvordan har du det i dag?</Text>
-            <Text style={styles.stepSubtext}>1 = Veldig dårlig • 10 = Fantastisk</Text>
+            <Text style={styles.stepQuestion}>{t('sessionMoodQuestion')}</Text>
+            <Text style={styles.stepSubtext}>{t('sessionMoodScale')}</Text>
             
             {/* Mood Rating Display */}
             <View style={styles.moodDisplayContainer}>
