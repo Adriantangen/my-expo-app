@@ -1469,7 +1469,7 @@ export default function DiaryScreen() {
               >
                 <Text style={styles.sectionLabel}>{t('selectFont')}</Text>
                 <Text style={styles.selectedFontLabel}>
-                  {FONT_OPTIONS.find(f => f.id === selectedFont)?.name || 'Standard'}
+                  {t(FONT_OPTIONS.find(f => f.id === selectedFont)?.nameKey || 'fontDefault') || 'Standard'}
                 </Text>
               </TouchableOpacity>
               <ScrollView 
@@ -1500,7 +1500,7 @@ export default function DiaryScreen() {
                       styles.fontChipLabel,
                       selectedFont === fontOption.id && styles.fontChipLabelSelected,
                     ]}>
-                      {fontOption.name}
+                      {t(fontOption.nameKey) || fontOption.nameKey}
                     </Text>
                   </TouchableOpacity>
                 ))}
