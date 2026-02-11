@@ -992,11 +992,11 @@ export default function DiaryScreen() {
                       {d.id === 'floral' && (
                         <View style={styles.miniFloral}>
                           <Text style={styles.miniFloralCorners}>❀ ❀</Text>
-                          <Text style={styles.miniFloralTitle}>Dagbok</Text>
+                          <Text style={styles.miniFloralTitle}>{t('diary')}</Text>
                           <Text style={styles.miniFloralCorners}>❀ ❀</Text>
                         </View>
                       )}
-                      <Text style={styles.designName}>{d.name}</Text>
+                      <Text style={styles.designName}>{t(d.nameKey)}</Text>
                     </TouchableOpacity>
                   ))}
                 </ScrollView>
