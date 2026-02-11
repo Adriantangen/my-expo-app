@@ -50,10 +50,10 @@ export default function SettingsScreen() {
   const [selectedBackground, setSelectedBackground] = useState<string>('summer');
 
   const BACKGROUND_OPTIONS = [
-    { value: 'summer', label: 'Sommer', icon: '☀️' },
-    { value: 'autumn', label: 'Høst', icon: '🍂' },
-    { value: 'winter', label: 'Vinter', icon: '❄️' },
-    { value: 'spring', label: 'Vår', icon: '🌸' },
+    { value: 'summer', labelKey: 'backgroundSummer', icon: '☀️' },
+    { value: 'autumn', labelKey: 'backgroundAutumn', icon: '🍂' },
+    { value: 'winter', labelKey: 'backgroundWinter', icon: '❄️' },
+    { value: 'spring', labelKey: 'backgroundSpring', icon: '🌸' },
   ];
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
