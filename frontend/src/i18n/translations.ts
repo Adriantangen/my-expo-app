@@ -1345,6 +1345,35 @@ export const translations = {
     lifeYes: "Ja",
     lifeNo: "Nei",
     
+    // Work questions
+    workSatisfiedQuestion: "Er du fornøyd med din karrieresituasjon?",
+    
+    // Relationship questions and labels
+    relationStatusLabel: "Samlivsstatus",
+    livingSituationLabel: "Bosituasjon",
+    relationSatisfiedQuestion: "Er du fornøyd med dine nære relasjoner?",
+    
+    // Health questions and labels
+    healthPhysicalLabel: "Fysisk helse",
+    healthExerciseLabel: "Treningsvaner",
+    healthSleepLabel: "Søvnkvalitet",
+    
+    // Finance questions and labels
+    financeSituationLabel: "Økonomisk situasjon",
+    financeSavingQuestion: "Sparer du penger regelmessig?",
+    financeDebtLabel: "Gjeldssituasjon",
+    
+    // Social questions and labels
+    socialFrequencyLabel: "Hvor ofte møter du venner?",
+    socialQualityLabel: "Kvalitet på vennskap",
+    socialSatisfiedQuestion: "Er du fornøyd med ditt sosiale liv?",
+    
+    // Hobby questions and labels
+    hobbyTimeLabel: "Tid til hobbyer",
+    
+    // Spirituality questions and labels
+    spiritPracticeLabel: "Åndelig/meningsfull praksis",
+    
     // Work status options
     workFullTime: "Fast ansatt",
     workPartTime: "Deltidsansatt",
