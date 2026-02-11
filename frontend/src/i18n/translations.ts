@@ -257,7 +257,13 @@ export const translations = {
     pattern: "Mønster",
     decoration: "Dekorasjon",
     coverColor: "Farge",
-    frameStyle: "Rammestil",
+    frameStyle: "Ramme",
+    customizeDiary: "Tilpass dagboken",
+    addImages: "Legg til bilder",
+    gallery: "Galleri",
+    camera: "Kamera",
+    selectBackgroundColor: "Velg bakgrunnsfarge",
+    selectFont: "Velg skrifttype",
     
     // New Diary translations
     writeToday: "Skriv i dag",
