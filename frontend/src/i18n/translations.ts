@@ -5235,6 +5235,157 @@ export const translations = {
     personalGrowth: "Личностный рост",
     lifeYes: "Да",
     lifeNo: "Нет",
+    
+    // Life area questions
+    lifeStatus: "Статус",
+    lifeWorkplace: "Где вы работаете?",
+    lifeWorkplacePlaceholder: "Введите место работы...",
+    lifeSatisfied: "Вы довольны?",
+    lifeFutureGoals: "Как вы видите эту сферу жизни через 5 лет?",
+    lifeFuturePlaceholder: "Опишите своё будущее...",
+    
+    // Work questions
+    workSatisfiedQuestion: "Вы довольны своей карьерной ситуацией?",
+    
+    // Relationship questions and labels
+    relationStatusLabel: "Семейное положение",
+    livingSituationLabel: "Жилищная ситуация",
+    relationSatisfiedQuestion: "Вы довольны своими близкими отношениями?",
+    
+    // Health questions and labels
+    healthPhysicalLabel: "Физическое здоровье",
+    healthExerciseLabel: "Привычки к тренировкам",
+    healthSleepLabel: "Качество сна",
+    
+    // Finance questions and labels
+    financeSituationLabel: "Финансовая ситуация",
+    financeSavingQuestion: "Вы регулярно откладываете деньги?",
+    financeDebtLabel: "Ситуация с долгами",
+    
+    // Social questions and labels
+    socialFrequencyLabel: "Как часто вы встречаетесь с друзьями?",
+    socialQualityLabel: "Качество дружбы",
+    socialSatisfiedQuestion: "Вы довольны своей социальной жизнью?",
+    
+    // Hobby questions and labels
+    hobbyTimeLabel: "Время для хобби",
+    
+    // Spirituality questions and labels
+    spiritPracticeLabel: "Духовная/значимая практика",
+    
+    // Work status options
+    workFullTime: "Полная занятость",
+    workPartTime: "Частичная занятость",
+    workFreelance: "Фриланс",
+    workStudent: "Студент",
+    workJobSeeking: "Ищу работу",
+    workFurloughed: "В отпуске",
+    workRetired: "На пенсии",
+    workOther: "Другое",
+    
+    // Relationship status options
+    relationSingle: "Холост/Не замужем",
+    relationInRelationship: "В отношениях",
+    relationCohabiting: "Живём вместе",
+    relationMarried: "В браке",
+    relationEngaged: "Помолвлен(а)",
+    relationDivorced: "Разведён(а)",
+    relationWidowed: "Вдовец/Вдова",
+    relationComplicated: "Всё сложно",
+    
+    // Living situation options
+    livingAlone: "Живу один/одна",
+    livingPartner: "Живу с партнёром",
+    livingFamily: "Живу с семьёй",
+    livingFriends: "Живу с друзьями",
+    livingParents: "Живу с родителями",
+    
+    // Health options
+    healthVeryGood: "Очень хорошее",
+    healthGood: "Хорошее",
+    healthMedium: "Среднее",
+    healthCouldBeBetter: "Могло бы быть лучше",
+    healthStruggling: "С трудом",
+    
+    // Exercise options
+    exerciseDaily: "Ежедневные тренировки",
+    exerciseMultipleWeek: "Несколько раз в неделю",
+    exerciseWeekly: "Еженедельно",
+    exerciseSometimes: "Иногда",
+    exerciseRarely: "Редко",
+    exerciseNever: "Никогда",
+    
+    // Sleep options
+    sleepVeryWell: "Сплю очень хорошо",
+    sleepWell: "Сплю хорошо",
+    sleepOk: "Сплю нормально",
+    sleepBadly: "Сплю плохо",
+    sleepStruggling: "Проблемы со сном",
+    
+    // Finance options
+    financeVeryGood: "Очень хорошая",
+    financeGood: "Хорошая",
+    financeStable: "Стабильная",
+    financeTight: "Напряжённая",
+    financeDifficult: "Сложная",
+    
+    // Debt options
+    debtNone: "Нет долгов",
+    debtMortgageOnly: "Только ипотека",
+    debtSome: "Есть долги",
+    debtPayingOff: "Выплачиваю долги",
+    debtStruggling: "Проблемы с долгами",
+    
+    // Social frequency options
+    socialMultipleWeek: "Несколько раз в неделю",
+    socialWeekly: "Еженедельно",
+    socialFewTimesMonth: "Несколько раз в месяц",
+    socialMonthly: "Ежемесячно",
+    socialRarely: "Редко",
+    
+    // Friendship quality options
+    friendsManyClose: "Много близких друзей",
+    friendsSomeGood: "Несколько хороших друзей",
+    friendsFewGood: "Мало, но хорошие друзья",
+    friendsWantMore: "Хочу больше друзей",
+    friendsLonely: "Чувствую себя одиноким",
+    
+    // Hobby time options
+    hobbyLotsTime: "Много времени",
+    hobbyEnoughTime: "Достаточно времени",
+    hobbyMoreTime: "Хотелось бы больше времени",
+    hobbyLittleTime: "Мало времени",
+    hobbyNoTime: "Нет времени",
+    hobbyActivitiesQuestion: "Чем вы любите заниматься в свободное время?",
+    hobbyActivitiesPlaceholder: "Напр.: читать, заниматься спортом, играть...",
+    hobbyEnoughTimeQuestion: "Вы уделяете достаточно времени тому, что любите?",
+    
+    // Spirituality options
+    spiritMeditation: "Медитация",
+    spiritReligion: "Религия/вера",
+    spiritYoga: "Йога",
+    spiritNature: "Природа",
+    spiritArt: "Искусство/творчество",
+    spiritNone: "Ничего особенного",
+    spiritFrequencyQuestion: "Как часто?",
+    spiritDaily: "Ежедневно",
+    spiritMultipleWeek: "Несколько раз в неделю",
+    spiritWeekly: "Еженедельно",
+    spiritSometimes: "Иногда",
+    spiritRarely: "Редко",
+    spiritMeaningQuestion: "Чувствуете ли вы, что жизнь имеет смысл?",
+    
+    // Personal growth options
+    growthLearningQuestion: "Учитесь ли вы новому?",
+    growthAlways: "Да, постоянно",
+    growthOften: "Да, часто",
+    growthSometimes: "Иногда",
+    growthRarely: "Редко",
+    growthNo: "Нет",
+    growthTherapyQuestion: "Ходите ли вы на терапию или коучинг?",
+    growthReadingQuestion: "Читаете ли вы книги/статьи для саморазвития?",
+    growthReadRegularly: "Да, регулярно",
+    growthReadSometimes: "Да, иногда",
   },
 
   ar: {
