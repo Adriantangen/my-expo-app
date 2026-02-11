@@ -1511,7 +1511,7 @@ export default function DiaryScreen() {
             <View style={styles.writeArea}>
               <TextInput
                 style={[styles.writeInput, getSelectedFontStyle()]}
-                placeholder="Kjære dagbok..."
+                placeholder={t('dearDiary') || 'Kjære dagbok...'}
                 placeholderTextColor="#A1887F"
                 multiline
                 value={diaryText}
@@ -1522,15 +1522,15 @@ export default function DiaryScreen() {
 
             {/* Image section */}
             <View style={styles.imageSection}>
-              <Text style={styles.sectionLabel}>Legg til bilder</Text>
+              <Text style={styles.sectionLabel}>{t('addImages') || 'Legg til bilder'}</Text>
               <View style={styles.imageButtons}>
                 <TouchableOpacity style={styles.imageBtn} onPress={pickImage}>
                   <Ionicons name="images-outline" size={20} color="#5D4037" />
-                  <Text style={styles.imageBtnText}>Galleri</Text>
+                  <Text style={styles.imageBtnText}>{t('gallery') || 'Galleri'}</Text>
                 </TouchableOpacity>
                 <TouchableOpacity style={styles.imageBtn} onPress={takePhoto}>
                   <Ionicons name="camera-outline" size={20} color="#5D4037" />
-                  <Text style={styles.imageBtnText}>Kamera</Text>
+                  <Text style={styles.imageBtnText}>{t('camera') || 'Kamera'}</Text>
                 </TouchableOpacity>
               </View>
 
