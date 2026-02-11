@@ -663,7 +663,7 @@ export default function SessionScreen() {
                   style={styles.skipButton}
                   onPress={handleNext}
                 >
-                  <Text style={styles.skipButtonText}>Hopp over</Text>
+                  <Text style={styles.skipButtonText}>{t('sessionSkip')}</Text>
                 </TouchableOpacity>
               )}
               <TouchableOpacity
@@ -674,7 +674,7 @@ export default function SessionScreen() {
                 onPress={handleNext}
                 disabled={!canProceed()}
               >
-                <Text style={styles.nextButtonText}>Neste</Text>
+                <Text style={styles.nextButtonText}>{t('sessionNext')}</Text>
                 <Ionicons name="arrow-forward" size={20} color="#fff" />
               </TouchableOpacity>
             </>
@@ -686,7 +686,7 @@ export default function SessionScreen() {
             >
               <Ionicons name="checkmark" size={20} color="#fff" />
               <Text style={styles.saveButtonText}>
-                {isSaving ? 'Lagrer...' : 'Lagre refleksjon'}
+                {isSaving ? t('sessionSaving') : t('sessionSaveReflection')}
               </Text>
             </TouchableOpacity>
           )}
