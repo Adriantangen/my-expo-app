@@ -307,7 +307,7 @@ export default function SettingsScreen() {
             </View>
             <View style={styles.settingRight}>
               <Text style={styles.settingValue}>
-                {BACKGROUND_OPTIONS.find(b => b.value === selectedBackground)?.icon} {BACKGROUND_OPTIONS.find(b => b.value === selectedBackground)?.label}
+                {BACKGROUND_OPTIONS.find(b => b.value === selectedBackground)?.icon} {t(BACKGROUND_OPTIONS.find(b => b.value === selectedBackground)?.labelKey || '')}
               </Text>
               <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
             </View>
