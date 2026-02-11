@@ -236,7 +236,7 @@ export default function GamesScreen() {
       <SafeAreaView style={styles.container}>
         <View style={styles.loadingContainer}>
           <ActivityIndicator size="large" color={colors.accent.primary} />
-          <Text style={styles.loadingText}>Laster...</Text>
+          <Text style={styles.loadingText}>{t('gamesLoading')}</Text>
         </View>
       </SafeAreaView>
     );
