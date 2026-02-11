@@ -1181,7 +1181,7 @@ export default function ChatScreen() {
         <View style={styles.inputContainer}>
           <TextInput
             style={styles.input}
-            placeholder="Skriv det som er på hjertet ditt..."
+            placeholder={t('chatPlaceholder')}
             placeholderTextColor={colors.text.tertiary}
             value={inputText}
             onChangeText={(text) => setInputText(text)}
