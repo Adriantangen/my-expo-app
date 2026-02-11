@@ -7227,6 +7227,21 @@ export const translations = {
     moodOkay: "عادي",
     moodSad: "حزين",
     moodAnxious: "قلق",
+    
+    // Diary UI labels
+    fontType: "الخط",
+    fontSize: "حجم الخط",
+    titlePosition: "موقع العنوان",
+    pattern: "نمط",
+    decoration: "زخرفة",
+    coverColor: "اللون",
+    frameStyle: "الإطار",
+    customizeDiary: "تخصيص المذكرة",
+    addImages: "إضافة صور",
+    gallery: "المعرض",
+    camera: "الكاميرا",
+    selectBackgroundColor: "اختر لون الخلفية",
+    selectFont: "اختر الخط",
   },
 
   pl: {
