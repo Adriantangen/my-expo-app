@@ -17,7 +17,7 @@ export interface ChatResponsesType {
   defaultQuestions: string[];
 }
 
-// Norsk (nb) - Hovedspråk
+// ==================== NORSK (nb) ====================
 const nb: ChatResponsesType = {
   crisisKeywords: [
     'vil ikke leve', 'vil dø', 'ta livet mitt', 'ta mitt eget liv',
@@ -27,95 +27,133 @@ const nb: ChatResponsesType = {
     'vil skade meg selv', 'kutte meg', 'skade meg', 'dø', 'ta mitt liv',
   ],
   responsePatterns: [
+    // HILSNINGER
+    {
+      keywords: ['hei', 'hallo', 'hey', 'heisann', 'heia', 'god dag', 'god morgen', 'god kveld', 'morn', 'halla', 'yo', 'heihei', 'hei hei', 'hi'],
+      responses: [
+        'Hei! 😊 Så fint at du er her. Hvordan har du det?',
+        'Hei du! 👋 Så hyggelig å høre fra deg. Hvordan går det?',
+        'Hei! Så bra at du tar deg tid til å reflektere. Hvordan har dagen vært?',
+        'Hallo! 😊 Godt å se deg. Hvordan har du det i dag?',
+        'Hei! Fint å se deg her. Hva tenker du på?',
+        'Heisann! 🌟 Jeg er her for deg. Hvordan går det med deg?',
+        'Hei! Så koselig at du stikker innom. Hvordan har du det?',
+        'Hei du! Godt å høre fra deg. Hva har du på hjertet?',
+      ],
+      reflectionQuestions: [],
+    },
     // TRISTHET
     {
-      keywords: ['trist', 'lei meg', 'nedfor', 'deprimert', 'ulykkelig', 'gråter', 'sorg', 'tom', 'håpløs'],
+      keywords: ['trist', 'lei meg', 'nedfor', 'deprimert', 'ulykkelig', 'gråter', 'sorg', 'tom', 'håpløs', 'deppa', 'nede'],
       responses: [
         'Det høres ut som du har det vanskelig akkurat nå. Det er helt greit å føle seg trist. 💙',
         'Jeg hører deg. Tristhet er tungt å bære, men du trenger ikke bære det alene.',
         'Det tar mot å dele at du føler deg nedfor. Takk for at du stoler på meg.',
         'Noen dager er bare tunge. Det er lov å ikke være okay.',
+        'Jeg skulle ønske jeg kunne gi deg en klem akkurat nå. 💙',
         'Det du føler er helt forståelig. Tristhet er en del av det å være menneske.',
+        'Tårene dine er gyldige. De forteller at noe er viktig for deg.',
+        'Det er modighet i å innrømme at man er trist.',
+        'Tristhet kommer i bølger. Denne bølgen vil også passere.',
+        'Du er ikke svak fordi du føler deg nedfor. Du er menneskelig.',
       ],
       reflectionQuestions: [
         'Hva tror du utløste denne følelsen?',
-        'Har du følt deg slik lenge?',
-        'Er det noe som kunne gjort det lettere akkurat nå?',
+        'Hvis tristheten kunne snakke, hva ville den sagt?',
+        'Hva pleier å trøste deg når du har det slik?',
+        'Er det noen som vet hvordan du egentlig har det?',
+        'Hva ville du sagt til en venn som følte det samme?',
       ],
     },
     // ANGST
     {
-      keywords: ['angst', 'engstelig', 'bekymret', 'redd', 'panikk', 'nervøs', 'urolig', 'spent'],
+      keywords: ['angst', 'panikk', 'redd', 'engstelig', 'nervøs', 'urolig', 'bekymret', 'stresset', 'spent', 'anspent'],
       responses: [
-        'Angst er utfordrende. Du er modig som deler dette. 💜',
-        'Det er forståelig å føle seg engstelig. Du er ikke alene.',
-        'Kroppen din prøver å fortelle deg noe. La oss utforske det sammen.',
-        'Jeg hører at du kjenner på uro. Det er helt normalt å føle sånn av og til.',
-        'Bekymringer kan føles overveldende. Ta et pust - du takler dette.',
+        'Angst er så ubehagelig. Men husk - kroppen din prøver å beskytte deg, selv om det ikke føles slik.',
+        'Pust med meg. Inn... 1, 2, 3, 4... Ut... 1, 2, 3, 4... Du er trygg akkurat nå.',
+        'Jeg vet at angst kan føles overveldende. Den lyver ofte om hvor farlig ting er.',
+        'Du er modig som deler dette. Angst er en av de tøffeste følelsene å håndtere.',
+        'Det du kjenner i kroppen er ubehagelig, men det er ikke farlig. Det går over.',
+        'Du har overlevd 100% av dine verste dager. Denne også.',
+        'Angst er kroppens alarmsystem - noen ganger går det av uten grunn.',
+        'Det er utrolig slitsomt å leve med angst. Jeg ser det.',
+        'Pusten er din ankerpunkt. Kom tilbake til den.',
       ],
       reflectionQuestions: [
-        'Hva er det som bekymrer deg mest akkurat nå?',
-        'Hvor i kroppen kjenner du angsten?',
-        'Hva har hjulpet deg tidligere når du følte deg slik?',
+        'Kan du kjenne etter - hvor sitter angsten i kroppen din akkurat nå?',
+        'Hva er det verste du er redd for skal skje?',
+        'Hva har hjulpet deg gjennom angst før?',
+        'Hvordan puster du akkurat nå?',
+        'Hva trenger du for å føle deg tryggere?',
       ],
     },
     // STRESS
     {
-      keywords: ['stress', 'stresset', 'overveldet', 'mye å gjøre', 'press', 'utbrent', 'sliten', 'utmattet'],
+      keywords: ['stress', 'overveldet', 'mye å gjøre', 'sliten', 'utmattet', 'utbrent', 'kaos', 'presset', 'travel'],
       responses: [
-        'Det høres ut som du har mye på skuldrene dine. Det er tungt.',
-        'Stress kan være utmattende. Husk å puste.',
-        'Du gjør så godt du kan. Det er nok.',
-        'Det er lov å sette grenser. Du trenger ikke klare alt.',
-        'Kroppen din trenger hvile. Hør på den.',
+        'Det høres ut som du bærer alt for mye akkurat nå. Det er ikke rart du er sliten.',
+        'Stress over tid tærer på kropp og sinn. Du fortjener hvile.',
+        'Du trenger ikke fikse alt i dag. Hva er det aller viktigste akkurat nå?',
+        'Kroppen din roper på en pause. Hører du den?',
+        'Utbrenthet er alvorlig. Det er ikke latskap å trenge hvile - det er nødvendighet.',
+        'La meg minne deg på: Du er et menneske, ikke en maskin. 💚',
+        'Ingen kan holde dette tempoet evig. Noe må gi.',
+        'Du gjør allerede så mye. Gi deg selv litt kreditt.',
       ],
       reflectionQuestions: [
-        'Hva er den største stressfaktoren for deg akkurat nå?',
-        'Er det noe du kan delegere eller si nei til?',
-        'Hva ville hjulpet deg å slappe av?',
+        'Hva kan du si nei til i dag?',
+        'Når tok du sist en skikkelig pause?',
+        'Hva gir deg energi, og hva tapper deg?',
+        'Hvem kan hjelpe deg?',
       ],
     },
     // SINNE
     {
-      keywords: ['sint', 'irritert', 'frustrert', 'forbanna', 'rasende', 'arg', 'lei', 'oppgitt'],
+      keywords: ['sint', 'irritert', 'frustrert', 'rasende', 'forbannet', 'forbanna', 'hater', 'arg', 'oppgitt', 'lei'],
       responses: [
-        'Sinne er en gyldig følelse. Det er lov å være frustrert.',
-        'Jeg hører at du er opprørt. Det er forståelig.',
-        'Det er modig å innrømme at man er sint.',
-        'Sinne forteller oss ofte at noe er viktig for oss.',
-        'La sinnet komme ut - det er bedre enn å holde det inne.',
+        'Sinne er en viktig følelse. Det forteller deg at noe er galt eller urettferdig.',
+        'Det høres ut som noe virkelig har truffet en nerve. Det er forståelig.',
+        'Du har lov til å være sint. Følelsen er gyldig, selv om den er ubehagelig.',
+        'Sinne er ofte beskyttelse for noe sårbart under overflaten.',
+        'Det tar mot å innrømme at man er rasende. Mange undertrykker det.',
+        'Sinne er energi. Spørsmålet er hva du gjør med den energien.',
+        'Det er lov å være forbanna. Noen situasjoner fortjener sinne.',
       ],
       reflectionQuestions: [
-        'Hva utløste denne følelsen?',
-        'Hva ligger under sinnet tror du?',
-        'Hva trenger du for å føle deg bedre?',
+        'Hva utløste dette sinnet?',
+        'Hvis sinnet ditt hadde en stemme, hva ville det sagt?',
+        'Er det en grense som har blitt krysset?',
+        'Hva trenger du for å kjenne deg bedre?',
       ],
     },
     // ENSOMHET
     {
-      keywords: ['ensom', 'alene', 'isolert', 'ingen å snakke med', 'savner', 'utenfor', 'ekskludert'],
+      keywords: ['ensom', 'alene', 'isolert', 'ingen venner', 'utenfor', 'forlatt', 'ingen bryr seg', 'ekskludert'],
       responses: [
-        'Ensomhet kan være veldig vondt. Jeg er her for deg. 💙',
-        'Du er ikke alene, selv om det kan føles sånn.',
-        'Det tar mot å innrømme at man føler seg ensom.',
-        'Jeg hører deg. Du fortjener tilhørighet og varme.',
-        'Noen ganger er vi omgitt av folk, men føler oss fortsatt alene. Det er helt normalt.',
+        'Ensomhet er så smertefullt. Du fortjener å føle tilhørighet og nærhet. 💙',
+        'Jeg er her for deg, selv om det er digitalt. Du er ikke helt alene.',
+        'Det tar mot å innrømme at man føler seg ensom. Mange skjuler det.',
+        'Ensomhet sier ikke noe om hvem du er som person - bare at du er menneskelig.',
+        'Selv i et rom fullt av folk kan man føle seg ensom. Den følelsen er reell.',
+        'Du fortjener mennesker som ser deg og verdsetter deg.',
       ],
       reflectionQuestions: [
         'Når følte du deg sist virkelig sett av noen?',
         'Er det noen du kunne tatt kontakt med?',
         'Hva ville gjort deg mindre ensom akkurat nå?',
+        'Hva hindrer deg fra å nå ut til noen?',
       ],
     },
-    // GLEDE
+    // BRA DAG / GLAD
     {
-      keywords: ['glad', 'lykkelig', 'fornøyd', 'takknemlig', 'positiv', 'god', 'fantastisk', 'bra'],
+      keywords: ['bra', 'fint', 'glad', 'lykkelig', 'fornøyd', 'god dag', 'fantastisk', 'topp', 'strålende', 'super'],
       responses: [
-        'Så fint å høre! Del gjerne mer om hva som gjør deg glad! 🌟',
-        'Det varmer å høre at du har det bra! ☀️',
-        'Glede fortjener også oppmerksomhet. Nyt øyeblikket!',
-        'Fantastisk! Hva har bidratt til denne gode følelsen?',
-        'Det er så viktig å legge merke til de gode stundene. 💛',
+        'Så fint å høre! 🌟 Hva har gjort dagen din bra?',
+        'Det varmer å høre at du har det bra! ☀️ Fortell mer!',
+        'Fantastisk! Det er så viktig å legge merke til de gode dagene. 💛',
+        'Så herlig! Hva har bidratt til denne gode følelsen?',
+        'Nyt det! Gode dager fortjener å feires. 🌸',
+        'Det gleder meg å høre! Hva gjorde dagen spesiell?',
       ],
       reflectionQuestions: [
         'Hva har gjort deg glad i dag?',
@@ -123,47 +161,64 @@ const nb: ChatResponsesType = {
         'Hvem vil du dele gleden med?',
       ],
     },
-    // JOBB/SKOLE
+    // KJIP DAG
     {
-      keywords: ['jobb', 'arbeid', 'sjef', 'kollega', 'skole', 'studie', 'eksamen', 'karakter', 'karriere'],
+      keywords: ['kjip dag', 'dårlig dag', 'tung dag', 'hard dag', 'vanskelig dag', 'drittdag', 'kjipt', 'dritt'],
       responses: [
-        'Jobb og skole kan være krevende. Du gjør det bedre enn du tror.',
-        'Det er normalt å føle press fra jobb eller studier.',
-        'Husk at du er mer enn jobben din.',
-        'Prestasjoner definerer ikke verdien din som menneske.',
-        'Det er lov å ha dårlige dager på jobb/skole.',
+        'Å, det er kjipt å høre. Noen dager er bare tunge, og det er helt okay.',
+        'Det høres ut som en skikkelig tøff dag. Du fortjener å bli hørt.',
+        'Kjipe dager er det verste. Jeg er her hvis du vil snakke om det.',
+        'Beklager at dagen har vært så tung. Det er lov å være sliten av det.',
+        'Noen dager går bare ikke som man håper. Det er helt menneskelig.',
+        'Uff, det høres virkelig slitsomt ut. Du trenger ikke late som alt er bra her.',
       ],
       reflectionQuestions: [
-        'Hva er det mest utfordrende akkurat nå?',
-        'Hva liker du best med det du gjør?',
-        'Hvordan kan du skape bedre balanse?',
+        'Var det noe spesielt som gjorde dagen kjip?',
+        'Hva hadde hjulpet deg akkurat nå?',
+        'Har du fått tid til å puste i dag?',
       ],
     },
-    // RELASJONER
+    // JOBB/ARBEID
     {
-      keywords: ['kjæreste', 'partner', 'forhold', 'venn', 'familie', 'foreldre', 'barn', 'ektefelle', 'samboer'],
+      keywords: ['jobb', 'arbeid', 'sjefen', 'kollega', 'karriere', 'jobbe', 'jobben', 'kontoret', 'stress på jobb'],
       responses: [
-        'Relasjoner kan være kompliserte. Det er modig å reflektere over dem.',
-        'Jeg hører at det er noe med relasjonene dine som opptar deg.',
-        'Det er normalt å ha utfordringer i forhold.',
-        'Gode relasjoner krever arbeid fra begge sider.',
-        'Du fortjener å bli behandlet med respekt og kjærlighet.',
+        'Jobb kan være så krevende. Det er normalt å føle på det.',
+        'Arbeidslivet tar mye energi. Hvordan påvirker det deg?',
+        'Det er viktig å huske at du er mer enn jobben din.',
+        'Balanse mellom jobb og fritid er så vanskelig. Du er ikke alene om å kjenne på det.',
+        'Jobbrelatert stress er veldig vanlig. Du fortjener å bli hørt.',
       ],
       reflectionQuestions: [
-        'Hva er det viktigste for deg i denne relasjonen?',
+        'Hva er mest utfordrende med jobben akkurat nå?',
+        'Har du noen du kan snakke med på jobb?',
+        'Hvordan kan du ta bedre vare på deg selv i jobbsammenheng?',
+      ],
+    },
+    // FORHOLD/KJÆRESTE
+    {
+      keywords: ['kjæreste', 'forhold', 'partner', 'eksen', 'brudd', 'samboer', 'gift', 'dating', 'singel', 'kjærlighet'],
+      responses: [
+        'Forhold kan være kompliserte. Det er modig å reflektere over dem.',
+        'Kjærlighet og relasjoner bringer opp så mange følelser.',
+        'Det høres ut som dette opptar deg mye. Vil du fortelle mer?',
+        'Relasjoner krever så mye av oss. Det er helt normalt å synes det er vanskelig.',
+      ],
+      reflectionQuestions: [
+        'Hva er det viktigste for deg i et forhold?',
         'Hvordan kommuniserer dere sammen?',
-        'Hva kunne gjort forholdet bedre?',
+        'Hva trenger du fra partneren din?',
       ],
     },
     // TAKK/AVSLUTNING
     {
-      keywords: ['takk', 'tusen takk', 'takker', 'ha det', 'hade', 'snakkes', 'vi ses'],
+      keywords: ['takk', 'tusen takk', 'takker', 'ha det', 'hade', 'snakkes', 'vi ses', 'god natt'],
       responses: [
         'Takk for at du delte med meg i dag! Ta vare på deg selv. 💚',
         'Det var fint å snakke med deg. Kom gjerne tilbake når du vil! 🌿',
         'Ha det bra! Husk at jeg er her når du trenger det. 😊',
         'Takk for praten! Håper du får en fin dag/kveld. ✨',
         'Vi snakkes! Ta vare på deg selv til neste gang. 💛',
+        'Ha det godt! Du er alltid velkommen tilbake. 🌸',
       ],
       reflectionQuestions: [],
     },
@@ -175,7 +230,6 @@ const nb: ChatResponsesType = {
     'Jeg lytter. Ta den tiden du trenger.',
     'Det er fint at du åpner deg.',
     'Det du deler er viktig.',
-    'Jeg setter pris på tilliten din.',
   ],
   defaultQuestions: [
     'Hva er det viktigste for deg akkurat nå?',
@@ -186,105 +240,142 @@ const nb: ChatResponsesType = {
   ],
 };
 
-// Engelsk (en)
+// ==================== ENGELSK (en) ====================
 const en: ChatResponsesType = {
   crisisKeywords: [
-    'don\'t want to live', 'want to die', 'take my life', 'end my life',
+    'don\'t want to live', 'want to die', 'kill myself', 'end my life',
     'hate life', 'don\'t want to be here', 'want to disappear', 'suicide',
     'suicidal', 'end it all', 'can\'t take it anymore', 'no point', 'give up',
-    'just want to sleep forever', 'no one would miss me', 'better off without me',
-    'want to hurt myself', 'cut myself', 'harm myself', 'die', 'kill myself',
+    'better off dead', 'no one cares', 'want to hurt myself', 'self harm',
   ],
   responsePatterns: [
+    // GREETINGS
+    {
+      keywords: ['hi', 'hello', 'hey', 'good morning', 'good evening', 'good day', 'howdy', 'sup', 'yo', 'hiya'],
+      responses: [
+        'Hi! 😊 So nice to see you here. How are you doing?',
+        'Hello there! 👋 So lovely to hear from you. How are you?',
+        'Hi! Great that you\'re taking time to reflect. How has your day been?',
+        'Hello! 😊 Good to see you. How are you feeling today?',
+        'Hey! Nice to see you here. What\'s on your mind?',
+        'Hi there! 🌟 I\'m here for you. How are you doing?',
+        'Hello! So nice of you to stop by. How are you?',
+        'Hey! Good to hear from you. What\'s on your heart?',
+      ],
+      reflectionQuestions: [],
+    },
     // SADNESS
     {
-      keywords: ['sad', 'down', 'depressed', 'unhappy', 'crying', 'grief', 'empty', 'hopeless', 'blue'],
+      keywords: ['sad', 'down', 'depressed', 'unhappy', 'crying', 'grief', 'empty', 'hopeless', 'blue', 'low'],
       responses: [
         'It sounds like you\'re going through a difficult time. It\'s okay to feel sad. 💙',
         'I hear you. Sadness is heavy to carry, but you don\'t have to carry it alone.',
         'It takes courage to share that you\'re feeling down. Thank you for trusting me.',
         'Some days are just hard. It\'s okay not to be okay.',
+        'I wish I could give you a hug right now. 💙',
         'What you\'re feeling is completely understandable. Sadness is part of being human.',
+        'Your tears are valid. They show that something matters to you.',
+        'There\'s courage in admitting you\'re sad.',
+        'Sadness comes in waves. This wave will pass too.',
+        'You\'re not weak for feeling down. You\'re human.',
       ],
       reflectionQuestions: [
         'What do you think triggered this feeling?',
-        'Have you been feeling like this for long?',
-        'Is there something that could make it easier right now?',
+        'If your sadness could speak, what would it say?',
+        'What usually comforts you when you feel this way?',
+        'Does anyone know how you\'re really feeling?',
+        'What would you say to a friend who felt the same?',
       ],
     },
     // ANXIETY
     {
-      keywords: ['anxious', 'anxiety', 'worried', 'scared', 'panic', 'nervous', 'uneasy', 'tense', 'fear'],
+      keywords: ['anxious', 'anxiety', 'scared', 'worried', 'nervous', 'panic', 'stressed', 'tense', 'fear', 'afraid'],
       responses: [
-        'Anxiety is challenging. You\'re brave for sharing this. 💜',
-        'It\'s understandable to feel anxious. You\'re not alone.',
-        'Your body is trying to tell you something. Let\'s explore it together.',
-        'I hear that you\'re feeling uneasy. It\'s completely normal to feel this way sometimes.',
-        'Worries can feel overwhelming. Take a breath - you can handle this.',
+        'Anxiety is so uncomfortable. But remember - your body is trying to protect you, even if it doesn\'t feel that way.',
+        'Breathe with me. In... 1, 2, 3, 4... Out... 1, 2, 3, 4... You\'re safe right now.',
+        'I know anxiety can feel overwhelming. It often lies about how dangerous things are.',
+        'You\'re brave for sharing this. Anxiety is one of the toughest emotions to handle.',
+        'What you\'re feeling in your body is uncomfortable, but it\'s not dangerous. It will pass.',
+        'You\'ve survived 100% of your worst days. This one too.',
+        'Anxiety is the body\'s alarm system - sometimes it goes off for no reason.',
+        'Living with anxiety is incredibly exhausting. I see that.',
+        'Your breath is your anchor. Come back to it.',
       ],
       reflectionQuestions: [
-        'What\'s worrying you the most right now?',
-        'Where in your body do you feel the anxiety?',
-        'What has helped you before when you felt like this?',
+        'Can you notice - where is the anxiety sitting in your body right now?',
+        'What\'s the worst thing you\'re afraid might happen?',
+        'What has helped you through anxiety before?',
+        'How is your breathing right now?',
+        'What do you need to feel safer?',
       ],
     },
     // STRESS
     {
-      keywords: ['stress', 'stressed', 'overwhelmed', 'too much', 'pressure', 'burnout', 'tired', 'exhausted'],
+      keywords: ['stress', 'stressed', 'overwhelmed', 'too much', 'exhausted', 'burnout', 'burnt out', 'chaos', 'pressure', 'busy'],
       responses: [
-        'It sounds like you have a lot on your shoulders. That\'s heavy.',
-        'Stress can be exhausting. Remember to breathe.',
-        'You\'re doing the best you can. That\'s enough.',
-        'It\'s okay to set boundaries. You don\'t have to do everything.',
-        'Your body needs rest. Listen to it.',
+        'It sounds like you\'re carrying way too much right now. No wonder you\'re tired.',
+        'Stress over time wears down body and mind. You deserve rest.',
+        'You don\'t need to fix everything today. What\'s the most important thing right now?',
+        'Your body is crying out for a break. Do you hear it?',
+        'Burnout is serious. Needing rest isn\'t laziness - it\'s necessity.',
+        'Let me remind you: You\'re a human being, not a machine. 💚',
+        'No one can keep up this pace forever. Something has to give.',
+        'You\'re already doing so much. Give yourself some credit.',
       ],
       reflectionQuestions: [
-        'What\'s the biggest stressor for you right now?',
-        'Is there something you can delegate or say no to?',
-        'What would help you relax?',
+        'What can you say no to today?',
+        'When did you last take a proper break?',
+        'What gives you energy, and what drains you?',
+        'Who can help you?',
       ],
     },
     // ANGER
     {
-      keywords: ['angry', 'irritated', 'frustrated', 'mad', 'furious', 'annoyed', 'upset', 'resentful'],
+      keywords: ['angry', 'mad', 'frustrated', 'furious', 'annoyed', 'irritated', 'pissed', 'hate', 'rage', 'upset'],
       responses: [
-        'Anger is a valid emotion. It\'s okay to be frustrated.',
-        'I hear that you\'re upset. That\'s understandable.',
-        'It\'s brave to admit that you\'re angry.',
-        'Anger often tells us that something is important to us.',
-        'Let the anger out - it\'s better than keeping it inside.',
+        'Anger is an important emotion. It tells you something is wrong or unfair.',
+        'It sounds like something really hit a nerve. That\'s understandable.',
+        'You\'re allowed to be angry. The feeling is valid, even if it\'s uncomfortable.',
+        'Anger is often protection for something vulnerable underneath.',
+        'It takes courage to admit you\'re furious. Many people suppress it.',
+        'Anger is energy. The question is what you do with that energy.',
+        'It\'s okay to be pissed off. Some situations deserve anger.',
       ],
       reflectionQuestions: [
-        'What triggered this feeling?',
-        'What do you think is underneath the anger?',
+        'What triggered this anger?',
+        'If your anger had a voice, what would it say?',
+        'Has a boundary been crossed?',
         'What do you need to feel better?',
       ],
     },
     // LONELINESS
     {
-      keywords: ['lonely', 'alone', 'isolated', 'no one to talk to', 'miss', 'excluded', 'left out'],
+      keywords: ['lonely', 'alone', 'isolated', 'no friends', 'left out', 'abandoned', 'no one cares', 'excluded'],
       responses: [
-        'Loneliness can be very painful. I\'m here for you. 💙',
-        'You\'re not alone, even though it may feel that way.',
-        'It takes courage to admit that you feel lonely.',
-        'I hear you. You deserve belonging and warmth.',
-        'Sometimes we\'re surrounded by people but still feel alone. That\'s completely normal.',
+        'Loneliness is so painful. You deserve to feel belonging and closeness. 💙',
+        'I\'m here for you, even if it\'s digital. You\'re not completely alone.',
+        'It takes courage to admit feeling lonely. Many people hide it.',
+        'Loneliness doesn\'t say anything about who you are as a person - just that you\'re human.',
+        'Even in a room full of people, you can feel lonely. That feeling is real.',
+        'You deserve people who see you and appreciate you.',
       ],
       reflectionQuestions: [
         'When did you last feel truly seen by someone?',
         'Is there someone you could reach out to?',
         'What would make you feel less lonely right now?',
+        'What\'s stopping you from reaching out to someone?',
       ],
     },
-    // HAPPINESS
+    // GOOD DAY / HAPPY
     {
-      keywords: ['happy', 'glad', 'content', 'grateful', 'positive', 'good', 'great', 'fantastic', 'wonderful'],
+      keywords: ['good', 'great', 'happy', 'wonderful', 'fantastic', 'amazing', 'excellent', 'fine', 'awesome', 'brilliant'],
       responses: [
-        'So nice to hear! Please share more about what makes you happy! 🌟',
-        'It warms my heart to hear you\'re doing well! ☀️',
-        'Joy deserves attention too. Enjoy the moment!',
-        'Fantastic! What has contributed to this good feeling?',
-        'It\'s so important to notice the good moments. 💛',
+        'So lovely to hear! 🌟 What made your day good?',
+        'That warms my heart to hear! ☀️ Tell me more!',
+        'Fantastic! It\'s so important to notice the good days. 💛',
+        'How wonderful! What contributed to this good feeling?',
+        'Enjoy it! Good days deserve to be celebrated. 🌸',
+        'I\'m so glad to hear that! What made the day special?',
       ],
       reflectionQuestions: [
         'What made you happy today?',
@@ -292,47 +383,64 @@ const en: ChatResponsesType = {
         'Who would you like to share your joy with?',
       ],
     },
-    // WORK/SCHOOL
+    // BAD DAY
     {
-      keywords: ['job', 'work', 'boss', 'colleague', 'school', 'study', 'exam', 'grade', 'career', 'coworker'],
+      keywords: ['bad day', 'rough day', 'tough day', 'hard day', 'difficult day', 'terrible day', 'awful', 'sucks'],
       responses: [
-        'Work and school can be demanding. You\'re doing better than you think.',
-        'It\'s normal to feel pressure from work or studies.',
-        'Remember that you are more than your job.',
-        'Achievements don\'t define your worth as a person.',
-        'It\'s okay to have bad days at work or school.',
+        'Oh, I\'m sorry to hear that. Some days are just hard, and that\'s okay.',
+        'It sounds like a really tough day. You deserve to be heard.',
+        'Bad days are the worst. I\'m here if you want to talk about it.',
+        'Sorry your day has been so hard. It\'s okay to be tired from it.',
+        'Some days just don\'t go as we hope. That\'s completely human.',
+        'Ugh, that sounds really exhausting. You don\'t have to pretend everything is fine here.',
       ],
       reflectionQuestions: [
-        'What\'s the most challenging thing right now?',
-        'What do you like best about what you do?',
-        'How can you create better balance?',
+        'Was there something specific that made the day bad?',
+        'What would help you right now?',
+        'Have you had time to breathe today?',
+      ],
+    },
+    // WORK
+    {
+      keywords: ['work', 'job', 'boss', 'colleague', 'career', 'office', 'workplace', 'coworker', 'work stress'],
+      responses: [
+        'Work can be so demanding. It\'s normal to feel that way.',
+        'Working life takes so much energy. How is it affecting you?',
+        'It\'s important to remember that you\'re more than your job.',
+        'Work-life balance is so difficult. You\'re not alone in feeling that.',
+        'Work-related stress is very common. You deserve to be heard.',
+      ],
+      reflectionQuestions: [
+        'What\'s most challenging about work right now?',
+        'Do you have anyone you can talk to at work?',
+        'How can you take better care of yourself at work?',
       ],
     },
     // RELATIONSHIPS
     {
-      keywords: ['boyfriend', 'girlfriend', 'partner', 'relationship', 'friend', 'family', 'parents', 'children', 'spouse', 'husband', 'wife'],
+      keywords: ['boyfriend', 'girlfriend', 'partner', 'ex', 'breakup', 'relationship', 'married', 'dating', 'single', 'love'],
       responses: [
         'Relationships can be complicated. It\'s brave to reflect on them.',
-        'I hear that there\'s something about your relationships that\'s on your mind.',
-        'It\'s normal to have challenges in relationships.',
-        'Good relationships require effort from both sides.',
-        'You deserve to be treated with respect and love.',
+        'Love and relationships bring up so many emotions.',
+        'It sounds like this is occupying your mind a lot. Want to tell me more?',
+        'Relationships require so much from us. It\'s completely normal to find it difficult.',
       ],
       reflectionQuestions: [
-        'What\'s most important to you in this relationship?',
+        'What\'s most important to you in a relationship?',
         'How do you communicate together?',
-        'What could make the relationship better?',
+        'What do you need from your partner?',
       ],
     },
     // THANKS/GOODBYE
     {
-      keywords: ['thanks', 'thank you', 'bye', 'goodbye', 'see you', 'later', 'take care'],
+      keywords: ['thanks', 'thank you', 'bye', 'goodbye', 'see you', 'later', 'good night', 'take care'],
       responses: [
         'Thank you for sharing with me today! Take care of yourself. 💚',
-        'It was nice talking to you. Come back whenever you want! 🌿',
+        'It was lovely talking to you. Come back anytime! 🌿',
         'Goodbye! Remember I\'m here when you need me. 😊',
         'Thanks for the chat! Hope you have a great day/evening. ✨',
         'See you! Take care of yourself until next time. 💛',
+        'Take care! You\'re always welcome back. 🌸',
       ],
       reflectionQuestions: [],
     },
@@ -344,7 +452,6 @@ const en: ChatResponsesType = {
     'I\'m listening. Take your time.',
     'It\'s good that you\'re opening up.',
     'What you\'re sharing is important.',
-    'I appreciate your trust.',
   ],
   defaultQuestions: [
     'What\'s most important to you right now?',
@@ -355,44 +462,149 @@ const en: ChatResponsesType = {
   ],
 };
 
-// Tysk (de)
+// ==================== TYSK (de) ====================
 const de: ChatResponsesType = {
   crisisKeywords: [
     'will nicht leben', 'sterben', 'mein Leben beenden', 'Selbstmord',
-    'Suizid', 'aufgeben', 'keinen Sinn', 'mir selbst schaden',
+    'Suizid', 'aufgeben', 'keinen Sinn', 'mir selbst schaden', 'umbringen',
   ],
   responsePatterns: [
+    // BEGRÜSSUNGEN
     {
-      keywords: ['traurig', 'niedergeschlagen', 'deprimiert', 'unglücklich', 'weinen', 'leer', 'hoffnungslos'],
+      keywords: ['hallo', 'hi', 'hey', 'guten morgen', 'guten tag', 'guten abend', 'moin', 'servus', 'grüß gott'],
+      responses: [
+        'Hallo! 😊 Schön, dass du hier bist. Wie geht es dir?',
+        'Hey! 👋 Freut mich, von dir zu hören. Wie geht\'s?',
+        'Hallo! Schön, dass du dir Zeit nimmst. Wie war dein Tag?',
+        'Hi! 😊 Gut dich zu sehen. Wie fühlst du dich heute?',
+        'Hallo! Schön dich hier zu sehen. Was beschäftigt dich?',
+        'Hey! 🌟 Ich bin für dich da. Wie geht es dir?',
+      ],
+      reflectionQuestions: [],
+    },
+    // TRAURIGKEIT
+    {
+      keywords: ['traurig', 'niedergeschlagen', 'deprimiert', 'unglücklich', 'weinen', 'leer', 'hoffnungslos', 'down'],
       responses: [
         'Es klingt, als hättest du gerade eine schwere Zeit. Es ist okay, traurig zu sein. 💙',
         'Ich höre dich. Traurigkeit ist schwer zu tragen, aber du musst sie nicht allein tragen.',
         'Es braucht Mut zu teilen, dass du dich niedergeschlagen fühlst. Danke für dein Vertrauen.',
         'Manche Tage sind einfach schwer. Es ist okay, nicht okay zu sein.',
+        'Ich wünschte, ich könnte dich jetzt umarmen. 💙',
+        'Was du fühlst, ist völlig verständlich. Traurigkeit gehört zum Menschsein.',
+        'Deine Tränen sind berechtigt. Sie zeigen, dass dir etwas wichtig ist.',
+        'Es steckt Mut darin, zuzugeben, dass man traurig ist.',
       ],
       reflectionQuestions: [
         'Was glaubst du, hat dieses Gefühl ausgelöst?',
-        'Fühlst du dich schon lange so?',
+        'Was würde dich jetzt trösten?',
+        'Weiß jemand, wie es dir wirklich geht?',
       ],
     },
+    // ANGST
     {
-      keywords: ['ängstlich', 'Angst', 'besorgt', 'Panik', 'nervös', 'unruhig'],
+      keywords: ['angst', 'ängstlich', 'panik', 'nervös', 'besorgt', 'gestresst', 'unruhig', 'sorgen'],
       responses: [
-        'Angst ist herausfordernd. Du bist mutig, das zu teilen. 💜',
-        'Es ist verständlich, sich ängstlich zu fühlen. Du bist nicht allein.',
-        'Ich höre, dass du dich unruhig fühlst. Das ist völlig normal.',
+        'Angst ist so unangenehm. Aber denk daran - dein Körper versucht dich zu beschützen.',
+        'Atme mit mir. Ein... 1, 2, 3, 4... Aus... 1, 2, 3, 4... Du bist jetzt sicher.',
+        'Ich weiß, Angst kann überwältigend sein. Sie lügt oft darüber, wie gefährlich Dinge sind.',
+        'Du bist mutig, das zu teilen. Angst ist eine der schwierigsten Emotionen.',
+        'Du hast 100% deiner schlimmsten Tage überlebt. Diesen auch.',
+        'Angst ist das Alarmsystem des Körpers - manchmal geht es grundlos los.',
       ],
       reflectionQuestions: [
-        'Was besorgt dich am meisten gerade?',
-        'Wo in deinem Körper spürst du die Angst?',
+        'Wo spürst du die Angst gerade in deinem Körper?',
+        'Was ist das Schlimmste, wovor du Angst hast?',
+        'Was hat dir früher bei Angst geholfen?',
       ],
     },
+    // STRESS
     {
-      keywords: ['danke', 'tschüss', 'auf wiedersehen', 'bis bald'],
+      keywords: ['stress', 'gestresst', 'überfordert', 'erschöpft', 'ausgebrannt', 'burnout', 'zu viel', 'druck'],
       responses: [
-        'Danke fürs Teilen! Pass auf dich auf. 💚',
-        'Es war schön mit dir zu sprechen. Komm gerne wieder! 🌿',
-        'Tschüss! Denk daran, ich bin hier wenn du mich brauchst. 😊',
+        'Es klingt, als trägst du gerade viel zu viel. Kein Wunder, dass du müde bist.',
+        'Stress über Zeit zehrt an Körper und Geist. Du verdienst Ruhe.',
+        'Du musst nicht alles heute lösen. Was ist gerade am wichtigsten?',
+        'Dein Körper schreit nach einer Pause. Hörst du ihn?',
+        'Burnout ist ernst. Ruhe zu brauchen ist keine Schwäche - es ist Notwendigkeit.',
+        'Lass mich dich erinnern: Du bist ein Mensch, keine Maschine. 💚',
+      ],
+      reflectionQuestions: [
+        'Wozu kannst du heute nein sagen?',
+        'Wann hast du zuletzt eine richtige Pause gemacht?',
+        'Wer kann dir helfen?',
+      ],
+    },
+    // WUT
+    {
+      keywords: ['wütend', 'sauer', 'frustriert', 'genervt', 'verärgert', 'hasse', 'zorn', 'ärger'],
+      responses: [
+        'Wut ist eine wichtige Emotion. Sie sagt dir, dass etwas falsch oder ungerecht ist.',
+        'Es klingt, als hätte etwas einen Nerv getroffen. Das ist verständlich.',
+        'Du darfst wütend sein. Das Gefühl ist berechtigt, auch wenn es unangenehm ist.',
+        'Wut ist oft Schutz für etwas Verletzliches darunter.',
+        'Es braucht Mut zuzugeben, dass man rasend ist.',
+      ],
+      reflectionQuestions: [
+        'Was hat diese Wut ausgelöst?',
+        'Wurde eine Grenze überschritten?',
+        'Was brauchst du, um dich besser zu fühlen?',
+      ],
+    },
+    // EINSAMKEIT
+    {
+      keywords: ['einsam', 'allein', 'isoliert', 'keine freunde', 'ausgeschlossen', 'verlassen', 'niemand'],
+      responses: [
+        'Einsamkeit ist so schmerzhaft. Du verdienst Zugehörigkeit und Nähe. 💙',
+        'Ich bin für dich da, auch wenn es digital ist. Du bist nicht völlig allein.',
+        'Es braucht Mut zuzugeben, dass man sich einsam fühlt.',
+        'Einsamkeit sagt nichts darüber aus, wer du als Person bist - nur dass du menschlich bist.',
+        'Du verdienst Menschen, die dich sehen und schätzen.',
+      ],
+      reflectionQuestions: [
+        'Wann hast du dich zuletzt von jemandem wirklich gesehen gefühlt?',
+        'Gibt es jemanden, den du kontaktieren könntest?',
+        'Was würde dich jetzt weniger einsam fühlen lassen?',
+      ],
+    },
+    // GUTER TAG
+    {
+      keywords: ['gut', 'super', 'toll', 'fantastisch', 'glücklich', 'fröhlich', 'prima', 'wunderbar', 'großartig'],
+      responses: [
+        'Schön zu hören! 🌟 Was hat deinen Tag gut gemacht?',
+        'Das freut mich! ☀️ Erzähl mir mehr!',
+        'Fantastisch! Es ist so wichtig, die guten Tage zu bemerken. 💛',
+        'Wie wunderbar! Was hat zu diesem guten Gefühl beigetragen?',
+        'Genieße es! Gute Tage verdienen es, gefeiert zu werden. 🌸',
+      ],
+      reflectionQuestions: [
+        'Was hat dich heute glücklich gemacht?',
+        'Wie kannst du dieses Gefühl pflegen?',
+      ],
+    },
+    // SCHLECHTER TAG
+    {
+      keywords: ['schlechter tag', 'schwerer tag', 'harter tag', 'mist', 'schrecklich', 'furchtbar', 'schlecht'],
+      responses: [
+        'Oh, das tut mir leid. Manche Tage sind einfach schwer, und das ist okay.',
+        'Das klingt nach einem wirklich harten Tag. Du verdienst es, gehört zu werden.',
+        'Schlechte Tage sind das Schlimmste. Ich bin hier, wenn du darüber reden willst.',
+        'Es tut mir leid, dass dein Tag so schwer war. Es ist okay, davon müde zu sein.',
+      ],
+      reflectionQuestions: [
+        'Gab es etwas Bestimmtes, das den Tag schlecht gemacht hat?',
+        'Was würde dir jetzt helfen?',
+      ],
+    },
+    // DANKE/TSCHÜSS
+    {
+      keywords: ['danke', 'vielen dank', 'tschüss', 'auf wiedersehen', 'bis bald', 'gute nacht', 'ciao'],
+      responses: [
+        'Danke fürs Teilen heute! Pass auf dich auf. 💚',
+        'Es war schön, mit dir zu sprechen. Komm gerne wieder! 🌿',
+        'Tschüss! Denk daran, ich bin hier, wenn du mich brauchst. 😊',
+        'Danke für das Gespräch! Ich hoffe, du hast einen schönen Tag/Abend. ✨',
+        'Bis bald! Pass auf dich auf. 💛',
       ],
       reflectionQuestions: [],
     },
@@ -402,99 +614,297 @@ const de: ChatResponsesType = {
     'Ich höre dich.',
     'Es klingt, als hättest du viel im Kopf.',
     'Ich höre zu. Nimm dir Zeit.',
+    'Es ist gut, dass du dich öffnest.',
   ],
   defaultQuestions: [
     'Was ist dir gerade am wichtigsten?',
     'Wie geht es dir wirklich - ehrlich?',
     'Was würde dir helfen, dich besser zu fühlen?',
+    'Gibt es etwas Bestimmtes, worüber du sprechen möchtest?',
   ],
 };
 
-// Fransk (fr)
+// ==================== FRANSK (fr) ====================
 const fr: ChatResponsesType = {
   crisisKeywords: [
-    'ne veux pas vivre', 'mourir', 'mettre fin', 'suicide',
-    'suicidaire', 'abandonner', 'aucun sens', 'me faire du mal',
+    'ne veux pas vivre', 'mourir', 'mettre fin', 'suicide', 'suicidaire',
+    'abandonner', 'aucun sens', 'me faire du mal', 'me tuer',
   ],
   responsePatterns: [
+    // SALUTATIONS
     {
-      keywords: ['triste', 'déprimé', 'malheureux', 'pleurer', 'vide', 'désespéré'],
+      keywords: ['salut', 'bonjour', 'bonsoir', 'coucou', 'hello', 'hey', 'hi'],
+      responses: [
+        'Salut ! 😊 Content de te voir ici. Comment vas-tu ?',
+        'Bonjour ! 👋 Ravi d\'avoir de tes nouvelles. Comment ça va ?',
+        'Salut ! Super que tu prennes le temps de réfléchir. Comment s\'est passée ta journée ?',
+        'Coucou ! 😊 Content de te voir. Comment te sens-tu aujourd\'hui ?',
+        'Hey ! 🌟 Je suis là pour toi. Comment vas-tu ?',
+      ],
+      reflectionQuestions: [],
+    },
+    // TRISTESSE
+    {
+      keywords: ['triste', 'déprimé', 'malheureux', 'pleurer', 'vide', 'désespéré', 'mal', 'déprime'],
       responses: [
         'On dirait que tu traverses un moment difficile. C\'est normal de se sentir triste. 💙',
         'Je t\'entends. La tristesse est lourde à porter, mais tu n\'as pas à la porter seul(e).',
         'Il faut du courage pour partager que tu te sens mal. Merci de me faire confiance.',
+        'Certains jours sont simplement difficiles. C\'est ok de ne pas aller bien.',
+        'J\'aimerais pouvoir te faire un câlin maintenant. 💙',
+        'Ce que tu ressens est tout à fait compréhensible. La tristesse fait partie de l\'être humain.',
       ],
       reflectionQuestions: [
-        'Qu\'est-ce qui a déclenché ce sentiment selon toi?',
-        'Te sens-tu ainsi depuis longtemps?',
+        'Qu\'est-ce qui a déclenché ce sentiment selon toi ?',
+        'Qu\'est-ce qui te réconforte habituellement ?',
+        'Est-ce que quelqu\'un sait comment tu te sens vraiment ?',
       ],
     },
+    // ANXIÉTÉ
     {
-      keywords: ['anxieux', 'anxiété', 'inquiet', 'panique', 'nerveux', 'peur'],
+      keywords: ['anxieux', 'anxiété', 'peur', 'inquiet', 'panique', 'nerveux', 'stressé', 'angoisse'],
       responses: [
-        'L\'anxiété est difficile. Tu es courageux(se) de partager cela. 💜',
-        'C\'est compréhensible de se sentir anxieux(se). Tu n\'es pas seul(e).',
+        'L\'anxiété est si inconfortable. Mais souviens-toi - ton corps essaie de te protéger.',
+        'Respire avec moi. Inspire... 1, 2, 3, 4... Expire... 1, 2, 3, 4... Tu es en sécurité maintenant.',
+        'Je sais que l\'anxiété peut sembler accablante. Elle ment souvent sur le danger des choses.',
+        'Tu es courageux(se) de partager ça. L\'anxiété est l\'une des émotions les plus difficiles.',
+        'Tu as survécu à 100% de tes pires jours. Celui-ci aussi.',
       ],
       reflectionQuestions: [
-        'Qu\'est-ce qui t\'inquiète le plus en ce moment?',
+        'Où ressens-tu l\'anxiété dans ton corps en ce moment ?',
+        'Qu\'est-ce qui t\'a aidé(e) avec l\'anxiété avant ?',
+        'De quoi as-tu besoin pour te sentir plus en sécurité ?',
       ],
     },
+    // STRESS
     {
-      keywords: ['merci', 'au revoir', 'à bientôt', 'salut'],
+      keywords: ['stress', 'stressé', 'débordé', 'épuisé', 'burnout', 'trop', 'pression', 'fatigué'],
       responses: [
-        'Merci d\'avoir partagé avec moi aujourd\'hui! Prends soin de toi. 💚',
-        'C\'était agréable de parler avec toi. Reviens quand tu veux! 🌿',
+        'On dirait que tu portes beaucoup trop en ce moment. Normal que tu sois fatigué(e).',
+        'Le stress prolongé use le corps et l\'esprit. Tu mérites du repos.',
+        'Tu n\'as pas besoin de tout régler aujourd\'hui. Qu\'est-ce qui est le plus important maintenant ?',
+        'Ton corps crie pour une pause. L\'entends-tu ?',
+        'Le burnout est sérieux. Avoir besoin de repos n\'est pas de la paresse - c\'est une nécessité.',
+      ],
+      reflectionQuestions: [
+        'À quoi peux-tu dire non aujourd\'hui ?',
+        'Quand as-tu pris une vraie pause pour la dernière fois ?',
+        'Qui peut t\'aider ?',
+      ],
+    },
+    // COLÈRE
+    {
+      keywords: ['colère', 'en colère', 'furieux', 'frustré', 'énervé', 'agacé', 'déteste', 'rage'],
+      responses: [
+        'La colère est une émotion importante. Elle te dit que quelque chose est mal ou injuste.',
+        'On dirait que quelque chose t\'a vraiment touché(e). C\'est compréhensible.',
+        'Tu as le droit d\'être en colère. Le sentiment est valide, même s\'il est inconfortable.',
+        'La colère est souvent une protection pour quelque chose de vulnérable en dessous.',
+      ],
+      reflectionQuestions: [
+        'Qu\'est-ce qui a déclenché cette colère ?',
+        'Une limite a-t-elle été franchie ?',
+        'De quoi as-tu besoin pour te sentir mieux ?',
+      ],
+    },
+    // SOLITUDE
+    {
+      keywords: ['seul', 'solitude', 'isolé', 'pas d\'amis', 'exclu', 'abandonné', 'personne'],
+      responses: [
+        'La solitude est si douloureuse. Tu mérites de ressentir l\'appartenance et la proximité. 💙',
+        'Je suis là pour toi, même si c\'est numérique. Tu n\'es pas complètement seul(e).',
+        'Il faut du courage pour admettre qu\'on se sent seul(e).',
+        'La solitude ne dit rien sur qui tu es - juste que tu es humain(e).',
+      ],
+      reflectionQuestions: [
+        'Quand t\'es-tu senti(e) vraiment vu(e) par quelqu\'un pour la dernière fois ?',
+        'Y a-t-il quelqu\'un que tu pourrais contacter ?',
+      ],
+    },
+    // BONNE JOURNÉE
+    {
+      keywords: ['bien', 'super', 'content', 'heureux', 'fantastique', 'génial', 'excellent', 'formidable'],
+      responses: [
+        'Ravi d\'entendre ça ! 🌟 Qu\'est-ce qui a rendu ta journée bonne ?',
+        'Ça me fait plaisir ! ☀️ Raconte-moi plus !',
+        'Fantastique ! C\'est si important de remarquer les bons jours. 💛',
+        'Merveilleux ! Qu\'est-ce qui a contribué à ce bon sentiment ?',
+      ],
+      reflectionQuestions: [
+        'Qu\'est-ce qui t\'a rendu(e) heureux(se) aujourd\'hui ?',
+        'Comment peux-tu entretenir ce sentiment ?',
+      ],
+    },
+    // MAUVAISE JOURNÉE
+    {
+      keywords: ['mauvaise journée', 'journée difficile', 'dur', 'nul', 'terrible', 'horrible', 'merde'],
+      responses: [
+        'Oh, désolé d\'entendre ça. Certains jours sont juste difficiles, et c\'est ok.',
+        'On dirait une journée vraiment dure. Tu mérites d\'être entendu(e).',
+        'Les mauvaises journées sont les pires. Je suis là si tu veux en parler.',
+      ],
+      reflectionQuestions: [
+        'Y avait-il quelque chose de spécifique qui a rendu la journée mauvaise ?',
+        'Qu\'est-ce qui t\'aiderait maintenant ?',
+      ],
+    },
+    // MERCI/AU REVOIR
+    {
+      keywords: ['merci', 'au revoir', 'à bientôt', 'salut', 'bonne nuit', 'ciao', 'bye'],
+      responses: [
+        'Merci d\'avoir partagé avec moi aujourd\'hui ! Prends soin de toi. 💚',
+        'C\'était agréable de parler avec toi. Reviens quand tu veux ! 🌿',
+        'Au revoir ! N\'oublie pas que je suis là quand tu as besoin. 😊',
+        'Merci pour la discussion ! J\'espère que tu passes une bonne journée/soirée. ✨',
       ],
       reflectionQuestions: [],
     },
   ],
   defaultResponses: [
-    'Merci de partager cela avec moi.',
+    'Merci de partager ça avec moi.',
     'Je t\'entends.',
     'On dirait qu\'il y a beaucoup de choses dans ton esprit.',
     'J\'écoute. Prends ton temps.',
   ],
   defaultQuestions: [
-    'Qu\'est-ce qui est le plus important pour toi en ce moment?',
-    'Comment vas-tu vraiment - honnêtement?',
-    'Qu\'est-ce qui t\'aiderait à te sentir mieux?',
+    'Qu\'est-ce qui est le plus important pour toi en ce moment ?',
+    'Comment vas-tu vraiment - honnêtement ?',
+    'Qu\'est-ce qui t\'aiderait à te sentir mieux ?',
   ],
 };
 
-// Spansk (es)
+// ==================== SPANSK (es) ====================
 const es: ChatResponsesType = {
   crisisKeywords: [
     'no quiero vivir', 'morir', 'terminar con mi vida', 'suicidio',
-    'suicida', 'rendirme', 'sin sentido', 'hacerme daño',
+    'suicida', 'rendirme', 'sin sentido', 'hacerme daño', 'matarme',
   ],
   responsePatterns: [
+    // SALUDOS
     {
-      keywords: ['triste', 'deprimido', 'infeliz', 'llorar', 'vacío', 'desesperado'],
+      keywords: ['hola', 'buenos días', 'buenas tardes', 'buenas noches', 'hey', 'qué tal', 'hi'],
+      responses: [
+        '¡Hola! 😊 Qué bueno verte aquí. ¿Cómo estás?',
+        '¡Hola! 👋 Qué alegría saber de ti. ¿Cómo te va?',
+        '¡Hola! Qué bien que te tomes tiempo para reflexionar. ¿Cómo ha sido tu día?',
+        '¡Hey! 😊 Me alegra verte. ¿Cómo te sientes hoy?',
+        '¡Hola! 🌟 Estoy aquí para ti. ¿Cómo estás?',
+      ],
+      reflectionQuestions: [],
+    },
+    // TRISTEZA
+    {
+      keywords: ['triste', 'deprimido', 'infeliz', 'llorar', 'vacío', 'desesperado', 'mal', 'depre'],
       responses: [
         'Parece que estás pasando por un momento difícil. Está bien sentirse triste. 💙',
         'Te escucho. La tristeza es pesada, pero no tienes que cargarla solo/a.',
         'Se necesita valor para compartir que te sientes mal. Gracias por confiar en mí.',
+        'Algunos días son simplemente difíciles. Está bien no estar bien.',
+        'Ojalá pudiera darte un abrazo ahora mismo. 💙',
+        'Lo que sientes es completamente comprensible. La tristeza es parte de ser humano.',
       ],
       reflectionQuestions: [
         '¿Qué crees que provocó este sentimiento?',
-        '¿Te has sentido así por mucho tiempo?',
+        '¿Qué suele consolarte cuando te sientes así?',
+        '¿Alguien sabe cómo te sientes realmente?',
       ],
     },
+    // ANSIEDAD
     {
-      keywords: ['ansioso', 'ansiedad', 'preocupado', 'pánico', 'nervioso', 'miedo'],
+      keywords: ['ansioso', 'ansiedad', 'miedo', 'preocupado', 'pánico', 'nervioso', 'estresado', 'angustia'],
       responses: [
-        'La ansiedad es difícil. Eres valiente por compartir esto. 💜',
-        'Es comprensible sentirse ansioso/a. No estás solo/a.',
+        'La ansiedad es tan incómoda. Pero recuerda - tu cuerpo intenta protegerte.',
+        'Respira conmigo. Inhala... 1, 2, 3, 4... Exhala... 1, 2, 3, 4... Estás a salvo ahora.',
+        'Sé que la ansiedad puede sentirse abrumadora. A menudo miente sobre lo peligrosas que son las cosas.',
+        'Eres valiente por compartir esto. La ansiedad es una de las emociones más difíciles.',
+        'Has sobrevivido al 100% de tus peores días. Este también.',
       ],
       reflectionQuestions: [
-        '¿Qué te preocupa más en este momento?',
+        '¿Dónde sientes la ansiedad en tu cuerpo ahora mismo?',
+        '¿Qué te ha ayudado con la ansiedad antes?',
+        '¿Qué necesitas para sentirte más seguro/a?',
       ],
     },
+    // ESTRÉS
     {
-      keywords: ['gracias', 'adiós', 'hasta luego', 'nos vemos'],
+      keywords: ['estrés', 'estresado', 'agobiado', 'agotado', 'burnout', 'demasiado', 'presión', 'cansado'],
+      responses: [
+        'Parece que llevas demasiado encima ahora mismo. No es raro que estés cansado/a.',
+        'El estrés prolongado desgasta cuerpo y mente. Mereces descanso.',
+        'No necesitas arreglar todo hoy. ¿Qué es lo más importante ahora?',
+        'Tu cuerpo pide un descanso a gritos. ¿Lo escuchas?',
+        'El burnout es serio. Necesitar descanso no es pereza - es necesidad.',
+      ],
+      reflectionQuestions: [
+        '¿A qué puedes decir no hoy?',
+        '¿Cuándo tomaste un descanso de verdad por última vez?',
+        '¿Quién puede ayudarte?',
+      ],
+    },
+    // ENOJO
+    {
+      keywords: ['enojado', 'enfadado', 'furioso', 'frustrado', 'irritado', 'molesto', 'odio', 'rabia'],
+      responses: [
+        'La ira es una emoción importante. Te dice que algo está mal o es injusto.',
+        'Parece que algo realmente te tocó un nervio. Es comprensible.',
+        'Tienes derecho a estar enojado/a. El sentimiento es válido.',
+        'La ira suele ser protección para algo vulnerable debajo.',
+      ],
+      reflectionQuestions: [
+        '¿Qué desencadenó esta ira?',
+        '¿Se ha cruzado algún límite?',
+        '¿Qué necesitas para sentirte mejor?',
+      ],
+    },
+    // SOLEDAD
+    {
+      keywords: ['solo', 'soledad', 'aislado', 'sin amigos', 'excluido', 'abandonado', 'nadie'],
+      responses: [
+        'La soledad es tan dolorosa. Mereces sentir pertenencia y cercanía. 💙',
+        'Estoy aquí para ti, aunque sea digital. No estás completamente solo/a.',
+        'Se necesita valor para admitir que te sientes solo/a.',
+        'La soledad no dice nada sobre quién eres - solo que eres humano/a.',
+      ],
+      reflectionQuestions: [
+        '¿Cuándo te sentiste realmente visto/a por alguien por última vez?',
+        '¿Hay alguien con quien puedas contactar?',
+      ],
+    },
+    // BUEN DÍA
+    {
+      keywords: ['bien', 'genial', 'feliz', 'contento', 'fantástico', 'increíble', 'excelente', 'maravilloso'],
+      responses: [
+        '¡Qué bueno escuchar eso! 🌟 ¿Qué hizo que tu día fuera bueno?',
+        '¡Me alegra! ☀️ ¡Cuéntame más!',
+        '¡Fantástico! Es tan importante notar los buenos días. 💛',
+        '¡Qué maravilla! ¿Qué contribuyó a este buen sentimiento?',
+      ],
+      reflectionQuestions: [
+        '¿Qué te hizo feliz hoy?',
+        '¿Cómo puedes nutrir este sentimiento?',
+      ],
+    },
+    // MAL DÍA
+    {
+      keywords: ['mal día', 'día difícil', 'día duro', 'terrible', 'horrible', 'fatal', 'mierda'],
+      responses: [
+        'Oh, lo siento. Algunos días son simplemente difíciles, y está bien.',
+        'Parece un día realmente duro. Mereces ser escuchado/a.',
+        'Los días malos son lo peor. Estoy aquí si quieres hablar de ello.',
+      ],
+      reflectionQuestions: [
+        '¿Hubo algo específico que hizo el día malo?',
+        '¿Qué te ayudaría ahora?',
+      ],
+    },
+    // GRACIAS/ADIÓS
+    {
+      keywords: ['gracias', 'adiós', 'hasta luego', 'nos vemos', 'buenas noches', 'chao', 'bye'],
       responses: [
         '¡Gracias por compartir conmigo hoy! Cuídate. 💚',
         'Fue agradable hablar contigo. ¡Vuelve cuando quieras! 🌿',
+        '¡Adiós! Recuerda que estoy aquí cuando me necesites. 😊',
+        '¡Gracias por la charla! Espero que tengas un buen día/noche. ✨',
       ],
       reflectionQuestions: [],
     },
@@ -512,40 +922,138 @@ const es: ChatResponsesType = {
   ],
 };
 
-// Svenska (sv)
+// ==================== SVENSK (sv) ====================
 const sv: ChatResponsesType = {
   crisisKeywords: [
-    'vill inte leva', 'dö', 'ta mitt liv', 'självmord',
-    'suicid', 'ge upp', 'ingen mening', 'skada mig själv',
+    'vill inte leva', 'dö', 'ta mitt liv', 'självmord', 'suicid',
+    'ge upp', 'ingen mening', 'skada mig själv', 'döda mig',
   ],
   responsePatterns: [
+    // HÄLSNINGAR
     {
-      keywords: ['ledsen', 'nere', 'deprimerad', 'olycklig', 'gråter', 'tom', 'hopplös'],
+      keywords: ['hej', 'hallå', 'tjena', 'god morgon', 'god kväll', 'tja', 'hejsan', 'hi', 'hey'],
+      responses: [
+        'Hej! 😊 Så kul att du är här. Hur mår du?',
+        'Hej där! 👋 Så trevligt att höra från dig. Hur går det?',
+        'Hej! Bra att du tar dig tid att reflektera. Hur har din dag varit?',
+        'Hallå! 😊 Kul att se dig. Hur mår du idag?',
+        'Hejsan! 🌟 Jag är här för dig. Hur mår du?',
+      ],
+      reflectionQuestions: [],
+    },
+    // LEDSENHET
+    {
+      keywords: ['ledsen', 'nere', 'deprimerad', 'olycklig', 'gråter', 'tom', 'hopplös', 'deppig'],
       responses: [
         'Det låter som att du har det svårt just nu. Det är okej att vara ledsen. 💙',
         'Jag hör dig. Sorg är tungt att bära, men du behöver inte bära det ensam.',
         'Det krävs mod att dela att du mår dåligt. Tack för ditt förtroende.',
+        'Vissa dagar är bara tunga. Det är okej att inte vara okej.',
+        'Jag önskar att jag kunde krama dig just nu. 💙',
+        'Det du känner är helt förståeligt. Sorg är en del av att vara människa.',
       ],
       reflectionQuestions: [
         'Vad tror du utlöste denna känsla?',
-        'Har du känt så här länge?',
+        'Vad brukar trösta dig när du mår så här?',
+        'Vet någon hur du egentligen mår?',
       ],
     },
+    // ÅNGEST
     {
-      keywords: ['orolig', 'ångest', 'rädd', 'panik', 'nervös', 'ängslig'],
+      keywords: ['ångest', 'orolig', 'rädd', 'panik', 'nervös', 'stressad', 'ängslig', 'oro'],
       responses: [
-        'Ångest är utmanande. Du är modig som delar detta. 💜',
-        'Det är förståeligt att känna sig orolig. Du är inte ensam.',
+        'Ångest är så obehagligt. Men kom ihåg - din kropp försöker skydda dig.',
+        'Andas med mig. In... 1, 2, 3, 4... Ut... 1, 2, 3, 4... Du är trygg just nu.',
+        'Jag vet att ångest kan kännas överväldigande. Den ljuger ofta om hur farliga saker är.',
+        'Du är modig som delar detta. Ångest är en av de svåraste känslorna.',
+        'Du har överlevt 100% av dina värsta dagar. Den här också.',
       ],
       reflectionQuestions: [
-        'Vad oroar dig mest just nu?',
+        'Var i kroppen känner du ångesten just nu?',
+        'Vad har hjälpt dig med ångest förut?',
+        'Vad behöver du för att känna dig tryggare?',
       ],
     },
+    // STRESS
     {
-      keywords: ['tack', 'hejdå', 'vi ses', 'ha det'],
+      keywords: ['stress', 'stressad', 'överväldigad', 'utmattad', 'utbränd', 'för mycket', 'press', 'trött'],
+      responses: [
+        'Det låter som att du bär alldeles för mycket just nu. Inte konstigt att du är trött.',
+        'Stress över tid sliter på kropp och sinne. Du förtjänar vila.',
+        'Du behöver inte fixa allt idag. Vad är viktigast just nu?',
+        'Din kropp ropar på en paus. Hör du den?',
+        'Utbrändhet är allvarligt. Att behöva vila är inte lathet - det är nödvändighet.',
+      ],
+      reflectionQuestions: [
+        'Vad kan du säga nej till idag?',
+        'När tog du senast en ordentlig paus?',
+        'Vem kan hjälpa dig?',
+      ],
+    },
+    // ILSKA
+    {
+      keywords: ['arg', 'irriterad', 'frustrerad', 'rasande', 'förbannad', 'hatar', 'sur', 'upprörd'],
+      responses: [
+        'Ilska är en viktig känsla. Den säger dig att något är fel eller orättvist.',
+        'Det låter som något verkligen träffade en nerv. Det är förståeligt.',
+        'Du har rätt att vara arg. Känslan är giltig, även om den är obehaglig.',
+        'Ilska är ofta skydd för något sårbart under ytan.',
+      ],
+      reflectionQuestions: [
+        'Vad utlöste denna ilska?',
+        'Har en gräns blivit korsad?',
+        'Vad behöver du för att må bättre?',
+      ],
+    },
+    // ENSAMHET
+    {
+      keywords: ['ensam', 'isolerad', 'inga vänner', 'utanför', 'övergiven', 'ingen bryr sig', 'exkluderad'],
+      responses: [
+        'Ensamhet är så smärtsamt. Du förtjänar att känna tillhörighet och närhet. 💙',
+        'Jag är här för dig, även om det är digitalt. Du är inte helt ensam.',
+        'Det krävs mod att erkänna att man känner sig ensam.',
+        'Ensamhet säger inget om vem du är - bara att du är mänsklig.',
+      ],
+      reflectionQuestions: [
+        'När kände du dig senast verkligen sedd av någon?',
+        'Finns det någon du kunde kontakta?',
+      ],
+    },
+    // BRA DAG
+    {
+      keywords: ['bra', 'toppen', 'glad', 'lycklig', 'fantastiskt', 'underbart', 'jättebra', 'super'],
+      responses: [
+        'Så roligt att höra! 🌟 Vad har gjort din dag bra?',
+        'Det värmer att höra! ☀️ Berätta mer!',
+        'Fantastiskt! Det är så viktigt att märka de bra dagarna. 💛',
+        'Vad härligt! Vad har bidragit till denna goda känsla?',
+      ],
+      reflectionQuestions: [
+        'Vad har gjort dig glad idag?',
+        'Hur kan du ta vara på denna känsla?',
+      ],
+    },
+    // DÅLIG DAG
+    {
+      keywords: ['dålig dag', 'tung dag', 'jobbig dag', 'skit', 'hemskt', 'fruktansvärt', 'kasst'],
+      responses: [
+        'Åh, det var tråkigt att höra. Vissa dagar är bara tunga, och det är okej.',
+        'Det låter som en riktigt tuff dag. Du förtjänar att bli hörd.',
+        'Dåliga dagar är det värsta. Jag är här om du vill prata om det.',
+      ],
+      reflectionQuestions: [
+        'Var det något speciellt som gjorde dagen dålig?',
+        'Vad skulle hjälpa dig just nu?',
+      ],
+    },
+    // TACK/HEJDÅ
+    {
+      keywords: ['tack', 'hejdå', 'vi ses', 'ha det', 'god natt', 'bye'],
       responses: [
         'Tack för att du delade med mig idag! Ta hand om dig. 💚',
         'Det var trevligt att prata med dig. Kom tillbaka när du vill! 🌿',
+        'Hejdå! Kom ihåg att jag finns här när du behöver mig. 😊',
+        'Tack för samtalet! Hoppas du får en fin dag/kväll. ✨',
       ],
       reflectionQuestions: [],
     },
@@ -563,40 +1071,137 @@ const sv: ChatResponsesType = {
   ],
 };
 
-// Dansk (da)
+// ==================== DANSK (da) ====================
 const da: ChatResponsesType = {
   crisisKeywords: [
-    'vil ikke leve', 'dø', 'tage mit liv', 'selvmord',
-    'suicid', 'give op', 'ingen mening', 'skade mig selv',
+    'vil ikke leve', 'dø', 'tage mit liv', 'selvmord', 'suicid',
+    'give op', 'ingen mening', 'skade mig selv', 'slå mig selv ihjel',
   ],
   responsePatterns: [
+    // HILSNER
     {
-      keywords: ['trist', 'nede', 'deprimeret', 'ulykkelig', 'græder', 'tom', 'håbløs'],
+      keywords: ['hej', 'goddag', 'god morgen', 'god aften', 'dav', 'hey', 'hi', 'hejsa'],
+      responses: [
+        'Hej! 😊 Så dejligt at du er her. Hvordan har du det?',
+        'Hej med dig! 👋 Dejligt at høre fra dig. Hvordan går det?',
+        'Hej! Godt at du tager dig tid til at reflektere. Hvordan har din dag været?',
+        'Hejsa! 😊 Godt at se dig. Hvordan har du det i dag?',
+        'Hey! 🌟 Jeg er her for dig. Hvordan går det?',
+      ],
+      reflectionQuestions: [],
+    },
+    // TRISTHED
+    {
+      keywords: ['trist', 'nede', 'deprimeret', 'ulykkelig', 'græder', 'tom', 'håbløs', 'ked af det'],
       responses: [
         'Det lyder som om du har det svært lige nu. Det er okay at være trist. 💙',
         'Jeg hører dig. Tristhed er tungt at bære, men du behøver ikke bære det alene.',
         'Det kræver mod at dele, at du føler dig nede. Tak for din tillid.',
+        'Nogle dage er bare tunge. Det er okay ikke at være okay.',
+        'Jeg ville ønske, jeg kunne give dig et kram lige nu. 💙',
       ],
       reflectionQuestions: [
         'Hvad tror du udløste denne følelse?',
-        'Har du følt sådan længe?',
+        'Hvad plejer at trøste dig, når du har det sådan?',
+        'Ved nogen, hvordan du egentlig har det?',
       ],
     },
+    // ANGST
     {
-      keywords: ['angst', 'bekymret', 'bange', 'panik', 'nervøs', 'urolig'],
+      keywords: ['angst', 'bange', 'bekymret', 'panik', 'nervøs', 'stresset', 'urolig', 'bekymring'],
       responses: [
-        'Angst er udfordrende. Du er modig, der deler dette. 💜',
-        'Det er forståeligt at føle sig angst. Du er ikke alene.',
+        'Angst er så ubehageligt. Men husk - din krop prøver at beskytte dig.',
+        'Ånd med mig. Ind... 1, 2, 3, 4... Ud... 1, 2, 3, 4... Du er tryg lige nu.',
+        'Jeg ved, at angst kan føles overvældende. Den lyver ofte om, hvor farlige ting er.',
+        'Du er modig, der deler dette. Angst er en af de sværeste følelser.',
+        'Du har overlevet 100% af dine værste dage. Denne også.',
       ],
       reflectionQuestions: [
-        'Hvad bekymrer dig mest lige nu?',
+        'Hvor i kroppen mærker du angsten lige nu?',
+        'Hvad har hjulpet dig med angst før?',
+        'Hvad har du brug for at føle dig mere tryg?',
       ],
     },
+    // STRESS
     {
-      keywords: ['tak', 'farvel', 'vi ses', 'hej hej'],
+      keywords: ['stress', 'stresset', 'overvældet', 'udmattet', 'udbrændt', 'for meget', 'pres', 'træt'],
+      responses: [
+        'Det lyder som om du bærer alt for meget lige nu. Ikke underligt du er træt.',
+        'Stress over tid slider på krop og sind. Du fortjener hvile.',
+        'Du behøver ikke ordne alt i dag. Hvad er vigtigst lige nu?',
+        'Din krop råber på en pause. Hører du den?',
+        'Udbrændthed er alvorligt. At have brug for hvile er ikke dovenskab - det er nødvendighed.',
+      ],
+      reflectionQuestions: [
+        'Hvad kan du sige nej til i dag?',
+        'Hvornår tog du sidst en ordentlig pause?',
+        'Hvem kan hjælpe dig?',
+      ],
+    },
+    // VREDE
+    {
+      keywords: ['vred', 'sur', 'frustreret', 'rasende', 'irriteret', 'hader', 'gal', 'arrig'],
+      responses: [
+        'Vrede er en vigtig følelse. Den fortæller dig, at noget er galt eller uretfærdigt.',
+        'Det lyder som noget virkelig ramte en nerve. Det er forståeligt.',
+        'Du har lov til at være vred. Følelsen er gyldig, selvom den er ubehagelig.',
+        'Vrede er ofte beskyttelse for noget sårbart under overfladen.',
+      ],
+      reflectionQuestions: [
+        'Hvad udløste denne vrede?',
+        'Er der en grænse, der er blevet overskredet?',
+        'Hvad har du brug for at føle dig bedre?',
+      ],
+    },
+    // ENSOMHED
+    {
+      keywords: ['ensom', 'alene', 'isoleret', 'ingen venner', 'udenfor', 'forladt', 'ingen bekymrer sig'],
+      responses: [
+        'Ensomhed er så smertefuldt. Du fortjener at føle tilhørsforhold og nærhed. 💙',
+        'Jeg er her for dig, selvom det er digitalt. Du er ikke helt alene.',
+        'Det kræver mod at indrømme, at man føler sig ensom.',
+        'Ensomhed siger intet om, hvem du er - kun at du er menneskelig.',
+      ],
+      reflectionQuestions: [
+        'Hvornår følte du dig sidst virkelig set af nogen?',
+        'Er der nogen, du kunne kontakte?',
+      ],
+    },
+    // GOD DAG
+    {
+      keywords: ['godt', 'fint', 'glad', 'lykkelig', 'fantastisk', 'dejligt', 'super', 'fedt'],
+      responses: [
+        'Så dejligt at høre! 🌟 Hvad har gjort din dag god?',
+        'Det glæder mig! ☀️ Fortæl mig mere!',
+        'Fantastisk! Det er så vigtigt at bemærke de gode dage. 💛',
+        'Hvor dejligt! Hvad har bidraget til denne gode følelse?',
+      ],
+      reflectionQuestions: [
+        'Hvad har gjort dig glad i dag?',
+        'Hvordan kan du passe på denne følelse?',
+      ],
+    },
+    // DÅRLIG DAG
+    {
+      keywords: ['dårlig dag', 'hård dag', 'svær dag', 'lort', 'forfærdeligt', 'skidt', 'træls'],
+      responses: [
+        'Åh, det var ærgerligt at høre. Nogle dage er bare hårde, og det er okay.',
+        'Det lyder som en virkelig hård dag. Du fortjener at blive hørt.',
+        'Dårlige dage er det værste. Jeg er her, hvis du vil tale om det.',
+      ],
+      reflectionQuestions: [
+        'Var der noget specielt, der gjorde dagen dårlig?',
+        'Hvad ville hjælpe dig lige nu?',
+      ],
+    },
+    // TAK/FARVEL
+    {
+      keywords: ['tak', 'farvel', 'vi ses', 'hej hej', 'god nat', 'bye'],
       responses: [
         'Tak fordi du delte med mig i dag! Pas på dig selv. 💚',
         'Det var dejligt at tale med dig. Kom gerne tilbage når du vil! 🌿',
+        'Farvel! Husk at jeg er her, når du har brug for mig. 😊',
+        'Tak for snakken! Håber du får en god dag/aften. ✨',
       ],
       reflectionQuestions: [],
     },
@@ -614,22 +1219,11 @@ const da: ChatResponsesType = {
   ],
 };
 
-// Export all languages
+// Export med fallback til engelsk for språk som ikke er fullt oversatt
 export const chatResponses: Record<string, ChatResponsesType> = {
-  nb,
-  en,
-  de,
-  fr,
-  es,
-  sv,
-  da,
-  // Fallback to English for languages not yet fully translated
-  ru: en,
-  ar: en,
-  pl: en,
-  it: en,
-  fi: en,
-  nl: en,
+  nb, en, de, fr, es, sv, da,
+  // Fallback til engelsk
+  ru: en, ar: en, pl: en, it: en, fi: en, nl: en,
 };
 
 export const getChatResponses = (languageCode: string): ChatResponsesType => {
