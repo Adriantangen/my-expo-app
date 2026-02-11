@@ -1171,7 +1171,7 @@ export default function ChatScreen() {
                 <Ionicons name="leaf" size={20} color="#4A7C59" />
               </View>
               <View style={[styles.messageContent, styles.botContent]}>
-                <Text style={styles.typingText}>Skriver...</Text>
+                <Text style={styles.typingText}>{t('chatTyping')}</Text>
               </View>
             </View>
           )}
