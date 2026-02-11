@@ -8774,6 +8774,21 @@ export const translations = {
     moodOkay: "Okej",
     moodSad: "Ledsen",
     moodAnxious: "Orolig",
+    
+    // Diary UI labels
+    fontType: "Typsnitt",
+    fontSize: "Teckenstorlek",
+    titlePosition: "Titelposition",
+    pattern: "Mönster",
+    decoration: "Dekoration",
+    coverColor: "Färg",
+    frameStyle: "Ram",
+    customizeDiary: "Anpassa dagboken",
+    addImages: "Lägg till bilder",
+    gallery: "Galleri",
+    camera: "Kamera",
+    selectBackgroundColor: "Välj bakgrundsfärg",
+    selectFont: "Välj typsnitt",
   },
 
   da: {
