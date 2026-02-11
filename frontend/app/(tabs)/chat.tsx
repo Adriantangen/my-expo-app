@@ -1000,12 +1000,12 @@ export default function ChatScreen() {
 
   const handleClearChat = () => {
     Alert.alert(
-      'Slett samtale',
-      'Er du sikker på at du vil slette hele samtalen?',
+      t('chatDeleteConversation'),
+      t('chatDeleteConfirm'),
       [
-        { text: 'Avbryt', style: 'cancel' },
+        { text: t('cancel'), style: 'cancel' },
         { 
-          text: 'Slett', 
+          text: t('delete'), 
           style: 'destructive',
           onPress: () => setMessages([WELCOME_MESSAGE])
         },
