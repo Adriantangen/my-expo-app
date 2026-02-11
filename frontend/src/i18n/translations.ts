@@ -250,6 +250,15 @@ export const translations = {
     moodSad: "Trist",
     moodAnxious: "Urolig",
     
+    // Diary UI labels
+    fontType: "Skrifttype",
+    fontSize: "Skriftstørrelse",
+    titlePosition: "Plassering av overskrift",
+    pattern: "Mønster",
+    decoration: "Dekorasjon",
+    coverColor: "Farge",
+    frameStyle: "Rammestil",
+    
     // New Diary translations
     writeToday: "Skriv i dag",
     captureYourThoughts: "Fang tankene dine...",
