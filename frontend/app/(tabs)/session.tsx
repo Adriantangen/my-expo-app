@@ -257,13 +257,13 @@ export default function SessionScreen() {
       await LocalStorage.saveDailyReflection(reflectionEntry);
 
       if (Platform.OS === 'web') {
-        window.alert('Refleksjon lagret!');
+        window.alert(t('sessionSaved'));
         resetForm();
         router.replace('/(tabs)');
       } else {
         Alert.alert(
-          'Lagret!', 
-          'Din daglige refleksjon er nå lagret.',
+          t('sessionSaved'), 
+          t('sessionSavedDesc'),
           [
             {
               text: 'OK',
@@ -277,7 +277,7 @@ export default function SessionScreen() {
       }
     } catch (e) {
       console.log('Failed to save entry:', e);
-      Alert.alert('Feil', 'Kunne ikke lagre. Prøv igjen.');
+      Alert.alert(t('commonError'), t('sessionSaveError'));
     } finally {
       setIsSaving(false);
     }
