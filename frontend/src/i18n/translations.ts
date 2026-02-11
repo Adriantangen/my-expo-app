@@ -4687,6 +4687,43 @@ export const translations = {
     // Feelings
     peaceful: "Мирный",
     afraid: "Испуганный",
+    
+    // === SETTINGS SCREEN ===
+    appearance: "Внешний вид",
+    backgroundImage: "Фоновое изображение",
+    selectBackground: "Выбрать фон",
+    backgroundSummer: "Лето",
+    backgroundAutumn: "Осень",
+    backgroundWinter: "Зима",
+    backgroundSpring: "Весна",
+    security: "Безопасность",
+    lockApp: "Заблокировать приложение",
+    privacyMessage: "Все данные хранятся только локально на вашем устройстве. Никакая информация не отправляется на серверы.",
+    backup: "Резервная копия",
+    backupRestore: "Резервное копирование и восстановление",
+    backupSubtext: "Сохраните свой дневник в облаке",
+    deleteAllData: "Удалить все данные",
+    deleteAllDataConfirm: "Вы уверены, что хотите удалить все данные? Это действие нельзя отменить.",
+    delete: "Удалить",
+    years: "лет",
+    setAge: "Указать возраст",
+    invalidAge: "Пожалуйста, введите корректный возраст",
+    enterName: "Введите имя",
+    nameUpdated: "Имя обновлено!",
+    success: "Успех",
+    
+    // === LIFE AREAS SCREEN ===
+    lifeOverview: "Сферы жизни",
+    lifeSubtitle: "Отслеживайте различные области своей жизни",
+    notYetAnswered: "Ещё не отвечено",
+    edit: "Редактировать",
+    relationships: "Отношения",
+    finances: "Финансы",
+    hobbies: "Хобби",
+    spirituality: "Духовность",
+    personalGrowth: "Личностный рост",
+    lifeYes: "Да",
+    lifeNo: "Нет",
   },
 
   ar: {
