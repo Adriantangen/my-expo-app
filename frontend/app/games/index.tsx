@@ -366,7 +366,7 @@ export default function GamesScreen() {
           {/* Explanation */}
           {showExplanation && question.explanation && (
             <View style={styles.explanationCard}>
-              <Text style={styles.explanationTitle}>Forklaring</Text>
+              <Text style={styles.explanationTitle}>{t('gamesExplanation')}</Text>
               <Text style={styles.explanationText}>{question.explanation}</Text>
             </View>
           )}
