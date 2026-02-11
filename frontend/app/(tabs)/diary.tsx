@@ -899,7 +899,7 @@ export default function DiaryScreen() {
           <View style={styles.customizeOverlay}>
             <View style={styles.customizeModal}>
               <View style={styles.customizeHeader}>
-                <Text style={styles.customizeTitle}>Tilpass dagboken</Text>
+                <Text style={styles.customizeTitle}>{t('customizeDiary') || 'Tilpass dagboken'}</Text>
                 <TouchableOpacity onPress={() => setShowCoverCustomize(false)}>
                   <Ionicons name="close" size={24} color="#333" />
                 </TouchableOpacity>
@@ -907,7 +907,7 @@ export default function DiaryScreen() {
 
               <ScrollView showsVerticalScrollIndicator={false}>
                 {/* 1. RAMME (Frame/Border design) */}
-                <Text style={styles.customizeLabel}>Ramme</Text>
+                <Text style={styles.customizeLabel}>{t('frameStyle') || 'Ramme'}</Text>
                 <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.designScroll}>
                   {COVER_DESIGNS.map((d) => (
                     <TouchableOpacity
