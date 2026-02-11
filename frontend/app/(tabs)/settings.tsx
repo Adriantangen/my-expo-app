@@ -442,7 +442,7 @@ export default function SettingsScreen() {
         <View style={styles.modalOverlay}>
           <View style={styles.modalContent}>
             <View style={styles.modalHeader}>
-              <Text style={styles.modalTitle}>Velg bakgrunn</Text>
+              <Text style={styles.modalTitle}>{t('selectBackground')}</Text>
               <TouchableOpacity onPress={() => setShowBackgroundPicker(false)}>
                 <Ionicons name="close" size={24} color={colors.text.primary} />
               </TouchableOpacity>
