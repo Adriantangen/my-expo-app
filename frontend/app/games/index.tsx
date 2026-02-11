@@ -396,10 +396,10 @@ export default function GamesScreen() {
           <TouchableOpacity onPress={() => router.back()} style={styles.backButton}>
             <Ionicons name="arrow-back" size={24} color={colors.text.primary} />
           </TouchableOpacity>
-          <Text style={styles.title}>Lek & Lær</Text>
+          <Text style={styles.title}>{t('gamesTitle')}</Text>
         </View>
 
-        <Text style={styles.subtitle}>Velg en kategori og test kunnskapene dine!</Text>
+        <Text style={styles.subtitle}>{t('gamesSubtitle')}</Text>
 
         {/* Categories */}
         <View style={styles.categoriesGrid}>
