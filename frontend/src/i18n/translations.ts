@@ -8881,6 +8881,157 @@ export const translations = {
     personalGrowth: "Persoonlijke groei",
     lifeYes: "Ja",
     lifeNo: "Nee",
+    
+    // Life area questions
+    lifeStatus: "Status",
+    lifeWorkplace: "Waar werk je?",
+    lifeWorkplacePlaceholder: "Voer werkplek in...",
+    lifeSatisfied: "Ben je tevreden?",
+    lifeFutureGoals: "Hoe zie je dit gebied van je leven over 5 jaar?",
+    lifeFuturePlaceholder: "Beschrijf je toekomst...",
+    
+    // Work questions
+    workSatisfiedQuestion: "Ben je tevreden met je carrièresituatie?",
+    
+    // Relationship questions and labels
+    relationStatusLabel: "Relatiestatus",
+    livingSituationLabel: "Woonsituatie",
+    relationSatisfiedQuestion: "Ben je tevreden met je hechte relaties?",
+    
+    // Health questions and labels
+    healthPhysicalLabel: "Fysieke gezondheid",
+    healthExerciseLabel: "Sportgewoonten",
+    healthSleepLabel: "Slaapkwaliteit",
+    
+    // Finance questions and labels
+    financeSituationLabel: "Financiële situatie",
+    financeSavingQuestion: "Spaar je regelmatig geld?",
+    financeDebtLabel: "Schuldensituatie",
+    
+    // Social questions and labels
+    socialFrequencyLabel: "Hoe vaak zie je vrienden?",
+    socialQualityLabel: "Kwaliteit van vriendschappen",
+    socialSatisfiedQuestion: "Ben je tevreden met je sociale leven?",
+    
+    // Hobby questions and labels
+    hobbyTimeLabel: "Tijd voor hobby's",
+    
+    // Spirituality questions and labels
+    spiritPracticeLabel: "Spirituele/betekenisvolle praktijk",
+    
+    // Work status options
+    workFullTime: "Fulltime",
+    workPartTime: "Parttime",
+    workFreelance: "Freelancer",
+    workStudent: "Student",
+    workJobSeeking: "Werkzoekend",
+    workFurloughed: "Met verlof",
+    workRetired: "Gepensioneerd",
+    workOther: "Anders",
+    
+    // Relationship status options
+    relationSingle: "Single",
+    relationInRelationship: "In een relatie",
+    relationCohabiting: "Samenwonend",
+    relationMarried: "Getrouwd",
+    relationEngaged: "Verloofd",
+    relationDivorced: "Gescheiden",
+    relationWidowed: "Weduwe/Weduwnaar",
+    relationComplicated: "Het is ingewikkeld",
+    
+    // Living situation options
+    livingAlone: "Woont alleen",
+    livingPartner: "Woont met partner",
+    livingFamily: "Woont met familie",
+    livingFriends: "Woont met vrienden",
+    livingParents: "Woont met ouders",
+    
+    // Health options
+    healthVeryGood: "Zeer goed",
+    healthGood: "Goed",
+    healthMedium: "Gemiddeld",
+    healthCouldBeBetter: "Kan beter",
+    healthStruggling: "Worstelt",
+    
+    // Exercise options
+    exerciseDaily: "Dagelijks sporten",
+    exerciseMultipleWeek: "Meerdere keren per week",
+    exerciseWeekly: "Wekelijks",
+    exerciseSometimes: "Soms",
+    exerciseRarely: "Zelden",
+    exerciseNever: "Nooit",
+    
+    // Sleep options
+    sleepVeryWell: "Slaap zeer goed",
+    sleepWell: "Slaap goed",
+    sleepOk: "Slaap ok",
+    sleepBadly: "Slaap slecht",
+    sleepStruggling: "Slaapproblemen",
+    
+    // Finance options
+    financeVeryGood: "Zeer goed",
+    financeGood: "Goed",
+    financeStable: "Stabiel",
+    financeTight: "Krap",
+    financeDifficult: "Moeilijk",
+    
+    // Debt options
+    debtNone: "Geen schulden",
+    debtMortgageOnly: "Alleen hypotheek",
+    debtSome: "Enkele schulden",
+    debtPayingOff: "Schulden aflossen",
+    debtStruggling: "Schuldenproblemen",
+    
+    // Social frequency options
+    socialMultipleWeek: "Meerdere keren per week",
+    socialWeekly: "Wekelijks",
+    socialFewTimesMonth: "Een paar keer per maand",
+    socialMonthly: "Maandelijks",
+    socialRarely: "Zelden",
+    
+    // Friendship quality options
+    friendsManyClose: "Veel hechte vrienden",
+    friendsSomeGood: "Enkele goede vrienden",
+    friendsFewGood: "Weinig maar goede vrienden",
+    friendsWantMore: "Wil meer vrienden",
+    friendsLonely: "Voel me eenzaam",
+    
+    // Hobby time options
+    hobbyLotsTime: "Veel tijd",
+    hobbyEnoughTime: "Genoeg tijd",
+    hobbyMoreTime: "Zou meer tijd kunnen hebben",
+    hobbyLittleTime: "Weinig tijd",
+    hobbyNoTime: "Geen tijd",
+    hobbyActivitiesQuestion: "Wat doe je graag in je vrije tijd?",
+    hobbyActivitiesPlaceholder: "Bijv. lezen, sporten, gamen...",
+    hobbyEnoughTimeQuestion: "Besteed je genoeg tijd aan dingen die je leuk vindt?",
+    
+    // Spirituality options
+    spiritMeditation: "Meditatie",
+    spiritReligion: "Religie/geloof",
+    spiritYoga: "Yoga",
+    spiritNature: "Natuur",
+    spiritArt: "Kunst/creativiteit",
+    spiritNone: "Geen specifieke",
+    spiritFrequencyQuestion: "Hoe vaak?",
+    spiritDaily: "Dagelijks",
+    spiritMultipleWeek: "Meerdere keren per week",
+    spiritWeekly: "Wekelijks",
+    spiritSometimes: "Soms",
+    spiritRarely: "Zelden",
+    spiritMeaningQuestion: "Voel je dat het leven zin heeft?",
+    
+    // Personal growth options
+    growthLearningQuestion: "Leer je nieuwe dingen?",
+    growthAlways: "Ja, altijd",
+    growthOften: "Ja, vaak",
+    growthSometimes: "Soms",
+    growthRarely: "Zelden",
+    growthNo: "Nee",
+    growthTherapyQuestion: "Ga je naar therapie of coaching?",
+    growthReadingQuestion: "Lees je boeken/artikelen voor zelfontwikkeling?",
+    growthReadRegularly: "Ja, regelmatig",
+    growthReadSometimes: "Ja, soms",
   },
 };
 
