@@ -2639,6 +2639,165 @@ export const translations = {
     gamesQuestions: "questions",
     gamesPlay: "Play",
     
+    // === SETTINGS SCREEN ===
+    appearance: "Appearance",
+    backgroundImage: "Background image",
+    selectBackground: "Select background",
+    backgroundSummer: "Summer",
+    backgroundAutumn: "Autumn",
+    backgroundWinter: "Winter",
+    backgroundSpring: "Spring",
+    security: "Security",
+    lockApp: "Lock app",
+    privacyMessage: "All data is stored only locally on your device. No information is sent to servers.",
+    backup: "Backup",
+    backupRestore: "Backup & Restore",
+    backupSubtext: "Save your diary to the cloud",
+    deleteAllData: "Delete all data",
+    deleteAllDataConfirm: "Are you sure you want to delete all data? This cannot be undone.",
+    delete: "Delete",
+    years: "years",
+    setAge: "Set age",
+    invalidAge: "Please enter a valid age",
+    enterName: "Enter name",
+    nameUpdated: "Name has been updated!",
+    success: "Success",
+    
+    // === LIFE AREAS SCREEN ===
+    lifeOverview: "Life areas",
+    lifeSubtitle: "Keep track of different areas in your life",
+    notYetAnswered: "Not answered yet",
+    edit: "Edit",
+    relationships: "Relationships",
+    finances: "Finances",
+    hobbies: "Hobbies",
+    spirituality: "Spirituality",
+    personalGrowth: "Personal growth",
+    
+    // Life area questions
+    lifeStatus: "Status",
+    lifeWorkplace: "Where do you work?",
+    lifeWorkplacePlaceholder: "Enter workplace...",
+    lifeSatisfied: "Are you satisfied?",
+    lifeFutureGoals: "How do you see this area of your life in 5 years?",
+    lifeFuturePlaceholder: "Describe your future...",
+    lifeYes: "Yes",
+    lifeNo: "No",
+    
+    // Work status options
+    workFullTime: "Full-time employed",
+    workPartTime: "Part-time employed",
+    workFreelance: "Freelancer",
+    workStudent: "Student",
+    workJobSeeking: "Job seeking",
+    workFurloughed: "Furloughed",
+    workRetired: "Retired",
+    workOther: "Other",
+    
+    // Relationship status options
+    relationSingle: "Single",
+    relationInRelationship: "In a relationship",
+    relationCohabiting: "Cohabiting",
+    relationMarried: "Married",
+    relationEngaged: "Engaged",
+    relationDivorced: "Divorced",
+    relationWidowed: "Widowed",
+    relationComplicated: "It's complicated",
+    
+    // Living situation options
+    livingAlone: "Live alone",
+    livingPartner: "Live with partner",
+    livingFamily: "Live with family",
+    livingFriends: "Live with friends",
+    livingParents: "Live with parents",
+    
+    // Health options
+    healthVeryGood: "Very good",
+    healthGood: "Good",
+    healthMedium: "Medium",
+    healthCouldBeBetter: "Could be better",
+    healthStruggling: "Struggling",
+    
+    // Exercise options
+    exerciseDaily: "Exercise daily",
+    exerciseMultipleWeek: "Exercise multiple times a week",
+    exerciseWeekly: "Exercise weekly",
+    exerciseSometimes: "Exercise sometimes",
+    exerciseRarely: "Exercise rarely",
+    exerciseNever: "Don't exercise",
+    
+    // Sleep options
+    sleepVeryWell: "Sleep very well",
+    sleepWell: "Sleep well",
+    sleepOk: "Sleep ok",
+    sleepBadly: "Sleep badly",
+    sleepStruggling: "Struggling with sleep",
+    
+    // Finance options
+    financeVeryGood: "Very good",
+    financeGood: "Good",
+    financeStable: "Stable",
+    financeTight: "Tight",
+    financeDifficult: "Difficult",
+    
+    // Debt options
+    debtNone: "No debt",
+    debtMortgageOnly: "Mortgage only",
+    debtSome: "Some debt",
+    debtPayingOff: "Paying off debt",
+    debtStruggling: "Struggling with debt",
+    
+    // Social frequency options
+    socialMultipleWeek: "Multiple times a week",
+    socialWeekly: "Weekly",
+    socialFewTimesMonth: "A few times a month",
+    socialMonthly: "Monthly",
+    socialRarely: "Rarely",
+    
+    // Friendship quality options
+    friendsManyClose: "Many close friends",
+    friendsSomeGood: "Some good friends",
+    friendsFewGood: "Few but good friends",
+    friendsWantMore: "Want more friends",
+    friendsLonely: "Feel lonely",
+    
+    // Hobby time options
+    hobbyLotsTime: "Lots of time",
+    hobbyEnoughTime: "Enough time",
+    hobbyMoreTime: "Could have more time",
+    hobbyLittleTime: "Little time",
+    hobbyNoTime: "No time",
+    hobbyActivitiesQuestion: "What do you like to do in your free time?",
+    hobbyActivitiesPlaceholder: "E.g. reading, exercising, gaming...",
+    hobbyEnoughTimeQuestion: "Do you spend enough time on things you enjoy?",
+    
+    // Spirituality options
+    spiritMeditation: "Meditation",
+    spiritReligion: "Religion/faith",
+    spiritYoga: "Yoga",
+    spiritNature: "Nature",
+    spiritArt: "Art/creativity",
+    spiritNone: "None in particular",
+    spiritFrequencyQuestion: "How often?",
+    spiritDaily: "Daily",
+    spiritMultipleWeek: "Multiple times a week",
+    spiritWeekly: "Weekly",
+    spiritSometimes: "Sometimes",
+    spiritRarely: "Rarely",
+    spiritMeaningQuestion: "Do you feel that life has meaning?",
+    
+    // Personal growth options
+    growthLearningQuestion: "Are you learning new things?",
+    growthAlways: "Yes, all the time",
+    growthOften: "Yes, often",
+    growthSometimes: "Sometimes",
+    growthRarely: "Rarely",
+    growthNo: "No",
+    growthTherapyQuestion: "Are you in therapy or coaching?",
+    growthReadingQuestion: "Do you read books/articles for self-improvement?",
+    growthReadRegularly: "Yes, regularly",
+    growthReadSometimes: "Yes, sometimes",
+    
     // Home screen
     dailyEncouragement: "Daily encouragement",
     welcomeMessage: "Your journey starts here",
