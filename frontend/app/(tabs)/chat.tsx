@@ -22,6 +22,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
 import { useTranslation } from 'react-i18next';
+import { getChatResponses, ChatResponsesType } from '../../src/data/chatResponses';
 
 interface Message {
   id: string;
