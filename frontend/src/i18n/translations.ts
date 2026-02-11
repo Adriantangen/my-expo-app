@@ -11304,6 +11304,21 @@ export const translations = {
     moodOkay: "Oké",
     moodSad: "Verdrietig",
     moodAnxious: "Angstig",
+    
+    // Diary UI labels
+    fontType: "Lettertype",
+    fontSize: "Lettergrootte",
+    titlePosition: "Titelpositie",
+    pattern: "Patroon",
+    decoration: "Decoratie",
+    coverColor: "Kleur",
+    frameStyle: "Kader",
+    customizeDiary: "Dagboek aanpassen",
+    addImages: "Afbeeldingen toevoegen",
+    gallery: "Galerij",
+    camera: "Camera",
+    selectBackgroundColor: "Selecteer achtergrondkleur",
+    selectFont: "Selecteer lettertype",
   },
 };
 
