@@ -5599,6 +5599,43 @@ export const translations = {
     // Feelings
     peaceful: "Spokojny",
     afraid: "Przestraszony",
+    
+    // === SETTINGS SCREEN ===
+    appearance: "Wygląd",
+    backgroundImage: "Obraz tła",
+    selectBackground: "Wybierz tło",
+    backgroundSummer: "Lato",
+    backgroundAutumn: "Jesień",
+    backgroundWinter: "Zima",
+    backgroundSpring: "Wiosna",
+    security: "Bezpieczeństwo",
+    lockApp: "Zablokuj aplikację",
+    privacyMessage: "Wszystkie dane są przechowywane tylko lokalnie na Twoim urządzeniu. Żadne informacje nie są wysyłane na serwery.",
+    backup: "Kopia zapasowa",
+    backupRestore: "Kopia zapasowa i przywracanie",
+    backupSubtext: "Zapisz swój dziennik w chmurze",
+    deleteAllData: "Usuń wszystkie dane",
+    deleteAllDataConfirm: "Czy na pewno chcesz usunąć wszystkie dane? Tej operacji nie można cofnąć.",
+    delete: "Usuń",
+    years: "lat",
+    setAge: "Ustaw wiek",
+    invalidAge: "Proszę podać prawidłowy wiek",
+    enterName: "Wprowadź imię",
+    nameUpdated: "Imię zostało zaktualizowane!",
+    success: "Sukces",
+    
+    // === LIFE AREAS SCREEN ===
+    lifeOverview: "Obszary życia",
+    lifeSubtitle: "Śledź różne obszary swojego życia",
+    notYetAnswered: "Jeszcze nie odpowiedziano",
+    edit: "Edytuj",
+    relationships: "Relacje",
+    finances: "Finanse",
+    hobbies: "Hobby",
+    spirituality: "Duchowość",
+    personalGrowth: "Rozwój osobisty",
+    lifeYes: "Tak",
+    lifeNo: "Nie",
   },
 
   sv: {
