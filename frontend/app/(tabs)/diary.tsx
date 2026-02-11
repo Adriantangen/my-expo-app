@@ -1002,7 +1002,7 @@ export default function DiaryScreen() {
                 </ScrollView>
 
                 {/* 2. SKRIFTTYPE (Font) */}
-                <Text style={styles.customizeLabel}>Skrifttype</Text>
+                <Text style={styles.customizeLabel}>{t('fontType') || 'Skrifttype'}</Text>
                 <ScrollView 
                   horizontal 
                   showsHorizontalScrollIndicator={false}
