@@ -263,7 +263,7 @@ export default function SettingsScreen() {
             </View>
             <View style={styles.settingRight}>
               <Text style={styles.settingValue}>
-                {age ? `${age} år` : 'Angi alder'}
+                {age ? `${age} ${t('years')}` : t('setAge')}
               </Text>
               <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
             </View>
