@@ -38,6 +38,7 @@ interface LifeArea {
   questions: LifeAreaQuestion[];
 }
 
+// Using translation keys instead of hardcoded strings
 const LIFE_AREAS: LifeArea[] = [
   { 
     id: 'work', 
@@ -45,10 +46,10 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'briefcase-outline', 
     color: colors.accent.primary,
     questions: [
-      { id: 'status', type: 'select', label: 'Status', options: ['Fast ansatt', 'Deltidsansatt', 'Frilanser', 'Student', 'Arbeidssøkende', 'Permittert', 'Pensjonist', 'Annet'] },
-      { id: 'workplace', type: 'text', label: 'Hvor jobber du?', placeholder: 'Skriv arbeidssted...' },
-      { id: 'satisfied', type: 'yesno', label: 'Er du fornøyd med din karrieresituasjon?' },
-      { id: 'goals', type: 'conditional-text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...', dependsOn: 'satisfied' },
+      { id: 'status', type: 'select', label: 'lifeStatus', options: ['workFullTime', 'workPartTime', 'workFreelance', 'workStudent', 'workJobSeeking', 'workFurloughed', 'workRetired', 'workOther'] },
+      { id: 'workplace', type: 'text', label: 'lifeWorkplace', placeholder: 'lifeWorkplacePlaceholder' },
+      { id: 'satisfied', type: 'yesno', label: 'workSatisfiedQuestion' },
+      { id: 'goals', type: 'conditional-text', label: 'lifeFutureGoals', placeholder: 'lifeFuturePlaceholder', dependsOn: 'satisfied' },
     ]
   },
   { 
@@ -57,10 +58,10 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'heart-outline', 
     color: colors.feelings.anxious,
     questions: [
-      { id: 'status', type: 'select', label: 'Samlivsstatus', options: ['Singel', 'I et forhold', 'Samboer', 'Gift', 'Forlovet', 'Skilt', 'Enke/Enkemann', 'Det er komplisert'] },
-      { id: 'living', type: 'select', label: 'Bosituasjon', options: ['Bor alene', 'Bor med partner', 'Bor med familie', 'Bor med venner', 'Bor med foreldre', 'Annet'] },
-      { id: 'satisfied', type: 'yesno', label: 'Er du fornøyd med dine nære relasjoner?' },
-      { id: 'goals', type: 'conditional-text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...', dependsOn: 'satisfied' },
+      { id: 'status', type: 'select', label: 'relationStatusLabel', options: ['relationSingle', 'relationInRelationship', 'relationCohabiting', 'relationMarried', 'relationEngaged', 'relationDivorced', 'relationWidowed', 'relationComplicated'] },
+      { id: 'living', type: 'select', label: 'livingSituationLabel', options: ['livingAlone', 'livingPartner', 'livingFamily', 'livingFriends', 'livingParents', 'workOther'] },
+      { id: 'satisfied', type: 'yesno', label: 'relationSatisfiedQuestion' },
+      { id: 'goals', type: 'conditional-text', label: 'lifeFutureGoals', placeholder: 'lifeFuturePlaceholder', dependsOn: 'satisfied' },
     ]
   },
   { 
@@ -69,10 +70,10 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'fitness-outline', 
     color: colors.feelings.grateful,
     questions: [
-      { id: 'physical', type: 'select', label: 'Fysisk helse', options: ['Veldig god', 'God', 'Middels', 'Kunne vært bedre', 'Sliter'] },
-      { id: 'exercise', type: 'select', label: 'Treningsvaner', options: ['Trener daglig', 'Trener flere ganger i uken', 'Trener ukentlig', 'Trener av og til', 'Trener sjelden', 'Trener ikke'] },
-      { id: 'sleep', type: 'select', label: 'Søvnkvalitet', options: ['Sover veldig godt', 'Sover godt', 'Sover ok', 'Sover dårlig', 'Sliter med søvn'] },
-      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
+      { id: 'physical', type: 'select', label: 'healthPhysicalLabel', options: ['healthVeryGood', 'healthGood', 'healthMedium', 'healthCouldBeBetter', 'healthStruggling'] },
+      { id: 'exercise', type: 'select', label: 'healthExerciseLabel', options: ['exerciseDaily', 'exerciseMultipleWeek', 'exerciseWeekly', 'exerciseSometimes', 'exerciseRarely', 'exerciseNever'] },
+      { id: 'sleep', type: 'select', label: 'healthSleepLabel', options: ['sleepVeryWell', 'sleepWell', 'sleepOk', 'sleepBadly', 'sleepStruggling'] },
+      { id: 'goals', type: 'text', label: 'lifeFutureGoals', placeholder: 'lifeFuturePlaceholder' },
     ]
   },
   { 
@@ -81,10 +82,10 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'wallet-outline', 
     color: colors.accent.warm,
     questions: [
-      { id: 'situation', type: 'select', label: 'Økonomisk situasjon', options: ['Veldig god', 'God', 'Stabil', 'Stramt', 'Vanskelig'] },
-      { id: 'saving', type: 'yesno', label: 'Sparer du penger regelmessig?' },
-      { id: 'debt', type: 'select', label: 'Gjeldssituasjon', options: ['Ingen gjeld', 'Kun boliglån', 'Har noe gjeld', 'Jobber med å betale ned', 'Sliter med gjeld'] },
-      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
+      { id: 'situation', type: 'select', label: 'financeSituationLabel', options: ['financeVeryGood', 'financeGood', 'financeStable', 'financeTight', 'financeDifficult'] },
+      { id: 'saving', type: 'yesno', label: 'financeSavingQuestion' },
+      { id: 'debt', type: 'select', label: 'financeDebtLabel', options: ['debtNone', 'debtMortgageOnly', 'debtSome', 'debtPayingOff', 'debtStruggling'] },
+      { id: 'goals', type: 'text', label: 'lifeFutureGoals', placeholder: 'lifeFuturePlaceholder' },
     ]
   },
   { 
@@ -93,10 +94,10 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'people-outline', 
     color: colors.feelings.overwhelmed,
     questions: [
-      { id: 'frequency', type: 'select', label: 'Hvor ofte møter du venner?', options: ['Flere ganger i uken', 'Ukentlig', 'Et par ganger i måneden', 'Månedlig', 'Sjelden'] },
-      { id: 'quality', type: 'select', label: 'Kvalitet på vennskap', options: ['Har mange nære venner', 'Har noen gode venner', 'Har få men gode venner', 'Ønsker flere venner', 'Føler meg ensom'] },
-      { id: 'satisfied', type: 'yesno', label: 'Er du fornøyd med ditt sosiale liv?' },
-      { id: 'goals', type: 'conditional-text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...', dependsOn: 'satisfied' },
+      { id: 'frequency', type: 'select', label: 'socialFrequencyLabel', options: ['socialMultipleWeek', 'socialWeekly', 'socialFewTimesMonth', 'socialMonthly', 'socialRarely'] },
+      { id: 'quality', type: 'select', label: 'socialQualityLabel', options: ['friendsManyClose', 'friendsSomeGood', 'friendsFewGood', 'friendsWantMore', 'friendsLonely'] },
+      { id: 'satisfied', type: 'yesno', label: 'socialSatisfiedQuestion' },
+      { id: 'goals', type: 'conditional-text', label: 'lifeFutureGoals', placeholder: 'lifeFuturePlaceholder', dependsOn: 'satisfied' },
     ]
   },
   { 
@@ -105,10 +106,10 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'game-controller-outline', 
     color: colors.feelings.happy,
     questions: [
-      { id: 'time', type: 'select', label: 'Tid til hobbyer', options: ['Masse tid', 'Nok tid', 'Kunne hatt mer tid', 'Lite tid', 'Ingen tid'] },
-      { id: 'activities', type: 'text', label: 'Hva liker du å gjøre på fritiden?', placeholder: 'F.eks. lese, trene, spille...' },
-      { id: 'satisfied', type: 'yesno', label: 'Bruker du nok tid på ting du liker?' },
-      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
+      { id: 'time', type: 'select', label: 'hobbyTimeLabel', options: ['hobbyLotsTime', 'hobbyEnoughTime', 'hobbyMoreTime', 'hobbyLittleTime', 'hobbyNoTime'] },
+      { id: 'activities', type: 'text', label: 'hobbyActivitiesQuestion', placeholder: 'hobbyActivitiesPlaceholder' },
+      { id: 'satisfied', type: 'yesno', label: 'hobbyEnoughTimeQuestion' },
+      { id: 'goals', type: 'text', label: 'lifeFutureGoals', placeholder: 'lifeFuturePlaceholder' },
     ]
   },
   { 
@@ -117,10 +118,10 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'leaf-outline', 
     color: colors.feelings.content,
     questions: [
-      { id: 'practice', type: 'select', label: 'Åndelig/meningsfull praksis', options: ['Meditasjon', 'Religion/tro', 'Yoga', 'Naturen', 'Kunst/kreativitet', 'Ingen spesiell', 'Annet'] },
-      { id: 'frequency', type: 'select', label: 'Hvor ofte?', options: ['Daglig', 'Flere ganger i uken', 'Ukentlig', 'Av og til', 'Sjelden'] },
-      { id: 'meaning', type: 'yesno', label: 'Føler du at livet har mening?' },
-      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
+      { id: 'practice', type: 'select', label: 'spiritPracticeLabel', options: ['spiritMeditation', 'spiritReligion', 'spiritYoga', 'spiritNature', 'spiritArt', 'spiritNone', 'workOther'] },
+      { id: 'frequency', type: 'select', label: 'spiritFrequencyQuestion', options: ['spiritDaily', 'spiritMultipleWeek', 'spiritWeekly', 'spiritSometimes', 'spiritRarely'] },
+      { id: 'meaning', type: 'yesno', label: 'spiritMeaningQuestion' },
+      { id: 'goals', type: 'text', label: 'lifeFutureGoals', placeholder: 'lifeFuturePlaceholder' },
     ]
   },
   { 
@@ -129,10 +130,10 @@ const LIFE_AREAS: LifeArea[] = [
     icon: 'trending-up-outline', 
     color: colors.feelings.sad,
     questions: [
-      { id: 'learning', type: 'select', label: 'Lærer du nye ting?', options: ['Ja, hele tiden', 'Ja, ofte', 'Av og til', 'Sjelden', 'Nei'] },
-      { id: 'therapy', type: 'yesno', label: 'Går du i terapi eller coaching?' },
-      { id: 'reading', type: 'select', label: 'Leser du bøker/artikler for selvutvikling?', options: ['Ja, regelmessig', 'Ja, av og til', 'Sjelden', 'Nei'] },
-      { id: 'goals', type: 'text', label: 'Hvordan ser det ut på dette området i livet ditt om 5 år?', placeholder: 'Beskriv fremtiden din...' },
+      { id: 'learning', type: 'select', label: 'growthLearningQuestion', options: ['growthAlways', 'growthOften', 'growthSometimes', 'growthRarely', 'growthNo'] },
+      { id: 'therapy', type: 'yesno', label: 'growthTherapyQuestion' },
+      { id: 'reading', type: 'select', label: 'growthReadingQuestion', options: ['growthReadRegularly', 'growthReadSometimes', 'growthRarely', 'growthNo'] },
+      { id: 'goals', type: 'text', label: 'lifeFutureGoals', placeholder: 'lifeFuturePlaceholder' },
     ]
   },
 ];
