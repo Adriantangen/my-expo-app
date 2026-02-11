@@ -8545,6 +8545,157 @@ export const translations = {
     personalGrowth: "Henkilökohtainen kasvu",
     lifeYes: "Kyllä",
     lifeNo: "Ei",
+    
+    // Life area questions
+    lifeStatus: "Tila",
+    lifeWorkplace: "Missä työskentelet?",
+    lifeWorkplacePlaceholder: "Syötä työpaikka...",
+    lifeSatisfied: "Oletko tyytyväinen?",
+    lifeFutureGoals: "Miltä tämä elämänalue näyttää 5 vuoden päästä?",
+    lifeFuturePlaceholder: "Kuvaile tulevaisuuttasi...",
+    
+    // Work questions
+    workSatisfiedQuestion: "Oletko tyytyväinen uraasi?",
+    
+    // Relationship questions and labels
+    relationStatusLabel: "Parisuhdetilanne",
+    livingSituationLabel: "Asumistilanne",
+    relationSatisfiedQuestion: "Oletko tyytyväinen läheisiin suhteisiisi?",
+    
+    // Health questions and labels
+    healthPhysicalLabel: "Fyysinen terveys",
+    healthExerciseLabel: "Liikuntatottumukset",
+    healthSleepLabel: "Unenlaatu",
+    
+    // Finance questions and labels
+    financeSituationLabel: "Taloudellinen tilanne",
+    financeSavingQuestion: "Säästätkö rahaa säännöllisesti?",
+    financeDebtLabel: "Velkatilanne",
+    
+    // Social questions and labels
+    socialFrequencyLabel: "Kuinka usein tapaat ystäviä?",
+    socialQualityLabel: "Ystävyyksien laatu",
+    socialSatisfiedQuestion: "Oletko tyytyväinen sosiaaliseen elämääsi?",
+    
+    // Hobby questions and labels
+    hobbyTimeLabel: "Aikaa harrastuksille",
+    
+    // Spirituality questions and labels
+    spiritPracticeLabel: "Henkinen/merkityksellinen harjoitus",
+    
+    // Work status options
+    workFullTime: "Kokoaikainen",
+    workPartTime: "Osa-aikainen",
+    workFreelance: "Freelancer",
+    workStudent: "Opiskelija",
+    workJobSeeking: "Työnhakija",
+    workFurloughed: "Lomautettu",
+    workRetired: "Eläkkeellä",
+    workOther: "Muu",
+    
+    // Relationship status options
+    relationSingle: "Sinkku",
+    relationInRelationship: "Suhteessa",
+    relationCohabiting: "Avoliitossa",
+    relationMarried: "Naimisissa",
+    relationEngaged: "Kihloissa",
+    relationDivorced: "Eronnut",
+    relationWidowed: "Leski",
+    relationComplicated: "Se on monimutkaista",
+    
+    // Living situation options
+    livingAlone: "Asuu yksin",
+    livingPartner: "Asuu kumppanin kanssa",
+    livingFamily: "Asuu perheen kanssa",
+    livingFriends: "Asuu ystävien kanssa",
+    livingParents: "Asuu vanhempien luona",
+    
+    // Health options
+    healthVeryGood: "Erittäin hyvä",
+    healthGood: "Hyvä",
+    healthMedium: "Keskitaso",
+    healthCouldBeBetter: "Voisi olla parempi",
+    healthStruggling: "Kamppailee",
+    
+    // Exercise options
+    exerciseDaily: "Liikuntaa päivittäin",
+    exerciseMultipleWeek: "Useita kertoja viikossa",
+    exerciseWeekly: "Viikoittain",
+    exerciseSometimes: "Joskus",
+    exerciseRarely: "Harvoin",
+    exerciseNever: "Ei koskaan",
+    
+    // Sleep options
+    sleepVeryWell: "Nukun erittäin hyvin",
+    sleepWell: "Nukun hyvin",
+    sleepOk: "Nukun ok",
+    sleepBadly: "Nukun huonosti",
+    sleepStruggling: "Uniongelmia",
+    
+    // Finance options
+    financeVeryGood: "Erittäin hyvä",
+    financeGood: "Hyvä",
+    financeStable: "Vakaa",
+    financeTight: "Tiukka",
+    financeDifficult: "Vaikea",
+    
+    // Debt options
+    debtNone: "Ei velkoja",
+    debtMortgageOnly: "Vain asuntolaina",
+    debtSome: "Joitain velkoja",
+    debtPayingOff: "Maksan velkoja pois",
+    debtStruggling: "Velkaongelmia",
+    
+    // Social frequency options
+    socialMultipleWeek: "Useita kertoja viikossa",
+    socialWeekly: "Viikoittain",
+    socialFewTimesMonth: "Muutaman kerran kuussa",
+    socialMonthly: "Kuukausittain",
+    socialRarely: "Harvoin",
+    
+    // Friendship quality options
+    friendsManyClose: "Monta läheistä ystävää",
+    friendsSomeGood: "Muutama hyvä ystävä",
+    friendsFewGood: "Vähän mutta hyviä ystäviä",
+    friendsWantMore: "Haluaisin lisää ystäviä",
+    friendsLonely: "Tunnen itseni yksinäiseksi",
+    
+    // Hobby time options
+    hobbyLotsTime: "Paljon aikaa",
+    hobbyEnoughTime: "Tarpeeksi aikaa",
+    hobbyMoreTime: "Voisi olla enemmän aikaa",
+    hobbyLittleTime: "Vähän aikaa",
+    hobbyNoTime: "Ei aikaa",
+    hobbyActivitiesQuestion: "Mitä tykkäät tehdä vapaa-ajalla?",
+    hobbyActivitiesPlaceholder: "Esim. lukea, liikkua, pelata...",
+    hobbyEnoughTimeQuestion: "Käytätkö tarpeeksi aikaa asioihin, joista pidät?",
+    
+    // Spirituality options
+    spiritMeditation: "Meditaatio",
+    spiritReligion: "Uskonto/usko",
+    spiritYoga: "Jooga",
+    spiritNature: "Luonto",
+    spiritArt: "Taide/luovuus",
+    spiritNone: "Ei erityistä",
+    spiritFrequencyQuestion: "Kuinka usein?",
+    spiritDaily: "Päivittäin",
+    spiritMultipleWeek: "Useita kertoja viikossa",
+    spiritWeekly: "Viikoittain",
+    spiritSometimes: "Joskus",
+    spiritRarely: "Harvoin",
+    spiritMeaningQuestion: "Tuntuuko sinusta, että elämällä on tarkoitus?",
+    
+    // Personal growth options
+    growthLearningQuestion: "Opitko uusia asioita?",
+    growthAlways: "Kyllä, koko ajan",
+    growthOften: "Kyllä, usein",
+    growthSometimes: "Joskus",
+    growthRarely: "Harvoin",
+    growthNo: "Ei",
+    growthTherapyQuestion: "Käytkö terapiassa tai valmennuksessa?",
+    growthReadingQuestion: "Luetko kirjoja/artikkeleita itsensä kehittämiseen?",
+    growthReadRegularly: "Kyllä, säännöllisesti",
+    growthReadSometimes: "Kyllä, joskus",
   },
   
   // === DUTCH ===
