@@ -549,7 +549,7 @@ export default function SessionScreen() {
                           segments={5}
                         />
                         <Text style={styles.chartSubtext}>
-                          Siste {chartDataWithCurrent.length} refleksjoner
+                          {t('sessionLastReflections').replace('{count}', chartDataWithCurrent.length.toString())} {chartDataWithCurrent.length}
                         </Text>
                       </>
                     );
