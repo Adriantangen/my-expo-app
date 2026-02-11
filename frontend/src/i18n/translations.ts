@@ -10286,6 +10286,21 @@ export const translations = {
     moodOkay: "Ok",
     moodSad: "Triste",
     moodAnxious: "Ansioso",
+    
+    // Diary UI labels
+    fontType: "Carattere",
+    fontSize: "Dimensione carattere",
+    titlePosition: "Posizione titolo",
+    pattern: "Motivo",
+    decoration: "Decorazione",
+    coverColor: "Colore",
+    frameStyle: "Cornice",
+    customizeDiary: "Personalizza diario",
+    addImages: "Aggiungi immagini",
+    gallery: "Galleria",
+    camera: "Fotocamera",
+    selectBackgroundColor: "Seleziona colore sfondo",
+    selectFont: "Seleziona carattere",
   },
   
   // === FINNISH ===
