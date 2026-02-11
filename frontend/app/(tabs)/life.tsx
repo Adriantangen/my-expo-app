@@ -257,10 +257,14 @@ export default function LifeScreen() {
   };
 
   const renderQuestion = (question: LifeAreaQuestion) => {
+    // Use translated 'yes' and 'no' values for comparison
+    const yesValue = t('lifeYes') || 'Yes';
+    const noValue = t('lifeNo') || 'No';
+    
     if (question.dependsOn) {
       const dependentValue = answers[question.dependsOn];
-      if (dependentValue !== 'Nei' && question.dependsOnValue !== dependentValue) {
-        if (question.type === 'conditional-text' && dependentValue !== 'Nei') {
+      if (dependentValue !== noValue && question.dependsOnValue !== dependentValue) {
+        if (question.type === 'conditional-text' && dependentValue !== noValue) {
           return null;
         }
       }
@@ -270,35 +274,38 @@ export default function LifeScreen() {
       case 'select':
         return (
           <View key={question.id} style={styles.questionContainer}>
-            <Text style={styles.questionLabel}>{question.label}</Text>
+            <Text style={styles.questionLabel}>{t(question.label) || question.label}</Text>
             <ScrollView horizontal showsHorizontalScrollIndicator={false}>
               <View style={styles.optionsRow}>
-                {question.options?.map((option) => (
-                  <TouchableOpacity
-                    key={option}
-                    style={[
-                      styles.optionButton,
-                      answers[question.id] === option && { 
-                        backgroundColor: selectedArea?.color,
-                        borderColor: selectedArea?.color,
-                      }
-                    ]}
-                    onPress={() => {
-                      if (answers[question.id] === option) {
-                        updateAnswer(question.id, '');
-                      } else {
-                        updateAnswer(question.id, option);
-                      }
-                    }}
-                  >
-                    <Text style={[
-                      styles.optionText,
-                      answers[question.id] === option && styles.optionTextSelected
-                    ]}>
-                      {option}
-                    </Text>
-                  </TouchableOpacity>
-                ))}
+                {question.options?.map((optionKey) => {
+                  const optionLabel = t(optionKey) || optionKey;
+                  return (
+                    <TouchableOpacity
+                      key={optionKey}
+                      style={[
+                        styles.optionButton,
+                        answers[question.id] === optionKey && { 
+                          backgroundColor: selectedArea?.color,
+                          borderColor: selectedArea?.color,
+                        }
+                      ]}
+                      onPress={() => {
+                        if (answers[question.id] === optionKey) {
+                          updateAnswer(question.id, '');
+                        } else {
+                          updateAnswer(question.id, optionKey);
+                        }
+                      }}
+                    >
+                      <Text style={[
+                        styles.optionText,
+                        answers[question.id] === optionKey && styles.optionTextSelected
+                      ]}>
+                        {optionLabel}
+                      </Text>
+                    </TouchableOpacity>
+                  );
+                })}
               </View>
             </ScrollView>
           </View>
@@ -307,59 +314,59 @@ export default function LifeScreen() {
       case 'yesno':
         return (
           <View key={question.id} style={styles.questionContainer}>
-            <Text style={styles.questionLabel}>{question.label}</Text>
+            <Text style={styles.questionLabel}>{t(question.label) || question.label}</Text>
             <View style={styles.yesNoRow}>
               <TouchableOpacity
                 style={[
                   styles.yesNoButton,
-                  answers[question.id] === 'Ja' && { 
+                  answers[question.id] === 'yes' && { 
                     backgroundColor: '#4CAF50',
                     borderColor: '#4CAF50',
                   }
                 ]}
                 onPress={() => {
-                  if (answers[question.id] === 'Ja') {
+                  if (answers[question.id] === 'yes') {
                     updateAnswer(question.id, '');
                   } else {
-                    updateAnswer(question.id, 'Ja');
+                    updateAnswer(question.id, 'yes');
                   }
                 }}
               >
                 <Ionicons 
                   name="checkmark" 
                   size={20} 
-                  color={answers[question.id] === 'Ja' ? '#FFF' : '#666'} 
+                  color={answers[question.id] === 'yes' ? '#FFF' : '#666'} 
                 />
                 <Text style={[
                   styles.yesNoText,
-                  answers[question.id] === 'Ja' && styles.yesNoTextSelected
-                ]}>Ja</Text>
+                  answers[question.id] === 'yes' && styles.yesNoTextSelected
+                ]}>{yesValue}</Text>
               </TouchableOpacity>
               <TouchableOpacity
                 style={[
                   styles.yesNoButton,
-                  answers[question.id] === 'Nei' && { 
+                  answers[question.id] === 'no' && { 
                     backgroundColor: '#F44336',
                     borderColor: '#F44336',
                   }
                 ]}
                 onPress={() => {
-                  if (answers[question.id] === 'Nei') {
+                  if (answers[question.id] === 'no') {
                     updateAnswer(question.id, '');
                   } else {
-                    updateAnswer(question.id, 'Nei');
+                    updateAnswer(question.id, 'no');
                   }
                 }}
               >
                 <Ionicons 
                   name="close" 
                   size={20} 
-                  color={answers[question.id] === 'Nei' ? '#FFF' : '#666'} 
+                  color={answers[question.id] === 'no' ? '#FFF' : '#666'} 
                 />
                 <Text style={[
                   styles.yesNoText,
-                  answers[question.id] === 'Nei' && styles.yesNoTextSelected
-                ]}>Nei</Text>
+                  answers[question.id] === 'no' && styles.yesNoTextSelected
+                ]}>{noValue}</Text>
               </TouchableOpacity>
             </View>
           </View>
@@ -369,10 +376,10 @@ export default function LifeScreen() {
       case 'conditional-text':
         return (
           <View key={question.id} style={styles.questionContainer}>
-            <Text style={styles.questionLabel}>{question.label}</Text>
+            <Text style={styles.questionLabel}>{t(question.label) || question.label}</Text>
             <TextInput
               style={styles.textInput}
-              placeholder={question.placeholder}
+              placeholder={t(question.placeholder || '') || question.placeholder}
               placeholderTextColor="#999"
               value={answers[question.id] || ''}
               onChangeText={(text) => updateAnswer(question.id, text)}
