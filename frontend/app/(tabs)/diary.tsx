@@ -1106,7 +1106,7 @@ export default function DiaryScreen() {
                 </View>
 
                 {/* 3. MØNSTER (Pattern - covers entire background) */}
-                <Text style={styles.customizeLabel}>Mønster</Text>
+                <Text style={styles.customizeLabel}>{t('pattern') || 'Mønster'}</Text>
                 <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.patternScroll}>
                   {COVER_PATTERNS.map((p) => (
                     <TouchableOpacity
