@@ -81,34 +81,34 @@ const COVER_COLORS = [
   { id: 'charcoal', color: '#36454F', nameKey: 'colorCharcoal' },
 ];
 
-// Background patterns for the cover
+// Background patterns for the cover (using translation keys)
 const COVER_PATTERNS = [
-  { id: 'none', name: 'Ingen', pattern: null },
-  // Enkle mønstre
-  { id: 'dots', name: 'Prikker', pattern: '•' },
-  { id: 'lines', name: 'Linjer', pattern: '─' },
-  { id: 'grid', name: 'Rutenett', pattern: '▦' },
-  { id: 'diagonal', name: 'Diagonal', pattern: '╱' },
-  { id: 'cross', name: 'Kryss', pattern: '✕' },
-  // Bølger & kurver
-  { id: 'waves', name: 'Bølger', pattern: '〰' },
-  { id: 'swirl', name: 'Virvler', pattern: '❂' },
-  // Romantisk
-  { id: 'hearts', name: 'Hjerter', pattern: '♡' },
-  // Natur
-  { id: 'flowers', name: 'Blomster', pattern: '✿' },
-  { id: 'petals', name: 'Kronblader', pattern: '❀' },
-  { id: 'vines', name: 'Slynger', pattern: '❧' },
-  // Himmel
-  { id: 'stars', name: 'Stjerner', pattern: '✦' },
-  { id: 'sparkles', name: 'Gnister', pattern: '✧' },
-  // Geometrisk
-  { id: 'diamonds', name: 'Diamanter', pattern: '◇' },
-  { id: 'circles', name: 'Sirkler', pattern: '○' },
-  { id: 'triangles', name: 'Trekanter', pattern: '△' },
-  { id: 'squares', name: 'Firkanter', pattern: '□' },
-  // Spesielle
-  { id: 'snowflakes', name: 'Snøfnugg', pattern: '❄' },
+  { id: 'none', nameKey: 'patternNone', pattern: null },
+  // Simple patterns
+  { id: 'dots', nameKey: 'patternDots', pattern: '•' },
+  { id: 'lines', nameKey: 'patternLines', pattern: '─' },
+  { id: 'grid', nameKey: 'patternGrid', pattern: '▦' },
+  { id: 'diagonal', nameKey: 'patternDiagonal', pattern: '╱' },
+  { id: 'cross', nameKey: 'patternCross', pattern: '✕' },
+  // Waves & curves
+  { id: 'waves', nameKey: 'patternWaves', pattern: '〰' },
+  { id: 'swirl', nameKey: 'patternSwirl', pattern: '❂' },
+  // Romantic
+  { id: 'hearts', nameKey: 'patternHearts', pattern: '♡' },
+  // Nature
+  { id: 'flowers', nameKey: 'patternFlowers', pattern: '✿' },
+  { id: 'petals', nameKey: 'patternPetals', pattern: '❀' },
+  { id: 'vines', nameKey: 'patternVines', pattern: '❧' },
+  // Sky
+  { id: 'stars', nameKey: 'patternStars', pattern: '✦' },
+  { id: 'sparkles', nameKey: 'patternSparkles', pattern: '✧' },
+  // Geometric
+  { id: 'diamonds', nameKey: 'patternDiamonds', pattern: '◇' },
+  { id: 'circles', nameKey: 'patternCircles', pattern: '○' },
+  { id: 'triangles', nameKey: 'patternTriangles', pattern: '△' },
+  { id: 'squares', nameKey: 'patternSquares', pattern: '□' },
+  // Special
+  { id: 'snowflakes', nameKey: 'patternSnowflakes', pattern: '❄' },
 ];
 
 // Cover designs - ekte rammer rundt kantene
