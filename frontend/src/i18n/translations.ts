@@ -6447,6 +6447,21 @@ export const translations = {
     moodOkay: "Нормально",
     moodSad: "Грустный",
     moodAnxious: "Тревожный",
+    
+    // Diary UI labels
+    fontType: "Шрифт",
+    fontSize: "Размер шрифта",
+    titlePosition: "Позиция заголовка",
+    pattern: "Узор",
+    decoration: "Украшение",
+    coverColor: "Цвет",
+    frameStyle: "Рамка",
+    customizeDiary: "Настроить дневник",
+    addImages: "Добавить изображения",
+    gallery: "Галерея",
+    camera: "Камера",
+    selectBackgroundColor: "Выбрать цвет фона",
+    selectFont: "Выбрать шрифт",
   },
 
   ar: {
