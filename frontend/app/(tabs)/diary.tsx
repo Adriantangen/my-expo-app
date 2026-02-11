@@ -111,31 +111,31 @@ const COVER_PATTERNS = [
   { id: 'snowflakes', nameKey: 'patternSnowflakes', pattern: '❄' },
 ];
 
-// Cover designs - ekte rammer rundt kantene
+// Cover designs - real frames around edges (using translation keys)
 const COVER_DESIGNS = [
-  // Ingen ramme
-  { id: 'none', name: 'Ingen ramme', borderWidth: 0, borderStyle: 'none' },
-  // Enkle rammer
-  { id: 'thin', name: 'Tynn', borderWidth: 1, borderStyle: 'solid' },
-  { id: 'medium', name: 'Medium', borderWidth: 2, borderStyle: 'solid' },
-  { id: 'thick', name: 'Tykk', borderWidth: 4, borderStyle: 'solid' },
-  { id: 'bold', name: 'Bred', borderWidth: 6, borderStyle: 'solid' },
-  // Doble rammer
-  { id: 'double', name: 'Dobbel', borderWidth: 2, borderStyle: 'double' },
-  { id: 'doubleThick', name: 'Dobbel tykk', borderWidth: 4, borderStyle: 'double' },
-  // Stiplet/prikket
-  { id: 'dashed', name: 'Stiplet', borderWidth: 2, borderStyle: 'dashed' },
-  { id: 'dotted', name: 'Prikket', borderWidth: 2, borderStyle: 'dotted' },
-  // Med hjørner
-  { id: 'corners', name: 'Med hjørner', borderWidth: 2, borderStyle: 'corners' },
-  { id: 'cornersThick', name: 'Tykke hjørner', borderWidth: 4, borderStyle: 'corners' },
-  // Dekorative
-  { id: 'ornate', name: 'Ornament', borderWidth: 3, borderStyle: 'ornate' },
-  { id: 'elegant', name: 'Elegant', borderWidth: 2, borderStyle: 'elegant' },
-  { id: 'vintage', name: 'Vintage', borderWidth: 3, borderStyle: 'vintage' },
-  // Avrundede
-  { id: 'rounded', name: 'Avrundet', borderWidth: 2, borderStyle: 'rounded' },
-  { id: 'roundedThick', name: 'Avrundet tykk', borderWidth: 4, borderStyle: 'rounded' },
+  // No frame
+  { id: 'none', nameKey: 'frameNone', borderWidth: 0, borderStyle: 'none' },
+  // Simple frames
+  { id: 'thin', nameKey: 'frameThin', borderWidth: 1, borderStyle: 'solid' },
+  { id: 'medium', nameKey: 'frameMedium', borderWidth: 2, borderStyle: 'solid' },
+  { id: 'thick', nameKey: 'frameThick', borderWidth: 4, borderStyle: 'solid' },
+  { id: 'bold', nameKey: 'frameBold', borderWidth: 6, borderStyle: 'solid' },
+  // Double frames
+  { id: 'double', nameKey: 'frameDouble', borderWidth: 2, borderStyle: 'double' },
+  { id: 'doubleThick', nameKey: 'frameDoubleThick', borderWidth: 4, borderStyle: 'double' },
+  // Dashed/dotted
+  { id: 'dashed', nameKey: 'frameDashed', borderWidth: 2, borderStyle: 'dashed' },
+  { id: 'dotted', nameKey: 'frameDotted', borderWidth: 2, borderStyle: 'dotted' },
+  // With corners
+  { id: 'corners', nameKey: 'frameCorners', borderWidth: 2, borderStyle: 'corners' },
+  { id: 'cornersThick', nameKey: 'frameCornersThick', borderWidth: 4, borderStyle: 'corners' },
+  // Decorative
+  { id: 'ornate', nameKey: 'frameOrnate', borderWidth: 3, borderStyle: 'ornate' },
+  { id: 'elegant', nameKey: 'frameElegant', borderWidth: 2, borderStyle: 'elegant' },
+  { id: 'vintage', nameKey: 'frameVintage', borderWidth: 3, borderStyle: 'vintage' },
+  // Rounded
+  { id: 'rounded', nameKey: 'frameRounded', borderWidth: 2, borderStyle: 'rounded' },
+  { id: 'roundedThick', nameKey: 'frameRoundedThick', borderWidth: 4, borderStyle: 'rounded' },
 ];
 
 // Decoration icons for the cover (bruker Ionicons for bedre grafikk)
