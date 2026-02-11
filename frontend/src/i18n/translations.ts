@@ -1943,7 +1943,13 @@ export const translations = {
     pattern: "Pattern",
     decoration: "Decoration",
     coverColor: "Color",
-    frameStyle: "Frame style",
+    frameStyle: "Frame",
+    customizeDiary: "Customize diary",
+    addImages: "Add images",
+    gallery: "Gallery",
+    camera: "Camera",
+    selectBackgroundColor: "Select background color",
+    selectFont: "Select font",
     
     // Avatar
     chooseAvatar: "Choose avatar",
