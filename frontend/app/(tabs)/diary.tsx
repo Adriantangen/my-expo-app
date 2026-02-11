@@ -1135,13 +1135,13 @@ export default function DiaryScreen() {
                           <Ionicons name="close" size={20} color="rgba(255,255,255,0.5)" />
                         </View>
                       )}
-                      <Text style={styles.patternName}>{p.name}</Text>
+                      <Text style={styles.patternName}>{t(p.nameKey) || p.nameKey}</Text>
                     </TouchableOpacity>
                   ))}
                 </ScrollView>
 
                 {/* 4. DEKOR (Decoration icon) */}
-                <Text style={styles.customizeLabel}>Dekor</Text>
+                <Text style={styles.customizeLabel}>{t('decoration') || 'Dekor'}</Text>
                 <View style={styles.styleGrid}>
                   {COVER_DECORATIONS.map((s) => (
                     <TouchableOpacity
