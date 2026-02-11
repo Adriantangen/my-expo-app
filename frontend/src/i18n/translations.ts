@@ -1930,6 +1930,15 @@ export const translations = {
     moodSad: "Sad",
     moodAnxious: "Anxious",
     
+    // Diary UI labels
+    fontType: "Font",
+    fontSize: "Font size",
+    titlePosition: "Title position",
+    pattern: "Pattern",
+    decoration: "Decoration",
+    coverColor: "Color",
+    frameStyle: "Frame style",
+    
     // Avatar
     chooseAvatar: "Choose avatar",
     choose: "Choose",
