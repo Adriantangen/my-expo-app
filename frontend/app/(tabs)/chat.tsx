@@ -1091,8 +1091,8 @@ export default function ChatScreen() {
       {/* Header */}
       <View style={styles.header}>
         <View style={styles.headerCenter}>
-          <Text style={styles.headerTitle}>Refleksjonschat</Text>
-          <Text style={styles.headerSubtitle}>Trygt og privat</Text>
+          <Text style={styles.headerTitle}>{t('chatTitle')}</Text>
+          <Text style={styles.headerSubtitle}>{t('chatSubtitle')}</Text>
         </View>
         <TouchableOpacity onPress={handleClearChat} style={styles.clearButton}>
           <Ionicons name="trash-outline" size={22} color={colors.text.secondary} />
@@ -1102,7 +1102,7 @@ export default function ChatScreen() {
       {/* Privacy notice */}
       <View style={styles.privacyNotice}>
         <Ionicons name="shield-checkmark" size={16} color="#4A7C59" />
-        <Text style={styles.privacyText}>Meldingene dine lagres ikke og slettes når du forlater</Text>
+        <Text style={styles.privacyText}>{t('chatPrivacyNotice')}</Text>
       </View>
 
       {/* Messages and Input */}
