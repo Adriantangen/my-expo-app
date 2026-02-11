@@ -7650,6 +7650,157 @@ export const translations = {
     personalGrowth: "Personlig udvikling",
     lifeYes: "Ja",
     lifeNo: "Nej",
+    
+    // Life area questions
+    lifeStatus: "Status",
+    lifeWorkplace: "Hvor arbejder du?",
+    lifeWorkplacePlaceholder: "Indtast arbejdsplads...",
+    lifeSatisfied: "Er du tilfreds?",
+    lifeFutureGoals: "Hvordan ser du dette område af dit liv om 5 år?",
+    lifeFuturePlaceholder: "Beskriv din fremtid...",
+    
+    // Work questions
+    workSatisfiedQuestion: "Er du tilfreds med din karrieresituation?",
+    
+    // Relationship questions and labels
+    relationStatusLabel: "Relationsstatus",
+    livingSituationLabel: "Boligsituation",
+    relationSatisfiedQuestion: "Er du tilfreds med dine nære relationer?",
+    
+    // Health questions and labels
+    healthPhysicalLabel: "Fysisk sundhed",
+    healthExerciseLabel: "Træningsvaner",
+    healthSleepLabel: "Søvnkvalitet",
+    
+    // Finance questions and labels
+    financeSituationLabel: "Økonomisk situation",
+    financeSavingQuestion: "Sparer du penge regelmæssigt?",
+    financeDebtLabel: "Gældssituation",
+    
+    // Social questions and labels
+    socialFrequencyLabel: "Hvor ofte mødes du med venner?",
+    socialQualityLabel: "Kvalitet af venskaber",
+    socialSatisfiedQuestion: "Er du tilfreds med dit sociale liv?",
+    
+    // Hobby questions and labels
+    hobbyTimeLabel: "Tid til hobbyer",
+    
+    // Spirituality questions and labels
+    spiritPracticeLabel: "Åndelig/meningsfuld praksis",
+    
+    // Work status options
+    workFullTime: "Fuldtidsansat",
+    workPartTime: "Deltidsansat",
+    workFreelance: "Freelancer",
+    workStudent: "Studerende",
+    workJobSeeking: "Jobsøgende",
+    workFurloughed: "På orlov",
+    workRetired: "Pensioneret",
+    workOther: "Andet",
+    
+    // Relationship status options
+    relationSingle: "Single",
+    relationInRelationship: "I et forhold",
+    relationCohabiting: "Samboende",
+    relationMarried: "Gift",
+    relationEngaged: "Forlovet",
+    relationDivorced: "Skilt",
+    relationWidowed: "Enke/Enkemand",
+    relationComplicated: "Det er kompliceret",
+    
+    // Living situation options
+    livingAlone: "Bor alene",
+    livingPartner: "Bor med partner",
+    livingFamily: "Bor med familie",
+    livingFriends: "Bor med venner",
+    livingParents: "Bor med forældre",
+    
+    // Health options
+    healthVeryGood: "Meget godt",
+    healthGood: "Godt",
+    healthMedium: "Middel",
+    healthCouldBeBetter: "Kunne være bedre",
+    healthStruggling: "Kæmper",
+    
+    // Exercise options
+    exerciseDaily: "Træner dagligt",
+    exerciseMultipleWeek: "Flere gange om ugen",
+    exerciseWeekly: "Ugentligt",
+    exerciseSometimes: "Nogle gange",
+    exerciseRarely: "Sjældent",
+    exerciseNever: "Aldrig",
+    
+    // Sleep options
+    sleepVeryWell: "Sover meget godt",
+    sleepWell: "Sover godt",
+    sleepOk: "Sover okay",
+    sleepBadly: "Sover dårligt",
+    sleepStruggling: "Søvnproblemer",
+    
+    // Finance options
+    financeVeryGood: "Meget god",
+    financeGood: "God",
+    financeStable: "Stabil",
+    financeTight: "Stram",
+    financeDifficult: "Vanskelig",
+    
+    // Debt options
+    debtNone: "Ingen gæld",
+    debtMortgageOnly: "Kun boliglån",
+    debtSome: "Noget gæld",
+    debtPayingOff: "Afbetaler gæld",
+    debtStruggling: "Gældsproblemer",
+    
+    // Social frequency options
+    socialMultipleWeek: "Flere gange om ugen",
+    socialWeekly: "Ugentligt",
+    socialFewTimesMonth: "Få gange om måneden",
+    socialMonthly: "Månedligt",
+    socialRarely: "Sjældent",
+    
+    // Friendship quality options
+    friendsManyClose: "Mange nære venner",
+    friendsSomeGood: "Nogle gode venner",
+    friendsFewGood: "Få men gode venner",
+    friendsWantMore: "Ønsker flere venner",
+    friendsLonely: "Føler mig ensom",
+    
+    // Hobby time options
+    hobbyLotsTime: "Masser af tid",
+    hobbyEnoughTime: "Nok tid",
+    hobbyMoreTime: "Kunne have mere tid",
+    hobbyLittleTime: "Lidt tid",
+    hobbyNoTime: "Ingen tid",
+    hobbyActivitiesQuestion: "Hvad kan du lide at lave i din fritid?",
+    hobbyActivitiesPlaceholder: "F.eks. læse, træne, spille...",
+    hobbyEnoughTimeQuestion: "Bruger du nok tid på ting du kan lide?",
+    
+    // Spirituality options
+    spiritMeditation: "Meditation",
+    spiritReligion: "Religion/tro",
+    spiritYoga: "Yoga",
+    spiritNature: "Natur",
+    spiritArt: "Kunst/kreativitet",
+    spiritNone: "Ingen bestemt",
+    spiritFrequencyQuestion: "Hvor ofte?",
+    spiritDaily: "Dagligt",
+    spiritMultipleWeek: "Flere gange om ugen",
+    spiritWeekly: "Ugentligt",
+    spiritSometimes: "Nogle gange",
+    spiritRarely: "Sjældent",
+    spiritMeaningQuestion: "Føler du at livet har mening?",
+    
+    // Personal growth options
+    growthLearningQuestion: "Lærer du nye ting?",
+    growthAlways: "Ja, hele tiden",
+    growthOften: "Ja, ofte",
+    growthSometimes: "Nogle gange",
+    growthRarely: "Sjældent",
+    growthNo: "Nej",
+    growthTherapyQuestion: "Går du til terapi eller coaching?",
+    growthReadingQuestion: "Læser du bøger/artikler til selvudvikling?",
+    growthReadRegularly: "Ja, regelmæssigt",
+    growthReadSometimes: "Ja, nogle gange",
   },
 
   it: {
