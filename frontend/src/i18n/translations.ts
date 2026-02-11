@@ -2713,6 +2713,35 @@ export const translations = {
     lifeYes: "Yes",
     lifeNo: "No",
     
+    // Work questions
+    workSatisfiedQuestion: "Are you satisfied with your career situation?",
+    
+    // Relationship questions and labels
+    relationStatusLabel: "Relationship status",
+    livingSituationLabel: "Living situation",
+    relationSatisfiedQuestion: "Are you satisfied with your close relationships?",
+    
+    // Health questions and labels
+    healthPhysicalLabel: "Physical health",
+    healthExerciseLabel: "Exercise habits",
+    healthSleepLabel: "Sleep quality",
+    
+    // Finance questions and labels
+    financeSituationLabel: "Financial situation",
+    financeSavingQuestion: "Do you save money regularly?",
+    financeDebtLabel: "Debt situation",
+    
+    // Social questions and labels
+    socialFrequencyLabel: "How often do you meet friends?",
+    socialQualityLabel: "Quality of friendships",
+    socialSatisfiedQuestion: "Are you satisfied with your social life?",
+    
+    // Hobby questions and labels
+    hobbyTimeLabel: "Time for hobbies",
+    
+    // Spirituality questions and labels
+    spiritPracticeLabel: "Spiritual/meaningful practice",
+    
     // Work status options
     workFullTime: "Full-time employed",
     workPartTime: "Part-time employed",
