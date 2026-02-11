@@ -642,7 +642,7 @@ export default function SessionScreen() {
           </TouchableOpacity>
           <View style={styles.progress}>
             <Text style={styles.progressText}>
-              Steg {step} av {totalSteps}
+              {t('sessionStep')} {step} {t('of')} {totalSteps}
             </Text>
             <View style={styles.progressBar}>
               <View
