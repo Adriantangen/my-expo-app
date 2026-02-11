@@ -251,19 +251,19 @@ export default function GamesScreen() {
       let emoji = '';
       
       if (percentage === 100) {
-        message = 'Perfekt! Du er en mester!';
+        message = t('gamesPerfect');
         emoji = '🏆';
       } else if (percentage >= 80) {
-        message = 'Veldig bra! Flott innsats!';
+        message = t('gamesVeryGood');
         emoji = '🌟';
       } else if (percentage >= 60) {
-        message = 'Bra jobba! Fortsett å lære!';
+        message = t('gamesGood');
         emoji = '👍';
       } else if (percentage >= 40) {
-        message = 'Ikke verst! Prøv igjen for å forbedre deg!';
+        message = t('gamesNotBad');
         emoji = '💪';
       } else {
-        message = 'Øvelse gjør mester! Prøv på nytt!';
+        message = t('gamesPractice');
         emoji = '📚';
       }
       
@@ -271,18 +271,18 @@ export default function GamesScreen() {
         <SafeAreaView style={styles.container}>
           <View style={styles.resultsContainer}>
             <Text style={styles.resultsEmoji}>{emoji}</Text>
-            <Text style={styles.resultsTitle}>Spill ferdig!</Text>
-            <Text style={styles.resultsScore}>{score} av {sessionQuestions.length}</Text>
-            <Text style={styles.resultsPercentage}>{percentage}% riktig</Text>
+            <Text style={styles.resultsTitle}>{t('gamesComplete')}</Text>
+            <Text style={styles.resultsScore}>{score} {t('gamesOf')} {sessionQuestions.length}</Text>
+            <Text style={styles.resultsPercentage}>{percentage}% {t('gamesCorrect')}</Text>
             <Text style={styles.resultsMessage}>{message}</Text>
             
             <View style={styles.resultsButtons}>
               <TouchableOpacity style={styles.playAgainButton} onPress={() => startGame(selectedCategory)}>
                 <Ionicons name="refresh" size={20} color="#FFF" />
-                <Text style={styles.playAgainText}>Spill igjen</Text>
+                <Text style={styles.playAgainText}>{t('gamesPlayAgain')}</Text>
               </TouchableOpacity>
               <TouchableOpacity style={styles.exitButton} onPress={exitGame}>
-                <Text style={styles.exitButtonText}>Tilbake til kategorier</Text>
+                <Text style={styles.exitButtonText}>{t('gamesBackToCategories')}</Text>
               </TouchableOpacity>
             </View>
           </View>
