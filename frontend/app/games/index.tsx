@@ -377,7 +377,7 @@ export default function GamesScreen() {
           <View style={styles.gameFooter}>
             <TouchableOpacity style={styles.nextButton} onPress={nextQuestion}>
               <Text style={styles.nextButtonText}>
-                {currentQuestion < sessionQuestions.length - 1 ? 'Neste spørsmål' : 'Se resultater'}
+                {currentQuestion < sessionQuestions.length - 1 ? t('gamesNextQuestion') : t('gamesSeeResults')}
               </Text>
               <Ionicons name="arrow-forward" size={20} color="#FFF" />
             </TouchableOpacity>
