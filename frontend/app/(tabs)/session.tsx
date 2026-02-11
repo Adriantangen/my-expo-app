@@ -557,7 +557,7 @@ export default function SessionScreen() {
                     return (
                       <View style={styles.chartPlaceholder}>
                         <Text style={styles.chartPlaceholderText}>
-                          Etter din andre refleksjon vil du se en graf over humørutviklingen din her
+                          {t('sessionChartPlaceholder')}
                         </Text>
                       </View>
                     );
