@@ -434,14 +434,14 @@ export default function GamesScreen() {
                     />
                   </View>
                   <Text style={styles.categoryProgressText}>
-                    {progress.answered}/{progress.total} spørsmål
+                    {progress.answered}/{progress.total} {t('gamesQuestions')}
                   </Text>
                 </View>
                 
                 {/* Play button */}
                 <View style={[styles.playButton, { backgroundColor: category.color }]}>
                   <Ionicons name="play" size={20} color="#FFF" />
-                  <Text style={styles.playButtonText}>Spill</Text>
+                  <Text style={styles.playButtonText}>{t('gamesPlay')}</Text>
                 </View>
               </TouchableOpacity>
             );
