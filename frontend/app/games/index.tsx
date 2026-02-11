@@ -301,7 +301,7 @@ export default function GamesScreen() {
           </TouchableOpacity>
           <View style={styles.progressInfo}>
             <Text style={styles.progressText}>
-              Spørsmål {currentQuestion + 1} av {sessionQuestions.length}
+              {t('gamesQuestion')} {currentQuestion + 1} {t('gamesOf')} {sessionQuestions.length}
             </Text>
             <View style={styles.progressBar}>
               <View 
