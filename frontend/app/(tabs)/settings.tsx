@@ -459,7 +459,7 @@ export default function SettingsScreen() {
                   onPress={() => saveBackgroundPreference(item.value)}
                 >
                   <Text style={styles.languageItemText}>
-                    {item.icon} {item.label}
+                    {item.icon} {t(item.labelKey)}
                   </Text>
                   {selectedBackground === item.value && (
                     <Ionicons name="checkmark" size={20} color={colors.accent.primary} />
