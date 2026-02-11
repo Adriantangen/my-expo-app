@@ -1064,7 +1064,7 @@ export default function DiaryScreen() {
                         styles.fontSizeLabel,
                         coverFontSize === sizeOption.id && styles.fontSizeLabelSelected,
                       ]}>
-                        {sizeOption.name}
+                        {t(sizeOption.nameKey) || sizeOption.nameKey}
                       </Text>
                     </TouchableOpacity>
                   ))}
@@ -1099,7 +1099,7 @@ export default function DiaryScreen() {
                         styles.positionLabel,
                         coverTitlePosition === posOption.id && styles.positionLabelSelected,
                       ]}>
-                        {posOption.name}
+                        {t(posOption.nameKey) || posOption.nameKey}
                       </Text>
                     </TouchableOpacity>
                   ))}
