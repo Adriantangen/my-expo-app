@@ -10795,6 +10795,21 @@ export const translations = {
     moodOkay: "Ok",
     moodSad: "Surullinen",
     moodAnxious: "Ahdistunut",
+    
+    // Diary UI labels
+    fontType: "Fontti",
+    fontSize: "Fonttikoko",
+    titlePosition: "Otsikon sijainti",
+    pattern: "Kuvio",
+    decoration: "Koriste",
+    coverColor: "Väri",
+    frameStyle: "Kehys",
+    customizeDiary: "Muokkaa päiväkirjaa",
+    addImages: "Lisää kuvia",
+    gallery: "Galleria",
+    camera: "Kamera",
+    selectBackgroundColor: "Valitse taustaväri",
+    selectFont: "Valitse fontti",
   },
   
   // === DUTCH ===
