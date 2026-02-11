@@ -303,7 +303,7 @@ export default function SettingsScreen() {
               <View style={[styles.settingIcon, { backgroundColor: '#E8F4FF' }]}>
                 <Ionicons name="image" size={20} color="#4A90D9" />
               </View>
-              <Text style={styles.settingLabel}>Bakgrunnsbilde</Text>
+              <Text style={styles.settingLabel}>{t('backgroundImage')}</Text>
             </View>
             <View style={styles.settingRight}>
               <Text style={styles.settingValue}>
