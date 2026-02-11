@@ -474,7 +474,7 @@ export default function SessionScreen() {
           <ScrollView style={styles.reflectionScroll} showsVerticalScrollIndicator={false}>
             <View style={styles.stepContent}>
               {/* Today's Mood Rating */}
-              <Text style={styles.moodSectionTitle}>Hvordan du har det i dag</Text>
+              <Text style={styles.moodSectionTitle}>{t('sessionMoodToday')}</Text>
               <View style={styles.moodSummaryCard}>
                 <Text style={styles.moodSummaryEmoji}>
                   {moodRating <= 2 ? '😢' : 
@@ -484,16 +484,16 @@ export default function SessionScreen() {
                 </Text>
                 <Text style={styles.moodSummaryNumber}>{moodRating}/10</Text>
                 <Text style={styles.moodSummaryDescription}>
-                  {moodRating <= 2 ? 'Du har det tøft akkurat nå. Det er modig av deg å reflektere.' : 
-                   moodRating <= 4 ? 'En utfordrende dag. Husk at det er greit å ikke ha det bra.' : 
-                   moodRating <= 6 ? 'En helt ok dag. Det er også verdifullt.' : 
-                   moodRating <= 8 ? 'Du har det bra i dag! Flott!' : 
-                   'En fantastisk dag! Nyt følelsen.'}
+                  {moodRating <= 2 ? t('sessionMoodSummary1') : 
+                   moodRating <= 4 ? t('sessionMoodSummary2') : 
+                   moodRating <= 6 ? t('sessionMoodSummary3') : 
+                   moodRating <= 8 ? t('sessionMoodSummary4') : 
+                   t('sessionMoodSummary5')}
                 </Text>
               </View>
 
               {/* Mood History Chart */}
-              <Text style={styles.moodSectionTitle}>Hvordan du har hatt det i det siste</Text>
+              <Text style={styles.moodSectionTitle}>{t('sessionMoodRecent')}</Text>
               <View style={styles.chartContainer}>
                 {(() => {
                   // Create chart data: history + current rating
