@@ -1071,7 +1071,7 @@ export default function DiaryScreen() {
                 </ScrollView>
 
                 {/* 2c. POSISJON (Title Position) */}
-                <Text style={styles.customizeLabel}>Plassering av overskrift</Text>
+                <Text style={styles.customizeLabel}>{t('titlePosition') || 'Plassering av overskrift'}</Text>
                 <View style={styles.positionOptionsRow}>
                   {TITLE_POSITION_OPTIONS.map((posOption) => (
                     <TouchableOpacity
