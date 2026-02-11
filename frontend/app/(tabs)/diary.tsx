@@ -1031,14 +1031,14 @@ export default function DiaryScreen() {
                         styles.coverFontChipLabel,
                         coverFont === fontOption.id && styles.coverFontChipLabelSelected,
                       ]}>
-                        {fontOption.name}
+                        {t(fontOption.nameKey)}
                       </Text>
                     </TouchableOpacity>
                   ))}
                 </ScrollView>
 
                 {/* 2b. SKRIFTSTØRRELSE (Font Size) */}
-                <Text style={styles.customizeLabel}>Skriftstørrelse</Text>
+                <Text style={styles.customizeLabel}>{t('fontSize') || 'Skriftstørrelse'}</Text>
                 <ScrollView 
                   horizontal 
                   showsHorizontalScrollIndicator={false}
