@@ -611,11 +611,11 @@ export default function SessionScreen() {
                   {exercise.category && (
                     <View style={styles.categoryBadge}>
                       <Text style={styles.categoryText}>
-                        {exercise.category === 'pust' ? '🌬️ Pusteøvelse' : 
-                         exercise.category === 'grounding' ? '🌍 Grounding' :
-                         exercise.category === 'kropp' ? '🤸 Kroppsøvelse' :
-                         exercise.category === 'emosjonell' ? '💝 Emosjonell' :
-                         exercise.category === 'kreativ' ? '🎨 Kreativ' : ''}
+                        {exercise.category === 'pust' || exercise.category === 'breathing' ? t('sessionExerciseCategoryBreathing') : 
+                         exercise.category === 'grounding' ? t('sessionExerciseCategoryGrounding') :
+                         exercise.category === 'kropp' || exercise.category === 'body' ? t('sessionExerciseCategoryBody') :
+                         exercise.category === 'emosjonell' || exercise.category === 'emotional' ? t('sessionExerciseCategoryEmotional') :
+                         exercise.category === 'kreativ' || exercise.category === 'creative' ? t('sessionExerciseCategoryCreative') : ''}
                       </Text>
                     </View>
                   )}
