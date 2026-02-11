@@ -7043,6 +7043,157 @@ export const translations = {
     personalGrowth: "Personlig utveckling",
     lifeYes: "Ja",
     lifeNo: "Nej",
+    
+    // Life area questions
+    lifeStatus: "Status",
+    lifeWorkplace: "Var jobbar du?",
+    lifeWorkplacePlaceholder: "Ange arbetsplats...",
+    lifeSatisfied: "Är du nöjd?",
+    lifeFutureGoals: "Hur ser du detta område av ditt liv om 5 år?",
+    lifeFuturePlaceholder: "Beskriv din framtid...",
+    
+    // Work questions
+    workSatisfiedQuestion: "Är du nöjd med din karriärsituation?",
+    
+    // Relationship questions and labels
+    relationStatusLabel: "Relationsstatus",
+    livingSituationLabel: "Boendesituation",
+    relationSatisfiedQuestion: "Är du nöjd med dina nära relationer?",
+    
+    // Health questions and labels
+    healthPhysicalLabel: "Fysisk hälsa",
+    healthExerciseLabel: "Träningsvanor",
+    healthSleepLabel: "Sömnkvalitet",
+    
+    // Finance questions and labels
+    financeSituationLabel: "Ekonomisk situation",
+    financeSavingQuestion: "Sparar du pengar regelbundet?",
+    financeDebtLabel: "Skuldsituation",
+    
+    // Social questions and labels
+    socialFrequencyLabel: "Hur ofta träffar du vänner?",
+    socialQualityLabel: "Kvalitet på vänskap",
+    socialSatisfiedQuestion: "Är du nöjd med ditt sociala liv?",
+    
+    // Hobby questions and labels
+    hobbyTimeLabel: "Tid för hobbyer",
+    
+    // Spirituality questions and labels
+    spiritPracticeLabel: "Andlig/meningsfull praktik",
+    
+    // Work status options
+    workFullTime: "Heltidsanställd",
+    workPartTime: "Deltidsanställd",
+    workFreelance: "Frilansare",
+    workStudent: "Student",
+    workJobSeeking: "Arbetssökande",
+    workFurloughed: "Tjänstledig",
+    workRetired: "Pensionerad",
+    workOther: "Annat",
+    
+    // Relationship status options
+    relationSingle: "Singel",
+    relationInRelationship: "I ett förhållande",
+    relationCohabiting: "Samboende",
+    relationMarried: "Gift",
+    relationEngaged: "Förlovad",
+    relationDivorced: "Skild",
+    relationWidowed: "Änka/Änkling",
+    relationComplicated: "Det är komplicerat",
+    
+    // Living situation options
+    livingAlone: "Bor ensam",
+    livingPartner: "Bor med partner",
+    livingFamily: "Bor med familj",
+    livingFriends: "Bor med vänner",
+    livingParents: "Bor med föräldrar",
+    
+    // Health options
+    healthVeryGood: "Mycket bra",
+    healthGood: "Bra",
+    healthMedium: "Medel",
+    healthCouldBeBetter: "Kunde vara bättre",
+    healthStruggling: "Kämpar",
+    
+    // Exercise options
+    exerciseDaily: "Tränar dagligen",
+    exerciseMultipleWeek: "Flera gånger i veckan",
+    exerciseWeekly: "Veckovis",
+    exerciseSometimes: "Ibland",
+    exerciseRarely: "Sällan",
+    exerciseNever: "Aldrig",
+    
+    // Sleep options
+    sleepVeryWell: "Sover mycket bra",
+    sleepWell: "Sover bra",
+    sleepOk: "Sover okej",
+    sleepBadly: "Sover dåligt",
+    sleepStruggling: "Sömnproblem",
+    
+    // Finance options
+    financeVeryGood: "Mycket bra",
+    financeGood: "Bra",
+    financeStable: "Stabil",
+    financeTight: "Stram",
+    financeDifficult: "Svår",
+    
+    // Debt options
+    debtNone: "Inga skulder",
+    debtMortgageOnly: "Endast bolån",
+    debtSome: "Vissa skulder",
+    debtPayingOff: "Betalar av skulder",
+    debtStruggling: "Skuldproblem",
+    
+    // Social frequency options
+    socialMultipleWeek: "Flera gånger i veckan",
+    socialWeekly: "Veckovis",
+    socialFewTimesMonth: "Några gånger i månaden",
+    socialMonthly: "Månadsvis",
+    socialRarely: "Sällan",
+    
+    // Friendship quality options
+    friendsManyClose: "Många nära vänner",
+    friendsSomeGood: "Några bra vänner",
+    friendsFewGood: "Få men bra vänner",
+    friendsWantMore: "Vill ha fler vänner",
+    friendsLonely: "Känner mig ensam",
+    
+    // Hobby time options
+    hobbyLotsTime: "Mycket tid",
+    hobbyEnoughTime: "Tillräckligt med tid",
+    hobbyMoreTime: "Kunde ha mer tid",
+    hobbyLittleTime: "Lite tid",
+    hobbyNoTime: "Ingen tid",
+    hobbyActivitiesQuestion: "Vad gillar du att göra på fritiden?",
+    hobbyActivitiesPlaceholder: "T.ex. läsa, träna, spela...",
+    hobbyEnoughTimeQuestion: "Spenderar du tillräckligt med tid på det du gillar?",
+    
+    // Spirituality options
+    spiritMeditation: "Meditation",
+    spiritReligion: "Religion/tro",
+    spiritYoga: "Yoga",
+    spiritNature: "Natur",
+    spiritArt: "Konst/kreativitet",
+    spiritNone: "Ingen speciell",
+    spiritFrequencyQuestion: "Hur ofta?",
+    spiritDaily: "Dagligen",
+    spiritMultipleWeek: "Flera gånger i veckan",
+    spiritWeekly: "Veckovis",
+    spiritSometimes: "Ibland",
+    spiritRarely: "Sällan",
+    spiritMeaningQuestion: "Känner du att livet har mening?",
+    
+    // Personal growth options
+    growthLearningQuestion: "Lär du dig nya saker?",
+    growthAlways: "Ja, hela tiden",
+    growthOften: "Ja, ofta",
+    growthSometimes: "Ibland",
+    growthRarely: "Sällan",
+    growthNo: "Nej",
+    growthTherapyQuestion: "Går du i terapi eller coaching?",
+    growthReadingQuestion: "Läser du böcker/artiklar för självutveckling?",
+    growthReadRegularly: "Ja, regelbundet",
+    growthReadSometimes: "Ja, ibland",
   },
 
   da: {
