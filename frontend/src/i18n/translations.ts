@@ -5842,6 +5842,157 @@ export const translations = {
     personalGrowth: "النمو الشخصي",
     lifeYes: "نعم",
     lifeNo: "لا",
+    
+    // Life area questions
+    lifeStatus: "الحالة",
+    lifeWorkplace: "أين تعمل؟",
+    lifeWorkplacePlaceholder: "أدخل مكان العمل...",
+    lifeSatisfied: "هل أنت راضٍ؟",
+    lifeFutureGoals: "كيف ترى هذا المجال من حياتك بعد 5 سنوات؟",
+    lifeFuturePlaceholder: "صف مستقبلك...",
+    
+    // Work questions
+    workSatisfiedQuestion: "هل أنت راضٍ عن وضعك المهني؟",
+    
+    // Relationship questions and labels
+    relationStatusLabel: "الحالة الاجتماعية",
+    livingSituationLabel: "وضع السكن",
+    relationSatisfiedQuestion: "هل أنت راضٍ عن علاقاتك القريبة؟",
+    
+    // Health questions and labels
+    healthPhysicalLabel: "الصحة البدنية",
+    healthExerciseLabel: "عادات الرياضة",
+    healthSleepLabel: "جودة النوم",
+    
+    // Finance questions and labels
+    financeSituationLabel: "الوضع المالي",
+    financeSavingQuestion: "هل تدخر المال بانتظام؟",
+    financeDebtLabel: "وضع الديون",
+    
+    // Social questions and labels
+    socialFrequencyLabel: "كم مرة تقابل أصدقاءك؟",
+    socialQualityLabel: "جودة الصداقات",
+    socialSatisfiedQuestion: "هل أنت راضٍ عن حياتك الاجتماعية؟",
+    
+    // Hobby questions and labels
+    hobbyTimeLabel: "وقت للهوايات",
+    
+    // Spirituality questions and labels
+    spiritPracticeLabel: "ممارسة روحية/ذات معنى",
+    
+    // Work status options
+    workFullTime: "موظف بدوام كامل",
+    workPartTime: "موظف بدوام جزئي",
+    workFreelance: "عمل حر",
+    workStudent: "طالب",
+    workJobSeeking: "باحث عن عمل",
+    workFurloughed: "في إجازة",
+    workRetired: "متقاعد",
+    workOther: "آخر",
+    
+    // Relationship status options
+    relationSingle: "أعزب",
+    relationInRelationship: "في علاقة",
+    relationCohabiting: "يعيش مع شريك",
+    relationMarried: "متزوج",
+    relationEngaged: "مخطوب",
+    relationDivorced: "مطلق",
+    relationWidowed: "أرمل",
+    relationComplicated: "الأمر معقد",
+    
+    // Living situation options
+    livingAlone: "يعيش وحده",
+    livingPartner: "يعيش مع شريك",
+    livingFamily: "يعيش مع العائلة",
+    livingFriends: "يعيش مع أصدقاء",
+    livingParents: "يعيش مع الوالدين",
+    
+    // Health options
+    healthVeryGood: "جيدة جداً",
+    healthGood: "جيدة",
+    healthMedium: "متوسطة",
+    healthCouldBeBetter: "يمكن أن تكون أفضل",
+    healthStruggling: "أعاني",
+    
+    // Exercise options
+    exerciseDaily: "تمارين يومية",
+    exerciseMultipleWeek: "عدة مرات في الأسبوع",
+    exerciseWeekly: "أسبوعياً",
+    exerciseSometimes: "أحياناً",
+    exerciseRarely: "نادراً",
+    exerciseNever: "أبداً",
+    
+    // Sleep options
+    sleepVeryWell: "أنام جيداً جداً",
+    sleepWell: "أنام جيداً",
+    sleepOk: "أنام بشكل مقبول",
+    sleepBadly: "أنام سيئاً",
+    sleepStruggling: "أعاني من مشاكل النوم",
+    
+    // Finance options
+    financeVeryGood: "جيدة جداً",
+    financeGood: "جيدة",
+    financeStable: "مستقرة",
+    financeTight: "ضيقة",
+    financeDifficult: "صعبة",
+    
+    // Debt options
+    debtNone: "لا ديون",
+    debtMortgageOnly: "رهن عقاري فقط",
+    debtSome: "بعض الديون",
+    debtPayingOff: "أسدد الديون",
+    debtStruggling: "أعاني من الديون",
+    
+    // Social frequency options
+    socialMultipleWeek: "عدة مرات في الأسبوع",
+    socialWeekly: "أسبوعياً",
+    socialFewTimesMonth: "عدة مرات في الشهر",
+    socialMonthly: "شهرياً",
+    socialRarely: "نادراً",
+    
+    // Friendship quality options
+    friendsManyClose: "أصدقاء مقربون كثيرون",
+    friendsSomeGood: "بعض الأصدقاء الجيدين",
+    friendsFewGood: "قليل لكن جيدون",
+    friendsWantMore: "أريد المزيد من الأصدقاء",
+    friendsLonely: "أشعر بالوحدة",
+    
+    // Hobby time options
+    hobbyLotsTime: "وقت كثير",
+    hobbyEnoughTime: "وقت كافٍ",
+    hobbyMoreTime: "يمكن أن يكون أكثر",
+    hobbyLittleTime: "وقت قليل",
+    hobbyNoTime: "لا وقت",
+    hobbyActivitiesQuestion: "ماذا تحب أن تفعل في وقت فراغك؟",
+    hobbyActivitiesPlaceholder: "مثال: القراءة، الرياضة، الألعاب...",
+    hobbyEnoughTimeQuestion: "هل تقضي وقتاً كافياً فيما تحب؟",
+    
+    // Spirituality options
+    spiritMeditation: "التأمل",
+    spiritReligion: "الدين/الإيمان",
+    spiritYoga: "اليوغا",
+    spiritNature: "الطبيعة",
+    spiritArt: "الفن/الإبداع",
+    spiritNone: "لا شيء محدد",
+    spiritFrequencyQuestion: "كم مرة؟",
+    spiritDaily: "يومياً",
+    spiritMultipleWeek: "عدة مرات في الأسبوع",
+    spiritWeekly: "أسبوعياً",
+    spiritSometimes: "أحياناً",
+    spiritRarely: "نادراً",
+    spiritMeaningQuestion: "هل تشعر أن للحياة معنى؟",
+    
+    // Personal growth options
+    growthLearningQuestion: "هل تتعلم أشياء جديدة؟",
+    growthAlways: "نعم، دائماً",
+    growthOften: "نعم، غالباً",
+    growthSometimes: "أحياناً",
+    growthRarely: "نادراً",
+    growthNo: "لا",
+    growthTherapyQuestion: "هل تذهب للعلاج أو التدريب؟",
+    growthReadingQuestion: "هل تقرأ كتب/مقالات للتطوير الذاتي؟",
+    growthReadRegularly: "نعم، بانتظام",
+    growthReadSometimes: "نعم، أحياناً",
   },
 
   pl: {
