@@ -568,7 +568,7 @@ export default function SessionScreen() {
               {/* Gratitude */}
               {gratitude.trim() && (
                 <>
-                  <Text style={styles.reflectionTitle}>🙏 Takknemlighet</Text>
+                  <Text style={styles.reflectionTitle}>{t('sessionGratitudeTitle')}</Text>
                   <View style={styles.gratitudeCard}>
                     <Text style={styles.gratitudeText}>{gratitude}</Text>
                   </View>
@@ -578,7 +578,7 @@ export default function SessionScreen() {
               {/* Highlight */}
               {todayHighlight.trim() && (
                 <>
-                  <Text style={styles.reflectionTitle}>✨ Dagens høydepunkt</Text>
+                  <Text style={styles.reflectionTitle}>{t('sessionHighlightTitle')}</Text>
                   <View style={styles.highlightCard}>
                     <Text style={styles.highlightText}>{todayHighlight}</Text>
                   </View>
@@ -586,13 +586,13 @@ export default function SessionScreen() {
               )}
 
               {/* Reflection */}
-              <Text style={styles.reflectionTitle}>💭 Refleksjon</Text>
+              <Text style={styles.reflectionTitle}>{t('sessionReflectionTitle')}</Text>
               <View style={styles.reflectionCard}>
                 <Text style={styles.reflectionText}>{reflection}</Text>
               </View>
 
               {/* Exercise */}
-              <Text style={styles.reflectionTitle}>🧘 Foreslått øvelse</Text>
+              <Text style={styles.reflectionTitle}>{t('sessionExerciseTitle')}</Text>
               {exercise && (
                 <View style={styles.exerciseCard}>
                   <View style={styles.exerciseHeader}>
