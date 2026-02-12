@@ -179,6 +179,109 @@ const nb: ChatResponsesType = {
         'Hvordan ville det føles å ha noen å prate med regelmessig?',
       ],
     },
+    // VENNSKAP
+    {
+      keywords: ['venn', 'venner', 'vennskap', 'venninner', 'bestevenn', 'kompis', 'kamerater', 'vennegjeng', 'vennekrets', 'sosial', 'prate med venner', 'snakke med venner', 'liker venner'],
+      responses: [
+        'Vennskap er virkelig viktig! 💙 Gode venner beriker livet på så mange måter.',
+        'Det er fint at du tenker på vennskap. Sterke bånd med andre er noe av det mest verdifulle vi har.',
+        'Venner betyr mye, ikke sant? De menneskene som virkelig ser oss og aksepterer oss som vi er.',
+        'Vennskap er som en have - det krever omsorg og tid for å blomstre. 🌱',
+        'Det er så viktig å ha folk rundt seg som man kan dele livet med. Vennskap gir mening og glede.',
+        'Gode vennskap er en av de største gavene i livet. De støtter oss gjennom både gode og vanskelige tider.',
+      ],
+      reflectionQuestions: [
+        'Hvem er de viktigste vennene i livet ditt?',
+        'Hva setter du mest pris på i et vennskap?',
+        'Er det noen du har lyst til å bli bedre kjent med?',
+        'Hvordan pleier du vennskapene dine?',
+      ],
+    },
+    // FAMILIE
+    {
+      keywords: ['familie', 'foreldre', 'mor', 'far', 'søsken', 'bror', 'søster', 'barn', 'besteforeldre', 'bestemor', 'bestefar', 'slekt', 'familien min', 'hjemme'],
+      responses: [
+        'Familie er et viktig tema. 💙 Familieforhold kan være både givende og utfordrende.',
+        'Det høres ut som familien betyr mye for deg. De båndene er ofte de sterkeste vi har.',
+        'Familierelasjoner er komplekse og viktige. Det er fint at du reflekterer over dem.',
+        'Familie kan være både en kilde til støtte og noen ganger utfordringer. Begge deler er helt normalt.',
+        'De nærmeste relasjonene våre former oss på mange måter. Hva tenker du på rundt familie?',
+      ],
+      reflectionQuestions: [
+        'Hvordan er forholdet ditt til familien din?',
+        'Hva betyr familien din for deg?',
+        'Er det noe du skulle ønske var annerledes i familien din?',
+        'Hvem i familien føler du deg nærmest?',
+      ],
+    },
+    // JOBB/KARRIERE
+    {
+      keywords: ['jobb', 'jobben', 'arbeid', 'karriere', 'kolleger', 'sjef', 'kontor', 'arbeidsplass', 'yrke', 'stilling', 'ansatt', 'jobbe', 'jobber'],
+      responses: [
+        'Jobb og arbeidsliv er en stor del av livet vårt. Det er naturlig at det opptar tankene.',
+        'Karriere og arbeid betyr mye for mange. Hvordan har du det på jobb?',
+        'Arbeidslivet kan være både givende og krevende. Det er viktig å finne balanse.',
+        'Jobb handler ikke bare om inntekt - det handler også om mening, tilhørighet og utvikling.',
+        'Det er fint at du tenker på jobbsituasjonen din. Hva er viktigst for deg i arbeidslivet?',
+      ],
+      reflectionQuestions: [
+        'Hva liker du best med jobben din?',
+        'Er det noe ved jobben som stresser deg?',
+        'Føler du at jobben gir deg mening?',
+        'Hvordan er balansen mellom jobb og fritid for deg?',
+      ],
+    },
+    // HOBBYER/INTERESSER
+    {
+      keywords: ['hobby', 'hobbyer', 'interesse', 'interesser', 'fritid', 'liker å', 'elsker å', 'glad i', 'passion', 'lidenskap', 'aktivitet', 'spill', 'sport', 'musikk', 'kunst', 'trening', 'lese', 'gaming'],
+      responses: [
+        'Det er så viktig å ha ting man brenner for! 🌟 Hobbyer gir oss energi og glede.',
+        'Interessene våre sier mye om hvem vi er. Det er fint at du har noe du liker å gjøre.',
+        'Å ha hobbyer er viktig for mental helse. Det gir oss en pause fra hverdagens stress.',
+        'Det høres ut som du har funnet noe som gir deg glede. Det er verdifullt!',
+        'Fritidsaktiviteter er ikke bare tidsfordriv - de er en viktig del av å ta vare på seg selv.',
+      ],
+      reflectionQuestions: [
+        'Hva er det med denne aktiviteten som gir deg glede?',
+        'Får du nok tid til hobbyer og interesser?',
+        'Er det noe nytt du har lyst til å prøve?',
+        'Hvordan føler du deg når du holder på med det du liker?',
+      ],
+    },
+    // KJÆRLIGHET/FORHOLD
+    {
+      keywords: ['kjæreste', 'kjærlighet', 'forhold', 'partner', 'samboer', 'ektefelle', 'dating', 'date', 'forelsket', 'singel', 'gift', 'mann', 'kone', 'romantikk'],
+      responses: [
+        'Kjærlighet og relasjoner er noe av det viktigste i livet. 💕 Det er naturlig å tenke mye på det.',
+        'Romantiske forhold kan gi oss så mye glede, men også utfordringer. Begge deler er helt normalt.',
+        'Det å ha noen å dele livet med - eller ønske seg det - er en grunnleggende menneskelig følelse.',
+        'Kjærlighet kommer i mange former. Hva tenker du på rundt dette?',
+        'Forhold krever arbeid og omsorg, men gir også så mye tilbake når de fungerer godt.',
+      ],
+      reflectionQuestions: [
+        'Hva er viktig for deg i et forhold?',
+        'Hvordan har du det i kjærlighetslivet akkurat nå?',
+        'Hva drømmer du om når det gjelder kjærlighet?',
+        'Føler du deg sett og verdsatt av partneren din?',
+      ],
+    },
+    // FREMTID/DRØMMER
+    {
+      keywords: ['fremtid', 'drømmer', 'mål', 'planer', 'håp', 'ønsker', 'ambisjoner', 'vil bli', 'skal bli', 'en dag', 'fremover', 'planlegge'],
+      responses: [
+        'Det er spennende å tenke på fremtiden! 🌟 Drømmer og mål gir livet retning.',
+        'Å ha håp og planer for fremtiden er så viktig. Hva drømmer du om?',
+        'Fremtiden er full av muligheter. Det er fint at du tenker fremover.',
+        'Mål og ambisjoner driver oss fremover. Samtidig er det viktig å nyte reisen.',
+        'Hva vi ønsker for fremtiden sier mye om hva som er viktig for oss akkurat nå.',
+      ],
+      reflectionQuestions: [
+        'Hva drømmer du mest om for fremtiden?',
+        'Hva er det viktigste målet ditt akkurat nå?',
+        'Hva hindrer deg fra å nå drømmene dine?',
+        'Hvordan ser den ideelle fremtiden din ut?',
+      ],
+    },
     // BRA DAG / GLAD
     {
       keywords: ['bra', 'fint', 'glad', 'lykkelig', 'fornøyd', 'god dag', 'fantastisk', 'topp', 'strålende', 'super'],
