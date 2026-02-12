@@ -28,98 +28,98 @@
 
 export interface AmbientTrack {
   id: string;
-  name: string;
+  nameKey: string;      // Translation key for name
   icon: string;
-  description: string;
+  descriptionKey: string; // Translation key for description
   url: string;
 }
 
 export const AMBIENT_SOUNDS: AmbientTrack[] = [
   // ========================================
-  // 🎵 MÅNEDLIGE MELODIER
+  // 🎵 MÅNEDLIGE MELODIER / MONTHLY MELODIES
   // ========================================
   {
     id: 'januar',
-    name: '🎵 Januar',
+    nameKey: 'monthJanuary',
     icon: '❄️',
-    description: 'Rolig vintermelodi',
+    descriptionKey: 'monthJanuaryDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-slowmotion.mp3',
   },
   {
     id: 'februar',
-    name: '🎵 Februar',
+    nameKey: 'monthFebruary',
     icon: '💕',
-    description: 'Varm og øm melodi',
+    descriptionKey: 'monthFebruaryDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-tenderness.mp3',
   },
   {
     id: 'mars',
-    name: '🎵 Mars',
+    nameKey: 'monthMarch',
     icon: '🌸',
-    description: 'Våren kommer',
+    descriptionKey: 'monthMarchDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-onceagain.mp3',
   },
   {
     id: 'april',
-    name: '🎵 April',
+    nameKey: 'monthApril',
     icon: '🌧️',
-    description: 'Myk regnmelodi',
+    descriptionKey: 'monthAprilDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-relaxing.mp3',
   },
   {
     id: 'mai',
-    name: '🎵 Mai',
+    nameKey: 'monthMay',
     icon: '🌷',
-    description: 'Blomstrende vårmelodi',
+    descriptionKey: 'monthMayDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-love.mp3',
   },
   {
     id: 'juni',
-    name: '🎵 Juni',
+    nameKey: 'monthJune',
     icon: '☀️',
-    description: 'Lysende sommermelodi',
+    descriptionKey: 'monthJuneDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-pianomoment.mp3',
   },
   {
     id: 'juli',
-    name: '🎵 Juli',
+    nameKey: 'monthJuly',
     icon: '🏖️',
-    description: 'Avslappende feriemodus',
+    descriptionKey: 'monthJulyDesc',
     url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'august',
-    name: '🎵 August',
+    nameKey: 'monthAugust',
     icon: '🌻',
-    description: 'Varm sensommermelodi',
+    descriptionKey: 'monthAugustDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-memories.mp3',
   },
   {
     id: 'september',
-    name: '🎵 September',
+    nameKey: 'monthSeptember',
     icon: '🍁',
-    description: 'Tidlig høststemning',
+    descriptionKey: 'monthSeptemberDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-betterdays.mp3',
   },
   {
     id: 'oktober',
-    name: '🎵 Oktober',
+    nameKey: 'monthOctober',
     icon: '🍄',
-    description: 'Koselig høstmelodi med piano',
+    descriptionKey: 'monthOctoberDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-sadday.mp3',
   },
   {
     id: 'november',
-    name: '🎵 November',
+    nameKey: 'monthNovember',
     icon: '🍂',
-    description: 'Melankolsk høststemning',
+    descriptionKey: 'monthNovemberDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-november.mp3',
   },
   {
     id: 'desember',
-    name: '🎵 Desember',
+    nameKey: 'monthDecember',
     icon: '🎄',
-    description: 'Magisk vintermelodi',
+    descriptionKey: 'monthDecemberDesc',
     url: 'https://www.bensound.com/bensound-music/bensound-acousticbreeze.mp3',
   },
 ];
