@@ -478,10 +478,10 @@ export default function GoalsScreen() {
                           daysRemaining <= 7 && daysRemaining >= 0 && styles.soonDue
                         ]}>
                           {daysRemaining < 0 
-                            ? `${Math.abs(daysRemaining)} dager over` 
+                            ? t('daysOverdue', { count: Math.abs(daysRemaining) }) || `${Math.abs(daysRemaining)} ${t('daysOver') || 'dager over'}`
                             : daysRemaining === 0 
-                              ? 'I dag!' 
-                              : `${daysRemaining} dager igjen`}
+                              ? t('today') || 'I dag!'
+                              : t('daysRemaining', { count: daysRemaining }) || `${daysRemaining} ${t('daysLeft') || 'dager igjen'}`}
                         </Text>
                       )}
                     </View>
