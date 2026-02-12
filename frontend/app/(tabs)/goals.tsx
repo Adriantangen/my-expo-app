@@ -628,15 +628,15 @@ export default function GoalsScreen() {
               {/* Suggestions */}
               {showSuggestions && selectedCategory && (
                 <View style={styles.suggestionsSection}>
-                  <Text style={styles.inputLabel}>Forslag</Text>
+                  <Text style={styles.inputLabel}>{t('suggestions') || 'Forslag'}</Text>
                   <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-                    {SUGGESTED_GOALS[selectedCategory]?.map((suggestion, idx) => (
+                    {SUGGESTED_GOALS_KEYS[selectedCategory]?.map((suggestionKey, idx) => (
                       <TouchableOpacity
                         key={idx}
                         style={styles.suggestionChip}
-                        onPress={() => setNewGoalTitle(suggestion)}
+                        onPress={() => setNewGoalTitle(t(suggestionKey))}
                       >
-                        <Text style={styles.suggestionText}>{suggestion}</Text>
+                        <Text style={styles.suggestionText}>{t(suggestionKey)}</Text>
                       </TouchableOpacity>
                     ))}
                   </ScrollView>
@@ -644,20 +644,20 @@ export default function GoalsScreen() {
               )}
 
               {/* Goal Title */}
-              <Text style={styles.inputLabel}>Hva er målet ditt?</Text>
+              <Text style={styles.inputLabel}>{t('whatIsYourGoal') || 'Hva er målet ditt?'}</Text>
               <TextInput
                 style={styles.input}
-                placeholder="F.eks. Trene 3 ganger i uken"
+                placeholder={t('goalPlaceholder') || 'F.eks. Trene 3 ganger i uken'}
                 placeholderTextColor={colors.text.tertiary}
                 value={newGoalTitle}
                 onChangeText={setNewGoalTitle}
               />
 
               {/* Goal Description */}
-              <Text style={styles.inputLabel}>Beskrivelse (valgfritt)</Text>
+              <Text style={styles.inputLabel}>{t('descriptionOptional') || 'Beskrivelse (valgfritt)'}</Text>
               <TextInput
                 style={[styles.input, styles.inputMultiline]}
-                placeholder="Hvorfor er dette viktig for deg?"
+                placeholder={t('whyIsThisImportant') || 'Hvorfor er dette viktig for deg?'}
                 placeholderTextColor={colors.text.tertiary}
                 value={newGoalDescription}
                 onChangeText={setNewGoalDescription}
