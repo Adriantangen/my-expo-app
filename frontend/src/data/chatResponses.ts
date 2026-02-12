@@ -1939,6 +1939,189 @@ const es: ChatResponsesType = {
         '¿Hay alguien con quien puedas contactar?',
       ],
     },
+    // AMISTAD
+    {
+      keywords: ['amigo', 'amigos', 'amistad', 'amiga', 'mejor amigo', 'mejor amiga', 'social', 'quedar'],
+      responses: [
+        '¡La amistad es tan importante! 💙 Los buenos amigos enriquecen la vida de tantas maneras.',
+        'Qué bien que pienses en la amistad. Los lazos fuertes con otros son tan valiosos.',
+        'Los amigos significan mucho, ¿verdad? Esas personas que realmente nos ven.',
+        'La amistad es como un jardín - necesita cuidado y tiempo para florecer. 🌱',
+      ],
+      reflectionQuestions: [
+        '¿Quiénes son los amigos más importantes en tu vida?',
+        '¿Qué valoras más en una amistad?',
+        '¿Hay alguien que te gustaría conocer mejor?',
+      ],
+    },
+    // FAMILIA
+    {
+      keywords: ['familia', 'padres', 'madre', 'padre', 'mamá', 'papá', 'hermano', 'hermana', 'hijos'],
+      responses: [
+        'La familia es un tema importante. 💙 Las relaciones familiares pueden ser enriquecedoras y desafiantes.',
+        'Parece que la familia significa mucho para ti. Esos lazos son a menudo los más fuertes.',
+        'Las relaciones familiares son complejas e importantes. Es bueno que reflexiones sobre ellas.',
+      ],
+      reflectionQuestions: [
+        '¿Cómo es tu relación con tu familia?',
+        '¿Qué significa tu familia para ti?',
+        '¿De quién en tu familia te sientes más cercano/a?',
+      ],
+    },
+    // SUEÑO
+    {
+      keywords: ['sueño', 'dormir', 'cansado', 'agotado', 'insomnio', 'pesadilla', 'descanso', 'noche', 'despierto'],
+      responses: [
+        'El sueño es tan importante para cómo nos sentimos. 🌙 ¿Tienes problemas para dormir?',
+        'El cansancio afecta todo - el humor, la energía, la capacidad de manejar las cosas. ¿Cómo duermes últimamente?',
+        'Un buen sueño es una de las cosas más importantes para la salud mental.',
+      ],
+      reflectionQuestions: [
+        '¿Cómo ha sido tu sueño últimamente?',
+        '¿Qué crees que afecta tu sueño?',
+        '¿Tienes alguna rutina antes de acostarte?',
+      ],
+    },
+    // AUTOESTIMA
+    {
+      keywords: ['autoestima', 'inseguro', 'no soy suficiente', 'inútil', 'fracasado', 'tonto', 'feo', 'vergüenza'],
+      responses: [
+        'La autoestima es algo con lo que muchos luchan. Vales más de lo que quizás sientes ahora. 💙',
+        'Los pensamientos que tenemos sobre nosotros mismos no siempre son la verdad. Eres suficiente tal como eres.',
+        'Dudar de uno mismo es humano, pero recuerda que tienes fortalezas.',
+      ],
+      reflectionQuestions: [
+        '¿De dónde vienen estos pensamientos?',
+        '¿Qué le dirías a un amigo que pensara esto de sí mismo?',
+        '¿En qué eres realmente bueno/a?',
+      ],
+    },
+    // MOTIVACIÓN
+    {
+      keywords: ['motivación', 'motivado', 'sin motivación', 'no tengo ganas', 'perezoso', 'energía', 'procrastinar'],
+      responses: [
+        'La motivación va y viene - es completamente normal. Algunos días son más difíciles.',
+        'Falta de motivación no es pereza. A veces el cuerpo y la mente necesitan un descanso.',
+        'Los pequeños pasos también son pasos. No tienes que hacerlo todo de una vez.',
+      ],
+      reflectionQuestions: [
+        '¿Qué suele darte energía y motivación?',
+        '¿Hay algo específico que te agota?',
+        '¿Cuál es el paso más pequeño que podrías dar ahora?',
+      ],
+    },
+    // FUTURO
+    {
+      keywords: ['futuro', 'sueños', 'metas', 'planes', 'esperanza', 'deseos', 'ambiciones', 'algún día'],
+      responses: [
+        '¡Es emocionante pensar en el futuro! 🌟 Los sueños y metas dan dirección a la vida.',
+        'Tener esperanza y planes para el futuro es tan importante. ¿Con qué sueñas?',
+        'El futuro está lleno de posibilidades. Qué bien que pienses hacia adelante.',
+      ],
+      reflectionQuestions: [
+        '¿Con qué sueñas más para el futuro?',
+        '¿Cuál es tu meta más importante ahora mismo?',
+        '¿Cómo se ve tu futuro ideal?',
+      ],
+    },
+    // GRATITUD
+    {
+      keywords: ['agradecido', 'gratitud', 'afortunado', 'bendecido', 'aprecio', 'valoro'],
+      responses: [
+        '¡La gratitud es tan poderosa! 🙏 Qué bonito que notes las cosas buenas.',
+        'Ser agradecido cambia nuestra perspectiva. ¿Por qué estás agradecido/a?',
+        'Es hermoso que veas lo positivo. La gratitud enriquece la vida.',
+      ],
+      reflectionQuestions: [
+        '¿Por qué estás más agradecido/a ahora mismo?',
+        '¿A quién en tu vida aprecias más?',
+        '¿Cómo puedes mostrar gratitud a otros?',
+      ],
+    },
+    // CELOS
+    {
+      keywords: ['celoso', 'celos', 'envidioso', 'envidia', 'comparo', 'otros tienen', 'injusto'],
+      responses: [
+        'Los celos son un sentimiento que la mayoría conoce. Nos dice algo sobre nuestros deseos. 💙',
+        'Compararse con otros es natural, pero puede ser agotador. Estás en tu propio camino.',
+        'La envidia puede ser incómoda, pero también puede mostrarnos lo que soñamos.',
+      ],
+      reflectionQuestions: [
+        '¿Qué es lo que realmente deseas, hacia lo que apunta este sentimiento?',
+        '¿Qué tienes tú que otros podrían envidiar?',
+        '¿Cómo puedes trabajar hacia lo que deseas sin compararte?',
+      ],
+    },
+    // CULPA
+    {
+      keywords: ['culpa', 'culpable', 'arrepiento', 'arrepentimiento', 'debería haber', 'mi culpa', 'conciencia'],
+      responses: [
+        'La culpa puede ser muy pesada de cargar. 💙 Pero recuerda - todos cometemos errores.',
+        'El arrepentimiento muestra que tienes buena moral. Pero no dejes que te consuma.',
+        '¿Has intentado perdonarte a ti mismo/a?',
+      ],
+      reflectionQuestions: [
+        '¿De qué te sientes culpable?',
+        '¿Juzgarías a un amigo tan duramente por lo mismo?',
+        '¿Hay algo que puedas hacer para mejorar la situación?',
+      ],
+    },
+    // DECEPCIÓN
+    {
+      keywords: ['decepcionado', 'decepción', 'esperaba', 'esperanzado', 'desilusión'],
+      responses: [
+        'La decepción es una de las emociones más difíciles. Está bien llorar lo que no fue.',
+        'Cuando las expectativas no se cumplen, duele. Tu decepción es completamente comprensible. 💙',
+        'Es difícil cuando las cosas no salen como planeamos. Permítete sentirlo.',
+      ],
+      reflectionQuestions: [
+        '¿Qué esperabas que no sucedió?',
+        '¿Cómo puedes procesar esta decepción?',
+        '¿Puede salir algo positivo de esta situación?',
+      ],
+    },
+    // ABURRIMIENTO
+    {
+      keywords: ['aburrido', 'aburrimiento', 'nada que hacer', 'inquieto', 'falta algo'],
+      responses: [
+        'El aburrimiento puede ser una señal de que necesitas algo nuevo o significativo.',
+        'La inquietud y el aburrimiento pueden ser incómodos, pero también nos impulsan al cambio.',
+        'A veces el cerebro solo necesita un descanso. A veces busca estimulación. ¿Qué crees?',
+      ],
+      reflectionQuestions: [
+        '¿Qué harías si pudieras hacer cualquier cosa ahora mismo?',
+        '¿Hay algo que quieras probar pero has pospuesto?',
+        '¿Qué te da normalmente sensación de sentido y compromiso?',
+      ],
+    },
+    // NERVIOSO
+    {
+      keywords: ['nervioso', 'emocionado', 'temo', 'preocupado por', 'tenso', 'inquieto', 'mariposas'],
+      responses: [
+        'Los nervios antes de algo importante son completamente normales. Muestra que te importa el resultado. 💙',
+        'Estar emocionado puede ser incómodo y estimulante a la vez.',
+        'Tu cuerpo se está preparando para algo importante. Es la forma natural de prepararte.',
+      ],
+      reflectionQuestions: [
+        '¿Por qué estás nervioso/a?',
+        '¿Qué es lo peor que podría pasar, de forma realista?',
+        '¿Cómo has manejado situaciones similares antes?',
+      ],
+    },
+    // ABRUMADO
+    {
+      keywords: ['abrumado', 'demasiado', 'no puedo', 'ahogándome', 'caos', 'mucho a la vez'],
+      responses: [
+        'Sentirse abrumado es agotador. No tienes que manejar todo a la vez. 💙',
+        'Cuando todo parece demasiado, está bien tomar una cosa a la vez.',
+        'A veces solo necesitamos parar y respirar. ¿Qué es lo más importante ahora?',
+      ],
+      reflectionQuestions: [
+        '¿Cuál es la única cosa en la que puedes concentrarte ahora?',
+        '¿Hay algo que puedas delegar o posponer?',
+        '¿Quién puede ayudarte con esto?',
+      ],
+    },
     // BUEN DÍA
     {
       keywords: ['bien', 'genial', 'feliz', 'contento', 'fantástico', 'increíble', 'excelente', 'maravilloso'],
