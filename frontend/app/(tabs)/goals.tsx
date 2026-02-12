@@ -23,14 +23,14 @@ import * as LocalStorage from '../../src/storage/LocalStorage';
 
 // Goal categories matching Life areas with icons and colors
 const GOAL_CATEGORIES = [
-  { id: 'work', key: 'work', icon: 'briefcase-outline', color: '#4A7C59', label: 'Jobb' },
-  { id: 'relationships', key: 'relationships', icon: 'heart-outline', color: '#E07B67', label: 'Relasjoner' },
-  { id: 'health', key: 'health', icon: 'fitness-outline', color: '#7CB342', label: 'Helse' },
-  { id: 'finances', key: 'finances', icon: 'wallet-outline', color: '#D47F4A', label: 'Økonomi' },
-  { id: 'social', key: 'social', icon: 'people-outline', color: '#9B8AC4', label: 'Sosialt' },
-  { id: 'hobbies', key: 'hobbies', icon: 'game-controller-outline', color: '#5E9EB5', label: 'Hobbyer' },
-  { id: 'spirituality', key: 'spirituality', icon: 'leaf-outline', color: '#66BB6A', label: 'Åndelig' },
-  { id: 'personalGrowth', key: 'personalGrowth', icon: 'trending-up-outline', color: '#FF8FAB', label: 'Personlig vekst' },
+  { id: 'work', key: 'goalCatWork', icon: 'briefcase-outline', color: '#4A7C59' },
+  { id: 'relationships', key: 'goalCatRelationships', icon: 'heart-outline', color: '#E07B67' },
+  { id: 'health', key: 'goalCatHealth', icon: 'fitness-outline', color: '#7CB342' },
+  { id: 'finances', key: 'goalCatFinances', icon: 'wallet-outline', color: '#D47F4A' },
+  { id: 'social', key: 'goalCatSocial', icon: 'people-outline', color: '#9B8AC4' },
+  { id: 'hobbies', key: 'goalCatHobbies', icon: 'game-controller-outline', color: '#5E9EB5' },
+  { id: 'spirituality', key: 'goalCatSpirituality', icon: 'leaf-outline', color: '#66BB6A' },
+  { id: 'personalGrowth', key: 'goalCatPersonalGrowth', icon: 'trending-up-outline', color: '#FF8FAB' },
 ];
 
 // Suggested goals for each category
