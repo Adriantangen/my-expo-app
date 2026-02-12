@@ -302,6 +302,63 @@ export const translations = {
     goalCatHobbies: "Hobbyer",
     goalCatSpirituality: "Åndelig",
     goalCatPersonalGrowth: "Personlig vekst",
+    // Goal form
+    selectCategory: "Velg kategori",
+    suggestions: "Forslag",
+    whatIsYourGoal: "Hva er målet ditt?",
+    goalPlaceholder: "F.eks. Trene 3 ganger i uken",
+    descriptionOptional: "Beskrivelse (valgfritt)",
+    whyIsThisImportant: "Hvorfor er dette viktig for deg?",
+    selectDuration: "Velg varighet",
+    // Duration options
+    duration1Week: "1 uke",
+    duration1Month: "1 måned",
+    duration3Months: "3 måneder",
+    duration6Months: "6 måneder",
+    // Days display
+    daysOver: "dager over",
+    daysLeft: "dager igjen",
+    today: "I dag!",
+    // Goal suggestions - Work
+    goalSuggestWorkSkill: "Lære en ny ferdighet",
+    goalSuggestWorkProject: "Fullføre et viktig prosjekt",
+    goalSuggestWorkBalance: "Forbedre work-life balance",
+    goalSuggestWorkFeedback: "Be om tilbakemelding fra kolleger",
+    // Goal suggestions - Relationships
+    goalSuggestRelQuality: "Ha mer kvalitetstid med partner",
+    goalSuggestRelFamily: "Ringe familie oftere",
+    goalSuggestRelConflict: "Løse en konflikt",
+    goalSuggestRelGratitude: "Uttrykke mer takknemlighet",
+    // Goal suggestions - Health
+    goalSuggestHealthExercise: "Trene 3 ganger i uken",
+    goalSuggestHealthSleep: "Sove 8 timer hver natt",
+    goalSuggestHealthWater: "Drikke mer vann",
+    goalSuggestHealthSteps: "Gå 10 000 skritt daglig",
+    // Goal suggestions - Finances
+    goalSuggestFinSave: "Spare 10% av lønnen",
+    goalSuggestFinBudget: "Lage et budsjett",
+    goalSuggestFinDebt: "Betale ned gjeld",
+    goalSuggestFinEmergency: "Starte en nødfond",
+    // Goal suggestions - Social
+    goalSuggestSocFriends: "Møte venner ukentlig",
+    goalSuggestSocActivity: "Bli med i en ny aktivitet",
+    goalSuggestSocInitiate: "Ta initiativ til sosiale arrangementer",
+    goalSuggestSocMeet: "Bli kjent med nye mennesker",
+    // Goal suggestions - Hobbies
+    goalSuggestHobInstrument: "Lære å spille et instrument",
+    goalSuggestHobRead: "Lese en bok i måneden",
+    goalSuggestHobCreative: "Starte et kreativt prosjekt",
+    goalSuggestHobNew: "Prøve en ny hobby",
+    // Goal suggestions - Spirituality
+    goalSuggestSpiMeditate: "Meditere daglig",
+    goalSuggestSpiNature: "Gå i naturen ukentlig",
+    goalSuggestSpiGratitude: "Praktisere takknemlighet",
+    goalSuggestSpiValues: "Reflektere over verdier",
+    // Goal suggestions - Personal Growth
+    goalSuggestGrowCourse: "Ta et kurs",
+    goalSuggestGrowHabit: "Jobbe med en dårlig vane",
+    goalSuggestGrowDiscipline: "Utvikle selvdisiplin",
+    goalSuggestGrowBoundaries: "Sette tydeligere grenser",
     newGoal: "Nytt mål",
     goalTitle: "Mål",
     goalDescription: "Beskrivelse",
