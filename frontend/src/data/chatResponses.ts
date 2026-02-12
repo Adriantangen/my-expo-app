@@ -4461,6 +4461,189 @@ const nl: ChatResponsesType = {
         'Is er iemand die je zou kunnen contacteren?',
       ],
     },
+    // VRIENDSCHAP
+    {
+      keywords: ['vriend', 'vrienden', 'vriendschap', 'vriendin', 'beste vriend', 'maatje', 'sociaal'],
+      responses: [
+        'Vriendschap is zo belangrijk! 💙 Goede vrienden verrijken het leven op zoveel manieren.',
+        'Fijn dat je aan vriendschap denkt. Sterke banden met anderen zijn zo waardevol.',
+        'Vrienden betekenen veel, toch? De mensen die ons echt zien.',
+        'Vriendschap is als een tuin - het heeft zorg en tijd nodig om te bloeien. 🌱',
+      ],
+      reflectionQuestions: [
+        'Wie zijn de belangrijkste vrienden in je leven?',
+        'Wat waardeer je het meest in een vriendschap?',
+        'Is er iemand die je beter zou willen leren kennen?',
+      ],
+    },
+    // FAMILIE
+    {
+      keywords: ['familie', 'ouders', 'moeder', 'vader', 'mama', 'papa', 'broer', 'zus', 'kinderen'],
+      responses: [
+        'Familie is een belangrijk onderwerp. 💙 Familierelaties kunnen zowel verrijkend als uitdagend zijn.',
+        'Het klinkt alsof familie veel voor je betekent. Die banden zijn vaak de sterkste.',
+        'Familierelaties zijn complex en belangrijk. Goed dat je erover nadenkt.',
+      ],
+      reflectionQuestions: [
+        'Hoe is je relatie met je familie?',
+        'Wat betekent familie voor je?',
+        'Bij wie in de familie voel je je het meest nabij?',
+      ],
+    },
+    // SLAAP
+    {
+      keywords: ['slaap', 'slapen', 'moe', 'uitgeput', 'slapeloosheid', 'nachtmerrie', 'rust', 'nacht', 'wakker'],
+      responses: [
+        'Slaap is zo belangrijk voor hoe we ons voelen. 🌙 Heb je moeite met slapen?',
+        'Vermoeidheid beïnvloedt alles - stemming, energie, vermogen om te copen. Hoe slaap je de laatste tijd?',
+        'Goede slaap is een van de belangrijkste dingen voor mentale gezondheid.',
+      ],
+      reflectionQuestions: [
+        'Hoe is je slaap de laatste tijd?',
+        'Wat denk je dat je slaap beïnvloedt?',
+        'Heb je routines voor het slapengaan?',
+      ],
+    },
+    // ZELFVERTROUWEN
+    {
+      keywords: ['zelfvertrouwen', 'onzeker', 'niet goed genoeg', 'waardeloos', 'mislukkeling', 'dom', 'lelijk', 'schaamte'],
+      responses: [
+        'Zelfvertrouwen is iets waar velen mee worstelen. Je bent waardevoller dan je je nu misschien voelt. 💙',
+        'De gedachten die we over onszelf hebben zijn niet altijd de waarheid. Je bent goed genoeg zoals je bent.',
+        'Aan jezelf twijfelen is menselijk, maar onthoud dat je sterke punten hebt.',
+      ],
+      reflectionQuestions: [
+        'Waar komen deze gedachten vandaan?',
+        'Wat zou je tegen een vriend zeggen die dit over zichzelf dacht?',
+        'Waar ben je eigenlijk goed in?',
+      ],
+    },
+    // MOTIVATIE
+    {
+      keywords: ['motivatie', 'gemotiveerd', 'ongemotiveerd', 'geen zin', 'lui', 'energie', 'uitstellen'],
+      responses: [
+        'Motivatie komt en gaat - dat is volkomen normaal. Sommige dagen zijn zwaarder.',
+        'Gebrek aan motivatie is geen luiheid. Soms hebben lichaam en geest een pauze nodig.',
+        'Kleine stappen zijn ook stappen. Je hoeft niet alles tegelijk te doen.',
+      ],
+      reflectionQuestions: [
+        'Wat geeft je normaal energie en motivatie?',
+        'Is er iets specifieks dat je uitput?',
+        'Wat is de kleinste stap die je nu zou kunnen zetten?',
+      ],
+    },
+    // TOEKOMST
+    {
+      keywords: ['toekomst', 'dromen', 'doelen', 'plannen', 'hoop', 'wensen', 'ambities', 'ooit'],
+      responses: [
+        'Het is spannend om aan de toekomst te denken! 🌟 Dromen en doelen geven richting aan het leven.',
+        'Hoop en plannen voor de toekomst hebben is zo belangrijk. Waar droom je van?',
+        'De toekomst is vol mogelijkheden. Fijn dat je vooruit denkt.',
+      ],
+      reflectionQuestions: [
+        'Waar droom je het meest van voor de toekomst?',
+        'Wat is je belangrijkste doel nu?',
+        'Hoe ziet je ideale toekomst eruit?',
+      ],
+    },
+    // DANKBAARHEID
+    {
+      keywords: ['dankbaar', 'dankbaarheid', 'gelukkig', 'gezegend', 'waardeer', 'geluk'],
+      responses: [
+        'Dankbaarheid is zo krachtig! 🙏 Fijn dat je de goede dingen opmerkt.',
+        'Dankbaar zijn verandert ons perspectief. Waar ben je dankbaar voor?',
+        'Mooi dat je het positieve ziet. Dankbaarheid verrijkt het leven.',
+      ],
+      reflectionQuestions: [
+        'Waar ben je nu het meest dankbaar voor?',
+        'Wie in je leven waardeer je het meest?',
+        'Hoe kun je dankbaarheid tonen aan anderen?',
+      ],
+    },
+    // JALOEZIE
+    {
+      keywords: ['jaloers', 'jaloezie', 'afgunstig', 'afgunst', 'vergelijk', 'anderen hebben', 'oneerlijk'],
+      responses: [
+        'Jaloezie is een gevoel dat de meesten kennen. Het vertelt ons iets over onze verlangens. 💙',
+        'Jezelf vergelijken met anderen is natuurlijk, maar kan uitputtend zijn. Je bent op je eigen pad.',
+        'Afgunst kan oncomfortabel zijn, maar kan ook laten zien waar we van dromen.',
+      ],
+      reflectionQuestions: [
+        'Wat wil je eigenlijk, waar wijst dit gevoel naar?',
+        'Wat heb jij waar anderen jaloers op zouden kunnen zijn?',
+        'Hoe kun je werken naar wat je wilt zonder te vergelijken?',
+      ],
+    },
+    // SCHULD
+    {
+      keywords: ['schuld', 'schuldig', 'spijt', 'berouw', 'had moeten', 'mijn fout', 'geweten'],
+      responses: [
+        'Schuldgevoel kan heel zwaar zijn. 💙 Maar onthoud - iedereen maakt fouten.',
+        'Spijt laat zien dat je goede moraal hebt. Maar laat het je niet opeten.',
+        'Heb je geprobeerd jezelf te vergeven?',
+      ],
+      reflectionQuestions: [
+        'Waar voel je je schuldig over?',
+        'Zou je een vriend even hard veroordelen voor hetzelfde?',
+        'Is er iets dat je kunt doen om de situatie te verbeteren?',
+      ],
+    },
+    // TELEURSTELLING
+    {
+      keywords: ['teleurgesteld', 'teleurstelling', 'verwachtte', 'hoopte', 'jammer'],
+      responses: [
+        'Teleurstelling is een van de moeilijkste emoties. Het is oké om te rouwen om wat niet gebeurde.',
+        'Als verwachtingen niet worden waargemaakt, doet het pijn. Je teleurstelling is begrijpelijk. 💙',
+        'Het is moeilijk als dingen niet gaan zoals gepland. Sta jezelf toe het te voelen.',
+      ],
+      reflectionQuestions: [
+        'Wat hoopte je dat niet is gebeurd?',
+        'Hoe kun je deze teleurstelling verwerken?',
+        'Kan er iets positiefs uit deze situatie komen?',
+      ],
+    },
+    // VERVELING
+    {
+      keywords: ['verveel', 'saai', 'verveling', 'niets te doen', 'rusteloos', 'mist iets'],
+      responses: [
+        'Verveling kan een teken zijn dat je iets nieuws of betekenisvols nodig hebt.',
+        'Rusteloosheid en verveling kunnen oncomfortabel zijn, maar kunnen ons ook naar verandering duwen.',
+        'Soms heeft het brein gewoon een pauze nodig. Soms zoekt het stimulatie. Wat denk je?',
+      ],
+      reflectionQuestions: [
+        'Wat zou je doen als je nu alles kon doen?',
+        'Is er iets dat je wilt proberen maar hebt uitgesteld?',
+        'Wat geeft je normaal een gevoel van betekenis en betrokkenheid?',
+      ],
+    },
+    // ZENUWACHTIG
+    {
+      keywords: ['zenuwachtig', 'opgewonden', 'bang voor', 'bezorgd over', 'gespannen', 'onrustig', 'vlinders'],
+      responses: [
+        'Zenuwachtig zijn voor iets belangrijks is volkomen normaal. Het laat zien dat je om de uitkomst geeft. 💙',
+        'Opgewonden zijn kan zowel oncomfortabel als spannend zijn.',
+        'Je lichaam bereidt zich voor op iets belangrijks. Het is de natuurlijke manier om je klaar te maken.',
+      ],
+      reflectionQuestions: [
+        'Waar ben je zenuwachtig voor?',
+        'Wat is het ergste dat realistisch kan gebeuren?',
+        'Hoe heb je vergelijkbare situaties eerder aangepakt?',
+      ],
+    },
+    // OVERWELDIGD
+    {
+      keywords: ['overweldigd', 'te veel', 'kan niet', 'verdrinken', 'chaos', 'veel tegelijk'],
+      responses: [
+        'Je overweldigd voelen is uitputtend. Je hoeft niet alles tegelijk aan te kunnen. 💙',
+        'Als alles te veel lijkt, is het oké om één ding tegelijk te doen.',
+        'Soms moeten we gewoon stoppen en ademen. Wat is nu het belangrijkste?',
+      ],
+      reflectionQuestions: [
+        'Waar kun je je nu op focussen?',
+        'Is er iets dat je kunt delegeren of uitstellen?',
+        'Wie kan je hierbij helpen?',
+      ],
+    },
     // GOEDE DAG
     {
       keywords: ['goed', 'prima', 'blij', 'gelukkig', 'fantastisch', 'geweldig', 'super', 'lekker'],
