@@ -1252,6 +1252,189 @@ const de: ChatResponsesType = {
         'Wie würde es sich anfühlen, jemanden zum regelmäßigen Reden zu haben?',
       ],
     },
+    // FREUNDSCHAFT
+    {
+      keywords: ['freund', 'freunde', 'freundschaft', 'kumpel', 'beste freundin', 'bester freund', 'sozial', 'treffen'],
+      responses: [
+        'Freundschaft ist so wichtig! 💙 Gute Freunde bereichern das Leben auf so viele Arten.',
+        'Es ist schön, dass du über Freundschaft nachdenkst. Starke Bindungen sind so wertvoll.',
+        'Freunde bedeuten viel, nicht wahr? Die Menschen, die uns wirklich sehen und akzeptieren.',
+        'Freundschaft ist wie ein Garten - sie braucht Pflege und Zeit zum Blühen. 🌱',
+      ],
+      reflectionQuestions: [
+        'Wer sind die wichtigsten Freunde in deinem Leben?',
+        'Was schätzt du am meisten an einer Freundschaft?',
+        'Gibt es jemanden, den du besser kennenlernen möchtest?',
+      ],
+    },
+    // FAMILIE
+    {
+      keywords: ['familie', 'eltern', 'mutter', 'vater', 'mama', 'papa', 'geschwister', 'bruder', 'schwester', 'kinder'],
+      responses: [
+        'Familie ist ein wichtiges Thema. 💙 Familienbeziehungen können sowohl bereichernd als auch herausfordernd sein.',
+        'Es klingt, als bedeute dir Familie viel. Diese Bindungen sind oft die stärksten.',
+        'Familienbeziehungen sind komplex und wichtig. Es ist gut, dass du darüber nachdenkst.',
+      ],
+      reflectionQuestions: [
+        'Wie ist deine Beziehung zu deiner Familie?',
+        'Was bedeutet dir deine Familie?',
+        'Wem in der Familie fühlst du dich am nächsten?',
+      ],
+    },
+    // SCHLAF
+    {
+      keywords: ['schlaf', 'schlafen', 'müde', 'erschöpft', 'schlaflos', 'alptraum', 'ausruhen', 'nacht', 'wach'],
+      responses: [
+        'Schlaf ist so wichtig für unser Wohlbefinden. 🌙 Hast du Schwierigkeiten beim Schlafen?',
+        'Müdigkeit beeinflusst alles - Stimmung, Energie, Fähigkeit zu bewältigen. Wie schläfst du zurzeit?',
+        'Guter Schlaf ist eines der wichtigsten Dinge für die psychische Gesundheit.',
+      ],
+      reflectionQuestions: [
+        'Wie war dein Schlaf in letzter Zeit?',
+        'Was glaubst du, beeinflusst deinen Schlaf?',
+        'Hast du Routinen vor dem Schlafengehen?',
+      ],
+    },
+    // SELBSTWERTGEFÜHL
+    {
+      keywords: ['selbstwert', 'unsicher', 'nicht gut genug', 'wertlos', 'versager', 'dumm', 'hässlich', 'scham', 'peinlich'],
+      responses: [
+        'Selbstwertgefühl ist etwas, womit viele kämpfen. Du bist wertvoller, als du dich vielleicht gerade fühlst. 💙',
+        'Die Gedanken, die wir über uns selbst haben, sind nicht immer die Wahrheit. Du bist gut genug, so wie du bist.',
+        'An sich selbst zu zweifeln ist menschlich, aber denk daran, dass du Stärken hast.',
+      ],
+      reflectionQuestions: [
+        'Woher kommen diese Gedanken?',
+        'Was würdest du einem Freund sagen, der so über sich denkt?',
+        'Worin bist du eigentlich gut?',
+      ],
+    },
+    // MOTIVATION
+    {
+      keywords: ['motivation', 'motiviert', 'unmotiviert', 'keine lust', 'faul', 'energie', 'antrieb', 'aufschieben'],
+      responses: [
+        'Motivation kommt und geht - das ist völlig normal. Manche Tage sind schwerer als andere.',
+        'Fehlende Motivation ist keine Faulheit. Manchmal brauchen Körper und Geist eine Pause.',
+        'Kleine Schritte sind auch Schritte. Du musst nicht alles auf einmal machen.',
+      ],
+      reflectionQuestions: [
+        'Was gibt dir normalerweise Energie und Motivation?',
+        'Gibt es etwas Bestimmtes, das dich erschöpft?',
+        'Was ist der kleinste Schritt, den du jetzt machen könntest?',
+      ],
+    },
+    // ZUKUNFT
+    {
+      keywords: ['zukunft', 'träume', 'ziele', 'pläne', 'hoffnung', 'wünsche', 'ambitionen', 'eines tages'],
+      responses: [
+        'Es ist aufregend, über die Zukunft nachzudenken! 🌟 Träume und Ziele geben dem Leben Richtung.',
+        'Hoffnung und Pläne für die Zukunft zu haben ist so wichtig. Wovon träumst du?',
+        'Die Zukunft ist voller Möglichkeiten. Es ist schön, dass du vorausdenkst.',
+      ],
+      reflectionQuestions: [
+        'Wovon träumst du am meisten für die Zukunft?',
+        'Was ist dein wichtigstes Ziel gerade?',
+        'Wie sieht deine ideale Zukunft aus?',
+      ],
+    },
+    // DANKBARKEIT
+    {
+      keywords: ['dankbar', 'dankbarkeit', 'glück gehabt', 'gesegnet', 'schätze', 'wertschätze'],
+      responses: [
+        'Dankbarkeit ist so kraftvoll! 🙏 Es ist schön, dass du die guten Dinge bemerkst.',
+        'Dankbar zu sein verändert unsere Perspektive. Wofür bist du dankbar?',
+        'Es ist wunderschön, dass du das Positive siehst. Dankbarkeit macht das Leben reicher.',
+      ],
+      reflectionQuestions: [
+        'Wofür bist du gerade am dankbarsten?',
+        'Wen in deinem Leben schätzt du am meisten?',
+        'Wie kannst du anderen Dankbarkeit zeigen?',
+      ],
+    },
+    // EIFERSUCHT
+    {
+      keywords: ['eifersüchtig', 'eifersucht', 'neidisch', 'neid', 'vergleiche', 'andere haben', 'ungerecht'],
+      responses: [
+        'Eifersucht ist ein Gefühl, das die meisten kennen. Es sagt uns etwas über unsere Wünsche. 💙',
+        'Sich mit anderen zu vergleichen ist natürlich, aber kann auch anstrengend sein. Du bist auf deinem eigenen Weg.',
+        'Neid kann unangenehm sein, aber er kann uns auch zeigen, wovon wir träumen.',
+      ],
+      reflectionQuestions: [
+        'Was wünschst du dir eigentlich, worauf dieses Gefühl hinweist?',
+        'Was hast du, worum andere dich vielleicht beneiden?',
+        'Wie kannst du auf das hinarbeiten, was du dir wünschst?',
+      ],
+    },
+    // SCHULD
+    {
+      keywords: ['schuld', 'schuldig', 'schuldgefühl', 'bereue', 'reue', 'hätte', 'meine schuld', 'gewissen'],
+      responses: [
+        'Schuldgefühle können so schwer zu tragen sein. 💙 Aber denk daran - wir alle machen Fehler.',
+        'Reue zeigt, dass du eine gute Moral hast und dir etwas wichtig ist. Aber lass es dich nicht auffressen.',
+        'Hast du versucht, dir selbst zu vergeben?',
+      ],
+      reflectionQuestions: [
+        'Wofür fühlst du dich schuldig?',
+        'Würdest du einen Freund genauso hart für dasselbe verurteilen?',
+        'Gibt es etwas, das du tun kannst, um die Situation zu verbessern?',
+      ],
+    },
+    // ENTTÄUSCHUNG
+    {
+      keywords: ['enttäuscht', 'enttäuschung', 'niedergeschlagen', 'erwartet', 'gehofft', 'traurig'],
+      responses: [
+        'Enttäuschung ist eines der schwersten Gefühle. Es ist okay, um das zu trauern, was nicht so wurde.',
+        'Wenn Erwartungen nicht erfüllt werden, tut es weh. Deine Enttäuschung ist völlig verständlich. 💙',
+        'Es ist schwer, wenn Dinge nicht wie geplant laufen. Erlaube dir, es zu fühlen.',
+      ],
+      reflectionQuestions: [
+        'Was hattest du dir erhofft, das nicht passiert ist?',
+        'Wie kannst du diese Enttäuschung verarbeiten?',
+        'Kann aus dieser Situation etwas Positives entstehen?',
+      ],
+    },
+    // LANGEWEILE
+    {
+      keywords: ['langweile', 'langweilig', 'langeweile', 'nichts zu tun', 'rastlos', 'unterstimuliert'],
+      responses: [
+        'Langeweile kann tatsächlich ein Signal sein, dass du etwas Neues oder Sinnvolles brauchst.',
+        'Rastlosigkeit und Langeweile können unangenehm sein, aber sie können uns auch zur Veränderung antreiben.',
+        'Manchmal braucht das Gehirn einfach eine Pause. Manchmal sucht es Stimulation. Was glaubst du?',
+      ],
+      reflectionQuestions: [
+        'Was würdest du tun, wenn du jetzt alles tun könntest?',
+        'Gibt es etwas, das du ausprobieren möchtest, das du aufgeschoben hast?',
+        'Was gibt dir normalerweise das Gefühl von Sinn und Engagement?',
+      ],
+    },
+    // NERVÖS
+    {
+      keywords: ['nervös', 'aufgeregt', 'ängstlich', 'besorgt', 'angespannt', 'unruhig', 'schmetterlinge'],
+      responses: [
+        'Nervosität vor etwas Wichtigem ist völlig normal. Es zeigt, dass dir das Ergebnis wichtig ist. 💙',
+        'Aufgeregt zu sein kann sowohl unangenehm als auch aufregend sein.',
+        'Dein Körper bereitet sich auf etwas Wichtiges vor. Das ist die natürliche Art, dich bereit zu machen.',
+      ],
+      reflectionQuestions: [
+        'Wovor bist du nervös?',
+        'Was ist das Schlimmste, das realistisch passieren könnte?',
+        'Wie hast du ähnliche Situationen früher gemeistert?',
+      ],
+    },
+    // ÜBERFORDERT
+    {
+      keywords: ['überfordert', 'zu viel', 'schaffe nicht', 'ertrinke', 'chaos', 'viel auf einmal', 'weiß nicht wo anfangen'],
+      responses: [
+        'Sich überfordert zu fühlen ist erschöpfend. Du musst nicht alles auf einmal bewältigen. 💙',
+        'Wenn alles zu viel ist, ist es okay, eine Sache nach der anderen zu machen.',
+        'Manchmal müssen wir einfach anhalten und atmen. Was ist jetzt am wichtigsten?',
+      ],
+      reflectionQuestions: [
+        'Was ist die eine Sache, auf die du dich jetzt konzentrieren kannst?',
+        'Gibt es etwas, das du delegieren oder verschieben kannst?',
+        'Wer kann dir dabei helfen?',
+      ],
+    },
     // GUTER TAG
     {
       keywords: ['gut', 'super', 'toll', 'fantastisch', 'glücklich', 'fröhlich', 'prima', 'wunderbar', 'großartig'],
