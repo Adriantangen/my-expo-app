@@ -1607,6 +1607,189 @@ const fr: ChatResponsesType = {
         'Comment te sentirais-tu d\'avoir quelqu\'un à qui parler régulièrement ?',
       ],
     },
+    // AMITIÉ
+    {
+      keywords: ['ami', 'amis', 'amitié', 'copain', 'copine', 'meilleur ami', 'meilleure amie', 'social', 'rencontrer'],
+      responses: [
+        'L\'amitié est si importante ! 💙 Les bons amis enrichissent la vie de tant de façons.',
+        'C\'est bien que tu penses à l\'amitié. Les liens forts avec les autres sont si précieux.',
+        'Les amis comptent beaucoup, n\'est-ce pas ? Ces personnes qui nous voient vraiment.',
+        'L\'amitié est comme un jardin - elle a besoin de soins et de temps pour fleurir. 🌱',
+      ],
+      reflectionQuestions: [
+        'Qui sont les amis les plus importants dans ta vie ?',
+        'Qu\'est-ce que tu apprécies le plus dans une amitié ?',
+        'Y a-t-il quelqu\'un que tu voudrais mieux connaître ?',
+      ],
+    },
+    // FAMILLE
+    {
+      keywords: ['famille', 'parents', 'mère', 'père', 'maman', 'papa', 'frère', 'sœur', 'enfants'],
+      responses: [
+        'La famille est un sujet important. 💙 Les relations familiales peuvent être à la fois enrichissantes et difficiles.',
+        'On dirait que la famille compte beaucoup pour toi. Ces liens sont souvent les plus forts.',
+        'Les relations familiales sont complexes et importantes. C\'est bien d\'y réfléchir.',
+      ],
+      reflectionQuestions: [
+        'Comment est ta relation avec ta famille ?',
+        'Que représente ta famille pour toi ?',
+        'De qui dans ta famille te sens-tu le plus proche ?',
+      ],
+    },
+    // SOMMEIL
+    {
+      keywords: ['sommeil', 'dormir', 'fatigué', 'épuisé', 'insomnie', 'cauchemar', 'repos', 'nuit', 'éveillé'],
+      responses: [
+        'Le sommeil est si important pour notre bien-être. 🌙 As-tu du mal à dormir ?',
+        'La fatigue affecte tout - l\'humeur, l\'énergie, la capacité à gérer. Comment dors-tu ces temps-ci ?',
+        'Un bon sommeil est l\'une des choses les plus importantes pour la santé mentale.',
+      ],
+      reflectionQuestions: [
+        'Comment a été ton sommeil dernièrement ?',
+        'Qu\'est-ce qui affecte ton sommeil selon toi ?',
+        'As-tu des routines avant de te coucher ?',
+      ],
+    },
+    // ESTIME DE SOI
+    {
+      keywords: ['estime', 'confiance', 'pas assez bien', 'nul', 'raté', 'stupide', 'moche', 'honte', 'gêné'],
+      responses: [
+        'L\'estime de soi est quelque chose avec lequel beaucoup luttent. Tu as plus de valeur que tu ne le ressens peut-être maintenant. 💙',
+        'Les pensées que nous avons sur nous-mêmes ne sont pas toujours la vérité. Tu es assez bien tel(le) que tu es.',
+        'Douter de soi est humain, mais souviens-toi que tu as des forces.',
+      ],
+      reflectionQuestions: [
+        'D\'où viennent ces pensées ?',
+        'Que dirais-tu à un ami qui penserait ça de lui-même ?',
+        'Dans quoi es-tu vraiment bon(ne) ?',
+      ],
+    },
+    // MOTIVATION
+    {
+      keywords: ['motivation', 'motivé', 'pas motivé', 'pas envie', 'paresseux', 'énergie', 'procrastine'],
+      responses: [
+        'La motivation va et vient - c\'est tout à fait normal. Certains jours sont plus difficiles.',
+        'Manquer de motivation n\'est pas de la paresse. Parfois le corps et l\'esprit ont besoin d\'une pause.',
+        'Les petits pas sont aussi des pas. Tu n\'as pas à tout faire en une fois.',
+      ],
+      reflectionQuestions: [
+        'Qu\'est-ce qui te donne habituellement de l\'énergie et de la motivation ?',
+        'Y a-t-il quelque chose qui te vide de ton énergie ?',
+        'Quel est le plus petit pas que tu pourrais faire maintenant ?',
+      ],
+    },
+    // AVENIR
+    {
+      keywords: ['avenir', 'futur', 'rêves', 'objectifs', 'plans', 'espoir', 'souhaits', 'ambitions', 'un jour'],
+      responses: [
+        'C\'est excitant de penser à l\'avenir ! 🌟 Les rêves et les objectifs donnent une direction à la vie.',
+        'Avoir de l\'espoir et des plans pour l\'avenir est si important. De quoi rêves-tu ?',
+        'L\'avenir est plein de possibilités. C\'est bien que tu penses en avant.',
+      ],
+      reflectionQuestions: [
+        'De quoi rêves-tu le plus pour l\'avenir ?',
+        'Quel est ton objectif le plus important en ce moment ?',
+        'À quoi ressemble ton avenir idéal ?',
+      ],
+    },
+    // GRATITUDE
+    {
+      keywords: ['reconnaissant', 'gratitude', 'chanceux', 'béni', 'apprécie', 'chance'],
+      responses: [
+        'La gratitude est si puissante ! 🙏 C\'est beau que tu remarques les bonnes choses.',
+        'Être reconnaissant change notre perspective. Pour quoi es-tu reconnaissant(e) ?',
+        'C\'est magnifique que tu voies le positif. La gratitude enrichit la vie.',
+      ],
+      reflectionQuestions: [
+        'Pour quoi es-tu le plus reconnaissant(e) en ce moment ?',
+        'Qui dans ta vie apprécies-tu le plus ?',
+        'Comment peux-tu montrer ta gratitude aux autres ?',
+      ],
+    },
+    // JALOUSIE
+    {
+      keywords: ['jaloux', 'jalousie', 'envieux', 'envie', 'compare', 'les autres ont', 'injuste'],
+      responses: [
+        'La jalousie est un sentiment que la plupart connaissent. Elle nous dit quelque chose sur nos désirs. 💙',
+        'Se comparer aux autres est naturel, mais ça peut être épuisant. Tu es sur ton propre chemin.',
+        'L\'envie peut être inconfortable, mais elle peut aussi nous montrer ce dont nous rêvons.',
+      ],
+      reflectionQuestions: [
+        'Qu\'est-ce que tu désires vraiment, vers quoi ce sentiment pointe ?',
+        'Qu\'as-tu que d\'autres pourraient t\'envier ?',
+        'Comment peux-tu travailler vers ce que tu veux sans te comparer ?',
+      ],
+    },
+    // CULPABILITÉ
+    {
+      keywords: ['culpabilité', 'coupable', 'regrette', 'regret', 'aurais dû', 'ma faute', 'conscience'],
+      responses: [
+        'La culpabilité peut être si lourde à porter. 💙 Mais souviens-toi - nous faisons tous des erreurs.',
+        'Le regret montre que tu as une bonne morale. Mais ne le laisse pas te consumer.',
+        'As-tu essayé de te pardonner ?',
+      ],
+      reflectionQuestions: [
+        'De quoi te sens-tu coupable ?',
+        'Jugerais-tu un ami aussi sévèrement pour la même chose ?',
+        'Y a-t-il quelque chose que tu peux faire pour améliorer la situation ?',
+      ],
+    },
+    // DÉCEPTION
+    {
+      keywords: ['déçu', 'déception', 'attendais', 'espérais', 'triste', 'décevoir'],
+      responses: [
+        'La déception est l\'une des émotions les plus difficiles. C\'est ok de pleurer ce qui n\'est pas arrivé.',
+        'Quand les attentes ne sont pas satisfaites, ça fait mal. Ta déception est tout à fait compréhensible. 💙',
+        'C\'est dur quand les choses ne vont pas comme prévu. Permets-toi de le ressentir.',
+      ],
+      reflectionQuestions: [
+        'Qu\'est-ce que tu espérais qui n\'est pas arrivé ?',
+        'Comment peux-tu traiter cette déception ?',
+        'Quelque chose de positif peut-il sortir de cette situation ?',
+      ],
+    },
+    // ENNUI
+    {
+      keywords: ['ennuie', 'ennuyeux', 'ennui', 'rien à faire', 'agité', 'manque quelque chose'],
+      responses: [
+        'L\'ennui peut être un signal que tu as besoin de quelque chose de nouveau ou significatif.',
+        'L\'agitation et l\'ennui peuvent être inconfortables, mais ils peuvent aussi nous pousser vers le changement.',
+        'Parfois le cerveau a juste besoin d\'une pause. Parfois il cherche de la stimulation. Qu\'en penses-tu ?',
+      ],
+      reflectionQuestions: [
+        'Que ferais-tu si tu pouvais faire n\'importe quoi maintenant ?',
+        'Y a-t-il quelque chose que tu veux essayer mais que tu as repoussé ?',
+        'Qu\'est-ce qui te donne habituellement un sentiment de sens et d\'engagement ?',
+      ],
+    },
+    // NERVEUX
+    {
+      keywords: ['nerveux', 'excité', 'appréhende', 'inquiet pour', 'tendu', 'agité', 'papillons'],
+      responses: [
+        'La nervosité avant quelque chose d\'important est tout à fait normale. Ça montre que tu te soucies du résultat. 💙',
+        'Être excité peut être à la fois inconfortable et stimulant.',
+        'Ton corps se prépare à quelque chose d\'important. C\'est la façon naturelle de te rendre prêt(e).',
+      ],
+      reflectionQuestions: [
+        'De quoi es-tu nerveux/nerveuse ?',
+        'Quel est le pire qui pourrait arriver, de façon réaliste ?',
+        'Comment as-tu géré des situations similaires avant ?',
+      ],
+    },
+    // SUBMERGÉ
+    {
+      keywords: ['submergé', 'débordé', 'trop', 'n\'y arrive pas', 'noie', 'chaos', 'beaucoup à la fois'],
+      responses: [
+        'Se sentir submergé est épuisant. Tu n\'as pas à tout gérer en une fois. 💙',
+        'Quand tout semble trop, c\'est ok de prendre une chose à la fois.',
+        'Parfois on doit juste s\'arrêter et respirer. Qu\'est-ce qui est le plus important maintenant ?',
+      ],
+      reflectionQuestions: [
+        'Quelle est la seule chose sur laquelle tu peux te concentrer maintenant ?',
+        'Y a-t-il quelque chose que tu peux déléguer ou reporter ?',
+        'Qui peut t\'aider avec ça ?',
+      ],
+    },
     // BONNE JOURNÉE
     {
       keywords: ['bien', 'super', 'content', 'heureux', 'fantastique', 'génial', 'excellent', 'formidable'],
