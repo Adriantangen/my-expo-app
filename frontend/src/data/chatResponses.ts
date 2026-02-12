@@ -1638,6 +1638,105 @@ const sv: ChatResponsesType = {
         'Hur skulle det kännas att ha någon att prata med regelbundet?',
       ],
     },
+    // VÄNSKAP
+    {
+      keywords: ['vän', 'vänner', 'vänskap', 'kompis', 'kompisar', 'bästis', 'umgås', 'hänga', 'polare'],
+      responses: [
+        'Vänskap är verkligen viktigt! 💙 Bra vänner berikar livet på så många sätt.',
+        'Det är fint att du tänker på vänskap. Starka band med andra är något av det mest värdefulla vi har.',
+        'Vänner betyder mycket, eller hur? De människor som verkligen ser oss och accepterar oss som vi är.',
+        'Vänskap är som en trädgård - det kräver omsorg och tid för att blomstra. 🌱',
+      ],
+      reflectionQuestions: [
+        'Vilka är de viktigaste vännerna i ditt liv?',
+        'Vad uppskattar du mest i en vänskap?',
+        'Finns det någon du vill bli bättre bekant med?',
+      ],
+    },
+    // FAMILJ
+    {
+      keywords: ['familj', 'föräldrar', 'mamma', 'pappa', 'syskon', 'bror', 'syster', 'barn', 'mor', 'far'],
+      responses: [
+        'Familj är ett viktigt ämne. 💙 Familjerelationer kan vara både givande och utmanande.',
+        'Det låter som familjen betyder mycket för dig. De banden är ofta de starkaste vi har.',
+        'Familjerelationer är komplexa och viktiga. Det är bra att du reflekterar över dem.',
+      ],
+      reflectionQuestions: [
+        'Hur är din relation till din familj?',
+        'Vad betyder din familj för dig?',
+        'Vem i familjen känner du dig närmast?',
+      ],
+    },
+    // SÖMN
+    {
+      keywords: ['sömn', 'sova', 'trött', 'utmattad', 'sömnlös', 'mardröm', 'vila', 'natt', 'vaken'],
+      responses: [
+        'Sömn är så viktigt för hur vi mår. 🌙 Har du svårt att sova?',
+        'Trötthet påverkar allt - humör, energi, förmåga att hantera saker. Hur sover du för tiden?',
+        'Bra sömn är en av de viktigaste sakerna för mental hälsa. Det är förståeligt att du tänker på det.',
+      ],
+      reflectionQuestions: [
+        'Hur har din sömn varit på sistone?',
+        'Vad tror du påverkar din sömn?',
+        'Har du några rutiner innan du lägger dig?',
+      ],
+    },
+    // SJÄLVKÄNSLA
+    {
+      keywords: ['självkänsla', 'osäker', 'inte bra nog', 'värdelös', 'misslyckad', 'dum', 'ful', 'skam', 'pinsam'],
+      responses: [
+        'Självkänsla är något många kämpar med. Du är mer värdefull än du kanske känner just nu. 💙',
+        'De tankar vi har om oss själva är inte alltid sanningen. Du är bra nog precis som du är.',
+        'Att tvivla på sig själv är mänskligt, men kom ihåg att du har styrkor även om du inte ser dem nu.',
+      ],
+      reflectionQuestions: [
+        'Var kommer dessa tankar ifrån?',
+        'Vad skulle du säga till en vän som tänkte detta om sig själv?',
+        'Vad är du faktiskt bra på?',
+      ],
+    },
+    // MOTIVATION
+    {
+      keywords: ['motivation', 'motiverad', 'omotiverad', 'orkar inte', 'lat', 'energi', 'prokrastinera'],
+      responses: [
+        'Motivation kommer och går - det är helt normalt. Vissa dagar är tyngre än andra.',
+        'Att sakna motivation är inte lathet. Ibland behöver kropp och sinne paus.',
+        'Små steg är också steg. Du behöver inte göra allt på en gång.',
+      ],
+      reflectionQuestions: [
+        'Vad brukar ge dig energi och motivation?',
+        'Finns det något speciellt som tömmer dig på kraft?',
+        'Vad är det minsta steget du kunde ta just nu?',
+      ],
+    },
+    // FRAMTID
+    {
+      keywords: ['framtid', 'drömmar', 'mål', 'planer', 'hopp', 'ambitioner', 'en dag'],
+      responses: [
+        'Det är spännande att tänka på framtiden! 🌟 Drömmar och mål ger livet riktning.',
+        'Att ha hopp och planer för framtiden är så viktigt. Vad drömmer du om?',
+        'Framtiden är full av möjligheter. Det är fint att du tänker framåt.',
+      ],
+      reflectionQuestions: [
+        'Vad drömmer du mest om för framtiden?',
+        'Vad är ditt viktigaste mål just nu?',
+        'Hur ser din ideala framtid ut?',
+      ],
+    },
+    // TACKSAMHET
+    {
+      keywords: ['tacksam', 'tack', 'lycklig lansen', 'uppskattar', 'välsignad', 'tur'],
+      responses: [
+        'Tacksamhet är så kraftfullt! 🙏 Det är fint att du lägger märke till de bra sakerna.',
+        'Att vara tacksam förändrar vårt perspektiv. Vad är du tacksam för?',
+        'Det är vackert att du ser det positiva. Tacksamhet gör livet rikare.',
+      ],
+      reflectionQuestions: [
+        'Vad är du mest tacksam för just nu?',
+        'Vem i ditt liv uppskattar du mest?',
+        'Hur kan du visa tacksamhet till andra?',
+      ],
+    },
     // BRA DAG
     {
       keywords: ['bra', 'toppen', 'glad', 'lycklig', 'fantastiskt', 'underbart', 'jättebra', 'super'],
