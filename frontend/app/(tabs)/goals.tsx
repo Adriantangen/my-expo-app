@@ -619,7 +619,7 @@ export default function GoalsScreen() {
                       styles.categoryOptionText,
                       selectedCategory === cat.id && { color: cat.color, fontWeight: '600' }
                     ]}>
-                      {cat.label}
+                      {t(cat.key)}
                     </Text>
                   </TouchableOpacity>
                 ))}
