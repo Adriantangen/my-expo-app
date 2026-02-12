@@ -2570,6 +2570,7 @@ export const translations = {
     
     // Background music
     chooseBackgroundMusic: "Choose background music",
+    calmMusicForReflection: "Calm music while you reflect",
     rain: "Rain",
     ocean: "Ocean",
     forest: "Forest",
