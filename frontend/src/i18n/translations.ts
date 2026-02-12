@@ -10717,6 +10717,15 @@ export const translations = {
     diary: "Diario",
     goals: "Obiettivi",
     myGoals: "I miei obiettivi",
+    // Goal categories
+    goalCatWork: "Lavoro",
+    goalCatRelationships: "Relazioni",
+    goalCatHealth: "Salute",
+    goalCatFinances: "Finanze",
+    goalCatSocial: "Sociale",
+    goalCatHobbies: "Hobby",
+    goalCatSpirituality: "Spiritualità",
+    goalCatPersonalGrowth: "Crescita personale",
     myBadges: "I miei badge",
     // Badge titles
     badge_first_goal: "Primo passo",
