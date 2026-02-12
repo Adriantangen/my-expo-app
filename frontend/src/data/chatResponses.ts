@@ -539,6 +539,92 @@ const en: ChatResponsesType = {
         'How would it feel to have someone to talk to regularly?',
       ],
     },
+    // FRIENDSHIP
+    {
+      keywords: ['friend', 'friends', 'friendship', 'best friend', 'buddy', 'buddies', 'pal', 'mate', 'mates', 'social', 'talk to friends', 'talking about friends', 'like friends', 'love friends'],
+      responses: [
+        'Friendship is so important! 💙 Good friends enrich our lives in so many ways.',
+        'It\'s great that you\'re thinking about friendship. Strong bonds with others are some of the most valuable things we have.',
+        'Friends mean a lot, don\'t they? Those people who truly see us and accept us for who we are.',
+        'Friendship is like a garden - it needs care and time to flourish. 🌱',
+        'It\'s so important to have people around you that you can share life with. Friendship brings meaning and joy.',
+        'Good friendships are one of life\'s greatest gifts. They support us through both good times and hard times.',
+      ],
+      reflectionQuestions: [
+        'Who are the most important friends in your life?',
+        'What do you value most in a friendship?',
+        'Is there someone you\'d like to get to know better?',
+        'How do you nurture your friendships?',
+      ],
+    },
+    // FAMILY
+    {
+      keywords: ['family', 'parents', 'mom', 'dad', 'mother', 'father', 'siblings', 'brother', 'sister', 'children', 'kids', 'grandparents', 'grandma', 'grandpa', 'relatives', 'my family', 'home'],
+      responses: [
+        'Family is an important topic. 💙 Family relationships can be both rewarding and challenging.',
+        'It sounds like family means a lot to you. Those bonds are often the strongest we have.',
+        'Family relationships are complex and important. It\'s good that you\'re reflecting on them.',
+        'Family can be both a source of support and sometimes challenges. Both are completely normal.',
+        'Our closest relationships shape us in many ways. What are you thinking about regarding family?',
+      ],
+      reflectionQuestions: [
+        'How is your relationship with your family?',
+        'What does your family mean to you?',
+        'Is there something you wish was different in your family?',
+        'Who in your family do you feel closest to?',
+      ],
+    },
+    // HOBBIES/INTERESTS
+    {
+      keywords: ['hobby', 'hobbies', 'interest', 'interests', 'free time', 'like to', 'love to', 'enjoy', 'passion', 'activity', 'games', 'gaming', 'sports', 'music', 'art', 'exercise', 'reading', 'creative'],
+      responses: [
+        'It\'s so important to have things you\'re passionate about! 🌟 Hobbies give us energy and joy.',
+        'Our interests say a lot about who we are. It\'s great that you have something you enjoy doing.',
+        'Having hobbies is important for mental health. It gives us a break from everyday stress.',
+        'It sounds like you\'ve found something that brings you joy. That\'s valuable!',
+        'Leisure activities aren\'t just pastimes - they\'re an important part of taking care of yourself.',
+      ],
+      reflectionQuestions: [
+        'What is it about this activity that brings you joy?',
+        'Do you get enough time for hobbies and interests?',
+        'Is there something new you\'d like to try?',
+        'How do you feel when you\'re doing what you love?',
+      ],
+    },
+    // LOVE/RELATIONSHIPS
+    {
+      keywords: ['boyfriend', 'girlfriend', 'partner', 'spouse', 'husband', 'wife', 'dating', 'date', 'love', 'relationship', 'single', 'married', 'romance', 'romantic', 'in love'],
+      responses: [
+        'Love and relationships are some of the most important things in life. 💕 It\'s natural to think a lot about it.',
+        'Romantic relationships can bring us so much joy, but also challenges. Both are completely normal.',
+        'Having someone to share life with - or wanting that - is a fundamental human feeling.',
+        'Love comes in many forms. What are you thinking about regarding this?',
+        'Relationships require work and care, but also give so much back when they work well.',
+      ],
+      reflectionQuestions: [
+        'What\'s important to you in a relationship?',
+        'How are you feeling about your love life right now?',
+        'What do you dream about when it comes to love?',
+        'Do you feel seen and valued by your partner?',
+      ],
+    },
+    // FUTURE/DREAMS
+    {
+      keywords: ['future', 'dreams', 'goals', 'plans', 'hope', 'wishes', 'ambitions', 'want to be', 'going to be', 'someday', 'one day', 'planning', 'aspirations'],
+      responses: [
+        'It\'s exciting to think about the future! 🌟 Dreams and goals give life direction.',
+        'Having hope and plans for the future is so important. What do you dream about?',
+        'The future is full of possibilities. It\'s great that you\'re thinking ahead.',
+        'Goals and ambitions drive us forward. At the same time, it\'s important to enjoy the journey.',
+        'What we wish for the future says a lot about what\'s important to us right now.',
+      ],
+      reflectionQuestions: [
+        'What do you dream most about for the future?',
+        'What\'s your most important goal right now?',
+        'What\'s stopping you from reaching your dreams?',
+        'What does your ideal future look like?',
+      ],
+    },
     // GOOD DAY / HAPPY
     {
       keywords: ['good', 'great', 'happy', 'wonderful', 'fantastic', 'amazing', 'excellent', 'fine', 'awesome', 'brilliant'],
