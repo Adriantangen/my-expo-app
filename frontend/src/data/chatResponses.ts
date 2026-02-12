@@ -778,6 +778,159 @@ const en: ChatResponsesType = {
         'What does your ideal future look like?',
       ],
     },
+    // SLEEP
+    {
+      keywords: ['sleep', 'sleeping', 'tired', 'exhausted', 'insomnia', 'nightmare', 'nightmares', 'awake', 'rest', 'nap', 'sleepy', 'fatigue', 'bed'],
+      responses: [
+        'Sleep is so important for how we feel. 🌙 Are you struggling with sleep?',
+        'Tiredness affects everything - mood, energy, ability to cope. How have you been sleeping lately?',
+        'Good sleep is one of the most important things for mental health. It makes sense you\'re thinking about it.',
+        'Not getting enough sleep is really exhausting. Body and mind need rest to function.',
+        'Sleep problems are incredibly common, but that doesn\'t make them any less frustrating.',
+      ],
+      reflectionQuestions: [
+        'How has your sleep been lately?',
+        'What do you think is affecting your sleep?',
+        'Do you have any routines before bed?',
+        'What usually helps you relax before bedtime?',
+      ],
+    },
+    // HEALTH/BODY
+    {
+      keywords: ['health', 'sick', 'pain', 'hurts', 'body', 'headache', 'nauseous', 'energy', 'doctor', 'medicine', 'workout', 'weight', 'food', 'eating', 'diet'],
+      responses: [
+        'Physical and mental health are so closely connected. 💚 How are you feeling about your body?',
+        'It\'s important to listen to your body. It often tells us something important.',
+        'Health is the foundation for everything else. It\'s good that you\'re paying attention to it.',
+        'Body and mind affect each other constantly. How are you feeling physically?',
+        'Taking care of your health is a form of self-love. You deserve to feel good.',
+      ],
+      reflectionQuestions: [
+        'How do you take care of your health?',
+        'Is there something about your body that worries you?',
+        'What gives you energy?',
+        'Do you feel like you listen to your body\'s signals?',
+      ],
+    },
+    // SELF-ESTEEM/CONFIDENCE
+    {
+      keywords: ['confidence', 'self-esteem', 'insecure', 'not good enough', 'worthless', 'failure', 'stupid', 'ugly', 'fat', 'loser', 'shame', 'embarrassed', 'ashamed'],
+      responses: [
+        'Self-esteem is something many struggle with. You are more valuable than you might feel right now. 💙',
+        'The thoughts we have about ourselves aren\'t always the truth. You are good enough just as you are.',
+        'Doubting yourself is human, but remember that you have strengths even if you can\'t see them now.',
+        'Negative self-talk can be so destructive. What would you say to a friend who felt the same?',
+        'You deserve the same kindness you would give to others. Be gentle with yourself. 💙',
+      ],
+      reflectionQuestions: [
+        'Where do these thoughts come from?',
+        'What would you say to a friend who thought this about themselves?',
+        'What are you actually good at?',
+        'When do you feel most confident?',
+      ],
+    },
+    // SCHOOL/STUDIES
+    {
+      keywords: ['school', 'study', 'studies', 'exam', 'exams', 'test', 'homework', 'grades', 'teacher', 'student', 'university', 'college', 'class', 'classes', 'course'],
+      responses: [
+        'School and studies can be both exciting and stressful. How\'s it going for you?',
+        'Education is important, but it\'s also important to take care of yourself along the way.',
+        'Pressure from school can be heavy. Remember that grades don\'t define your worth.',
+        'It\'s normal to feel overwhelmed by schoolwork sometimes. You\'re not alone in that.',
+        'Learning new things is a gift, even when it\'s challenging. How do you feel about school?',
+      ],
+      reflectionQuestions: [
+        'What do you like best about studying?',
+        'Is there a subject or topic that stresses you?',
+        'How\'s the balance between school and free time?',
+        'What motivates you to keep going?',
+      ],
+    },
+    // GRATITUDE
+    {
+      keywords: ['grateful', 'thankful', 'blessed', 'lucky', 'appreciate', 'appreciation', 'fortunate', 'gratitude'],
+      responses: [
+        'Gratitude is so powerful! 🙏 It\'s wonderful that you notice the good things.',
+        'Being grateful changes our perspective. What are you grateful for?',
+        'It\'s beautiful that you see the positive. Gratitude makes life richer.',
+        'Appreciating what you have is a superpower. It doesn\'t mean everything is perfect, but you see the good.',
+        'Gratitude is like a muscle - the more you use it, the stronger it gets. 💛',
+      ],
+      reflectionQuestions: [
+        'What are you most grateful for right now?',
+        'Who in your life do you appreciate the most?',
+        'What\'s something small you often take for granted?',
+        'How can you show gratitude to others?',
+      ],
+    },
+    // MOTIVATION
+    {
+      keywords: ['motivation', 'motivated', 'unmotivated', 'can\'t be bothered', 'don\'t feel like', 'energy', 'drive', 'inspiration', 'lazy', 'procrastinate', 'procrastinating'],
+      responses: [
+        'Motivation comes and goes - that\'s completely normal. Some days are harder than others.',
+        'Lacking motivation isn\'t laziness. Sometimes body and mind need a break.',
+        'What usually motivates you? Sometimes it helps to think back to that.',
+        'Small steps are still steps. You don\'t have to do everything at once.',
+        'Be patient with yourself. Motivation isn\'t constant - it ebbs and flows.',
+      ],
+      reflectionQuestions: [
+        'What usually gives you energy and motivation?',
+        'Is there something specific that\'s draining you?',
+        'What\'s the smallest step you could take right now?',
+        'When was the last time you felt really motivated?',
+      ],
+    },
+    // ACHIEVEMENT/SUCCESS
+    {
+      keywords: ['achieved', 'accomplished', 'succeeded', 'did it', 'proud', 'achievement', 'success', 'won', 'breakthrough', 'milestone'],
+      responses: [
+        'That\'s wonderful! 🎉 It\'s important to celebrate what you accomplish, big or small!',
+        'Congratulations! You have every reason to be proud of yourself.',
+        'That\'s fantastic to hear! How did it feel when you did it?',
+        'Achievement builds confidence. Every small step forward counts!',
+        'Enjoy this moment! You deserve to acknowledge your effort. 🌟',
+      ],
+      reflectionQuestions: [
+        'How does it feel to have accomplished this?',
+        'What helped you succeed?',
+        'Who would you like to share this joy with?',
+        'What\'s the next goal you want to work toward?',
+      ],
+    },
+    // CHANGE
+    {
+      keywords: ['change', 'changing', 'new', 'different', 'transition', 'moving', 'new job', 'new school', 'new life', 'starting over', 'fresh start'],
+      responses: [
+        'Change can be both exciting and scary. Both feelings are completely normal. 🦋',
+        'Big transitions are demanding. It takes time to adjust to something new.',
+        'Even positive changes can be stressful. Give yourself time to adapt.',
+        'Change is the only constant in life. You adapt more than you might think.',
+        'New chapters can feel uncertain, but they also bring new opportunities.',
+      ],
+      reflectionQuestions: [
+        'How do you feel about this change?',
+        'What are you afraid of losing?',
+        'What are you looking forward to with the new situation?',
+        'Who can support you through this transition?',
+      ],
+    },
+    // ALONE TIME (positive)
+    {
+      keywords: ['alone time', 'me time', 'myself', 'own time', 'introvert', 'recharge', 'peace and quiet', 'quiet', 'solitude'],
+      responses: [
+        'Alone time is so important for many people! 🌿 It\'s perfectly fine to need time for yourself.',
+        'Recharging alone is a strength, not a weakness. You know yourself best.',
+        'Peace and quiet is underrated. Sometimes we need silence to hear our own thoughts.',
+        'It\'s great to appreciate your own company. It shows you\'re comfortable with yourself.',
+        'Introverted qualities are valuable. The world also needs those who listen and reflect.',
+      ],
+      reflectionQuestions: [
+        'What do you like to do when you have time to yourself?',
+        'Do you feel like you get enough alone time?',
+        'What gives you the most peace?',
+        'How do you know when you need to be alone?',
+      ],
+    },
     // GOOD DAY / HAPPY
     {
       keywords: ['good', 'great', 'happy', 'wonderful', 'fantastic', 'amazing', 'excellent', 'fine', 'awesome', 'brilliant'],
