@@ -45,12 +45,12 @@ const SUGGESTED_GOALS_KEYS: Record<string, string[]> = {
   personalGrowth: ['goalSuggestGrowCourse', 'goalSuggestGrowHabit', 'goalSuggestGrowDiscipline', 'goalSuggestGrowBoundaries'],
 };
 
-// Quick duration options for goals
+// Quick duration options for goals - uses translation keys
 const QUICK_DURATION_OPTIONS = [
-  { id: 'week', days: 7, label: '1 uke' },
-  { id: 'month', days: 30, label: '1 måned' },
-  { id: 'quarter', days: 90, label: '3 måneder' },
-  { id: 'halfyear', days: 180, label: '6 måneder' },
+  { id: 'week', days: 7, labelKey: 'duration1Week' },
+  { id: 'month', days: 30, labelKey: 'duration1Month' },
+  { id: 'quarter', days: 90, labelKey: 'duration3Months' },
+  { id: 'halfyear', days: 180, labelKey: 'duration6Months' },
 ];
 
 // Celebratory messages when completing goals
