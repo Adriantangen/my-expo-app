@@ -469,7 +469,7 @@ export default function GoalsScreen() {
                     <View style={styles.goalHeader}>
                       <View style={[styles.categoryBadge, { backgroundColor: `${cat.color}20` }]}>
                         <Ionicons name={cat.icon as any} size={14} color={cat.color} />
-                        <Text style={[styles.categoryBadgeText, { color: cat.color }]}>{cat.label}</Text>
+                        <Text style={[styles.categoryBadgeText, { color: cat.color }]}>{t(cat.key)}</Text>
                       </View>
                       {daysRemaining !== null && (
                         <Text style={[
