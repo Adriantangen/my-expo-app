@@ -1028,6 +1028,51 @@ export default function ChatScreen() {
     }
   };
 
+  // Generer avslutningsmelding basert på språk
+  const getClosingMessage = (): string => {
+    const lang = i18n.language;
+    const closingMessages: { [key: string]: string[] } = {
+      nb: [
+        'Vi har hatt en fin samtale nå. 🌿 Kanskje det er på tide å ta en liten pause og la tankene synke inn? Du fortjener litt hvile og tid til refleksjon.',
+        'Takk for at du delte med meg i dag. 💙 Etter en god samtale kan det være godt å ta en pause. Hva med å gjøre noe som gir deg ro?',
+        'Det har vært fint å prate med deg. 🌸 Nå kan det være lurt å gi deg selv litt tid til å fordøye det vi har snakket om. Ta vare på deg selv.',
+      ],
+      no: [
+        'Vi har hatt en fin samtale nå. 🌿 Kanskje det er på tide å ta en liten pause og la tankene synke inn? Du fortjener litt hvile og tid til refleksjon.',
+        'Takk for at du delte med meg i dag. 💙 Etter en god samtale kan det være godt å ta en pause. Hva med å gjøre noe som gir deg ro?',
+        'Det har vært fint å prate med deg. 🌸 Nå kan det være lurt å gi deg selv litt tid til å fordøye det vi har snakket om. Ta vare på deg selv.',
+      ],
+      en: [
+        'We\'ve had a nice conversation. 🌿 Maybe it\'s time to take a little break and let your thoughts settle? You deserve some rest and time for reflection.',
+        'Thank you for sharing with me today. 💙 After a good conversation, it can be nice to take a break. How about doing something that brings you peace?',
+        'It\'s been lovely talking with you. 🌸 Now might be a good time to give yourself some space to process what we\'ve discussed. Take care of yourself.',
+      ],
+      de: [
+        'Wir hatten ein schönes Gespräch. 🌿 Vielleicht ist es Zeit für eine kleine Pause, um die Gedanken zu verarbeiten? Du verdienst etwas Ruhe und Zeit zum Nachdenken.',
+        'Danke, dass du heute mit mir geteilt hast. 💙 Nach einem guten Gespräch kann eine Pause gut tun. Wie wäre es mit etwas, das dir Ruhe bringt?',
+        'Es war schön, mit dir zu sprechen. 🌸 Jetzt könnte ein guter Zeitpunkt sein, dir etwas Raum zu geben. Pass auf dich auf.',
+      ],
+      fr: [
+        'Nous avons eu une belle conversation. 🌿 C\'est peut-être le moment de faire une petite pause et de laisser tes pensées se poser? Tu mérites du repos et du temps pour réfléchir.',
+        'Merci d\'avoir partagé avec moi aujourd\'hui. 💙 Après une bonne conversation, une pause peut faire du bien. Que dirais-tu de faire quelque chose qui t\'apaise?',
+        'C\'était agréable de parler avec toi. 🌸 C\'est peut-être le bon moment pour te donner de l\'espace. Prends soin de toi.',
+      ],
+      sv: [
+        'Vi har haft ett fint samtal. 🌿 Kanske är det dags för en liten paus och låta tankarna sjunka in? Du förtjänar vila och tid för reflektion.',
+        'Tack för att du delade med mig idag. 💙 Efter ett bra samtal kan det vara skönt med en paus. Vad sägs om att göra något som ger dig lugn?',
+        'Det har varit fint att prata med dig. 🌸 Nu kan det vara bra att ge dig själv lite tid att bearbeta det vi pratat om. Ta hand om dig.',
+      ],
+      da: [
+        'Vi har haft en fin samtale. 🌿 Måske er det tid til en lille pause og lade tankerne synke ind? Du fortjener hvile og tid til refleksion.',
+        'Tak fordi du delte med mig i dag. 💙 Efter en god samtale kan en pause være godt. Hvad med at gøre noget der giver dig ro?',
+        'Det har været dejligt at tale med dig. 🌸 Nu kan det være en god idé at give dig selv tid til at fordøje det vi har snakket om. Pas på dig selv.',
+      ],
+    };
+    
+    const messages = closingMessages[lang] || closingMessages.en;
+    return messages[Math.floor(Math.random() * messages.length)];
+  };
+
   const handleSend = () => {
     if (!inputText.trim()) return;
 
@@ -1039,6 +1084,8 @@ export default function ChatScreen() {
     };
 
     setMessages(prev => [...prev, userMessage]);
+    const newMessageCount = userMessageCount + 1;
+    setUserMessageCount(newMessageCount);
     
     // Sjekk for krise-innhold FØR vi tømmer input
     const isCrisis = checkForCrisis(inputText);
@@ -1064,9 +1111,17 @@ export default function ChatScreen() {
     } else {
       // Normal respons
       setTimeout(() => {
+        let responseText = generateResponse(userMessage.text);
+        
+        // Etter 10 meldinger, foreslå avslutning (men bare én gang)
+        if (newMessageCount >= 10 && !hasOfferedBreak) {
+          setHasOfferedBreak(true);
+          responseText = getClosingMessage();
+        }
+        
         const botResponse: Message = {
           id: (Date.now() + 1).toString(),
-          text: generateResponse(userMessage.text),
+          text: responseText,
           isUser: false,
           timestamp: new Date(),
         };
