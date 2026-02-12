@@ -27,6 +27,23 @@ const nb: ChatResponsesType = {
     'vil skade meg selv', 'kutte meg', 'skade meg', 'dø', 'ta mitt liv',
   ],
   responsePatterns: [
+    // EMPATISKE SVAR (bruker uttrykker støtte/forståelse)
+    {
+      keywords: ['jeg er her for deg', 'her for deg', 'jeg forstår', 'jeg ville lyttet', 'jeg ville sagt', 'ville fortalt dem', 'si til dem', 'være der for', 'støtte dem', 'gi dem en klem', 'trøste dem', 'lytte til dem', 'at jeg bryr meg', 'at de ikke er alene'],
+      responses: [
+        'Det er et vakkert svar. 💙 At du ville tilbudt den typen støtte viser ekte empati.',
+        'For en omsorgsfull ting å si. Du forstår tydelig hvor mye det betyr å føle seg hørt.',
+        'Det er akkurat det noen som sliter trenger å høre. Du har et godt hjerte. 💙',
+        'Å være der for noen er en av de kraftigste gavene vi kan gi. Du skjønner det.',
+        'Det viser virkelig emosjonell intelligens. Verden trenger flere som deg.',
+        'Medfølelsen din skinner gjennom. Hvordan føles det å forestille seg å være den støtten for noen?',
+      ],
+      reflectionQuestions: [
+        'Har du noen som gir deg den samme typen støtte?',
+        'Hva får deg til å føle deg støttet når du går gjennom vanskelige tider?',
+        'Hvordan føles det når noen virkelig er der for deg?',
+      ],
+    },
     // HILSNINGER
     {
       keywords: ['hei', 'hallo', 'hey', 'heisann', 'heia', 'god dag', 'god morgen', 'god kveld', 'morn', 'halla', 'yo', 'heihei', 'hei hei', 'hi'],
