@@ -1140,7 +1140,11 @@ export default function ChatScreen() {
         { 
           text: t('delete'), 
           style: 'destructive',
-          onPress: () => setMessages([WELCOME_MESSAGE])
+          onPress: () => {
+            setMessages([WELCOME_MESSAGE]);
+            setUserMessageCount(0);
+            setHasOfferedBreak(false);
+          }
         },
       ]
     );
