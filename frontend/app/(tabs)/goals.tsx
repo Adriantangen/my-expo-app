@@ -681,7 +681,7 @@ export default function GoalsScreen() {
                       styles.durationChipText,
                       newGoalDuration === opt.id && styles.durationChipTextActive
                     ]}>
-                      {opt.label}
+                      {t(opt.labelKey)}
                     </Text>
                   </TouchableOpacity>
                 ))}
