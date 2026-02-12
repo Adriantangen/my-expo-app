@@ -66,34 +66,17 @@ const CELEBRATION_MESSAGES_KEYS = [
   { emoji: '🌈', titleKey: 'celebrationBeautiful', messageKey: 'celebrationBeautifulMsg' },
 ];
 
-// Category-specific celebration messages
-const CATEGORY_CELEBRATIONS: Record<string, string[]> = {
-  work: [
-    'Din karriereutvikling tar nye steg! Dette vil åpne dører.',
-    'Profesjonell vekst er en livslang reise, og du er på god vei!',
-  ],
-  relationships: [
-    'Investering i relasjoner er det viktigste vi kan gjøre. Flott prioritering!',
-    'Sterke bånd bygges med bevisste handlinger som denne. Fantastisk!',
-  ],
-  health: [
-    'Helsen din er fundamentet for alt annet. Du tar vare på det viktigste - deg selv!',
-    'Hver sunne vane du bygger, gir deg mer energi og livskvalitet. Imponerende!',
-  ],
-  finances: [
-    'Økonomisk trygghet gir frihet. Du bygger en solid fremtid!',
-    'Smart pengehåndtering er en ferdighet som vil tjene deg hele livet. Godt jobbet!',
-  ],
-  social: [
-    'Vennskap og fellesskap beriker livet. Du prioriterer det som virkelig betyr noe!',
-    'Et rikt sosialt liv er en av nøklene til lykke. Flott at du investerer i det!',
-  ],
-  hobbies: [
-    'Hobbyer gir oss glede og balanse. Du fortjener tid til det du elsker!',
-    'Å dyrke interessene dine er en gave til deg selv. Nyt det!',
-  ],
-  spirituality: [
-    'Indre ro og mening er uvurderlige gaver du gir deg selv. Vakker reise!',
+// Category-specific celebration messages - uses translation keys
+const CATEGORY_CELEBRATIONS_KEYS: Record<string, string[]> = {
+  work: ['celebrationWorkMsg1', 'celebrationWorkMsg2'],
+  relationships: ['celebrationRelMsg1', 'celebrationRelMsg2'],
+  health: ['celebrationHealthMsg1', 'celebrationHealthMsg2'],
+  finances: ['celebrationFinMsg1', 'celebrationFinMsg2'],
+  social: ['celebrationSocialMsg1', 'celebrationSocialMsg2'],
+  hobbies: ['celebrationHobbiesMsg1', 'celebrationHobbiesMsg2'],
+  spirituality: ['celebrationSpiritMsg1', 'celebrationSpiritMsg2'],
+  personalGrowth: ['celebrationGrowthMsg1', 'celebrationGrowthMsg2'],
+};
     'Å pleie din åndelige side gir dybde og perspektiv til livet. Vakkert!',
   ],
   personalGrowth: [
