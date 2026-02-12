@@ -3465,6 +3465,189 @@ const pl: ChatResponsesType = {
         'Czy jest ktoś, z kim mógłbyś(abyś) się skontaktować?',
       ],
     },
+    // PRZYJAŹŃ
+    {
+      keywords: ['przyjaciel', 'przyjaciele', 'przyjaźń', 'kumpel', 'koleżanka', 'najlepszy przyjaciel', 'towarzyski'],
+      responses: [
+        'Przyjaźń jest tak ważna! 💙 Dobrzy przyjaciele wzbogacają życie na wiele sposobów.',
+        'Dobrze, że myślisz o przyjaźni. Silne więzi z innymi są tak cenne.',
+        'Przyjaciele wiele znaczą, prawda? Ludzie, którzy naprawdę nas widzą.',
+        'Przyjaźń jest jak ogród - wymaga troski i czasu, żeby rozkwitnąć. 🌱',
+      ],
+      reflectionQuestions: [
+        'Kim są najważniejsi przyjaciele w twoim życiu?',
+        'Co cenisz najbardziej w przyjaźni?',
+        'Czy jest ktoś, kogo chciałbyś(abyś) lepiej poznać?',
+      ],
+    },
+    // RODZINA
+    {
+      keywords: ['rodzina', 'rodzice', 'mama', 'tata', 'rodzeństwo', 'brat', 'siostra', 'dzieci'],
+      responses: [
+        'Rodzina to ważny temat. 💙 Relacje rodzinne mogą być zarówno wzbogacające, jak i trudne.',
+        'Wygląda na to, że rodzina wiele dla ciebie znaczy. Te więzi są często najsilniejsze.',
+        'Relacje rodzinne są złożone i ważne. Dobrze, że nad nimi myślisz.',
+      ],
+      reflectionQuestions: [
+        'Jaka jest twoja relacja z rodziną?',
+        'Co oznacza dla ciebie rodzina?',
+        'Z kim w rodzinie czujesz się najbliżej?',
+      ],
+    },
+    // SEN
+    {
+      keywords: ['sen', 'spać', 'zmęczony', 'wyczerpany', 'bezsenność', 'koszmar', 'odpoczynek', 'noc'],
+      responses: [
+        'Sen jest tak ważny dla naszego samopoczucia. 🌙 Masz problemy ze snem?',
+        'Zmęczenie wpływa na wszystko - nastrój, energię, zdolność radzenia sobie. Jak sypiasz ostatnio?',
+        'Dobry sen to jedna z najważniejszych rzeczy dla zdrowia psychicznego.',
+      ],
+      reflectionQuestions: [
+        'Jak sypiasz ostatnio?',
+        'Co twoim zdaniem wpływa na twój sen?',
+        'Czy masz jakieś rytuały przed snem?',
+      ],
+    },
+    // SAMOOCENA
+    {
+      keywords: ['samoocena', 'niepewny', 'niewystarczający', 'bezwartościowy', 'porażka', 'głupi', 'brzydki', 'wstyd'],
+      responses: [
+        'Samoocena to coś, z czym wielu się zmaga. Jesteś wartościowszy(a) niż możesz teraz czuć. 💙',
+        'Myśli, które mamy o sobie, nie zawsze są prawdą. Jesteś wystarczająco dobry(a) taki(a), jaki(a) jesteś.',
+        'Wątpienie w siebie jest ludzkie, ale pamiętaj, że masz mocne strony.',
+      ],
+      reflectionQuestions: [
+        'Skąd pochodzą te myśli?',
+        'Co byś powiedział(a) przyjacielowi, który by tak o sobie myślał?',
+        'W czym jesteś naprawdę dobry(a)?',
+      ],
+    },
+    // MOTYWACJA
+    {
+      keywords: ['motywacja', 'zmotywowany', 'bez motywacji', 'nie chce mi się', 'leniwy', 'energia', 'odkładanie'],
+      responses: [
+        'Motywacja przychodzi i odchodzi - to całkowicie normalne. Niektóre dni są cięższe.',
+        'Brak motywacji to nie lenistwo. Czasem ciało i umysł potrzebują przerwy.',
+        'Małe kroki to też kroki. Nie musisz wszystkiego robić naraz.',
+      ],
+      reflectionQuestions: [
+        'Co zwykle daje ci energię i motywację?',
+        'Czy jest coś konkretnego, co cię wyczerpuje?',
+        'Jaki najmniejszy krok mógłbyś(abyś) teraz zrobić?',
+      ],
+    },
+    // PRZYSZŁOŚĆ
+    {
+      keywords: ['przyszłość', 'marzenia', 'cele', 'plany', 'nadzieja', 'życzenia', 'ambicje', 'kiedyś'],
+      responses: [
+        'Ekscytujące jest myśleć o przyszłości! 🌟 Marzenia i cele nadają życiu kierunek.',
+        'Mieć nadzieję i plany na przyszłość jest tak ważne. O czym marzysz?',
+        'Przyszłość jest pełna możliwości. Fajnie, że myślisz do przodu.',
+      ],
+      reflectionQuestions: [
+        'O czym najbardziej marzysz na przyszłość?',
+        'Jaki jest twój najważniejszy cel teraz?',
+        'Jak wygląda twoja idealna przyszłość?',
+      ],
+    },
+    // WDZIĘCZNOŚĆ
+    {
+      keywords: ['wdzięczny', 'wdzięczność', 'szczęściarz', 'błogosławiony', 'cenię', 'doceniam'],
+      responses: [
+        'Wdzięczność jest tak potężna! 🙏 Piękne, że zauważasz dobre rzeczy.',
+        'Bycie wdzięcznym zmienia naszą perspektywę. Za co jesteś wdzięczny(a)?',
+        'Pięknie, że widzisz pozytywne. Wdzięczność wzbogaca życie.',
+      ],
+      reflectionQuestions: [
+        'Za co jesteś teraz najbardziej wdzięczny(a)?',
+        'Kogo w swoim życiu cenisz najbardziej?',
+        'Jak możesz okazać wdzięczność innym?',
+      ],
+    },
+    // ZAZDROŚĆ
+    {
+      keywords: ['zazdrosny', 'zazdrość', 'zawiść', 'zazdroszczę', 'porównuję', 'inni mają', 'niesprawiedliwe'],
+      responses: [
+        'Zazdrość to uczucie, które zna większość ludzi. Mówi nam coś o naszych pragnieniach. 💙',
+        'Porównywanie się z innymi jest naturalne, ale może być męczące. Jesteś na własnej drodze.',
+        'Zawiść może być nieprzyjemna, ale może też pokazać, o czym marzymy.',
+      ],
+      reflectionQuestions: [
+        'Czego tak naprawdę pragniesz, na co wskazuje to uczucie?',
+        'Co masz, czego inni mogą ci zazdrościć?',
+        'Jak możesz pracować nad tym, czego chcesz, bez porównywania się?',
+      ],
+    },
+    // POCZUCIE WINY
+    {
+      keywords: ['wina', 'winny', 'żałuję', 'żal', 'powinienem', 'moja wina', 'sumienie'],
+      responses: [
+        'Poczucie winy może być bardzo ciężkie. 💙 Ale pamiętaj - wszyscy popełniamy błędy.',
+        'Żal pokazuje, że masz dobrą moralność. Ale nie pozwól, żeby cię pożarł.',
+        'Czy próbowałeś(aś) sobie wybaczyć?',
+      ],
+      reflectionQuestions: [
+        'Za co czujesz się winny(a)?',
+        'Czy osądziłbyś(abyś) przyjaciela równie surowo za to samo?',
+        'Czy możesz coś zrobić, żeby poprawić sytuację?',
+      ],
+    },
+    // ROZCZAROWANIE
+    {
+      keywords: ['rozczarowany', 'rozczarowanie', 'oczekiwałem', 'miałem nadzieję', 'zawód'],
+      responses: [
+        'Rozczarowanie to jedna z najtrudniejszych emocji. Można opłakiwać to, co się nie wydarzyło.',
+        'Kiedy oczekiwania nie są spełnione, boli. Twoje rozczarowanie jest zrozumiałe. 💙',
+        'Trudno, gdy rzeczy nie idą po planowi. Pozwól sobie to poczuć.',
+      ],
+      reflectionQuestions: [
+        'Na co liczyłeś(aś), co się nie wydarzyło?',
+        'Jak możesz przetworzyć to rozczarowanie?',
+        'Czy z tej sytuacji może wyniknąć coś pozytywnego?',
+      ],
+    },
+    // NUDA
+    {
+      keywords: ['nudzę się', 'nudny', 'nuda', 'nic do roboty', 'niespokojny', 'brakuje czegoś'],
+      responses: [
+        'Nuda może być sygnałem, że potrzebujesz czegoś nowego lub znaczącego.',
+        'Niepokój i nuda mogą być nieprzyjemne, ale mogą też pchać nas do zmian.',
+        'Czasem mózg po prostu potrzebuje przerwy. Czasem szuka stymulacji. Co myślisz?',
+      ],
+      reflectionQuestions: [
+        'Co byś robił(a), gdybyś mógł(a) teraz robić cokolwiek?',
+        'Czy jest coś, co chcesz spróbować, ale odkładasz?',
+        'Co zwykle daje ci poczucie sensu i zaangażowania?',
+      ],
+    },
+    // NERWOWOŚĆ
+    {
+      keywords: ['nerwowy', 'podekscytowany', 'boję się', 'martwię się o', 'napięty', 'niespokojny', 'motylki'],
+      responses: [
+        'Nerwowość przed czymś ważnym jest całkowicie normalna. Pokazuje, że zależy ci na wyniku. 💙',
+        'Bycie podekscytowanym może być zarówno nieprzyjemne, jak i ekscytujące.',
+        'Twoje ciało przygotowuje się na coś ważnego. To naturalny sposób przygotowania.',
+      ],
+      reflectionQuestions: [
+        'Czym jesteś zdenerwowany(a)?',
+        'Co najgorszego może się realistycznie wydarzyć?',
+        'Jak radziłeś(aś) sobie z podobnymi sytuacjami wcześniej?',
+      ],
+    },
+    // PRZYTŁOCZENIE
+    {
+      keywords: ['przytłoczony', 'za dużo', 'nie dam rady', 'tonę', 'chaos', 'dużo naraz'],
+      responses: [
+        'Bycie przytłoczonym jest wyczerpujące. Nie musisz wszystkim zajmować się naraz. 💙',
+        'Kiedy wszystko wydaje się za dużo, można robić jedną rzecz naraz.',
+        'Czasem po prostu trzeba się zatrzymać i oddychać. Co jest teraz najważniejsze?',
+      ],
+      reflectionQuestions: [
+        'Na czym możesz się teraz skupić?',
+        'Czy jest coś, co możesz oddelegować lub odłożyć?',
+        'Kto może ci w tym pomóc?',
+      ],
+    },
     // DOBRY DZIEŃ
     {
       keywords: ['dobrze', 'super', 'szczęśliwy', 'zadowolony', 'fantastycznie', 'świetnie', 'wspaniale', 'fajnie'],
