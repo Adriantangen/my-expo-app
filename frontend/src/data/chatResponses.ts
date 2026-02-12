@@ -1903,6 +1903,105 @@ const da: ChatResponsesType = {
         'Hvordan ville det føles at have nogen at tale med regelmæssigt?',
       ],
     },
+    // VENSKAB
+    {
+      keywords: ['ven', 'venner', 'venskab', 'veninde', 'veninder', 'bedste ven', 'kammerat', 'sociale'],
+      responses: [
+        'Venskab er virkelig vigtigt! 💙 Gode venner beriger livet på så mange måder.',
+        'Det er fint, at du tænker på venskab. Stærke bånd med andre er noget af det mest værdifulde, vi har.',
+        'Venner betyder meget, ikke? De mennesker, der virkelig ser os og accepterer os, som vi er.',
+        'Venskab er som en have - det kræver omsorg og tid for at blomstre. 🌱',
+      ],
+      reflectionQuestions: [
+        'Hvem er de vigtigste venner i dit liv?',
+        'Hvad sætter du mest pris på i et venskab?',
+        'Er der nogen, du gerne vil lære bedre at kende?',
+      ],
+    },
+    // FAMILIE
+    {
+      keywords: ['familie', 'forældre', 'mor', 'far', 'søskende', 'bror', 'søster', 'børn', 'bedsteforældre'],
+      responses: [
+        'Familie er et vigtigt emne. 💙 Familieforhold kan være både givende og udfordrende.',
+        'Det lyder som om familien betyder meget for dig. De bånd er ofte de stærkeste, vi har.',
+        'Familierelationer er komplekse og vigtige. Det er godt, at du reflekterer over dem.',
+      ],
+      reflectionQuestions: [
+        'Hvordan er dit forhold til din familie?',
+        'Hvad betyder din familie for dig?',
+        'Hvem i familien føler du dig nærmest?',
+      ],
+    },
+    // SØVN
+    {
+      keywords: ['søvn', 'sove', 'træt', 'udmattet', 'søvnløs', 'mareridt', 'hvile', 'nat', 'vågen'],
+      responses: [
+        'Søvn er så vigtigt for, hvordan vi har det. 🌙 Har du svært ved at sove?',
+        'Træthed påvirker alt - humør, energi, evne til at håndtere ting. Hvordan sover du for tiden?',
+        'God søvn er en af de vigtigste ting for mental sundhed. Det er forståeligt, at du tænker på det.',
+      ],
+      reflectionQuestions: [
+        'Hvordan har din søvn været på det seneste?',
+        'Hvad tror du påvirker din søvn?',
+        'Har du nogle rutiner, før du går i seng?',
+      ],
+    },
+    // SELVVÆRD
+    {
+      keywords: ['selvværd', 'usikker', 'ikke god nok', 'værdiløs', 'fejlet', 'dum', 'grim', 'skam', 'pinlig'],
+      responses: [
+        'Selvværd er noget, mange kæmper med. Du er mere værdifuld, end du måske føler lige nu. 💙',
+        'De tanker, vi har om os selv, er ikke altid sandheden. Du er god nok, præcis som du er.',
+        'At tvivle på sig selv er menneskeligt, men husk, at du har styrker, selvom du ikke kan se dem nu.',
+      ],
+      reflectionQuestions: [
+        'Hvor kommer disse tanker fra?',
+        'Hvad ville du sige til en ven, der tænkte dette om sig selv?',
+        'Hvad er du faktisk god til?',
+      ],
+    },
+    // MOTIVATION
+    {
+      keywords: ['motivation', 'motiveret', 'umotiveret', 'gider ikke', 'doven', 'energi', 'udskyde'],
+      responses: [
+        'Motivation kommer og går - det er helt normalt. Nogle dage er tungere end andre.',
+        'At mangle motivation er ikke dovenskab. Nogen gange har krop og sind brug for en pause.',
+        'Små skridt er også skridt. Du behøver ikke gøre alt på én gang.',
+      ],
+      reflectionQuestions: [
+        'Hvad plejer at give dig energi og motivation?',
+        'Er der noget specielt, der tapper dig for kræfter?',
+        'Hvad er det mindste skridt, du kunne tage lige nu?',
+      ],
+    },
+    // FREMTID
+    {
+      keywords: ['fremtid', 'drømme', 'mål', 'planer', 'håb', 'ambitioner', 'en dag'],
+      responses: [
+        'Det er spændende at tænke på fremtiden! 🌟 Drømme og mål giver livet retning.',
+        'At have håb og planer for fremtiden er så vigtigt. Hvad drømmer du om?',
+        'Fremtiden er fuld af muligheder. Det er fint, at du tænker fremad.',
+      ],
+      reflectionQuestions: [
+        'Hvad drømmer du mest om for fremtiden?',
+        'Hvad er dit vigtigste mål lige nu?',
+        'Hvordan ser din ideelle fremtid ud?',
+      ],
+    },
+    // TAKNEMMELIGHED
+    {
+      keywords: ['taknemmelig', 'taknemmelighed', 'heldig', 'velsignet', 'sætter pris på', 'værdsætter'],
+      responses: [
+        'Taknemmelighed er så kraftfuldt! 🙏 Det er fint, at du lægger mærke til de gode ting.',
+        'At være taknemmelig forandrer vores perspektiv. Hvad er du taknemmelig for?',
+        'Det er smukt, at du ser det positive. Taknemmelighed gør livet rigere.',
+      ],
+      reflectionQuestions: [
+        'Hvad er du mest taknemmelig for lige nu?',
+        'Hvem i dit liv sætter du mest pris på?',
+        'Hvordan kan du vise taknemmelighed over for andre?',
+      ],
+    },
     // GOD DAG
     {
       keywords: ['godt', 'fint', 'glad', 'lykkelig', 'fantastisk', 'dejligt', 'super', 'fedt'],
