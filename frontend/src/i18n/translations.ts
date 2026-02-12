@@ -1908,6 +1908,63 @@ export const translations = {
     goalCatHobbies: "Hobbies",
     goalCatSpirituality: "Spirituality",
     goalCatPersonalGrowth: "Personal growth",
+    // Goal form
+    selectCategory: "Select category",
+    suggestions: "Suggestions",
+    whatIsYourGoal: "What is your goal?",
+    goalPlaceholder: "E.g. Exercise 3 times a week",
+    descriptionOptional: "Description (optional)",
+    whyIsThisImportant: "Why is this important to you?",
+    selectDuration: "Select duration",
+    // Duration options
+    duration1Week: "1 week",
+    duration1Month: "1 month",
+    duration3Months: "3 months",
+    duration6Months: "6 months",
+    // Days display
+    daysOver: "days overdue",
+    daysLeft: "days left",
+    today: "Today!",
+    // Goal suggestions - Work
+    goalSuggestWorkSkill: "Learn a new skill",
+    goalSuggestWorkProject: "Complete an important project",
+    goalSuggestWorkBalance: "Improve work-life balance",
+    goalSuggestWorkFeedback: "Ask for feedback from colleagues",
+    // Goal suggestions - Relationships
+    goalSuggestRelQuality: "Have more quality time with partner",
+    goalSuggestRelFamily: "Call family more often",
+    goalSuggestRelConflict: "Resolve a conflict",
+    goalSuggestRelGratitude: "Express more gratitude",
+    // Goal suggestions - Health
+    goalSuggestHealthExercise: "Exercise 3 times a week",
+    goalSuggestHealthSleep: "Sleep 8 hours every night",
+    goalSuggestHealthWater: "Drink more water",
+    goalSuggestHealthSteps: "Walk 10,000 steps daily",
+    // Goal suggestions - Finances
+    goalSuggestFinSave: "Save 10% of salary",
+    goalSuggestFinBudget: "Create a budget",
+    goalSuggestFinDebt: "Pay off debt",
+    goalSuggestFinEmergency: "Start an emergency fund",
+    // Goal suggestions - Social
+    goalSuggestSocFriends: "Meet friends weekly",
+    goalSuggestSocActivity: "Join a new activity",
+    goalSuggestSocInitiate: "Take initiative for social events",
+    goalSuggestSocMeet: "Meet new people",
+    // Goal suggestions - Hobbies
+    goalSuggestHobInstrument: "Learn to play an instrument",
+    goalSuggestHobRead: "Read a book a month",
+    goalSuggestHobCreative: "Start a creative project",
+    goalSuggestHobNew: "Try a new hobby",
+    // Goal suggestions - Spirituality
+    goalSuggestSpiMeditate: "Meditate daily",
+    goalSuggestSpiNature: "Go to nature weekly",
+    goalSuggestSpiGratitude: "Practice gratitude",
+    goalSuggestSpiValues: "Reflect on values",
+    // Goal suggestions - Personal Growth
+    goalSuggestGrowCourse: "Take a course",
+    goalSuggestGrowHabit: "Work on a bad habit",
+    goalSuggestGrowDiscipline: "Develop self-discipline",
+    goalSuggestGrowBoundaries: "Set clearer boundaries",
     health: "Health",
     personal: "Personal",
     work: "Work",
