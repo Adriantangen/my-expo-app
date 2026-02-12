@@ -642,6 +642,24 @@ const en: ChatResponsesType = {
     'better off dead', 'no one cares', 'want to hurt myself', 'self harm',
   ],
   responsePatterns: [
+    // NEGATIVE ANSWER TO QUESTION (must be first to catch "no", "not really", etc.)
+    {
+      keywords: ['no i dont think so', 'no i don\'t think so', 'dont think so', 'don\'t think so', 'i dont think', 'i don\'t think', 'probably not', 'not really', 'no not really', 'i guess not', 'no one knows', 'nobody knows', 'no one', 'nobody', 'none', 'nope', 'unfortunately not', 'sadly no', 'afraid not', 'i\'m afraid not'],
+      responses: [
+        'That can feel lonely, not having someone who really knows how you\'re feeling. 💙 I\'m here to listen if you want to share.',
+        'It\'s hard when we feel like no one truly understands what we\'re going through. You\'re not alone in feeling that way.',
+        'Many people feel that way sometimes. It takes courage to be honest about it. Would you like to share more?',
+        'Thank you for being honest. Having someone to share your true feelings with can make such a difference. I\'m here for you. 💙',
+        'That\'s something many people struggle with - finding someone who truly gets them. What would it mean to you to have that?',
+        'It can be hard to open up to others. Sometimes it feels safer to process things alone. But you deserve to be heard.',
+      ],
+      reflectionQuestions: [
+        'What would it be like to have someone who truly understood how you feel?',
+        'Is there anything holding you back from opening up to someone?',
+        'What would help you feel more comfortable sharing your feelings?',
+        'Have you ever had someone who really understood you?',
+      ],
+    },
     // EMPATHETIC RESPONSES (user expressing support/understanding)
     {
       keywords: ['i am here for you', 'here for you', 'i understand', 'i would listen', 'i would say', 'would tell them', 'tell them that', 'say that', 'be there for', 'support them', 'hug them', 'comfort them', 'listen to them'],
