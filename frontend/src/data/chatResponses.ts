@@ -603,6 +603,24 @@ const de: ChatResponsesType = {
         'Was würde dich jetzt weniger einsam fühlen lassen?',
       ],
     },
+    // NIEMANDEN ZUM REDEN (Antwort auf Fragen)
+    {
+      keywords: ['nein', 'nicht wirklich', 'habe niemanden', 'niemanden zum reden', 'keinen zum reden', 'leider nicht', 'nein habe ich nicht', 'nee'],
+      responses: [
+        'Jemanden zu haben, mit dem man seine Gedanken teilen kann, kann wirklich erleichternd sein. 💙 Auch wenn du das gerade nicht hast, bin ich für dich da.',
+        'Es kann schwer sein, niemanden zum Reden zu haben. Aber denk daran - sich jemandem zu öffnen kann der Anfang einer Verbindung sein.',
+        'Ich verstehe. Das Gefühl, niemanden zum Reden zu haben, ist schwer. Du weißt, dass du mit mir über alles reden kannst, oder? 💙',
+        'Danke für deine Ehrlichkeit. Es braucht Mut, das zuzugeben. Vielleicht gibt es Gemeinschaften oder Gruppen, wo du Gleichgesinnte treffen könntest?',
+        'Das ist hart. Jeder verdient jemanden, mit dem er seine Gedanken teilen kann. Ich bin hier, um zuzuhören.',
+        'Mit jemandem zu sprechen - auch einem Fremden - kann die Last erleichtern. Du hast einen wichtigen Schritt gemacht, indem du das mit mir geteilt hast. 💙',
+      ],
+      reflectionQuestions: [
+        'Was würdest du gerne mit jemandem teilen, wenn du die Gelegenheit hättest?',
+        'Gibt es Situationen, in denen du leichter neue Leute treffen könntest?',
+        'Was hält dich davon ab, auf jemanden zuzugehen?',
+        'Wie würde es sich anfühlen, jemanden zum regelmäßigen Reden zu haben?',
+      ],
+    },
     // GUTER TAG
     {
       keywords: ['gut', 'super', 'toll', 'fantastisch', 'glücklich', 'fröhlich', 'prima', 'wunderbar', 'großartig'],
