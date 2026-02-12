@@ -27,6 +27,24 @@ const nb: ChatResponsesType = {
     'vil skade meg selv', 'kutte meg', 'skade meg', 'dø', 'ta mitt liv',
   ],
   responsePatterns: [
+    // NEGATIVT SVAR PÅ SPØRSMÅL (må være først for å fange "nei", "tror ikke det", etc.)
+    {
+      keywords: ['nei det tror jeg ikke', 'nei tror ikke det', 'tror ikke det', 'tror jeg ikke', 'sikkert ikke', 'ikke egentlig', 'nei ikke egentlig', 'kanskje ikke', 'ingen vet', 'ingen som vet', 'ingen', 'nei', 'nope', 'dessverre ikke', 'dessverre nei', 'tror ikke'],
+      responses: [
+        'Det kan føles ensomt å ikke ha noen som virkelig vet hvordan du har det. 💙 Jeg er her for å lytte hvis du vil dele.',
+        'Det er tøft når vi føler at ingen virkelig forstår hva vi går gjennom. Du er ikke alene om å føle det sånn.',
+        'Mange føler det sånn noen ganger. Det krever mot å være ærlig om det. Vil du fortelle mer?',
+        'Takk for at du er ærlig. Å ha noen å dele de ekte følelsene med kan gjøre så stor forskjell. Jeg er her for deg. 💙',
+        'Det er noe mange sliter med - å finne noen som virkelig forstår dem. Hva ville det bety for deg å ha det?',
+        'Det kan være vanskelig å åpne seg for andre. Noen ganger føles det tryggere å bearbeide ting alene. Men du fortjener å bli hørt.',
+      ],
+      reflectionQuestions: [
+        'Hvordan ville det vært å ha noen som virkelig forstod hvordan du har det?',
+        'Er det noe som holder deg tilbake fra å åpne deg for noen?',
+        'Hva ville hjulpet deg å føle deg mer komfortabel med å dele følelsene dine?',
+        'Har du noen gang hatt noen som virkelig forstod deg?',
+      ],
+    },
     // EMPATISKE SVAR (bruker uttrykker støtte/forståelse)
     {
       keywords: ['jeg er her for deg', 'her for deg', 'jeg forstår', 'jeg ville lyttet', 'jeg ville sagt', 'ville fortalt dem', 'si til dem', 'være der for', 'støtte dem', 'gi dem en klem', 'trøste dem', 'lytte til dem', 'at jeg bryr meg', 'at de ikke er alene'],
