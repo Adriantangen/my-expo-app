@@ -144,6 +144,24 @@ const nb: ChatResponsesType = {
         'Hva hindrer deg fra å nå ut til noen?',
       ],
     },
+    // INGEN Å SNAKKE MED (svar på spørsmål)
+    {
+      keywords: ['nei', 'ikke egentlig', 'har ingen', 'ingen å snakke med', 'ingen å prate med', 'ikke noen', 'dessverre ikke', 'nei det har jeg ikke', 'nope'],
+      responses: [
+        'Å ha noen å dele tankene med kan virkelig lette på trykket. 💙 Selv om du kanskje ikke har det akkurat nå, er jeg her for deg.',
+        'Det kan være tungt å ikke ha noen å snakke med. Men husk - det å åpne seg for noen kan være starten på en forbindelse.',
+        'Jeg forstår. Å føle at man mangler noen å prate med er vanskelig. Vet du at du kan snakke med meg om alt? 💙',
+        'Takk for at du er ærlig. Det tar mot å innrømme det. Kanskje finnes det fellesskap eller grupper der du kan møte likesinnede?',
+        'Det er tøft. Alle fortjener noen å dele tankene med. Jeg er her for å lytte, uansett hva du har på hjertet.',
+        'Å prate med noen - selv en fremmed - kan lette byrden. Du har tatt et viktig skritt ved å dele dette med meg. 💙',
+      ],
+      reflectionQuestions: [
+        'Hva ville du ønsket å dele med noen om du hadde muligheten?',
+        'Er det noen situasjoner der du lettere kunne møtt nye mennesker?',
+        'Hva stopper deg fra å ta kontakt med noen?',
+        'Hvordan ville det føles å ha noen å prate med regelmessig?',
+      ],
+    },
     // BRA DAG / GLAD
     {
       keywords: ['bra', 'fint', 'glad', 'lykkelig', 'fornøyd', 'god dag', 'fantastisk', 'topp', 'strålende', 'super'],
