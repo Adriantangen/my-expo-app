@@ -1028,44 +1028,93 @@ export default function ChatScreen() {
     }
   };
 
-  // Generer avslutningsmelding basert på språk
+  // Generer avslutningsmelding basert på språk - nå som et spørsmål
   const getClosingMessage = (): string => {
     const lang = i18n.language;
     const closingMessages: { [key: string]: string[] } = {
       nb: [
-        'Vi har hatt en fin samtale nå. 🌿 Kanskje det er på tide å ta en liten pause og la tankene synke inn? Du fortjener litt hvile og tid til refleksjon.',
-        'Takk for at du delte med meg i dag. 💙 Etter en god samtale kan det være godt å ta en pause. Hva med å gjøre noe som gir deg ro?',
-        'Det har vært fint å prate med deg. 🌸 Nå kan det være lurt å gi deg selv litt tid til å fordøye det vi har snakket om. Ta vare på deg selv.',
+        'Vi har snakket en stund nå. 🌿 Ønsker du å avslutte samtalen slik at du får tid til å reflektere over det vi har snakket om?',
+        'Det har vært fint å prate med deg. 💙 Har du lyst til å ta en pause her, så du kan la tankene synke inn?',
+        'Vi har dekket mye i dag. 🌸 Føler du at det er et naturlig sted å runde av, eller er det noe mer du vil snakke om?',
+        'Takk for at du har delt så mye med meg. 💙 Vil du gi deg selv litt tid til å fordøye dette, eller skal vi fortsette?',
       ],
       no: [
-        'Vi har hatt en fin samtale nå. 🌿 Kanskje det er på tide å ta en liten pause og la tankene synke inn? Du fortjener litt hvile og tid til refleksjon.',
-        'Takk for at du delte med meg i dag. 💙 Etter en god samtale kan det være godt å ta en pause. Hva med å gjøre noe som gir deg ro?',
-        'Det har vært fint å prate med deg. 🌸 Nå kan det være lurt å gi deg selv litt tid til å fordøye det vi har snakket om. Ta vare på deg selv.',
+        'Vi har snakket en stund nå. 🌿 Ønsker du å avslutte samtalen slik at du får tid til å reflektere over det vi har snakket om?',
+        'Det har vært fint å prate med deg. 💙 Har du lyst til å ta en pause her, så du kan la tankene synke inn?',
+        'Vi har dekket mye i dag. 🌸 Føler du at det er et naturlig sted å runde av, eller er det noe mer du vil snakke om?',
+        'Takk for at du har delt så mye med meg. 💙 Vil du gi deg selv litt tid til å fordøye dette, eller skal vi fortsette?',
       ],
       en: [
-        'We\'ve had a nice conversation. 🌿 Maybe it\'s time to take a little break and let your thoughts settle? You deserve some rest and time for reflection.',
-        'Thank you for sharing with me today. 💙 After a good conversation, it can be nice to take a break. How about doing something that brings you peace?',
-        'It\'s been lovely talking with you. 🌸 Now might be a good time to give yourself some space to process what we\'ve discussed. Take care of yourself.',
+        'We\'ve been talking for a while now. 🌿 Would you like to end the conversation so you have time to reflect on what we\'ve discussed?',
+        'It\'s been nice talking with you. 💙 Would you like to take a break here, so you can let your thoughts settle?',
+        'We\'ve covered a lot today. 🌸 Do you feel this is a natural place to wrap up, or is there something more you\'d like to talk about?',
+        'Thank you for sharing so much with me. 💙 Would you like to give yourself some time to process this, or shall we continue?',
       ],
       de: [
-        'Wir hatten ein schönes Gespräch. 🌿 Vielleicht ist es Zeit für eine kleine Pause, um die Gedanken zu verarbeiten? Du verdienst etwas Ruhe und Zeit zum Nachdenken.',
-        'Danke, dass du heute mit mir geteilt hast. 💙 Nach einem guten Gespräch kann eine Pause gut tun. Wie wäre es mit etwas, das dir Ruhe bringt?',
-        'Es war schön, mit dir zu sprechen. 🌸 Jetzt könnte ein guter Zeitpunkt sein, dir etwas Raum zu geben. Pass auf dich auf.',
+        'Wir haben jetzt eine Weile gesprochen. 🌿 Möchtest du das Gespräch beenden, damit du Zeit hast, über das Besprochene nachzudenken?',
+        'Es war schön, mit dir zu sprechen. 💙 Möchtest du hier eine Pause machen, damit die Gedanken sich setzen können?',
+        'Wir haben heute viel besprochen. 🌸 Fühlst du, dass dies ein natürlicher Punkt zum Abschluss ist, oder gibt es noch etwas?',
+        'Danke, dass du so viel mit mir geteilt hast. 💙 Möchtest du dir Zeit geben, das zu verarbeiten, oder sollen wir weitermachen?',
       ],
       fr: [
-        'Nous avons eu une belle conversation. 🌿 C\'est peut-être le moment de faire une petite pause et de laisser tes pensées se poser? Tu mérites du repos et du temps pour réfléchir.',
-        'Merci d\'avoir partagé avec moi aujourd\'hui. 💙 Après une bonne conversation, une pause peut faire du bien. Que dirais-tu de faire quelque chose qui t\'apaise?',
-        'C\'était agréable de parler avec toi. 🌸 C\'est peut-être le bon moment pour te donner de l\'espace. Prends soin de toi.',
+        'Nous avons parlé un moment maintenant. 🌿 Souhaites-tu terminer la conversation pour avoir le temps de réfléchir à ce dont nous avons discuté?',
+        'C\'était agréable de parler avec toi. 💙 Voudrais-tu faire une pause ici, pour laisser tes pensées se poser?',
+        'Nous avons couvert beaucoup de choses aujourd\'hui. 🌸 Sens-tu que c\'est un endroit naturel pour conclure, ou y a-t-il autre chose dont tu veux parler?',
+        'Merci d\'avoir partagé autant avec moi. 💙 Voudrais-tu te donner du temps pour digérer tout cela, ou on continue?',
       ],
       sv: [
-        'Vi har haft ett fint samtal. 🌿 Kanske är det dags för en liten paus och låta tankarna sjunka in? Du förtjänar vila och tid för reflektion.',
-        'Tack för att du delade med mig idag. 💙 Efter ett bra samtal kan det vara skönt med en paus. Vad sägs om att göra något som ger dig lugn?',
-        'Det har varit fint att prata med dig. 🌸 Nu kan det vara bra att ge dig själv lite tid att bearbeta det vi pratat om. Ta hand om dig.',
+        'Vi har pratat ett tag nu. 🌿 Vill du avsluta samtalet så att du får tid att reflektera över det vi har pratat om?',
+        'Det har varit fint att prata med dig. 💙 Vill du ta en paus här, så att du kan låta tankarna sjunka in?',
+        'Vi har täckt mycket idag. 🌸 Känns det som ett naturligt ställe att runda av, eller finns det något mer du vill prata om?',
+        'Tack för att du har delat så mycket med mig. 💙 Vill du ge dig själv tid att bearbeta detta, eller ska vi fortsätta?',
       ],
       da: [
-        'Vi har haft en fin samtale. 🌿 Måske er det tid til en lille pause og lade tankerne synke ind? Du fortjener hvile og tid til refleksion.',
-        'Tak fordi du delte med mig i dag. 💙 Efter en god samtale kan en pause være godt. Hvad med at gøre noget der giver dig ro?',
-        'Det har været dejligt at tale med dig. 🌸 Nu kan det være en god idé at give dig selv tid til at fordøje det vi har snakket om. Pas på dig selv.',
+        'Vi har talt et stykke tid nu. 🌿 Vil du afslutte samtalen, så du får tid til at reflektere over det, vi har talt om?',
+        'Det har været dejligt at tale med dig. 💙 Har du lyst til at tage en pause her, så tankerne kan synke ind?',
+        'Vi har dækket meget i dag. 🌸 Føler du, det er et naturligt sted at runde af, eller er der noget mere, du vil tale om?',
+        'Tak fordi du har delt så meget med mig. 💙 Vil du give dig selv tid til at fordøje dette, eller skal vi fortsætte?',
+      ],
+      es: [
+        'Hemos estado hablando un rato. 🌿 ¿Te gustaría terminar la conversación para tener tiempo de reflexionar sobre lo que hemos hablado?',
+        'Ha sido agradable hablar contigo. 💙 ¿Quieres tomar un descanso aquí, para dejar que tus pensamientos se asienten?',
+        'Hemos cubierto mucho hoy. 🌸 ¿Sientes que este es un lugar natural para concluir, o hay algo más de lo que quieras hablar?',
+        'Gracias por compartir tanto conmigo. 💙 ¿Quieres darte tiempo para procesar esto, o continuamos?',
+      ],
+      it: [
+        'Abbiamo parlato per un po\'. 🌿 Vorresti terminare la conversazione per avere tempo di riflettere su quello di cui abbiamo discusso?',
+        'È stato bello parlare con te. 💙 Vorresti fare una pausa qui, per lasciare che i tuoi pensieri si depositino?',
+        'Abbiamo coperto molto oggi. 🌸 Senti che questo è un punto naturale per concludere, o c\'è qualcos\'altro di cui vorresti parlare?',
+        'Grazie per aver condiviso così tanto con me. 💙 Vorresti darti del tempo per elaborare tutto questo, o continuiamo?',
+      ],
+      fi: [
+        'Olemme puhuneet jo hetken. 🌿 Haluaisitko lopettaa keskustelun, jotta sinulla on aikaa pohtia sitä, mistä olemme puhuneet?',
+        'On ollut mukava jutella kanssasi. 💙 Haluaisitko pitää tauon tässä, jotta ajatuksesi voivat asettua?',
+        'Olemme käsitelleet paljon tänään. 🌸 Tuntuuko tämä luonnolliselta paikalta lopettaa, vai onko jotain muuta, mistä haluaisit puhua?',
+        'Kiitos, että jaoit niin paljon kanssani. 💙 Haluaisitko antaa itsellesi aikaa käsitellä tätä, vai jatketaanko?',
+      ],
+      nl: [
+        'We hebben nu een tijdje gepraat. 🌿 Wil je het gesprek beëindigen zodat je tijd hebt om na te denken over wat we hebben besproken?',
+        'Het was fijn om met je te praten. 💙 Wil je hier een pauze nemen, zodat je gedachten kunnen bezinken?',
+        'We hebben veel besproken vandaag. 🌸 Voel je dat dit een natuurlijk punt is om af te ronden, of is er iets anders waar je over wilt praten?',
+        'Bedankt dat je zoveel met me hebt gedeeld. 💙 Wil je jezelf wat tijd geven om dit te verwerken, of gaan we verder?',
+      ],
+      pl: [
+        'Rozmawiamy już jakiś czas. 🌿 Czy chciałbyś/chciałabyś zakończyć rozmowę, żeby mieć czas na przemyślenie tego, o czym rozmawialiśmy?',
+        'Miło było z tobą porozmawiać. 💙 Czy chcesz zrobić tu przerwę, żeby myśli mogły się ułożyć?',
+        'Omówiliśmy dziś wiele. 🌸 Czy czujesz, że to naturalne miejsce na zakończenie, czy jest coś jeszcze, o czym chcesz porozmawiać?',
+        'Dziękuję, że tyle ze mną podzieliłeś/aś. 💙 Czy chcesz dać sobie czas na przetrawienie tego, czy kontynuujemy?',
+      ],
+      ru: [
+        'Мы уже некоторое время разговариваем. 🌿 Хочешь ли ты завершить разговор, чтобы было время обдумать то, что мы обсудили?',
+        'Было приятно с тобой поговорить. 💙 Хочешь сделать перерыв здесь, чтобы мысли улеглись?',
+        'Мы многое обсудили сегодня. 🌸 Чувствуешь ли ты, что это естественное место для завершения, или есть что-то ещё, о чём хочешь поговорить?',
+        'Спасибо, что поделился/поделилась так многим. 💙 Хочешь дать себе время переварить это, или продолжим?',
+      ],
+      ar: [
+        'تحدثنا لفترة الآن. 🌿 هل تريد إنهاء المحادثة لتأخذ وقتاً للتفكير فيما ناقشناه؟',
+        'كان من الجميل التحدث معك. 💙 هل تريد أخذ استراحة هنا، لتدع أفكارك تستقر؟',
+        'غطينا الكثير اليوم. 🌸 هل تشعر أن هذا مكان طبيعي للختام، أم هناك شيء آخر تريد التحدث عنه؟',
+        'شكراً لمشاركتك الكثير معي. 💙 هل تريد إعطاء نفسك وقتاً لاستيعاب هذا، أم نستمر؟',
       ],
     };
     
