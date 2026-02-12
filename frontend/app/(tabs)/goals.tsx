@@ -443,7 +443,7 @@ export default function GoalsScreen() {
           onPress={() => setShowAddModal(true)}
         >
           <Ionicons name="add-circle" size={24} color={colors.accent.primary} />
-          <Text style={styles.addButtonText}>Legg til nytt mål</Text>
+          <Text style={styles.addButtonText}>{t('addNewGoal') || 'Legg til nytt mål'}</Text>
         </TouchableOpacity>
 
         {/* Active Goals */}
