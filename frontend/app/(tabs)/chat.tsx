@@ -879,6 +879,8 @@ export default function ChatScreen() {
   const [inputText, setInputText] = useState('');
   const [isTyping, setIsTyping] = useState(false);
   const [showCrisisModal, setShowCrisisModal] = useState(false);
+  const [userMessageCount, setUserMessageCount] = useState(0);
+  const [hasOfferedBreak, setHasOfferedBreak] = useState(false);
   
   // Get chat responses for current language
   const chatData = getChatResponses(i18n.language);
