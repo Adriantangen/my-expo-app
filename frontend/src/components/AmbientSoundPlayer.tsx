@@ -239,9 +239,9 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
             {isPlaying && currentTrack && (
               <View style={styles.nowPlaying}>
                 <View style={styles.nowPlayingInfo}>
-                  <Text style={styles.nowPlayingLabel}>Spiller nå</Text>
+                  <Text style={styles.nowPlayingLabel}>{t('nowPlaying') || 'Spiller nå'}</Text>
                   <Text style={styles.nowPlayingTrack}>
-                    {getCurrentTrackInfo()?.icon} {getCurrentTrackInfo()?.name}
+                    {getCurrentTrackInfo()?.icon} {t(getCurrentTrackInfo()?.nameKey || '')}
                   </Text>
                 </View>
                 <View style={styles.nowPlayingControls}>
