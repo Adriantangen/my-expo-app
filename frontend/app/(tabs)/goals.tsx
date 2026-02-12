@@ -579,7 +579,7 @@ export default function GoalsScreen() {
               }}>
                 <Ionicons name="close" size={24} color={colors.text.primary} />
               </TouchableOpacity>
-              <Text style={styles.modalTitle}>Nytt mål</Text>
+              <Text style={styles.modalTitle}>{t('newGoal') || 'Nytt mål'}</Text>
               <TouchableOpacity 
                 onPress={createGoal}
                 disabled={!newGoalTitle.trim() || !selectedCategory}
