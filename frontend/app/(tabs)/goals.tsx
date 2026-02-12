@@ -431,7 +431,7 @@ export default function GoalsScreen() {
                 styles.filterChipText, 
                 filter === cat.id && styles.filterChipTextActive
               ]}>
-                {cat.label}
+                {t(cat.key)}
               </Text>
             </TouchableOpacity>
           ))}
