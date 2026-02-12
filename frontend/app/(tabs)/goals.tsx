@@ -311,12 +311,12 @@ export default function GoalsScreen() {
       }
     } else {
       Alert.alert(
-        'Slett mål',
-        'Er du sikker på at du vil slette dette målet?',
+        t('deleteGoal') || 'Slett mål',
+        confirmMsg,
         [
-          { text: 'Avbryt', style: 'cancel' },
+          { text: t('cancel') || 'Avbryt', style: 'cancel' },
           { 
-            text: 'Slett', 
+            text: t('delete') || 'Slett', 
             style: 'destructive',
             onPress: async () => {
               await LocalStorage.deleteGoal(goalId);
