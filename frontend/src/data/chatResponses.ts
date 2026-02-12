@@ -282,6 +282,159 @@ const nb: ChatResponsesType = {
         'Hvordan ser den ideelle fremtiden din ut?',
       ],
     },
+    // SØVN
+    {
+      keywords: ['søvn', 'sove', 'sover', 'våken', 'trøtt', 'sliten', 'insomni', 'mareritt', 'drømmer', 'sovne', 'søvnløs', 'hvile', 'natt'],
+      responses: [
+        'Søvn er så viktig for hvordan vi har det. 🌙 Sliter du med å sove?',
+        'Trøtthet påvirker alt - humør, energi, evne til å takle ting. Hvordan sover du for tiden?',
+        'God søvn er en av de viktigste tingene for mental helse. Det er forståelig at du tenker på det.',
+        'Å ikke få nok søvn er virkelig slitsomt. Kroppen og sinnet trenger hvile for å fungere.',
+        'Søvnproblemer er utrolig vanlig, men det gjør det ikke mindre frustrerende.',
+      ],
+      reflectionQuestions: [
+        'Hvordan er søvnen din for tiden?',
+        'Hva tror du påvirker søvnen din?',
+        'Har du noen rutiner før du legger deg?',
+        'Hva hjelper deg vanligvis å slappe av før sengetid?',
+      ],
+    },
+    // HELSE/KROPP
+    {
+      keywords: ['helse', 'syk', 'vondt', 'smerte', 'kropp', 'hodepine', 'kvalm', 'energi', 'lege', 'medisin', 'trening', 'vekt', 'mat', 'spise'],
+      responses: [
+        'Fysisk og mental helse henger så tett sammen. 💚 Hvordan har du det med kroppen din?',
+        'Det er viktig å lytte til kroppen sin. Den forteller oss ofte noe viktig.',
+        'Helse er grunnlaget for alt annet. Det er fint at du er oppmerksom på det.',
+        'Kropp og sinn påvirker hverandre hele tiden. Hvordan føler du deg fysisk?',
+        'Å ta vare på helsen sin er en form for selvkjærlighet. Du fortjener å ha det bra.',
+      ],
+      reflectionQuestions: [
+        'Hvordan tar du vare på helsen din?',
+        'Er det noe med kroppen din som bekymrer deg?',
+        'Hva gir deg energi?',
+        'Føler du at du lytter til kroppens signaler?',
+      ],
+    },
+    // SELVTILLIT/SELVBILDE
+    {
+      keywords: ['selvtillit', 'selvbilde', 'usikker', 'flink nok', 'god nok', 'verdiløs', 'mislykket', 'dum', 'stygg', 'feit', 'taper', 'skam', 'flau', 'pinlig'],
+      responses: [
+        'Selvtillit er noe mange sliter med. Du er mer verdifull enn du kanskje føler akkurat nå. 💙',
+        'De tankene vi har om oss selv er ikke alltid sannheten. Du er god nok akkurat som du er.',
+        'Å tvile på seg selv er menneskelig, men husk at du har styrker selv om du ikke ser dem nå.',
+        'Negativt selvsnakk kan være så ødeleggende. Hva ville du sagt til en venn som følte det samme?',
+        'Du fortjener den samme vennligheten du ville gitt til andre. Vær snill med deg selv. 💙',
+      ],
+      reflectionQuestions: [
+        'Hvor kommer disse tankene fra?',
+        'Hva ville du sagt til en venn som tenkte dette om seg selv?',
+        'Hva er du faktisk flink til?',
+        'Når føler du deg mest trygg på deg selv?',
+      ],
+    },
+    // SKOLE/STUDIER
+    {
+      keywords: ['skole', 'studie', 'studier', 'eksamen', 'prøve', 'lekser', 'karakter', 'lærer', 'student', 'universitet', 'høyskole', 'fag', 'pensum'],
+      responses: [
+        'Skole og studier kan være både spennende og stressende. Hvordan går det med deg?',
+        'Utdanning er viktig, men det er også viktig å ta vare på seg selv underveis.',
+        'Press fra skolen kan være tungt. Husk at karakterer ikke definerer verdien din.',
+        'Det er normalt å føle seg overveldet av skolearbeid noen ganger. Du er ikke alene om det.',
+        'Å lære nye ting er en gave, selv om det kan være krevende. Hvordan har du det med skolen?',
+      ],
+      reflectionQuestions: [
+        'Hva liker du best med å studere?',
+        'Er det noe fag eller tema som stresser deg?',
+        'Hvordan er balansen mellom skole og fritid?',
+        'Hva motiverer deg til å fortsette?',
+      ],
+    },
+    // TAKKNEMLIGHET
+    {
+      keywords: ['takknemlig', 'takk', 'heldig', 'velsignet', 'sette pris på', 'glad for', 'verdsetter', 'privilegert'],
+      responses: [
+        'Takknemlighet er så kraftfullt! 🙏 Det er fint at du legger merke til de gode tingene.',
+        'Å være takknemlig forandrer perspektivet vårt. Hva er du takknemlig for?',
+        'Det er vakkert at du ser det positive. Takknemlighet gjør livet rikere.',
+        'Å verdsette det man har er en superkraft. Det betyr ikke at alt er perfekt, men at du ser det gode.',
+        'Takknemlighet er som en muskel - jo mer du bruker den, jo sterkere blir den. 💛',
+      ],
+      reflectionQuestions: [
+        'Hva er du mest takknemlig for akkurat nå?',
+        'Hvem i livet ditt setter du mest pris på?',
+        'Hva er en liten ting du ofte tar for gitt?',
+        'Hvordan kan du vise takknemlighet til andre?',
+      ],
+    },
+    // MOTIVASJON
+    {
+      keywords: ['motivasjon', 'motivert', 'umotivert', 'orker ikke', 'gidder ikke', 'energi', 'drivkraft', 'inspirasjon', 'lat', 'prokrastinere'],
+      responses: [
+        'Motivasjon kommer og går - det er helt normalt. Noen dager er tyngre enn andre.',
+        'Å mangle motivasjon er ikke latskap. Kropp og sinn trenger noen ganger pause.',
+        'Hva pleier vanligvis å motivere deg? Noen ganger hjelper det å tenke tilbake på det.',
+        'Små skritt er også skritt. Du trenger ikke gjøre alt på en gang.',
+        'Vær tålmodig med deg selv. Motivasjon er ikke konstant - den bølger frem og tilbake.',
+      ],
+      reflectionQuestions: [
+        'Hva pleier å gi deg energi og motivasjon?',
+        'Er det noe spesielt som tapper deg for krefter?',
+        'Hva er det minste skrittet du kunne tatt akkurat nå?',
+        'Når var sist du følte deg virkelig motivert?',
+      ],
+    },
+    // MESTRING/SUKSESS
+    {
+      keywords: ['klarte', 'mestret', 'lyktes', 'fikk til', 'stolt', 'achievement', 'prestasjon', 'suksess', 'vant', 'bragd', 'gjennombrudd'],
+      responses: [
+        'Så flott! 🎉 Det er viktig å feire det man mestrer, både stort og smått!',
+        'Gratulerer! Du har grunn til å være stolt av deg selv.',
+        'Det er fantastisk å høre! Hva følte du da du klarte det?',
+        'Mestring bygger selvtillit. Hvert lille steg fremover teller!',
+        'Nyt dette øyeblikket! Du fortjener å anerkjenne innsatsen din. 🌟',
+      ],
+      reflectionQuestions: [
+        'Hvordan føles det å ha mestret dette?',
+        'Hva hjalp deg å lykkes?',
+        'Hvem vil du dele denne gleden med?',
+        'Hva er neste mål du vil jobbe mot?',
+      ],
+    },
+    // ENDRING
+    {
+      keywords: ['forandring', 'endring', 'nytt', 'annerledes', 'forandre', 'endre', 'overgang', 'skifte', 'flytte', 'ny jobb', 'ny skole', 'nytt liv'],
+      responses: [
+        'Endring kan være både spennende og skremmende. Begge følelsene er helt normale. 🦋',
+        'Store overganger er krevende. Det tar tid å tilpasse seg noe nytt.',
+        'Selv positive endringer kan være stressende. Gi deg selv tid til å omstille deg.',
+        'Forandring er den eneste konstanten i livet. Du tilpasser deg mer enn du kanskje tror.',
+        'Nye kapitler kan føles usikre, men de bringer også nye muligheter.',
+      ],
+      reflectionQuestions: [
+        'Hva føler du rundt denne endringen?',
+        'Hva er du redd for å miste?',
+        'Hva ser du frem til med det nye?',
+        'Hvem kan støtte deg gjennom denne overgangen?',
+      ],
+    },
+    // ENSOMHET POSITIVT (alenetid)
+    {
+      keywords: ['alene tid', 'alenetid', 'meg selv', 'egen tid', 'introvert', 'lade opp', 'fred og ro', 'stille', 'ro'],
+      responses: [
+        'Alenetid er så viktig for mange! 🌿 Det er helt greit å trenge tid for seg selv.',
+        'Å lade opp alene er en styrke, ikke en svakhet. Du kjenner deg selv best.',
+        'Fred og ro er undervurdert. Noen ganger trenger vi stillhet for å høre våre egne tanker.',
+        'Det er fint å sette pris på sitt eget selskap. Det viser at du er komfortabel med deg selv.',
+        'Introverte kvaliteter er verdifulle. Verden trenger også de som lytter og reflekterer.',
+      ],
+      reflectionQuestions: [
+        'Hva liker du å gjøre når du har tid for deg selv?',
+        'Føler du at du får nok alenetid?',
+        'Hva gir deg mest ro?',
+        'Hvordan vet du når du trenger å være alene?',
+      ],
+    },
     // BRA DAG / GLAD
     {
       keywords: ['bra', 'fint', 'glad', 'lykkelig', 'fornøyd', 'god dag', 'fantastisk', 'topp', 'strålende', 'super'],
