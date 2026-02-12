@@ -33,16 +33,16 @@ const GOAL_CATEGORIES = [
   { id: 'personalGrowth', key: 'goalCatPersonalGrowth', icon: 'trending-up-outline', color: '#FF8FAB' },
 ];
 
-// Suggested goals for each category
-const SUGGESTED_GOALS: Record<string, string[]> = {
-  work: ['Lære en ny ferdighet', 'Fullføre et viktig prosjekt', 'Forbedre work-life balance', 'Be om tilbakemelding fra kolleger'],
-  relationships: ['Ha mer kvalitetstid med partner', 'Ringe familie oftere', 'Løse en konflikt', 'Uttrykke mer takknemlighet'],
-  health: ['Trene 3 ganger i uken', 'Sove 8 timer hver natt', 'Drikke mer vann', 'Gå 10 000 skritt daglig'],
-  finances: ['Spare 10% av lønnen', 'Lage et budsjett', 'Betale ned gjeld', 'Starte en nødfond'],
-  social: ['Møte venner ukentlig', 'Bli med i en ny aktivitet', 'Ta initiativ til sosiale arrangementer', 'Bli kjent med nye mennesker'],
-  hobbies: ['Lære å spille et instrument', 'Lese en bok i måneden', 'Starte et kreativt prosjekt', 'Prøve en ny hobby'],
-  spirituality: ['Meditere daglig', 'Gå i naturen ukentlig', 'Praktisere takknemlighet', 'Reflektere over verdier'],
-  personalGrowth: ['Ta et kurs', 'Jobbe med en dårlig vane', 'Utvikle selvdisiplin', 'Sette tydeligere grenser'],
+// Suggested goals for each category - uses translation keys
+const SUGGESTED_GOALS_KEYS: Record<string, string[]> = {
+  work: ['goalSuggestWorkSkill', 'goalSuggestWorkProject', 'goalSuggestWorkBalance', 'goalSuggestWorkFeedback'],
+  relationships: ['goalSuggestRelQuality', 'goalSuggestRelFamily', 'goalSuggestRelConflict', 'goalSuggestRelGratitude'],
+  health: ['goalSuggestHealthExercise', 'goalSuggestHealthSleep', 'goalSuggestHealthWater', 'goalSuggestHealthSteps'],
+  finances: ['goalSuggestFinSave', 'goalSuggestFinBudget', 'goalSuggestFinDebt', 'goalSuggestFinEmergency'],
+  social: ['goalSuggestSocFriends', 'goalSuggestSocActivity', 'goalSuggestSocInitiate', 'goalSuggestSocMeet'],
+  hobbies: ['goalSuggestHobInstrument', 'goalSuggestHobRead', 'goalSuggestHobCreative', 'goalSuggestHobNew'],
+  spirituality: ['goalSuggestSpiMeditate', 'goalSuggestSpiNature', 'goalSuggestSpiGratitude', 'goalSuggestSpiValues'],
+  personalGrowth: ['goalSuggestGrowCourse', 'goalSuggestGrowHabit', 'goalSuggestGrowDiscipline', 'goalSuggestGrowBoundaries'],
 };
 
 // Quick duration options for goals
