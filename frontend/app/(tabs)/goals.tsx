@@ -595,7 +595,7 @@ export default function GoalsScreen() {
 
             <ScrollView style={styles.modalScroll} showsVerticalScrollIndicator={false}>
               {/* Category Selection */}
-              <Text style={styles.inputLabel}>Velg kategori</Text>
+              <Text style={styles.inputLabel}>{t('selectCategory') || 'Velg kategori'}</Text>
               <View style={styles.categoryGrid}>
                 {GOAL_CATEGORIES.map((cat) => (
                   <TouchableOpacity
