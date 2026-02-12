@@ -4129,6 +4129,189 @@ const fi: ChatResponsesType = {
         'Onko jotakuta, johon voisit ottaa yhteyttä?',
       ],
     },
+    // YSTÄVYYS
+    {
+      keywords: ['ystävä', 'ystävät', 'ystävyys', 'kaveri', 'kaverit', 'paras ystävä', 'sosiaalinen'],
+      responses: [
+        'Ystävyys on niin tärkeää! 💙 Hyvät ystävät rikastuttavat elämää monin tavoin.',
+        'Hienoa, että ajattelet ystävyyttä. Vahvat siteet muihin ovat niin arvokkaita.',
+        'Ystävät merkitsevät paljon, eikö? Ne ihmiset, jotka todella näkevät meidät.',
+        'Ystävyys on kuin puutarha - se vaatii hoitoa ja aikaa kukoistaakseen. 🌱',
+      ],
+      reflectionQuestions: [
+        'Ketkä ovat tärkeimmät ystävät elämässäsi?',
+        'Mitä arvostat eniten ystävyydessä?',
+        'Onko joku, jonka haluaisit tuntea paremmin?',
+      ],
+    },
+    // PERHE
+    {
+      keywords: ['perhe', 'vanhemmat', 'äiti', 'isä', 'sisarukset', 'veli', 'sisko', 'lapset'],
+      responses: [
+        'Perhe on tärkeä aihe. 💙 Perhesuhteet voivat olla sekä rikastuttavia että haastavia.',
+        'Kuulostaa siltä, että perhe merkitsee sinulle paljon. Nämä siteet ovat usein vahvimmat.',
+        'Perhesuhteet ovat monimutkaisia ja tärkeitä. Hyvä, että pohdit niitä.',
+      ],
+      reflectionQuestions: [
+        'Millainen suhteesi perheeseen on?',
+        'Mitä perhe merkitsee sinulle?',
+        'Ketä perheessä tunnet läheisimmäksi?',
+      ],
+    },
+    // UNI
+    {
+      keywords: ['uni', 'nukkua', 'väsynyt', 'uupunut', 'unettomuus', 'painajainen', 'lepo', 'yö', 'hereillä'],
+      responses: [
+        'Uni on niin tärkeää hyvinvoinnillemme. 🌙 Onko sinulla vaikeuksia nukkua?',
+        'Väsymys vaikuttaa kaikkeen - mielialaan, energiaan, kykyyn selviytyä. Miten nukut nykyään?',
+        'Hyvä uni on yksi tärkeimmistä asioista mielenterveydelle.',
+      ],
+      reflectionQuestions: [
+        'Miten olet nukkunut viime aikoina?',
+        'Mikä mielestäsi vaikuttaa uneesi?',
+        'Onko sinulla rutiineja ennen nukkumaanmenoa?',
+      ],
+    },
+    // ITSETUNTO
+    {
+      keywords: ['itsetunto', 'epävarma', 'en ole tarpeeksi hyvä', 'arvoton', 'epäonnistuja', 'tyhmä', 'ruma', 'häpeä'],
+      responses: [
+        'Itsetunto on asia, jonka kanssa monet kamppailevat. Olet arvokkaampi kuin ehkä tunnet nyt. 💙',
+        'Ajatukset, joita meillä on itsestämme, eivät aina ole totuus. Olet tarpeeksi hyvä juuri sellaisena.',
+        'Itsensä epäileminen on inhimillistä, mutta muista, että sinulla on vahvuuksia.',
+      ],
+      reflectionQuestions: [
+        'Mistä nämä ajatukset tulevat?',
+        'Mitä sanoisit ystävälle, joka ajattelisi näin itsestään?',
+        'Missä olet oikeasti hyvä?',
+      ],
+    },
+    // MOTIVAATIO
+    {
+      keywords: ['motivaatio', 'motivoitunut', 'ei motivaatiota', 'ei huvita', 'laiska', 'energia', 'lykkääminen'],
+      responses: [
+        'Motivaatio tulee ja menee - se on täysin normaalia. Jotkut päivät ovat raskaampia.',
+        'Motivaation puute ei ole laiskuutta. Joskus keho ja mieli tarvitsevat taukoa.',
+        'Pienet askeleet ovat myös askeleita. Sinun ei tarvitse tehdä kaikkea kerralla.',
+      ],
+      reflectionQuestions: [
+        'Mikä yleensä antaa sinulle energiaa ja motivaatiota?',
+        'Onko jotain erityistä, joka kuluttaa sinua?',
+        'Mikä on pienin askel, jonka voisit ottaa nyt?',
+      ],
+    },
+    // TULEVAISUUS
+    {
+      keywords: ['tulevaisuus', 'unelmat', 'tavoitteet', 'suunnitelmat', 'toivo', 'halut', 'kunnianhimo', 'jonain päivänä'],
+      responses: [
+        'On jännittävää ajatella tulevaisuutta! 🌟 Unelmat ja tavoitteet antavat elämälle suunnan.',
+        'Toivon ja suunnitelmien pitäminen tulevaisuutta varten on niin tärkeää. Mistä unelmoit?',
+        'Tulevaisuus on täynnä mahdollisuuksia. Hienoa, että ajattelet eteenpäin.',
+      ],
+      reflectionQuestions: [
+        'Mistä unelmoit eniten tulevaisuudessa?',
+        'Mikä on tärkein tavoitteesi juuri nyt?',
+        'Miltä ihanteellinen tulevaisuutesi näyttää?',
+      ],
+    },
+    // KIITOLLISUUS
+    {
+      keywords: ['kiitollinen', 'kiitollisuus', 'onnekas', 'siunattu', 'arvostan', 'tuuri'],
+      responses: [
+        'Kiitollisuus on niin voimakasta! 🙏 Hienoa, että huomaat hyvät asiat.',
+        'Kiitollisuus muuttaa näkökulmaamme. Mistä olet kiitollinen?',
+        'Kaunista, että näet positiivisen. Kiitollisuus rikastuttaa elämää.',
+      ],
+      reflectionQuestions: [
+        'Mistä olet nyt kaikkein kiitollisin?',
+        'Ketä elämässäsi arvostat eniten?',
+        'Miten voit osoittaa kiitollisuutta muille?',
+      ],
+    },
+    // MUSTASUKKAISUUS
+    {
+      keywords: ['mustasukkainen', 'mustasukkaisuus', 'kateellinen', 'kateus', 'vertailen', 'muilla on', 'epäreilua'],
+      responses: [
+        'Mustasukkaisuus on tunne, jonka useimmat tuntevat. Se kertoo meille jotain haluistamme. 💙',
+        'Itsensä vertaaminen muihin on luonnollista, mutta voi olla uuvuttavaa. Olet omalla matkallasi.',
+        'Kateus voi olla epämiellyttävää, mutta se voi myös näyttää, mistä unelmoimme.',
+      ],
+      reflectionQuestions: [
+        'Mitä oikeasti haluat, mihin tämä tunne viittaa?',
+        'Mitä sinulla on, mitä muut voisivat kadehtia?',
+        'Miten voit työskennellä kohti haluamaasi vertailematta?',
+      ],
+    },
+    // SYYLLISYYS
+    {
+      keywords: ['syyllisyys', 'syyllinen', 'kadun', 'katumus', 'olisi pitänyt', 'minun vikani', 'omatunto'],
+      responses: [
+        'Syyllisyys voi olla hyvin raskasta kantaa. 💙 Mutta muista - kaikki tekevät virheitä.',
+        'Katumus osoittaa, että sinulla on hyvä moraali. Mutta älä anna sen syödä sinua.',
+        'Oletko yrittänyt antaa itsellesi anteeksi?',
+      ],
+      reflectionQuestions: [
+        'Mistä tunnet syyllisyyttä?',
+        'Tuomitsisitko ystävän yhtä ankarasti samasta asiasta?',
+        'Onko jotain, mitä voit tehdä parantaaksesi tilannetta?',
+      ],
+    },
+    // PETTYMYS
+    {
+      keywords: ['pettynyt', 'pettymys', 'odotin', 'toivoin', 'harmittaa'],
+      responses: [
+        'Pettymys on yksi vaikeimmista tunteista. On ok surra sitä, mitä ei tapahtunut.',
+        'Kun odotukset eivät täyty, se sattuu. Pettymyksesi on täysin ymmärrettävä. 💙',
+        'On vaikeaa, kun asiat eivät mene suunnitellusti. Anna itsesi tuntea se.',
+      ],
+      reflectionQuestions: [
+        'Mitä toivoit, mikä ei tapahtunut?',
+        'Miten voit käsitellä tätä pettymystä?',
+        'Voiko tästä tilanteesta tulla jotain hyvää?',
+      ],
+    },
+    // TYLSYYS
+    {
+      keywords: ['tylsää', 'tylsistynyt', 'tylsyys', 'ei mitään tekemistä', 'levoton', 'puuttuu jotain'],
+      responses: [
+        'Tylsyys voi olla merkki siitä, että tarvitset jotain uutta tai merkityksellistä.',
+        'Levottomuus ja tylsyys voivat olla epämiellyttäviä, mutta ne voivat myös työntää meitä muutokseen.',
+        'Joskus aivot tarvitsevat vain taukoa. Joskus ne etsivät stimulaatiota. Mitä ajattelet?',
+      ],
+      reflectionQuestions: [
+        'Mitä tekisit, jos voisit tehdä mitä tahansa nyt?',
+        'Onko jotain, mitä haluat kokeilla, mutta olet lykännyt?',
+        'Mikä yleensä antaa sinulle merkityksen ja sitoutumisen tunteen?',
+      ],
+    },
+    // HERMOSTUNEISUUS
+    {
+      keywords: ['hermostunut', 'innostunut', 'pelkään', 'huolissaan', 'jännittynyt', 'levoton', 'perhosia'],
+      responses: [
+        'Hermostuneisuus ennen jotain tärkeää on täysin normaalia. Se osoittaa, että välität tuloksesta. 💙',
+        'Innostus voi olla sekä epämiellyttävää että jännittävää.',
+        'Kehosi valmistautuu johonkin tärkeään. Se on luonnollinen tapa valmistaa sinut.',
+      ],
+      reflectionQuestions: [
+        'Mistä olet hermostunut?',
+        'Mikä on pahin, mitä realistisesti voi tapahtua?',
+        'Miten olet selvinnyt vastaavista tilanteista aiemmin?',
+      ],
+    },
+    // YLIKUORMITUS
+    {
+      keywords: ['ylikuormittunut', 'liikaa', 'en jaksa', 'hukun', 'kaaos', 'paljon kerralla'],
+      responses: [
+        'Ylikuormittuminen on uuvuttavaa. Sinun ei tarvitse selvitä kaikesta kerralla. 💙',
+        'Kun kaikki tuntuu liian paljolta, on ok tehdä yksi asia kerrallaan.',
+        'Joskus meidän täytyy vain pysähtyä ja hengittää. Mikä on tärkeintä nyt?',
+      ],
+      reflectionQuestions: [
+        'Mihin asiaan voit keskittyä nyt?',
+        'Onko jotain, jonka voit delegoida tai lykätä?',
+        'Kuka voi auttaa sinua tässä?',
+      ],
+    },
     // HYVÄ PÄIVÄ
     {
       keywords: ['hyvin', 'hienosti', 'iloinen', 'onnellinen', 'mahtavaa', 'loistavaa', 'super', 'mukavaa'],
