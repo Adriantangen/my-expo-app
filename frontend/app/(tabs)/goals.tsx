@@ -77,26 +77,6 @@ const CATEGORY_CELEBRATIONS_KEYS: Record<string, string[]> = {
   spirituality: ['celebrationSpiritMsg1', 'celebrationSpiritMsg2'],
   personalGrowth: ['celebrationGrowthMsg1', 'celebrationGrowthMsg2'],
 };
-    'Å pleie din åndelige side gir dybde og perspektiv til livet. Vakkert!',
-  ],
-  personalGrowth: [
-    'Personlig vekst er den ultimate investeringen. Du blir en bedre versjon av deg selv!',
-    'Å jobbe med seg selv krever mot. Du viser at du har det som trengs!',
-  ],
-};
-
-const getRandomCelebration = (category?: string): { emoji: string; title: string; message: string; categoryMessage?: string } => {
-  const randomIndex = Math.floor(Math.random() * CELEBRATION_MESSAGES.length);
-  const celebration = CELEBRATION_MESSAGES[randomIndex];
-  
-  let categoryMessage: string | undefined;
-  if (category && CATEGORY_CELEBRATIONS[category]) {
-    const categoryMessages = CATEGORY_CELEBRATIONS[category];
-    categoryMessage = categoryMessages[Math.floor(Math.random() * categoryMessages.length)];
-  }
-  
-  return { ...celebration, categoryMessage };
-};
 
 interface Goal {
   id: string;
