@@ -4942,6 +4942,7 @@ const nl: string[] = [
 // Eksporterer alle språk med komplette oversettelser
 export const dailyAffirmations: DailyAffirmationsType = {
   nb,
+  no: nb, // alias for consistency with i18n
   en,
   de,
   fr,
