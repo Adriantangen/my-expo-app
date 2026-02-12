@@ -244,7 +244,7 @@ export default function GoalsScreen() {
             fullMessage,
             [
               { 
-                text: 'Takk! 🙏', 
+                text: t('thanks') || 'Takk! 🙏', 
                 style: 'default',
               }
             ]
