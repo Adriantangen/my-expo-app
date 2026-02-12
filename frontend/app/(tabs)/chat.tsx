@@ -907,9 +907,70 @@ export default function ChatScreen() {
     return chatData.crisisKeywords.some(keyword => lowerText.includes(keyword));
   };
 
+  // Negated phrases that indicate negative sentiment (multi-language)
+  const NEGATION_PATTERNS = [
+    // English negations
+    /\b(not|don'?t|doesn'?t|didn'?t|won'?t|wasn'?t|weren'?t|isn'?t|aren'?t|haven'?t|hasn'?t|hadn'?t|can'?t|couldn'?t|shouldn'?t|wouldn'?t)\s+(?:very\s+)?(?:so\s+)?(good|great|happy|fine|well|okay|ok|wonderful|fantastic|amazing|excellent|awesome|brilliant)/i,
+    // Norwegian negations
+    /\b(ikke|ikkje)\s+(?:så\s+)?(?:veldig\s+)?(bra|fint|god|godt|glad|lykkelig|fornøyd|topp|strålende|super)/i,
+    // German negations
+    /\b(nicht|kein|keine)\s+(?:so\s+)?(?:sehr\s+)?(gut|super|toll|fantastisch|glücklich|wunderbar|großartig)/i,
+    // French negations
+    /\b(pas|ne\s+pas)\s+(?:très\s+)?(?:si\s+)?(bien|super|content|heureux|fantastique|génial)/i,
+    // Spanish negations
+    /\b(no|nunca)\s+(?:muy\s+)?(?:tan\s+)?(bien|genial|feliz|contento|fantástico|maravilloso)/i,
+    // Swedish negations
+    /\b(inte|ej)\s+(?:så\s+)?(?:väldigt\s+)?(bra|toppen|glad|lycklig|fantastiskt|underbart)/i,
+    // Danish negations
+    /\b(ikke)\s+(?:så\s+)?(?:meget\s+)?(godt|fint|glad|lykkelig|fantastisk|dejligt)/i,
+    // Russian negations
+    /\b(не|нет)\s+(?:очень\s+)?(?:так\s+)?(хорошо|отлично|рад|счастлив|замечательно|прекрасно)/i,
+    // Polish negations
+    /\b(nie)\s+(?:tak\s+)?(?:bardzo\s+)?(dobrze|super|szczęśliwy|zadowolony|fantastycznie)/i,
+    // Italian negations
+    /\b(non)\s+(?:così\s+)?(?:molto\s+)?(bene|benissimo|felice|contento|fantastico)/i,
+    // Finnish negations
+    /\b(ei|en)\s+(?:niin\s+)?(?:kovin\s+)?(hyvin|hyvä|onnellinen|tyytyväinen|mahtava)/i,
+    // Dutch negations
+    /\b(niet|geen)\s+(?:zo\s+)?(?:erg\s+)?(goed|super|blij|gelukkig|fantastisch)/i,
+    // Arabic (simplified pattern)
+    /\b(ليس|مش|مو)\s+(جيد|ممتاز|سعيد|فرحان|تمام)/i,
+  ];
+
+  const isNegatedPositive = (text: string): boolean => {
+    return NEGATION_PATTERNS.some(pattern => pattern.test(text));
+  };
+
   const findMatchingPattern = (text: string) => {
     const lowerText = text.toLowerCase();
     
+    // FIRST: Check if this is a negated positive statement
+    // If someone says "not good", "not very happy", etc., treat as negative
+    if (isNegatedPositive(text)) {
+      // Find BAD DAY or SADNESS pattern
+      for (const pattern of chatData.responsePatterns) {
+        // Look for patterns with negative-related keywords
+        const negativeKeywords = ['bad', 'sad', 'down', 'rough', 'tough', 'awful', 'terrible', 'unhappy', 
+          'trist', 'nedfor', 'dårlig', 'kjip', 'lei', // Norwegian
+          'traurig', 'schlecht', 'schlimm', // German
+          'triste', 'mal', 'mauvais', // French/Spanish
+          'ledsen', 'dålig', // Swedish
+          'trist', 'dårlig', // Danish
+          'грустно', 'плохо', // Russian
+          'smutny', 'źle', // Polish
+          'triste', 'male', // Italian
+          'surullinen', 'huonosti', // Finnish
+          'verdrietig', 'slecht', // Dutch
+          'حزين', 'سيء' // Arabic
+        ];
+        
+        if (pattern.keywords.some(kw => negativeKeywords.some(neg => kw.includes(neg)))) {
+          return pattern;
+        }
+      }
+    }
+    
+    // THEN: Normal keyword matching
     for (const pattern of chatData.responsePatterns) {
       for (const keyword of pattern.keywords) {
         if (lowerText.includes(keyword)) {
