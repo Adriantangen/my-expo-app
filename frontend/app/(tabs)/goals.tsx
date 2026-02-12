@@ -285,10 +285,11 @@ export default function GoalsScreen() {
             
             // Show trophy notification
             setTimeout(() => {
+              const checkTrophyMsg = t('checkYourTrophyCollection') || 'Sjekk trofé-samlingen din!';
               if (Platform.OS === 'web') {
-                window.alert(`${milestone.title}\n\n${milestone.message}\n\nSjekk trofé-samlingen din!`);
+                window.alert(`${milestone.title}\n\n${milestone.message}\n\n${checkTrophyMsg}`);
               } else {
-                Alert.alert(milestone.title, `${milestone.message}\n\nSjekk trofé-samlingen din! 🏆`);
+                Alert.alert(milestone.title, `${milestone.message}\n\n${checkTrophyMsg} 🏆`);
               }
             }, 1500);
             
@@ -302,8 +303,9 @@ export default function GoalsScreen() {
   };
 
   const deleteGoal = async (goalId: string) => {
+    const confirmMsg = t('confirmDeleteGoal') || 'Er du sikker på at du vil slette dette målet?';
     if (Platform.OS === 'web') {
-      if (window.confirm('Er du sikker på at du vil slette dette målet?')) {
+      if (window.confirm(confirmMsg)) {
         await LocalStorage.deleteGoal(goalId);
         fetchGoals();
       }
