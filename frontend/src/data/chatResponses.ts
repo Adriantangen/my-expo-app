@@ -435,6 +435,108 @@ const nb: ChatResponsesType = {
         'Hvordan vet du når du trenger å være alene?',
       ],
     },
+    // SJALUSI
+    {
+      keywords: ['sjalu', 'sjalusi', 'misunnelig', 'misunnelse', 'sammenligner', 'andre har', 'urettferdig'],
+      responses: [
+        'Sjalusi er en følelse de fleste kjenner på. Den forteller oss noe om hva vi ønsker oss. 💙',
+        'Å sammenligne seg med andre er så naturlig, men det kan også være slitsomt. Du er på din egen reise.',
+        'Misunnelse kan være ubehagelig, men den kan også vise oss hva vi drømmer om.',
+        'Det er menneskelig å føle sjalusi. Prøv å se det som informasjon, ikke som en dom over deg selv.',
+        'Andres suksess tar ikke fra din verdi. Det er plass til alle.',
+      ],
+      reflectionQuestions: [
+        'Hva er det egentlig du ønsker deg som denne følelsen peker på?',
+        'Hvordan ville livet ditt sett ut hvis du hadde det de har?',
+        'Hva har du som andre kanskje misunner deg?',
+        'Hvordan kan du jobbe mot det du ønsker uten å sammenligne?',
+      ],
+    },
+    // SKYLD
+    {
+      keywords: ['skyld', 'skyldig', 'skyldfølelse', 'angrer', 'anger', 'burde', 'skulle ha', 'min feil', 'dårlig samvittighet'],
+      responses: [
+        'Skyldfølelse kan være så tung å bære. 💙 Men husk - vi gjør alle feil.',
+        'Anger viser at du har en god moral og bryr deg. Men ikke la den spise deg opp.',
+        'Det du føler skyld for - har du prøvd å tilgi deg selv for det?',
+        'Noen ganger er skyldfølelse berettiget, andre ganger er vi for strenge med oss selv.',
+        'Du kan ikke endre fortiden, men du kan velge hvordan du går videre.',
+      ],
+      reflectionQuestions: [
+        'Hva er det du føler skyld for?',
+        'Ville du dømt en venn like hardt for det samme?',
+        'Er det noe du kan gjøre for å rette opp situasjonen?',
+        'Hva ville det ta for deg å tilgi deg selv?',
+      ],
+    },
+    // SKUFFELSE
+    {
+      keywords: ['skuffet', 'skuffelse', 'nedtur', 'forventet', 'håpet', 'lei meg', 'skuffer', 'sviktet'],
+      responses: [
+        'Skuffelse er en av de tyngste følelsene. Det er greit å sørge over det som ikke ble som du håpet.',
+        'Når forventninger ikke innfris, gjør det vondt. Din skuffelse er helt forståelig. 💙',
+        'Det er tungt når ting ikke går som planlagt. Gi deg selv lov til å føle det.',
+        'Skuffelse viser at du hadde håp og drømmer. Det er ikke en svakhet.',
+        'Noen ganger svikter livet oss. Det er ok å være lei deg for det.',
+      ],
+      reflectionQuestions: [
+        'Hva hadde du håpet på som ikke skjedde?',
+        'Hvordan kan du bearbeide denne skuffelsen?',
+        'Er det noe positivt som kan komme ut av denne situasjonen?',
+        'Hva trenger du akkurat nå for å føle deg bedre?',
+      ],
+    },
+    // KJEDSOMHET
+    {
+      keywords: ['kjeder', 'kjedelig', 'kjedsomhet', 'ingenting å gjøre', 'rastløs', 'understimulert', 'mangler noe'],
+      responses: [
+        'Kjedsomhet kan faktisk være et signal om at du trenger noe nytt eller meningsfullt.',
+        'Rastløshet og kjedsomhet kan være ubehagelig, men de kan også drive oss mot forandring.',
+        'Noen ganger trenger hjernen bare en pause. Andre ganger søker den stimulering. Hva tror du det er?',
+        'Kjedsomhet er ikke nødvendigvis noe negativt - det kan være plass til kreativitet å vokse.',
+        'Det er interessant hvordan kjedsomhet kan føles så ubehagelig. Hva tror du du egentlig søker?',
+      ],
+      reflectionQuestions: [
+        'Hva ville du gjort hvis du kunne gjøre hva som helst akkurat nå?',
+        'Er det noe du har lyst til å prøve som du har utsatt?',
+        'Hva gir deg vanligvis følelsen av mening og engasjement?',
+        'Savner du noe spesielt i hverdagen?',
+      ],
+    },
+    // NERVØS/SPENT
+    {
+      keywords: ['nervøs', 'spent', 'gruer', 'bekymret for', 'redd for', 'sommerfugler', 'anspent', 'urolig'],
+      responses: [
+        'Nervøsitet før noe viktig er helt normalt. Det viser at du bryr deg om utfallet. 💙',
+        'Å være spent kan være både ubehagelig og spennende på samme tid.',
+        'Kroppen din forbereder seg på noe viktig. Det er naturens måte å gjøre deg klar.',
+        'De fleste føler nervøsitet i viktige situasjoner. Du er ikke alene om dette.',
+        'Litt nervøsitet kan faktisk hjelpe deg å prestere bedre. Det er kroppen din som skjerper seg.',
+      ],
+      reflectionQuestions: [
+        'Hva er det du er nervøs for?',
+        'Hva er det verste som kan skje, realistisk sett?',
+        'Hvordan har du håndtert lignende situasjoner før?',
+        'Hva kan du gjøre for å føle deg mer forberedt?',
+      ],
+    },
+    // OVERVELDET
+    {
+      keywords: ['overveldet', 'for mye', 'klarer ikke', 'drukner', 'kaos', 'mye på en gang', 'vet ikke hvor jeg skal begynne'],
+      responses: [
+        'Å føle seg overveldet er utmattende. Du trenger ikke takle alt på en gang. 💙',
+        'Når alt føles som for mye, er det greit å ta en ting av gangen.',
+        'Noen ganger må vi bare stoppe opp og puste. Hva er det viktigste akkurat nå?',
+        'Du gjør så godt du kan. Det er nok. Vær snill med deg selv.',
+        'Overveldethet er et signal om at du trenger støtte eller pause. Hør på det.',
+      ],
+      reflectionQuestions: [
+        'Hva er den ene tingen du kan fokusere på akkurat nå?',
+        'Er det noe du kan delegere eller utsette?',
+        'Hvem kan hjelpe deg med noe av dette?',
+        'Hva ville du sagt til en venn som følte det samme?',
+      ],
+    },
     // BRA DAG / GLAD
     {
       keywords: ['bra', 'fint', 'glad', 'lykkelig', 'fornøyd', 'god dag', 'fantastisk', 'topp', 'strålende', 'super'],
