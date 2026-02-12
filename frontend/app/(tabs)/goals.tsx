@@ -54,15 +54,16 @@ const QUICK_DURATION_OPTIONS = [
 ];
 
 // Celebratory messages when completing goals
-const CELEBRATION_MESSAGES = [
-  { emoji: '🎉', title: 'Fantastisk!', message: 'Du har gjort det! Det er ikke lite å fullføre et mål. Ta deg tid til å feire denne seieren!' },
-  { emoji: '🌟', title: 'Strålende!', message: 'Du beviser gang på gang at du kan oppnå det du setter deg fore. Fortsett slik!' },
-  { emoji: '🏆', title: 'Du er en vinner!', message: 'Å fullføre mål krever utholdenhet og besluttsomhet. Du har begge deler!' },
-  { emoji: '💪', title: 'Imponerende!', message: 'Hver gang du fullfører et mål, bygger du opp troen på deg selv. Flott jobbet!' },
-  { emoji: '🚀', title: 'Du tar av!', message: 'Dette viser at du har det som trengs. Neste mål venter - du klarer det også!' },
-  { emoji: '✨', title: 'Magisk!', message: 'Du har transformert en drøm til virkelighet. Det er virkelig noe å være stolt av!' },
-  { emoji: '🎯', title: 'Blink!', message: 'Nok et mål i boks! Din målrettethet er inspirerende. Hva blir neste eventyr?' },
-  { emoji: '🌈', title: 'Nydelig!', message: 'Du har bevist at du kan sette deg mål og faktisk nå dem. Det er en superkraft!' },
+// Celebratory messages when completing goals - uses translation keys
+const CELEBRATION_MESSAGES_KEYS = [
+  { emoji: '🎉', titleKey: 'celebrationFantastic', messageKey: 'celebrationFantasticMsg' },
+  { emoji: '🌟', titleKey: 'celebrationBrilliant', messageKey: 'celebrationBrilliantMsg' },
+  { emoji: '🏆', titleKey: 'celebrationWinner', messageKey: 'celebrationWinnerMsg' },
+  { emoji: '💪', titleKey: 'celebrationImpressive', messageKey: 'celebrationImpressiveMsg' },
+  { emoji: '🚀', titleKey: 'celebrationTakingOff', messageKey: 'celebrationTakingOffMsg' },
+  { emoji: '✨', titleKey: 'celebrationMagical', messageKey: 'celebrationMagicalMsg' },
+  { emoji: '🎯', titleKey: 'celebrationBullseye', messageKey: 'celebrationBullseyeMsg' },
+  { emoji: '🌈', titleKey: 'celebrationBeautiful', messageKey: 'celebrationBeautifulMsg' },
 ];
 
 // Category-specific celebration messages
