@@ -267,6 +267,23 @@ const en: ChatResponsesType = {
     'better off dead', 'no one cares', 'want to hurt myself', 'self harm',
   ],
   responsePatterns: [
+    // EMPATHETIC RESPONSES (user expressing support/understanding)
+    {
+      keywords: ['i am here for you', 'here for you', 'i understand', 'i would listen', 'i would say', 'would tell them', 'tell them that', 'say that', 'be there for', 'support them', 'hug them', 'comfort them', 'listen to them'],
+      responses: [
+        'That\'s a beautiful response. 💙 The fact that you would offer that kind of support shows real empathy.',
+        'What a caring thing to say. You clearly understand how much it means to feel heard.',
+        'That\'s exactly what someone struggling needs to hear. You have a kind heart. 💙',
+        'Being there for someone is one of the most powerful gifts we can give. You get that.',
+        'That shows real emotional intelligence. The world needs more people like you.',
+        'Your compassion shines through. How does it feel to imagine being that support for someone?',
+      ],
+      reflectionQuestions: [
+        'Do you have someone who offers you that same kind of support?',
+        'What makes you feel supported when you\'re going through a hard time?',
+        'How do you feel when someone is truly there for you?',
+      ],
+    },
     // GREETINGS
     {
       keywords: ['hi', 'hello', 'hey', 'good morning', 'good evening', 'good day', 'howdy', 'sup', 'yo', 'hiya'],
