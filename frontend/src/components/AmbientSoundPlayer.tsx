@@ -286,9 +286,9 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
                       styles.soundName,
                       currentTrack === track.id && styles.soundNameActive
                     ]}>
-                      {track.name}
+                      {t(track.nameKey)}
                     </Text>
-                    <Text style={styles.soundDescription}>{track.description}</Text>
+                    <Text style={styles.soundDescription}>{t(track.descriptionKey)}</Text>
                   </View>
                   {isLoading && currentTrack === track.id ? (
                     <Text style={styles.loadingText}>...</Text>
