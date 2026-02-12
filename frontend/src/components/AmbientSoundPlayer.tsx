@@ -309,7 +309,7 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
               style={styles.closeButton}
               onPress={() => setModalVisible(false)}
             >
-              <Text style={styles.closeButtonText}>Lukk</Text>
+              <Text style={styles.closeButtonText}>{t('close') || 'Lukk'}</Text>
             </TouchableOpacity>
           </View>
         </TouchableOpacity>
