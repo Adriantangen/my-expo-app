@@ -384,6 +384,24 @@ const en: ChatResponsesType = {
         'What\'s stopping you from reaching out to someone?',
       ],
     },
+    // NO ONE TO TALK TO (response to questions)
+    {
+      keywords: ['no', 'not really', 'have no one', 'no one to talk to', 'nobody to talk to', 'not anyone', 'unfortunately not', 'no i don\'t', 'nope', 'nobody'],
+      responses: [
+        'Having someone to share your thoughts with can really lighten the load. 💙 Even if you don\'t have that right now, I\'m here for you.',
+        'It can be tough not having anyone to talk to. But remember - opening up to someone can be the start of a connection.',
+        'I understand. Feeling like you have no one to talk to is hard. You know you can talk to me about anything, right? 💙',
+        'Thank you for being honest. It takes courage to admit that. Perhaps there are communities or groups where you could meet like-minded people?',
+        'That\'s tough. Everyone deserves someone to share their thoughts with. I\'m here to listen, whatever you have on your mind.',
+        'Talking to someone - even a stranger - can lighten the burden. You\'ve taken an important step by sharing this with me. 💙',
+      ],
+      reflectionQuestions: [
+        'What would you want to share with someone if you had the chance?',
+        'Are there any situations where you could more easily meet new people?',
+        'What\'s holding you back from reaching out to someone?',
+        'How would it feel to have someone to talk to regularly?',
+      ],
+    },
     // GOOD DAY / HAPPY
     {
       keywords: ['good', 'great', 'happy', 'wonderful', 'fantastic', 'amazing', 'excellent', 'fine', 'awesome', 'brilliant'],
