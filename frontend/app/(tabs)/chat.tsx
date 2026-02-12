@@ -882,10 +882,12 @@ export default function ChatScreen() {
   const [userMessageCount, setUserMessageCount] = useState(0);
   const [hasOfferedBreak, setHasOfferedBreak] = useState(false);
   
-  // Get chat responses for current language
-  const chatData = getChatResponses(i18n.language);
+  // Get chat responses for current language - use useMemo to update when language changes
+  const chatData = useMemo(() => {
+    return getChatResponses(i18n.language);
+  }, [i18n.language]);
 
-  // Initialize welcome message with translation
+  // Initialize welcome message with translation - also update when language changes
   useEffect(() => {
     const welcomeMsg: Message = {
       id: 'welcome',
@@ -894,7 +896,10 @@ export default function ChatScreen() {
       timestamp: new Date(),
     };
     setMessages([welcomeMsg]);
-  }, [t]);
+    // Reset conversation state when language changes
+    setUserMessageCount(0);
+    setHasOfferedBreak(false);
+  }, [t, i18n.language]);
 
   // Auto-scroll til bunnen når nye meldinger kommer
   useEffect(() => {
