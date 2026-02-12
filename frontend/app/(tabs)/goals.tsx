@@ -98,6 +98,27 @@ export default function GoalsScreen() {
   const [isLoading, setIsLoading] = useState(false);
   const [showAddModal, setShowAddModal] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+
+  // Helper function to get random celebration with translations
+  const getRandomCelebration = (category?: string): { emoji: string; title: string; message: string; categoryMessage?: string } => {
+    const randomIndex = Math.floor(Math.random() * CELEBRATION_MESSAGES_KEYS.length);
+    const celebrationKeys = CELEBRATION_MESSAGES_KEYS[randomIndex];
+    
+    const celebration = {
+      emoji: celebrationKeys.emoji,
+      title: t(celebrationKeys.titleKey),
+      message: t(celebrationKeys.messageKey),
+    };
+    
+    let categoryMessage: string | undefined;
+    if (category && CATEGORY_CELEBRATIONS_KEYS[category]) {
+      const categoryMessageKeys = CATEGORY_CELEBRATIONS_KEYS[category];
+      const randomCatKey = categoryMessageKeys[Math.floor(Math.random() * categoryMessageKeys.length)];
+      categoryMessage = t(randomCatKey);
+    }
+    
+    return { ...celebration, categoryMessage };
+  };
   const [newGoalTitle, setNewGoalTitle] = useState('');
   const [newGoalDescription, setNewGoalDescription] = useState('');
   const [newGoalDuration, setNewGoalDuration] = useState<string | null>(null);
