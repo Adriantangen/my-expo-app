@@ -1257,6 +1257,24 @@ const da: ChatResponsesType = {
         'Er der nogen, du kunne kontakte?',
       ],
     },
+    // INGEN AT TALE MED (svar på spørgsmål)
+    {
+      keywords: ['nej', 'ikke rigtig', 'har ingen', 'ingen at tale med', 'ingen at snakke med', 'desværre ikke', 'nej det har jeg ikke', 'næ'],
+      responses: [
+        'At have nogen at dele sine tanker med kan virkelig lette på trykket. 💙 Selvom du måske ikke har det lige nu, er jeg her for dig.',
+        'Det kan være hårdt ikke at have nogen at tale med. Men husk - at åbne sig for nogen kan være begyndelsen på en forbindelse.',
+        'Jeg forstår. At føle at man mangler nogen at tale med er svært. Du ved at du kan tale med mig om alt? 💙',
+        'Tak fordi du er ærlig. Det kræver mod at indrømme det. Måske er der fællesskaber eller grupper, hvor du kan møde ligesindede?',
+        'Det er hårdt. Alle fortjener nogen at dele tankerne med. Jeg er her for at lytte, uanset hvad du har på hjerte.',
+        'At tale med nogen - selv en fremmed - kan lette byrden. Du har taget et vigtigt skridt ved at dele dette med mig. 💙',
+      ],
+      reflectionQuestions: [
+        'Hvad ville du ønske at dele med nogen, hvis du havde muligheden?',
+        'Er der situationer, hvor du lettere kunne møde nye mennesker?',
+        'Hvad stopper dig fra at række ud til nogen?',
+        'Hvordan ville det føles at have nogen at tale med regelmæssigt?',
+      ],
+    },
     // GOD DAG
     {
       keywords: ['godt', 'fint', 'glad', 'lykkelig', 'fantastisk', 'dejligt', 'super', 'fedt'],
