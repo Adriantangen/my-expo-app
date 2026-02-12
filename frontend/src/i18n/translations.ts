@@ -802,6 +802,7 @@ export const translations = {
     
     // Background music
     chooseBackgroundMusic: "Velg bakgrunnsmusikk",
+    calmMusicForReflection: "Rolig musikk mens du reflekterer",
     rain: "Regn",
     ocean: "Hav",
     forest: "Skog",
