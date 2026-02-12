@@ -1091,6 +1091,24 @@ const sv: ChatResponsesType = {
         'Finns det någon du kunde kontakta?',
       ],
     },
+    // INGEN ATT PRATA MED (svar på frågor)
+    {
+      keywords: ['nej', 'inte egentligen', 'har ingen', 'ingen att prata med', 'ingen att snacka med', 'tyvärr inte', 'nej det har jag inte', 'nä'],
+      responses: [
+        'Att ha någon att dela sina tankar med kan verkligen lätta på trycket. 💙 Även om du kanske inte har det just nu, finns jag här för dig.',
+        'Det kan vara tungt att inte ha någon att prata med. Men kom ihåg - att öppna sig för någon kan vara början på en kontakt.',
+        'Jag förstår. Att känna att man saknar någon att prata med är svårt. Du vet att du kan prata med mig om allt? 💙',
+        'Tack för att du är ärlig. Det krävs mod att erkänna det. Kanske finns det gemenskaper eller grupper där du kan träffa likasinnade?',
+        'Det är tufft. Alla förtjänar någon att dela tankarna med. Jag är här för att lyssna, oavsett vad du har på hjärtat.',
+        'Att prata med någon - även en främling - kan lätta bördan. Du har tagit ett viktigt steg genom att dela detta med mig. 💙',
+      ],
+      reflectionQuestions: [
+        'Vad skulle du vilja dela med någon om du hade möjligheten?',
+        'Finns det situationer där du lättare kunde träffa nya människor?',
+        'Vad hindrar dig från att nå ut till någon?',
+        'Hur skulle det kännas att ha någon att prata med regelbundet?',
+      ],
+    },
     // BRA DAG
     {
       keywords: ['bra', 'toppen', 'glad', 'lycklig', 'fantastiskt', 'underbart', 'jättebra', 'super'],
