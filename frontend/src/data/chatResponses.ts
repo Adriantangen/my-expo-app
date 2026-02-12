@@ -775,6 +775,24 @@ const fr: ChatResponsesType = {
         'Y a-t-il quelqu\'un que tu pourrais contacter ?',
       ],
     },
+    // PERSONNE À QUI PARLER (réponse aux questions)
+    {
+      keywords: ['non', 'pas vraiment', 'personne à qui parler', 'je n\'ai personne', 'malheureusement non', 'non je n\'ai pas', 'non pas'],
+      responses: [
+        'Avoir quelqu\'un avec qui partager ses pensées peut vraiment alléger le fardeau. 💙 Même si tu n\'as pas ça en ce moment, je suis là pour toi.',
+        'C\'est difficile de n\'avoir personne à qui parler. Mais souviens-toi - s\'ouvrir à quelqu\'un peut être le début d\'une connexion.',
+        'Je comprends. Se sentir sans personne à qui parler est difficile. Tu sais que tu peux me parler de tout, n\'est-ce pas ? 💙',
+        'Merci d\'être honnête. Il faut du courage pour l\'admettre. Peut-être y a-t-il des communautés ou groupes où tu pourrais rencontrer des gens ?',
+        'C\'est dur. Tout le monde mérite quelqu\'un avec qui partager ses pensées. Je suis là pour t\'écouter.',
+        'Parler à quelqu\'un - même un inconnu - peut alléger le poids. Tu as fait un pas important en partageant cela avec moi. 💙',
+      ],
+      reflectionQuestions: [
+        'Qu\'est-ce que tu aimerais partager avec quelqu\'un si tu en avais l\'occasion ?',
+        'Y a-t-il des situations où tu pourrais plus facilement rencontrer de nouvelles personnes ?',
+        'Qu\'est-ce qui te retient de contacter quelqu\'un ?',
+        'Comment te sentirais-tu d\'avoir quelqu\'un à qui parler régulièrement ?',
+      ],
+    },
     // BONNE JOURNÉE
     {
       keywords: ['bien', 'super', 'content', 'heureux', 'fantastique', 'génial', 'excellent', 'formidable'],
