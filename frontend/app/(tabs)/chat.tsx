@@ -70,9 +70,17 @@ export default function ChatScreen() {
   const sendMessage = async () => {
     if (!inputText.trim() || isLoading) return;
 
+    const trimmedInput = inputText.trim();
+    
+    // Check for crisis keywords before sending
+    if (containsCrisisKeywords(trimmedInput)) {
+      setShowCrisisModal(true);
+      // Don't return - still allow the message to be sent after user sees modal
+    }
+
     const userMessage: Message = {
       id: `user_${Date.now()}`,
-      text: inputText.trim(),
+      text: trimmedInput,
       isUser: true,
       timestamp: new Date(),
     };
