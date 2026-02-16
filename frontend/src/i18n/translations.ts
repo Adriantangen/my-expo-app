@@ -4376,6 +4376,7 @@ export const translations = {
     
     // Additional keys for German
     diary: "Tagebuch",
+    writeNewEntry: "Neuen Eintrag schreiben",
     allYourReflections: "Alle deine Reflexionen",
     noDiaryEntries: "Noch keine Einträge",
     goals: "Ziele",
@@ -5552,6 +5553,7 @@ export const translations = {
     
     // Additional French translations
     diary: "Journal",
+    writeNewEntry: "Écrire une nouvelle entrée",
     allYourReflections: "Toutes vos réflexions",
     noDiaryEntries: "Pas encore d'entrées",
     goals: "Objectifs",
@@ -6551,6 +6553,7 @@ export const translations = {
     life: "Vida",
     chat: "Chat",
     diary: "Diario",
+    writeNewEntry: "Escribir nueva entrada",
     goals: "Metas",
     myGoals: "Mis Metas",
     myBadges: "Mis Insignias",
@@ -7642,6 +7645,7 @@ export const translations = {
     life: "Жизнь",
     chat: "Чат",
     diary: "Дневник",
+    writeNewEntry: "Написать новую запись",
     goals: "Цели",
     myGoals: "Мои цели",
     myBadges: "Мои значки",
