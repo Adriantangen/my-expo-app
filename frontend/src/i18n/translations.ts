@@ -18,6 +18,7 @@ export const translations = {
     
     // Diary - redesigned
     diary: "Dagbok",
+    writeNewEntry: "Skriv ny innføring",
     myDiary: "Min dagbok",
     diaryWelcome: "Dine tanker, dine øyeblikk",
     allYourReflections: "Alle dine refleksjoner",
