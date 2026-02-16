@@ -97,8 +97,12 @@ export default function ChatScreen() {
     setIsLoading(true);
 
     try {
-      // Hent auth token
-      const token = await AsyncStorage.getItem('@mindary_auth_token');
+      // Hent auth token - bruker samme nøkkel som AuthContext
+      const token = await AsyncStorage.getItem('session_token');
+      
+      if (!token) {
+        throw new Error('Not authenticated');
+      }
       
       // Bygg conversation history for kontekst (siste 10 meldinger)
       const recentHistory = newMessages.slice(-10).map(m => ({
@@ -110,7 +114,7 @@ export default function ChatScreen() {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          ...(token ? { 'Authorization': `Bearer ${token}` } : {}),
+          'Authorization': `Bearer ${token}`,
         },
         body: JSON.stringify({
           message: userMessage.text,
