@@ -937,7 +937,7 @@ export const translations = {
         { heading: "🌱 Slik bygger du selvfølelse", text: "• Snakk til deg selv som til en god venn\n• Anerkjenn prestasjoner - også de små\n• Sett grenser - det er lov å si nei\n• Lær av feil i stedet for å dømme deg selv\n• Omgi deg med mennesker som heier på deg\n• Øv på å si \"jeg er god nok\" - selv når det føles rart\n\nDin verdi er ikke avhengig av prestasjoner eller andres mening. Å bygge selvfølelse tar tid - små steg fører til store forandringer." }
       ]
     },
-    copingContent: {
+    copingContent: [
         { heading: "📖 Hva er mestring?", text: "Mestring handler om hvordan du håndterer stress, utfordringer og vanskelige følelser. Gode mestringsstrategier er verktøy du kan bruke når livet blir vanskelig.\n\nMestring handler ikke om å unngå vanskelige følelser, men om å håndtere dem på en måte som ikke skader deg. Jo flere verktøy du har, desto bedre rustet er du." },
         { heading: "🎯 Problemfokusert mestring", text: "Handler om å løse selve problemet. Best når du kan påvirke situasjonen.\n\n• Identifisere problemet tydelig\n• Søke informasjon og råd\n• Lage en konkret plan\n• Ta tak i situasjonen steg for steg\n• Be om praktisk hjelp\n\nEksempel: Hvis du er stresset over en eksamen, kan du lage en leseplan, søke hjelp fra lærer, eller danne en kollokviegruppe." },
         { heading: "💚 Emosjonsfokusert mestring", text: "Handler om å håndtere følelsene når situasjonen er utenfor din kontroll.\n\n• Snakke med noen du stoler på\n• Akseptere det du ikke kan endre\n• Pusteteknikker og avspenning\n• Finne mening i situasjonen\n• Uttrykke følelser kreativt\n\nEksempel: Ved sorg eller tap kan du ikke endre situasjonen, men du kan bearbeide følelsene gjennom å snakke om det, skrive dagbok, eller søke støtte." },
@@ -946,7 +946,7 @@ export const translations = {
         { heading: "🌬️ Pusteteknikk 4-7-8", text: "Pusten er din raskeste vei til ro:\n\n1. Pust inn gjennom nesen i 4 sekunder\n2. Hold pusten i 7 sekunder\n3. Pust ut gjennom munnen i 8 sekunder\n4. Gjenta 4 ganger\n\nDette aktiverer kroppens avslapningsrespons og demper stresshormonene." }
       ]
     },
-    thoughtPatternsContent: {
+    thoughtPatternsContent: [
         { heading: "📖 Hva er tankemønstre?", text: "Tankemønstre er automatiske måter du tolker det som skjer rundt deg. Vi tenker tusenvis av tanker hver dag, og mange skjer helt automatisk.\n\nNoen tankemønstre er hjelpsomme, mens andre er \"tankefeller\" som forsterker vonde følelser. Det fine er at tankemønstre kan endres når du blir bevisst på dem." },
         { heading: "🔄 Tanker påvirker følelser", text: "Samme situasjon kan gi helt ulike følelser avhengig av hvordan du tenker:\n\nEn venn svarer ikke på meldingen:\n• \"Hun er sikkert opptatt\" → Rolig, venter tålmodig\n• \"Hun liker meg ikke lenger\" → Trist, sender flere meldinger\n\nDet er ikke situasjonen i seg selv, men tolkningen din som skaper følelsen." },
         { heading: "⚠️ Vanlige tankefeller", text: "• Svart-hvitt tenkning: \"Hvis ikke perfekt, så mislykket\"\n• Katastrofetenkning: \"Dette kommer garantert til å gå galt\"\n• Tankelesning: \"Hun liker meg nok ikke\" (uten bevis)\n• Overgeneralisering: \"Jeg mislykkes alltid\"\n• Emosjonell resonnering: \"Jeg føler meg dum, så jeg er dum\"\n• \"Bør\"-tanker: \"Jeg burde klare dette uten hjelp\"" },
