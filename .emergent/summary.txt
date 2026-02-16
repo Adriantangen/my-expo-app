@@ -1,59 +1,53 @@
 <analysis>
-**original_problem_statement**: The user wants to translate their Norwegian mental health and reflection application, Mindary, into all 13 supported languages. This involves translating all UI elements and dynamic content. Throughout the process, the user has provided iterative feedback to fix bugs and improve the core chat feature. The most recent and significant request is to completely redesign the chat from a free-text input system to a guided, button-based conversational flow. A long-standing issue with Biometric Login (Face ID) also remains to be addressed.
+
+**original_problem_statement**: The user initially wanted to enhance a button-based chat in their Norwegian mental health app, Mindary. This evolved into a request to completely replace the button-based system with a real-time AI chat. The user specified the AI should be Claude Sonnet, should not permanently store chat history, and must include a critical safety feature to detect crisis-related language (e.g., suicide) and display a help-line popup. A long-standing issue with Biometric Login (Face ID) also remains unaddressed.
 
 **PRODUCT REQUIREMENTS**:
--   Translate all UI elements and dynamic content into 13 languages.
--   Fix a bug in the chat response logic causing incorrect replies to negative user input. (FIXED)
--   Improve chat logic to handle specific user responses and topics contextually. (DONE)
--   Implement a feature to gracefully conclude the chat after a certain number of messages. (DONE)
--   Fix a bug where the chat did not update its language when the user changed it in settings. (FIXED)
--   **Redesign the chat feature from a free-text input to a structured, button-based guided conversation.** (IN PROGRESS)
--   Address a long-standing issue with Biometric Login (Face ID) not working.
+-   Replace the existing button-based chat with a free-text AI-powered chat.
+-   The AI model must be Claude Sonnet.
+-   The chat must be anonymous and not require user login.
+-   Chat history must NOT be saved permanently. It should only exist for the duration of a single session to provide conversational context, and be cleared when the app is closed or the user navigates away.
+-   Implement a crisis detection system:
+    -   If the user's message contains keywords related to self-harm or suicide, a modal must pop up with information for a help hotline.
+    -   The AI's system prompt must be updated to explicitly forbid it from giving diagnoses, therapy, or advice on critical topics, and to state its limitations clearly.
+-   Fix the UI bug causing a blue outline to appear on the chat input field. (FIXED)
+-   Improve the AI's Norwegian to avoid anglicisms. (FIXED)
+-   Fix the Biometric Login (Face ID) feature. (NOT STARTED)
 
 **User's preferred language**: Norwegian. The next agent MUST respond in Norwegian.
 
 **what currently exists?**
-The application is largely translated. The agent has performed two major translation tasks:
-1.  Completed all missing translations for the Goals screen across 11 languages.
-2.  Expanded the chat response patterns in  with dozens of new topics (friendship, family, work, sleep, health) and emotions (jealousy, guilt, etc.) and translated them across all 13 languages.
-
-The agent has also iteratively fixed numerous bugs and implemented feature requests for the free-text chat, including:
--   Correctly interpreting negative sentences (e.g., not good).
--   Prioritizing specific response patterns to avoid incorrect replies (e.g., responding to empathetic statements as greetings).
--   Adding a soft conclusion flow that asks the user if they want to end the chat.
--   Fixing a critical bug where the chat's language did not update when changed in the app settings.
-
-However, based on the user's latest request, the entire free-text chat implementation is now being replaced.
+The application now features a fully functional, real-time AI chat screen that has replaced the previous button-based system. This chat is powered by the Claude Sonnet model via an anonymous backend endpoint. It correctly maintains conversational context within a single session without saving history permanently. Several UI and AI-response quality-of-life improvements have been implemented, such as fixing UI display bugs and refining the AI's system prompt for better language and safety. The foundation for a crisis-detection modal has been added to the UI, but it is not yet functional.
 
 **Last working item**:
--   **Last item agent was working**: Redesigning the chat screen () to be a button-based, guided conversation instead of a free-text input. The agent has just overwritten the file with a new template to begin this implementation.
+-   **Last item agent was working**: Implementing a crisis detection modal in . The agent added the  component, the state to control its visibility (), and a basic keyword-checking function (). However, the logic to trigger the modal from the  function is not yet implemented, and the modal's content is placeholder text that needs to be internationalized.
 -   **Status**: IN PROGRESS
 -   **Agent Testing Done**: N
--   **Which testing method agent to use?**: Frontend testing agent. Once the new button-based UI and logic are implemented, the testing agent should be used to verify the conversation flows correctly. Manual testing by the user will also be crucial.
+-   **Which testing method agent to use?**: Manual testing by curl to the anonymous chat endpoint is sufficient for the backend. The frontend requires visual verification, so the screenshot tool should be used once the modal is wired up.
 -   **User Testing Done**: N
 
 **All Pending/In progress Issue list**:
--   Issue 1: Implement Button-Based Chat (P0)
+-   Issue 1: Complete Crisis Detection Feature (P0)
 -   Issue 2: Biometric Login (Face ID) is not working (P1)
 
 **Issues Detail**:
--   **Issue 1: Implement Button-Based Chat**
-    -   **Description**: The user requested to change the chat from free-text to a guided flow using buttons. For example, the chat starts with a greeting and presents mood-based buttons (Fantastic, Good, Okay, Bad). The conversation should then branch based on the user's selections.
-    -   **Attempted fixes**: The agent started by overwriting  with a new structure. The actual implementation of the conversation tree, state management, and UI components has not yet begun.
+-   **Issue 1: Complete Crisis Detection Feature**
+    -   **Attempted fixes**: The agent has already added the  component, its controlling state (), and a helper function  to .
     -   **Next debug checklist**:
-        1.  Define a new data structure (likely in a new file or in  itself) to represent the conversation tree (nodes, questions, button options, and links to next nodes).
-        2.  Implement the UI in  to render the current message and a list of buttons based on the current state in the conversation tree.
-        3.  Manage the chat state (current position in the tree, message history).
-        4.  Create new translation keys in  for all the new questions and button texts.
-        5.  Populate the translations for all 13 languages.
-    -   **Why fix this issue and what will be achieved with the fix?**: This is a direct and major feature request from the user to improve the core user experience of the chat, making it more guided and structured.
+        1.  In , modify the  function to call  on the user's input.
+        2.  If the function returns true, set  to display the modal instead of sending the message to the AI.
+        3.  Create new translation keys in  for the title, body, and button text of the crisis modal.
+        4.  Populate these translations for all 13 supported languages.
+        5.  Update the  component to use these new translation keys.
+        6.  Update the AI system prompt in  to ensure the AI's response is appropriate if such a topic arises.
+    -   **Why fix this issue and what will be achieved with the fix?**: This is a critical safety feature for a mental health application, as requested by the user.
     -   **Status**: IN PROGRESS
     -   **Is recurring issue?**: N
-    -   **Should Test frontend/backend/both after fix?**: Frontend.
+    -   **Should Test frontend/backend/both after fix?**: Both. Backend for the prompt change, frontend for the modal display.
     -   **Blocked on other issue**: None.
 
 -   **Issue 2: Biometric Login (Face ID) is not working**
-    -   **Attempted fixes**: None in this session. This is a long-standing issue from previous forks.
+    -   **Attempted fixes**: None in this session. This is a long-standing issue.
     -   **Next debug checklist**: Review  and . Add  statements around  API calls to trace the execution flow and identify where the failure occurs.
     -   **Why fix this issue and what will be achieved with the fix?**: This is a core convenience and security feature that is currently broken.
     -   **Status**: NOT STARTED
@@ -62,29 +56,29 @@ However, based on the user's latest request, the entire free-text chat implement
     -   **Blocked on other issue**: None.
 
 **In progress Task List**:
--   **Task 1: Build the Button-Based Chat (P0)**
-    -   **Where to resume**: . The file is a fresh slate. The agent needs to design and implement the entire component, including state management for the conversation flow and the UI for displaying messages and buttons.
-    -   **What will be achieved with this?**: Fulfills the user's latest and most significant feature request, fundamentally changing the chat interaction model.
+-   **Task 1: Build out the Crisis Detection Modal (P0)**
+    -   **Where to resume**: .
+    -   **What will be achieved with this?**: Implements a critical, user-requested safety feature.
     -   **Status**: IN PROGRESS
-    -   **Should Test frontend/backend/both after fix?**: Frontend.
+    -   **Should Test frontend/backend/both after fix?**: Both.
     -   **Blocked on something**: None.
 
 **Upcoming and Future Tasks**
 -   **Future Tasks**:
-    -   **(P1) Fix Biometric Login**: Address the long-standing Face ID issue.
-    -   **(P2) Refine Backup/Restore Flow**: Improve the current text-paste solution for backups (from initial handoff).
+    -   **(P1) Fix Biometric Login**: Address the long-standing Face ID issue in .
 
 **Completed work in this session**
--   List of all completed tasks with file and method name:
-    -   **Chat Logic Overhaul**: Iteratively fixed multiple bugs and added features to the (now deprecated) free-text chat in  and . This included:
-        -   Fixing negative sentiment detection.
-        -   Fixing incorrect response priority.
-        -   Adding an auto-conclusion feature with a soft exit prompt.
-        -   Fixing a bug where chat language didn't update on change by using  in .
-    -   **Massive Content Translation**:
-        -   Translated all Goals screen UI and content into 11 missing languages in .
-        -   Translated dozens of new chat response patterns (for topics like friendship, family, health, etc.) into all 13 languages in .
-    -   **Bug Fix**: Fixed an issue where background music titles were not displaying by using translation keys in .
+-   **Full Chat System Replacement**: The entire button-based chat was replaced with a free-text AI chat.
+-   **AI Chat Implementation (Claude Sonnet)**:
+    -   A new anonymous backend endpoint  was created in .
+    -   The backend was configured to use the  model via .
+    -   The frontend  was completely rewritten to support a free-text, real-time AI conversation.
+-   **Ephemeral Chat History**: Implemented logic to pass conversation history to the AI for in-session context while ensuring no history is permanently saved, per user requirements.
+-   **Authentication Bypass**: Diagnosed a complex authentication issue (mismatched Auth providers) and implemented a workaround by creating an anonymous chat endpoint, making the feature accessible without login.
+-   **UI/UX Fixes**:
+    -   Fixed a bug causing a blue outline on the text input field by adding .
+    -   Fixed the styling of the send button.
+-   **AI Prompt Engineering**: Updated the system prompt in  to improve the AI's Norwegian and set conversational boundaries.
 
 **Earlier issues found/mentioned but not fixed**
 -   **Issue 1: Biometric Login Not Working**: This is a known, unresolved issue from previous forks. See All Pending/In progress Issue list for details.
@@ -98,59 +92,62 @@ However, based on the user's latest request, the entire free-text chat implement
 
 
 **Key Technical Concepts**
--   **i18n with **: The core library for localization.
--   **React State Management (, )**: Used to fix the language-switching bug and will be critical for managing the state of the new button-based conversation tree.
--   **Component Redesign/Refactoring**: The current task involves a complete rewrite of a core feature (), moving from one interaction paradigm (free-text) to another (button-driven).
+-   **AI Integration**: Using  to connect to Anthropic's Claude Sonnet model.
+-   **Backend API**: FastAPI endpoint that acts as a proxy to the AI service.
+-   **Frontend State Management**: Using  and  in React to manage the chat messages, loading state, and ephemeral conversation history.
+-   **Component-Based UI**: A complete rewrite of a core screen () using React Native components.
+-   **Internationalization (i18n)**: Using  to manage UI text. New keys are needed for the crisis modal.
+-   **Problem Solving**: Diagnosed a complex auth issue and implemented a successful workaround (anonymous endpoint) to unblock progress.
 
 **key DB schema**
--   No DB schema changes in this session.
+-   No database interactions are used for the chat feature.
 
 **All files of reference**
--   : **The current focus file.** It has been wiped and needs to be completely rebuilt to support a button-based conversation.
--   : Needs to be updated with new keys for the new chat UI.
--   : The data source for the old chat. The agent might decide to create a new data structure for the button-based chat or adapt this one.
+-   : The primary file for the current task. Needs to be completed to make the crisis modal functional.
+-   : The backend logic for the chat. The system prompt may need further refinement.
+-   : The central translation file. Must be updated with text for the crisis modal.
 
 **Critical Info for New Agent**
--   **Your immediate and highest-priority task is to build the new button-based chat feature.** The user has explicitly requested a complete redesign of the chat. The previous free-text implementation, despite many improvements, is now obsolete.
--   Start by designing a data structure for the conversation tree in  or a new data file. This structure should define the flow, questions, and button options.
--   Implement the new UI in .
--   All new text for the chat must be added to  and translated.
--   The long-standing Biometric Login bug is still pending but should only be addressed after making significant progress on the chat redesign.
--   **Communicate in Norwegian**: The user's preferred language is Norwegian.
+-   **Your immediate task is to complete the crisis detection modal.** This is a critical safety feature and the user's latest request. You must wire up the detection logic in  and add translations for the modal's content.
+-   The chat is intentionally **anonymous and stateless**. Do not try to re-implement authentication or permanent storage for the chat. This was a specific user requirement.
+-   The Biometric Login issue is a lower priority but remains the main unresolved technical debt.
+-   All new user-facing text **must** be added to  and translated for all 13 languages.
+-   **Respond in Norwegian.**
 
 **documents created in this job**
 -   None.
 
 **Last 10 User Messages and any pending HUMAN messages**
-1.  **Request for button-based chat:** User asked to completely redesign the chat from free-text to a guided, button-based flow. (IN PROGRESS)
-2.  **Chat language doesn't update:** Reported that changing the app language did not change the chat language. (COMPLETED)
-3.  **Request for a softer chat conclusion:** Asked to change the direct time to end message to a question. (COMPLETED)
-4.  **Chat logic bug with negative answers:** Reported that no i dont think so was incorrectly triggering a greeting. (COMPLETED)
-5.  **Request to translate all chat patterns:** User mandated that all new chat patterns be translated to all 13 languages. (COMPLETED)
-6.  **Request to continue improving chat:** General go-ahead to keep adding more topics and patterns. (COMPLETED)
-7.  **Request for topic detection:** Asked chat to respond contextually to topics like friends. (COMPLETED)
-8.  **Request for chat auto-conclusion:** Suggested the chat should end the conversation after about 10 messages. (COMPLETED)
-9.  **Chat logic bug with empathetic answers:** Reported that i am here for you was triggering a greeting. (COMPLETED)
-10. **Chat logic bug with nei:** Reported that a no answer to a specific question should get a more supportive response. (COMPLETED)
+1.  **Request for Crisis Detection:** User specified that mentions of self-harm must trigger a popup with a help hotline and that the AI must not give therapy. (IN PROGRESS)
+2.  **Request to Remove Chat History:** User explicitly stated they do not want chat history saved permanently. (COMPLETED)
+3.  **Chat Logic and UI Bugs:** User reported the AI was not remembering context and a blue box appeared on the input field. (COMPLETED)
+4.  **AI Language Feedback:** User noted the AI used an anglicism (drainerende) and that the send button was a blue box. (COMPLETED)
+5.  **Chat is Working:** User confirmed the chat is functional after the auth bypass. (COMPLETED)
+6.  **Still Can't Access Chat:** User reported being unable to access the chat screen after a previous fix attempt. (COMPLETED)
+7.  **Can't Access Chat At All:** User reported the chat screen was completely inaccessible. (COMPLETED)
+8.  **Chat Is Offline:** User reported the newly implemented AI chat was not working, showing an offline status. (COMPLETED)
+9.  **Decision on AI Model:** User chose to replace the button chat with Claude Sonnet. (COMPLETED)
+10. **Inquiry about AI Chat:** User asked if an AI chat was possible while keeping data storage local. (COMPLETED)
 
 **Project Health Check:**
--   **Working**: The application is functional. The agent has been highly responsive to user feedback, delivering numerous fixes and features.
--   **In-Progress**: A major redesign of the chat feature is underway.
--   **Broken**: Biometric Login remains a known broken feature.
+-   **Working**: The core AI chat feature is functional.
+-   **In-Progress**: A critical safety feature (crisis detection modal) is partially implemented and must be completed.
+-   **Broken**: Biometric Login remains a known, long-standing broken feature.
 
 **3rd Party Integrations**
--    & : Core libraries for handling all app translations.
+-   **Anthropic Claude Sonnet**: Used for the AI chat, accessed via the Emergent LLM Key through .
+-   **i18next / react-i18next**: Used for all application translations.
 
 **Testing status**
 -   Testing agent used after significant changes: NO
--   Troubleshoot agent used after agent stuck in loop: NO
+-   Troubleshoot agent used after agent stuck in loop: YES, successfully diagnosed a core authentication provider issue.
 -   Test files created: None.
 -   Known regressions: None.
 
 **Credentials to test flow:**
--   None required.
+-   None required. The chat feature now works anonymously.
 
 **What agent forgot to execute**
--   The agent has not addressed the long-standing Biometric Login issue. However, this is due to prioritizing the user's continuous and high-priority feedback on the chat feature, which is the correct approach.
+-   The agent correctly deprioritized the long-standing Biometric Login issue to focus on the user's major and evolving requests for the chat feature. No tasks were forgotten; they were strategically postponed.
 
 </analysis>
