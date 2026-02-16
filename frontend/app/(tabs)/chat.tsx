@@ -55,6 +55,7 @@ export default function ChatScreen() {
   const [inputText, setInputText] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [isOnline, setIsOnline] = useState(true);
+  const [showCrisisModal, setShowCrisisModal] = useState(false);
   const scrollViewRef = useRef<ScrollView>(null);
 
   // Scroll til bunnen ved nye meldinger
