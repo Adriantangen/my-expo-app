@@ -20,37 +20,35 @@ Mindary er en norsk mental helse-app som hjelper brukere med refleksjon og selvu
 
 ### 2. Krisedeteksjon (FULLFØRT)
 - [x] `containsCrisisKeywords()` funksjon sjekker for nøkkelord
-- [x] 20+ norske og engelske krisenøkkelord
-- [x] CrisisModal popup med landsespesifikke hjelpetelefonlinjer:
-  - **Norge**: Mental Helse (116 123), Kirkens SOS, Røde Kors, Alarmtelefon for barn
-  - **USA/UK**: 988 Suicide & Crisis Lifeline, Crisis Text Line, Samaritans (UK)
-  - **Tyskland**: Telefonseelsorge (0800 111 0 111), Kinder- und Jugendtelefon
-  - **Frankrike**: SOS Amitié (09 72 39 40 50), Fil Santé Jeunes
-  - **Spania**: Teléfono de la Esperanza (717 003 717), Línea 024
-  - **Russland**: Телефон доверия (8-800-2000-122)
-  - **Arabisk**: Landsespesifikke linjer (Egypt, Saudi Arabia, UAE)
-  - **Polen**: Telefon zaufania (116 123)
-  - **Sverige**: Mind självmordslinjen (90101), BRIS
-  - **Danmark**: Livslinien (70 201 201), Børnetelefonen
-  - **Italia**: Telefono Amico (02 2327 2327), Telefono Azzurro
-  - **Finland**: Kriisipuhelin (09 2525 0111), Mieli
-  - **Nederland**: 113 Zelfmoordpreventie, Kindertelefoon
+- [x] 80+ krisenøkkelord på tvers av 13 språk
+- [x] CrisisModal popup med landsespesifikke hjelpetelefonlinjer for alle støttede land
 - [x] Ring-knapp med `tel:` link
 - [x] Oversettelser for alle 13 støttede språk
 
-### 3. UI/UX
+### 3. Quiz-utvidelse (PÅGÅENDE)
+- [x] Gratitude (Takknemlighet): ~99 NO, ~97 EN spørsmål ✅
+- [x] Self-Esteem: ~100 NO, ~90 EN spørsmål ✅
+- [ ] Mindfulness: ~50 spørsmål - trenger utvidelse
+- [ ] Self-Care: ~50 NO, ~10 EN - trenger utvidelse
+- [ ] Boundaries: ~50 NO, ~75 EN - trenger utvidelse
+- [ ] Øvrige kategorier trenger utvidelse
+
+### 4. UI/UX
 - [x] Moderne chat-UI med Mindary-branding
-- [x] Send-knapp styling fikset
-- [x] Input-felt blue outline bug fikset
-- [x] Typing-indikator ved AI-svar
 - [x] Responsiv design
+- [x] Flerspråklig støtte
 
 ## Known Issues
 
-### Biometrisk Innlogging (P1 - IKKE STARTET)
+### Biometrisk Innlogging (P2 - IKKE STARTET)
 Face ID / Touch ID fungerer ikke. Problemet ligger i `LocalAuthContext.tsx` og `local-auth/setup.tsx`.
 - **Status**: Uløst, vedvarende problem
 - **Debug-strategi**: Legg til console.log rundt LocalAuthentication API-kall
+
+### translations.ts Duplikater (P0 - TEKNISK GJELD)
+Filen inneholder hundrevis av duplikerte nøkler som forårsaker uforutsigbar oppførsel.
+- **Status**: Uløst, risikabel å redigere
+- **Anbefalt løsning**: Robust dedupliserings-script
 
 ## Architecture
 
@@ -63,8 +61,11 @@ Face ID / Touch ID fungerer ikke. Problemet ligger i `LocalAuthContext.tsx` og `
 └── frontend/
     ├── app/(tabs)/
     │   └── chat.tsx            # AI Chat med krisemodal
-    └── src/i18n/
-        └── translations.ts     # 13 språk med landsespesifikke krise-oversettelser
+    └── src/
+        ├── data/
+        │   └── gameQuestions.ts # Quiz-spørsmål for alle kategorier
+        └── i18n/
+            └── translations.ts  # 13 språk (PROBLEMATISK - duplikater)
 ```
 
 ## API Endpoints
@@ -84,18 +85,24 @@ Face ID / Touch ID fungerer ikke. Problemet ligger i `LocalAuthContext.tsx` og `
 
 ## Changelog
 
-### December 2025
+### Februar 2026
+- Utvidet Gratitude-kategorien med ~150 nye spørsmål (NO/EN)
+- Total quiz-spørsmål: ~4143
+
+### Desember 2025
 - Implementert krisedeteksjonsmodal med hjelpelinje-info
 - Lagt til landsespesifikke hjelpetelefonlinjer for alle 13 språk
-- Oppdatert AI-systempromt med strengere sikkerhetsbegrensninger
-- Lagt til 20+ krisenøkkelord (norsk og engelsk)
 - Full testing av backend API (12/12 tester bestått)
 
 ## Backlog
+
+### P0 (Kritisk)
+- [ ] Fortsett quiz-utvidelse for alle kategorier
+- [ ] Fiks translations.ts duplikater (høy risiko)
 
 ### P1 (Neste prioritet)
 - [ ] Fiks biometrisk innlogging (Face ID / Touch ID)
 
 ### P2 (Fremtidig)
-- [ ] Importer ai_chat router i server.py for /api/chat/health endpoint
+- [ ] Utvid quiz til alle 13 språk
 - [ ] E2E testing med mobile emulator
