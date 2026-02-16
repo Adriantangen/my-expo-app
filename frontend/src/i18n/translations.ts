@@ -1487,6 +1487,141 @@ export const translations = {
     chatSaveError: "Kunne ikke lagre meldingen.",
     chatTyping: "Skriver...",
     
+    // === GUIDED CHAT (Button-based conversation) ===
+    chatGreeting: "Hei! 👋 Så fint å se deg! Hvordan har du det i dag?",
+    chatWelcomeTitle: "Hei der! 👋",
+    chatWelcomeText: "Dette er et trygt sted for refleksjon og å sjekke inn med deg selv.",
+    startChat: "Start samtale",
+    startNewChat: "Start ny samtale",
+    reflectionChat: "Refleksjon",
+    chatContinueMessage: "Selvfølgelig! Hva vil du snakke om?",
+    chatGoodbye: "Ha det bra! 💙 Kom gjerne tilbake når du trenger en prat.",
+    
+    // Mood options
+    moodTerrible: "Forferdelig",
+    moodNotGood: "Ikke så bra",
+    moodOkay: "Helt greit",
+    moodGood: "Bra",
+    moodQuiteGood: "Ganske bra",
+    moodVeryGood: "Veldig bra",
+    moodFantastic: "Fantastisk",
+    
+    // Mood responses - Very Negative
+    moodResponseVeryNegative1: "Jeg er lei for at du har det så vanskelig. 💙 Det tar mot å innrømme det.",
+    moodResponseVeryNegative2: "Takk for at du er ærlig med meg. Du fortjener støtte akkurat nå.",
+    moodFollowUpVeryNegative: "Vil du fortelle mer om hva som gjør at du har det slik?",
+    
+    // Mood responses - Negative
+    moodResponseNegative1: "Det høres ut som du har en tung dag. 💙 Det er helt greit å ikke ha det bra.",
+    moodResponseNegative2: "Noen dager er bare vanskeligere enn andre. Du gjør så godt du kan.",
+    moodFollowUpNegative: "Er det noe spesielt som tynger deg?",
+    
+    // Mood responses - Neutral
+    moodResponseNeutral1: "Helt greit er også helt greit! 🌿 Ikke alle dager trenger å være fantastiske.",
+    moodResponseNeutral2: "Noen ganger er \"okay\" akkurat det vi trenger. Balanse er viktig.",
+    moodFollowUpNeutral: "Er det noe du har lyst til å snakke om?",
+    
+    // Mood responses - Positive
+    moodResponsePositive1: "Så fint å høre! 😊 Det varmer å vite at du har det bra.",
+    moodResponsePositive2: "Flott! Gode dager fortjener å bli lagt merke til. 🌟",
+    moodFollowUpPositive: "Hva har bidratt til den gode følelsen?",
+    
+    // Mood responses - Very Positive
+    moodResponseVeryPositive1: "Fantastisk! 🎉 Det er herlig å høre at du har det så bra!",
+    moodResponseVeryPositive2: "Wow! Det lyser av deg! ✨ Slike dager er verdifulle.",
+    moodFollowUpVeryPositive: "Hva gjør denne dagen så spesiell?",
+    
+    // Reasons - Negative
+    reasonStress: "Stress og press",
+    reasonLonely: "Føler meg ensom",
+    reasonAnxiety: "Angst eller bekymring",
+    reasonSad: "Trist eller nedstemt",
+    reasonTired: "Utmattet og sliten",
+    reasonOther: "Noe annet",
+    reasonNotShare: "Vil ikke dele",
+    reasonWork: "Jobb eller skole",
+    reasonRelationships: "Relasjoner",
+    reasonHealth: "Helse",
+    reasonSleep: "Dårlig søvn",
+    reasonGeneral: "Bare en dårlig dag",
+    
+    // Options - Neutral
+    optionReflect: "Vil reflektere litt",
+    optionGratitude: "Tenke på det positive",
+    optionGoals: "Snakke om mål",
+    optionJustChat: "Bare slappe av her",
+    optionEnd: "Det var godt å sjekke inn",
+    
+    // Reasons - Positive
+    positiveReasonPeople: "Gode mennesker rundt meg",
+    positiveReasonAchievement: "Fikk til noe bra",
+    positiveReasonRest: "Fikk hvilt godt",
+    positiveReasonNature: "Tid i naturen",
+    positiveReasonGeneral: "Bare en fin dag",
+    positiveReasonCelebration: "Noe å feire",
+    positiveReasonLove: "Kjærlighet og varme",
+    positiveReasonSuccess: "Oppnådd et mål",
+    positiveReasonGrateful: "Føler meg takknemlig",
+    positiveReasonLife: "Livet er bare bra",
+    
+    // Deeper responses
+    deeperStress: "Stress kan være så utmattende. 💙 Kroppen og sinnet trenger pauser. Hva tror du ville hjulpet deg mest akkurat nå?",
+    deeperLonely: "Ensomhet er en av de tyngste følelsene. 💙 Du fortjener å føle tilhørighet. Er det noen du kunne tatt kontakt med?",
+    deeperAnxiety: "Angst kan føles overveldende. 💙 Husk at du har kommet gjennom vanskelige ting før. Hva hjelper deg vanligvis når du er engstelig?",
+    deeperSad: "Tristhet er tungt å bære. 💙 Det er ok å være lei seg - følelser kommer og går. Vil du gi deg selv lov til å kjenne på det?",
+    deeperTired: "Utmattelse påvirker alt - humør, tanker, energi. 💙 Kroppen din forteller deg noe viktig. Får du nok hvile?",
+    deeperPeople: "Gode relasjoner er noe av det viktigste vi har! 💛 Hvem har gjort dagen din bedre?",
+    deeperAchievement: "Så flott at du fikk til noe! 🎉 Det er viktig å feire fremskrittene sine. Hva mestret du?",
+    
+    // Needs/Help options
+    needRest: "Hvile og ro",
+    needTalk: "Noen å snakke med",
+    needBreak: "En pause fra det hele",
+    needUnclear: "Vet ikke helt",
+    yesSomeone: "Ja, kanskje",
+    hardTo: "Det er vanskelig",
+    noOne: "Føler jeg ikke har noen",
+    preferAlone: "Trenger egentlig alenetid",
+    helpBreathing: "Puste dypt",
+    helpDistraction: "Avledning",
+    helpTalking: "Snakke om det",
+    helpNothing: "Vet ikke hva som hjelper",
+    yesFeel: "Ja, det hjelper å kjenne på det",
+    wantDistraction: "Vil heller tenke på noe annet",
+    needComfort: "Trenger trøst",
+    noSleep: "Sover for lite",
+    badSleep: "Sover dårlig",
+    mentalTired: "Mentalt utslitt",
+    bothTired: "Alt på en gang",
+    
+    // People options
+    peoplFamily: "Familie",
+    peopleFriends: "Venner",
+    peoplePartner: "Partner",
+    peopleColleagues: "Kolleger",
+    
+    // Achievement options
+    achieveWork: "Noe på jobb/skole",
+    achievePersonal: "Personlig mål",
+    achieveChallenge: "Overvant en utfordring",
+    achieveSmall: "En liten seier",
+    
+    // Reflection messages
+    reflectionComfort: "Du fortjener omsorg og støtte. 💙 Husk at det å be om hjelp er en styrke, ikke en svakhet.",
+    reflectionEncouragement: "Du gjør så godt du kan, og det er nok. 💙 En dag av gangen.",
+    reflectionGratitude: "Å legge merke til det gode i livet er en superkraft. 💛 Takk for at du delte det med meg!",
+    reflectionClosing: "Takk for denne samtalen. 💙 Husk at du alltid kan komme tilbake hit for å sjekke inn med deg selv.",
+    
+    // Closing options
+    closingThanks: "Takk, det var godt å prate",
+    closingContinue: "Vil snakke mer",
+    closingRestart: "Start på nytt",
+    
+    // Crisis modal
+    crisisTitle: "Du er ikke alene",
+    crisisText: "Hvis du har det veldig vanskelig, er det hjelp å få.",
+    callHelpline: "Ring Mental Helse: 116 123",
+    
     // === CRISIS SUPPORT ===
     crisisTitle: "Du er ikke alene",
     crisisMessage: "Det høres ut som du har det veldig vanskelig akkurat nå. Det finnes mennesker som ønsker å hjelpe deg.",
