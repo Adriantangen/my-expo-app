@@ -105,7 +105,7 @@ export default function ChatScreen() {
 
       console.log('Sending chat message to API...');
 
-      const response = await fetch(`${API_BASE_URL}/api/chat/message`, {
+      const response = await fetch(`${API_BASE_URL}/api/chat/anonymous`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
