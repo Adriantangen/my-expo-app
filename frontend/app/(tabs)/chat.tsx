@@ -369,13 +369,13 @@ export default function ChatScreen() {
                 {t('crisisOtherResources') || 'Andre ressurser:'}
               </Text>
               <Text style={styles.otherResourceText}>
-                {t('crisisKirkensSOS') || 'Kirkens SOS: 22 40 00 40'}
+                {t('crisisResource1') || t('crisisKirkensSOS') || 'Kirkens SOS: 22 40 00 40'}
               </Text>
               <Text style={styles.otherResourceText}>
-                {t('crisisRodeKors') || 'Røde Kors: 800 33 321'}
+                {t('crisisResource2') || t('crisisRodeKors') || 'Røde Kors: 800 33 321'}
               </Text>
               <Text style={styles.otherResourceText}>
-                {t('crisisBarnetelefon') || 'Alarmtelefonen for barn: 116 111'}
+                {t('crisisResource3') || t('crisisBarnetelefon') || 'Alarmtelefonen for barn: 116 111'}
               </Text>
             </View>
             
