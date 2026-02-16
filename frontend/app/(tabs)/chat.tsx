@@ -40,6 +40,8 @@ type ConversationStep =
   | 'mood_followup' 
   | 'deeper_question'
   | 'reflection'
+  | 'topic_selection'
+  | 'topic_followup'
   | 'closing';
 
 // Samtaleflyt med oversettelser
