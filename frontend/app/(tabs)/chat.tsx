@@ -21,7 +21,6 @@ import { Ionicons } from '@expo/vector-icons';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 import { useTranslation } from 'react-i18next';
-import { useAuth } from '../../src/context/AuthContext';
 import Constants from 'expo-constants';
 
 interface Message {
