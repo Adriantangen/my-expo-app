@@ -125,8 +125,12 @@ export default function ChatScreen() {
         }),
       });
 
+      console.log('Response status:', response.status);
+
       if (!response.ok) {
-        throw new Error(`HTTP error! status: ${response.status}`);
+        const errorData = await response.json().catch(() => ({}));
+        console.error('API error:', errorData);
+        throw new Error(errorData.detail || `HTTP error! status: ${response.status}`);
       }
 
       const data = await response.json();
@@ -143,14 +147,20 @@ export default function ChatScreen() {
       saveChatHistory(updatedMessages);
       setIsOnline(true);
 
-    } catch (error) {
+    } catch (error: any) {
       console.error('Error sending message:', error);
       setIsOnline(false);
       
-      // Fallback melding når offline
+      // Bestem feilmelding basert på type feil
+      let errorMessage = t('chatOfflineMessage') || 'Beklager, jeg kunne ikke koble til akkurat nå. Prøv igjen om litt. 💙';
+      
+      if (error.message?.includes('Not authenticated') || error.message?.includes('401')) {
+        errorMessage = t('chatAuthError') || 'Du må være logget inn for å chatte. 💙';
+      }
+      
       const fallbackMessage: Message = {
         id: `ai_${Date.now()}`,
-        text: t('chatOfflineMessage') || 'Beklager, jeg kunne ikke koble til akkurat nå. Prøv igjen om litt. 💙',
+        text: errorMessage,
         isUser: false,
         timestamp: new Date(),
       };
