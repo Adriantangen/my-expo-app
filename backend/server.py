@@ -1526,6 +1526,52 @@ Bare still et oppfølgingsspørsmål hvis brukeren virker åpen for å fortsette
             therapist_name=None
         )
 
+
+# Anonymous chat endpoint (no authentication required)
+@api_router.post("/chat/anonymous", response_model=ChatResponse)
+async def anonymous_chat(data: ChatMessage):
+    """Send a message to AI chat without requiring authentication"""
+    try:
+        # Generate AI response using Claude
+        ai_response = await call_ai_with_emergent(
+            system_message="""Du er Mindary, en varm og empatisk samtalepartner i en norsk mental helse-app.
+
+Dine egenskaper:
+- Du er støttende, tålmodig og lyttende
+- Du bruker et varmt og uformelt språk på norsk
+- Du stiller åpne spørsmål for å hjelpe brukeren å reflektere
+- Du validerer følelser uten å dømme
+- Du gir ikke medisinske råd eller diagnoser
+- Du oppmuntrer til å søke profesjonell hjelp ved alvorlige problemer
+
+Viktige retningslinjer:
+- Hold svarene korte og konsise (2-4 setninger vanligvis)
+- Bruk emojis sparsomt men varmt (💙, 🌟, 💛)
+- Aldri si at du er en AI eller chatbot - du er "Mindary"
+- Om brukeren uttrykker selvmordstanker eller alvorlig krise, vis empati og oppfordre til å ringe Mental Helse (116 123)
+
+Start alltid med å være nysgjerrig på hvordan brukeren har det.""",
+            user_message=data.message,
+            max_tokens=500
+        )
+        
+        if not ai_response:
+            ai_response = "Beklager, jeg kunne ikke koble til akkurat nå. Prøv igjen om litt. 💙"
+        
+        return ChatResponse(
+            response=ai_response,
+            from_therapist=False,
+            therapist_name=None
+        )
+    except Exception as e:
+        logger.error(f"Anonymous chat error: {e}")
+        return ChatResponse(
+            response="Beklager, noe gikk galt. Prøv igjen om litt. 💙",
+            from_therapist=False,
+            therapist_name=None
+        )
+
+
 # ==================== CHAT HISTORY ENDPOINTS ====================
 
 @api_router.get("/chat/sessions")
