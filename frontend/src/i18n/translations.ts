@@ -1486,8 +1486,18 @@ export const translations = {
     chatMessageSavedDesc: "Meldingen er lagret i \"Daglige refleksjoner\".",
     chatSaveError: "Kunne ikke lagre meldingen.",
     chatTyping: "Skriver...",
+    chatPlaceholder: "Skriv en melding...",
+    chatOnline: "Online",
+    chatOffline: "Frakoblet",
+    chatOfflineMessage: "Beklager, jeg kunne ikke koble til akkurat nå. Prøv igjen om litt. 💙",
+    chatWelcomeAI: "Jeg er Mindary, din samtalepartner. Del det som er på hjertet ditt - jeg er her for å lytte og støtte deg.",
+    chatSuggestionTitle: "Du kan for eksempel si:",
+    chatSuggestion1: "\"Jeg føler meg stresset i dag\"",
+    chatSuggestion2: "\"Kan vi snakke om noe som plager meg?\"",
+    chatSuggestion3: "\"Jeg trenger noen å snakke med\"",
+    chatDisclaimer: "Mindary er en AI-samtalepartner og erstatter ikke profesjonell hjelp.",
     
-    // === GUIDED CHAT (Button-based conversation) ===
+    // === GUIDED CHAT (Button-based conversation) - kept for backwards compatibility ===
     chatGreeting: "Hei! 👋 Så fint å se deg! Hvordan har du det i dag?",
     chatGreeting2: "Hei der! 🌟 Hyggelig at du er her. Hvordan går det med deg?",
     chatGreeting3: "Velkommen tilbake! 💙 Hvordan føler du deg akkurat nå?",
