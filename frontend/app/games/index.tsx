@@ -388,8 +388,6 @@ export default function GamesScreen() {
         {/* Categories */}
         <View style={styles.categoriesGrid}>
           {GAME_CATEGORIES.map((category) => {
-            const languageQuestions = getQuestionsForLanguage(category.questions, currentLanguage);
-            
             // Get translated title and description
             const categoryTitle = t(category.titleKey);
             const categoryDesc = t(category.descKey);
