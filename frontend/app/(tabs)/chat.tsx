@@ -771,11 +771,11 @@ export default function ChatScreen() {
     setCurrentOptions([]);
 
     if (option.value === 'continue' || option.value === 'different_topic') {
-      // Continue conversation
+      // Show topic selection instead of mood check
       addBotMessage(t('chatContinueMessage') || 'Selvfølgelig! Hva vil du snakke om?', 500);
       setTimeout(() => {
-        setCurrentStep('mood_check');
-        setCurrentOptions(conversationData.moodOptions);
+        setCurrentStep('topic_selection');
+        setCurrentOptions(conversationData.topicOptions);
       }, 1000);
     } else if (option.value === 'restart') {
       // Restart
@@ -802,6 +802,60 @@ export default function ChatScreen() {
         setCurrentStep('idle');
       }, hopefulMessage ? 3000 : 2000);
     }
+  };
+
+  const handleTopicSelection = (option: ChatOption) => {
+    addUserMessage(option.label);
+    setCurrentOptions([]);
+
+    if (option.value === 'check_mood') {
+      // Go back to mood check
+      const greetings = conversationData.greeting.messages;
+      const randomGreeting = greetings[Math.floor(Math.random() * greetings.length)];
+      addBotMessage(randomGreeting, 500);
+      setTimeout(() => {
+        setCurrentStep('mood_check');
+        setCurrentOptions(conversationData.moodOptions);
+      }, 1000);
+      return;
+    }
+
+    // Check if we have specific topic responses
+    const topicData = conversationData.topicResponses[option.value as keyof typeof conversationData.topicResponses];
+    if (topicData) {
+      const randomMessage = getRandomMessage(topicData.messages);
+      addBotMessage(randomMessage, 500);
+      setTimeout(() => {
+        setCurrentStep('topic_followup');
+        setCurrentOptions(topicData.options);
+      }, 1500);
+    } else {
+      // Generic response for other topics
+      addBotMessage(t('topicGenericResponse') || 'Fortell meg mer om det. 💙 Jeg lytter.', 500);
+      setTimeout(() => {
+        setCurrentStep('closing');
+        setCurrentOptions(conversationData.closingOptions);
+      }, 2000);
+    }
+  };
+
+  const handleTopicFollowUp = (option: ChatOption) => {
+    addUserMessage(option.label);
+    setCurrentOptions([]);
+
+    // Give a supportive response based on the topic
+    const isPositiveTopic = option.value.startsWith('grat_') || option.value.startsWith('pos_') || option.value.startsWith('goal_');
+    const message = isPositiveTopic 
+      ? getRandomMessage(conversationData.reflectionMessages.gratitude)
+      : getRandomMessage(conversationData.reflectionMessages.comfort);
+    
+    addBotMessage(message, 500);
+    
+    setTimeout(() => {
+      addBotMessage(getRandomMessage(conversationData.reflectionMessages.closing), 2000);
+      setCurrentStep('closing');
+      setCurrentOptions(conversationData.closingOptions);
+    }, 1500);
   };
 
   const handleOptionPress = (option: ChatOption) => {
