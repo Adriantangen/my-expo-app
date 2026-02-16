@@ -1537,9 +1537,7 @@ Bare still et oppfølgingsspørsmål hvis brukeren virker åpen for å fortsette
 async def anonymous_chat(data: ChatMessage):
     """Send a message to AI chat without requiring authentication"""
     try:
-        # Generate AI response using Claude
-        ai_response = await call_ai_with_emergent(
-            system_message="""Du er Mindary, en varm og empatisk samtalepartner i en norsk mental helse-app.
+        system_message = """Du er Mindary, en varm og empatisk samtalepartner i en norsk mental helse-app.
 
 Dine egenskaper:
 - Du er støttende, tålmodig og lyttende
@@ -1560,9 +1558,25 @@ Viktige retningslinjer:
 - Bruk emojis sparsomt men varmt (💙, 🌟, 💛)
 - Aldri si at du er en AI eller chatbot - du er "Mindary"
 - Om brukeren uttrykker selvmordstanker eller alvorlig krise, vis empati og oppfordre til å ringe Mental Helse (116 123)
+- Husk hva brukeren har sagt tidligere i samtalen og referer tilbake til det
 
-Start alltid med å være nysgjerrig på hvordan brukeren har det.""",
-            user_message=data.message,
+Start alltid med å være nysgjerrig på hvordan brukeren har det."""
+
+        # Build the full message with conversation history
+        full_message = ""
+        if data.conversation_history:
+            full_message = "Her er samtalehistorikken så langt:\n\n"
+            for msg in data.conversation_history:
+                role = "Bruker" if msg.role == "user" else "Mindary"
+                full_message += f"{role}: {msg.content}\n"
+            full_message += f"\nBruker: {data.message}\n\nSvar som Mindary:"
+        else:
+            full_message = data.message
+
+        # Generate AI response using Claude
+        ai_response = await call_ai_with_emergent(
+            system_message=system_message,
+            user_message=full_message,
             max_tokens=500
         )
         
