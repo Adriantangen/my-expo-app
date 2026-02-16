@@ -15,6 +15,8 @@ import {
   Platform,
   ActivityIndicator,
   Keyboard,
+  Modal,
+  Linking,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
@@ -28,6 +30,20 @@ interface Message {
   isUser: boolean;
   timestamp: Date;
 }
+
+// Crisis keywords detection
+const CRISIS_KEYWORDS = [
+  'vil dø', 'vil ikke leve', 'ta livet mitt', 'ta mitt liv', 'ta livet av meg',
+  'selvmord', 'suicid', 'ende livet', 'forlate livet', 'gi opp livet',
+  'ikke orker mer', 'orker ikke mer', 'vil bare forsvinne', 'vil ikke være her',
+  'ingen vits å leve', 'bedre uten meg', 'vil skade meg selv',
+  'want to die', 'kill myself', 'end my life', 'suicide', 'self harm'
+];
+
+const containsCrisisKeywords = (text: string): boolean => {
+  const lowerText = text.toLowerCase();
+  return CRISIS_KEYWORDS.some(keyword => lowerText.includes(keyword));
+};
 
 const API_BASE_URL = Constants.expoConfig?.extra?.EXPO_PUBLIC_BACKEND_URL || 
                      process.env.EXPO_PUBLIC_BACKEND_URL || 
