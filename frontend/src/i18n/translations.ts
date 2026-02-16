@@ -260,6 +260,8 @@ export const translations = {
     frameStyle: "Ramme",
     customizeDiary: "Tilpass dagboken",
     addImages: "Legg til bilder",
+    gallery: "Galleri",
+    camera: "Kamera",
     selectBackgroundColor: "Velg bakgrunnsfarge",
     selectFont: "Velg skrifttype",
     
@@ -267,6 +269,7 @@ export const translations = {
     writeToday: "Skriv i dag",
     captureYourThoughts: "Fang tankene dine...",
     emptyDiary: "Din dagbok venter",
+    startWriting: "Begynn å skrive og start din reise",
     dearDiary: "Kjære dagbok...",
     writtenAt: "Skrevet kl.",
     save: "Lagre",
@@ -315,6 +318,7 @@ export const translations = {
     // Days display
     daysOver: "dager over",
     daysLeft: "dager igjen",
+    today: "I dag!",
     // Goal suggestions - Work
     goalSuggestWorkSkill: "Lære en ny ferdighet",
     goalSuggestWorkProject: "Fullføre et viktig prosjekt",
@@ -364,6 +368,7 @@ export const translations = {
     duration: "Varighet",
     deleteGoal: "Slett mål",
     confirmDeleteGoal: "Er du sikker på at du vil slette dette målet?",
+    cancel: "Avbryt",
     delete: "Slett",
     thanks: "Takk! 🙏",
     checkYourTrophyCollection: "Sjekk trofé-samlingen din!",
@@ -412,6 +417,7 @@ export const translations = {
     hi: "Hei",
     howAreYou: "Hvordan har du det i dag?",
     startReflection: "Start refleksjon",
+    recentEntries: "Nylige innlegg",
     noEntriesYet: "Ingen innlegg ennå",
     startFirstEntry: "Start din første refleksjon",
     todaysReflections: "Dagens refleksjoner",
@@ -420,6 +426,7 @@ export const translations = {
     // Feelings - expanded list for mental wellness
     selectFeelings: "Velg følelser",
     // Positive feelings
+    happy: "Glad",
     grateful: "Takknemlig",
     hopeful: "Håpefull",
     calm: "Rolig",
@@ -461,7 +468,9 @@ export const translations = {
     skip: "Hopp over",
     
     // Session questions (6 steps)
+    howAreYouToday: "Hvordan har du det i dag?",
     howAreYouPlaceholder: "Beskriv hvordan du føler deg akkurat nå...",
+    howDoYouFeel: "Hvordan føler du deg?",
     whatDidYouFeel: "Hvordan føler du deg?",
     selectAllThatApply: "Velg alle som passer",
     whatThoughts: "Hvilke tanker har du?",
@@ -482,6 +491,7 @@ export const translations = {
     
     // Goals
     goals: "Mål",
+    myGoals: "Mine mål",
     myBadges: "Mine trofeer",
     // Badge titles - OLD (keeping for backwards compatibility)
     badge_first_goal: "Første steg",
@@ -755,16 +765,24 @@ export const translations = {
     trophy_all_rounder_howTo: "Oppnå minst ett trofé i hver kategori",
     
     setGoals: "Sett dine mål",
+    addGoal: "Legg til mål",
+    noGoalsYet: "Ingen mål ennå",
     startSettingGoals: "Begynn å sette mål for å spore fremgangen din",
     goalProgress: "Fremgang",
     goalCompleted: "Fullført",
     createNewGoal: "Opprett nytt mål",
+    goalTitle: "Måltittel",
+    goalDescription: "Beskrivelse (valgfritt)",
     goalCategories: "Kategori",
     healthGoals: "Helse",
     personalGoals: "Personlig",
     workGoals: "Jobb",
     relationshipsGoals: "Relasjoner",
+    deleteGoal: "Slett mål",
     confirmDelete: "Er du sikker på at du vil slette dette målet?",
+    cancel: "Avbryt",
+    delete: "Slett",
+    save: "Lagre",
     seeAll: "Alle",
     goalDuration: "Varighet (valgfritt)",
     goalFlexibilityNote: "Husk: Du kan alltid justere eller pause målet ditt. Fokuser på fremgang, ikke perfeksjon!",
@@ -794,6 +812,7 @@ export const translations = {
     seeResult: "Se resultat",
     quizComplete: "Quiz fullført!",
     youGot: "Du fikk",
+    of: "av",
     correctAnswers: "riktige",
     perfectScore: "Fantastisk! Du mestrer dette temaet! 🌟",
     greatScore: "Imponerende! Du har god kunnskap! 🎯",
@@ -833,9 +852,19 @@ export const translations = {
     gameCategory_boundaries_title: "Grenser",
     gameCategory_boundaries_desc: "Lær å sette sunne grenser",
     
+    goalCompleted: "Mål fullført!",
+    goalProgress: "Fremgang",
+    goalCategories: "Kategorier",
+    healthGoals: "Helse",
+    personalGoals: "Personlig",
+    workGoals: "Jobb",
     relationshipGoals: "Relasjoner",
+    createNewGoal: "Opprett nytt mål",
+    goalTitle: "Måltittel",
+    goalDescription: "Beskrivelse (valgfritt)",
     goalDeadline: "Frist (valgfritt)",
     markAsComplete: "Merk som fullført",
+    deleteGoal: "Slett mål",
     suggestedExercise: "Foreslått øvelse",
     generatingReflection: "Genererer refleksjon...",
     generatingExercise: "Genererer øvelse...",
@@ -852,8 +881,11 @@ export const translations = {
     add: "Legg til",
     reflect: "Reflekter",
     notYetAnswered: "Ikke besvart ennå",
+    work: "Jobb og karriere",
     relationships: "Forhold og familie",
+    health: "Helse",
     finances: "Økonomi",
+    social: "Sosiale relasjoner",
     hobbies: "Hobbyer og fritid",
     spirituality: "Spiritualitet og mening",
     personalGrowth: "Personlig utvikling",
@@ -897,8 +929,16 @@ export const translations = {
     // Trophies
     trophyCollection: "Trofésamling",
     trophiesEarned: "trofeer opptjent",
+    yourTrophies: "Dine trofeer",
+    lockedTrophies: "Låste trofeer",
+    earned: "Opptjent",
     
     // Common
+    save: "Lagre",
+    cancel: "Avbryt",
+    delete: "Slett",
+    edit: "Rediger",
+    done: "Ferdig",
     close: "Lukk",
     confirm: "Bekreft",
     success: "Suksess",
@@ -928,7 +968,7 @@ export const translations = {
     seekHelpIfNeeded: "Hvis du sliter, ikke nøl med å søke profesjonell hjelp. Du fortjener støtte.",
     
     // Topic Content - Norwegian (Balansert)
-    selfEsteemContent: [
+    selfEsteemContent: {
       title: "Selvfølelse",
       sections: [
         { heading: "📖 Hva er selvfølelse?", text: "Selvfølelse handler om den grunnleggende følelsen du har om deg selv - om du føler deg verdifull og god nok som menneske. Det er ikke det samme som selvtillit.\n\nSelvtillit handler om hva du KAN og mestrer (f.eks. \"jeg er flink til å presentere\"). Selvfølelse handler om hvem du ER (\"jeg er verdt noe som menneske\").\n\nDu kan ha høy selvtillit på jobb, men lav selvfølelse. Selvfølelse utvikles gjennom hele livet, men barndommen legger et viktig grunnlag gjennom hvordan vi ble møtt av omsorgspersoner." },
@@ -937,7 +977,9 @@ export const translations = {
         { heading: "🌱 Slik bygger du selvfølelse", text: "• Snakk til deg selv som til en god venn\n• Anerkjenn prestasjoner - også de små\n• Sett grenser - det er lov å si nei\n• Lær av feil i stedet for å dømme deg selv\n• Omgi deg med mennesker som heier på deg\n• Øv på å si \"jeg er god nok\" - selv når det føles rart\n\nDin verdi er ikke avhengig av prestasjoner eller andres mening. Å bygge selvfølelse tar tid - små steg fører til store forandringer." }
       ]
     },
-    copingContent: [
+    copingContent: {
+      title: "Mestring",
+      sections: [
         { heading: "📖 Hva er mestring?", text: "Mestring handler om hvordan du håndterer stress, utfordringer og vanskelige følelser. Gode mestringsstrategier er verktøy du kan bruke når livet blir vanskelig.\n\nMestring handler ikke om å unngå vanskelige følelser, men om å håndtere dem på en måte som ikke skader deg. Jo flere verktøy du har, desto bedre rustet er du." },
         { heading: "🎯 Problemfokusert mestring", text: "Handler om å løse selve problemet. Best når du kan påvirke situasjonen.\n\n• Identifisere problemet tydelig\n• Søke informasjon og råd\n• Lage en konkret plan\n• Ta tak i situasjonen steg for steg\n• Be om praktisk hjelp\n\nEksempel: Hvis du er stresset over en eksamen, kan du lage en leseplan, søke hjelp fra lærer, eller danne en kollokviegruppe." },
         { heading: "💚 Emosjonsfokusert mestring", text: "Handler om å håndtere følelsene når situasjonen er utenfor din kontroll.\n\n• Snakke med noen du stoler på\n• Akseptere det du ikke kan endre\n• Pusteteknikker og avspenning\n• Finne mening i situasjonen\n• Uttrykke følelser kreativt\n\nEksempel: Ved sorg eller tap kan du ikke endre situasjonen, men du kan bearbeide følelsene gjennom å snakke om det, skrive dagbok, eller søke støtte." },
@@ -946,7 +988,9 @@ export const translations = {
         { heading: "🌬️ Pusteteknikk 4-7-8", text: "Pusten er din raskeste vei til ro:\n\n1. Pust inn gjennom nesen i 4 sekunder\n2. Hold pusten i 7 sekunder\n3. Pust ut gjennom munnen i 8 sekunder\n4. Gjenta 4 ganger\n\nDette aktiverer kroppens avslapningsrespons og demper stresshormonene." }
       ]
     },
-    thoughtPatternsContent: [
+    thoughtPatternsContent: {
+      title: "Tankemønstre",
+      sections: [
         { heading: "📖 Hva er tankemønstre?", text: "Tankemønstre er automatiske måter du tolker det som skjer rundt deg. Vi tenker tusenvis av tanker hver dag, og mange skjer helt automatisk.\n\nNoen tankemønstre er hjelpsomme, mens andre er \"tankefeller\" som forsterker vonde følelser. Det fine er at tankemønstre kan endres når du blir bevisst på dem." },
         { heading: "🔄 Tanker påvirker følelser", text: "Samme situasjon kan gi helt ulike følelser avhengig av hvordan du tenker:\n\nEn venn svarer ikke på meldingen:\n• \"Hun er sikkert opptatt\" → Rolig, venter tålmodig\n• \"Hun liker meg ikke lenger\" → Trist, sender flere meldinger\n\nDet er ikke situasjonen i seg selv, men tolkningen din som skaper følelsen." },
         { heading: "⚠️ Vanlige tankefeller", text: "• Svart-hvitt tenkning: \"Hvis ikke perfekt, så mislykket\"\n• Katastrofetenkning: \"Dette kommer garantert til å gå galt\"\n• Tankelesning: \"Hun liker meg nok ikke\" (uten bevis)\n• Overgeneralisering: \"Jeg mislykkes alltid\"\n• Emosjonell resonnering: \"Jeg føler meg dum, så jeg er dum\"\n• \"Bør\"-tanker: \"Jeg burde klare dette uten hjelp\"" },
@@ -954,7 +998,9 @@ export const translations = {
         { heading: "🧘 Mindfulness", text: "Mindfulness lærer oss å observere tanker uten å bli fanget av dem:\n\n• Tanker er ikke fakta\n• Du er ikke tankene dine\n• Du kan velge hvilke tanker du gir oppmerksomhet\n\nÅ ha negative tanker er menneskelig. Målet er ikke å eliminere dem, men å forholde seg til dem på en sunnere måte." }
       ]
     },
-    stressContent: [
+    stressContent: {
+      title: "Stress",
+      sections: [
         { heading: "📖 Hva er stress?", text: "Stress er kroppens naturlige respons på krav og press. Litt stress kan faktisk være bra - det hjelper deg å være skjerpet og fokusert.\n\nProblemet oppstår når stresset blir for stort eller varer for lenge. Da kan det påvirke både fysisk og psykisk helse." },
         { heading: "⚖️ Godt vs. dårlig stress", text: "✓ Godt stress (eustress): Kortsiktig og overkommelig. Gir deg energi og motivasjon. Hjelper deg å prestere.\n\n✗ Dårlig stress (distress): Langvarig eller overveldende. Tapper deg for energi. Hemmer funksjon og velvære." },
         { heading: "🧠 Hva er kroppens respons på negativt stress?", text: "Når du opplever negativt stress, aktiveres \"fight or flight\"-responsen:\n\n• Hjertet slår raskere\n• Pusten blir raskere\n• Musklene spennes\n• Stresshormoner frigjøres\n\nDette var nyttig for forfedrene våre som måtte flykte fra rovdyr. I dag aktiveres samme respons av e-poster og deadlines." },
@@ -962,7 +1008,9 @@ export const translations = {
         { heading: "💪 Slik håndterer du stress", text: "• Identifiser stressfaktorene dine\n• Prioriter og deleger - du trenger ikke gjøre alt\n• Ta pauser gjennom dagen\n• Beveg deg - fysisk aktivitet reduserer stresshormoner\n• Si nei - det er lov å sette grenser\n• Sørg for nok søvn (7-9 timer)\n\nSøk hjelp hvis stresset varer lenge eller du fungerer dårlig i hverdagen." }
       ]
     },
-    mindfulnessContent: [
+    mindfulnessContent: {
+      title: "Mindfulness",
+      sections: [
         { heading: "📖 Hva er mindfulness?", text: "Mindfulness handler om å være fullt tilstede i øyeblikket - uten å dømme det du opplever. Det er en måte å forholde seg til tanker og følelser på som reduserer stress og øker velvære.\n\nMindfulness kommer fra buddhistisk meditasjon, men er i dag evidensbasert og brukes i helsevesenet verden over." },
         { heading: "🧠 Hvorfor mindfulness virker", text: "Forskning viser at regelmessig mindfulness-praksis:\n\n• Reduserer stress og bekymring\n• Forbedrer konsentrasjon og fokus\n• Styrker immunforsvaret\n• Øker emosjonell regulering\n• Fremmer bedre søvn\n• Reduserer blodtrykk" },
         { heading: "🌬️ Grunnleggende pusteteknikk", text: "1. Sett deg komfortabelt og lukk øynene\n2. Fokuser på pusten - kjenn luften strømme inn og ut\n3. Når tankene vandrer (og det vil de!), før oppmerksomheten forsiktig tilbake til pusten\n4. Start med 5 minutter daglig\n\nDet handler ikke om å tømme hodet for tanker, men om å observere dem uten å bli fanget." },
@@ -971,7 +1019,9 @@ export const translations = {
         { heading: "💡 Tips for å komme i gang", text: "• Start smått - 5 minutter er nok\n• Velg et fast tidspunkt hver dag\n• Bruk en app som Headspace eller Insight Timer\n• Vær tålmodig - det tar tid å bygge vanen\n• Husk: Det finnes ingen \"perfekt\" meditasjon" }
       ]
     },
-    selfCareContent: [
+    selfCareContent: {
+      title: "Egenomsorg",
+      sections: [
         { heading: "📖 Hva er egenomsorg?", text: "Egenomsorg handler om bevisste handlinger du gjør for å ta vare på din fysiske, mentale og emosjonelle helse. Det er ikke egoisme - det er nødvendig vedlikehold.\n\nSom de sier på flyet: \"Sett på din egen oksygenmaske først.\" Du kan ikke ta vare på andre hvis du selv er tom." },
         { heading: "🏃 Fysisk egenomsorg", text: "• Nok søvn (7-9 timer)\n• Regelmessig bevegelse\n• Sunn og variert mat\n• Drikk nok vann\n• Regelmessige helsesjekker\n• Begrens alkohol og koffein\n• Tid ute i frisk luft" },
         { heading: "🧠 Mental egenomsorg", text: "• Sett grenser for arbeid\n• Ta pauser gjennom dagen\n• Lær noe nytt\n• Begrens skjermtid og sosiale medier\n• Skriv dagbok\n• Praktiser mindfulness\n• Si nei til ting som tapper deg" },
@@ -979,7 +1029,9 @@ export const translations = {
         { heading: "🎯 Lag din egenomsorg-plan", text: "1. Identifiser hva som gir deg energi\n2. Finn ut hva som tapper deg\n3. Planlegg inn små pauser daglig\n4. Sett av tid til hobbyer ukentlig\n5. Lag en \"nød-kit\" for vanskelige dager\n\nEgenomsorg trenger ikke være spa og shopping - det kan være å si nei til en invitasjon eller gå en tur alene." }
       ]
     },
-    gratitudePracticeContent: [
+    gratitudePracticeContent: {
+      title: "Takknemlighetspraksis",
+      sections: [
         { heading: "📖 Kraften i takknemlighet", text: "Takknemlighet er mer enn å si \"takk\" - det er en måte å se verden på som fokuserer på det gode. Forskning viser at regelmessig takknemlighetspraksis kan:\n\n• Øke lykkenivået\n• Forbedre søvn\n• Styrke relasjoner\n• Redusere stress\n• Forbedre fysisk helse" },
         { heading: "✍️ Takknemlighetsjournal", text: "Den enkleste praksisen:\n\n1. Hver kveld, skriv ned 3 ting du er takknemlig for\n2. Vær spesifikk - \"den varme koppen kaffe i morges\" fremfor bare \"kaffe\"\n3. Varier - finn nye ting å verdsette\n4. Inkluder både store og små ting\n5. Reflekter over hvorfor du er takknemlig" },
         { heading: "💡 Andre måter å praktisere", text: "• Send en takkemelding til noen\n• Stopp opp og sett pris på øyeblikket\n• Si høyt hva du setter pris på\n• Ta bilder av ting du er takknemlig for\n• Del takknemlighet med familien ved middag\n• Skriv et takkebrev (du trenger ikke sende det)" },
@@ -987,7 +1039,9 @@ export const translations = {
         { heading: "⚠️ Vanlige feller", text: "• Å føle at du \"må\" være takknemlig\n• Å bruke takknemlighet til å undertrykke vanskelige følelser\n• Å sammenligne deg med andre som \"har det verre\"\n\nTakknemlighet handler ikke om å ignorere problemer, men om å se hele bildet - både utfordringer og gleder." }
       ]
     },
-    boundariesContent: [
+    boundariesContent: {
+      title: "Grenser",
+      sections: [
         { heading: "📖 Hva er grenser?", text: "Grenser er de usynlige linjene som definerer hvor du slutter og andre begynner. De beskytter din tid, energi, følelser og velvære.\n\nÅ sette grenser er ikke egoistisk - det er nødvendig for å ta vare på deg selv og ha sunne relasjoner." },
         { heading: "🔔 Typer grenser", text: "• Fysiske: Personlig rom, berøring, privatliv\n• Emosjonelle: Hva du deler, hvordan folk snakker til deg\n• Tid: Hvor mye tid du gir til andre\n• Mentale: Dine meninger og verdier\n• Materielle: Dine ting og penger\n• Digitale: Tilgjengelighet, sosiale medier" },
         { heading: "⚠️ Tegn på dårlige grenser", text: "• Du sier ja når du vil si nei\n• Du tar ansvar for andres følelser\n• Du føler deg ofte utnyttet\n• Du overarbeider for å please andre\n• Du deler for mye for raskt\n• Du tolererer respektløs behandling\n• Du føler deg skyldig for å ta vare på deg selv" },
@@ -995,7 +1049,9 @@ export const translations = {
         { heading: "🌱 Grenser og selvrespekt", text: "Å sette grenser forteller andre (og deg selv) at du har verdi. Det er en handling av selvrespekt.\n\nMennesker som respekterer deg vil respektere grensene dine. De som ikke gjør det, viser deg hvem de er.\n\nDet blir lettere med øvelse - start med små grenser og bygg derfra." }
       ]
     },
-    shameContent: [
+    shameContent: {
+      title: "Skam",
+      sections: [
         { heading: "Hva er skam?", text: "Skam er en av de mest smertefulle menneskelige følelsene. Mens skyld sier \"jeg gjorde noe galt\", sier skam \"jeg ER galt\".\n\nSkam handler om identitet - følelsen av å være fundamentalt feil, uverdig eller uakseptabel som menneske." },
         { heading: "Forskjellen på skam og skyld", text: "🔴 SKYLD handler om handling:\n• \"Jeg gjorde noe dumt\"\n• Kan repareres gjennom unnskyldning\n• Motiverer til å gjøre bedre\n\n🟤 SKAM handler om identitet:\n• \"Jeg er dum\"\n• Føles som om hele selvet er defekt\n• Fører ofte til tilbaketrekning" },
         { heading: "Hvor kommer skam fra?", text: "Skam utvikles ofte i barndommen gjennom:\n\n• Kritikk og nedverdigelse\n• Emosjonell neglekt\n• Mobbing fra jevnaldrende\n• Å bli fortalt at du er \"for mye\" eller \"ikke nok\"\n• Traumer og overgrep\n• Kulturelle og religiøse budskap" },
@@ -1013,6 +1069,9 @@ export const translations = {
     searchEntries: "Søk i innlegg...",
     noMatchingEntries: "Ingen matchende innlegg",
     deleteEntry: "Slett innlegg",
+    confirmDelete: "Er du sikker på at du vil slette dette innlegget?",
+    cancel: "Avbryt",
+    delete: "Slett",
     
     // Settings
     profile: "Profil",
@@ -1028,6 +1087,8 @@ export const translations = {
     age: "Alder",
     selectGender: "Velg kjønn",
     enterAge: "Skriv inn alder",
+    male: "Mann",
+    female: "Kvinne",
     other: "Annet",
     preferNotToSay: "Vil ikke si",
     years: "år",
@@ -1071,6 +1132,7 @@ export const translations = {
     register: "Registrer",
     email: "E-post",
     password: "Passord",
+    name: "Navn",
     confirmPassword: "Bekreft passord",
     forgotPassword: "Glemt passord?",
     orContinueWith: "Eller fortsett med",
@@ -1109,6 +1171,8 @@ export const translations = {
     biometricEnabled: "Biometrisk innlogging er aktivert",
     enable2FAForBiometric: "Aktiver tofaktorautentisering først for å bruke biometrisk innlogging",
     currentStatus: "Nåværende status",
+    active: "Aktiv",
+    inactive: "Inaktiv",
     loginWithBiometric: "Logg inn med biometri",
     biometricLoginFailed: "Biometrisk innlogging feilet",
     or: "eller",
@@ -1124,7 +1188,12 @@ export const translations = {
     
     // Registration
     createAccount: "Opprett konto",
+    startYourJourney: "Start din reise mot bedre selvforståelse",
     fullName: "Fullt navn",
+    confirmPassword: "Bekreft passord",
+    signUp: "Opprett konto",
+    alreadyHaveAccount: "Har du allerede en konto?",
+    signIn: "Logg inn",
     
     // Terms and Privacy
     iAccept: "Jeg godtar",
@@ -1148,6 +1217,7 @@ export const translations = {
     startChattingToSeeHistory: "Start en samtale for å se historikken her",
     yesterday: "I går",
     recentReflections: "Siste refleksjoner",
+    seeAll: "Se alle",
     noReflectionsYet: "Ingen refleksjoner ennå",
     startFirstReflection: "Start din første refleksjon for å komme i gang",
     journalSummary: "Din journal",
@@ -1155,6 +1225,14 @@ export const translations = {
     goalsCompleted: "Mål fullført",
     
     // Goal categories (matching Life areas)
+    work: "Jobb/Karriere",
+    relationships: "Relasjoner",
+    health: "Helse",
+    finances: "Økonomi",
+    social: "Sosialt",
+    hobbies: "Hobbyer/Fritid",
+    spirituality: "Åndelig vekst",
+    personalGrowth: "Personlig utvikling",
     
     // Suggested goals section
     suggestedGoals: "Forslag til mål",
@@ -1209,10 +1287,14 @@ export const translations = {
     personalGrowthGoal4: "Sette og nå et stort mål",
     thisWeek: "Denne uken",
     reflectionChat: "Chat",
+    dailyEncouragement: "Dagens oppmuntring",
     todaysMood: "Dagens humør",
     
     // Life section extra
     reflectOnLifeAreas: "Reflekter over ulike områder av livet ditt",
+    update: "Oppdater",
+    reflect: "Reflekter",
+    save: "Lagre",
     writeFreely: "Skriv fritt om dette området av livet ditt...",
     
     // Feedback
@@ -1228,6 +1310,7 @@ export const translations = {
     // Subscription
     freeTrial: "7 dagers gratis prøveperiode",
     trialEndsIn: "Prøveperioden utløper om",
+    days: "dager",
     monthly: "Månedlig",
     yearly: "Årlig",
     perMonth: "/mnd",
@@ -1271,6 +1354,7 @@ export const translations = {
     longestStreak: "Lengste streak",
     daysInARow: "dager på rad",
     day: "dag",
+    days: "dager",
     keepItUp: "Fortsett sånn!",
     startStreak: "Reflekter i dag for å starte din streak!",
     weeklyProgress: "Ukentlig fremgang",
@@ -1315,6 +1399,7 @@ export const translations = {
     chatSuggestion3: "Fortell meg om tankemønstre",
     newConversation: "Ny samtale",
     clearChat: "Tøm chat",
+    chatHistory: "Chathistorikk",
     
     // Dynamic home screen content
     howIsYourDayGoing: "Hvordan går dagen din?",
@@ -1401,11 +1486,16 @@ export const translations = {
     chatMessageSavedDesc: "Meldingen er lagret i \"Daglige refleksjoner\".",
     chatSaveError: "Kunne ikke lagre meldingen.",
     chatTyping: "Skriver...",
+    chatPlaceholder: "Skriv en melding...",
     chatOnline: "Online",
     chatOffline: "Frakoblet",
     chatOfflineMessage: "Beklager, jeg kunne ikke koble til akkurat nå. Prøv igjen om litt. 💙",
     chatAuthError: "Du må være logget inn for å chatte. 💙",
+    chatWelcomeAI: "Jeg er Mindary, din samtalepartner. Del det som er på hjertet ditt - jeg er her for å lytte og støtte deg.",
     chatSuggestionTitle: "Du kan for eksempel si:",
+    chatSuggestion1: "\"Jeg føler meg stresset i dag\"",
+    chatSuggestion2: "\"Kan vi snakke om noe som plager meg?\"",
+    chatSuggestion3: "\"Jeg trenger noen å snakke med\"",
     chatDisclaimer: "Mindary er en AI-samtalepartner og erstatter ikke profesjonell hjelp.",
     
     // === GUIDED CHAT (Button-based conversation) - kept for backwards compatibility ===
@@ -1417,6 +1507,7 @@ export const translations = {
     chatWelcomeText: "Dette er et trygt sted for refleksjon og å sjekke inn med deg selv.",
     startChat: "Start samtale",
     startNewChat: "Start ny samtale",
+    reflectionChat: "Refleksjon",
     chatContinueMessage: "Selvfølgelig! Hva vil du snakke om?",
     chatGoodbye: "Ha det bra! 💙 Kom gjerne tilbake når du trenger en prat.",
     
@@ -1425,10 +1516,13 @@ export const translations = {
     moodReallyBad: "Veldig dårlig",
     moodNotGood: "Ikke så bra",
     moodABitDown: "Litt nedfor",
+    moodOkay: "Helt greit",
     moodSoSo: "Sånn passe",
+    moodGood: "Bra",
     moodQuiteGood: "Ganske bra",
     moodVeryGood: "Veldig bra",
     moodFantastic: "Fantastisk",
+    moodAmazing: "Helt utrolig",
     
     // Mood responses - Very Negative (5 variants)
     moodResponseVeryNegative1: "Jeg er lei for at du har det så vanskelig. 💙 Det tar mot å innrømme det.",
@@ -1481,6 +1575,8 @@ export const translations = {
     moodFollowUpVeryPositive3: "Fortell meg mer om hva som gjør deg så glad!",
     
     // Reasons - Negative - expanded
+    moodResponseVeryPositive2: "Wow! Det lyser av deg! ✨ Slike dager er verdifulle.",
+    moodFollowUpVeryPositive: "Hva gjør denne dagen så spesiell?",
     
     // Reasons - Negative - expanded
     reasonStress: "Stress og press",
@@ -1933,6 +2029,7 @@ export const translations = {
     backgroundAutumn: "Høst",
     backgroundWinter: "Vinter",
     backgroundSpring: "Vår",
+    security: "Sikkerhet",
     lockApp: "Lås appen",
     privacyMessage: "All data lagres kun lokalt på din enhet. Ingen informasjon sendes til servere.",
     backup: "Sikkerhetskopi",
@@ -1940,10 +2037,24 @@ export const translations = {
     backupSubtext: "Lagre dagboken din i skyen",
     deleteAllData: "Slett all data",
     deleteAllDataConfirm: "Er du sikker på at du vil slette all data? Dette kan ikke angres.",
+    delete: "Slett",
+    years: "år",
     setAge: "Angi alder",
     invalidAge: "Vennligst skriv inn en gyldig alder",
+    enterName: "Skriv inn navn",
+    nameUpdated: "Navnet er oppdatert!",
+    success: "Suksess",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Livsområder",
+    lifeSubtitle: "Hold oversikt over ulike områder i livet ditt",
+    notYetAnswered: "Ikke besvart",
+    edit: "Rediger",
+    relationships: "Relasjoner",
+    finances: "Økonomi",
+    hobbies: "Hobbyer",
+    spirituality: "Åndelig",
+    personalGrowth: "Personlig utvikling",
     
     // Life area questions
     lifeStatus: "Status",
@@ -2125,6 +2236,7 @@ export const translations = {
     monthDecemberDesc: "Magisk vintermelodi",
     ambientMusic: "Bakgrunnsmusikk",
     selectTrack: "Velg spor",
+    nowPlaying: "Spiller nå",
     
     // === TROPHIES ===
     trophies: "Trofeer",
@@ -2204,6 +2316,7 @@ export const translations = {
     rarityEpic: "Episk",
     rarityLegendary: "Legendarisk",
   },
+  
   en: {
     appName: "Mindary",
     home: "Home",
@@ -2277,6 +2390,7 @@ export const translations = {
     // Days display
     daysOver: "days overdue",
     daysLeft: "days left",
+    today: "Today!",
     // Goal suggestions - Work
     goalSuggestWorkSkill: "Learn a new skill",
     goalSuggestWorkProject: "Complete an important project",
@@ -2644,6 +2758,7 @@ export const translations = {
     back: "Back",
     finish: "Finish",
     skip: "Skip",
+    howAreYouToday: "How are you feeling today?",
     howAreYouPlaceholder: "Describe how you're feeling right now...",
     whatDidYouFeel: "What did you feel?",
     selectAllThatApply: "Select all that apply",
@@ -2661,13 +2776,17 @@ export const translations = {
     entrySaved: "Entry saved!",
     summary: "Summary",
     lifeOverview: "Life Overview",
+    lifeAreas: "Life Areas",
     updateLifeArea: "Update area",
     lastUpdated: "Last updated",
     update: "Update",
     reflect: "Reflect",
     notYetAnswered: "Not yet answered",
+    work: "Work/Career",
     relationships: "Relationships/Family",
+    health: "Health",
     finances: "Finances",
+    social: "Social connections",
     hobbies: "Hobbies/Leisure",
     spirituality: "Spirituality/Meaning",
     personalGrowth: "Personal growth",
@@ -2680,9 +2799,13 @@ export const translations = {
     send: "Send",
     
     // Diary
+    diary: "Diary",
+    allYourReflections: "All your reflections",
+    noDiaryEntries: "No entries yet",
     
     // Goals
     goals: "Goals",
+    myGoals: "My Goals",
     myBadges: "My Trophies",
     // Badge titles - OLD (keeping for backwards compatibility)
     badge_first_goal: "First Step",
@@ -2956,23 +3079,34 @@ export const translations = {
     trophy_all_rounder_howTo: "Earn at least one trophy in each category",
     
     setGoals: "Set your goals",
+    addGoal: "Add goal",
+    noGoalsYet: "No goals yet",
     startSettingGoals: "Start setting goals to track your progress",
     goalCompleted: "Completed",
     goalProgress: "Progress",
+    goalCompleted: "Completed",
     tapToOpen: "Tap to open",
     healthGoals: "Health",
     goalCategories: "Category",
+    healthGoals: "Health",
     personalGoals: "Personal",
     workGoals: "Work",
     relationshipsGoals: "Relationships",
     createNewGoal: "Create new goal",
+    goalTitle: "Goal title",
+    goalDescription: "Description (optional)",
     goalDeadline: "Deadline (optional)",
+    deleteGoal: "Delete goal",
     confirmDelete: "Are you sure you want to delete this goal?",
+    cancel: "Cancel",
+    delete: "Delete",
     save: "Save",
     seeAll: "All",
     
     // Photo permissions
     addPhotos: "Add photos",
+    gallery: "Gallery",
+    camera: "Camera",
     photos: "Photos",
     permissionRequired: "Permission required",
     photoPermissionNeeded: "We need access to your photo library to add images to your diary.",
@@ -3008,6 +3142,7 @@ export const translations = {
     seeResult: "See result",
     quizComplete: "Quiz complete!",
     youGot: "You got",
+    of: "of",
     correctAnswers: "correct",
     perfectScore: "Fantastic! You've mastered this topic! 🌟",
     greatScore: "Impressive! You have great knowledge! 🎯",
@@ -3048,7 +3183,14 @@ export const translations = {
     gameCategory_boundaries_desc: "Learn to set healthy boundaries",
     
     // Avatar
+    chooseAvatar: "Choose avatar",
+    choose: "Choose",
+    selectAvatarBelow: "Select an avatar below",
+    female: "Female",
+    male: "Male",
+    neutral: "Neutral",
     markAsComplete: "Mark as complete",
+    deleteGoal: "Delete goal",
     
     // Chat - AI only
     aiChat: "AI Guide",
@@ -3087,9 +3229,16 @@ export const translations = {
     // Trophies
     trophyCollection: "Trophy Collection",
     trophiesEarned: "trophies earned",
+    yourTrophies: "Your trophies",
+    lockedTrophies: "Locked trophies",
+    earned: "Earned",
     
     // Common
+    save: "Save",
+    cancel: "Cancel",
+    delete: "Delete",
     edit: "Edit",
+    done: "Done",
     close: "Close",
     confirm: "Confirm",
     success: "Success",
@@ -3115,7 +3264,7 @@ export const translations = {
     seekHelpIfNeeded: "If you're struggling, don't hesitate to seek professional help. You deserve support.",
     
     // Topic Content - English
-    selfEsteemContent: [
+    selfEsteemContent: {
       title: "Self-esteem",
       sections: [
         { heading: "What is self-esteem?", text: "Self-esteem is about the fundamental feeling you have about yourself - whether you feel valuable and good enough as a person. It's not the same as self-confidence.\n\nSelf-esteem is the deep feeling of being worthy, regardless of what you do or achieve." },
@@ -3126,35 +3275,45 @@ export const translations = {
         { heading: "Remember this", text: "Your worth as a person is not dependent on achievements, appearance, or others' opinions of you. You are valuable just as you are - with all your strengths and weaknesses.\n\nYou are NOT your shame. Feeling wrong doesn't mean you actually ARE wrong." }
       ]
     },
-    copingContent: [
+    copingContent: {
+      title: "Coping",
+      sections: [
         { heading: "What is coping?", text: "Coping is about how you handle stress, challenges, and difficult emotions in everyday life. Everyone copes in their own way, and there's no \"right\" way to do it.\n\nGood coping strategies are tools you can use when life gets difficult." },
         { heading: "Healthy coping strategies", text: "💚 Social support:\n• Talk to someone you trust\n• Ask for help when you need it\n\n💚 Physical activity:\n• A short walk can do wonders\n• Movement releases endorphins\n\n💚 Creative expression:\n• Writing, drawing, music\n• It's about expressing yourself\n\n💚 Self-care:\n• Breathing techniques and mindfulness\n• Time in nature" },
         { heading: "Unhealthy coping strategies", text: "Some strategies feel good in the moment but make things worse over time:\n\n⚠️ Avoidance - not addressing the problem\n⚠️ Substances - alcohol, medications\n⚠️ Overeating or undereating\n⚠️ Isolating from others\n\nIf you recognize yourself, it's important to seek help." },
         { heading: "Build your own toolkit", text: "Create a personal list of things that help you:\n\n📝 Write down 5 activities that calm you\n📝 Who can you call when you need to talk?\n📝 What gives you energy?\n📝 Which places make you feel safe?" }
       ]
     },
-    thoughtPatternsContent: [
+    thoughtPatternsContent: {
+      title: "Thought Patterns",
+      sections: [
         { heading: "What are thought patterns?", text: "Thought patterns are automatic ways you interpret what happens around you. We think thousands of thoughts every day, and many of them happen completely automatically.\n\nSome thought patterns are helpful, while others can be \"thought traps\" that reinforce painful emotions." },
         { heading: "Common thought traps", text: "🔴 Black-and-white thinking\n\"If I'm not perfect, I'm a failure\"\n\n🔴 Catastrophizing\n\"This is definitely going to go wrong\"\n\n🔴 Mind reading\n\"She didn't smile - she probably doesn't like me\"\n\n🔴 Personalization\n\"It's my fault the mood got bad\"\n\n🔴 \"Should\" statements\n\"I should be able to do this without help\"" },
         { heading: "How to challenge your thoughts", text: "1️⃣ Identify the thought\nWhat are you thinking right now?\n\n2️⃣ Ask questions\n• Is this fact or my interpretation?\n• What's the evidence for and against?\n• Would I say this to a friend?\n\n3️⃣ Find a more balanced thought\nWhat's a fairer way to see the situation?" },
         { heading: "Tips", text: "It takes time to change thought patterns - be patient with yourself! Write down your thoughts. It makes them easier to work with." }
       ]
     },
-    stressContent: [
+    stressContent: {
+      title: "Stress",
+      sections: [
         { heading: "What is stress?", text: "Stress is the body's natural response to demands and pressure. A little stress can actually be good - it helps you stay alert and focused.\n\nThe problem arises when stress becomes too much or lasts too long." },
         { heading: "Physical signs of stress", text: "• Headaches and tension in neck/shoulders\n• Muscle pain\n• Sleep problems\n• Constant fatigue\n• Stomach problems\n• Rapid heartbeat" },
         { heading: "Mental signs of stress", text: "• Irritability and short temper\n• Difficulty concentrating\n• Constant worry\n• Feeling overwhelmed\n• Low mood\n• Feeling of losing control" },
         { heading: "How to handle stress", text: "✓ Identify your stressors\n✓ Prioritize and delegate\n✓ Take breaks\n✓ Move your body\n✓ Breathe deeply\n✓ Say no - it's okay to set boundaries\n✓ Seek support" }
       ]
     },
-    anxietyContent: [
+    anxietyContent: {
+      title: "Anxiety",
+      sections: [
         { heading: "What is anxiety?", text: "Anxiety is the body's natural alarm system. It has helped humans survive for thousands of years.\n\nAnxiety becomes a problem when:\n• It occurs without real threat\n• It's much stronger than the situation warrants\n• It prevents you from daily activities" },
         { heading: "How anxiety feels in the body", text: "When anxiety kicks in:\n\n• Heart beats faster\n• You breathe faster\n• You sweat\n• Stomach gets upset\n• You tremble\n\nThis is uncomfortable but not dangerous. The body is trying to protect you." },
         { heading: "Different types of anxiety", text: "• Generalized anxiety - constant worry\n• Social anxiety - fear of others' judgment\n• Panic disorder - sudden, intense attacks\n• Specific phobias - fear of certain things\n• Health anxiety - excessive worry about illness" },
         { heading: "What can help?", text: "🌬️ Breathing technique (4-7-8):\nBreathe in for 4 seconds, hold for 7, out for 8\n\n🦶 Grounding (5-4-3-2-1):\nSee 5 things, hear 4, feel 3, smell 2, taste 1\n\n💪 Gradual exposure:\nFace what you fear in small steps\n\n🏃 Physical activity:\nBurns stress hormones" }
       ]
     },
-    depressionContent: [
+    depressionContent: {
+      title: "Depression",
+      sections: [
         { heading: "What is depression?", text: "Depression is more than being sad or having a bad day. It's a condition that affects how you think, feel, and function.\n\nDepression can range from mild to severe, and can be treated." },
         { heading: "Common signs of depression", text: "• Persistent sadness or emptiness\n• Lost interest in things you used to enjoy\n• Sleep problems\n• Constant fatigue\n• Concentration difficulties\n• Changed appetite\n• Feelings of worthlessness\n• Thoughts that nothing matters" },
         { heading: "Important to know", text: "💚 Depression is NOT your fault\nIt's an illness, not a weakness\n\n💚 Depression CAN be treated\nWith the right help, most people get better\n\n💚 You are NOT alone\nMany experience depression\n\n💚 There IS hope" },
@@ -3162,7 +3321,9 @@ export const translations = {
         { heading: "When should you seek help?", text: "Contact a doctor or psychologist if:\n• Symptoms last more than two weeks\n• You have difficulty functioning\n• You have thoughts of harming yourself\n\nIt's BRAVE to ask for help." }
       ]
     },
-    shameContent: [
+    shameContent: {
+      title: "Shame",
+      sections: [
         { heading: "What is shame?", text: "Shame is one of the most painful human emotions. While guilt says \"I did something wrong,\" shame says \"I AM wrong.\"\n\nShame is about identity - the feeling of being fundamentally flawed, unworthy, or unacceptable as a person." },
         { heading: "The difference between shame and guilt", text: "🔴 GUILT is about action:\n• \"I did something stupid\"\n• Can be repaired through apology\n• Motivates doing better\n\n🟤 SHAME is about identity:\n• \"I am stupid\"\n• Feels like the whole self is defective\n• Often leads to withdrawal" },
         { heading: "Where does shame come from?", text: "Shame often develops in childhood through:\n\n• Criticism and humiliation\n• Emotional neglect\n• Bullying from peers\n• Being told you're \"too much\" or \"not enough\"\n• Trauma and abuse\n• Cultural and religious messages" },
@@ -3181,14 +3342,28 @@ export const translations = {
     totalReflections: "Total reflections",
     reflectionsToday: "Reflections today",
     reflectionsThisWeek: "This week",
+    diaryEntries: "Diary entries",
     chatHistory: "Chat history",
     noChatHistory: "No chat history yet",
     startChattingToSeeHistory: "Start a conversation to see history here",
     yesterday: "Yesterday",
     recentReflections: "Recent reflections",
+    seeAll: "See all",
+    noReflectionsYet: "No reflections yet",
+    startFirstReflection: "Start your first reflection to begin your journey",
+    journalSummary: "Your journal",
     reflections: "Reflections",
+    goalsCompleted: "Goals completed",
     
     // Goal categories (matching Life areas)
+    work: "Work/Career",
+    relationships: "Relationships",
+    health: "Health",
+    finances: "Finances",
+    social: "Social",
+    hobbies: "Hobbies/Leisure",
+    spirituality: "Spiritual growth",
+    personalGrowth: "Personal growth",
     
     // Suggested goals section
     suggestedGoals: "Suggested goals",
@@ -3245,6 +3420,9 @@ export const translations = {
     
     // Life section extra
     reflectOnLifeAreas: "Reflect on different areas of your life",
+    update: "Update",
+    reflect: "Reflect",
+    save: "Save",
     writeFreely: "Write freely about this area of your life...",
     
     // Feedback
@@ -3262,6 +3440,7 @@ export const translations = {
     fillAllFields: "Please fill in all fields",
     loginFailed: "Login failed",
     googleLoginFailed: "Google login failed",
+    howDoYouFeel: "How do you feel?",
     whatHappened: "What happened?",
     whatHappenedPlaceholder: "Describe the situation or event...",
     reflection: "Reflection",
@@ -3273,18 +3452,29 @@ export const translations = {
     continueWithApple: "Continue with Apple",
     noMatchingEntries: "No matching entries",
     deleteEntry: "Delete entry",
+    confirmDelete: "Are you sure you want to delete this entry?",
+    cancel: "Cancel",
+    delete: "Delete",
+    profile: "Profile",
+    language: "Language",
+    notifications: "Notifications",
     dailyReminder: "Daily reminder",
     reminderTime: "Reminder time",
+    privacy: "Privacy",
     privacyNote: "All data is stored securely and privately",
+    logout: "Log out",
     subscription: "Subscription",
     gender: "Gender",
     age: "Age",
     selectGender: "Select gender",
     enterAge: "Enter age",
+    male: "Male",
+    female: "Female",
     other: "Other",
     preferNotToSay: "Prefer not to say",
     years: "years",
     profileInfo: "Profile information",
+    editProfile: "Edit profile",
     saveProfile: "Save",
     
     // Promo codes
@@ -3322,6 +3512,7 @@ export const translations = {
     register: "Register",
     email: "Email",
     password: "Password",
+    name: "Name",
     confirmPassword: "Confirm password",
     forgotPassword: "Forgot password?",
     orContinueWith: "Or continue with",
@@ -3332,6 +3523,7 @@ export const translations = {
     signIn: "Sign in",
     freeTrial: "7 days free trial",
     trialEndsIn: "Trial ends in",
+    days: "days",
     monthly: "Monthly",
     yearly: "Yearly",
     perMonth: "/month",
@@ -3405,8 +3597,12 @@ export const translations = {
     chatSuggestion3: "Tell me about thought patterns",
     newConversation: "New conversation",
     clearChat: "Clear chat",
+    chatHistory: "Chat history",
     
     // Dynamic home screen content
+    howIsYourDayGoing: "How is your day going?",
+    howWasYourDay: "So nice to see you again!",
+    timeToRelax: "Time for some peace and reflection",
     dailyQuote1: "Every day is a new opportunity to take care of yourself.",
     dailyQuote2: "You are stronger than you think, and you deserve care.",
     dailyQuote3: "Small steps forward are still progress.",
@@ -3495,12 +3691,15 @@ export const translations = {
     chatDisclaimer: "Mindary is an AI conversation partner and does not replace professional help.",
     startChat: "Start conversation",
     startNewChat: "Start new conversation",
+    reflectionChat: "Reflection",
     chatContinueMessage: "Of course! What would you like to talk about?",
     chatGoodbye: "Take care! 💙 Feel free to come back whenever you need a chat.",
     
     // Mood options
     moodTerrible: "Terrible",
     moodNotGood: "Not so good",
+    moodOkay: "Okay",
+    moodGood: "Good",
     moodQuiteGood: "Pretty good",
     moodVeryGood: "Very good",
     moodFantastic: "Fantastic",
@@ -3622,6 +3821,7 @@ export const translations = {
     callHelpline: "Call Mental Health: 116 123",
     
     // === CRISIS SUPPORT ===
+    crisisTitle: "You are not alone",
     crisisMessage: "It sounds like you're having a very difficult time right now. There are people who want to help you.",
     crisisHelpline: "Mental Health Helpline",
     crisisHelplineNumber: "116 123",
@@ -3658,6 +3858,7 @@ export const translations = {
     reflectionsAt: "at",
     
     // === HOME SCREEN ===
+    homeDailyReflections: "Daily reflections",
     homeDailyReflectionsDesc: "View your saved thoughts and insights",
     
     // === COMMON ===
@@ -3740,17 +3941,32 @@ export const translations = {
     backgroundAutumn: "Autumn",
     backgroundWinter: "Winter",
     backgroundSpring: "Spring",
+    security: "Security",
     lockApp: "Lock app",
     privacyMessage: "All data is stored only locally on your device. No information is sent to servers.",
+    backup: "Backup",
     backupRestore: "Backup & Restore",
     backupSubtext: "Save your diary to the cloud",
     deleteAllData: "Delete all data",
     deleteAllDataConfirm: "Are you sure you want to delete all data? This cannot be undone.",
+    delete: "Delete",
+    years: "years",
     setAge: "Set age",
     invalidAge: "Please enter a valid age",
+    enterName: "Enter name",
+    nameUpdated: "Name has been updated!",
+    success: "Success",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Life areas",
     lifeSubtitle: "Keep track of different areas in your life",
+    notYetAnswered: "Not answered yet",
+    edit: "Edit",
+    relationships: "Relationships",
+    finances: "Finances",
+    hobbies: "Hobbies",
+    spirituality: "Spirituality",
+    personalGrowth: "Personal growth",
     
     // Life area questions
     lifeStatus: "Status",
@@ -3906,7 +4122,15 @@ export const translations = {
     growthReadSometimes: "Yes, sometimes",
     
     // Home screen
+    dailyEncouragement: "Daily encouragement",
+    welcomeMessage: "Your journey starts here",
+    welcomeSubtext: "Remember that every day is a new opportunity to take care of yourself. You're doing a fantastic job reflecting on your thoughts and feelings.",
+    recentReflections: "Recent reflections",
+    noReflectionsYet: "No reflections yet",
+    startFirstReflection: "Start your first reflection",
     reflectionsTotal: "Total reflections",
+    thisWeek: "This week",
+    seeAll: "See all",
     
     // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "January",
@@ -3935,6 +4159,7 @@ export const translations = {
     monthDecemberDesc: "Magical winter melody",
     ambientMusic: "Background Music",
     selectTrack: "Select track",
+    nowPlaying: "Now playing",
     
     // === TROPHIES ===
     trophies: "Trophies",
@@ -4011,6 +4236,7 @@ export const translations = {
     rarityEpic: "Epic",
     rarityLegendary: "Legendary",
   },
+  
   de: {
     appName: "Therapietagebuch",
     home: "Startseite",
@@ -4163,6 +4389,7 @@ export const translations = {
     startSettingGoals: "Setze Ziele, um deinen Fortschritt zu verfolgen",
     goalCompleted: "Ziel erreicht!",
     goalProgress: "Fortschritt",
+    goalCompleted: "Abgeschlossen",
     tapToOpen: "Tippen zum Öffnen",
     // Goal categories
     goalCatWork: "Arbeit",
@@ -4302,6 +4529,14 @@ export const translations = {
     goalsCompleted: "Ziele erreicht",
     
     // Goal categories
+    work: "Arbeit/Karriere",
+    relationships: "Beziehungen",
+    health: "Gesundheit",
+    finances: "Finanzen",
+    social: "Soziales",
+    hobbies: "Hobbys/Freizeit",
+    spirituality: "Spirituelles Wachstum",
+    personalGrowth: "Persönliches Wachstum",
     
     // Suggested goals
     suggestedGoals: "Vorgeschlagene Ziele",
@@ -4340,6 +4575,8 @@ export const translations = {
     personalGrowthGoal4: "Ein großes Ziel setzen und erreichen",
     thisWeek: "Diese Woche",
     reflectOnLifeAreas: "Reflektiere über verschiedene Lebensbereiche",
+    update: "Aktualisieren",
+    reflect: "Reflektieren",
     save: "Speichern",
     writeFreely: "Schreibe frei über diesen Lebensbereich...",
     support: "Support",
@@ -4389,6 +4626,7 @@ export const translations = {
     learningGamesDesc: "Teste dein Wissen mit unterhaltsamen Quiz!",
     gamesIntro: "Lerne über psychische Gesundheit durch unterhaltsame Quiz! Wähle eine Kategorie und teste dein Wissen. Dein Fortschritt wird automatisch gespeichert.",
     completed: "abgeschlossen",
+    tapToOpen: "Tippen zum Öffnen",
     loadingProgress: "Lade Fortschritt...",
     didYouKnow: "Wusstest du...",
     gamesTip: "Über psychische Gesundheit zu lernen macht es einfacher, dich selbst und andere zu verstehen. Das Spiel priorisiert Fragen, die du noch nicht beantwortet hast!",
@@ -4398,6 +4636,7 @@ export const translations = {
     seeResult: "Ergebnis anzeigen",
     quizComplete: "Quiz abgeschlossen!",
     youGot: "Du hast",
+    of: "von",
     correctAnswers: "richtig",
     perfectScore: "Fantastisch! Du beherrschst dieses Thema! 🌟",
     greatScore: "Beeindruckend! Du hast tolles Wissen! 🎯",
@@ -4689,7 +4928,12 @@ export const translations = {
     dailyEncouragement: "Tägliche Ermutigung",
     welcomeMessage: "Deine Reise beginnt hier",
     welcomeSubtext: "Denk daran, dass jeder Tag eine neue Gelegenheit ist, für dich selbst zu sorgen. Du machst einen fantastischen Job, indem du über deine Gedanken und Gefühle nachdenkst.",
+    recentReflections: "Neueste Reflexionen",
+    noReflectionsYet: "Noch keine Reflexionen",
+    startFirstReflection: "Beginne deine erste Reflexion",
     reflectionsTotal: "Reflexionen insgesamt",
+    thisWeek: "Diese Woche",
+    seeAll: "Alle anzeigen",
     
     // Feelings
     peaceful: "Friedlich",
@@ -4711,6 +4955,7 @@ export const translations = {
     backupSubtext: "Speichere dein Tagebuch in der Cloud",
     deleteAllData: "Alle Daten löschen",
     deleteAllDataConfirm: "Bist du sicher, dass du alle Daten löschen möchtest? Dies kann nicht rückgängig gemacht werden.",
+    delete: "Löschen",
     years: "Jahre",
     setAge: "Alter eingeben",
     invalidAge: "Bitte gib ein gültiges Alter ein",
@@ -4719,8 +4964,15 @@ export const translations = {
     success: "Erfolg",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Lebensbereiche",
     lifeSubtitle: "Behalte verschiedene Bereiche deines Lebens im Blick",
+    notYetAnswered: "Noch nicht beantwortet",
     edit: "Bearbeiten",
+    relationships: "Beziehungen",
+    finances: "Finanzen",
+    hobbies: "Hobbys",
+    spirituality: "Spiritualität",
+    personalGrowth: "Persönliche Entwicklung",
     lifeYes: "Ja",
     lifeNo: "Nein",
     
@@ -5036,6 +5288,8 @@ export const translations = {
     // Moods
     moodAmazing: "Fantastisch",
     moodHappy: "Glücklich",
+    moodGood: "Gut",
+    moodOkay: "Okay",
     moodSad: "Traurig",
     moodAnxious: "Ängstlich",
     
@@ -5158,6 +5412,7 @@ export const translations = {
     rarityEpic: "Episch",
     rarityLegendary: "Legendär",
   },
+
   fr: {
     appName: "Journal Thérapeutique",
     home: "Accueil",
@@ -5310,6 +5565,7 @@ export const translations = {
     startSettingGoals: "Commencez à définir des objectifs",
     goalCompleted: "Objectif atteint!",
     goalProgress: "Progrès",
+    goalCompleted: "Terminé",
     tapToOpen: "Appuyez pour ouvrir",
     // Goal categories
     goalCatWork: "Travail",
@@ -5448,6 +5704,14 @@ export const translations = {
     goalsCompleted: "Objectifs atteints",
     
     // Goal categories
+    work: "Travail/Carrière",
+    relationships: "Relations",
+    health: "Santé",
+    finances: "Finances",
+    social: "Social",
+    hobbies: "Loisirs",
+    spirituality: "Croissance spirituelle",
+    personalGrowth: "Développement personnel",
     
     // Suggested goals
     suggestedGoals: "Objectifs suggérés",
@@ -5486,6 +5750,8 @@ export const translations = {
     personalGrowthGoal4: "Fixer et atteindre un grand objectif",
     thisWeek: "Cette semaine",
     reflectOnLifeAreas: "Réfléchissez aux différents domaines de votre vie",
+    update: "Mettre à jour",
+    reflect: "Réfléchir",
     save: "Sauvegarder",
     writeFreely: "Écrivez librement...",
     support: "Support",
@@ -5535,6 +5801,7 @@ export const translations = {
     learningGamesDesc: "Testez vos connaissances avec des quiz amusants!",
     gamesIntro: "Apprenez sur la santé mentale à travers des quiz amusants! Choisissez une catégorie et testez vos connaissances. Votre progression est sauvegardée automatiquement.",
     completed: "terminé",
+    tapToOpen: "Appuyez pour ouvrir",
     loadingProgress: "Chargement de la progression...",
     didYouKnow: "Saviez-vous que...",
     gamesTip: "Apprendre sur la santé mentale facilite la compréhension de soi et des autres. Le jeu priorise les questions auxquelles vous n'avez pas encore répondu!",
@@ -5544,6 +5811,7 @@ export const translations = {
     seeResult: "Voir le résultat",
     quizComplete: "Quiz terminé!",
     youGot: "Vous avez obtenu",
+    of: "sur",
     correctAnswers: "bonnes réponses",
     perfectScore: "Fantastique! Vous maîtrisez ce sujet! 🌟",
     greatScore: "Impressionnant! Vous avez de bonnes connaissances! 🎯",
@@ -5572,6 +5840,7 @@ export const translations = {
     longestStreak: "Plus longue série",
     daysInARow: "jours consécutifs",
     day: "jour",
+    days: "jours",
     keepItUp: "Continuez comme ça!",
     startStreak: "Réfléchissez aujourd'hui pour commencer votre série!",
     aboutApp: "À propos de l'app",
@@ -5800,7 +6069,12 @@ export const translations = {
     dailyEncouragement: "Encouragement du jour",
     welcomeMessage: "Votre voyage commence ici",
     welcomeSubtext: "N'oubliez pas que chaque jour est une nouvelle opportunité de prendre soin de vous. Vous faites un travail fantastique en réfléchissant à vos pensées et sentiments.",
+    recentReflections: "Réflexions récentes",
+    noReflectionsYet: "Pas encore de réflexions",
+    startFirstReflection: "Commencez votre première réflexion",
     reflectionsTotal: "Réflexions totales",
+    thisWeek: "Cette semaine",
+    seeAll: "Voir tout",
     
     // Feelings
     peaceful: "Paisible",
@@ -5822,6 +6096,7 @@ export const translations = {
     backupSubtext: "Sauvegardez votre journal dans le cloud",
     deleteAllData: "Supprimer toutes les données",
     deleteAllDataConfirm: "Êtes-vous sûr de vouloir supprimer toutes les données? Cette action est irréversible.",
+    delete: "Supprimer",
     years: "ans",
     setAge: "Définir l'âge",
     invalidAge: "Veuillez entrer un âge valide",
@@ -5830,8 +6105,15 @@ export const translations = {
     success: "Succès",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Domaines de vie",
     lifeSubtitle: "Suivez les différents aspects de votre vie",
+    notYetAnswered: "Pas encore répondu",
     edit: "Modifier",
+    relationships: "Relations",
+    finances: "Finances",
+    hobbies: "Loisirs",
+    spirituality: "Spiritualité",
+    personalGrowth: "Développement personnel",
     lifeYes: "Oui",
     lifeNo: "Non",
     
@@ -6139,6 +6421,8 @@ export const translations = {
     positionBottom: "Bas",
     moodAmazing: "Fantastique",
     moodHappy: "Heureux",
+    moodGood: "Bien",
+    moodOkay: "Correct",
     moodSad: "Triste",
     moodAnxious: "Anxieux",
     
@@ -6261,6 +6545,7 @@ export const translations = {
     rarityEpic: "Épique",
     rarityLegendary: "Légendaire",
   },
+
   es: {
     appName: "Diario Terapéutico",
     // Navigation
@@ -6393,6 +6678,14 @@ export const translations = {
     update: "Actualizar",
     reflect: "Reflexionar",
     notYetAnswered: "Aún no respondido",
+    work: "Trabajo/Carrera",
+    relationships: "Relaciones/Familia",
+    health: "Salud",
+    finances: "Finanzas",
+    social: "Conexiones sociales",
+    hobbies: "Hobbies/Ocio",
+    spirituality: "Espiritualidad/Sentido",
+    personalGrowth: "Crecimiento personal",
     howIsThisArea: "¿Cómo está esta área de tu vida ahora?",
     chatWithTherapist: "Chat con terapeuta",
     therapistAvailable: "Terapeuta disponible",
@@ -6576,6 +6869,7 @@ export const translations = {
     yourBadges: "Tus insignias",
     earnedBadges: "Insignias ganadas",
     newBadge: "¡Nueva insignia!",
+    myBadges: "Mis insignias",
     // Badge titles
     badge_first_goal: "Primer paso",
     badge_streak_7: "Racha de 7 días",
@@ -6602,6 +6896,7 @@ export const translations = {
     seeResult: "Ver resultado",
     quizComplete: "¡Cuestionario completado!",
     youGot: "Has obtenido",
+    of: "de",
     correctAnswers: "correctas",
     perfectScore: "¡Fantástico! ¡Dominas este tema! 🌟",
     greatScore: "¡Impresionante! ¡Tienes buenos conocimientos! 🎯",
@@ -6618,6 +6913,7 @@ export const translations = {
     stress: "Estrés",
     anxiety: "Ansiedad",
     depression: "Depresión",
+    understanding: "Comprensión",
     learnAboutMentalHealth: "Aprende sobre salud mental",
     readMore: "Leer más",
     understandingDisclaimer: "Esta información es solo para conocimiento general y no reemplaza el consejo profesional.",
@@ -6635,6 +6931,7 @@ export const translations = {
     longestStreak: "Racha más larga",
     daysInARow: "días seguidos",
     day: "día",
+    days: "días",
     keepItUp: "¡Sigue así!",
     startStreak: "¡Reflexiona hoy para comenzar tu racha!",
     aboutApp: "Sobre la app",
@@ -6849,9 +7146,12 @@ export const translations = {
     dailyEncouragement: "Ánimo del día",
     welcomeMessage: "Tu viaje comienza aquí",
     welcomeSubtext: "Recuerda que cada día es una nueva oportunidad para cuidarte. Estás haciendo un gran trabajo al reflexionar sobre tus pensamientos y sentimientos.",
+    recentReflections: "Reflexiones recientes",
     noReflectionsYet: "Aún no hay reflexiones",
     startFirstReflection: "Comienza tu primera reflexión",
     reflectionsTotal: "Reflexiones totales",
+    thisWeek: "Esta semana",
+    seeAll: "Ver todo",
     
     // Feelings
     peaceful: "Tranquilo",
@@ -6887,6 +7187,7 @@ export const translations = {
     backupSubtext: "Guarda tu diario en la nube",
     deleteAllData: "Eliminar todos los datos",
     deleteAllDataConfirm: "¿Estás seguro de que quieres eliminar todos los datos? Esta acción no se puede deshacer.",
+    delete: "Eliminar",
     years: "años",
     setAge: "Establecer edad",
     invalidAge: "Por favor, introduce una edad válida",
@@ -6895,8 +7196,15 @@ export const translations = {
     success: "Éxito",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Áreas de vida",
     lifeSubtitle: "Mantén un seguimiento de las diferentes áreas de tu vida",
+    notYetAnswered: "Aún no respondido",
     edit: "Editar",
+    relationships: "Relaciones",
+    finances: "Finanzas",
+    hobbies: "Hobbies",
+    spirituality: "Espiritualidad",
+    personalGrowth: "Crecimiento personal",
     lifeYes: "Sí",
     lifeNo: "No",
     
@@ -7204,6 +7512,8 @@ export const translations = {
     positionBottom: "Abajo",
     moodAmazing: "Increíble",
     moodHappy: "Feliz",
+    moodGood: "Bien",
+    moodOkay: "Regular",
     moodSad: "Triste",
     moodAnxious: "Ansioso",
     
@@ -7326,6 +7636,7 @@ export const translations = {
     rarityEpic: "Épico",
     rarityLegendary: "Legendario",
   },
+
   ru: {
     appName: "Терапевтический дневник",
     // Navigation
@@ -7471,6 +7782,14 @@ export const translations = {
     update: "Обновить",
     reflect: "Размышлять",
     notYetAnswered: "Ещё не отвечено",
+    work: "Работа/Карьера",
+    relationships: "Отношения/Семья",
+    health: "Здоровье",
+    finances: "Финансы",
+    social: "Социальные связи",
+    hobbies: "Хобби/Досуг",
+    spirituality: "Духовность/Смысл",
+    personalGrowth: "Личностный рост",
     howIsThisArea: "Как обстоят дела в этой сфере жизни?",
     chatWithTherapist: "Чат с терапевтом",
     therapistAvailable: "Терапевт доступен",
@@ -7654,7 +7973,20 @@ export const translations = {
     yourBadges: "Ваши значки",
     earnedBadges: "Заработанные значки",
     newBadge: "Новый значок!",
+    myBadges: "Мои значки",
     // Badge titles
+    badge_first_goal: "Первый шаг",
+    badge_streak_7: "7 дней подряд",
+    badge_five_goals: "Целеустремлённый",
+    badge_ten_goals: "Мастер",
+    badge_health_hero: "Герой здоровья",
+    badge_consistency: "Постоянство",
+    badge_quiz_beginner: "Новичок в викторине",
+    badge_quiz_master: "Мастер викторины",
+    badge_knowledge_seeker: "Искатель знаний",
+    badge_mental_health_pro: "Эксперт псих. здоровья",
+    badge_diary_starter: "Начало дневника",
+    badge_reflection_master: "Мастер рефлексии",
     learningGames: "Проверь свои знания",
     learningGamesDesc: "Проверьте свои знания с веселыми викторинами!",
     gamesIntro: "Узнайте о психическом здоровье через увлекательные викторины! Выберите категорию и проверьте свои знания. Ваш прогресс сохраняется автоматически.",
@@ -7668,6 +8000,7 @@ export const translations = {
     seeResult: "Посмотреть результат",
     quizComplete: "Викторина завершена!",
     youGot: "Вы получили",
+    of: "из",
     correctAnswers: "правильных ответов",
     perfectScore: "Фантастика! Вы освоили эту тему! 🌟",
     greatScore: "Впечатляюще! У вас отличные знания! 🎯",
@@ -7683,6 +8016,7 @@ export const translations = {
     stress: "Стресс",
     anxiety: "Тревога",
     depression: "Депрессия",
+    understanding: "Понимание",
     learnAboutMentalHealth: "Узнайте о психическом здоровье",
     readMore: "Читать далее",
     chatSuggestions: "Предложения",
@@ -7694,6 +8028,7 @@ export const translations = {
     longestStreak: "Самая длинная серия",
     daysInARow: "дней подряд",
     day: "день",
+    days: "дней",
     keepItUp: "Так держать!",
     aboutApp: "О приложении",
     help: "Помощь",
@@ -7921,9 +8256,12 @@ export const translations = {
     dailyEncouragement: "Ежедневное ободрение",
     welcomeMessage: "Твой путь начинается здесь",
     welcomeSubtext: "Помни, что каждый день — это новая возможность позаботиться о себе. Ты делаешь фантастическую работу, размышляя о своих мыслях и чувствах.",
+    recentReflections: "Недавние размышления",
     noReflectionsYet: "Размышлений пока нет",
     startFirstReflection: "Начни своё первое размышление",
     reflectionsTotal: "Всего размышлений",
+    thisWeek: "На этой неделе",
+    seeAll: "Смотреть все",
     
     // Feelings
     peaceful: "Мирный",
@@ -7945,6 +8283,7 @@ export const translations = {
     backupSubtext: "Сохраните свой дневник в облаке",
     deleteAllData: "Удалить все данные",
     deleteAllDataConfirm: "Вы уверены, что хотите удалить все данные? Это действие нельзя отменить.",
+    delete: "Удалить",
     years: "лет",
     setAge: "Указать возраст",
     invalidAge: "Пожалуйста, введите корректный возраст",
@@ -7953,8 +8292,15 @@ export const translations = {
     success: "Успех",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Сферы жизни",
     lifeSubtitle: "Отслеживайте различные области своей жизни",
+    notYetAnswered: "Ещё не отвечено",
     edit: "Редактировать",
+    relationships: "Отношения",
+    finances: "Финансы",
+    hobbies: "Хобби",
+    spirituality: "Духовность",
+    personalGrowth: "Личностный рост",
     lifeYes: "Да",
     lifeNo: "Нет",
     
@@ -8262,6 +8608,8 @@ export const translations = {
     positionBottom: "Внизу",
     moodAmazing: "Потрясающе",
     moodHappy: "Счастливый",
+    moodGood: "Хорошо",
+    moodOkay: "Нормально",
     moodSad: "Грустный",
     moodAnxious: "Тревожный",
     
@@ -8384,6 +8732,7 @@ export const translations = {
     rarityEpic: "Эпический",
     rarityLegendary: "Легендарный",
   },
+
   ar: {
     appName: "يوميات العلاج",
     // Navigation
@@ -8529,6 +8878,14 @@ export const translations = {
     update: "تحديث",
     reflect: "تأمل",
     notYetAnswered: "لم يتم الرد بعد",
+    work: "العمل/المهنة",
+    relationships: "العلاقات/العائلة",
+    health: "الصحة",
+    finances: "المالية",
+    social: "العلاقات الاجتماعية",
+    hobbies: "الهوايات/الترفيه",
+    spirituality: "الروحانية/المعنى",
+    personalGrowth: "النمو الشخصي",
     howIsThisArea: "كيف هذا المجال في حياتك الآن؟",
     chatWithTherapist: "محادثة مع معالج",
     therapistAvailable: "المعالج متاح",
@@ -8712,7 +9069,20 @@ export const translations = {
     yourBadges: "شاراتك",
     earnedBadges: "الشارات المكتسبة",
     newBadge: "شارة جديدة!",
+    myBadges: "شاراتي",
     // Badge titles
+    badge_first_goal: "الخطوة الأولى",
+    badge_streak_7: "سلسلة 7 أيام",
+    badge_five_goals: "طموح",
+    badge_ten_goals: "الماستر",
+    badge_health_hero: "بطل الصحة",
+    badge_consistency: "ثابت",
+    badge_quiz_beginner: "مبتدئ الاختبار",
+    badge_quiz_master: "سيد الاختبار",
+    badge_knowledge_seeker: "باحث عن المعرفة",
+    badge_mental_health_pro: "خبير صحة نفسية",
+    badge_diary_starter: "بداية اليوميات",
+    badge_reflection_master: "سيد التأمل",
     learningGames: "اختبر معرفتك",
     learningGamesDesc: "اختبر معرفتك مع اختبارات ممتعة!",
     gamesIntro: "تعلم عن الصحة النفسية من خلال اختبارات ممتعة! اختر فئة واختبر معرفتك. يتم حفظ تقدمك تلقائياً.",
@@ -8726,6 +9096,7 @@ export const translations = {
     seeResult: "عرض النتيجة",
     quizComplete: "تم إكمال الاختبار!",
     youGot: "حصلت على",
+    of: "من",
     correctAnswers: "إجابات صحيحة",
     perfectScore: "رائع! أنت متقن لهذا الموضوع! 🌟",
     greatScore: "مذهل! لديك معرفة ممتازة! 🎯",
@@ -8741,6 +9112,7 @@ export const translations = {
     stress: "التوتر",
     anxiety: "القلق",
     depression: "الاكتئاب",
+    understanding: "الفهم",
     learnAboutMentalHealth: "تعرف على الصحة النفسية",
     readMore: "اقرأ المزيد",
     chatSuggestions: "اقتراحات",
@@ -8752,6 +9124,7 @@ export const translations = {
     longestStreak: "أطول سلسلة",
     daysInARow: "أيام متتالية",
     day: "يوم",
+    days: "أيام",
     keepItUp: "استمر!",
     aboutApp: "عن التطبيق",
     help: "مساعدة",
@@ -8979,9 +9352,12 @@ export const translations = {
     dailyEncouragement: "تشجيع اليوم",
     welcomeMessage: "رحلتك تبدأ هنا",
     welcomeSubtext: "تذكر أن كل يوم هو فرصة جديدة للاعتناء بنفسك. أنت تقوم بعمل رائع في التفكير في أفكارك ومشاعرك.",
+    recentReflections: "التأملات الأخيرة",
     noReflectionsYet: "لا توجد تأملات بعد",
     startFirstReflection: "ابدأ تأملك الأول",
     reflectionsTotal: "إجمالي التأملات",
+    thisWeek: "هذا الأسبوع",
+    seeAll: "عرض الكل",
     
     // Feelings
     peaceful: "مسالم",
@@ -9003,6 +9379,7 @@ export const translations = {
     backupSubtext: "احفظ يومياتك في السحابة",
     deleteAllData: "حذف جميع البيانات",
     deleteAllDataConfirm: "هل أنت متأكد من حذف جميع البيانات؟ لا يمكن التراجع عن هذا الإجراء.",
+    delete: "حذف",
     years: "سنوات",
     setAge: "تحديد العمر",
     invalidAge: "يرجى إدخال عمر صحيح",
@@ -9011,8 +9388,15 @@ export const translations = {
     success: "نجاح",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "مجالات الحياة",
     lifeSubtitle: "تتبع مختلف مجالات حياتك",
+    notYetAnswered: "لم يتم الإجابة بعد",
     edit: "تعديل",
+    relationships: "العلاقات",
+    finances: "المالية",
+    hobbies: "الهوايات",
+    spirituality: "الروحانية",
+    personalGrowth: "النمو الشخصي",
     lifeYes: "نعم",
     lifeNo: "لا",
     
@@ -9320,6 +9704,8 @@ export const translations = {
     positionBottom: "أسفل",
     moodAmazing: "مذهل",
     moodHappy: "سعيد",
+    moodGood: "جيد",
+    moodOkay: "عادي",
     moodSad: "حزين",
     moodAnxious: "قلق",
     
@@ -9442,6 +9828,7 @@ export const translations = {
     rarityEpic: "ملحمي",
     rarityLegendary: "أسطوري",
   },
+
   pl: {
     appName: "Dziennik Terapeutyczny",
     // Navigation
@@ -9587,6 +9974,14 @@ export const translations = {
     update: "Zaktualizuj",
     reflect: "Reflektuj",
     notYetAnswered: "Jeszcze nie odpowiedziano",
+    work: "Praca/Kariera",
+    relationships: "Związki/Rodzina",
+    health: "Zdrowie",
+    finances: "Finanse",
+    social: "Kontakty społeczne",
+    hobbies: "Hobby/Czas wolny",
+    spirituality: "Duchowość/Sens",
+    personalGrowth: "Rozwój osobisty",
     howIsThisArea: "Jak wygląda ten obszar życia?",
     chatWithTherapist: "Czat z terapeutą",
     therapistAvailable: "Terapeuta dostępny",
@@ -9659,7 +10054,20 @@ export const translations = {
     yourBadges: "Twoje odznaki",
     earnedBadges: "Zdobyte odznaki",
     newBadge: "Nowa odznaka!",
+    myBadges: "Moje odznaki",
     // Badge titles
+    badge_first_goal: "Pierwszy krok",
+    badge_streak_7: "7-dniowa seria",
+    badge_five_goals: "Wytrwały",
+    badge_ten_goals: "Mistrz",
+    badge_health_hero: "Bohater zdrowia",
+    badge_consistency: "Konsekwentny",
+    badge_quiz_beginner: "Początkujący w quizie",
+    badge_quiz_master: "Mistrz quizu",
+    badge_knowledge_seeker: "Poszukiwacz wiedzy",
+    badge_mental_health_pro: "Ekspert zdrowia psych.",
+    badge_diary_starter: "Początek dziennika",
+    badge_reflection_master: "Mistrz refleksji",
     learningGames: "Sprawdź swoją wiedzę",
     learningGamesDesc: "Sprawdź swoją wiedzę z zabawnymi quizami!",
     gamesIntro: "Ucz się o zdrowiu psychicznym przez zabawne quizy! Wybierz kategorię i sprawdź swoją wiedzę. Twój postęp zapisuje się automatycznie.",
@@ -9673,6 +10081,7 @@ export const translations = {
     seeResult: "Zobacz wynik",
     quizComplete: "Quiz ukończony!",
     youGot: "Uzyskałeś",
+    of: "z",
     correctAnswers: "poprawnych odpowiedzi",
     perfectScore: "Fantastycznie! Opanowałeś ten temat! 🌟",
     greatScore: "Imponujące! Masz świetną wiedzę! 🎯",
@@ -9688,6 +10097,7 @@ export const translations = {
     stress: "Stres",
     anxiety: "Lęk",
     depression: "Depresja",
+    understanding: "Zrozumienie",
     learnAboutMentalHealth: "Dowiedz się o zdrowiu psychicznym",
     readMore: "Czytaj więcej",
     goalProgress: "Postęp",
@@ -9810,6 +10220,7 @@ export const translations = {
     longestStreak: "Najdłuższa seria",
     daysInARow: "dni z rzędu",
     day: "dzień",
+    days: "dni",
     keepItUp: "Tak trzymaj!",
     aboutApp: "O aplikacji",
     help: "Pomoc",
@@ -10037,9 +10448,12 @@ export const translations = {
     dailyEncouragement: "Codzienne zachęty",
     welcomeMessage: "Twoja podróż zaczyna się tutaj",
     welcomeSubtext: "Pamiętaj, że każdy dzień to nowa okazja, by zadbać o siebie. Robisz fantastyczną robotę, zastanawiając się nad swoimi myślami i uczuciami.",
+    recentReflections: "Ostatnie refleksje",
     noReflectionsYet: "Brak refleksji jeszcze",
     startFirstReflection: "Rozpocznij swoją pierwszą refleksję",
     reflectionsTotal: "Refleksje łącznie",
+    thisWeek: "W tym tygodniu",
+    seeAll: "Zobacz wszystko",
     
     // Feelings
     peaceful: "Spokojny",
@@ -10061,6 +10475,7 @@ export const translations = {
     backupSubtext: "Zapisz swój dziennik w chmurze",
     deleteAllData: "Usuń wszystkie dane",
     deleteAllDataConfirm: "Czy na pewno chcesz usunąć wszystkie dane? Tej operacji nie można cofnąć.",
+    delete: "Usuń",
     years: "lat",
     setAge: "Ustaw wiek",
     invalidAge: "Proszę podać prawidłowy wiek",
@@ -10069,8 +10484,15 @@ export const translations = {
     success: "Sukces",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Obszary życia",
     lifeSubtitle: "Śledź różne obszary swojego życia",
+    notYetAnswered: "Jeszcze nie odpowiedziano",
     edit: "Edytuj",
+    relationships: "Relacje",
+    finances: "Finanse",
+    hobbies: "Hobby",
+    spirituality: "Duchowość",
+    personalGrowth: "Rozwój osobisty",
     lifeYes: "Tak",
     lifeNo: "Nie",
     
@@ -10378,6 +10800,8 @@ export const translations = {
     positionBottom: "Dół",
     moodAmazing: "Niesamowicie",
     moodHappy: "Szczęśliwy",
+    moodGood: "Dobrze",
+    moodOkay: "W porządku",
     moodSad: "Smutny",
     moodAnxious: "Niespokojny",
     
@@ -10500,6 +10924,7 @@ export const translations = {
     rarityEpic: "Epicki",
     rarityLegendary: "Legendarny",
   },
+
   sv: {
     appName: "Mindary",
     // Navigation
@@ -10645,6 +11070,14 @@ export const translations = {
     update: "Uppdatera",
     reflect: "Reflektera",
     notYetAnswered: "Inte besvarad ännu",
+    work: "Arbete/Karriär",
+    relationships: "Relationer/Familj",
+    health: "Hälsa",
+    finances: "Ekonomi",
+    social: "Sociala kontakter",
+    hobbies: "Hobbyer/Fritid",
+    spirituality: "Spiritualitet/Mening",
+    personalGrowth: "Personlig utveckling",
     howIsThisArea: "Hur är det med detta livsområde just nu?",
     chatWithTherapist: "Chatta med terapeut",
     therapistAvailable: "Terapeut tillgänglig",
@@ -10717,6 +11150,7 @@ export const translations = {
     yourBadges: "Dina märken",
     earnedBadges: "Intjänade märken",
     newBadge: "Nytt märke!",
+    myBadges: "Mina märken",
     learningGames: "Testa din kunskap",
     learningGamesDesc: "Testa dina kunskaper med roliga frågesporter!",
     gamesIntro: "Lär dig om psykisk hälsa genom roliga frågesporter! Välj en kategori och testa dina kunskaper. Dina framsteg sparas automatiskt.",
@@ -10730,6 +11164,7 @@ export const translations = {
     seeResult: "Se resultat",
     quizComplete: "Quiz avslutad!",
     youGot: "Du fick",
+    of: "av",
     correctAnswers: "rätt",
     perfectScore: "Fantastiskt! Du behärskar detta ämne! 🌟",
     greatScore: "Imponerande! Du har bra kunskaper! 🎯",
@@ -10745,6 +11180,7 @@ export const translations = {
     stress: "Stress",
     anxiety: "Ångest",
     depression: "Depression",
+    understanding: "Förståelse",
     learnAboutMentalHealth: "Lär dig om psykisk hälsa",
     readMore: "Läs mer",
     chatSuggestions: "Förslag",
@@ -10756,6 +11192,7 @@ export const translations = {
     longestStreak: "Längsta svit",
     daysInARow: "dagar i rad",
     day: "dag",
+    days: "dagar",
     keepItUp: "Fortsätt så!",
     aboutApp: "Om appen",
     help: "Hjälp",
@@ -11094,9 +11531,12 @@ export const translations = {
     dailyEncouragement: "Dagens uppmuntran",
     welcomeMessage: "Din resa börjar här",
     welcomeSubtext: "Kom ihåg att varje dag är en ny möjlighet att ta hand om dig själv. Du gör ett fantastiskt jobb genom att reflektera över dina tankar och känslor.",
+    recentReflections: "Senaste reflektioner",
     noReflectionsYet: "Inga reflektioner ännu",
     startFirstReflection: "Börja din första reflektion",
     reflectionsTotal: "Reflektioner totalt",
+    thisWeek: "Denna vecka",
+    seeAll: "Se alla",
     
     // Feelings
     peaceful: "Fridfull",
@@ -11118,6 +11558,7 @@ export const translations = {
     backupSubtext: "Spara din dagbok i molnet",
     deleteAllData: "Radera all data",
     deleteAllDataConfirm: "Är du säker på att du vill radera all data? Detta kan inte ångras.",
+    delete: "Radera",
     years: "år",
     setAge: "Ange ålder",
     invalidAge: "Vänligen ange en giltig ålder",
@@ -11126,8 +11567,15 @@ export const translations = {
     success: "Lyckat",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Livsområden",
     lifeSubtitle: "Håll koll på olika områden i ditt liv",
+    notYetAnswered: "Inte besvarad ännu",
     edit: "Redigera",
+    relationships: "Relationer",
+    finances: "Ekonomi",
+    hobbies: "Hobbyer",
+    spirituality: "Andlighet",
+    personalGrowth: "Personlig utveckling",
     lifeYes: "Ja",
     lifeNo: "Nej",
     
@@ -11435,6 +11883,8 @@ export const translations = {
     positionBottom: "Nederst",
     moodAmazing: "Fantastiskt",
     moodHappy: "Glad",
+    moodGood: "Bra",
+    moodOkay: "Okej",
     moodSad: "Ledsen",
     moodAnxious: "Orolig",
     
@@ -11557,6 +12007,7 @@ export const translations = {
     rarityEpic: "Episk",
     rarityLegendary: "Legendarisk",
   },
+
   da: {
     appName: "Terapidagbogen",
     // Navigation
@@ -11702,6 +12153,14 @@ export const translations = {
     update: "Opdater",
     reflect: "Reflekter",
     notYetAnswered: "Ikke besvaret endnu",
+    work: "Arbejde/Karriere",
+    relationships: "Relationer/Familie",
+    health: "Helbred",
+    finances: "Økonomi",
+    social: "Sociale forbindelser",
+    hobbies: "Hobbyer/Fritid",
+    spirituality: "Spiritualitet/Mening",
+    personalGrowth: "Personlig udvikling",
     howIsThisArea: "Hvordan er dette område i dit liv nu?",
     chatWithTherapist: "Chat med terapeut",
     therapistAvailable: "Terapeut tilgængelig",
@@ -11774,7 +12233,20 @@ export const translations = {
     yourBadges: "Dine badges",
     earnedBadges: "Optjente badges",
     newBadge: "Nyt badge!",
+    myBadges: "Mine badges",
     // Badge titles
+    badge_first_goal: "Første skridt",
+    badge_streak_7: "7-dages streak",
+    badge_five_goals: "Målbevidst",
+    badge_ten_goals: "Mesteren",
+    badge_health_hero: "Sundhedshelt",
+    badge_consistency: "Konsekvent",
+    badge_quiz_beginner: "Quiz-begynder",
+    badge_quiz_master: "Quiz-mester",
+    badge_knowledge_seeker: "Vidensøger",
+    badge_mental_health_pro: "Psykisk sundhedsekspert",
+    badge_diary_starter: "Dagbog-start",
+    badge_reflection_master: "Refleksionsmester",
     learningGames: "Test din viden",
     learningGamesDesc: "Test din viden med sjove quizzer!",
     gamesIntro: "Lær om mental sundhed gennem sjove quizzer! Vælg en kategori og test din viden. Din fremgang gemmes automatisk.",
@@ -11788,6 +12260,7 @@ export const translations = {
     seeResult: "Se resultat",
     quizComplete: "Quiz fuldført!",
     youGot: "Du fik",
+    of: "af",
     correctAnswers: "rigtige",
     perfectScore: "Fantastisk! Du mestrer dette emne! 🌟",
     greatScore: "Imponerende! Du har god viden! 🎯",
@@ -11803,6 +12276,7 @@ export const translations = {
     stress: "Stress",
     anxiety: "Angst",
     depression: "Depression",
+    understanding: "Forståelse",
     learnAboutMentalHealth: "Lær om mental sundhed",
     readMore: "Læs mere",
     chatSuggestions: "Forslag",
@@ -11814,6 +12288,7 @@ export const translations = {
     longestStreak: "Længste streak",
     daysInARow: "dage i træk",
     day: "dag",
+    days: "dage",
     keepItUp: "Bliv ved!",
     aboutApp: "Om appen",
     help: "Hjælp",
@@ -12041,9 +12516,12 @@ export const translations = {
     dailyEncouragement: "Dagens opmuntring",
     welcomeMessage: "Din rejse begynder her",
     welcomeSubtext: "Husk, at hver dag er en ny mulighed for at tage hånd om dig selv. Du gør et fantastisk stykke arbejde ved at reflektere over dine tanker og følelser.",
+    recentReflections: "Seneste refleksioner",
     noReflectionsYet: "Ingen refleksioner endnu",
     startFirstReflection: "Start din første refleksion",
     reflectionsTotal: "Refleksioner i alt",
+    thisWeek: "Denne uge",
+    seeAll: "Se alle",
     
     // Feelings
     peaceful: "Fredfyldt",
@@ -12176,6 +12654,7 @@ export const translations = {
     backupSubtext: "Gem din dagbog i skyen",
     deleteAllData: "Slet alle data",
     deleteAllDataConfirm: "Er du sikker på, at du vil slette alle data? Dette kan ikke fortrydes.",
+    delete: "Slet",
     years: "år",
     setAge: "Angiv alder",
     invalidAge: "Indtast venligst en gyldig alder",
@@ -12184,8 +12663,15 @@ export const translations = {
     success: "Succes",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Livsområder",
     lifeSubtitle: "Hold styr på forskellige områder i dit liv",
+    notYetAnswered: "Ikke besvaret endnu",
     edit: "Rediger",
+    relationships: "Relationer",
+    finances: "Økonomi",
+    hobbies: "Hobbyer",
+    spirituality: "Åndelighed",
+    personalGrowth: "Personlig udvikling",
     lifeYes: "Ja",
     lifeNo: "Nej",
     
@@ -12493,6 +12979,8 @@ export const translations = {
     positionBottom: "Bund",
     moodAmazing: "Fantastisk",
     moodHappy: "Glad",
+    moodGood: "God",
+    moodOkay: "Okay",
     moodSad: "Trist",
     moodAnxious: "Urolig",
     
@@ -12615,6 +13103,7 @@ export const translations = {
     rarityEpic: "Episk",
     rarityLegendary: "Legendarisk",
   },
+
   it: {
     appName: "Diario Terapeutico",
     // Navigation
@@ -12864,6 +13353,14 @@ export const translations = {
     update: "Aggiorna",
     reflect: "Rifletti",
     notYetAnswered: "Non ancora risposto",
+    work: "Lavoro/Carriera",
+    relationships: "Relazioni/Famiglia",
+    health: "Salute",
+    finances: "Finanze",
+    social: "Connessioni sociali",
+    hobbies: "Hobby/Tempo libero",
+    spirituality: "Spiritualità/Significato",
+    personalGrowth: "Crescita personale",
     howIsThisArea: "Come sta quest'area della tua vita ora?",
     chatWithTherapist: "Chat con terapeuta",
     therapistAvailable: "Terapeuta disponibile",
@@ -12936,6 +13433,7 @@ export const translations = {
     yourBadges: "I tuoi badge",
     earnedBadges: "Badge guadagnati",
     newBadge: "Nuovo badge!",
+    myBadges: "I miei badge",
     learningGames: "Metti alla prova le tue conoscenze",
     learningGamesDesc: "Metti alla prova le tue conoscenze con quiz divertenti!",
     gamesIntro: "Impara sulla salute mentale attraverso quiz divertenti! Scegli una categoria e metti alla prova le tue conoscenze. I tuoi progressi vengono salvati automaticamente.",
@@ -12949,6 +13447,7 @@ export const translations = {
     seeResult: "Vedi risultato",
     quizComplete: "Quiz completato!",
     youGot: "Hai ottenuto",
+    of: "su",
     correctAnswers: "risposte corrette",
     perfectScore: "Fantastico! Hai padroneggiato questo argomento! 🌟",
     greatScore: "Impressionante! Hai buone conoscenze! 🎯",
@@ -12970,6 +13469,7 @@ export const translations = {
     longestStreak: "Serie più lunga",
     daysInARow: "giorni consecutivi",
     day: "giorno",
+    days: "giorni",
     keepItUp: "Continua così!",
     aboutApp: "Informazioni sull'app",
     help: "Aiuto",
@@ -13202,6 +13702,7 @@ export const translations = {
     backupSubtext: "Salva il tuo diario nel cloud",
     deleteAllData: "Elimina tutti i dati",
     deleteAllDataConfirm: "Sei sicuro di voler eliminare tutti i dati? Questa azione non può essere annullata.",
+    delete: "Elimina",
     years: "anni",
     setAge: "Imposta età",
     invalidAge: "Inserisci un'età valida",
@@ -13210,8 +13711,15 @@ export const translations = {
     success: "Successo",
     
     // === LIFE AREAS SCREEN ===
+    lifeOverview: "Aree della vita",
     lifeSubtitle: "Tieni traccia delle diverse aree della tua vita",
+    notYetAnswered: "Non ancora risposto",
     edit: "Modifica",
+    relationships: "Relazioni",
+    finances: "Finanze",
+    hobbies: "Hobby",
+    spirituality: "Spiritualità",
+    personalGrowth: "Crescita personale",
     lifeYes: "Sì",
     lifeNo: "No",
     
@@ -13519,6 +14027,8 @@ export const translations = {
     positionBottom: "Basso",
     moodAmazing: "Fantastico",
     moodHappy: "Felice",
+    moodGood: "Bene",
+    moodOkay: "Ok",
     moodSad: "Triste",
     moodAnxious: "Ansioso",
     
@@ -13641,6 +14151,8 @@ export const translations = {
     rarityEpic: "Epico",
     rarityLegendary: "Leggendario",
   },
+  
+  // === FINNISH ===
   fi: {
     appName: "Terapiapäiväkirja",
     home: "Koti",
@@ -14340,6 +14852,8 @@ export const translations = {
     positionBottom: "Alhaalla",
     moodAmazing: "Mahtavaa",
     moodHappy: "Onnellinen",
+    moodGood: "Hyvä",
+    moodOkay: "Ok",
     moodSad: "Surullinen",
     moodAnxious: "Ahdistunut",
     
@@ -14462,6 +14976,8 @@ export const translations = {
     rarityEpic: "Eeppinen",
     rarityLegendary: "Legendaarinen",
   },
+  
+  // === DUTCH ===
   nl: {
     appName: "Therapiedagboek",
     home: "Home",
@@ -15161,6 +15677,8 @@ export const translations = {
     positionBottom: "Onder",
     moodAmazing: "Geweldig",
     moodHappy: "Blij",
+    moodGood: "Goed",
+    moodOkay: "Oké",
     moodSad: "Verdrietig",
     moodAnxious: "Angstig",
     
@@ -15285,4 +15803,21 @@ export const translations = {
   },
 };
 
+export const LANGUAGES = [
+  { code: "no", name: "Norsk", flag: "🇳🇴" },
+  { code: "en", name: "English", flag: "🇬🇧" },
+  { code: "de", name: "Deutsch", flag: "🇩🇪" },
+  { code: "fr", name: "Français", flag: "🇫🇷" },
+  { code: "es", name: "Español", flag: "🇪🇸" },
+  { code: "ru", name: "Русский", flag: "🇷🇺" },
+  { code: "ar", name: "العربية", flag: "🇸🇦" },
+  { code: "pl", name: "Polski", flag: "🇵🇱" },
+  { code: "sv", name: "Svenska", flag: "🇸🇪" },
+  { code: "da", name: "Dansk", flag: "🇩🇰" },
+  { code: "it", name: "Italiano", flag: "🇮🇹" },
+  { code: "fi", name: "Suomi", flag: "🇫🇮" },
+  { code: "nl", name: "Nederlands", flag: "🇳🇱" },
+];
+
 export type TranslationKey = keyof typeof translations.en;
+export type LanguageCode = keyof typeof translations;
