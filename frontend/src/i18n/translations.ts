@@ -2799,6 +2799,7 @@ export const translations = {
     
     // Diary
     diary: "Diary",
+    writeNewEntry: "Write new entry",
     allYourReflections: "All your reflections",
     noDiaryEntries: "No entries yet",
     
