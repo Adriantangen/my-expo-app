@@ -98,6 +98,8 @@ Filen inneholder hundrevis av duplikerte nøkler som forårsaker uforutsigbar op
 ### Februar 2026
 - Redusert Gratitude-kategorien til 20 relevante spørsmål (NO/EN) for å unngå gjentakelser
 - Fjernet alle engelske fagord fra norske quiz-spørsmål (enmeshment→sammenblanding, grounding→forankring, osv.)
+- Fjernet visning av totalt antall besvarte spørsmål fra quiz-kategorimenyen
+- Spørsmål rulleres nå med 10 tilfeldige spørsmål per runde
 - Total quiz-spørsmål i appen: ~3989
 
 ### Desember 2025
