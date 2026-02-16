@@ -13117,6 +13117,7 @@ export const translations = {
     life: "Vita",
     chat: "Chat",
     diary: "Diario",
+    writeNewEntry: "Scrivi nuova voce",
     goals: "Obiettivi",
     myGoals: "I miei obiettivi",
     // Goal categories
@@ -14174,6 +14175,7 @@ export const translations = {
     close: "Sulje",
     chat: "Chat",
     diary: "Päiväkirja",
+    writeNewEntry: "Kirjoita uusi merkintä",
     goals: "Tavoitteet",
     myGoals: "Tavoitteeni",
     // Goal categories
@@ -14999,6 +15001,7 @@ export const translations = {
     close: "Sluiten",
     chat: "Chat",
     diary: "Dagboek",
+    writeNewEntry: "Schrijf nieuw bericht",
     goals: "Doelen",
     myGoals: "Mijn doelen",
     // Goal categories
