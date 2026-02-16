@@ -97,24 +97,18 @@ export default function ChatScreen() {
     setIsLoading(true);
 
     try {
-      // Bruk token fra AuthContext
-      if (!token) {
-        throw new Error('Not authenticated - please log in');
-      }
-      
       // Bygg conversation history for kontekst (siste 10 meldinger)
       const recentHistory = newMessages.slice(-10).map(m => ({
         role: m.isUser ? 'user' : 'assistant',
         content: m.text
       }));
 
-      console.log('Sending chat message with token:', token ? 'present' : 'missing');
+      console.log('Sending chat message to API...');
 
       const response = await fetch(`${API_BASE_URL}/api/chat/message`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Authorization': `Bearer ${token}`,
         },
         body: JSON.stringify({
           message: userMessage.text,
