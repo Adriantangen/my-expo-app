@@ -423,21 +423,6 @@ export default function GamesScreen() {
                 <Text style={styles.categoryName}>{categoryTitle}</Text>
                 <Text style={styles.categoryDescription}>{categoryDesc}</Text>
                 
-                {/* Progress */}
-                <View style={styles.categoryProgress}>
-                  <View style={styles.categoryProgressBar}>
-                    <View 
-                      style={[
-                        styles.categoryProgressFill, 
-                        { width: `${progress.percentage}%`, backgroundColor: category.color }
-                      ]} 
-                    />
-                  </View>
-                  <Text style={styles.categoryProgressText}>
-                    {progress.answered}/{progress.total} {t('gamesQuestions')}
-                  </Text>
-                </View>
-                
                 {/* Play button */}
                 <View style={[styles.playButton, { backgroundColor: category.color }]}>
                   <Ionicons name="play" size={20} color="#FFF" />
