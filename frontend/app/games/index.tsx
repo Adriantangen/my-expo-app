@@ -215,22 +215,6 @@ export default function GamesScreen() {
     setGameComplete(false);
   };
 
-  const getCategoryProgress = (categoryId: string) => {
-    const progress = progressData[categoryId];
-    if (!progress) return { answered: 0, total: 0, percentage: 0 };
-    
-    const category = GAME_CATEGORIES.find(c => c.id === categoryId);
-    const languageQuestions = category ? getQuestionsForLanguage(category.questions, currentLanguage) : [];
-    const total = languageQuestions.length;
-    const answered = progress.questionsAnswered.length;
-    
-    return {
-      answered,
-      total,
-      percentage: total > 0 ? Math.round((answered / total) * 100) : 0,
-    };
-  };
-
   if (loadingProgress) {
     return (
       <SafeAreaView style={styles.container}>
