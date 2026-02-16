@@ -1490,6 +1490,7 @@ export const translations = {
     chatOnline: "Online",
     chatOffline: "Frakoblet",
     chatOfflineMessage: "Beklager, jeg kunne ikke koble til akkurat nå. Prøv igjen om litt. 💙",
+    chatAuthError: "Du må være logget inn for å chatte. 💙",
     chatWelcomeAI: "Jeg er Mindary, din samtalepartner. Del det som er på hjertet ditt - jeg er her for å lytte og støtte deg.",
     chatSuggestionTitle: "Du kan for eksempel si:",
     chatSuggestion1: "\"Jeg føler meg stresset i dag\"",
