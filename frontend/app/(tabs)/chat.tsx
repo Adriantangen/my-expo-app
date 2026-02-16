@@ -43,11 +43,6 @@ export default function ChatScreen() {
   const [isOnline, setIsOnline] = useState(true);
   const scrollViewRef = useRef<ScrollView>(null);
 
-  // Laste samtalehistorikk fra AsyncStorage
-  useEffect(() => {
-    loadChatHistory();
-  }, []);
-
   // Scroll til bunnen ved nye meldinger
   useEffect(() => {
     if (scrollViewRef.current) {
@@ -56,29 +51,6 @@ export default function ChatScreen() {
       }, 100);
     }
   }, [messages]);
-
-  const loadChatHistory = async () => {
-    try {
-      const stored = await AsyncStorage.getItem(CHAT_STORAGE_KEY);
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        setMessages(parsed.map((m: any) => ({
-          ...m,
-          timestamp: new Date(m.timestamp)
-        })));
-      }
-    } catch (error) {
-      console.error('Error loading chat history:', error);
-    }
-  };
-
-  const saveChatHistory = async (newMessages: Message[]) => {
-    try {
-      await AsyncStorage.setItem(CHAT_STORAGE_KEY, JSON.stringify(newMessages));
-    } catch (error) {
-      console.error('Error saving chat history:', error);
-    }
-  };
 
   const sendMessage = async () => {
     if (!inputText.trim() || isLoading) return;
