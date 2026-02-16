@@ -32,62 +32,91 @@ interface Message {
 }
 
 // Crisis keywords detection
-// Crisis keywords in multiple languages
+// Crisis keywords in multiple languages - including subtle variations
 const CRISIS_KEYWORDS = [
-  // Norwegian
+  // Norwegian - direct and subtle
   'vil dø', 'vil ikke leve', 'ta livet mitt', 'ta mitt liv', 'ta livet av meg',
   'selvmord', 'suicid', 'ende livet', 'forlate livet', 'gi opp livet',
   'ikke orker mer', 'orker ikke mer', 'vil bare forsvinne', 'vil ikke være her',
   'ingen vits å leve', 'bedre uten meg', 'vil skade meg selv', 'kutte meg',
+  'ønsker jeg var død', 'skulle ønske jeg var død', 'vil ikke våkne',
+  'vil sovne for alltid', 'vil bare sove', 'hater livet mitt', 'ser ingen utvei',
+  'ingen grunn til å leve', 'vil forsvinne', 'vil ikke eksistere',
   
-  // English
+  // English - direct and subtle variations
   'want to die', 'kill myself', 'end my life', 'suicide', 'self harm',
   'take my life', 'dont want to live', "don't want to live", 'better off dead',
   'no reason to live', 'hurt myself', 'cut myself', 'suicidal',
+  'wish i was dead', 'wish i were dead', 'wished i was dead',
+  'dont want to live anymore', "don't want to live anymore",
+  'want to disappear', 'want to end it', 'end it all', 'no point in living',
+  'rather be dead', 'better if i was dead', 'better if i were dead',
+  'dont want to be here', "don't want to be here", 'cant go on', "can't go on",
+  'want to sleep forever', 'never wake up', 'dont want to wake up',
+  "don't want to wake up", 'hate my life', 'no way out', 'give up on life',
+  'tired of living', 'cant take it anymore', "can't take it anymore",
+  'life is not worth', 'not worth living', 'world without me',
+  'everyone would be better', 'no one would miss me', 'nobody would care',
+  'jump off', 'hang myself', 'overdose', 'slit my wrists', 'pills',
   
-  // German
+  // German - direct and subtle
   'will sterben', 'will nicht mehr leben', 'mich umbringen', 'selbstmord',
   'suizid', 'mein leben beenden', 'nicht mehr leben', 'mich selbst verletzen',
-  'mir selbst schaden', 'ritzen', 'aufgeben',
+  'mir selbst schaden', 'ritzen', 'aufgeben', 'wünschte ich wäre tot',
+  'will einfach verschwinden', 'keinen sinn mehr', 'will nicht aufwachen',
+  'hasse mein leben', 'kein ausweg', 'will für immer schlafen',
   
-  // French
+  // French - direct and subtle
   'veux mourir', 'me suicider', 'suicide', 'mettre fin à ma vie', 'en finir',
   'ne veux plus vivre', 'me faire du mal', 'me blesser', 'me tuer',
+  'souhaite être mort', 'voudrais être mort', 'disparaître', 'plus envie de vivre',
+  'ne veux pas me réveiller', 'déteste ma vie', 'aucune raison de vivre',
   
-  // Spanish
+  // Spanish - direct and subtle
   'quiero morir', 'matarme', 'suicidarme', 'suicidio', 'acabar con mi vida',
   'no quiero vivir', 'hacerme daño', 'cortarme', 'quitarme la vida',
+  'desearía estar muerto', 'ojalá estuviera muerto', 'desaparecer',
+  'no quiero despertar', 'odio mi vida', 'sin razón para vivir',
+  'no aguanto más', 'no puedo más', 'mejor si no existiera',
   
-  // Swedish
+  // Swedish - direct and subtle
   'vill dö', 'ta mitt liv', 'självmord', 'inte vill leva', 'avsluta mitt liv',
-  'skada mig själv', 'skära mig', 'inte orkar mer',
+  'skada mig själv', 'skära mig', 'inte orkar mer', 'önskar jag var död',
+  'vill försvinna', 'vill inte vakna', 'hatar mitt liv', 'ingen mening',
   
-  // Danish
+  // Danish - direct and subtle
   'vil dø', 'tage mit liv', 'selvmord', 'ikke vil leve', 'ende mit liv',
-  'skade mig selv', 'skære mig', 'orker ikke mere',
+  'skade mig selv', 'skære mig', 'orker ikke mere', 'ønsker jeg var død',
+  'vil forsvinde', 'vil ikke vågne', 'hader mit liv', 'ingen mening',
   
-  // Italian
+  // Italian - direct and subtle
   'voglio morire', 'uccidermi', 'suicidio', 'togliermi la vita', 'farla finita',
-  'non voglio vivere', 'farmi del male', 'tagliarmi',
+  'non voglio vivere', 'farmi del male', 'tagliarmi', 'vorrei essere morto',
+  'sparire', 'non voglio svegliarmi', 'odio la mia vita',
   
-  // Dutch
+  // Dutch - direct and subtle
   'wil dood', 'mezelf doden', 'zelfmoord', 'een eind maken', 'niet meer leven',
-  'mezelf pijn doen', 'mezelf snijden',
+  'mezelf pijn doen', 'mezelf snijden', 'wou dat ik dood was',
+  'wil verdwijnen', 'wil niet wakker worden', 'haat mijn leven',
   
-  // Finnish
+  // Finnish - direct and subtle
   'haluan kuolla', 'tappaa itseni', 'itsemurha', 'lopettaa elämäni',
-  'en halua elää', 'satuttaa itseäni',
+  'en halua elää', 'satuttaa itseäni', 'toivoisin olevani kuollut',
+  'haluan kadota', 'en halua herätä', 'vihaan elämääni',
   
-  // Polish
+  // Polish - direct and subtle
   'chcę umrzeć', 'zabić się', 'samobójstwo', 'skończyć z życiem',
-  'nie chcę żyć', 'skrzywdzić się',
+  'nie chcę żyć', 'skrzywdzić się', 'żałuję że żyję', 'chcę zniknąć',
+  'nie chcę się budzić', 'nienawidzę życia',
   
-  // Russian
+  // Russian - direct and subtle
   'хочу умереть', 'покончить с собой', 'суицид', 'самоубийство',
-  'не хочу жить', 'причинить себе боль',
+  'не хочу жить', 'причинить себе боль', 'хотел бы быть мертвым',
+  'хочу исчезнуть', 'не хочу просыпаться', 'ненавижу свою жизнь',
   
-  // Arabic
-  'اريد الموت', 'انتحار', 'قتل نفسي', 'انهاء حياتي'
+  // Arabic - direct and subtle
+  'اريد الموت', 'انتحار', 'قتل نفسي', 'انهاء حياتي', 'لا اريد العيش',
+  'اتمنى لو كنت ميت', 'اريد الاختفاء', 'اكره حياتي'
 ];
 
 const containsCrisisKeywords = (text: string): boolean => {
