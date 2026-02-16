@@ -1808,6 +1808,89 @@ export const translations = {
     closingHelped: "Dette hjalp",
     closingContinue: "Vil snakke mer",
     closingDifferentTopic: "Vil snakke om noe annet",
+    
+    // Topic selection - NEW
+    topicCheckMood: "Sjekke hvordan jeg har det",
+    topicStress: "Stress og bekymringer",
+    topicRelationships: "Relasjoner og mennesker",
+    topicWork: "Jobb eller skole",
+    topicGratitude: "Det jeg er takknemlig for",
+    topicGoals: "Mål og drømmer",
+    topicFeelings: "Følelsene mine",
+    topicSelfcare: "Selvpleie og hvile",
+    topicPositive: "Noe positivt som skjedde",
+    topicOther: "Noe annet",
+    topicGenericResponse: "Fortell meg mer om det. 💙 Jeg lytter.",
+    
+    // Topic responses - Stress
+    topicResponseStress: "La oss snakke om stress. 💙 Hva er det som stresser deg mest akkurat nå?",
+    topicResponseStress2: "Stress kan være så tungt. 💙 Fortell meg hva som tynger deg.",
+    stressWork: "Jobb eller skole",
+    stressRelationship: "Relasjoner",
+    stressMoney: "Økonomi",
+    stressHealth: "Helse",
+    stressFuture: "Fremtiden",
+    stressEverything: "Alt på en gang",
+    
+    // Topic responses - Relationships
+    topicResponseRelationships: "Relasjoner er så viktige for oss. 💙 Hva vil du snakke om?",
+    topicResponseRelationships2: "Mennesker betyr mye. 💙 Hva er på hjertet ditt?",
+    relFamily: "Familie",
+    relFriends: "Venner",
+    relPartner: "Partner eller dating",
+    relColleagues: "Kolleger",
+    relLoneliness: "Ensomhet",
+    relConflict: "Konflikter",
+    
+    // Topic responses - Gratitude
+    topicResponseGratitude: "Takknemlighet er en superkraft! 💛 Hva setter du pris på akkurat nå?",
+    topicResponseGratitude2: "Å fokusere på det gode gjør underverker. 💛 Hva er du takknemlig for?",
+    gratPeople: "Mennesker i livet mitt",
+    gratHealth: "Helsen min",
+    gratHome: "Hjemmet mitt",
+    gratSmall: "De små tingene",
+    gratOpportunities: "Mulighetene mine",
+    gratNature: "Naturen",
+    
+    // Topic responses - Goals
+    topicResponseGoals: "Mål gir oss retning! 💛 Hva jobber du mot?",
+    topicResponseGoals2: "Drømmer er viktige. 💛 Fortell meg om målene dine!",
+    goalCareerTopic: "Karriere",
+    goalHealthTopic: "Helse og trening",
+    goalPersonalTopic: "Personlig utvikling",
+    goalCreativeTopic: "Kreative prosjekter",
+    goalRelationshipTopic: "Relasjoner",
+    goalFinancialTopic: "Økonomi",
+    
+    // Topic responses - Feelings
+    topicResponseFeelings: "Følelser er viktige å utforske. 💙 Hva føler du mest på akkurat nå?",
+    topicResponseFeelings2: "Alle følelser har noe å si oss. 💙 Hva kjenner du på?",
+    feelAnxious: "Engstelig eller urolig",
+    feelSad: "Trist eller lei meg",
+    feelAngry: "Sint eller frustrert",
+    feelHappy: "Glad eller fornøyd",
+    feelConfused: "Forvirret eller usikker",
+    feelMixed: "Blandede følelser",
+    
+    // Topic responses - Selfcare
+    topicResponseSelfcare: "Selvpleie er så viktig! 💙 Hvordan tar du vare på deg selv?",
+    topicResponseSelfcare2: "Du fortjener omsorg. 💙 La oss snakke om selvpleie.",
+    selfSleep: "Søvn og hvile",
+    selfExercise: "Trening og bevegelse",
+    selfNutrition: "Mat og ernæring",
+    selfHobbies: "Hobbyer og glede",
+    selfBoundaries: "Grenser og nei",
+    selfRelaxation: "Avslapning",
+    
+    // Topic responses - Positive
+    topicResponsePositive: "Så fint at du vil dele noe positivt! 💛 Hva skjedde?",
+    topicResponsePositive2: "Gode øyeblikk fortjener oppmerksomhet! 💛 Fortell meg!",
+    posAchievement: "Noe jeg fikk til",
+    posPeople: "Et fint møte med noen",
+    posSurprise: "En hyggelig overraskelse",
+    posNature: "Noe vakkert jeg så",
+    posSmall: "En liten glede",
+    posMilestone: "En milepæl",
     closingRestart: "Start på nytt",
     
     // Crisis modal
