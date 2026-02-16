@@ -869,6 +869,12 @@ export default function ChatScreen() {
       case 'deeper_question':
         handleDeeperSelection(option);
         break;
+      case 'topic_selection':
+        handleTopicSelection(option);
+        break;
+      case 'topic_followup':
+        handleTopicFollowUp(option);
+        break;
       case 'closing':
         handleClosingSelection(option);
         break;
