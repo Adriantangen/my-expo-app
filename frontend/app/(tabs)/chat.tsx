@@ -565,6 +565,7 @@ const styles = StyleSheet.create({
     color: colors.text.primary,
     maxHeight: 100,
     paddingVertical: spacing.sm,
+    outlineStyle: 'none',
   },
   sendButton: {
     width: 36,
