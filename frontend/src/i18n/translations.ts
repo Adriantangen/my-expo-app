@@ -1489,6 +1489,9 @@ export const translations = {
     
     // === GUIDED CHAT (Button-based conversation) ===
     chatGreeting: "Hei! 👋 Så fint å se deg! Hvordan har du det i dag?",
+    chatGreeting2: "Hei der! 🌟 Hyggelig at du er her. Hvordan går det med deg?",
+    chatGreeting3: "Velkommen tilbake! 💙 Hvordan føler du deg akkurat nå?",
+    chatGreeting4: "Hei! ☀️ Godt å se deg. Hvordan har dagen din vært så langt?",
     chatWelcomeTitle: "Hei der! 👋",
     chatWelcomeText: "Dette er et trygt sted for refleksjon og å sjekke inn med deg selv.",
     startChat: "Start samtale",
@@ -1497,37 +1500,70 @@ export const translations = {
     chatContinueMessage: "Selvfølgelig! Hva vil du snakke om?",
     chatGoodbye: "Ha det bra! 💙 Kom gjerne tilbake når du trenger en prat.",
     
-    // Mood options
+    // Mood options - expanded
     moodTerrible: "Forferdelig",
+    moodReallyBad: "Veldig dårlig",
     moodNotGood: "Ikke så bra",
+    moodABitDown: "Litt nedfor",
     moodOkay: "Helt greit",
+    moodSoSo: "Sånn passe",
     moodGood: "Bra",
     moodQuiteGood: "Ganske bra",
     moodVeryGood: "Veldig bra",
     moodFantastic: "Fantastisk",
+    moodAmazing: "Helt utrolig",
     
-    // Mood responses - Very Negative
+    // Mood responses - Very Negative (5 variants)
     moodResponseVeryNegative1: "Jeg er lei for at du har det så vanskelig. 💙 Det tar mot å innrømme det.",
     moodResponseVeryNegative2: "Takk for at du er ærlig med meg. Du fortjener støtte akkurat nå.",
+    moodResponseVeryNegative3: "Det høres virkelig tungt ut. 💙 Jeg er glad du valgte å sjekke inn her.",
+    moodResponseVeryNegative4: "Å ha det så vanskelig er smertefullt. 💙 Du er ikke alene i dette.",
+    moodResponseVeryNegative5: "Noen dager er bare ekstra tøffe. 💙 Det er ok å ikke være ok.",
     moodFollowUpVeryNegative: "Vil du fortelle mer om hva som gjør at du har det slik?",
+    moodFollowUpVeryNegative2: "Hva tror du ligger bak disse følelsene?",
+    moodFollowUpVeryNegative3: "Er det noe spesielt som har skjedd?",
     
-    // Mood responses - Negative
+    // Mood responses - Negative (5 variants)
     moodResponseNegative1: "Det høres ut som du har en tung dag. 💙 Det er helt greit å ikke ha det bra.",
     moodResponseNegative2: "Noen dager er bare vanskeligere enn andre. Du gjør så godt du kan.",
+    moodResponseNegative3: "Jeg hører deg. 💙 Vanskelige følelser er en del av livet.",
+    moodResponseNegative4: "Det er modig av deg å kjenne på dette. 💙 Følelser forteller oss noe viktig.",
+    moodResponseNegative5: "Takk for at du deler. 💙 Å anerkjenne hvordan vi har det er viktig.",
     moodFollowUpNegative: "Er det noe spesielt som tynger deg?",
+    moodFollowUpNegative2: "Hva tror du påvirker humøret ditt mest?",
+    moodFollowUpNegative3: "Vil du fortelle litt mer om hva som skjer?",
     
-    // Mood responses - Neutral
+    // Mood responses - Neutral (5 variants)
     moodResponseNeutral1: "Helt greit er også helt greit! 🌿 Ikke alle dager trenger å være fantastiske.",
     moodResponseNeutral2: "Noen ganger er \"okay\" akkurat det vi trenger. Balanse er viktig.",
+    moodResponseNeutral3: "En stabil dag har også verdi! 🌿 Rolige dager gir rom for refleksjon.",
+    moodResponseNeutral4: "Det er fint å lande midt på treet innimellom. 🌿 Livet trenger ikke alltid være intenst.",
+    moodResponseNeutral5: "Nøytrale dager er undervurdert! 🌿 De gir oss pusterom.",
     moodFollowUpNeutral: "Er det noe du har lyst til å snakke om?",
+    moodFollowUpNeutral2: "Hva kunne gjort dagen din enda bedre?",
+    moodFollowUpNeutral3: "Er det noe på hjertet ditt akkurat nå?",
     
-    // Mood responses - Positive
+    // Mood responses - Positive (5 variants)
     moodResponsePositive1: "Så fint å høre! 😊 Det varmer å vite at du har det bra.",
     moodResponsePositive2: "Flott! Gode dager fortjener å bli lagt merke til. 🌟",
+    moodResponsePositive3: "Det gleder meg! 😊 Det er viktig å verdsette de gode øyeblikkene.",
+    moodResponsePositive4: "Herlig! 🌟 Gode følelser er verdt å dvele ved.",
+    moodResponsePositive5: "Så bra! 😊 Hva skulle livet vært uten slike dager?",
     moodFollowUpPositive: "Hva har bidratt til den gode følelsen?",
+    moodFollowUpPositive2: "Hva gjør at du har det så bra i dag?",
+    moodFollowUpPositive3: "Hva vil du takke deg selv for i dag?",
     
-    // Mood responses - Very Positive
+    // Mood responses - Very Positive (5 variants)
     moodResponseVeryPositive1: "Fantastisk! 🎉 Det er herlig å høre at du har det så bra!",
+    moodResponseVeryPositive2: "Wow! Det lyser av deg! ✨ Slike dager er verdifulle.",
+    moodResponseVeryPositive3: "Så fantastisk! 🎉 Dette er verdt å feire!",
+    moodResponseVeryPositive4: "Utrolig! ✨ Nyt hvert øyeblikk av denne følelsen.",
+    moodResponseVeryPositive5: "Dette gjør meg så glad! 🎉 Strålende dager som dette huskes.",
+    moodFollowUpVeryPositive: "Hva gjør denne dagen så spesiell?",
+    moodFollowUpVeryPositive2: "Hva er det som får deg til å stråle sånn?",
+    moodFollowUpVeryPositive3: "Fortell meg mer om hva som gjør deg så glad!",
+    
+    // Reasons - Negative - expanded
     moodResponseVeryPositive2: "Wow! Det lyser av deg! ✨ Slike dager er verdifulle.",
     moodFollowUpVeryPositive: "Hva gjør denne dagen så spesiell?",
     
