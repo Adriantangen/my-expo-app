@@ -221,7 +221,7 @@ export default function ChatScreen() {
   const renderEmptyState = () => (
     <View style={styles.emptyState}>
       <View style={styles.welcomeIcon}>
-        <Ionicons name="chatbubbles-outline" size={48} color={colors.primary} />
+        <Ionicons name="chatbubbles-outline" size={48} color={colors.accent.primary} />
       </View>
       <Text style={styles.welcomeTitle}>
         {t('chatWelcomeTitle') || 'Hei der! 👋'}
@@ -263,14 +263,14 @@ export default function ChatScreen() {
             <View style={styles.statusContainer}>
               <View style={[styles.statusDot, isOnline ? styles.online : styles.offline]} />
               <Text style={styles.statusText}>
-                {isOnline ? (t('chatOnline') || 'Online') : (t('chatOffline') || 'Offline')}
+                {isOnline ? (t('chatOnline') || 'Online') : (t('chatOffline') || 'Frakoblet')}
               </Text>
             </View>
           </View>
         </View>
         {messages.length > 0 && (
           <TouchableOpacity onPress={clearChat} style={styles.clearButton}>
-            <Ionicons name="trash-outline" size={20} color={colors.textSecondary} />
+            <Ionicons name="trash-outline" size={20} color={colors.text.secondary} />
           </TouchableOpacity>
         )}
       </View>
@@ -298,7 +298,7 @@ export default function ChatScreen() {
                 <Text style={styles.aiAvatarText}>M</Text>
               </View>
               <View style={styles.typingIndicator}>
-                <ActivityIndicator size="small" color={colors.primary} />
+                <ActivityIndicator size="small" color={colors.accent.primary} />
                 <Text style={styles.typingText}>
                   {t('chatTyping') || 'Skriver...'}
                 </Text>
@@ -315,7 +315,7 @@ export default function ChatScreen() {
               value={inputText}
               onChangeText={setInputText}
               placeholder={t('chatPlaceholder') || 'Skriv en melding...'}
-              placeholderTextColor={colors.textTertiary}
+              placeholderTextColor={colors.text.tertiary}
               multiline
               maxLength={1000}
               editable={!isLoading}
@@ -331,7 +331,7 @@ export default function ChatScreen() {
               <Ionicons
                 name="send"
                 size={20}
-                color={inputText.trim() && !isLoading ? colors.background : colors.textTertiary}
+                color={inputText.trim() && !isLoading ? colors.background.primary : colors.text.tertiary}
               />
             </TouchableOpacity>
           </View>
@@ -347,7 +347,7 @@ export default function ChatScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.background,
+    backgroundColor: colors.background.primary,
   },
   header: {
     flexDirection: 'row',
@@ -356,8 +356,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
     borderBottomWidth: 1,
-    borderBottomColor: colors.cardBorder,
-    backgroundColor: colors.background,
+    borderBottomColor: colors.ui.border,
+    backgroundColor: colors.background.primary,
   },
   headerLeft: {
     flexDirection: 'row',
@@ -368,19 +368,19 @@ const styles = StyleSheet.create({
     width: 40,
     height: 40,
     borderRadius: 20,
-    backgroundColor: colors.primary,
+    backgroundColor: colors.accent.primary,
     alignItems: 'center',
     justifyContent: 'center',
   },
   headerAvatarText: {
     fontSize: 18,
     fontWeight: '700',
-    color: colors.background,
+    color: colors.text.inverse,
   },
   headerTitle: {
     fontSize: typography.sizes.lg,
     fontWeight: '600',
-    color: colors.text,
+    color: colors.text.primary,
   },
   statusContainer: {
     flexDirection: 'row',
@@ -393,14 +393,14 @@ const styles = StyleSheet.create({
     borderRadius: 4,
   },
   online: {
-    backgroundColor: '#4CAF50',
+    backgroundColor: colors.status.success,
   },
   offline: {
-    backgroundColor: colors.textTertiary,
+    backgroundColor: colors.text.tertiary,
   },
   statusText: {
     fontSize: typography.sizes.xs,
-    color: colors.textSecondary,
+    color: colors.text.secondary,
   },
   clearButton: {
     padding: spacing.sm,
@@ -426,7 +426,7 @@ const styles = StyleSheet.create({
     width: 80,
     height: 80,
     borderRadius: 40,
-    backgroundColor: colors.primaryLight,
+    backgroundColor: colors.accent.tertiary,
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: spacing.lg,
@@ -434,13 +434,13 @@ const styles = StyleSheet.create({
   welcomeTitle: {
     fontSize: typography.sizes.xl,
     fontWeight: '700',
-    color: colors.text,
+    color: colors.text.primary,
     marginBottom: spacing.sm,
     textAlign: 'center',
   },
   welcomeText: {
-    fontSize: typography.sizes.md,
-    color: colors.textSecondary,
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
     textAlign: 'center',
     lineHeight: 22,
     marginBottom: spacing.xl,
@@ -451,21 +451,21 @@ const styles = StyleSheet.create({
   },
   suggestionTitle: {
     fontSize: typography.sizes.sm,
-    color: colors.textTertiary,
+    color: colors.text.tertiary,
     marginBottom: spacing.sm,
   },
   suggestionChip: {
-    backgroundColor: colors.card,
+    backgroundColor: colors.background.card,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
     borderRadius: borderRadius.lg,
     marginVertical: spacing.xs,
     borderWidth: 1,
-    borderColor: colors.cardBorder,
+    borderColor: colors.ui.border,
   },
   suggestionChipText: {
     fontSize: typography.sizes.sm,
-    color: colors.text,
+    color: colors.text.primary,
     fontStyle: 'italic',
   },
   messageBubble: {
@@ -484,7 +484,7 @@ const styles = StyleSheet.create({
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: colors.primary,
+    backgroundColor: colors.accent.primary,
     alignItems: 'center',
     justifyContent: 'center',
     marginRight: spacing.xs,
@@ -492,7 +492,7 @@ const styles = StyleSheet.create({
   aiAvatarText: {
     fontSize: 14,
     fontWeight: '700',
-    color: colors.background,
+    color: colors.text.inverse,
   },
   messageContent: {
     padding: spacing.md,
@@ -500,24 +500,24 @@ const styles = StyleSheet.create({
     maxWidth: '100%',
   },
   userMessageContent: {
-    backgroundColor: colors.primary,
+    backgroundColor: colors.accent.primary,
     borderBottomRightRadius: 4,
   },
   aiMessageContent: {
-    backgroundColor: colors.card,
+    backgroundColor: colors.background.card,
     borderBottomLeftRadius: 4,
     borderWidth: 1,
-    borderColor: colors.cardBorder,
+    borderColor: colors.ui.border,
   },
   messageText: {
-    fontSize: typography.sizes.md,
+    fontSize: typography.sizes.base,
     lineHeight: 22,
   },
   userMessageText: {
-    color: colors.background,
+    color: colors.text.inverse,
   },
   aiMessageText: {
-    color: colors.text,
+    color: colors.text.primary,
   },
   timestamp: {
     fontSize: typography.sizes.xs,
@@ -528,7 +528,7 @@ const styles = StyleSheet.create({
     textAlign: 'right',
   },
   aiTimestamp: {
-    color: colors.textTertiary,
+    color: colors.text.tertiary,
   },
   loadingContainer: {
     flexDirection: 'row',
@@ -538,39 +538,39 @@ const styles = StyleSheet.create({
   typingIndicator: {
     flexDirection: 'row',
     alignItems: 'center',
-    backgroundColor: colors.card,
+    backgroundColor: colors.background.card,
     padding: spacing.sm,
     paddingHorizontal: spacing.md,
     borderRadius: borderRadius.lg,
     borderWidth: 1,
-    borderColor: colors.cardBorder,
+    borderColor: colors.ui.border,
     gap: spacing.xs,
   },
   typingText: {
     fontSize: typography.sizes.sm,
-    color: colors.textSecondary,
+    color: colors.text.secondary,
   },
   inputContainer: {
     padding: spacing.md,
     paddingBottom: Platform.OS === 'ios' ? spacing.md : spacing.sm,
     borderTopWidth: 1,
-    borderTopColor: colors.cardBorder,
-    backgroundColor: colors.background,
+    borderTopColor: colors.ui.border,
+    backgroundColor: colors.background.primary,
   },
   inputWrapper: {
     flexDirection: 'row',
     alignItems: 'flex-end',
-    backgroundColor: colors.card,
+    backgroundColor: colors.background.card,
     borderRadius: borderRadius.xl,
     borderWidth: 1,
-    borderColor: colors.cardBorder,
+    borderColor: colors.ui.border,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.xs,
   },
   textInput: {
     flex: 1,
-    fontSize: typography.sizes.md,
-    color: colors.text,
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
     maxHeight: 100,
     paddingVertical: spacing.sm,
   },
@@ -578,17 +578,17 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 18,
-    backgroundColor: colors.primary,
+    backgroundColor: colors.accent.primary,
     alignItems: 'center',
     justifyContent: 'center',
     marginLeft: spacing.sm,
   },
   sendButtonDisabled: {
-    backgroundColor: colors.cardBorder,
+    backgroundColor: colors.ui.border,
   },
   disclaimer: {
     fontSize: typography.sizes.xs,
-    color: colors.textTertiary,
+    color: colors.text.tertiary,
     textAlign: 'center',
     marginTop: spacing.sm,
   },
