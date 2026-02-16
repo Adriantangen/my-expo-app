@@ -26,7 +26,9 @@ Mindary er en norsk mental helse-app som hjelper brukere med refleksjon og selvu
 - [x] Oversettelser for alle 13 støttede språk
 
 ### 3. Quiz-utvidelse (OPPDATERT)
-- [x] Gratitude (Takknemlighet): 20 NO, 20 EN spørsmål ✅ (Redusert fra ~100 for å unngå gjentakelser)
+- [x] Gratitude (Takknemlighet): 50 NO, 50 EN spørsmål ✅
+- [x] Self-Care (Egenomsorg): 50 NO, 50 EN spørsmål ✅
+- [x] Self-Esteem: ~100 NO, ~90 EN spørsmål ✅
 - [x] Fjernet engelske fagord fra alle norske spørsmål:
   - "enmeshment" → "sammenblanding av identiteter"
   - "people-pleasing" → "overdreven tilpasning til andre"
@@ -37,11 +39,8 @@ Mindary er en norsk mental helse-app som hjelper brukere med refleksjon og selvu
   - "self-check-in" → "innsjekk med deg selv"
   - "decluttering" → "rydding"
   - "STOP-teknikken" → "STOPP-teknikken"
-- [x] Self-Esteem: ~100 NO, ~90 EN spørsmål ✅
-- [ ] Mindfulness: ~50 spørsmål - trenger utvidelse
-- [ ] Self-Care: ~50 NO, ~10 EN - trenger utvidelse
-- [ ] Boundaries: ~50 NO, ~75 EN - trenger utvidelse
-- [ ] Øvrige kategorier trenger utvidelse
+- [x] Fjernet total spørsmålstelling fra quiz-kategorimenyen
+- [ ] Øvrige kategorier har allerede mange spørsmål (50-100+)
 
 ### 4. UI/UX
 - [x] Moderne chat-UI med Mindary-branding
