@@ -1323,9 +1323,14 @@ async def create_or_update_life_entry(entry_data: LifeEntryCreate, current_user:
 
 # ==================== CHAT ENDPOINTS ====================
 
+class ConversationMessage(BaseModel):
+    role: str  # "user" or "assistant"
+    content: str
+
 class ChatMessage(BaseModel):
     message: str
     language: str = "no"
+    conversation_history: Optional[List[ConversationMessage]] = None
 
 class ChatResponse(BaseModel):
     response: str
