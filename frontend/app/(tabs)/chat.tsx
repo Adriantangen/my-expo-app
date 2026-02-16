@@ -574,9 +574,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     marginLeft: spacing.sm,
+    marginBottom: spacing.xs,
   },
   sendButtonDisabled: {
-    backgroundColor: colors.ui.border,
+    backgroundColor: colors.ui.divider,
+    opacity: 0.5,
   },
   disclaimer: {
     fontSize: typography.sizes.xs,
