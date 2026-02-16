@@ -32,12 +32,62 @@ interface Message {
 }
 
 // Crisis keywords detection
+// Crisis keywords in multiple languages
 const CRISIS_KEYWORDS = [
+  // Norwegian
   'vil dø', 'vil ikke leve', 'ta livet mitt', 'ta mitt liv', 'ta livet av meg',
   'selvmord', 'suicid', 'ende livet', 'forlate livet', 'gi opp livet',
   'ikke orker mer', 'orker ikke mer', 'vil bare forsvinne', 'vil ikke være her',
-  'ingen vits å leve', 'bedre uten meg', 'vil skade meg selv',
-  'want to die', 'kill myself', 'end my life', 'suicide', 'self harm'
+  'ingen vits å leve', 'bedre uten meg', 'vil skade meg selv', 'kutte meg',
+  
+  // English
+  'want to die', 'kill myself', 'end my life', 'suicide', 'self harm',
+  'take my life', 'dont want to live', "don't want to live", 'better off dead',
+  'no reason to live', 'hurt myself', 'cut myself', 'suicidal',
+  
+  // German
+  'will sterben', 'will nicht mehr leben', 'mich umbringen', 'selbstmord',
+  'suizid', 'mein leben beenden', 'nicht mehr leben', 'mich selbst verletzen',
+  'mir selbst schaden', 'ritzen', 'aufgeben',
+  
+  // French
+  'veux mourir', 'me suicider', 'suicide', 'mettre fin à ma vie', 'en finir',
+  'ne veux plus vivre', 'me faire du mal', 'me blesser', 'me tuer',
+  
+  // Spanish
+  'quiero morir', 'matarme', 'suicidarme', 'suicidio', 'acabar con mi vida',
+  'no quiero vivir', 'hacerme daño', 'cortarme', 'quitarme la vida',
+  
+  // Swedish
+  'vill dö', 'ta mitt liv', 'självmord', 'inte vill leva', 'avsluta mitt liv',
+  'skada mig själv', 'skära mig', 'inte orkar mer',
+  
+  // Danish
+  'vil dø', 'tage mit liv', 'selvmord', 'ikke vil leve', 'ende mit liv',
+  'skade mig selv', 'skære mig', 'orker ikke mere',
+  
+  // Italian
+  'voglio morire', 'uccidermi', 'suicidio', 'togliermi la vita', 'farla finita',
+  'non voglio vivere', 'farmi del male', 'tagliarmi',
+  
+  // Dutch
+  'wil dood', 'mezelf doden', 'zelfmoord', 'een eind maken', 'niet meer leven',
+  'mezelf pijn doen', 'mezelf snijden',
+  
+  // Finnish
+  'haluan kuolla', 'tappaa itseni', 'itsemurha', 'lopettaa elämäni',
+  'en halua elää', 'satuttaa itseäni',
+  
+  // Polish
+  'chcę umrzeć', 'zabić się', 'samobójstwo', 'skończyć z życiem',
+  'nie chcę żyć', 'skrzywdzić się',
+  
+  // Russian
+  'хочу умереть', 'покончить с собой', 'суицид', 'самоубийство',
+  'не хочу жить', 'причинить себе боль',
+  
+  // Arabic
+  'اريد الموت', 'انتحار', 'قتل نفسي', 'انهاء حياتي'
 ];
 
 const containsCrisisKeywords = (text: string): boolean => {
