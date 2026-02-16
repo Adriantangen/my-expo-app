@@ -582,13 +582,17 @@ export default function ChatScreen() {
     }
   };
 
+  const getRandomMessage = (messages: string[]) => {
+    return messages[Math.floor(Math.random() * messages.length)];
+  };
+
   const handleFollowUpSelection = (option: ChatOption) => {
     addUserMessage(option.label);
     setCurrentOptions([]);
 
     if (option.value === 'not_share' || option.value === 'end') {
       // User doesn't want to share more
-      addBotMessage(conversationData.reflectionMessages.comfort, 500);
+      addBotMessage(getRandomMessage(conversationData.reflectionMessages.comfort), 500);
       setTimeout(() => {
         setCurrentStep('closing');
         setCurrentOptions(conversationData.closingOptions);
@@ -599,7 +603,8 @@ export default function ChatScreen() {
     // Check if we have a deeper response for this option
     const deeperData = conversationData.deeperResponses[option.value as keyof typeof conversationData.deeperResponses];
     if (deeperData) {
-      addBotMessage(deeperData.message, 500);
+      const randomMessage = getRandomMessage(deeperData.messages);
+      addBotMessage(randomMessage, 500);
       setTimeout(() => {
         setCurrentStep('deeper_question');
         setCurrentOptions(deeperData.options);
@@ -608,8 +613,8 @@ export default function ChatScreen() {
       // Generic supportive response
       const isPositive = selectedMood === 'positive' || selectedMood === 'very_positive';
       const message = isPositive 
-        ? conversationData.reflectionMessages.gratitude
-        : conversationData.reflectionMessages.encouragement;
+        ? getRandomMessage(conversationData.reflectionMessages.gratitude)
+        : getRandomMessage(conversationData.reflectionMessages.encouragement);
       
       addBotMessage(message, 500);
       setTimeout(() => {
@@ -626,23 +631,30 @@ export default function ChatScreen() {
     // Supportive closing message
     const isPositive = selectedMood === 'positive' || selectedMood === 'very_positive';
     const message = isPositive 
-      ? conversationData.reflectionMessages.gratitude
-      : conversationData.reflectionMessages.comfort;
+      ? getRandomMessage(conversationData.reflectionMessages.gratitude)
+      : getRandomMessage(conversationData.reflectionMessages.comfort);
     
     addBotMessage(message, 500);
     
+    // Add a validation message for negative moods
+    if (!isPositive && conversationData.reflectionMessages.validation) {
+      setTimeout(() => {
+        addBotMessage(getRandomMessage(conversationData.reflectionMessages.validation), 1500);
+      }, 1000);
+    }
+    
     setTimeout(() => {
-      addBotMessage(conversationData.reflectionMessages.closing, 2000);
+      addBotMessage(getRandomMessage(conversationData.reflectionMessages.closing), 2500);
       setCurrentStep('closing');
       setCurrentOptions(conversationData.closingOptions);
-    }, 1000);
+    }, isPositive ? 1000 : 2000);
   };
 
   const handleClosingSelection = (option: ChatOption) => {
     addUserMessage(option.label);
     setCurrentOptions([]);
 
-    if (option.value === 'continue') {
+    if (option.value === 'continue' || option.value === 'different_topic') {
       // Continue conversation
       addBotMessage(t('chatContinueMessage') || 'Selvfølgelig! Hva vil du snakke om?', 500);
       setTimeout(() => {
@@ -656,11 +668,23 @@ export default function ChatScreen() {
       setSelectedMood(null);
       setMessageCount(0);
     } else {
-      // Thanks - end conversation
-      addBotMessage(t('chatGoodbye') || 'Ha det bra! 💙 Kom gjerne tilbake når du trenger en prat.', 500);
+      // Thanks/better/helped - end conversation
+      const hopefulMessage = selectedMood === 'very_negative' || selectedMood === 'negative'
+        ? getRandomMessage(conversationData.reflectionMessages.hope)
+        : null;
+      
+      if (hopefulMessage) {
+        addBotMessage(hopefulMessage, 500);
+        setTimeout(() => {
+          addBotMessage(t('chatGoodbye') || 'Ha det bra! 💙 Kom gjerne tilbake når du trenger en prat.', 1500);
+        }, 1000);
+      } else {
+        addBotMessage(t('chatGoodbye') || 'Ha det bra! 💙 Kom gjerne tilbake når du trenger en prat.', 500);
+      }
+      
       setTimeout(() => {
         setCurrentStep('idle');
-      }, 2000);
+      }, hopefulMessage ? 3000 : 2000);
     }
   };
 
