@@ -552,7 +552,9 @@ export default function ChatScreen() {
 
   const startChat = () => {
     setCurrentStep('greeting');
-    addBotMessage(conversationData.greeting.message, 300);
+    const greetings = conversationData.greeting.messages;
+    const randomGreeting = greetings[Math.floor(Math.random() * greetings.length)];
+    addBotMessage(randomGreeting, 300);
     setTimeout(() => {
       setCurrentStep('mood_check');
       setCurrentOptions(conversationData.moodOptions);
@@ -569,8 +571,11 @@ export default function ChatScreen() {
       const randomMessage = moodData.messages[Math.floor(Math.random() * moodData.messages.length)];
       addBotMessage(randomMessage, 500);
       
+      const followUpQuestions = moodData.followUpQuestions;
+      const randomFollowUp = followUpQuestions[Math.floor(Math.random() * followUpQuestions.length)];
+      
       setTimeout(() => {
-        addBotMessage(moodData.followUpQuestion, 1500);
+        addBotMessage(randomFollowUp, 1500);
         setCurrentStep('mood_followup');
         setCurrentOptions(moodData.followUpOptions);
       }, 500);
