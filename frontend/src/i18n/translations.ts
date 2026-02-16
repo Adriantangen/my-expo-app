@@ -928,7 +928,7 @@ export const translations = {
     seekHelpIfNeeded: "Hvis du sliter, ikke nøl med å søke profesjonell hjelp. Du fortjener støtte.",
     
     // Topic Content - Norwegian (Balansert)
-    selfEsteemContent: {
+    selfEsteemContent: [
       title: "Selvfølelse",
       sections: [
         { heading: "📖 Hva er selvfølelse?", text: "Selvfølelse handler om den grunnleggende følelsen du har om deg selv - om du føler deg verdifull og god nok som menneske. Det er ikke det samme som selvtillit.\n\nSelvtillit handler om hva du KAN og mestrer (f.eks. \"jeg er flink til å presentere\"). Selvfølelse handler om hvem du ER (\"jeg er verdt noe som menneske\").\n\nDu kan ha høy selvtillit på jobb, men lav selvfølelse. Selvfølelse utvikles gjennom hele livet, men barndommen legger et viktig grunnlag gjennom hvordan vi ble møtt av omsorgspersoner." },
@@ -954,7 +954,7 @@ export const translations = {
         { heading: "🧘 Mindfulness", text: "Mindfulness lærer oss å observere tanker uten å bli fanget av dem:\n\n• Tanker er ikke fakta\n• Du er ikke tankene dine\n• Du kan velge hvilke tanker du gir oppmerksomhet\n\nÅ ha negative tanker er menneskelig. Målet er ikke å eliminere dem, men å forholde seg til dem på en sunnere måte." }
       ]
     },
-    stressContent: {
+    stressContent: [
         { heading: "📖 Hva er stress?", text: "Stress er kroppens naturlige respons på krav og press. Litt stress kan faktisk være bra - det hjelper deg å være skjerpet og fokusert.\n\nProblemet oppstår når stresset blir for stort eller varer for lenge. Da kan det påvirke både fysisk og psykisk helse." },
         { heading: "⚖️ Godt vs. dårlig stress", text: "✓ Godt stress (eustress): Kortsiktig og overkommelig. Gir deg energi og motivasjon. Hjelper deg å prestere.\n\n✗ Dårlig stress (distress): Langvarig eller overveldende. Tapper deg for energi. Hemmer funksjon og velvære." },
         { heading: "🧠 Hva er kroppens respons på negativt stress?", text: "Når du opplever negativt stress, aktiveres \"fight or flight\"-responsen:\n\n• Hjertet slår raskere\n• Pusten blir raskere\n• Musklene spennes\n• Stresshormoner frigjøres\n\nDette var nyttig for forfedrene våre som måtte flykte fra rovdyr. I dag aktiveres samme respons av e-poster og deadlines." },
@@ -962,7 +962,7 @@ export const translations = {
         { heading: "💪 Slik håndterer du stress", text: "• Identifiser stressfaktorene dine\n• Prioriter og deleger - du trenger ikke gjøre alt\n• Ta pauser gjennom dagen\n• Beveg deg - fysisk aktivitet reduserer stresshormoner\n• Si nei - det er lov å sette grenser\n• Sørg for nok søvn (7-9 timer)\n\nSøk hjelp hvis stresset varer lenge eller du fungerer dårlig i hverdagen." }
       ]
     },
-    mindfulnessContent: {
+    mindfulnessContent: [
         { heading: "📖 Hva er mindfulness?", text: "Mindfulness handler om å være fullt tilstede i øyeblikket - uten å dømme det du opplever. Det er en måte å forholde seg til tanker og følelser på som reduserer stress og øker velvære.\n\nMindfulness kommer fra buddhistisk meditasjon, men er i dag evidensbasert og brukes i helsevesenet verden over." },
         { heading: "🧠 Hvorfor mindfulness virker", text: "Forskning viser at regelmessig mindfulness-praksis:\n\n• Reduserer stress og bekymring\n• Forbedrer konsentrasjon og fokus\n• Styrker immunforsvaret\n• Øker emosjonell regulering\n• Fremmer bedre søvn\n• Reduserer blodtrykk" },
         { heading: "🌬️ Grunnleggende pusteteknikk", text: "1. Sett deg komfortabelt og lukk øynene\n2. Fokuser på pusten - kjenn luften strømme inn og ut\n3. Når tankene vandrer (og det vil de!), før oppmerksomheten forsiktig tilbake til pusten\n4. Start med 5 minutter daglig\n\nDet handler ikke om å tømme hodet for tanker, men om å observere dem uten å bli fanget." },
@@ -971,7 +971,7 @@ export const translations = {
         { heading: "💡 Tips for å komme i gang", text: "• Start smått - 5 minutter er nok\n• Velg et fast tidspunkt hver dag\n• Bruk en app som Headspace eller Insight Timer\n• Vær tålmodig - det tar tid å bygge vanen\n• Husk: Det finnes ingen \"perfekt\" meditasjon" }
       ]
     },
-    selfCareContent: {
+    selfCareContent: [
         { heading: "📖 Hva er egenomsorg?", text: "Egenomsorg handler om bevisste handlinger du gjør for å ta vare på din fysiske, mentale og emosjonelle helse. Det er ikke egoisme - det er nødvendig vedlikehold.\n\nSom de sier på flyet: \"Sett på din egen oksygenmaske først.\" Du kan ikke ta vare på andre hvis du selv er tom." },
         { heading: "🏃 Fysisk egenomsorg", text: "• Nok søvn (7-9 timer)\n• Regelmessig bevegelse\n• Sunn og variert mat\n• Drikk nok vann\n• Regelmessige helsesjekker\n• Begrens alkohol og koffein\n• Tid ute i frisk luft" },
         { heading: "🧠 Mental egenomsorg", text: "• Sett grenser for arbeid\n• Ta pauser gjennom dagen\n• Lær noe nytt\n• Begrens skjermtid og sosiale medier\n• Skriv dagbok\n• Praktiser mindfulness\n• Si nei til ting som tapper deg" },
@@ -979,7 +979,7 @@ export const translations = {
         { heading: "🎯 Lag din egenomsorg-plan", text: "1. Identifiser hva som gir deg energi\n2. Finn ut hva som tapper deg\n3. Planlegg inn små pauser daglig\n4. Sett av tid til hobbyer ukentlig\n5. Lag en \"nød-kit\" for vanskelige dager\n\nEgenomsorg trenger ikke være spa og shopping - det kan være å si nei til en invitasjon eller gå en tur alene." }
       ]
     },
-    gratitudePracticeContent: {
+    gratitudePracticeContent: [
         { heading: "📖 Kraften i takknemlighet", text: "Takknemlighet er mer enn å si \"takk\" - det er en måte å se verden på som fokuserer på det gode. Forskning viser at regelmessig takknemlighetspraksis kan:\n\n• Øke lykkenivået\n• Forbedre søvn\n• Styrke relasjoner\n• Redusere stress\n• Forbedre fysisk helse" },
         { heading: "✍️ Takknemlighetsjournal", text: "Den enkleste praksisen:\n\n1. Hver kveld, skriv ned 3 ting du er takknemlig for\n2. Vær spesifikk - \"den varme koppen kaffe i morges\" fremfor bare \"kaffe\"\n3. Varier - finn nye ting å verdsette\n4. Inkluder både store og små ting\n5. Reflekter over hvorfor du er takknemlig" },
         { heading: "💡 Andre måter å praktisere", text: "• Send en takkemelding til noen\n• Stopp opp og sett pris på øyeblikket\n• Si høyt hva du setter pris på\n• Ta bilder av ting du er takknemlig for\n• Del takknemlighet med familien ved middag\n• Skriv et takkebrev (du trenger ikke sende det)" },
@@ -987,7 +987,7 @@ export const translations = {
         { heading: "⚠️ Vanlige feller", text: "• Å føle at du \"må\" være takknemlig\n• Å bruke takknemlighet til å undertrykke vanskelige følelser\n• Å sammenligne deg med andre som \"har det verre\"\n\nTakknemlighet handler ikke om å ignorere problemer, men om å se hele bildet - både utfordringer og gleder." }
       ]
     },
-    boundariesContent: {
+    boundariesContent: [
         { heading: "📖 Hva er grenser?", text: "Grenser er de usynlige linjene som definerer hvor du slutter og andre begynner. De beskytter din tid, energi, følelser og velvære.\n\nÅ sette grenser er ikke egoistisk - det er nødvendig for å ta vare på deg selv og ha sunne relasjoner." },
         { heading: "🔔 Typer grenser", text: "• Fysiske: Personlig rom, berøring, privatliv\n• Emosjonelle: Hva du deler, hvordan folk snakker til deg\n• Tid: Hvor mye tid du gir til andre\n• Mentale: Dine meninger og verdier\n• Materielle: Dine ting og penger\n• Digitale: Tilgjengelighet, sosiale medier" },
         { heading: "⚠️ Tegn på dårlige grenser", text: "• Du sier ja når du vil si nei\n• Du tar ansvar for andres følelser\n• Du føler deg ofte utnyttet\n• Du overarbeider for å please andre\n• Du deler for mye for raskt\n• Du tolererer respektløs behandling\n• Du føler deg skyldig for å ta vare på deg selv" },
@@ -995,7 +995,7 @@ export const translations = {
         { heading: "🌱 Grenser og selvrespekt", text: "Å sette grenser forteller andre (og deg selv) at du har verdi. Det er en handling av selvrespekt.\n\nMennesker som respekterer deg vil respektere grensene dine. De som ikke gjør det, viser deg hvem de er.\n\nDet blir lettere med øvelse - start med små grenser og bygg derfra." }
       ]
     },
-    shameContent: {
+    shameContent: [
         { heading: "Hva er skam?", text: "Skam er en av de mest smertefulle menneskelige følelsene. Mens skyld sier \"jeg gjorde noe galt\", sier skam \"jeg ER galt\".\n\nSkam handler om identitet - følelsen av å være fundamentalt feil, uverdig eller uakseptabel som menneske." },
         { heading: "Forskjellen på skam og skyld", text: "🔴 SKYLD handler om handling:\n• \"Jeg gjorde noe dumt\"\n• Kan repareres gjennom unnskyldning\n• Motiverer til å gjøre bedre\n\n🟤 SKAM handler om identitet:\n• \"Jeg er dum\"\n• Føles som om hele selvet er defekt\n• Fører ofte til tilbaketrekning" },
         { heading: "Hvor kommer skam fra?", text: "Skam utvikles ofte i barndommen gjennom:\n\n• Kritikk og nedverdigelse\n• Emosjonell neglekt\n• Mobbing fra jevnaldrende\n• Å bli fortalt at du er \"for mye\" eller \"ikke nok\"\n• Traumer og overgrep\n• Kulturelle og religiøse budskap" },
@@ -3115,7 +3115,7 @@ export const translations = {
     seekHelpIfNeeded: "If you're struggling, don't hesitate to seek professional help. You deserve support.",
     
     // Topic Content - English
-    selfEsteemContent: {
+    selfEsteemContent: [
       title: "Self-esteem",
       sections: [
         { heading: "What is self-esteem?", text: "Self-esteem is about the fundamental feeling you have about yourself - whether you feel valuable and good enough as a person. It's not the same as self-confidence.\n\nSelf-esteem is the deep feeling of being worthy, regardless of what you do or achieve." },
@@ -3126,35 +3126,35 @@ export const translations = {
         { heading: "Remember this", text: "Your worth as a person is not dependent on achievements, appearance, or others' opinions of you. You are valuable just as you are - with all your strengths and weaknesses.\n\nYou are NOT your shame. Feeling wrong doesn't mean you actually ARE wrong." }
       ]
     },
-    copingContent: {
+    copingContent: [
         { heading: "What is coping?", text: "Coping is about how you handle stress, challenges, and difficult emotions in everyday life. Everyone copes in their own way, and there's no \"right\" way to do it.\n\nGood coping strategies are tools you can use when life gets difficult." },
         { heading: "Healthy coping strategies", text: "💚 Social support:\n• Talk to someone you trust\n• Ask for help when you need it\n\n💚 Physical activity:\n• A short walk can do wonders\n• Movement releases endorphins\n\n💚 Creative expression:\n• Writing, drawing, music\n• It's about expressing yourself\n\n💚 Self-care:\n• Breathing techniques and mindfulness\n• Time in nature" },
         { heading: "Unhealthy coping strategies", text: "Some strategies feel good in the moment but make things worse over time:\n\n⚠️ Avoidance - not addressing the problem\n⚠️ Substances - alcohol, medications\n⚠️ Overeating or undereating\n⚠️ Isolating from others\n\nIf you recognize yourself, it's important to seek help." },
         { heading: "Build your own toolkit", text: "Create a personal list of things that help you:\n\n📝 Write down 5 activities that calm you\n📝 Who can you call when you need to talk?\n📝 What gives you energy?\n📝 Which places make you feel safe?" }
       ]
     },
-    thoughtPatternsContent: {
+    thoughtPatternsContent: [
         { heading: "What are thought patterns?", text: "Thought patterns are automatic ways you interpret what happens around you. We think thousands of thoughts every day, and many of them happen completely automatically.\n\nSome thought patterns are helpful, while others can be \"thought traps\" that reinforce painful emotions." },
         { heading: "Common thought traps", text: "🔴 Black-and-white thinking\n\"If I'm not perfect, I'm a failure\"\n\n🔴 Catastrophizing\n\"This is definitely going to go wrong\"\n\n🔴 Mind reading\n\"She didn't smile - she probably doesn't like me\"\n\n🔴 Personalization\n\"It's my fault the mood got bad\"\n\n🔴 \"Should\" statements\n\"I should be able to do this without help\"" },
         { heading: "How to challenge your thoughts", text: "1️⃣ Identify the thought\nWhat are you thinking right now?\n\n2️⃣ Ask questions\n• Is this fact or my interpretation?\n• What's the evidence for and against?\n• Would I say this to a friend?\n\n3️⃣ Find a more balanced thought\nWhat's a fairer way to see the situation?" },
         { heading: "Tips", text: "It takes time to change thought patterns - be patient with yourself! Write down your thoughts. It makes them easier to work with." }
       ]
     },
-    stressContent: {
+    stressContent: [
         { heading: "What is stress?", text: "Stress is the body's natural response to demands and pressure. A little stress can actually be good - it helps you stay alert and focused.\n\nThe problem arises when stress becomes too much or lasts too long." },
         { heading: "Physical signs of stress", text: "• Headaches and tension in neck/shoulders\n• Muscle pain\n• Sleep problems\n• Constant fatigue\n• Stomach problems\n• Rapid heartbeat" },
         { heading: "Mental signs of stress", text: "• Irritability and short temper\n• Difficulty concentrating\n• Constant worry\n• Feeling overwhelmed\n• Low mood\n• Feeling of losing control" },
         { heading: "How to handle stress", text: "✓ Identify your stressors\n✓ Prioritize and delegate\n✓ Take breaks\n✓ Move your body\n✓ Breathe deeply\n✓ Say no - it's okay to set boundaries\n✓ Seek support" }
       ]
     },
-    anxietyContent: {
+    anxietyContent: [
         { heading: "What is anxiety?", text: "Anxiety is the body's natural alarm system. It has helped humans survive for thousands of years.\n\nAnxiety becomes a problem when:\n• It occurs without real threat\n• It's much stronger than the situation warrants\n• It prevents you from daily activities" },
         { heading: "How anxiety feels in the body", text: "When anxiety kicks in:\n\n• Heart beats faster\n• You breathe faster\n• You sweat\n• Stomach gets upset\n• You tremble\n\nThis is uncomfortable but not dangerous. The body is trying to protect you." },
         { heading: "Different types of anxiety", text: "• Generalized anxiety - constant worry\n• Social anxiety - fear of others' judgment\n• Panic disorder - sudden, intense attacks\n• Specific phobias - fear of certain things\n• Health anxiety - excessive worry about illness" },
         { heading: "What can help?", text: "🌬️ Breathing technique (4-7-8):\nBreathe in for 4 seconds, hold for 7, out for 8\n\n🦶 Grounding (5-4-3-2-1):\nSee 5 things, hear 4, feel 3, smell 2, taste 1\n\n💪 Gradual exposure:\nFace what you fear in small steps\n\n🏃 Physical activity:\nBurns stress hormones" }
       ]
     },
-    depressionContent: {
+    depressionContent: [
         { heading: "What is depression?", text: "Depression is more than being sad or having a bad day. It's a condition that affects how you think, feel, and function.\n\nDepression can range from mild to severe, and can be treated." },
         { heading: "Common signs of depression", text: "• Persistent sadness or emptiness\n• Lost interest in things you used to enjoy\n• Sleep problems\n• Constant fatigue\n• Concentration difficulties\n• Changed appetite\n• Feelings of worthlessness\n• Thoughts that nothing matters" },
         { heading: "Important to know", text: "💚 Depression is NOT your fault\nIt's an illness, not a weakness\n\n💚 Depression CAN be treated\nWith the right help, most people get better\n\n💚 You are NOT alone\nMany experience depression\n\n💚 There IS hope" },
@@ -3162,7 +3162,7 @@ export const translations = {
         { heading: "When should you seek help?", text: "Contact a doctor or psychologist if:\n• Symptoms last more than two weeks\n• You have difficulty functioning\n• You have thoughts of harming yourself\n\nIt's BRAVE to ask for help." }
       ]
     },
-    shameContent: {
+    shameContent: [
         { heading: "What is shame?", text: "Shame is one of the most painful human emotions. While guilt says \"I did something wrong,\" shame says \"I AM wrong.\"\n\nShame is about identity - the feeling of being fundamentally flawed, unworthy, or unacceptable as a person." },
         { heading: "The difference between shame and guilt", text: "🔴 GUILT is about action:\n• \"I did something stupid\"\n• Can be repaired through apology\n• Motivates doing better\n\n🟤 SHAME is about identity:\n• \"I am stupid\"\n• Feels like the whole self is defective\n• Often leads to withdrawal" },
         { heading: "Where does shame come from?", text: "Shame often develops in childhood through:\n\n• Criticism and humiliation\n• Emotional neglect\n• Bullying from peers\n• Being told you're \"too much\" or \"not enough\"\n• Trauma and abuse\n• Cultural and religious messages" },
