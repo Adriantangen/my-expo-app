@@ -108,7 +108,6 @@ export default function ChatScreen() {
 
       const updatedMessages = [...newMessages, aiMessage];
       setMessages(updatedMessages);
-      saveChatHistory(updatedMessages);
       setIsOnline(true);
 
     } catch (error: any) {
@@ -131,7 +130,6 @@ export default function ChatScreen() {
 
       const updatedMessages = [...newMessages, fallbackMessage];
       setMessages(updatedMessages);
-      saveChatHistory(updatedMessages);
     } finally {
       setIsLoading(false);
     }
