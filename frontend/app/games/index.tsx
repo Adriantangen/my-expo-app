@@ -489,23 +489,6 @@ const styles = StyleSheet.create({
     color: colors.text.secondary,
     marginBottom: spacing.md,
   },
-  categoryProgress: {
-    marginBottom: spacing.md,
-  },
-  categoryProgressBar: {
-    height: 6,
-    backgroundColor: colors.ui.border,
-    borderRadius: 3,
-    marginBottom: spacing.xs,
-  },
-  categoryProgressFill: {
-    height: '100%',
-    borderRadius: 3,
-  },
-  categoryProgressText: {
-    fontSize: typography.sizes.xs,
-    color: colors.text.tertiary,
-  },
   playButton: {
     flexDirection: 'row',
     alignItems: 'center',
