@@ -21,11 +21,20 @@ Mindary er en norsk mental helse-app som hjelper brukere med refleksjon og selvu
 ### 2. Krisedeteksjon (FULLFØRT)
 - [x] `containsCrisisKeywords()` funksjon sjekker for nøkkelord
 - [x] 20+ norske og engelske krisenøkkelord
-- [x] CrisisModal popup med:
-  - Mental Helse Hjelpetelefonen: 116 123
-  - Kirkens SOS: 22 40 00 40
-  - Røde Kors: 800 33 321
-  - Alarmtelefonen for barn: 116 111
+- [x] CrisisModal popup med landsespesifikke hjelpetelefonlinjer:
+  - **Norge**: Mental Helse (116 123), Kirkens SOS, Røde Kors, Alarmtelefon for barn
+  - **USA/UK**: 988 Suicide & Crisis Lifeline, Crisis Text Line, Samaritans (UK)
+  - **Tyskland**: Telefonseelsorge (0800 111 0 111), Kinder- und Jugendtelefon
+  - **Frankrike**: SOS Amitié (09 72 39 40 50), Fil Santé Jeunes
+  - **Spania**: Teléfono de la Esperanza (717 003 717), Línea 024
+  - **Russland**: Телефон доверия (8-800-2000-122)
+  - **Arabisk**: Landsespesifikke linjer (Egypt, Saudi Arabia, UAE)
+  - **Polen**: Telefon zaufania (116 123)
+  - **Sverige**: Mind självmordslinjen (90101), BRIS
+  - **Danmark**: Livslinien (70 201 201), Børnetelefonen
+  - **Italia**: Telefono Amico (02 2327 2327), Telefono Azzurro
+  - **Finland**: Kriisipuhelin (09 2525 0111), Mieli
+  - **Nederland**: 113 Zelfmoordpreventie, Kindertelefoon
 - [x] Ring-knapp med `tel:` link
 - [x] Oversettelser for alle 13 støttede språk
 
@@ -55,7 +64,7 @@ Face ID / Touch ID fungerer ikke. Problemet ligger i `LocalAuthContext.tsx` og `
     ├── app/(tabs)/
     │   └── chat.tsx            # AI Chat med krisemodal
     └── src/i18n/
-        └── translations.ts     # 13 språk med krise-oversettelser
+        └── translations.ts     # 13 språk med landsespesifikke krise-oversettelser
 ```
 
 ## API Endpoints
@@ -77,6 +86,7 @@ Face ID / Touch ID fungerer ikke. Problemet ligger i `LocalAuthContext.tsx` og `
 
 ### December 2025
 - Implementert krisedeteksjonsmodal med hjelpelinje-info
+- Lagt til landsespesifikke hjelpetelefonlinjer for alle 13 språk
 - Oppdatert AI-systempromt med strengere sikkerhetsbegrensninger
 - Lagt til 20+ krisenøkkelord (norsk og engelsk)
 - Full testing av backend API (12/12 tester bestått)
