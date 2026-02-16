@@ -2480,6 +2480,7 @@ export const translations = {
     
     // Diary - redesigned
     diary: "Diary",
+    writeNewEntry: "Write new entry",
     myDiary: "My Diary",
     diaryWelcome: "Your thoughts, your moments",
     allYourReflections: "All your reflections",
