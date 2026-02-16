@@ -3687,6 +3687,8 @@ export const translations = {
     chatGreeting: "Hi! 👋 So nice to see you! How are you feeling today?",
     chatWelcomeTitle: "Hey there! 👋",
     chatWelcomeText: "This is a safe space for reflection and checking in with yourself.",
+    chatSuggestionTitle: "For example, you could say:",
+    chatDisclaimer: "Mindary is an AI conversation partner and does not replace professional help.",
     startChat: "Start conversation",
     startNewChat: "Start new conversation",
     reflectionChat: "Reflection",
