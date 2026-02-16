@@ -133,9 +133,8 @@ export default function ChatScreen() {
     }
   };
 
-  const clearChat = async () => {
+  const clearChat = () => {
     setMessages([]);
-    await AsyncStorage.removeItem(CHAT_STORAGE_KEY);
   };
 
   const formatTime = (date: Date) => {
