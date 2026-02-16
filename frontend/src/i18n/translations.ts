@@ -3394,6 +3394,141 @@ export const translations = {
     chatSaveError: "Could not save the message.",
     chatTyping: "Typing...",
     
+    // === GUIDED CHAT (Button-based conversation) ===
+    chatGreeting: "Hi! 👋 So nice to see you! How are you feeling today?",
+    chatWelcomeTitle: "Hey there! 👋",
+    chatWelcomeText: "This is a safe space for reflection and checking in with yourself.",
+    startChat: "Start conversation",
+    startNewChat: "Start new conversation",
+    reflectionChat: "Reflection",
+    chatContinueMessage: "Of course! What would you like to talk about?",
+    chatGoodbye: "Take care! 💙 Feel free to come back whenever you need a chat.",
+    
+    // Mood options
+    moodTerrible: "Terrible",
+    moodNotGood: "Not so good",
+    moodOkay: "Okay",
+    moodGood: "Good",
+    moodQuiteGood: "Pretty good",
+    moodVeryGood: "Very good",
+    moodFantastic: "Fantastic",
+    
+    // Mood responses - Very Negative
+    moodResponseVeryNegative1: "I'm sorry you're having such a hard time. 💙 It takes courage to admit it.",
+    moodResponseVeryNegative2: "Thank you for being honest with me. You deserve support right now.",
+    moodFollowUpVeryNegative: "Would you like to tell me more about what's making you feel this way?",
+    
+    // Mood responses - Negative
+    moodResponseNegative1: "It sounds like you're having a tough day. 💙 It's okay not to be okay.",
+    moodResponseNegative2: "Some days are just harder than others. You're doing the best you can.",
+    moodFollowUpNegative: "Is there something specific weighing on you?",
+    
+    // Mood responses - Neutral
+    moodResponseNeutral1: "Okay is also okay! 🌿 Not every day needs to be amazing.",
+    moodResponseNeutral2: "Sometimes \"okay\" is exactly what we need. Balance is important.",
+    moodFollowUpNeutral: "Is there anything you'd like to talk about?",
+    
+    // Mood responses - Positive
+    moodResponsePositive1: "So nice to hear! 😊 It warms my heart to know you're doing well.",
+    moodResponsePositive2: "Great! Good days deserve to be noticed. 🌟",
+    moodFollowUpPositive: "What has contributed to this good feeling?",
+    
+    // Mood responses - Very Positive
+    moodResponseVeryPositive1: "Fantastic! 🎉 It's wonderful to hear you're doing so well!",
+    moodResponseVeryPositive2: "Wow! You're glowing! ✨ Days like these are precious.",
+    moodFollowUpVeryPositive: "What makes this day so special?",
+    
+    // Reasons - Negative
+    reasonStress: "Stress and pressure",
+    reasonLonely: "Feeling lonely",
+    reasonAnxiety: "Anxiety or worry",
+    reasonSad: "Sad or down",
+    reasonTired: "Exhausted and tired",
+    reasonOther: "Something else",
+    reasonNotShare: "Prefer not to share",
+    reasonWork: "Work or school",
+    reasonRelationships: "Relationships",
+    reasonHealth: "Health",
+    reasonSleep: "Poor sleep",
+    reasonGeneral: "Just a bad day",
+    
+    // Options - Neutral
+    optionReflect: "Want to reflect a bit",
+    optionGratitude: "Think about positives",
+    optionGoals: "Talk about goals",
+    optionJustChat: "Just relax here",
+    optionEnd: "It was nice to check in",
+    
+    // Reasons - Positive
+    positiveReasonPeople: "Good people around me",
+    positiveReasonAchievement: "Accomplished something good",
+    positiveReasonRest: "Got good rest",
+    positiveReasonNature: "Time in nature",
+    positiveReasonGeneral: "Just a nice day",
+    positiveReasonCelebration: "Something to celebrate",
+    positiveReasonLove: "Love and warmth",
+    positiveReasonSuccess: "Achieved a goal",
+    positiveReasonGrateful: "Feeling grateful",
+    positiveReasonLife: "Life is just good",
+    
+    // Deeper responses
+    deeperStress: "Stress can be so exhausting. 💙 Your body and mind need breaks. What do you think would help you most right now?",
+    deeperLonely: "Loneliness is one of the heaviest feelings. 💙 You deserve to feel belonging. Is there someone you could reach out to?",
+    deeperAnxiety: "Anxiety can feel overwhelming. 💙 Remember you've gotten through difficult things before. What usually helps when you're anxious?",
+    deeperSad: "Sadness is heavy to carry. 💙 It's okay to be sad - feelings come and go. Would you like to give yourself permission to feel it?",
+    deeperTired: "Exhaustion affects everything - mood, thoughts, energy. 💙 Your body is telling you something important. Are you getting enough rest?",
+    deeperPeople: "Good relationships are some of the most important things we have! 💛 Who made your day better?",
+    deeperAchievement: "So great that you accomplished something! 🎉 It's important to celebrate your progress. What did you master?",
+    
+    // Needs/Help options
+    needRest: "Rest and peace",
+    needTalk: "Someone to talk to",
+    needBreak: "A break from everything",
+    needUnclear: "Not sure",
+    yesSomeone: "Yes, maybe",
+    hardTo: "It's difficult",
+    noOne: "Feel like I have no one",
+    preferAlone: "Actually need alone time",
+    helpBreathing: "Breathe deeply",
+    helpDistraction: "Distraction",
+    helpTalking: "Talk about it",
+    helpNothing: "Don't know what helps",
+    yesFeel: "Yes, it helps to feel it",
+    wantDistraction: "Would rather think about something else",
+    needComfort: "Need comfort",
+    noSleep: "Sleeping too little",
+    badSleep: "Sleeping poorly",
+    mentalTired: "Mentally exhausted",
+    bothTired: "All of the above",
+    
+    // People options
+    peoplFamily: "Family",
+    peopleFriends: "Friends",
+    peoplePartner: "Partner",
+    peopleColleagues: "Colleagues",
+    
+    // Achievement options
+    achieveWork: "Something at work/school",
+    achievePersonal: "Personal goal",
+    achieveChallenge: "Overcame a challenge",
+    achieveSmall: "A small victory",
+    
+    // Reflection messages
+    reflectionComfort: "You deserve care and support. 💙 Remember that asking for help is a strength, not a weakness.",
+    reflectionEncouragement: "You're doing the best you can, and that's enough. 💙 One day at a time.",
+    reflectionGratitude: "Noticing the good in life is a superpower. 💛 Thank you for sharing that with me!",
+    reflectionClosing: "Thank you for this conversation. 💙 Remember you can always come back here to check in with yourself.",
+    
+    // Closing options
+    closingThanks: "Thanks, it was nice to talk",
+    closingContinue: "Want to talk more",
+    closingRestart: "Start over",
+    
+    // Crisis modal
+    crisisTitle: "You are not alone",
+    crisisText: "If you're struggling, help is available.",
+    callHelpline: "Call Mental Health: 116 123",
+    
     // === CRISIS SUPPORT ===
     crisisTitle: "You are not alone",
     crisisMessage: "It sounds like you're having a very difficult time right now. There are people who want to help you.",
