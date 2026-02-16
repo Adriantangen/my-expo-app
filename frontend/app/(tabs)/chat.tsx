@@ -18,7 +18,6 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 import { useTranslation } from 'react-i18next';
 import Constants from 'expo-constants';
@@ -30,7 +29,6 @@ interface Message {
   timestamp: Date;
 }
 
-const CHAT_STORAGE_KEY = '@mindary_chat_history';
 const API_BASE_URL = Constants.expoConfig?.extra?.EXPO_PUBLIC_BACKEND_URL || 
                      process.env.EXPO_PUBLIC_BACKEND_URL || 
                      '';
