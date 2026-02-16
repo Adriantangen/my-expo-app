@@ -483,6 +483,120 @@ const getConversationData = (t: (key: string) => string, lang: string) => ({
     { id: 'different_topic', label: t('closingDifferentTopic') || 'Vil snakke om noe annet', value: 'different_topic' },
     { id: 'restart', label: t('closingRestart') || 'Start på nytt', value: 'restart' },
   ],
+  // Topic options when user wants to continue talking
+  topicOptions: [
+    { id: 'check_mood', label: t('topicCheckMood') || 'Sjekke hvordan jeg har det', value: 'check_mood' },
+    { id: 'topic_stress', label: t('topicStress') || 'Stress og bekymringer', value: 'topic_stress' },
+    { id: 'topic_relationships', label: t('topicRelationships') || 'Relasjoner og mennesker', value: 'topic_relationships' },
+    { id: 'topic_work', label: t('topicWork') || 'Jobb eller skole', value: 'topic_work' },
+    { id: 'topic_gratitude', label: t('topicGratitude') || 'Det jeg er takknemlig for', value: 'topic_gratitude' },
+    { id: 'topic_goals', label: t('topicGoals') || 'Mål og drømmer', value: 'topic_goals' },
+    { id: 'topic_feelings', label: t('topicFeelings') || 'Følelsene mine', value: 'topic_feelings' },
+    { id: 'topic_selfcare', label: t('topicSelfcare') || 'Selvpleie og hvile', value: 'topic_selfcare' },
+    { id: 'topic_positive', label: t('topicPositive') || 'Noe positivt som skjedde', value: 'topic_positive' },
+    { id: 'topic_other', label: t('topicOther') || 'Noe annet', value: 'topic_other' },
+  ],
+  // Topic responses
+  topicResponses: {
+    topic_stress: {
+      messages: [
+        t('topicResponseStress') || 'La oss snakke om stress. 💙 Hva er det som stresser deg mest akkurat nå?',
+        t('topicResponseStress2') || 'Stress kan være så tungt. 💙 Fortell meg hva som tynger deg.',
+      ],
+      options: [
+        { id: 'work_stress', label: t('stressWork') || 'Jobb eller skole', value: 'work_stress' },
+        { id: 'relationship_stress', label: t('stressRelationship') || 'Relasjoner', value: 'relationship_stress' },
+        { id: 'money_stress', label: t('stressMoney') || 'Økonomi', value: 'money_stress' },
+        { id: 'health_stress', label: t('stressHealth') || 'Helse', value: 'health_stress' },
+        { id: 'future_stress', label: t('stressFuture') || 'Fremtiden', value: 'future_stress' },
+        { id: 'everything_stress', label: t('stressEverything') || 'Alt på en gang', value: 'everything_stress' },
+      ],
+    },
+    topic_relationships: {
+      messages: [
+        t('topicResponseRelationships') || 'Relasjoner er så viktige for oss. 💙 Hva vil du snakke om?',
+        t('topicResponseRelationships2') || 'Mennesker betyr mye. 💙 Hva er på hjertet ditt?',
+      ],
+      options: [
+        { id: 'rel_family', label: t('relFamily') || 'Familie', value: 'rel_family' },
+        { id: 'rel_friends', label: t('relFriends') || 'Venner', value: 'rel_friends' },
+        { id: 'rel_partner', label: t('relPartner') || 'Partner eller dating', value: 'rel_partner' },
+        { id: 'rel_colleagues', label: t('relColleagues') || 'Kolleger', value: 'rel_colleagues' },
+        { id: 'rel_loneliness', label: t('relLoneliness') || 'Ensomhet', value: 'rel_loneliness' },
+        { id: 'rel_conflict', label: t('relConflict') || 'Konflikter', value: 'rel_conflict' },
+      ],
+    },
+    topic_gratitude: {
+      messages: [
+        t('topicResponseGratitude') || 'Takknemlighet er en superkraft! 💛 Hva setter du pris på akkurat nå?',
+        t('topicResponseGratitude2') || 'Å fokusere på det gode gjør underverker. 💛 Hva er du takknemlig for?',
+      ],
+      options: [
+        { id: 'grat_people', label: t('gratPeople') || 'Mennesker i livet mitt', value: 'grat_people' },
+        { id: 'grat_health', label: t('gratHealth') || 'Helsen min', value: 'grat_health' },
+        { id: 'grat_home', label: t('gratHome') || 'Hjemmet mitt', value: 'grat_home' },
+        { id: 'grat_small', label: t('gratSmall') || 'De små tingene', value: 'grat_small' },
+        { id: 'grat_opportunities', label: t('gratOpportunities') || 'Mulighetene mine', value: 'grat_opportunities' },
+        { id: 'grat_nature', label: t('gratNature') || 'Naturen', value: 'grat_nature' },
+      ],
+    },
+    topic_goals: {
+      messages: [
+        t('topicResponseGoals') || 'Mål gir oss retning! 💛 Hva jobber du mot?',
+        t('topicResponseGoals2') || 'Drømmer er viktige. 💛 Fortell meg om målene dine!',
+      ],
+      options: [
+        { id: 'goal_career', label: t('goalCareerTopic') || 'Karriere', value: 'goal_career' },
+        { id: 'goal_health', label: t('goalHealthTopic') || 'Helse og trening', value: 'goal_health' },
+        { id: 'goal_personal', label: t('goalPersonalTopic') || 'Personlig utvikling', value: 'goal_personal' },
+        { id: 'goal_creative', label: t('goalCreativeTopic') || 'Kreative prosjekter', value: 'goal_creative' },
+        { id: 'goal_relationship', label: t('goalRelationshipTopic') || 'Relasjoner', value: 'goal_relationship' },
+        { id: 'goal_financial', label: t('goalFinancialTopic') || 'Økonomi', value: 'goal_financial' },
+      ],
+    },
+    topic_feelings: {
+      messages: [
+        t('topicResponseFeelings') || 'Følelser er viktige å utforske. 💙 Hva føler du mest på akkurat nå?',
+        t('topicResponseFeelings2') || 'Alle følelser har noe å si oss. 💙 Hva kjenner du på?',
+      ],
+      options: [
+        { id: 'feel_anxious', label: t('feelAnxious') || 'Engstelig eller urolig', value: 'feel_anxious' },
+        { id: 'feel_sad', label: t('feelSad') || 'Trist eller lei meg', value: 'feel_sad' },
+        { id: 'feel_angry', label: t('feelAngry') || 'Sint eller frustrert', value: 'feel_angry' },
+        { id: 'feel_happy', label: t('feelHappy') || 'Glad eller fornøyd', value: 'feel_happy' },
+        { id: 'feel_confused', label: t('feelConfused') || 'Forvirret eller usikker', value: 'feel_confused' },
+        { id: 'feel_mixed', label: t('feelMixed') || 'Blandede følelser', value: 'feel_mixed' },
+      ],
+    },
+    topic_selfcare: {
+      messages: [
+        t('topicResponseSelfcare') || 'Selvpleie er så viktig! 💙 Hvordan tar du vare på deg selv?',
+        t('topicResponseSelfcare2') || 'Du fortjener omsorg. 💙 La oss snakke om selvpleie.',
+      ],
+      options: [
+        { id: 'self_sleep', label: t('selfSleep') || 'Søvn og hvile', value: 'self_sleep' },
+        { id: 'self_exercise', label: t('selfExercise') || 'Trening og bevegelse', value: 'self_exercise' },
+        { id: 'self_nutrition', label: t('selfNutrition') || 'Mat og ernæring', value: 'self_nutrition' },
+        { id: 'self_hobbies', label: t('selfHobbies') || 'Hobbyer og glede', value: 'self_hobbies' },
+        { id: 'self_boundaries', label: t('selfBoundaries') || 'Grenser og nei', value: 'self_boundaries' },
+        { id: 'self_relaxation', label: t('selfRelaxation') || 'Avslapning', value: 'self_relaxation' },
+      ],
+    },
+    topic_positive: {
+      messages: [
+        t('topicResponsePositive') || 'Så fint at du vil dele noe positivt! 💛 Hva skjedde?',
+        t('topicResponsePositive2') || 'Gode øyeblikk fortjener oppmerksomhet! 💛 Fortell meg!',
+      ],
+      options: [
+        { id: 'pos_achievement', label: t('posAchievement') || 'Noe jeg fikk til', value: 'pos_achievement' },
+        { id: 'pos_people', label: t('posPeople') || 'Et fint møte med noen', value: 'pos_people' },
+        { id: 'pos_surprise', label: t('posSurprise') || 'En hyggelig overraskelse', value: 'pos_surprise' },
+        { id: 'pos_nature', label: t('posNature') || 'Noe vakkert jeg så', value: 'pos_nature' },
+        { id: 'pos_small', label: t('posSmall') || 'En liten glede', value: 'pos_small' },
+        { id: 'pos_milestone', label: t('posMilestone') || 'En milepæl', value: 'pos_milestone' },
+      ],
+    },
+  },
 });
 
 export default function ChatScreen() {
