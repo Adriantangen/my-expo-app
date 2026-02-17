@@ -424,158 +424,230 @@ export default function GoalsScreen() {
         style={styles.gradientOverlay}
       >
         <SafeAreaView style={styles.container} edges={['top']}>
-          <ScrollView 
-            style={styles.scrollView}
-            contentContainerStyle={styles.scrollContent}
-            showsVerticalScrollIndicator={false}
-            refreshControl={
-              <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={colors.accent.primary} />
-            }
-          >
-            {/* Header */}
-            <View style={styles.header}>
-              <View style={styles.headerTop}>
-                <View>
-                  <Text style={styles.title}>{t('myGoals') || 'My Goals'}</Text>
-                  <Text style={styles.subtitle}>{t('setAndTrackGoals') || 'Set and track your goals'}</Text>
+          {/* COMPLETED GOALS VIEW */}
+          {showCompletedView ? (
+            <ScrollView 
+              style={styles.scrollView}
+              contentContainerStyle={styles.scrollContent}
+              showsVerticalScrollIndicator={false}
+            >
+              {/* Completed View Header */}
+              <View style={styles.header}>
+                <View style={styles.headerTop}>
+                  <TouchableOpacity 
+                    style={styles.backButtonHeader}
+                    onPress={() => setShowCompletedView(false)}
+                  >
+                    <Ionicons name="arrow-back" size={24} color={colors.accent.primary} />
+                    <Text style={styles.backButtonHeaderText}>{t('back') || 'Tilbake'}</Text>
+                  </TouchableOpacity>
+                  <TouchableOpacity 
+                    style={styles.trophyButton}
+                    onPress={() => router.push('/games/trophies')}
+                  >
+                    <Ionicons name="trophy" size={24} color="#F5B041" />
+                  </TouchableOpacity>
                 </View>
-                <TouchableOpacity 
-                  style={styles.trophyButton}
-                  onPress={() => router.push('/games/trophies')}
-                >
-                  <Ionicons name="trophy" size={24} color="#F5B041" />
-                </TouchableOpacity>
+                <Text style={styles.title}>{t('completedGoals') || 'Fullførte mål'}</Text>
+                <Text style={styles.subtitle}>{completedGoals.length} {t('goalsCompleted') || 'mål fullført'}</Text>
               </View>
-            </View>
 
-            {/* Add New Goal Button - Always visible when goals exist */}
-            {goals.length > 0 && (
-              <TouchableOpacity 
-                style={styles.addNewGoalCard}
-                onPress={() => setShowAddModal(true)}
-              >
-                <View style={styles.addNewGoalContent}>
-                  <View style={styles.addNewGoalIcon}>
-                    <Ionicons name="add-circle" size={32} color={colors.accent.primary} />
-                  </View>
-                  <View>
-                    <Text style={styles.addNewGoalTitle}>{t('addNewGoal') || 'Legg til nytt mål'}</Text>
-                    <Text style={styles.addNewGoalSubtitle}>{t('keepGrowing') || 'Fortsett å vokse!'}</Text>
-                  </View>
-                </View>
-                <Ionicons name="chevron-forward" size={24} color={colors.text.tertiary} />
-              </TouchableOpacity>
-            )}
-
-            {/* Active Goals */}
-            {activeGoals.length > 0 && (
-              <View style={styles.section}>
-                <Text style={styles.sectionTitle}>{t('activeGoals') || 'Active goals'} ({activeGoals.length})</Text>
-                {activeGoals.map((goal) => {
-                  const cat = getCategoryInfo(goal.category);
-                  const daysRemaining = getDaysRemaining(goal.targetDate);
-                  return (
-                    <View key={goal.id} style={styles.goalCard}>
-                      <TouchableOpacity 
-                        style={styles.goalCheckbox}
-                        onPress={() => toggleGoal(goal.id)}
-                      >
-                        <View style={[styles.checkbox, { borderColor: cat.color }]}>
-                          {goal.completed && (
-                            <Ionicons name="checkmark" size={18} color={cat.color} />
+              {/* Completed Goals List */}
+              {completedGoals.length > 0 ? (
+                <View style={styles.section}>
+                  {completedGoals.map((goal) => {
+                    const cat = getCategoryInfo(goal.category);
+                    return (
+                      <View key={goal.id} style={[styles.goalCard, styles.goalCardCompleted]}>
+                        <TouchableOpacity 
+                          style={styles.goalCheckbox}
+                          onPress={() => toggleGoal(goal.id)}
+                        >
+                          <View style={[styles.checkbox, styles.checkboxCompleted, { borderColor: cat.color, backgroundColor: cat.color }]}>
+                            <Ionicons name="checkmark" size={18} color="#FFF" />
+                          </View>
+                        </TouchableOpacity>
+                        <View style={styles.goalContent}>
+                          <View style={[styles.categoryBadge, { backgroundColor: `${cat.color}20` }]}>
+                            <Ionicons name={cat.icon as any} size={14} color={cat.color} />
+                            <Text style={[styles.categoryBadgeText, { color: cat.color }]}>{t(cat.key)}</Text>
+                          </View>
+                          <Text style={[styles.goalTitle, styles.goalTitleCompleted]}>{goal.title}</Text>
+                          {goal.completedAt && (
+                            <Text style={styles.completedDate}>
+                              {t('completedOn') || 'Fullført'} {new Date(goal.completedAt).toLocaleDateString('nb-NO')}
+                            </Text>
                           )}
                         </View>
-                      </TouchableOpacity>
-                      <View style={styles.goalContent}>
-                    <View style={styles.goalHeader}>
-                      <View style={[styles.categoryBadge, { backgroundColor: `${cat.color}20` }]}>
-                        <Ionicons name={cat.icon as any} size={14} color={cat.color} />
-                        <Text style={[styles.categoryBadgeText, { color: cat.color }]}>{t(cat.key)}</Text>
+                        <TouchableOpacity 
+                          style={styles.deleteButton}
+                          onPress={() => deleteGoal(goal.id)}
+                        >
+                          <Ionicons name="trash-outline" size={18} color={colors.text.tertiary} />
+                        </TouchableOpacity>
                       </View>
-                      {daysRemaining !== null && (
-                        <Text style={[
-                          styles.daysRemaining,
-                          daysRemaining < 0 && styles.overdue,
-                          daysRemaining <= 7 && daysRemaining >= 0 && styles.soonDue
-                        ]}>
-                          {daysRemaining < 0 
-                            ? t('daysOverdue', { count: Math.abs(daysRemaining) }) || `${Math.abs(daysRemaining)} ${t('daysOver') || 'dager over'}`
-                            : daysRemaining === 0 
-                              ? t('today') || 'I dag!'
-                              : t('daysRemaining', { count: daysRemaining }) || `${daysRemaining} ${t('daysLeft') || 'dager igjen'}`}
-                        </Text>
-                      )}
-                    </View>
-                    <Text style={styles.goalTitle}>{goal.title}</Text>
-                    {goal.description && (
-                      <Text style={styles.goalDescription}>{goal.description}</Text>
-                    )}
-                  </View>
-                  <TouchableOpacity 
-                    style={styles.deleteButton}
-                    onPress={() => deleteGoal(goal.id)}
-                  >
-                    <Ionicons name="trash-outline" size={18} color={colors.status.error} />
-                  </TouchableOpacity>
+                    );
+                  })}
                 </View>
-              );
-            })}
-          </View>
-        )}
-
-        {/* Completed Goals */}
-        {completedGoals.length > 0 && (
-          <View style={styles.section}>
-            <Text style={styles.sectionTitle}>{t('completedGoals') || 'Completed goals'} ({completedGoals.length})</Text>
-            {completedGoals.map((goal) => {
-              const cat = getCategoryInfo(goal.category);
-              return (
-                <View key={goal.id} style={[styles.goalCard, styles.goalCardCompleted]}>
-                  <TouchableOpacity 
-                    style={styles.goalCheckbox}
-                    onPress={() => toggleGoal(goal.id)}
-                  >
-                    <View style={[styles.checkbox, styles.checkboxCompleted, { borderColor: cat.color, backgroundColor: cat.color }]}>
-                      <Ionicons name="checkmark" size={18} color="#FFF" />
-                    </View>
-                  </TouchableOpacity>
-                  <View style={styles.goalContent}>
-                    <Text style={[styles.goalTitle, styles.goalTitleCompleted]}>{goal.title}</Text>
-                    {goal.completedAt && (
-                      <Text style={styles.completedDate}>
-                        Fullført {new Date(goal.completedAt).toLocaleDateString('nb-NO')}
-                      </Text>
-                    )}
-                  </View>
-                  <TouchableOpacity 
-                    style={styles.deleteButton}
-                    onPress={() => deleteGoal(goal.id)}
-                  >
-                    <Ionicons name="trash-outline" size={18} color={colors.text.tertiary} />
-                  </TouchableOpacity>
+              ) : (
+                <View style={styles.emptyState}>
+                  <Ionicons name="checkmark-done-outline" size={64} color={colors.text.tertiary} />
+                  <Text style={styles.emptyStateTitle}>{t('noCompletedGoals') || 'Ingen fullførte mål ennå'}</Text>
+                  <Text style={styles.emptyStateText}>
+                    {t('completeGoalsToSeeHere') || 'Fullfør mål for å se dem her!'}
+                  </Text>
                 </View>
-              );
-            })}
-          </View>
-        )}
-
-        {/* Empty State */}
-        {goals.length === 0 && (
-          <View style={styles.emptyState}>
-            <Ionicons name="flag-outline" size={64} color={colors.text.tertiary} />
-            <Text style={styles.emptyStateTitle}>{t('noGoalsYet') || 'No goals yet'}</Text>
-            <Text style={styles.emptyStateText}>
-              {t('startAddingGoals') || 'Start by adding your first goal to stay motivated!'}
-            </Text>
-            <TouchableOpacity 
-              style={styles.emptyStateButton}
-              onPress={() => setShowAddModal(true)}
+              )}
+            </ScrollView>
+          ) : (
+            /* ACTIVE GOALS VIEW (Main View) */
+            <ScrollView 
+              style={styles.scrollView}
+              contentContainerStyle={styles.scrollContent}
+              showsVerticalScrollIndicator={false}
+              refreshControl={
+                <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={colors.accent.primary} />
+              }
             >
-              <Text style={styles.emptyStateButtonText}>{t('addGoal') || 'Add goal'}</Text>
-            </TouchableOpacity>
-          </View>
-        )}
-      </ScrollView>
+              {/* Header */}
+              <View style={styles.header}>
+                <View style={styles.headerTop}>
+                  <View>
+                    <Text style={styles.title}>{t('myGoals') || 'Mine mål'}</Text>
+                    <Text style={styles.subtitle}>{t('setAndTrackGoals') || 'Sett og spor målene dine'}</Text>
+                  </View>
+                  <TouchableOpacity 
+                    style={styles.trophyButton}
+                    onPress={() => router.push('/games/trophies')}
+                  >
+                    <Ionicons name="trophy" size={24} color="#F5B041" />
+                  </TouchableOpacity>
+                </View>
+              </View>
+
+              {/* Add New Goal Button - Always visible when goals exist */}
+              {goals.length > 0 && (
+                <TouchableOpacity 
+                  style={styles.addNewGoalCard}
+                  onPress={() => setShowAddModal(true)}
+                >
+                  <View style={styles.addNewGoalContent}>
+                    <View style={styles.addNewGoalIcon}>
+                      <Ionicons name="add-circle" size={32} color={colors.accent.primary} />
+                    </View>
+                    <View>
+                      <Text style={styles.addNewGoalTitle}>{t('addNewGoal') || 'Legg til nytt mål'}</Text>
+                      <Text style={styles.addNewGoalSubtitle}>{t('keepGrowing') || 'Fortsett å vokse!'}</Text>
+                    </View>
+                  </View>
+                  <Ionicons name="chevron-forward" size={24} color={colors.text.tertiary} />
+                </TouchableOpacity>
+              )}
+
+              {/* Active Goals */}
+              {activeGoals.length > 0 && (
+                <View style={styles.section}>
+                  <Text style={styles.sectionTitle}>{t('activeGoals') || 'Aktive mål'} ({activeGoals.length})</Text>
+                  {activeGoals.map((goal) => {
+                    const cat = getCategoryInfo(goal.category);
+                    const daysRemaining = getDaysRemaining(goal.targetDate);
+                    return (
+                      <View key={goal.id} style={styles.goalCard}>
+                        <TouchableOpacity 
+                          style={styles.goalCheckbox}
+                          onPress={() => toggleGoal(goal.id)}
+                        >
+                          <View style={[styles.checkbox, { borderColor: cat.color }]}>
+                            {goal.completed && (
+                              <Ionicons name="checkmark" size={18} color={cat.color} />
+                            )}
+                          </View>
+                        </TouchableOpacity>
+                        <View style={styles.goalContent}>
+                          <View style={styles.goalHeader}>
+                            <View style={[styles.categoryBadge, { backgroundColor: `${cat.color}20` }]}>
+                              <Ionicons name={cat.icon as any} size={14} color={cat.color} />
+                              <Text style={[styles.categoryBadgeText, { color: cat.color }]}>{t(cat.key)}</Text>
+                            </View>
+                            {daysRemaining !== null && (
+                              <Text style={[
+                                styles.daysRemaining,
+                                daysRemaining < 0 && styles.overdue,
+                                daysRemaining <= 7 && daysRemaining >= 0 && styles.soonDue
+                              ]}>
+                                {daysRemaining < 0 
+                                  ? `${Math.abs(daysRemaining)} ${t('daysOver') || 'dager over'}`
+                                  : daysRemaining === 0 
+                                    ? t('today') || 'I dag!'
+                                    : `${daysRemaining} ${t('daysLeft') || 'dager igjen'}`}
+                              </Text>
+                            )}
+                          </View>
+                          <Text style={styles.goalTitle}>{goal.title}</Text>
+                          {goal.description && (
+                            <Text style={styles.goalDescription}>{goal.description}</Text>
+                          )}
+                        </View>
+                        <TouchableOpacity 
+                          style={styles.deleteButton}
+                          onPress={() => deleteGoal(goal.id)}
+                        >
+                          <Ionicons name="trash-outline" size={18} color={colors.status.error} />
+                        </TouchableOpacity>
+                      </View>
+                    );
+                  })}
+                </View>
+              )}
+
+              {/* View Completed Goals Button */}
+              {completedGoals.length > 0 && (
+                <TouchableOpacity 
+                  style={styles.viewCompletedButton}
+                  onPress={() => setShowCompletedView(true)}
+                >
+                  <View style={styles.viewCompletedContent}>
+                    <View style={styles.viewCompletedIcon}>
+                      <Ionicons name="checkmark-done" size={24} color="#4CAF50" />
+                    </View>
+                    <View>
+                      <Text style={styles.viewCompletedTitle}>{t('completedGoals') || 'Fullførte mål'}</Text>
+                      <Text style={styles.viewCompletedSubtitle}>{completedGoals.length} {t('goalsCompleted') || 'mål fullført'}</Text>
+                    </View>
+                  </View>
+                  <Ionicons name="chevron-forward" size={24} color={colors.text.tertiary} />
+                </TouchableOpacity>
+              )}
+
+              {/* Empty State */}
+              {goals.length === 0 && (
+                <View style={styles.emptyState}>
+                  <Ionicons name="flag-outline" size={64} color={colors.text.tertiary} />
+                  <Text style={styles.emptyStateTitle}>{t('noGoalsYet') || 'Ingen mål ennå'}</Text>
+                  <Text style={styles.emptyStateText}>
+                    {t('startAddingGoals') || 'Begynn med å legge til ditt første mål!'}
+                  </Text>
+                  <TouchableOpacity 
+                    style={styles.emptyStateButton}
+                    onPress={() => setShowAddModal(true)}
+                  >
+                    <Text style={styles.emptyStateButtonText}>{t('addGoal') || 'Legg til mål'}</Text>
+                  </TouchableOpacity>
+                </View>
+              )}
+
+              {/* Empty Active Goals State (but has completed) */}
+              {activeGoals.length === 0 && completedGoals.length > 0 && (
+                <View style={styles.emptyActiveState}>
+                  <Ionicons name="sparkles" size={48} color={colors.accent.primary} />
+                  <Text style={styles.emptyActiveTitle}>{t('allGoalsCompleted') || 'Alle mål fullført!'}</Text>
+                  <Text style={styles.emptyActiveText}>
+                    {t('greatJobAddMore') || 'Fantastisk! Legg til nye mål for å fortsette fremgangen.'}
+                  </Text>
+                </View>
+              )}
+            </ScrollView>
+          )}
 
       {/* Add Goal Modal */}
       <Modal
