@@ -155,7 +155,7 @@ export default function ChatScreen() {
   const [isLoading, setIsLoading] = useState(false);
   const [isOnline, setIsOnline] = useState(true);
   const [showCrisisModal, setShowCrisisModal] = useState(false);
-  const [selectedSeason, setSelectedSeason] = useState<string>('forest');
+  const [selectedSeason, setSelectedSeason] = useState<string>('summer');
   const scrollViewRef = useRef<ScrollView>(null);
 
   // Load background preference when screen comes into focus
