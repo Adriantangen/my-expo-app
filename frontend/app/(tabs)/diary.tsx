@@ -1437,15 +1437,9 @@ export default function DiaryScreen() {
             </View>
           </View>
         </Modal>
-              </SafeAreaView>
-            </LinearGradient>
-          </ImageBackground>
-        ) : (
-          <SafeAreaView style={styles.container} edges={['top']}>
-            <Text>Loading...</Text>
           </SafeAreaView>
-        )}
-      </View>
+        </LinearGradient>
+      </ImageBackground>
     );
   }
 
