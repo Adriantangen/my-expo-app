@@ -269,6 +269,12 @@ export default function GoalsScreen() {
       };
       
       await LocalStorage.saveGoal(updatedGoal);
+      
+      // If uncompleting a goal from completed view, go back to main view
+      if (!isCompleting && showCompletedView) {
+        setShowCompletedView(false);
+      }
+      
       fetchGoals();
       
       if (isCompleting) {
