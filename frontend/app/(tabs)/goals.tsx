@@ -203,6 +203,9 @@ export default function GoalsScreen() {
   const createGoal = async () => {
     if (!newGoalTitle.trim() || !selectedCategory) return;
     
+    // Dismiss keyboard first
+    Keyboard.dismiss();
+    
     try {
       const durationDays = newGoalDuration 
         ? QUICK_DURATION_OPTIONS.find(d => d.id === newGoalDuration)?.days 
@@ -226,19 +229,15 @@ export default function GoalsScreen() {
       
       await LocalStorage.saveGoal(newGoal);
       
-      // Close modal first
+      // Close modal immediately
       setShowAddModal(false);
       
-      // Then reset form and fetch goals
+      // Reset form
       resetForm();
+      
+      // Fetch updated goals
       fetchGoals();
       
-      // Show success message on mobile
-      if (Platform.OS !== 'web') {
-        setTimeout(() => {
-          Alert.alert('Suksess', 'Mål opprettet!');
-        }, 300);
-      }
     } catch (e) {
       console.log('Failed to create goal:', e);
       Alert.alert('Feil', 'Kunne ikke opprette mål');
