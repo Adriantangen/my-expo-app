@@ -226,12 +226,18 @@ export default function GoalsScreen() {
       
       await LocalStorage.saveGoal(newGoal);
       
-      resetForm();
-      await fetchGoals();
+      // Close modal first
       setShowAddModal(false);
       
+      // Then reset form and fetch goals
+      resetForm();
+      fetchGoals();
+      
+      // Show success message on mobile
       if (Platform.OS !== 'web') {
-        Alert.alert('Suksess', 'Mål opprettet!');
+        setTimeout(() => {
+          Alert.alert('Suksess', 'Mål opprettet!');
+        }, 300);
       }
     } catch (e) {
       console.log('Failed to create goal:', e);
