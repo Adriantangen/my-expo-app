@@ -100,8 +100,8 @@ export default function UnderstandingScreen() {
       resizeMode="cover"
     >
       <LinearGradient
-        colors={['transparent', 'rgba(255,255,255,0.3)', 'rgba(255,255,255,0.85)']}
-        locations={[0, 0.4, 1]}
+        colors={['rgba(255,255,255,0.1)', 'rgba(255,255,255,0.4)', 'rgba(255,255,255,0.75)']}
+        locations={[0, 0.5, 1]}
         style={styles.gradientOverlay}
       >
         <SafeAreaView style={styles.container}>
