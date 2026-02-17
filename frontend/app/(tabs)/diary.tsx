@@ -1246,25 +1246,24 @@ export default function DiaryScreen() {
           locations={[0, 0.4, 1]}
           style={styles.gradientOverlay}
         >
-          <SafeAreaView style={styles.container} edges={['top']}>
-            <View style={styles.diaryPage}>
-              {/* Page header with back button */}
-              <View style={styles.pageHeader}>
-                <TouchableOpacity onPress={() => setCurrentView('cover')} style={styles.backButton}>
-                  <Ionicons name="book-outline" size={24} color="#5D4037" />
-                </TouchableOpacity>
-                <Text style={styles.pageTitle}>{t('myDiary')}</Text>
-                <View style={{ width: 40 }} />
-              </View>
+          <SafeAreaView style={styles.calendarContainer} edges={['top']}>
+            {/* Page header with back button */}
+            <View style={styles.calendarHeader}>
+              <TouchableOpacity onPress={() => setCurrentView('cover')} style={styles.backButton}>
+                <Ionicons name="book-outline" size={24} color="#5D4037" />
+              </TouchableOpacity>
+              <Text style={styles.pageTitle}>{t('myDiary')}</Text>
+              <View style={{ width: 40 }} />
+            </View>
 
-          <ScrollView 
-            style={styles.pageContent}
-            contentContainerStyle={styles.pageContentInner}
-            showsVerticalScrollIndicator={false}
-            refreshControl={
-              <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor="#8B4513" />
-            }
-          >
+            <ScrollView 
+              style={styles.calendarScrollView}
+              contentContainerStyle={styles.calendarScrollContent}
+              showsVerticalScrollIndicator={false}
+              refreshControl={
+                <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor="#8B4513" />
+              }
+            >
             {/* Calendar Card */}
             <View style={styles.calendarCard}>
               {/* Month navigation */}
