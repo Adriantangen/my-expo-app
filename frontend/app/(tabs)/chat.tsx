@@ -155,7 +155,28 @@ export default function ChatScreen() {
   const [isLoading, setIsLoading] = useState(false);
   const [isOnline, setIsOnline] = useState(true);
   const [showCrisisModal, setShowCrisisModal] = useState(false);
+  const [selectedSeason, setSelectedSeason] = useState<string>('summer');
   const scrollViewRef = useRef<ScrollView>(null);
+
+  // Load background preference when screen comes into focus
+  useFocusEffect(
+    useCallback(() => {
+      const loadBackgroundPreference = async () => {
+        try {
+          const saved = await AsyncStorage.getItem('backgroundSeason');
+          if (saved) {
+            setSelectedSeason(saved);
+          }
+        } catch (error) {
+          console.log('Error loading background preference');
+        }
+      };
+      loadBackgroundPreference();
+    }, [])
+  );
+
+  // Get current background URL
+  const currentBackground = SEASONAL_BACKGROUNDS[selectedSeason] || SEASONAL_BACKGROUNDS.summer;
 
   // Scroll til bunnen ved nye meldinger
   useEffect(() => {
