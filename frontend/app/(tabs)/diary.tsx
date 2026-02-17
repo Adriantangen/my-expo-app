@@ -1240,11 +1240,10 @@ export default function DiaryScreen() {
           </View>
         </Modal>
           </SafeAreaView>
-            </SafeAreaView>
-          </LinearGradient>
-        </ImageBackground>
-      );
-    }
+        </LinearGradient>
+      </ImageBackground>
+    );
+  }
 
   // ============ CALENDAR VIEW ============
   if (currentView === 'calendar') {
