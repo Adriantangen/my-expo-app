@@ -904,42 +904,40 @@ export default function DiaryScreen() {
     };
 
     return (
-      <View style={styles.outerContainer}>
-        {currentBackground ? (
-          <ImageBackground
-            source={{ uri: currentBackground }}
-            style={styles.backgroundImage}
-            resizeMode="cover"
-          >
-            <LinearGradient
-              colors={['rgba(255,255,255,0)', 'rgba(255,255,255,0.2)', 'rgba(255,255,255,0.6)']}
-              locations={[0, 0.6, 1]}
-              style={styles.gradientOverlay}
-            >
-              <SafeAreaView style={styles.container} edges={['top']}>
-                <View style={styles.coverContainer}>
-                  {/* Customize button */}
-                  <TouchableOpacity 
-                    style={styles.customizeButton}
-                    onPress={() => setShowCoverCustomize(true)}
-                  >
-                    <Ionicons name="color-palette-outline" size={22} color="#666" />
-                  </TouchableOpacity>
+      <ImageBackground
+        source={{ uri: currentBackground }}
+        style={styles.backgroundImage}
+        resizeMode="cover"
+      >
+        <LinearGradient
+          colors={['rgba(255,255,255,0)', 'rgba(255,255,255,0.2)', 'rgba(255,255,255,0.6)']}
+          locations={[0, 0.6, 1]}
+          style={styles.gradientOverlay}
+        >
+          <SafeAreaView style={styles.container} edges={['top']}>
+            <View style={styles.coverContainer}>
+              {/* Customize button */}
+              <TouchableOpacity 
+                style={styles.customizeButton}
+                onPress={() => setShowCoverCustomize(true)}
+              >
+                <Ionicons name="color-palette-outline" size={22} color="#666" />
+              </TouchableOpacity>
 
-                  {/* Book Cover */}
-                  <TouchableOpacity 
-                    style={[styles.bookCover, { backgroundColor: coverColor }]} 
-                    onPress={() => setCurrentView('calendar')}
-                    activeOpacity={0.9}
-                  >
-                    {renderPatternOverlay()}
-                    {renderCoverContent()}
-                    {/* Book spine effect */}
-                    <View style={[styles.bookSpine, { backgroundColor: 'rgba(0,0,0,0.2)' }]} />
-                  </TouchableOpacity>
+              {/* Book Cover */}
+              <TouchableOpacity 
+                style={[styles.bookCover, { backgroundColor: coverColor }]} 
+                onPress={() => setCurrentView('calendar')}
+                activeOpacity={0.9}
+              >
+                {renderPatternOverlay()}
+                {renderCoverContent()}
+                {/* Book spine effect */}
+                <View style={[styles.bookSpine, { backgroundColor: 'rgba(0,0,0,0.2)' }]} />
+              </TouchableOpacity>
           
-                  {/* Hint text */}
-                  <Text style={styles.coverHint}>{t('tapToOpen')}</Text>
+              {/* Hint text */}
+              <Text style={styles.coverHint}>{t('tapToOpen')}</Text>
         </View>
 
         {/* Cover Customization Modal */}
