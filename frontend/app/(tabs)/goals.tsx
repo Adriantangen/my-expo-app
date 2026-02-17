@@ -227,8 +227,8 @@ export default function GoalsScreen() {
       await LocalStorage.saveGoal(newGoal);
       
       resetForm();
+      await fetchGoals();
       setShowAddModal(false);
-      fetchGoals();
       
       if (Platform.OS !== 'web') {
         Alert.alert('Suksess', 'Mål opprettet!');
