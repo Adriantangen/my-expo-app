@@ -2363,7 +2363,7 @@ const styles = StyleSheet.create({
 
   // ============ CALENDAR STYLES ============
   calendarCard: {
-    backgroundColor: '#FFF',
+    backgroundColor: 'rgba(255,255,255,0.9)',
     borderRadius: 12,
     padding: 16,
     shadowColor: '#000',
