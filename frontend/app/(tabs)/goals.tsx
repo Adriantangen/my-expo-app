@@ -119,6 +119,7 @@ export default function GoalsScreen() {
   const [showAddModal, setShowAddModal] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedSeason, setSelectedSeason] = useState<string>('summer');
+  const [showCompletedView, setShowCompletedView] = useState(false);
 
   // Load background preference when screen comes into focus
   useFocusEffect(
