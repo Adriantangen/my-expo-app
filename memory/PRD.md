@@ -39,9 +39,7 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 - **Background Options**: Added 9 new background image choices
 
 ## Known Issues (Backlog)
-1. **P1 - translations.ts cleanup**: File has duplicate keys causing instability
-2. **P2 - Biometric Login (Face ID)**: Not working, needs debugging
-3. **P2 - Quiz translations**: Need to translate 50 questions per category to remaining 11 languages
+1. **P2 - Biometric Login (Face ID)**: Not working, needs debugging
 
 ## Technical Notes
 - Background implementation uses `ImageBackground` + `LinearGradient` from `expo-linear-gradient`
