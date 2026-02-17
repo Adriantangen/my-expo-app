@@ -2291,6 +2291,10 @@ const styles = StyleSheet.create({
   // ============ DIARY PAGE STYLES ============
   diaryPage: {
     flex: 1,
+    backgroundColor: 'transparent',
+  },
+  diaryPageWithBackground: {
+    flex: 1,
     backgroundColor: '#FFF9F0',
     margin: 8,
     borderRadius: 4,
