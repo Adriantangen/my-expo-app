@@ -605,6 +605,7 @@ const styles = StyleSheet.create({
   messagesContent: {
     padding: spacing.md,
     paddingBottom: spacing.lg,
+    flexGrow: 1,
   },
   emptyState: {
     alignItems: 'center',
