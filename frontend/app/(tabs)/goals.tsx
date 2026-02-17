@@ -441,43 +441,10 @@ export default function GoalsScreen() {
               </View>
             </View>
 
-            {/* Category Filter */}
-            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.filterScroll}>
-              <TouchableOpacity
-                style={[styles.filterChip, !filter && styles.filterChipActive]}
-                onPress={() => setFilter(null)}
-              >
-                <Text style={[styles.filterChipText, !filter && styles.filterChipTextActive]}>{t('all') || 'All'}</Text>
-              </TouchableOpacity>
-              {GOAL_CATEGORIES.map((cat) => (
-                <TouchableOpacity
-                  key={cat.id}
-                  style={[
-                    styles.filterChip, 
-                    filter === cat.id && styles.filterChipActive,
-                    filter === cat.id && { backgroundColor: cat.color }
-                  ]}
-                  onPress={() => setFilter(filter === cat.id ? null : cat.id)}
-                >
-              <Ionicons 
-                name={cat.icon as any} 
-                size={16} 
-                color={filter === cat.id ? '#FFF' : cat.color} 
-              />
-              <Text style={[
-                styles.filterChipText, 
-                filter === cat.id && styles.filterChipTextActive
-              ]}>
-                {t(cat.key)}
-              </Text>
-            </TouchableOpacity>
-          ))}
-        </ScrollView>
-
-        {/* Add Goal Button */}
-        <TouchableOpacity 
-          style={styles.addButton}
-          onPress={() => setShowAddModal(true)}
+            {/* Add Goal Button */}
+            <TouchableOpacity 
+              style={styles.addButton}
+              onPress={() => setShowAddModal(true)}
         >
           <Ionicons name="add-circle" size={24} color={colors.accent.primary} />
           <Text style={styles.addButtonText}>{t('addNewGoal') || 'Legg til nytt mål'}</Text>
