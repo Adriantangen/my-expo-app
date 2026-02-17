@@ -790,15 +790,6 @@ export default function GoalsScreen() {
       </Modal>
         </SafeAreaView>
       </LinearGradient>
-
-      {/* Floating Add Goal Button - Outside all containers for stability */}
-      <TouchableOpacity 
-        style={styles.floatingAddButton}
-        onPress={() => setShowAddModal(true)}
-        data-testid="floating-add-goal-button"
-      >
-        <Ionicons name="add" size={28} color="#FFFFFF" />
-      </TouchableOpacity>
     </ImageBackground>
   );
 }
