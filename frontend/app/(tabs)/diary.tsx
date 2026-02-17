@@ -1431,7 +1431,9 @@ export default function DiaryScreen() {
             </View>
           </View>
         </Modal>
-      </SafeAreaView>
+          </SafeAreaView>
+        </LinearGradient>
+      </ImageBackground>
     );
   }
 
