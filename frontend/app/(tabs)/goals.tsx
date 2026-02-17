@@ -940,6 +940,20 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
     borderBottomColor: colors.ui.border,
   },
+  backButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingVertical: spacing.xs,
+    paddingHorizontal: spacing.sm,
+    backgroundColor: colors.accent.tertiary,
+    borderRadius: borderRadius.md,
+    gap: 4,
+  },
+  backButtonText: {
+    fontSize: typography.sizes.sm,
+    color: colors.accent.primary,
+    fontWeight: typography.weights.medium as any,
+  },
   modalTitle: {
     fontSize: typography.sizes.lg,
     fontWeight: typography.weights.semibold as any,
