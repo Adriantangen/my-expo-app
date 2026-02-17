@@ -29,6 +29,7 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 ## Changelog
 
 ### December 2025
+- **translations.ts Cleanup**: Removed 1321 duplicate keys, reduced file from 15935 to 14068 lines. Created backup at translations_backup.ts.
 - **Chat & Diary Background Fix**: Fixed JSX structure issues preventing background from rendering on chat and diary pages. Added ImageBackground + LinearGradient to diary cover view.
 - **Chat Background**: Added background image support to chat page
 - **Diary Background**: Added background image support to diary calendar view
