@@ -405,49 +405,55 @@ export default function GoalsScreen() {
   }
 
   return (
-    <SafeAreaView style={styles.container} edges={['top']}>
-      <ScrollView 
-        style={styles.scrollView}
-        contentContainerStyle={styles.scrollContent}
-        showsVerticalScrollIndicator={false}
-        refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={colors.accent.primary} />
-        }
-      >
-        {/* Header */}
-        <View style={styles.header}>
-          <View style={styles.headerTop}>
-            <View>
-              <Text style={styles.title}>{t('myGoals') || 'My Goals'}</Text>
-              <Text style={styles.subtitle}>{t('setAndTrackGoals') || 'Set and track your goals'}</Text>
-            </View>
-            <TouchableOpacity 
-              style={styles.trophyButton}
-              onPress={() => router.push('/games/trophies')}
-            >
-              <Ionicons name="trophy" size={24} color="#F5B041" />
-            </TouchableOpacity>
-          </View>
-        </View>
-
-        {/* Category Filter */}
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.filterScroll}>
-          <TouchableOpacity
-            style={[styles.filterChip, !filter && styles.filterChipActive]}
-            onPress={() => setFilter(null)}
+    <ImageBackground
+      source={{ uri: currentBackground }}
+      style={styles.backgroundImage}
+      resizeMode="cover"
+    >
+      <View style={styles.backgroundOverlay}>
+        <SafeAreaView style={styles.container} edges={['top']}>
+          <ScrollView 
+            style={styles.scrollView}
+            contentContainerStyle={styles.scrollContent}
+            showsVerticalScrollIndicator={false}
+            refreshControl={
+              <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={colors.accent.primary} />
+            }
           >
-            <Text style={[styles.filterChipText, !filter && styles.filterChipTextActive]}>{t('all') || 'All'}</Text>
-          </TouchableOpacity>
-          {GOAL_CATEGORIES.map((cat) => (
-            <TouchableOpacity
-              key={cat.id}
-              style={[
-                styles.filterChip, 
-                filter === cat.id && styles.filterChipActive,
-                filter === cat.id && { backgroundColor: cat.color }
-              ]}
-              onPress={() => setFilter(filter === cat.id ? null : cat.id)}
-            >
+            {/* Header */}
+            <View style={styles.header}>
+              <View style={styles.headerTop}>
+                <View>
+                  <Text style={styles.title}>{t('myGoals') || 'My Goals'}</Text>
+                  <Text style={styles.subtitle}>{t('setAndTrackGoals') || 'Set and track your goals'}</Text>
+                </View>
+                <TouchableOpacity 
+                  style={styles.trophyButton}
+                  onPress={() => router.push('/games/trophies')}
+                >
+                  <Ionicons name="trophy" size={24} color="#F5B041" />
+                </TouchableOpacity>
+              </View>
+            </View>
+
+            {/* Category Filter */}
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.filterScroll}>
+              <TouchableOpacity
+                style={[styles.filterChip, !filter && styles.filterChipActive]}
+                onPress={() => setFilter(null)}
+              >
+                <Text style={[styles.filterChipText, !filter && styles.filterChipTextActive]}>{t('all') || 'All'}</Text>
+              </TouchableOpacity>
+              {GOAL_CATEGORIES.map((cat) => (
+                <TouchableOpacity
+                  key={cat.id}
+                  style={[
+                    styles.filterChip, 
+                    filter === cat.id && styles.filterChipActive,
+                    filter === cat.id && { backgroundColor: cat.color }
+                  ]}
+                  onPress={() => setFilter(filter === cat.id ? null : cat.id)}
+                >
               <Ionicons 
                 name={cat.icon as any} 
                 size={16} 
