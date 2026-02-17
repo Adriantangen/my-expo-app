@@ -528,9 +528,17 @@ export default function ChatScreen() {
 }
 
 const styles = StyleSheet.create({
+  backgroundImage: {
+    flex: 1,
+    width: '100%',
+    height: '100%',
+  },
+  gradientOverlay: {
+    flex: 1,
+  },
   container: {
     flex: 1,
-    backgroundColor: colors.background.primary,
+    backgroundColor: 'transparent',
   },
   header: {
     flexDirection: 'row',
@@ -540,7 +548,7 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.sm,
     borderBottomWidth: 1,
     borderBottomColor: colors.ui.border,
-    backgroundColor: colors.background.primary,
+    backgroundColor: 'rgba(255,255,255,0.9)',
   },
   headerLeft: {
     flexDirection: 'row',
