@@ -447,8 +447,8 @@ export default function GoalsScreen() {
               </View>
             </View>
 
-            {/* Add Goal Button - shown when there are goals */}
-            {goals.length > 0 && (
+            {/* Add Goal Button - shown when there are active goals */}
+            {activeGoals.length > 0 && (
               <TouchableOpacity 
                 style={styles.addGoalButton}
                 onPress={() => setShowAddModal(true)}
