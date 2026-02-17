@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useCallback } from 'react';
 import {
   View,
   Text,
@@ -6,12 +6,31 @@ import {
   ScrollView,
   TouchableOpacity,
   Modal,
+  ImageBackground,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
+import { useFocusEffect } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { colors, typography, spacing, borderRadius, shadows, fontFamilies } from '../../src/theme';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+
+// Background options - same as home screen
+const SEASONAL_BACKGROUNDS: Record<string, string> = {
+  summer: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80',
+  spring: 'https://images.unsplash.com/photo-1617836250803-24873f080562?w=800&q=80',
+  autumn: 'https://images.pexels.com/photos/34341456/pexels-photo-34341456.jpeg?w=800',
+  winter: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80',
+  mountains: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80',
+  forest: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80',
+  ocean: 'https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=800&q=80',
+  sunset: 'https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=800&q=80',
+  night: 'https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?w=800&q=80',
+  meadow: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80',
+  lake: 'https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=800&q=80',
+  clouds: 'https://images.unsplash.com/photo-1534088568595-a066f410bcda?w=800&q=80',
+};
 
 interface Topic {
   id: string;
