@@ -438,56 +438,62 @@ export default function LifeScreen() {
   }
 
   return (
-    <SafeAreaView style={styles.container} edges={['top']}>
-      <ScrollView
-        style={styles.scrollView}
-        contentContainerStyle={styles.scrollContent}
-        showsVerticalScrollIndicator={false}
-        refreshControl={
-          <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={colors.accent.primary} />
-        }
-      >
-        {/* Header */}
-        <View style={styles.header}>
-          <Text style={styles.title}>{t('lifeOverview') || 'Livsområder'}</Text>
-          <Text style={styles.subtitle}>{t('lifeSubtitle') || 'Hold oversikt over ulike områder i livet ditt'}</Text>
-        </View>
+    <ImageBackground
+      source={{ uri: currentBackground }}
+      style={styles.backgroundImage}
+      resizeMode="cover"
+    >
+      <View style={styles.backgroundOverlay}>
+        <SafeAreaView style={styles.container} edges={['top']}>
+          <ScrollView
+            style={styles.scrollView}
+            contentContainerStyle={styles.scrollContent}
+            showsVerticalScrollIndicator={false}
+            refreshControl={
+              <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor={colors.accent.primary} />
+            }
+          >
+            {/* Header */}
+            <View style={styles.header}>
+              <Text style={styles.title}>{t('lifeOverview') || 'Livsområder'}</Text>
+              <Text style={styles.subtitle}>{t('lifeSubtitle') || 'Hold oversikt over ulike områder i livet ditt'}</Text>
+            </View>
 
-        {/* Life Areas Grid */}
-        <View style={styles.areasGrid}>
-          {LIFE_AREAS.map((area) => {
-            const hasEntry = !!lifeEntries[area.id];
-            const summary = getEntrySummary(area.id);
-            return (
-              <TouchableOpacity
-                key={area.id}
-                style={[styles.areaCard, hasEntry && styles.areaCardActive]}
-                onPress={() => openAreaModal(area)}
-                activeOpacity={0.9}
-              >
-                <View style={[styles.areaIcon, { backgroundColor: `${area.color}20` }]}>
-                  <Ionicons name={area.icon as any} size={26} color={area.color} />
-                </View>
-                <Text style={styles.areaName}>{t(area.key) || area.key}</Text>
-                {hasEntry ? (
-                  <>
-                    {summary && (
-                      <Text style={styles.entrySummary} numberOfLines={1}>
-                        {summary}
-                      </Text>
+            {/* Life Areas Grid */}
+            <View style={styles.areasGrid}>
+              {LIFE_AREAS.map((area) => {
+                const hasEntry = !!lifeEntries[area.id];
+                const summary = getEntrySummary(area.id);
+                return (
+                  <TouchableOpacity
+                    key={area.id}
+                    style={[styles.areaCard, hasEntry && styles.areaCardActive]}
+                    onPress={() => openAreaModal(area)}
+                    activeOpacity={0.9}
+                  >
+                    <View style={[styles.areaIcon, { backgroundColor: `${area.color}20` }]}>
+                      <Ionicons name={area.icon as any} size={26} color={area.color} />
+                    </View>
+                    <Text style={styles.areaName}>{t(area.key) || area.key}</Text>
+                    {hasEntry ? (
+                      <>
+                        {summary && (
+                          <Text style={styles.entrySummary} numberOfLines={1}>
+                            {summary}
+                          </Text>
+                        )}
+                        <Text style={styles.lastUpdated}>
+                          {formatDate(lifeEntries[area.id].updated_at)}
+                        </Text>
+                      </>
+                    ) : (
+                      <Text style={styles.notAnswered}>{t('notYetAnswered') || 'Ikke besvart'}</Text>
                     )}
-                    <Text style={styles.lastUpdated}>
-                      {formatDate(lifeEntries[area.id].updated_at)}
-                    </Text>
-                  </>
-                ) : (
-                  <Text style={styles.notAnswered}>{t('notYetAnswered') || 'Ikke besvart'}</Text>
-                )}
-                <View style={styles.updateButton}>
-                  <Text style={[styles.updateButtonText, { color: area.color }]}>
-                    {t('edit') || 'Rediger'}
-                  </Text>
-                  <Ionicons name="chevron-forward" size={14} color={area.color} />
+                    <View style={styles.updateButton}>
+                      <Text style={[styles.updateButtonText, { color: area.color }]}>
+                        {t('edit') || 'Rediger'}
+                      </Text>
+                      <Ionicons name="chevron-forward" size={14} color={area.color} />
                 </View>
               </TouchableOpacity>
             );
