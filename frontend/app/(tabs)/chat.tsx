@@ -393,71 +393,71 @@ export default function ChatScreen() {
           <KeyboardAvoidingView
             style={styles.chatContainer}
             behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
-        keyboardVerticalOffset={Platform.OS === 'ios' ? 90 : 0}
-      >
-        <ScrollView
-          ref={scrollViewRef}
-          style={styles.messagesContainer}
-          contentContainerStyle={styles.messagesContent}
-          showsVerticalScrollIndicator={false}
-        >
-          {messages.length === 0 ? (
-            renderEmptyState()
-          ) : (
-            messages.map(renderMessage)
-          )}
-          {isLoading && (
-            <View style={styles.loadingContainer}>
-              <View style={styles.aiAvatar}>
-                <Text style={styles.aiAvatarText}>M</Text>
-              </View>
-              <View style={styles.typingIndicator}>
-                <ActivityIndicator size="small" color={colors.accent.primary} />
-                <Text style={styles.typingText}>
-                  {t('chatTyping') || 'Skriver...'}
-                </Text>
-              </View>
-            </View>
-          )}
-        </ScrollView>
-
-        {/* Input Area */}
-        <View style={styles.inputContainer}>
-          <View style={styles.inputWrapper}>
-            <TextInput
-              style={styles.textInput}
-              value={inputText}
-              onChangeText={setInputText}
-              placeholder={t('chatPlaceholder') || 'Skriv en melding...'}
-              placeholderTextColor={colors.text.tertiary}
-              multiline
-              maxLength={1000}
-              editable={!isLoading}
-            />
-            <TouchableOpacity
-              style={[
-                styles.sendButton,
-                (!inputText.trim() || isLoading) && styles.sendButtonDisabled,
-              ]}
-              onPress={sendMessage}
-              disabled={!inputText.trim() || isLoading}
+            keyboardVerticalOffset={Platform.OS === 'ios' ? 90 : 0}
+          >
+            <ScrollView
+              ref={scrollViewRef}
+              style={styles.messagesContainer}
+              contentContainerStyle={styles.messagesContent}
+              showsVerticalScrollIndicator={false}
             >
-              <Ionicons
-                name="send"
-                size={20}
-                color={inputText.trim() && !isLoading ? colors.background.primary : colors.text.tertiary}
-              />
-            </TouchableOpacity>
-          </View>
-          <Text style={styles.disclaimer}>
-            {t('chatDisclaimer') || 'Mindary er en AI-samtalepartner og erstatter ikke profesjonell hjelp.'}
-          </Text>
-        </View>
-      </KeyboardAvoidingView>
+              {messages.length === 0 ? (
+                renderEmptyState()
+              ) : (
+                messages.map(renderMessage)
+              )}
+              {isLoading && (
+                <View style={styles.loadingContainer}>
+                  <View style={styles.aiAvatar}>
+                    <Text style={styles.aiAvatarText}>M</Text>
+                  </View>
+                  <View style={styles.typingIndicator}>
+                    <ActivityIndicator size="small" color={colors.accent.primary} />
+                    <Text style={styles.typingText}>
+                      {t('chatTyping') || 'Skriver...'}
+                    </Text>
+                  </View>
+                </View>
+              )}
+            </ScrollView>
 
-      {/* Crisis Support Modal */}
-      <Modal
-        visible={showCrisisModal}
+            {/* Input Area */}
+            <View style={styles.inputContainer}>
+              <View style={styles.inputWrapper}>
+                <TextInput
+                  style={styles.textInput}
+                  value={inputText}
+                  onChangeText={setInputText}
+                  placeholder={t('chatPlaceholder') || 'Skriv en melding...'}
+                  placeholderTextColor={colors.text.tertiary}
+                  multiline
+                  maxLength={1000}
+                  editable={!isLoading}
+                />
+                <TouchableOpacity
+                  style={[
+                    styles.sendButton,
+                    (!inputText.trim() || isLoading) && styles.sendButtonDisabled,
+                  ]}
+                  onPress={sendMessage}
+                  disabled={!inputText.trim() || isLoading}
+                >
+                  <Ionicons
+                    name="send"
+                    size={20}
+                    color={inputText.trim() && !isLoading ? colors.background.primary : colors.text.tertiary}
+                  />
+                </TouchableOpacity>
+              </View>
+              <Text style={styles.disclaimer}>
+                {t('chatDisclaimer') || 'Mindary er en AI-samtalepartner og erstatter ikke profesjonell hjelp.'}
+              </Text>
+            </View>
+          </KeyboardAvoidingView>
+
+          {/* Crisis Support Modal */}
+          <Modal
+            visible={showCrisisModal}
         transparent={true}
         animationType="fade"
         onRequestClose={() => setShowCrisisModal(false)}
