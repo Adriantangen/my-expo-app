@@ -1706,7 +1706,6 @@ const styles = StyleSheet.create({
     flex: 1,
     width: '100%',
     height: '100%',
-    backgroundColor: '#87CEEB', // Fallback color to show ImageBackground is rendering
   },
   gradientOverlay: {
     flex: 1,
