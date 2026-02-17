@@ -28,6 +28,7 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 ## Changelog
 
 ### December 2025
+- **Diary Background**: Added background image support to diary calendar view
 - **Background Image Fix**: Fixed bug where background images were not visible on category pages (Mål, Livet, Forståelse). Changed from opaque `View` overlay to transparent `LinearGradient` overlay.
 - **Quiz Content**: Expanded to 50 questions per category for Norwegian and English
 - **UI Update**: Removed progress/total count from quiz category selection
