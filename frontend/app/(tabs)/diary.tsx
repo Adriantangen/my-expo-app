@@ -904,20 +904,30 @@ export default function DiaryScreen() {
     };
 
     return (
-      <SafeAreaView style={styles.container} edges={['top']}>
-        <View style={styles.coverContainer}>
-          {/* Customize button */}
-          <TouchableOpacity 
-            style={styles.customizeButton}
-            onPress={() => setShowCoverCustomize(true)}
-          >
-            <Ionicons name="color-palette-outline" size={22} color="#666" />
-          </TouchableOpacity>
+      <ImageBackground
+        source={{ uri: currentBackground }}
+        style={styles.backgroundImage}
+        resizeMode="cover"
+      >
+        <LinearGradient
+          colors={['rgba(255,255,255,0)', 'rgba(255,255,255,0.2)', 'rgba(255,255,255,0.6)']}
+          locations={[0, 0.6, 1]}
+          style={styles.gradientOverlay}
+        >
+          <SafeAreaView style={styles.container} edges={['top']}>
+            <View style={styles.coverContainer}>
+              {/* Customize button */}
+              <TouchableOpacity 
+                style={styles.customizeButton}
+                onPress={() => setShowCoverCustomize(true)}
+              >
+                <Ionicons name="color-palette-outline" size={22} color="#666" />
+              </TouchableOpacity>
 
-          {/* Book Cover */}
-          <TouchableOpacity 
-            style={[styles.bookCover, { backgroundColor: coverColor }]} 
-            onPress={() => setCurrentView('calendar')}
+              {/* Book Cover */}
+              <TouchableOpacity 
+                style={[styles.bookCover, { backgroundColor: coverColor }]} 
+                onPress={() => setCurrentView('calendar')}
             activeOpacity={0.9}
           >
             {renderPatternOverlay()}
