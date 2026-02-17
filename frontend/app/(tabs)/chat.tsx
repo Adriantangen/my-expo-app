@@ -609,6 +609,11 @@ const styles = StyleSheet.create({
     paddingBottom: spacing.lg,
     flexGrow: 1,
   },
+  emptyStateWrapper: {
+    flex: 1,
+    justifyContent: 'center',
+    paddingVertical: spacing.xl,
+  },
   emptyState: {
     alignItems: 'center',
     justifyContent: 'center',
