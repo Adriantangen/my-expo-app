@@ -116,6 +116,27 @@ export default function GoalsScreen() {
   const [isLoading, setIsLoading] = useState(false);
   const [showAddModal, setShowAddModal] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+  const [selectedSeason, setSelectedSeason] = useState<string>('summer');
+
+  // Load background preference when screen comes into focus
+  useFocusEffect(
+    useCallback(() => {
+      const loadBackgroundPreference = async () => {
+        try {
+          const saved = await AsyncStorage.getItem('backgroundSeason');
+          if (saved) {
+            setSelectedSeason(saved);
+          }
+        } catch (error) {
+          console.log('Error loading background preference');
+        }
+      };
+      loadBackgroundPreference();
+    }, [])
+  );
+
+  // Get current background URL
+  const currentBackground = SEASONAL_BACKGROUNDS[selectedSeason] || SEASONAL_BACKGROUNDS.summer;
 
   // Helper function to get random celebration with translations
   const getRandomCelebration = (category?: string): { emoji: string; title: string; message: string; categoryMessage?: string } => {
