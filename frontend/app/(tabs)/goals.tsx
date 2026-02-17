@@ -447,6 +447,17 @@ export default function GoalsScreen() {
               </View>
             </View>
 
+            {/* Add Goal Button - shown when there are goals */}
+            {goals.length > 0 && (
+              <TouchableOpacity 
+                style={styles.addGoalButton}
+                onPress={() => setShowAddModal(true)}
+              >
+                <Ionicons name="add-circle" size={22} color={colors.accent.primary} />
+                <Text style={styles.addGoalButtonText}>{t('addNewGoal') || 'Legg til nytt mål'}</Text>
+              </TouchableOpacity>
+            )}
+
         {/* Active Goals */}
         {activeGoals.length > 0 && (
           <View style={styles.section}>
