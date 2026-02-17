@@ -411,7 +411,11 @@ export default function GoalsScreen() {
       style={styles.backgroundImage}
       resizeMode="cover"
     >
-      <View style={styles.backgroundOverlay}>
+      <LinearGradient
+        colors={['transparent', 'rgba(255,255,255,0.3)', 'rgba(255,255,255,0.85)']}
+        locations={[0, 0.4, 1]}
+        style={styles.gradientOverlay}
+      >
         <SafeAreaView style={styles.container} edges={['top']}>
           <ScrollView 
             style={styles.scrollView}
