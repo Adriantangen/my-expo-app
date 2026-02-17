@@ -447,6 +447,25 @@ export default function GoalsScreen() {
               </View>
             </View>
 
+            {/* Add New Goal Button - Always visible when goals exist */}
+            {goals.length > 0 && (
+              <TouchableOpacity 
+                style={styles.addNewGoalCard}
+                onPress={() => setShowAddModal(true)}
+              >
+                <View style={styles.addNewGoalContent}>
+                  <View style={styles.addNewGoalIcon}>
+                    <Ionicons name="add-circle" size={32} color={colors.accent.primary} />
+                  </View>
+                  <View>
+                    <Text style={styles.addNewGoalTitle}>{t('addNewGoal') || 'Legg til nytt mål'}</Text>
+                    <Text style={styles.addNewGoalSubtitle}>{t('keepGrowing') || 'Fortsett å vokse!'}</Text>
+                  </View>
+                </View>
+                <Ionicons name="chevron-forward" size={24} color={colors.text.tertiary} />
+              </TouchableOpacity>
+            )}
+
             {/* Active Goals */}
             {activeGoals.length > 0 && (
               <View style={styles.section}>
