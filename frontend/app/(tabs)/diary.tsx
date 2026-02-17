@@ -1720,6 +1720,10 @@ export default function DiaryScreen() {
 }
 
 const styles = StyleSheet.create({
+  outerContainer: {
+    flex: 1,
+    backgroundColor: '#D7CCC8',
+  },
   backgroundImage: {
     flex: 1,
     width: '100%',
