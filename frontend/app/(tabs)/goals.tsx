@@ -574,11 +574,16 @@ export default function GoalsScreen() {
           >
             {/* Modal Header */}
             <View style={styles.modalHeader}>
-              <TouchableOpacity onPress={() => {
-                resetForm();
-                setShowAddModal(false);
-              }}>
-                <Ionicons name="close" size={24} color={colors.text.primary} />
+              <TouchableOpacity 
+                style={styles.backButton}
+                onPress={() => {
+                  Keyboard.dismiss();
+                  resetForm();
+                  setShowAddModal(false);
+                }}
+              >
+                <Ionicons name="arrow-back" size={20} color={colors.accent.primary} />
+                <Text style={styles.backButtonText}>Tilbake</Text>
               </TouchableOpacity>
               <Text style={styles.modalTitle}>{t('newGoal') || 'Nytt mål'}</Text>
               <TouchableOpacity 
