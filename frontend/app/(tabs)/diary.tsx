@@ -1361,12 +1361,6 @@ export default function DiaryScreen() {
             )}
           </ScrollView>
 
-          {/* Page number decoration */}
-          <View style={styles.pageNumber}>
-            <Text style={styles.pageNumberText}>1</Text>
-          </View>
-        </View>
-
         {/* All Entries Modal */}
         <Modal
           visible={showAllEntries}
