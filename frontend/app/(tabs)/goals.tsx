@@ -1233,11 +1233,15 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: spacing.xs,
+    backgroundColor: 'rgba(255, 255, 255, 0.9)',
+    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.md,
+    borderRadius: borderRadius.lg,
   },
   backButtonHeaderText: {
     fontSize: typography.sizes.base,
     color: colors.accent.primary,
-    fontWeight: typography.weights.medium as any,
+    fontWeight: typography.weights.semibold as any,
   },
   viewCompletedButton: {
     flexDirection: 'row',
