@@ -1697,9 +1697,17 @@ export default function DiaryScreen() {
 }
 
 const styles = StyleSheet.create({
+  backgroundImage: {
+    flex: 1,
+    width: '100%',
+    height: '100%',
+  },
+  gradientOverlay: {
+    flex: 1,
+  },
   container: {
     flex: 1,
-    backgroundColor: '#D7CCC8',
+    backgroundColor: 'transparent',
   },
   loadingContainer: {
     flex: 1,
