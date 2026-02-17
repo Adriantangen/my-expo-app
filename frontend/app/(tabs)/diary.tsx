@@ -1240,62 +1240,53 @@ export default function DiaryScreen() {
           </View>
         </Modal>
           </SafeAreaView>
-              </LinearGradient>
-            </ImageBackground>
-          ) : (
-            <SafeAreaView style={styles.container} edges={['top']}>
-              <View style={styles.coverContainer}>
-                <Text>Loading...</Text>
-              </View>
             </SafeAreaView>
-          )}
-        </View>
+          </LinearGradient>
+        </ImageBackground>
       );
     }
 
   // ============ CALENDAR VIEW ============
   if (currentView === 'calendar') {
     return (
-      <View style={styles.outerContainer}>
-        {currentBackground ? (
-          <ImageBackground
-            source={{ uri: currentBackground }}
-            style={styles.backgroundImage}
-            resizeMode="cover"
-          >
-            <LinearGradient
-              colors={['rgba(255,255,255,0)', 'rgba(255,255,255,0.2)', 'rgba(255,255,255,0.6)']}
-              locations={[0, 0.6, 1]}
-              style={styles.gradientOverlay}
-            >
-              <SafeAreaView style={styles.calendarContainer} edges={['top']}>
-                {/* Page header with back button */}
-                <View style={styles.calendarHeader}>
-                  <TouchableOpacity onPress={() => setCurrentView('cover')} style={styles.backButton}>
-                    <Ionicons name="book-outline" size={24} color="#5D4037" />
-                  </TouchableOpacity>
-                  <Text style={styles.pageTitle}>{t('myDiary')}</Text>
-                  <View style={{ width: 40 }} />
-                </View>
+      <ImageBackground
+        source={{ uri: currentBackground }}
+        style={styles.backgroundImage}
+        resizeMode="cover"
+      >
+        <LinearGradient
+          colors={['rgba(255,255,255,0)', 'rgba(255,255,255,0.2)', 'rgba(255,255,255,0.6)']}
+          locations={[0, 0.6, 1]}
+          style={styles.gradientOverlay}
+        >
+          <SafeAreaView style={styles.calendarContainer} edges={['top']}>
+            {/* Page header with back button */}
+            <View style={styles.calendarHeader}>
+              <TouchableOpacity onPress={() => setCurrentView('cover')} style={styles.backButton}>
+                <Ionicons name="book-outline" size={24} color="#5D4037" />
+              </TouchableOpacity>
+              <Text style={styles.pageTitle}>{t('myDiary')}</Text>
+              <View style={{ width: 40 }} />
+            </View>
 
-                <ScrollView 
-                  style={styles.calendarScrollView}
-                  contentContainerStyle={styles.calendarScrollContent}
-                  showsVerticalScrollIndicator={false}
-                  refreshControl={
-                    <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor="#8B4513" />
-                  }
-                >
-                  {/* Calendar Card */}
-                  <View style={styles.calendarCard}>
-                    {/* Month navigation */}
-                    <View style={styles.monthNav}>
-                      <TouchableOpacity onPress={prevMonth} style={styles.monthNavBtn}>
-                        <Ionicons name="chevron-back" size={24} color="#5D4037" />
-                      </TouchableOpacity>
-                      <Text style={styles.monthTitle}>
-                        {calendarMonth.toLocaleDateString(getLocale(), { month: 'long', year: 'numeric' })}
-                      </Text>
+            <ScrollView 
+              style={styles.calendarScrollView}
+              contentContainerStyle={styles.calendarScrollContent}
+              showsVerticalScrollIndicator={false}
+              refreshControl={
+                <RefreshControl refreshing={refreshing} onRefresh={onRefresh} tintColor="#8B4513" />
+              }
+            >
+              {/* Calendar Card */}
+              <View style={styles.calendarCard}>
+                {/* Month navigation */}
+                <View style={styles.monthNav}>
+                  <TouchableOpacity onPress={prevMonth} style={styles.monthNavBtn}>
+                    <Ionicons name="chevron-back" size={24} color="#5D4037" />
+                  </TouchableOpacity>
+                  <Text style={styles.monthTitle}>
+                    {calendarMonth.toLocaleDateString(getLocale(), { month: 'long', year: 'numeric' })}
+                  </Text>
                 <TouchableOpacity onPress={nextMonth} style={styles.monthNavBtn}>
                   <Ionicons name="chevron-forward" size={24} color="#5D4037" />
                 </TouchableOpacity>
