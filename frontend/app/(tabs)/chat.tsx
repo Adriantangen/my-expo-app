@@ -458,69 +458,69 @@ export default function ChatScreen() {
           {/* Crisis Support Modal */}
           <Modal
             visible={showCrisisModal}
-        transparent={true}
-        animationType="fade"
-        onRequestClose={() => setShowCrisisModal(false)}
-      >
-        <View style={styles.modalOverlay}>
-          <View style={styles.crisisModalContent}>
-            <View style={styles.crisisModalHeader}>
-              <Ionicons name="heart" size={32} color={colors.status.error} />
-              <Text style={styles.crisisModalTitle}>
-                {t('crisisTitle') || 'Du er ikke alene'}
-              </Text>
-            </View>
-            
-            <Text style={styles.crisisModalText}>
-              {t('crisisMessage') || 'Det høres ut som du har det veldig vanskelig akkurat nå. Det finnes mennesker som ønsker å hjelpe deg.'}
-            </Text>
-            
-            <View style={styles.helplineContainer}>
-              <Text style={styles.helplineTitle}>
-                {t('crisisHelpline') || 'Mental Helse Hjelpetelefonen'}
-              </Text>
-              <TouchableOpacity 
-                style={styles.phoneButton}
-                onPress={() => Linking.openURL('tel:116123')}
-                data-testid="crisis-call-button"
-              >
-                <Ionicons name="call" size={20} color={colors.text.inverse} />
-                <Text style={styles.phoneButtonText}>
-                  {t('crisisHelplineNumber') || '116 123'}
+            transparent={true}
+            animationType="fade"
+            onRequestClose={() => setShowCrisisModal(false)}
+          >
+            <View style={styles.modalOverlay}>
+              <View style={styles.crisisModalContent}>
+                <View style={styles.crisisModalHeader}>
+                  <Ionicons name="heart" size={32} color={colors.status.error} />
+                  <Text style={styles.crisisModalTitle}>
+                    {t('crisisTitle') || 'Du er ikke alene'}
+                  </Text>
+                </View>
+                
+                <Text style={styles.crisisModalText}>
+                  {t('crisisMessage') || 'Det høres ut som du har det veldig vanskelig akkurat nå. Det finnes mennesker som ønsker å hjelpe deg.'}
                 </Text>
-              </TouchableOpacity>
-              <Text style={styles.helplineHours}>
-                {t('crisisHelplineHours') || 'Åpent 24 timer, hele året'}
-              </Text>
+                
+                <View style={styles.helplineContainer}>
+                  <Text style={styles.helplineTitle}>
+                    {t('crisisHelpline') || 'Mental Helse Hjelpetelefonen'}
+                  </Text>
+                  <TouchableOpacity 
+                    style={styles.phoneButton}
+                    onPress={() => Linking.openURL('tel:116123')}
+                    data-testid="crisis-call-button"
+                  >
+                    <Ionicons name="call" size={20} color={colors.text.inverse} />
+                    <Text style={styles.phoneButtonText}>
+                      {t('crisisHelplineNumber') || '116 123'}
+                    </Text>
+                  </TouchableOpacity>
+                  <Text style={styles.helplineHours}>
+                    {t('crisisHelplineHours') || 'Åpent 24 timer, hele året'}
+                  </Text>
+                </View>
+                
+                <View style={styles.otherResourcesContainer}>
+                  <Text style={styles.otherResourcesTitle}>
+                    {t('crisisOtherResources') || 'Andre ressurser:'}
+                  </Text>
+                  <Text style={styles.otherResourceText}>
+                    {t('crisisResource1') || t('crisisKirkensSOS') || 'Kirkens SOS: 22 40 00 40'}
+                  </Text>
+                  <Text style={styles.otherResourceText}>
+                    {t('crisisResource2') || t('crisisRodeKors') || 'Røde Kors: 800 33 321'}
+                  </Text>
+                  <Text style={styles.otherResourceText}>
+                    {t('crisisResource3') || t('crisisBarnetelefon') || 'Alarmtelefonen for barn: 116 111'}
+                  </Text>
+                </View>
+                
+                <TouchableOpacity 
+                  style={styles.closeModalButton}
+                  onPress={() => setShowCrisisModal(false)}
+                  data-testid="crisis-modal-close"
+                >
+                  <Text style={styles.closeModalButtonText}>
+                    {t('crisisClose') || 'Lukk'}
+                  </Text>
+                </TouchableOpacity>
+              </View>
             </View>
-            
-            <View style={styles.otherResourcesContainer}>
-              <Text style={styles.otherResourcesTitle}>
-                {t('crisisOtherResources') || 'Andre ressurser:'}
-              </Text>
-              <Text style={styles.otherResourceText}>
-                {t('crisisResource1') || t('crisisKirkensSOS') || 'Kirkens SOS: 22 40 00 40'}
-              </Text>
-              <Text style={styles.otherResourceText}>
-                {t('crisisResource2') || t('crisisRodeKors') || 'Røde Kors: 800 33 321'}
-              </Text>
-              <Text style={styles.otherResourceText}>
-                {t('crisisResource3') || t('crisisBarnetelefon') || 'Alarmtelefonen for barn: 116 111'}
-              </Text>
-            </View>
-            
-            <TouchableOpacity 
-              style={styles.closeModalButton}
-              onPress={() => setShowCrisisModal(false)}
-              data-testid="crisis-modal-close"
-            >
-              <Text style={styles.closeModalButtonText}>
-                {t('crisisClose') || 'Lukk'}
-              </Text>
-            </TouchableOpacity>
-          </View>
-        </View>
-      </Modal>
+          </Modal>
         </SafeAreaView>
       </LinearGradient>
     </ImageBackground>
