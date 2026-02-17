@@ -461,12 +461,9 @@ export default function GoalsScreen() {
             >
               <View style={styles.addNewGoalContent}>
                 <View style={styles.addNewGoalIcon}>
-                  <Ionicons name="add" size={28} color="#FFFFFF" />
+                  <Ionicons name="add" size={28} color="#8B4513" />
                 </View>
-                <View>
-                  <Text style={styles.addNewGoalTitle}>{t('addNewGoal') || 'Legg til nytt mål'}</Text>
-                  <Text style={styles.addNewGoalSubtitle}>{t('keepGrowing') || 'Fortsett å vokse!'}</Text>
-                </View>
+                <Text style={styles.addNewGoalTitle}>{t('addNewGoal') || 'Legg til nytt mål'}</Text>
               </View>
               <Ionicons name="chevron-forward" size={22} color={colors.text.tertiary} />
             </TouchableOpacity>
