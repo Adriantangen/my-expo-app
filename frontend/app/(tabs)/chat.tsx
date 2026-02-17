@@ -523,13 +523,25 @@ export default function ChatScreen() {
               </View>
             </View>
           </Modal>
+            </SafeAreaView>
+          </LinearGradient>
+        </ImageBackground>
+      ) : (
+        <SafeAreaView style={styles.container} edges={['top']}>
+          <View style={styles.header}>
+            <Text>Loading...</Text>
+          </View>
         </SafeAreaView>
-      </LinearGradient>
-    </ImageBackground>
+      )}
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
+  outerContainer: {
+    flex: 1,
+    backgroundColor: '#f5f5f5',
+  },
   backgroundImage: {
     flex: 1,
     width: '100%',
