@@ -1708,6 +1708,26 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: 'transparent',
   },
+  calendarContainer: {
+    flex: 1,
+  },
+  calendarHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 12,
+    paddingVertical: 14,
+    backgroundColor: 'rgba(255,255,255,0.9)',
+    borderBottomWidth: 1,
+    borderBottomColor: '#E8E0D8',
+  },
+  calendarScrollView: {
+    flex: 1,
+  },
+  calendarScrollContent: {
+    padding: 16,
+    paddingBottom: 60,
+  },
   loadingContainer: {
     flex: 1,
     justifyContent: 'center',
