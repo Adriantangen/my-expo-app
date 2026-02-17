@@ -355,14 +355,24 @@ export default function ChatScreen() {
   );
 
   return (
-    <SafeAreaView style={styles.container} edges={['top']}>
-      {/* Header */}
-      <View style={styles.header}>
-        <View style={styles.headerLeft}>
-          <View style={styles.headerAvatar}>
-            <Text style={styles.headerAvatarText}>M</Text>
-          </View>
-          <View>
+    <ImageBackground
+      source={{ uri: currentBackground }}
+      style={styles.backgroundImage}
+      resizeMode="cover"
+    >
+      <LinearGradient
+        colors={['transparent', 'rgba(255,255,255,0.3)', 'rgba(255,255,255,0.85)']}
+        locations={[0, 0.4, 1]}
+        style={styles.gradientOverlay}
+      >
+        <SafeAreaView style={styles.container} edges={['top']}>
+          {/* Header */}
+          <View style={styles.header}>
+            <View style={styles.headerLeft}>
+              <View style={styles.headerAvatar}>
+                <Text style={styles.headerAvatarText}>M</Text>
+              </View>
+              <View>
             <Text style={styles.headerTitle}>Mindary</Text>
             <View style={styles.statusContainer}>
               <View style={[styles.statusDot, isOnline ? styles.online : styles.offline]} />
