@@ -46,6 +46,9 @@ Mindary er en norsk mental helse-app som hjelper brukere med refleksjon og selvu
 - [x] Moderne chat-UI med Mindary-branding
 - [x] Responsiv design
 - [x] Flerspråklig støtte
+- [x] **12 bakgrunnsalternativer** med oversettelser for alle 13 språk:
+  - Sommer, Høst, Vinter, Vår (sesongbaserte)
+  - Fjell, Skog, Hav, Solnedgang, Natt, Eng, Innsjø, Skyer (naturmotiver)
 
 ## Known Issues
 
