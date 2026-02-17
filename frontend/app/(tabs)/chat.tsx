@@ -373,26 +373,26 @@ export default function ChatScreen() {
                 <Text style={styles.headerAvatarText}>M</Text>
               </View>
               <View>
-            <Text style={styles.headerTitle}>Mindary</Text>
-            <View style={styles.statusContainer}>
-              <View style={[styles.statusDot, isOnline ? styles.online : styles.offline]} />
-              <Text style={styles.statusText}>
-                {isOnline ? (t('chatOnline') || 'Online') : (t('chatOffline') || 'Frakoblet')}
-              </Text>
+                <Text style={styles.headerTitle}>Mindary</Text>
+                <View style={styles.statusContainer}>
+                  <View style={[styles.statusDot, isOnline ? styles.online : styles.offline]} />
+                  <Text style={styles.statusText}>
+                    {isOnline ? (t('chatOnline') || 'Online') : (t('chatOffline') || 'Frakoblet')}
+                  </Text>
+                </View>
+              </View>
             </View>
+            {messages.length > 0 && (
+              <TouchableOpacity onPress={clearChat} style={styles.clearButton}>
+                <Ionicons name="trash-outline" size={20} color={colors.text.secondary} />
+              </TouchableOpacity>
+            )}
           </View>
-        </View>
-        {messages.length > 0 && (
-          <TouchableOpacity onPress={clearChat} style={styles.clearButton}>
-            <Ionicons name="trash-outline" size={20} color={colors.text.secondary} />
-          </TouchableOpacity>
-        )}
-      </View>
 
-      {/* Chat Area */}
-      <KeyboardAvoidingView
-        style={styles.chatContainer}
-        behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+          {/* Chat Area */}
+          <KeyboardAvoidingView
+            style={styles.chatContainer}
+            behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
         keyboardVerticalOffset={Platform.OS === 'ios' ? 90 : 0}
       >
         <ScrollView
