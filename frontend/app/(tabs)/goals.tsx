@@ -558,7 +558,7 @@ export default function GoalsScreen() {
       </ScrollView>
 
       {/* Floating Add Goal Button - Always visible when goals exist */}
-      {activeGoals.length > 0 && (
+      {goals.length > 0 && (
         <TouchableOpacity 
           style={styles.floatingAddButton}
           onPress={() => setShowAddModal(true)}
