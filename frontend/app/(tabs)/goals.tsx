@@ -728,7 +728,7 @@ export default function GoalsScreen() {
         </SafeAreaView>
       </Modal>
         </SafeAreaView>
-      </View>
+      </LinearGradient>
     </ImageBackground>
   );
 }
