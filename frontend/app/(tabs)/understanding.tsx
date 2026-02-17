@@ -62,6 +62,27 @@ export default function UnderstandingScreen() {
   const { t } = useTranslation();
   const router = useRouter();
   const [selectedTopic, setSelectedTopic] = useState<Topic | null>(null);
+  const [selectedSeason, setSelectedSeason] = useState<string>('summer');
+
+  // Load background preference when screen comes into focus
+  useFocusEffect(
+    useCallback(() => {
+      const loadBackgroundPreference = async () => {
+        try {
+          const saved = await AsyncStorage.getItem('backgroundSeason');
+          if (saved) {
+            setSelectedSeason(saved);
+          }
+        } catch (error) {
+          console.log('Error loading background preference');
+        }
+      };
+      loadBackgroundPreference();
+    }, [])
+  );
+
+  // Get current background URL
+  const currentBackground = SEASONAL_BACKGROUNDS[selectedSeason] || SEASONAL_BACKGROUNDS.summer;
 
   const getTopicContent = (topicId: string): TopicContent => {
     const content = t(`${topicId}Content`, { returnObjects: true });
@@ -72,32 +93,38 @@ export default function UnderstandingScreen() {
   };
 
   return (
-    <SafeAreaView style={styles.container}>
-      <ScrollView
-        style={styles.scrollView}
-        contentContainerStyle={styles.scrollContent}
-        showsVerticalScrollIndicator={false}
-      >
-        <View style={styles.header}>
-          <Text style={styles.title}>{t('understanding')}</Text>
-          <Text style={styles.subtitle}>{t('learnAboutMentalHealth')}</Text>
-        </View>
+    <ImageBackground
+      source={{ uri: currentBackground }}
+      style={styles.backgroundImage}
+      resizeMode="cover"
+    >
+      <View style={styles.backgroundOverlay}>
+        <SafeAreaView style={styles.container}>
+          <ScrollView
+            style={styles.scrollView}
+            contentContainerStyle={styles.scrollContent}
+            showsVerticalScrollIndicator={false}
+          >
+            <View style={styles.header}>
+              <Text style={styles.title}>{t('understanding')}</Text>
+              <Text style={styles.subtitle}>{t('learnAboutMentalHealth')}</Text>
+            </View>
 
-        <TouchableOpacity 
-          style={styles.gamesBanner}
-          onPress={() => router.push('/games')}
-          activeOpacity={0.8}
-        >
-          <View style={styles.gamesIcon}>
-            <Ionicons name="game-controller" size={24} color="#3D9A8B" />
-          </View>
-          <View style={styles.gamesContent}>
-            <Text style={styles.gamesTitle}>{t('learningGames')}</Text>
-          </View>
-          <Ionicons name="chevron-forward" size={24} color="#3D9A8B" />
-        </TouchableOpacity>
+            <TouchableOpacity 
+              style={styles.gamesBanner}
+              onPress={() => router.push('/games')}
+              activeOpacity={0.8}
+            >
+              <View style={styles.gamesIcon}>
+                <Ionicons name="game-controller" size={24} color="#3D9A8B" />
+              </View>
+              <View style={styles.gamesContent}>
+                <Text style={styles.gamesTitle}>{t('learningGames')}</Text>
+              </View>
+              <Ionicons name="chevron-forward" size={24} color="#3D9A8B" />
+            </TouchableOpacity>
 
-        <View style={styles.topicsGrid}>
+            <View style={styles.topicsGrid}>
           {TOPICS.map((topic) => (
             <TouchableOpacity
               key={topic.id}
