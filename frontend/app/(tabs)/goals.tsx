@@ -458,26 +458,26 @@ export default function GoalsScreen() {
               </TouchableOpacity>
             )}
 
-        {/* Active Goals */}
-        {activeGoals.length > 0 && (
-          <View style={styles.section}>
-            <Text style={styles.sectionTitle}>{t('activeGoals') || 'Active goals'} ({activeGoals.length})</Text>
-            {activeGoals.map((goal) => {
-              const cat = getCategoryInfo(goal.category);
-              const daysRemaining = getDaysRemaining(goal.targetDate);
-              return (
-                <View key={goal.id} style={styles.goalCard}>
-                  <TouchableOpacity 
-                    style={styles.goalCheckbox}
-                    onPress={() => toggleGoal(goal.id)}
-                  >
-                    <View style={[styles.checkbox, { borderColor: cat.color }]}>
-                      {goal.completed && (
-                        <Ionicons name="checkmark" size={18} color={cat.color} />
-                      )}
-                    </View>
-                  </TouchableOpacity>
-                  <View style={styles.goalContent}>
+            {/* Active Goals */}
+            {activeGoals.length > 0 && (
+              <View style={styles.section}>
+                <Text style={styles.sectionTitle}>{t('activeGoals') || 'Active goals'} ({activeGoals.length})</Text>
+                {activeGoals.map((goal) => {
+                  const cat = getCategoryInfo(goal.category);
+                  const daysRemaining = getDaysRemaining(goal.targetDate);
+                  return (
+                    <View key={goal.id} style={styles.goalCard}>
+                      <TouchableOpacity 
+                        style={styles.goalCheckbox}
+                        onPress={() => toggleGoal(goal.id)}
+                      >
+                        <View style={[styles.checkbox, { borderColor: cat.color }]}>
+                          {goal.completed && (
+                            <Ionicons name="checkmark" size={18} color={cat.color} />
+                          )}
+                        </View>
+                      </TouchableOpacity>
+                      <View style={styles.goalContent}>
                     <View style={styles.goalHeader}>
                       <View style={[styles.categoryBadge, { backgroundColor: `${cat.color}20` }]}>
                         <Ionicons name={cat.icon as any} size={14} color={cat.color} />
