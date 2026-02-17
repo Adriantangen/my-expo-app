@@ -54,6 +54,14 @@ export default function SettingsScreen() {
     { value: 'autumn', labelKey: 'backgroundAutumn', icon: '🍂' },
     { value: 'winter', labelKey: 'backgroundWinter', icon: '❄️' },
     { value: 'spring', labelKey: 'backgroundSpring', icon: '🌸' },
+    { value: 'mountains', labelKey: 'backgroundMountains', icon: '🏔️' },
+    { value: 'forest', labelKey: 'backgroundForest', icon: '🌲' },
+    { value: 'ocean', labelKey: 'backgroundOcean', icon: '🌊' },
+    { value: 'sunset', labelKey: 'backgroundSunset', icon: '🌅' },
+    { value: 'night', labelKey: 'backgroundNight', icon: '🌙' },
+    { value: 'meadow', labelKey: 'backgroundMeadow', icon: '🌿' },
+    { value: 'lake', labelKey: 'backgroundLake', icon: '🏞️' },
+    { value: 'clouds', labelKey: 'backgroundClouds', icon: '☁️' },
   ];
 
   const selectedLang = LANGUAGES.find((l) => l.code === language);
