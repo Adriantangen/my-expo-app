@@ -323,33 +323,35 @@ export default function ChatScreen() {
   );
 
   const renderEmptyState = () => (
-    <View style={styles.emptyState}>
-      <View style={styles.welcomeIcon}>
-        <Ionicons name="chatbubbles-outline" size={48} color={colors.accent.primary} />
-      </View>
-      <Text style={styles.welcomeTitle}>
-        {t('chatWelcomeTitle') || 'Hei der! 👋'}
-      </Text>
-      <Text style={styles.welcomeText}>
-        {t('chatWelcomeAI') || 'Jeg er Mindary, din samtalepartner. Del det som er på hjertet ditt - jeg er her for å lytte og støtte deg.'}
-      </Text>
-      <View style={styles.suggestionContainer}>
-        <Text style={styles.suggestionTitle}>
-          {t('chatSuggestionTitle') || 'Du kan for eksempel si:'}
+    <View style={styles.emptyStateWrapper}>
+      <View style={styles.emptyState}>
+        <View style={styles.welcomeIcon}>
+          <Ionicons name="chatbubbles-outline" size={48} color={colors.accent.primary} />
+        </View>
+        <Text style={styles.welcomeTitle}>
+          {t('chatWelcomeTitle') || 'Hei der! 👋'}
         </Text>
-        {[
-          t('chatSuggestion1') || '"Jeg føler meg stresset i dag"',
-          t('chatSuggestion2') || '"Kan vi snakke om noe som plager meg?"',
-          t('chatSuggestion3') || '"Jeg trenger noen å snakke med"',
-        ].map((suggestion, index) => (
-          <TouchableOpacity
-            key={index}
-            style={styles.suggestionChip}
-            onPress={() => setInputText(suggestion.replace(/"/g, ''))}
-          >
-            <Text style={styles.suggestionChipText}>{suggestion}</Text>
-          </TouchableOpacity>
-        ))}
+        <Text style={styles.welcomeText}>
+          {t('chatWelcomeAI') || 'Jeg er Mindary, din samtalepartner. Del det som er på hjertet ditt - jeg er her for å lytte og støtte deg.'}
+        </Text>
+        <View style={styles.suggestionContainer}>
+          <Text style={styles.suggestionTitle}>
+            {t('chatSuggestionTitle') || 'Du kan for eksempel si:'}
+          </Text>
+          {[
+            t('chatSuggestion1') || '"Jeg føler meg stresset i dag"',
+            t('chatSuggestion2') || '"Kan vi snakke om noe som plager meg?"',
+            t('chatSuggestion3') || '"Jeg trenger noen å snakke med"',
+          ].map((suggestion, index) => (
+            <TouchableOpacity
+              key={index}
+              style={styles.suggestionChip}
+              onPress={() => setInputText(suggestion.replace(/"/g, ''))}
+            >
+              <Text style={styles.suggestionChipText}>{suggestion}</Text>
+            </TouchableOpacity>
+          ))}
+        </View>
       </View>
     </View>
   );
