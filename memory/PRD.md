@@ -20,6 +20,7 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 - `frontend/app/(tabs)/goals.tsx` - Goals page with background support
 - `frontend/app/(tabs)/life.tsx` - Life areas page with background support  
 - `frontend/app/(tabs)/understanding.tsx` - Understanding page with background support
+- `frontend/app/(tabs)/diary.tsx` - Diary page with background support (calendar view)
 - `frontend/app/(tabs)/settings.tsx` - Settings with background selection
 - `frontend/src/data/gameQuestions.ts` - Quiz questions database
 - `frontend/src/i18n/translations.ts` - All translations (13 languages)
