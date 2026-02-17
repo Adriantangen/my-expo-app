@@ -13,6 +13,7 @@ import {
   Platform,
   RefreshControl,
   ImageBackground,
+  Keyboard,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect, useRouter } from 'expo-router';
