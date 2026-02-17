@@ -28,12 +28,20 @@ import { getDailyAffirmation } from '../../src/data/dailyAffirmations';
 // Zen nature background - Beautiful calm nature
 const ZEN_BACKGROUND = 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80';
 
-// Seasonal backgrounds - high quality nature images without people
+// Background options - high quality nature images without people
 const SEASONAL_BACKGROUNDS = {
   summer: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80', // Beach/ocean - DEFAULT
   spring: 'https://images.unsplash.com/photo-1617836250803-24873f080562?w=800&q=80', // Pink cherry blossoms
   autumn: 'https://images.pexels.com/photos/34341456/pexels-photo-34341456.jpeg?w=800', // Autumn landscape with mountains and fall foliage
   winter: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80', // Zen mountain landscape (original)
+  mountains: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80', // Majestic mountains
+  forest: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80', // Green forest
+  ocean: 'https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=800&q=80', // Calm ocean waves
+  sunset: 'https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=800&q=80', // Beautiful sunset
+  night: 'https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?w=800&q=80', // Starry night sky
+  meadow: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80', // Green meadow
+  lake: 'https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=800&q=80', // Calm lake reflection
+  clouds: 'https://images.unsplash.com/photo-1534088568595-a066f410bcda?w=800&q=80', // Soft clouds
 };
 
 // Daily inspirational quotes
