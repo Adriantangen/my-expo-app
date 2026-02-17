@@ -1,22 +1,15 @@
 export const translations = {
   no: {
-    // App
     appName: "Mindary",
-    
-    // Avatar selector
     chooseAvatar: "Velg avatar",
     choose: "Velg",
     selectAvatarBelow: "Velg en avatar nedenfor",
     female: "Kvinne",
     male: "Mann",
     neutral: "Nøytral",
-    
-    // Home - welcome
     welcomeMessage: "Din reise starter her",
     welcomeSubtext: "Husk at hver dag er en ny mulighet til å ta vare på deg selv. Du gjør en fantastisk jobb ved å reflektere over dine tanker og følelser.",
     dailyEncouragement: "Dagens oppmuntring",
-    
-    // Diary - redesigned
     diary: "Dagbok",
     writeNewEntry: "Skriv nytt innlegg",
     myDiary: "Min dagbok",
@@ -42,16 +35,15 @@ export const translations = {
     difficult: "Vanskelig",
     written: "Skrevet",
     writeMore: "Skriv mer...",
-    startWriting: "Begynn å skrive...",
+    startWriting: "Begynn å skrive og start din reise",
     todaysEntries: "Dagens innlegg",
     recentEntries: "Nylige innlegg",
-    startYourJourney: "Start din reise",
+    startYourJourney: "Start din reise mot bedre selvforståelse",
     firstEntryMessage: "Skriv ditt første innlegg og begynn å dokumentere dine tanker",
     writeHere: "Skriv her...",
     needInspiration: "Trenger du inspirasjon?",
     guidedReflection: "Veiledet refleksjon",
     guidedReflectionDesc: "Få hjelp til å utforske tankene dine dypere",
-    // Writing prompts
     writingPrompt1: "Hva er du takknemlig for i dag?",
     writingPrompt2: "Hva var det beste som skjedde i dag?",
     writingPrompt3: "Hvordan føler du deg akkurat nå?",
@@ -60,12 +52,10 @@ export const translations = {
     writingPrompt6: "Hvilke tanker har du på hjertet?",
     writingPrompt7: "Hva drømte du om i natt?",
     writingPrompt8: "Hva ville gjort dagen din bedre?",
-    // Moods
     amazing: "Fantastisk",
     happy: "Glad",
     anxious: "Engstelig",
     angry: "Sint",
-    // Photos
     addPhotos: "Legg til bilder",
     gallery: "Galleri",
     camera: "Kamera",
@@ -78,9 +68,6 @@ export const translations = {
     cameraPermissionNeeded: "Vi trenger tilgang til kameraet for å ta bilder til dagboken.",
     cameraPermissionDenied: "Tilgang til kameraet er avslått. Gå til innstillinger for å aktivere tilgang.",
     openSettings: "Åpne innstillinger",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
-    // Colors
     colorBurgundy: "Burgunder",
     colorNavy: "Marine",
     colorBrown: "Brun",
@@ -115,8 +102,6 @@ export const translations = {
     colorCharcoal: "Kull",
     colorSky: "Himmel",
     colorButter: "Smør",
-    
-    // Patterns
     patternNone: "Ingen",
     patternDots: "Prikker",
     patternLines: "Linjer",
@@ -136,8 +121,6 @@ export const translations = {
     patternTriangles: "Trekanter",
     patternSquares: "Firkanter",
     patternSnowflakes: "Snøfnugg",
-    
-    // Frames
     frameNone: "Ingen ramme",
     frameThin: "Tynn",
     frameMedium: "Medium",
@@ -154,8 +137,6 @@ export const translations = {
     frameVintage: "Vintage",
     frameRounded: "Avrundet",
     frameRoundedThick: "Avrundet tykk",
-    
-    // Decorations
     decoNone: "Ingen",
     decoLeaf: "Blad",
     decoFlower: "Blomst",
@@ -206,8 +187,6 @@ export const translations = {
     decoStarText: "Stjerne",
     decoHeartText: "Hjerte",
     decoFlowerText: "Blomst",
-    
-    // Fonts
     fontDefault: "Standard",
     fontSystem: "System",
     fontAmatic: "Amatic",
@@ -229,29 +208,21 @@ export const translations = {
     fontEngraver: "Gravør",
     fontDidot: "Didot",
     fontPapyrus: "Papyrus",
-    
-    // Font sizes
     sizeMini: "Mini",
     sizeSmall: "Liten",
     sizeMedium: "Medium",
     sizeLarge: "Stor",
     sizeExtraLarge: "Ekstra stor",
     sizeMega: "Mega",
-    
-    // Positions
     positionTop: "Øverst",
     positionCenter: "Midtstilt",
     positionBottom: "Nederst",
-    
-    // Moods
-    moodAmazing: "Fantastisk",
+    moodAmazing: "Helt utrolig",
     moodHappy: "Glad",
     moodGood: "Bra",
-    moodOkay: "Greit",
+    moodOkay: "Helt greit",
     moodSad: "Trist",
     moodAnxious: "Urolig",
-    
-    // Diary UI labels
     fontType: "Skrifttype",
     fontSize: "Skriftstørrelse",
     titlePosition: "Plassering av overskrift",
@@ -261,32 +232,23 @@ export const translations = {
     frameStyle: "Ramme",
     customizeDiary: "Tilpass dagboken",
     addImages: "Legg til bilder",
-    gallery: "Galleri",
-    camera: "Kamera",
     selectBackgroundColor: "Velg bakgrunnsfarge",
     selectFont: "Velg skrifttype",
-    
-    // New Diary translations
     writeToday: "Skriv i dag",
     captureYourThoughts: "Fang tankene dine...",
     emptyDiary: "Din dagbok venter",
-    startWriting: "Begynn å skrive og start din reise",
     dearDiary: "Kjære dagbok...",
     writtenAt: "Skrevet kl.",
     save: "Lagre",
     cancel: "Avbryt",
     tapToViewImage: "Trykk på bildet for å se det",
-    
-    // Navigation
     home: "Hjem",
-    today: "I dag",
+    today: "I dag!",
     life: "Livet",
     chat: "Chat",
     myNotes: "Mine notater",
     settings: "Innstillinger",
-    
-    // Goals
-    myGoals: "Mine Mål",
+    myGoals: "Mine mål",
     setAndTrackGoals: "Sett og følg opp målene dine",
     all: "Alle",
     activeGoals: "Aktive mål",
@@ -294,7 +256,6 @@ export const translations = {
     noGoalsYet: "Ingen mål ennå",
     startAddingGoals: "Start med å legge til ditt første mål for å holde deg motivert!",
     addGoal: "Legg til mål",
-    // Goal categories
     goalCatWork: "Jobb",
     goalCatRelationships: "Relasjoner",
     goalCatHealth: "Helse",
@@ -303,7 +264,6 @@ export const translations = {
     goalCatHobbies: "Hobbyer",
     goalCatSpirituality: "Åndelig",
     goalCatPersonalGrowth: "Personlig vekst",
-    // Goal form
     selectCategory: "Velg kategori",
     suggestions: "Forslag",
     whatIsYourGoal: "Hva er målet ditt?",
@@ -311,69 +271,55 @@ export const translations = {
     descriptionOptional: "Beskrivelse (valgfritt)",
     whyIsThisImportant: "Hvorfor er dette viktig for deg?",
     selectDuration: "Velg varighet",
-    // Duration options
     duration1Week: "1 uke",
     duration1Month: "1 måned",
     duration3Months: "3 måneder",
     duration6Months: "6 måneder",
-    // Days display
     daysOver: "dager over",
     daysLeft: "dager igjen",
-    today: "I dag!",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Lære en ny ferdighet",
     goalSuggestWorkProject: "Fullføre et viktig prosjekt",
     goalSuggestWorkBalance: "Forbedre work-life balance",
     goalSuggestWorkFeedback: "Be om tilbakemelding fra kolleger",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Ha mer kvalitetstid med partner",
     goalSuggestRelFamily: "Ringe familie oftere",
     goalSuggestRelConflict: "Løse en konflikt",
     goalSuggestRelGratitude: "Uttrykke mer takknemlighet",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Trene 3 ganger i uken",
     goalSuggestHealthSleep: "Sove 8 timer hver natt",
     goalSuggestHealthWater: "Drikke mer vann",
     goalSuggestHealthSteps: "Gå 10 000 skritt daglig",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Spare 10% av lønnen",
     goalSuggestFinBudget: "Lage et budsjett",
     goalSuggestFinDebt: "Betale ned gjeld",
     goalSuggestFinEmergency: "Starte en nødfond",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Møte venner ukentlig",
     goalSuggestSocActivity: "Bli med i en ny aktivitet",
     goalSuggestSocInitiate: "Ta initiativ til sosiale arrangementer",
     goalSuggestSocMeet: "Bli kjent med nye mennesker",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Lære å spille et instrument",
     goalSuggestHobRead: "Lese en bok i måneden",
     goalSuggestHobCreative: "Starte et kreativt prosjekt",
     goalSuggestHobNew: "Prøve en ny hobby",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Meditere daglig",
     goalSuggestSpiNature: "Gå i naturen ukentlig",
     goalSuggestSpiGratitude: "Praktisere takknemlighet",
     goalSuggestSpiValues: "Reflektere over verdier",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Ta et kurs",
     goalSuggestGrowHabit: "Jobbe med en dårlig vane",
     goalSuggestGrowDiscipline: "Utvikle selvdisiplin",
     goalSuggestGrowBoundaries: "Sette tydeligere grenser",
-    // Goal UI
     newGoal: "Nytt mål",
     addNewGoal: "Legg til nytt mål",
-    goalTitle: "Mål",
-    goalDescription: "Beskrivelse",
+    goalTitle: "Måltittel",
+    goalDescription: "Beskrivelse (valgfritt)",
     category: "Kategori",
     duration: "Varighet",
     deleteGoal: "Slett mål",
     confirmDeleteGoal: "Er du sikker på at du vil slette dette målet?",
-    cancel: "Avbryt",
     delete: "Slett",
     thanks: "Takk! 🙏",
     checkYourTrophyCollection: "Sjekk trofé-samlingen din!",
-    // Celebration messages
     celebrationFantastic: "Fantastisk!",
     celebrationFantasticMsg: "Du har gjort det! Det er ikke lite å fullføre et mål. Ta deg tid til å feire denne seieren!",
     celebrationBrilliant: "Strålende!",
@@ -390,7 +336,6 @@ export const translations = {
     celebrationBullseyeMsg: "Nok et mål i boks! Din målrettethet er inspirerende. Hva blir neste eventyr?",
     celebrationBeautiful: "Nydelig!",
     celebrationBeautifulMsg: "Du har bevist at du kan sette deg mål og faktisk nå dem. Det er en superkraft!",
-    // Category celebration messages
     celebrationWorkMsg1: "Din karriereutvikling tar nye steg! Dette vil åpne dører.",
     celebrationWorkMsg2: "Profesjonell vekst er en livslang reise, og du er på god vei!",
     celebrationRelMsg1: "Investering i relasjoner er det viktigste vi kan gjøre. Flott prioritering!",
@@ -409,25 +354,18 @@ export const translations = {
     celebrationGrowthMsg2: "Å jobbe med seg selv krever mot. Du viser at du har det som trengs!",
     health: "Helse",
     personal: "Personlig",
-    work: "Jobb",
+    work: "Jobb/Karriere",
     social: "Sosialt",
     creative: "Kreativt",
     learning: "Læring",
-    
-    // Home
     hi: "Hei",
     howAreYou: "Hvordan har du det i dag?",
     startReflection: "Start refleksjon",
-    recentEntries: "Nylige innlegg",
     noEntriesYet: "Ingen innlegg ennå",
     startFirstEntry: "Start din første refleksjon",
     todaysReflections: "Dagens refleksjoner",
     noReflectionsToday: "Ingen refleksjoner i dag ennå",
-    
-    // Feelings - expanded list for mental wellness
     selectFeelings: "Velg følelser",
-    // Positive feelings
-    happy: "Glad",
     grateful: "Takknemlig",
     hopeful: "Håpefull",
     calm: "Rolig",
@@ -442,7 +380,6 @@ export const translations = {
     energized: "Energisk",
     connected: "Tilknyttet",
     confident: "Selvsikker",
-    // Challenging feelings (normal human emotions)
     sad: "Trist",
     worried: "Bekymret",
     frustrated: "Frustrert",
@@ -452,26 +389,19 @@ export const translations = {
     irritated: "Irritert",
     disappointed: "Skuffet",
     vulnerable: "Sårbar",
-    // Neutral/Physical states
     tired: "Sliten",
     restless: "Rastløs",
     unfocused: "Ufokusert",
     drained: "Utmattet",
     sensitive: "Sensitiv",
     reflective: "Ettertenksom",
-    
-    // Session steps
     step: "Steg",
     of: "av",
     next: "Neste",
     back: "Tilbake",
     finish: "Fullfør",
     skip: "Hopp over",
-    
-    // Session questions (6 steps)
-    howAreYouToday: "Hvordan har du det i dag?",
     howAreYouPlaceholder: "Beskriv hvordan du føler deg akkurat nå...",
-    howDoYouFeel: "Hvordan føler du deg?",
     whatDidYouFeel: "Hvordan føler du deg?",
     selectAllThatApply: "Velg alle som passer",
     whatThoughts: "Hvilke tanker har du?",
@@ -480,8 +410,6 @@ export const translations = {
     bodyFeelingPlaceholder: "Beskriv eventuelle fysiske fornemmelser (valgfritt)...",
     whyDoYouFeelThisWay: "Hvorfor tror du at du har det slik?",
     whyDoYouFeelPlaceholder: "Reflekter over hva som kan ligge bak disse følelsene...",
-    
-    // Additional session fields
     saveEntry: "Lagre",
     saving: "Lagrer...",
     whatHappened: "Hva har skjedd?",
@@ -489,12 +417,8 @@ export const translations = {
     summary: "Oppsummering",
     yourReflection: "Din refleksjon",
     reflection: "Refleksjon",
-    
-    // Goals
     goals: "Mål",
-    myGoals: "Mine mål",
     myBadges: "Mine trofeer",
-    // Badge titles - OLD (keeping for backwards compatibility)
     badge_first_goal: "Første steg",
     badge_streak_7: "7-dagers streak",
     badge_five_goals: "Målbevisst",
@@ -507,16 +431,12 @@ export const translations = {
     badge_mental_health_pro: "Psykisk helse-ekspert",
     badge_diary_starter: "Dagbok-start",
     badge_reflection_master: "Refleksjonsmester",
-    
-    // Trophy system - NEW
     yourTrophies: "Dine trofeer",
     earnedTrophies: "Opptjente trofeer",
     lockedTrophies: "Låste trofeer",
     earned: "Opptjent",
     total: "Totalt",
     progress: "Fremgang",
-    
-    // Trophy categories
     trophyCategory_goals: "Mål",
     trophyCategory_streaks: "Streaks",
     trophyCategory_reflections: "Refleksjoner",
@@ -525,266 +445,191 @@ export const translations = {
     trophyCategory_social: "Sosialt",
     trophyCategory_milestones: "Milepæler",
     trophyCategory_special: "Spesielle",
-    
-    // Rarity levels
     rarity_common: "Vanlig",
     rarity_uncommon: "Uvanlig",
     rarity_rare: "Sjelden",
     rarity_epic: "Episk",
     rarity_legendary: "Legendarisk",
-    
-    // Goals trophies (10)
     trophy_first_goal_title: "Første steg",
     trophy_first_goal_desc: "Du satte ditt første mål!",
     trophy_first_goal_howTo: "Opprett ditt aller første mål",
-    
     trophy_five_goals_title: "Målbevisst",
     trophy_five_goals_desc: "Fullført 5 mål",
     trophy_five_goals_howTo: "Fullfør 5 mål",
-    
     trophy_ten_goals_title: "Tidobbelt",
     trophy_ten_goals_desc: "Fullført 10 mål",
     trophy_ten_goals_howTo: "Fullfør 10 mål",
-    
     trophy_twenty_goals_title: "Mesteren",
     trophy_twenty_goals_desc: "Fullført 20 mål",
     trophy_twenty_goals_howTo: "Fullfør 20 mål",
-    
     trophy_fifty_goals_title: "Målkonge",
     trophy_fifty_goals_desc: "Fullført 50 mål",
     trophy_fifty_goals_howTo: "Fullfør 50 mål",
-    
     trophy_hundred_goals_title: "Legenden",
     trophy_hundred_goals_desc: "Fullført 100 mål",
     trophy_hundred_goals_howTo: "Fullfør 100 mål",
-    
     trophy_speed_demon_title: "Lynrask",
     trophy_speed_demon_desc: "Fullført et mål på under en dag",
     trophy_speed_demon_howTo: "Fullfør et mål innen 24 timer",
-    
     trophy_early_bird_title: "Morgenfugl",
     trophy_early_bird_desc: "Fullført et mål før kl. 08:00",
     trophy_early_bird_howTo: "Fullfør et mål tidlig på morgenen",
-    
     trophy_night_owl_title: "Nattugla",
     trophy_night_owl_desc: "Fullført et mål etter midnatt",
     trophy_night_owl_howTo: "Fullfør et mål sent på kvelden",
-    
     trophy_perfectionist_title: "Perfeksjonist",
     trophy_perfectionist_desc: "Fullført alle mål i en måned",
     trophy_perfectionist_howTo: "Fullfør alle dine aktive mål i en kalendermåned",
-    
-    // Streaks trophies (8)
     trophy_streak_3_title: "God start",
     trophy_streak_3_desc: "3 dager på rad",
     trophy_streak_3_howTo: "Logg aktivitet 3 dager på rad",
-    
     trophy_streak_7_title: "En uke!",
     trophy_streak_7_desc: "7 dager på rad",
     trophy_streak_7_howTo: "Logg aktivitet 7 dager på rad",
-    
     trophy_streak_14_title: "To uker!",
     trophy_streak_14_desc: "14 dager på rad",
     trophy_streak_14_howTo: "Logg aktivitet 14 dager på rad",
-    
     trophy_streak_30_title: "En måned!",
     trophy_streak_30_desc: "30 dager på rad",
     trophy_streak_30_howTo: "Logg aktivitet 30 dager på rad",
-    
     trophy_streak_60_title: "To måneder!",
     trophy_streak_60_desc: "60 dager på rad",
     trophy_streak_60_howTo: "Logg aktivitet 60 dager på rad",
-    
     trophy_streak_90_title: "Kvartalmester",
     trophy_streak_90_desc: "90 dager på rad",
     trophy_streak_90_howTo: "Logg aktivitet 90 dager på rad",
-    
     trophy_streak_180_title: "Halvårshelt",
     trophy_streak_180_desc: "180 dager på rad",
     trophy_streak_180_howTo: "Logg aktivitet 180 dager på rad",
-    
     trophy_streak_365_title: "Årsmester",
     trophy_streak_365_desc: "365 dager på rad!",
     trophy_streak_365_howTo: "Logg aktivitet hver dag i et helt år",
-    
-    // Reflections trophies (8)
     trophy_diary_starter_title: "Dagbok-start",
     trophy_diary_starter_desc: "Skrev din første refleksjon",
     trophy_diary_starter_howTo: "Skriv din første dagbokinnlegg",
-    
     trophy_reflection_10_title: "Reflektert",
     trophy_reflection_10_desc: "10 refleksjoner skrevet",
     trophy_reflection_10_howTo: "Skriv 10 dagbokinnlegg",
-    
     trophy_reflection_50_title: "Dagbokforfatter",
     trophy_reflection_50_desc: "50 refleksjoner skrevet",
     trophy_reflection_50_howTo: "Skriv 50 dagbokinnlegg",
-    
     trophy_reflection_100_title: "Memoarmester",
     trophy_reflection_100_desc: "100 refleksjoner skrevet",
     trophy_reflection_100_howTo: "Skriv 100 dagbokinnlegg",
-    
     trophy_deep_thinker_title: "Dyp tenker",
     trophy_deep_thinker_desc: "Skrev en refleksjon på over 500 ord",
     trophy_deep_thinker_howTo: "Skriv et langt og detaljert dagbokinnlegg",
-    
     trophy_emotion_explorer_title: "Følelsesforsker",
     trophy_emotion_explorer_desc: "Utforsket alle følelseskategorier",
     trophy_emotion_explorer_howTo: "Logg refleksjoner med alle tilgjengelige følelser",
-    
     trophy_storyteller_title: "Historieforteller",
     trophy_storyteller_desc: "Delte 10 meningsfulle opplevelser",
     trophy_storyteller_howTo: "Skriv detaljerte refleksjoner om dine opplevelser",
-    
     trophy_self_aware_title: "Selvbevisst",
     trophy_self_aware_desc: "Identifiserte egne vekstområder",
     trophy_self_aware_howTo: "Reflekter over personlig vekst i flere innlegg",
-    
-    // Learning trophies (8)
     trophy_quiz_beginner_title: "Quiz-nybegynner",
     trophy_quiz_beginner_desc: "Fullført din første quiz",
     trophy_quiz_beginner_howTo: "Ta din første quiz i læringsspillet",
-    
     trophy_quiz_10_title: "Quiz-entusiast",
     trophy_quiz_10_desc: "Fullført 10 quizer",
     trophy_quiz_10_howTo: "Fullfør 10 quizer",
-    
     trophy_quiz_50_title: "Quiz-veteran",
     trophy_quiz_50_desc: "Fullført 50 quizer",
     trophy_quiz_50_howTo: "Fullfør 50 quizer",
-    
     trophy_quiz_master_title: "Quiz-mester",
     trophy_quiz_master_desc: "Mestret alle quiz-kategorier",
     trophy_quiz_master_howTo: "Oppnå høy score i alle kategorier",
-    
     trophy_perfect_score_title: "Perfekt score",
     trophy_perfect_score_desc: "Fikk 100% på en quiz",
     trophy_perfect_score_howTo: "Svar riktig på alle spørsmål i en quiz",
-    
     trophy_knowledge_seeker_title: "Kunnskapssøker",
     trophy_knowledge_seeker_desc: "Utforsket alle læringskategorier",
     trophy_knowledge_seeker_howTo: "Ta quizer i alle tilgjengelige kategorier",
-    
     trophy_category_master_title: "Kategorimester",
     trophy_category_master_desc: "Mestret en kategori fullstendig",
     trophy_category_master_howTo: "Oppnå 100% i alle spørsmål i en kategori",
-    
     trophy_scholar_title: "Lærd",
     trophy_scholar_desc: "Fullført 100 quizer med god score",
     trophy_scholar_howTo: "Fullfør 100 quizer med minst 80% riktige svar",
-    
-    // Wellness trophies (8)
     trophy_health_starter_title: "Helsefokus",
     trophy_health_starter_desc: "Satte ditt første helsemål",
     trophy_health_starter_howTo: "Opprett ditt første mål i helsekategorien",
-    
     trophy_health_hero_title: "Helsehelt",
     trophy_health_hero_desc: "Fullført 3 helsemål",
     trophy_health_hero_howTo: "Fullfør 3 mål i helsekategorien",
-    
     trophy_mindful_moment_title: "Mindful øyeblikk",
     trophy_mindful_moment_desc: "Praktiserte mindfulness",
     trophy_mindful_moment_howTo: "Logg en mindfulness- eller meditasjonsøkt",
-    
     trophy_zen_master_title: "Zen-mester",
     trophy_zen_master_desc: "30 dager med mindfulness",
     trophy_zen_master_howTo: "Praktiser mindfulness i 30 dager",
-    
     trophy_sleep_champion_title: "Søvnmester",
     trophy_sleep_champion_desc: "Forbedret søvnrutiner",
     trophy_sleep_champion_howTo: "Oppnå gode søvnvaner over tid",
-    
     trophy_energy_boost_title: "Energiboost",
     trophy_energy_boost_desc: "Økt energinivå",
     trophy_energy_boost_howTo: "Logg forbedret energi over tid",
-    
     trophy_balance_keeper_title: "Balansevokter",
     trophy_balance_keeper_desc: "Opprettholdt god balanse",
     trophy_balance_keeper_howTo: "Ha aktive mål i flere livskategorier",
-    
     trophy_wellness_warrior_title: "Velværekriger",
     trophy_wellness_warrior_desc: "Dedikert til helhetlig velvære",
     trophy_wellness_warrior_howTo: "Fullfør 10 helserelaterte mål",
-    
-    // Social trophies (6)
     trophy_social_butterfly_title: "Sosial sommerfugl",
     trophy_social_butterfly_desc: "Aktiv i sosiale mål",
     trophy_social_butterfly_howTo: "Fullfør 3 sosiale mål",
-    
     trophy_relationship_builder_title: "Relasjonsbygger",
     trophy_relationship_builder_desc: "Styrket viktige relasjoner",
     trophy_relationship_builder_howTo: "Fullfør 5 relasjonsmål",
-    
     trophy_family_first_title: "Familie først",
     trophy_family_first_desc: "Prioriterte familie",
     trophy_family_first_howTo: "Fullfør familieorienterte mål",
-    
     trophy_friend_maker_title: "Vennskapsbygger",
     trophy_friend_maker_desc: "Utviklet nye vennskap",
     trophy_friend_maker_howTo: "Sett og fullfør mål om vennskap",
-    
     trophy_communicator_title: "Kommunikator",
     trophy_communicator_desc: "Forbedret kommunikasjon",
     trophy_communicator_howTo: "Jobb med kommunikasjonsmål",
-    
     trophy_empathy_expert_title: "Empatiekspert",
     trophy_empathy_expert_desc: "Viste stor empati",
     trophy_empathy_expert_howTo: "Reflekter over empati i dagboken din",
-    
-    // Milestone trophies (5)
     trophy_one_week_title: "En uke med appen",
     trophy_one_week_desc: "Brukt appen i en uke",
     trophy_one_week_howTo: "Bruk appen aktivt i 7 dager",
-    
     trophy_one_month_title: "En måned med appen",
     trophy_one_month_desc: "Brukt appen i en måned",
     trophy_one_month_howTo: "Bruk appen aktivt i 30 dager",
-    
     trophy_three_months_title: "Tre måneder",
     trophy_three_months_desc: "Brukt appen i tre måneder",
     trophy_three_months_howTo: "Bruk appen aktivt i 90 dager",
-    
     trophy_six_months_title: "Seks måneder",
     trophy_six_months_desc: "Brukt appen i seks måneder",
     trophy_six_months_howTo: "Bruk appen aktivt i 180 dager",
-    
     trophy_one_year_title: "Ett år!",
     trophy_one_year_desc: "Brukt appen i et helt år",
     trophy_one_year_howTo: "Bruk appen aktivt i 365 dager",
-    
-    // Special trophies (3)
     trophy_first_steps_title: "Første skritt",
     trophy_first_steps_desc: "Startet reisen",
     trophy_first_steps_howTo: "Fullfør den første opplæringen",
-    
     trophy_comeback_kid_title: "Comeback",
     trophy_comeback_kid_desc: "Kom tilbake etter en pause",
     trophy_comeback_kid_howTo: "Kom tilbake til appen etter 14 dager",
-    
     trophy_all_rounder_title: "Allsidig",
     trophy_all_rounder_desc: "Mestret alle områder",
     trophy_all_rounder_howTo: "Oppnå minst ett trofé i hver kategori",
-    
     setGoals: "Sett dine mål",
-    addGoal: "Legg til mål",
-    noGoalsYet: "Ingen mål ennå",
     startSettingGoals: "Begynn å sette mål for å spore fremgangen din",
     goalProgress: "Fremgang",
-    goalCompleted: "Fullført",
+    goalCompleted: "Mål fullført!",
     createNewGoal: "Opprett nytt mål",
-    goalTitle: "Måltittel",
-    goalDescription: "Beskrivelse (valgfritt)",
-    goalCategories: "Kategori",
+    goalCategories: "Kategorier",
     healthGoals: "Helse",
     personalGoals: "Personlig",
     workGoals: "Jobb",
     relationshipsGoals: "Relasjoner",
-    deleteGoal: "Slett mål",
-    confirmDelete: "Er du sikker på at du vil slette dette målet?",
-    cancel: "Avbryt",
-    delete: "Slett",
-    save: "Lagre",
-    seeAll: "Alle",
+    confirmDelete: "Er du sikker på at du vil slette dette innlegget?",
+    seeAll: "Se alle",
     goalDuration: "Varighet (valgfritt)",
     goalFlexibilityNote: "Husk: Du kan alltid justere eller pause målet ditt. Fokuser på fremgang, ikke perfeksjon!",
     quickOptions: "Hurtigvalg",
@@ -792,13 +637,9 @@ export const translations = {
     enterDays: "Antall dager",
     days: "dager",
     customDurationHint: "Skriv inn antall dager du ønsker å jobbe mot dette målet",
-    
-    // Badges & Gamification
     yourBadges: "Dine trofeer",
     earnedBadges: "Opptjente trofeer",
     newBadge: "Nytt trofé!",
-    
-    // Learning Games
     learningGames: "Test kunnskapen din",
     learningGamesDesc: "Test kunnskapen din med morsomme quizer!",
     gamesIntro: "Lær om psykisk helse gjennom morsomme quizer! Velg en kategori og test kunnskapen din. Progresjonen din lagres automatisk.",
@@ -813,7 +654,6 @@ export const translations = {
     seeResult: "Se resultat",
     quizComplete: "Quiz fullført!",
     youGot: "Du fikk",
-    of: "av",
     correctAnswers: "riktige",
     perfectScore: "Fantastisk! Du mestrer dette temaet! 🌟",
     greatScore: "Imponerende! Du har god kunnskap! 🎯",
@@ -822,7 +662,6 @@ export const translations = {
     totalProgress: "Total fremgang",
     playAgain: "Spill igjen",
     done: "Ferdig",
-    // Game categories
     gameCategory_concepts_title: "Begreper",
     gameCategory_concepts_desc: "Lær om viktige begreper innen psykisk helse",
     gameCategory_patterns_title: "Tankemønstre",
@@ -837,7 +676,6 @@ export const translations = {
     gameCategory_relationships_desc: "Forstå og forbedre dine relasjoner",
     gameCategory_shame_title: "Skam",
     gameCategory_shame_desc: "Forstå og håndtere skamfølelser",
-    // New categories matching Forståelse
     gameCategory_selfEsteem_title: "Selvfølelse",
     gameCategory_selfEsteem_desc: "Lær om selvfølelse, selvtillit og skam",
     gameCategory_thoughtPatterns_title: "Tankemønstre",
@@ -852,64 +690,42 @@ export const translations = {
     gameCategory_gratitude_desc: "Øv på å verdsette det gode",
     gameCategory_boundaries_title: "Grenser",
     gameCategory_boundaries_desc: "Lær å sette sunne grenser",
-    
-    goalCompleted: "Mål fullført!",
-    goalProgress: "Fremgang",
-    goalCategories: "Kategorier",
-    healthGoals: "Helse",
-    personalGoals: "Personlig",
-    workGoals: "Jobb",
     relationshipGoals: "Relasjoner",
-    createNewGoal: "Opprett nytt mål",
-    goalTitle: "Måltittel",
-    goalDescription: "Beskrivelse (valgfritt)",
     goalDeadline: "Frist (valgfritt)",
     markAsComplete: "Merk som fullført",
-    deleteGoal: "Slett mål",
     suggestedExercise: "Foreslått øvelse",
     generatingReflection: "Genererer refleksjon...",
     generatingExercise: "Genererer øvelse...",
     entrySaved: "Innlegget er lagret",
-    
-    // Life section
-    lifeOverview: "Livet",
-    lifeSubtitle: "Registrer informasjon om deg selv",
+    lifeOverview: "Livsområder",
+    lifeSubtitle: "Hold oversikt over ulike områder i livet ditt",
     lifeAreas: "Livsområder",
     updateLifeArea: "Oppdater område",
     lastUpdated: "Sist oppdatert",
     update: "Oppdater",
-    edit: "Endre",
+    edit: "Rediger",
     add: "Legg til",
     reflect: "Reflekter",
-    notYetAnswered: "Ikke besvart ennå",
-    work: "Jobb og karriere",
-    relationships: "Forhold og familie",
-    health: "Helse",
+    notYetAnswered: "Ikke besvart",
+    relationships: "Relasjoner",
     finances: "Økonomi",
-    social: "Sosiale relasjoner",
-    hobbies: "Hobbyer og fritid",
-    spirituality: "Spiritualitet og mening",
+    hobbies: "Hobbyer",
+    spirituality: "Åndelig",
     personalGrowth: "Personlig utvikling",
     howIsThisArea: "Hvordan er det med dette området i livet ditt nå?",
-    
-    // Chat - AI only
     aiChat: "AI Veileder",
     guidanceAndReflection: "Veiledning og refleksjon",
     notHealthcare: "Dette er ikke helsehjelp men oppmuntring til refleksjon og selvhjelp.",
-    chatWelcomeAI: "Hei! Jeg er her for å lytte og støtte deg med veiledning og refleksjon. Fortell meg gjerne hvordan du har det.",
+    chatWelcomeAI: "Jeg er Mindary, din samtalepartner. Del det som er på hjertet ditt - jeg er her for å lytte og støtte deg.",
     chatAIFallback: "Jeg forstår at dette er viktig for deg. Kan du fortelle meg mer?",
     typeMessage: "Skriv en melding...",
     typing: "Skriver...",
-    
-    // Crisis support
     crisisResponse: "Jeg hører deg, og det du føler er viktig. Det høres ut som du har det veldig vanskelig akkurat nå. Jeg vil anbefale deg å snakke med noen som kan hjelpe:",
     crisisReminder: "Du er ikke alene. Det finnes hjelp, og det er modige å be om den.",
     weCarAboutYou: "Vi bryr oss om deg",
     crisisModalText: "Det du føler er viktig. Vennligst ta kontakt med en av disse hjelpetelefonene for å snakke med noen som kan hjelpe.",
     iUnderstand: "Jeg forstår",
     importantInfo: "Viktig informasjon",
-    
-    // Background music
     chooseBackgroundMusic: "Velg bakgrunnsmusikk",
     calmMusicForReflection: "Rolig musikk mens du reflekterer",
     rain: "Regn",
@@ -926,20 +742,8 @@ export const translations = {
     meditation: "Meditasjon",
     stopMusic: "Stopp musikk",
     nowPlaying: "Spiller nå",
-    
-    // Trophies
     trophyCollection: "Trofésamling",
     trophiesEarned: "trofeer opptjent",
-    yourTrophies: "Dine trofeer",
-    lockedTrophies: "Låste trofeer",
-    earned: "Opptjent",
-    
-    // Common
-    save: "Lagre",
-    cancel: "Avbryt",
-    delete: "Slett",
-    edit: "Rediger",
-    done: "Ferdig",
     close: "Lukk",
     confirm: "Bekreft",
     success: "Suksess",
@@ -948,8 +752,6 @@ export const translations = {
     name: "Navn",
     enterName: "Skriv inn navn",
     nameUpdated: "Navnet er oppdatert!",
-    
-    // Understanding section
     understanding: "Forståelse",
     learnShort: "Forståelse",
     learnAboutMentalHealth: "Lær mer om mental helse",
@@ -967,114 +769,251 @@ export const translations = {
     readMore: "Les mer",
     understandingDisclaimer: "Denne informasjonen er kun for generell kunnskap og erstatter ikke profesjonell rådgivning eller behandling.",
     seekHelpIfNeeded: "Hvis du sliter, ikke nøl med å søke profesjonell hjelp. Du fortjener støtte.",
-    
-    // Topic Content - Norwegian (Balansert)
     selfEsteemContent: {
       title: "Selvfølelse",
       sections: [
-        { heading: "📖 Hva er selvfølelse?", text: "Selvfølelse handler om den grunnleggende følelsen du har om deg selv - om du føler deg verdifull og god nok som menneske. Det er ikke det samme som selvtillit.\n\nSelvtillit handler om hva du KAN og mestrer (f.eks. \"jeg er flink til å presentere\"). Selvfølelse handler om hvem du ER (\"jeg er verdt noe som menneske\").\n\nDu kan ha høy selvtillit på jobb, men lav selvfølelse. Selvfølelse utvikles gjennom hele livet, men barndommen legger et viktig grunnlag gjennom hvordan vi ble møtt av omsorgspersoner." },
-        { heading: "⚠️ Tegn på lav selvfølelse", text: "• Konstant selvkritikk og negativ indre dialog\n• Sammenligner seg negativt med andre\n• Vanskelig å ta imot komplimenter\n• Setter alltid andres behov foran egne\n• Søker stadig bekreftelse fra andre\n• Vanskelig å si nei og sette grenser\n• Unngår utfordringer av frykt for å mislykkes" },
-        { heading: "💔 Skam og selvfølelse", text: "Skam er nært knyttet til lav selvfølelse. Mens skyld sier \"jeg gjorde noe galt\", sier skam \"jeg ER galt\". Skam handler om identitet - følelsen av å være fundamentalt feil.\n\nSkam trives i hemmelighet. Motgiften er empati - å dele skammen med noen som møter deg med forståelse reduserer dens makt." },
-        { heading: "🌱 Slik bygger du selvfølelse", text: "• Snakk til deg selv som til en god venn\n• Anerkjenn prestasjoner - også de små\n• Sett grenser - det er lov å si nei\n• Lær av feil i stedet for å dømme deg selv\n• Omgi deg med mennesker som heier på deg\n• Øv på å si \"jeg er god nok\" - selv når det føles rart\n\nDin verdi er ikke avhengig av prestasjoner eller andres mening. Å bygge selvfølelse tar tid - små steg fører til store forandringer." }
+        {
+          heading: "📖 Hva er selvfølelse?",
+          text: "Selvfølelse handler om den grunnleggende følelsen du har om deg selv - om du føler deg verdifull og god nok som menneske. Det er ikke det samme som selvtillit.\n\nSelvtillit handler om hva du KAN og mestrer (f.eks. \"jeg er flink til å presentere\"). Selvfølelse handler om hvem du ER (\"jeg er verdt noe som menneske\").\n\nDu kan ha høy selvtillit på jobb, men lav selvfølelse. Selvfølelse utvikles gjennom hele livet, men barndommen legger et viktig grunnlag gjennom hvordan vi ble møtt av omsorgspersoner."
+        },
+        {
+          heading: "⚠️ Tegn på lav selvfølelse",
+          text: "• Konstant selvkritikk og negativ indre dialog\n• Sammenligner seg negativt med andre\n• Vanskelig å ta imot komplimenter\n• Setter alltid andres behov foran egne\n• Søker stadig bekreftelse fra andre\n• Vanskelig å si nei og sette grenser\n• Unngår utfordringer av frykt for å mislykkes"
+        },
+        {
+          heading: "💔 Skam og selvfølelse",
+          text: "Skam er nært knyttet til lav selvfølelse. Mens skyld sier \"jeg gjorde noe galt\", sier skam \"jeg ER galt\". Skam handler om identitet - følelsen av å være fundamentalt feil.\n\nSkam trives i hemmelighet. Motgiften er empati - å dele skammen med noen som møter deg med forståelse reduserer dens makt."
+        },
+        {
+          heading: "🌱 Slik bygger du selvfølelse",
+          text: "• Snakk til deg selv som til en god venn\n• Anerkjenn prestasjoner - også de små\n• Sett grenser - det er lov å si nei\n• Lær av feil i stedet for å dømme deg selv\n• Omgi deg med mennesker som heier på deg\n• Øv på å si \"jeg er god nok\" - selv når det føles rart\n\nDin verdi er ikke avhengig av prestasjoner eller andres mening. Å bygge selvfølelse tar tid - små steg fører til store forandringer."
+        }
       ]
     },
     copingContent: {
       title: "Mestring",
       sections: [
-        { heading: "📖 Hva er mestring?", text: "Mestring handler om hvordan du håndterer stress, utfordringer og vanskelige følelser. Gode mestringsstrategier er verktøy du kan bruke når livet blir vanskelig.\n\nMestring handler ikke om å unngå vanskelige følelser, men om å håndtere dem på en måte som ikke skader deg. Jo flere verktøy du har, desto bedre rustet er du." },
-        { heading: "🎯 Problemfokusert mestring", text: "Handler om å løse selve problemet. Best når du kan påvirke situasjonen.\n\n• Identifisere problemet tydelig\n• Søke informasjon og råd\n• Lage en konkret plan\n• Ta tak i situasjonen steg for steg\n• Be om praktisk hjelp\n\nEksempel: Hvis du er stresset over en eksamen, kan du lage en leseplan, søke hjelp fra lærer, eller danne en kollokviegruppe." },
-        { heading: "💚 Emosjonsfokusert mestring", text: "Handler om å håndtere følelsene når situasjonen er utenfor din kontroll.\n\n• Snakke med noen du stoler på\n• Akseptere det du ikke kan endre\n• Pusteteknikker og avspenning\n• Finne mening i situasjonen\n• Uttrykke følelser kreativt\n\nEksempel: Ved sorg eller tap kan du ikke endre situasjonen, men du kan bearbeide følelsene gjennom å snakke om det, skrive dagbok, eller søke støtte." },
-        { heading: "✅ Sunne strategier", text: "• Sosial støtte - del byrden med andre\n• Fysisk aktivitet - bevegelse frigjør endorfiner\n• Kreativt uttrykk - skriving, tegning, musikk\n• Avspenning - pusteteknikker, meditasjon\n• Struktur - del opp store oppgaver i små steg" },
-        { heading: "⚠️ Unngå dette", text: "Noen strategier føles bra i øyeblikket, men gjør ting verre over tid:\n\n• Unngåelse - å ikke ta tak i problemet\n• Rusmidler som flukt\n• Isolering fra andre mennesker\n• Overdreven jobb eller trening som distraksjon\n\nHvis du kjenner deg igjen i dette, er det viktig å søke hjelp. Det finnes bedre alternativer." },
-        { heading: "🌬️ Pusteteknikk 4-7-8", text: "Pusten er din raskeste vei til ro:\n\n1. Pust inn gjennom nesen i 4 sekunder\n2. Hold pusten i 7 sekunder\n3. Pust ut gjennom munnen i 8 sekunder\n4. Gjenta 4 ganger\n\nDette aktiverer kroppens avslapningsrespons og demper stresshormonene." }
+        {
+          heading: "📖 Hva er mestring?",
+          text: "Mestring handler om hvordan du håndterer stress, utfordringer og vanskelige følelser. Gode mestringsstrategier er verktøy du kan bruke når livet blir vanskelig.\n\nMestring handler ikke om å unngå vanskelige følelser, men om å håndtere dem på en måte som ikke skader deg. Jo flere verktøy du har, desto bedre rustet er du."
+        },
+        {
+          heading: "🎯 Problemfokusert mestring",
+          text: "Handler om å løse selve problemet. Best når du kan påvirke situasjonen.\n\n• Identifisere problemet tydelig\n• Søke informasjon og råd\n• Lage en konkret plan\n• Ta tak i situasjonen steg for steg\n• Be om praktisk hjelp\n\nEksempel: Hvis du er stresset over en eksamen, kan du lage en leseplan, søke hjelp fra lærer, eller danne en kollokviegruppe."
+        },
+        {
+          heading: "💚 Emosjonsfokusert mestring",
+          text: "Handler om å håndtere følelsene når situasjonen er utenfor din kontroll.\n\n• Snakke med noen du stoler på\n• Akseptere det du ikke kan endre\n• Pusteteknikker og avspenning\n• Finne mening i situasjonen\n• Uttrykke følelser kreativt\n\nEksempel: Ved sorg eller tap kan du ikke endre situasjonen, men du kan bearbeide følelsene gjennom å snakke om det, skrive dagbok, eller søke støtte."
+        },
+        {
+          heading: "✅ Sunne strategier",
+          text: "• Sosial støtte - del byrden med andre\n• Fysisk aktivitet - bevegelse frigjør endorfiner\n• Kreativt uttrykk - skriving, tegning, musikk\n• Avspenning - pusteteknikker, meditasjon\n• Struktur - del opp store oppgaver i små steg"
+        },
+        {
+          heading: "⚠️ Unngå dette",
+          text: "Noen strategier føles bra i øyeblikket, men gjør ting verre over tid:\n\n• Unngåelse - å ikke ta tak i problemet\n• Rusmidler som flukt\n• Isolering fra andre mennesker\n• Overdreven jobb eller trening som distraksjon\n\nHvis du kjenner deg igjen i dette, er det viktig å søke hjelp. Det finnes bedre alternativer."
+        },
+        {
+          heading: "🌬️ Pusteteknikk 4-7-8",
+          text: "Pusten er din raskeste vei til ro:\n\n1. Pust inn gjennom nesen i 4 sekunder\n2. Hold pusten i 7 sekunder\n3. Pust ut gjennom munnen i 8 sekunder\n4. Gjenta 4 ganger\n\nDette aktiverer kroppens avslapningsrespons og demper stresshormonene."
+        }
       ]
     },
     thoughtPatternsContent: {
       title: "Tankemønstre",
       sections: [
-        { heading: "📖 Hva er tankemønstre?", text: "Tankemønstre er automatiske måter du tolker det som skjer rundt deg. Vi tenker tusenvis av tanker hver dag, og mange skjer helt automatisk.\n\nNoen tankemønstre er hjelpsomme, mens andre er \"tankefeller\" som forsterker vonde følelser. Det fine er at tankemønstre kan endres når du blir bevisst på dem." },
-        { heading: "🔄 Tanker påvirker følelser", text: "Samme situasjon kan gi helt ulike følelser avhengig av hvordan du tenker:\n\nEn venn svarer ikke på meldingen:\n• \"Hun er sikkert opptatt\" → Rolig, venter tålmodig\n• \"Hun liker meg ikke lenger\" → Trist, sender flere meldinger\n\nDet er ikke situasjonen i seg selv, men tolkningen din som skaper følelsen." },
-        { heading: "⚠️ Vanlige tankefeller", text: "• Svart-hvitt tenkning: \"Hvis ikke perfekt, så mislykket\"\n• Katastrofetenkning: \"Dette kommer garantert til å gå galt\"\n• Tankelesning: \"Hun liker meg nok ikke\" (uten bevis)\n• Overgeneralisering: \"Jeg mislykkes alltid\"\n• Emosjonell resonnering: \"Jeg føler meg dum, så jeg er dum\"\n• \"Bør\"-tanker: \"Jeg burde klare dette uten hjelp\"" },
-        { heading: "🔧 Slik utfordrer du tankene", text: "1. Identifiser tanken - skriv den ned\n2. Still spørsmål:\n   • Er dette fakta eller min tolkning?\n   • Hva er bevisene for og imot?\n   • Ville jeg sagt dette til en venn?\n   • Finnes andre måter å se det på?\n3. Finn en mer balansert tanke\n\nEksempel: \"Jeg er så dum\" → \"Dette er vanskelig, men jeg trenger bare mer tid til å forstå.\"" },
-        { heading: "🧘 Mindfulness", text: "Mindfulness lærer oss å observere tanker uten å bli fanget av dem:\n\n• Tanker er ikke fakta\n• Du er ikke tankene dine\n• Du kan velge hvilke tanker du gir oppmerksomhet\n\nÅ ha negative tanker er menneskelig. Målet er ikke å eliminere dem, men å forholde seg til dem på en sunnere måte." }
+        {
+          heading: "📖 Hva er tankemønstre?",
+          text: "Tankemønstre er automatiske måter du tolker det som skjer rundt deg. Vi tenker tusenvis av tanker hver dag, og mange skjer helt automatisk.\n\nNoen tankemønstre er hjelpsomme, mens andre er \"tankefeller\" som forsterker vonde følelser. Det fine er at tankemønstre kan endres når du blir bevisst på dem."
+        },
+        {
+          heading: "🔄 Tanker påvirker følelser",
+          text: "Samme situasjon kan gi helt ulike følelser avhengig av hvordan du tenker:\n\nEn venn svarer ikke på meldingen:\n• \"Hun er sikkert opptatt\" → Rolig, venter tålmodig\n• \"Hun liker meg ikke lenger\" → Trist, sender flere meldinger\n\nDet er ikke situasjonen i seg selv, men tolkningen din som skaper følelsen."
+        },
+        {
+          heading: "⚠️ Vanlige tankefeller",
+          text: "• Svart-hvitt tenkning: \"Hvis ikke perfekt, så mislykket\"\n• Katastrofetenkning: \"Dette kommer garantert til å gå galt\"\n• Tankelesning: \"Hun liker meg nok ikke\" (uten bevis)\n• Overgeneralisering: \"Jeg mislykkes alltid\"\n• Emosjonell resonnering: \"Jeg føler meg dum, så jeg er dum\"\n• \"Bør\"-tanker: \"Jeg burde klare dette uten hjelp\""
+        },
+        {
+          heading: "🔧 Slik utfordrer du tankene",
+          text: "1. Identifiser tanken - skriv den ned\n2. Still spørsmål:\n   • Er dette fakta eller min tolkning?\n   • Hva er bevisene for og imot?\n   • Ville jeg sagt dette til en venn?\n   • Finnes andre måter å se det på?\n3. Finn en mer balansert tanke\n\nEksempel: \"Jeg er så dum\" → \"Dette er vanskelig, men jeg trenger bare mer tid til å forstå.\""
+        },
+        {
+          heading: "🧘 Mindfulness",
+          text: "Mindfulness lærer oss å observere tanker uten å bli fanget av dem:\n\n• Tanker er ikke fakta\n• Du er ikke tankene dine\n• Du kan velge hvilke tanker du gir oppmerksomhet\n\nÅ ha negative tanker er menneskelig. Målet er ikke å eliminere dem, men å forholde seg til dem på en sunnere måte."
+        }
       ]
     },
     stressContent: {
       title: "Stress",
       sections: [
-        { heading: "📖 Hva er stress?", text: "Stress er kroppens naturlige respons på krav og press. Litt stress kan faktisk være bra - det hjelper deg å være skjerpet og fokusert.\n\nProblemet oppstår når stresset blir for stort eller varer for lenge. Da kan det påvirke både fysisk og psykisk helse." },
-        { heading: "⚖️ Godt vs. dårlig stress", text: "✓ Godt stress (eustress): Kortsiktig og overkommelig. Gir deg energi og motivasjon. Hjelper deg å prestere.\n\n✗ Dårlig stress (distress): Langvarig eller overveldende. Tapper deg for energi. Hemmer funksjon og velvære." },
-        { heading: "🧠 Hva er kroppens respons på negativt stress?", text: "Når du opplever negativt stress, aktiveres \"fight or flight\"-responsen:\n\n• Hjertet slår raskere\n• Pusten blir raskere\n• Musklene spennes\n• Stresshormoner frigjøres\n\nDette var nyttig for forfedrene våre som måtte flykte fra rovdyr. I dag aktiveres samme respons av e-poster og deadlines." },
-        { heading: "⚠️ Tegn på stress", text: "Fysisk: Hodepine, muskelspenninger, søvnproblemer, tretthet, hjertebank, mageproblemer.\n\nMentalt: Irritabilitet, konsentrasjonsvansker, konstant bekymring, følelse av å miste kontroll, vanskelig å ta beslutninger." },
-        { heading: "💪 Slik håndterer du stress", text: "• Identifiser stressfaktorene dine\n• Prioriter og deleger - du trenger ikke gjøre alt\n• Ta pauser gjennom dagen\n• Beveg deg - fysisk aktivitet reduserer stresshormoner\n• Si nei - det er lov å sette grenser\n• Sørg for nok søvn (7-9 timer)\n\nSøk hjelp hvis stresset varer lenge eller du fungerer dårlig i hverdagen." }
+        {
+          heading: "📖 Hva er stress?",
+          text: "Stress er kroppens naturlige respons på krav og press. Litt stress kan faktisk være bra - det hjelper deg å være skjerpet og fokusert.\n\nProblemet oppstår når stresset blir for stort eller varer for lenge. Da kan det påvirke både fysisk og psykisk helse."
+        },
+        {
+          heading: "⚖️ Godt vs. dårlig stress",
+          text: "✓ Godt stress (eustress): Kortsiktig og overkommelig. Gir deg energi og motivasjon. Hjelper deg å prestere.\n\n✗ Dårlig stress (distress): Langvarig eller overveldende. Tapper deg for energi. Hemmer funksjon og velvære."
+        },
+        {
+          heading: "🧠 Hva er kroppens respons på negativt stress?",
+          text: "Når du opplever negativt stress, aktiveres \"fight or flight\"-responsen:\n\n• Hjertet slår raskere\n• Pusten blir raskere\n• Musklene spennes\n• Stresshormoner frigjøres\n\nDette var nyttig for forfedrene våre som måtte flykte fra rovdyr. I dag aktiveres samme respons av e-poster og deadlines."
+        },
+        {
+          heading: "⚠️ Tegn på stress",
+          text: "Fysisk: Hodepine, muskelspenninger, søvnproblemer, tretthet, hjertebank, mageproblemer.\n\nMentalt: Irritabilitet, konsentrasjonsvansker, konstant bekymring, følelse av å miste kontroll, vanskelig å ta beslutninger."
+        },
+        {
+          heading: "💪 Slik håndterer du stress",
+          text: "• Identifiser stressfaktorene dine\n• Prioriter og deleger - du trenger ikke gjøre alt\n• Ta pauser gjennom dagen\n• Beveg deg - fysisk aktivitet reduserer stresshormoner\n• Si nei - det er lov å sette grenser\n• Sørg for nok søvn (7-9 timer)\n\nSøk hjelp hvis stresset varer lenge eller du fungerer dårlig i hverdagen."
+        }
       ]
     },
     mindfulnessContent: {
       title: "Mindfulness",
       sections: [
-        { heading: "📖 Hva er mindfulness?", text: "Mindfulness handler om å være fullt tilstede i øyeblikket - uten å dømme det du opplever. Det er en måte å forholde seg til tanker og følelser på som reduserer stress og øker velvære.\n\nMindfulness kommer fra buddhistisk meditasjon, men er i dag evidensbasert og brukes i helsevesenet verden over." },
-        { heading: "🧠 Hvorfor mindfulness virker", text: "Forskning viser at regelmessig mindfulness-praksis:\n\n• Reduserer stress og bekymring\n• Forbedrer konsentrasjon og fokus\n• Styrker immunforsvaret\n• Øker emosjonell regulering\n• Fremmer bedre søvn\n• Reduserer blodtrykk" },
-        { heading: "🌬️ Grunnleggende pusteteknikk", text: "1. Sett deg komfortabelt og lukk øynene\n2. Fokuser på pusten - kjenn luften strømme inn og ut\n3. Når tankene vandrer (og det vil de!), før oppmerksomheten forsiktig tilbake til pusten\n4. Start med 5 minutter daglig\n\nDet handler ikke om å tømme hodet for tanker, men om å observere dem uten å bli fanget." },
-        { heading: "👁️ 5-4-3-2-1 Forankring", text: "Denne teknikken bringer deg tilbake til nåtiden:\n\n• Se 5 ting rundt deg\n• Hør 4 lyder\n• Kjenn på 3 ting du berører\n• Lukt 2 ting (eller tenk på 2 lukter)\n• Smak 1 ting\n\nPerfekt når tankene spinner eller du føler deg overveldet." },
-        { heading: "🚶 Mindful gange", text: "Å gå med full oppmerksomhet:\n\n• Kjenn føttene mot bakken\n• Merk hvordan kroppen beveger seg\n• Observer omgivelsene - farger, lyder, lukter\n• La tankene komme og gå\n\nDu trenger ikke meditere i stillhet - mindfulness kan praktiseres overalt." },
-        { heading: "💡 Tips for å komme i gang", text: "• Start smått - 5 minutter er nok\n• Velg et fast tidspunkt hver dag\n• Bruk en app som Headspace eller Insight Timer\n• Vær tålmodig - det tar tid å bygge vanen\n• Husk: Det finnes ingen \"perfekt\" meditasjon" }
+        {
+          heading: "📖 Hva er mindfulness?",
+          text: "Mindfulness handler om å være fullt tilstede i øyeblikket - uten å dømme det du opplever. Det er en måte å forholde seg til tanker og følelser på som reduserer stress og øker velvære.\n\nMindfulness kommer fra buddhistisk meditasjon, men er i dag evidensbasert og brukes i helsevesenet verden over."
+        },
+        {
+          heading: "🧠 Hvorfor mindfulness virker",
+          text: "Forskning viser at regelmessig mindfulness-praksis:\n\n• Reduserer stress og bekymring\n• Forbedrer konsentrasjon og fokus\n• Styrker immunforsvaret\n• Øker emosjonell regulering\n• Fremmer bedre søvn\n• Reduserer blodtrykk"
+        },
+        {
+          heading: "🌬️ Grunnleggende pusteteknikk",
+          text: "1. Sett deg komfortabelt og lukk øynene\n2. Fokuser på pusten - kjenn luften strømme inn og ut\n3. Når tankene vandrer (og det vil de!), før oppmerksomheten forsiktig tilbake til pusten\n4. Start med 5 minutter daglig\n\nDet handler ikke om å tømme hodet for tanker, men om å observere dem uten å bli fanget."
+        },
+        {
+          heading: "👁️ 5-4-3-2-1 Forankring",
+          text: "Denne teknikken bringer deg tilbake til nåtiden:\n\n• Se 5 ting rundt deg\n• Hør 4 lyder\n• Kjenn på 3 ting du berører\n• Lukt 2 ting (eller tenk på 2 lukter)\n• Smak 1 ting\n\nPerfekt når tankene spinner eller du føler deg overveldet."
+        },
+        {
+          heading: "🚶 Mindful gange",
+          text: "Å gå med full oppmerksomhet:\n\n• Kjenn føttene mot bakken\n• Merk hvordan kroppen beveger seg\n• Observer omgivelsene - farger, lyder, lukter\n• La tankene komme og gå\n\nDu trenger ikke meditere i stillhet - mindfulness kan praktiseres overalt."
+        },
+        {
+          heading: "💡 Tips for å komme i gang",
+          text: "• Start smått - 5 minutter er nok\n• Velg et fast tidspunkt hver dag\n• Bruk en app som Headspace eller Insight Timer\n• Vær tålmodig - det tar tid å bygge vanen\n• Husk: Det finnes ingen \"perfekt\" meditasjon"
+        }
       ]
     },
     selfCareContent: {
       title: "Egenomsorg",
       sections: [
-        { heading: "📖 Hva er egenomsorg?", text: "Egenomsorg handler om bevisste handlinger du gjør for å ta vare på din fysiske, mentale og emosjonelle helse. Det er ikke egoisme - det er nødvendig vedlikehold.\n\nSom de sier på flyet: \"Sett på din egen oksygenmaske først.\" Du kan ikke ta vare på andre hvis du selv er tom." },
-        { heading: "🏃 Fysisk egenomsorg", text: "• Nok søvn (7-9 timer)\n• Regelmessig bevegelse\n• Sunn og variert mat\n• Drikk nok vann\n• Regelmessige helsesjekker\n• Begrens alkohol og koffein\n• Tid ute i frisk luft" },
-        { heading: "🧠 Mental egenomsorg", text: "• Sett grenser for arbeid\n• Ta pauser gjennom dagen\n• Lær noe nytt\n• Begrens skjermtid og sosiale medier\n• Skriv dagbok\n• Praktiser mindfulness\n• Si nei til ting som tapper deg" },
-        { heading: "💜 Emosjonell egenomsorg", text: "• Tillat deg å føle alle følelser\n• Snakk med noen du stoler på\n• Sett grenser i relasjoner\n• Praktiser selvmedfølelse\n• Gjør ting som gir deg glede\n• Unngå folk som tapper deg\n• Feir små seiere" },
-        { heading: "🎯 Lag din egenomsorg-plan", text: "1. Identifiser hva som gir deg energi\n2. Finn ut hva som tapper deg\n3. Planlegg inn små pauser daglig\n4. Sett av tid til hobbyer ukentlig\n5. Lag en \"nød-kit\" for vanskelige dager\n\nEgenomsorg trenger ikke være spa og shopping - det kan være å si nei til en invitasjon eller gå en tur alene." }
+        {
+          heading: "📖 Hva er egenomsorg?",
+          text: "Egenomsorg handler om bevisste handlinger du gjør for å ta vare på din fysiske, mentale og emosjonelle helse. Det er ikke egoisme - det er nødvendig vedlikehold.\n\nSom de sier på flyet: \"Sett på din egen oksygenmaske først.\" Du kan ikke ta vare på andre hvis du selv er tom."
+        },
+        {
+          heading: "🏃 Fysisk egenomsorg",
+          text: "• Nok søvn (7-9 timer)\n• Regelmessig bevegelse\n• Sunn og variert mat\n• Drikk nok vann\n• Regelmessige helsesjekker\n• Begrens alkohol og koffein\n• Tid ute i frisk luft"
+        },
+        {
+          heading: "🧠 Mental egenomsorg",
+          text: "• Sett grenser for arbeid\n• Ta pauser gjennom dagen\n• Lær noe nytt\n• Begrens skjermtid og sosiale medier\n• Skriv dagbok\n• Praktiser mindfulness\n• Si nei til ting som tapper deg"
+        },
+        {
+          heading: "💜 Emosjonell egenomsorg",
+          text: "• Tillat deg å føle alle følelser\n• Snakk med noen du stoler på\n• Sett grenser i relasjoner\n• Praktiser selvmedfølelse\n• Gjør ting som gir deg glede\n• Unngå folk som tapper deg\n• Feir små seiere"
+        },
+        {
+          heading: "🎯 Lag din egenomsorg-plan",
+          text: "1. Identifiser hva som gir deg energi\n2. Finn ut hva som tapper deg\n3. Planlegg inn små pauser daglig\n4. Sett av tid til hobbyer ukentlig\n5. Lag en \"nød-kit\" for vanskelige dager\n\nEgenomsorg trenger ikke være spa og shopping - det kan være å si nei til en invitasjon eller gå en tur alene."
+        }
       ]
     },
     gratitudePracticeContent: {
       title: "Takknemlighetspraksis",
       sections: [
-        { heading: "📖 Kraften i takknemlighet", text: "Takknemlighet er mer enn å si \"takk\" - det er en måte å se verden på som fokuserer på det gode. Forskning viser at regelmessig takknemlighetspraksis kan:\n\n• Øke lykkenivået\n• Forbedre søvn\n• Styrke relasjoner\n• Redusere stress\n• Forbedre fysisk helse" },
-        { heading: "✍️ Takknemlighetsjournal", text: "Den enkleste praksisen:\n\n1. Hver kveld, skriv ned 3 ting du er takknemlig for\n2. Vær spesifikk - \"den varme koppen kaffe i morges\" fremfor bare \"kaffe\"\n3. Varier - finn nye ting å verdsette\n4. Inkluder både store og små ting\n5. Reflekter over hvorfor du er takknemlig" },
-        { heading: "💡 Andre måter å praktisere", text: "• Send en takkemelding til noen\n• Stopp opp og sett pris på øyeblikket\n• Si høyt hva du setter pris på\n• Ta bilder av ting du er takknemlig for\n• Del takknemlighet med familien ved middag\n• Skriv et takkebrev (du trenger ikke sende det)" },
-        { heading: "🧠 Hvorfor det virker", text: "Hjernen vår har en tendens til å fokusere på det negative - det var nyttig for overlevelse. Takknemlighet trener hjernen til å legge merke til det positive.\n\nJo mer du praktiserer, jo lettere blir det å se det gode - selv på vanskelige dager." },
-        { heading: "⚠️ Vanlige feller", text: "• Å føle at du \"må\" være takknemlig\n• Å bruke takknemlighet til å undertrykke vanskelige følelser\n• Å sammenligne deg med andre som \"har det verre\"\n\nTakknemlighet handler ikke om å ignorere problemer, men om å se hele bildet - både utfordringer og gleder." }
+        {
+          heading: "📖 Kraften i takknemlighet",
+          text: "Takknemlighet er mer enn å si \"takk\" - det er en måte å se verden på som fokuserer på det gode. Forskning viser at regelmessig takknemlighetspraksis kan:\n\n• Øke lykkenivået\n• Forbedre søvn\n• Styrke relasjoner\n• Redusere stress\n• Forbedre fysisk helse"
+        },
+        {
+          heading: "✍️ Takknemlighetsjournal",
+          text: "Den enkleste praksisen:\n\n1. Hver kveld, skriv ned 3 ting du er takknemlig for\n2. Vær spesifikk - \"den varme koppen kaffe i morges\" fremfor bare \"kaffe\"\n3. Varier - finn nye ting å verdsette\n4. Inkluder både store og små ting\n5. Reflekter over hvorfor du er takknemlig"
+        },
+        {
+          heading: "💡 Andre måter å praktisere",
+          text: "• Send en takkemelding til noen\n• Stopp opp og sett pris på øyeblikket\n• Si høyt hva du setter pris på\n• Ta bilder av ting du er takknemlig for\n• Del takknemlighet med familien ved middag\n• Skriv et takkebrev (du trenger ikke sende det)"
+        },
+        {
+          heading: "🧠 Hvorfor det virker",
+          text: "Hjernen vår har en tendens til å fokusere på det negative - det var nyttig for overlevelse. Takknemlighet trener hjernen til å legge merke til det positive.\n\nJo mer du praktiserer, jo lettere blir det å se det gode - selv på vanskelige dager."
+        },
+        {
+          heading: "⚠️ Vanlige feller",
+          text: "• Å føle at du \"må\" være takknemlig\n• Å bruke takknemlighet til å undertrykke vanskelige følelser\n• Å sammenligne deg med andre som \"har det verre\"\n\nTakknemlighet handler ikke om å ignorere problemer, men om å se hele bildet - både utfordringer og gleder."
+        }
       ]
     },
     boundariesContent: {
       title: "Grenser",
       sections: [
-        { heading: "📖 Hva er grenser?", text: "Grenser er de usynlige linjene som definerer hvor du slutter og andre begynner. De beskytter din tid, energi, følelser og velvære.\n\nÅ sette grenser er ikke egoistisk - det er nødvendig for å ta vare på deg selv og ha sunne relasjoner." },
-        { heading: "🔔 Typer grenser", text: "• Fysiske: Personlig rom, berøring, privatliv\n• Emosjonelle: Hva du deler, hvordan folk snakker til deg\n• Tid: Hvor mye tid du gir til andre\n• Mentale: Dine meninger og verdier\n• Materielle: Dine ting og penger\n• Digitale: Tilgjengelighet, sosiale medier" },
-        { heading: "⚠️ Tegn på dårlige grenser", text: "• Du sier ja når du vil si nei\n• Du tar ansvar for andres følelser\n• Du føler deg ofte utnyttet\n• Du overarbeider for å please andre\n• Du deler for mye for raskt\n• Du tolererer respektløs behandling\n• Du føler deg skyldig for å ta vare på deg selv" },
-        { heading: "💪 Slik setter du grenser", text: "1. Kjenn dine egne behov og grenser\n2. Kommuniser tydelig og direkte\n3. Bruk \"jeg\"-setninger: \"Jeg trenger...\"\n4. Vær konsekvent - hold på grensene\n5. Forvent motstand - det er normalt\n6. Husk: \"Nei\" er en fullstendig setning\n\nEksempel: \"Jeg setter pris på at du tenker på meg, men jeg kan ikke ta på meg flere oppgaver nå.\"" },
-        { heading: "🌱 Grenser og selvrespekt", text: "Å sette grenser forteller andre (og deg selv) at du har verdi. Det er en handling av selvrespekt.\n\nMennesker som respekterer deg vil respektere grensene dine. De som ikke gjør det, viser deg hvem de er.\n\nDet blir lettere med øvelse - start med små grenser og bygg derfra." }
+        {
+          heading: "📖 Hva er grenser?",
+          text: "Grenser er de usynlige linjene som definerer hvor du slutter og andre begynner. De beskytter din tid, energi, følelser og velvære.\n\nÅ sette grenser er ikke egoistisk - det er nødvendig for å ta vare på deg selv og ha sunne relasjoner."
+        },
+        {
+          heading: "🔔 Typer grenser",
+          text: "• Fysiske: Personlig rom, berøring, privatliv\n• Emosjonelle: Hva du deler, hvordan folk snakker til deg\n• Tid: Hvor mye tid du gir til andre\n• Mentale: Dine meninger og verdier\n• Materielle: Dine ting og penger\n• Digitale: Tilgjengelighet, sosiale medier"
+        },
+        {
+          heading: "⚠️ Tegn på dårlige grenser",
+          text: "• Du sier ja når du vil si nei\n• Du tar ansvar for andres følelser\n• Du føler deg ofte utnyttet\n• Du overarbeider for å please andre\n• Du deler for mye for raskt\n• Du tolererer respektløs behandling\n• Du føler deg skyldig for å ta vare på deg selv"
+        },
+        {
+          heading: "💪 Slik setter du grenser",
+          text: "1. Kjenn dine egne behov og grenser\n2. Kommuniser tydelig og direkte\n3. Bruk \"jeg\"-setninger: \"Jeg trenger...\"\n4. Vær konsekvent - hold på grensene\n5. Forvent motstand - det er normalt\n6. Husk: \"Nei\" er en fullstendig setning\n\nEksempel: \"Jeg setter pris på at du tenker på meg, men jeg kan ikke ta på meg flere oppgaver nå.\""
+        },
+        {
+          heading: "🌱 Grenser og selvrespekt",
+          text: "Å sette grenser forteller andre (og deg selv) at du har verdi. Det er en handling av selvrespekt.\n\nMennesker som respekterer deg vil respektere grensene dine. De som ikke gjør det, viser deg hvem de er.\n\nDet blir lettere med øvelse - start med små grenser og bygg derfra."
+        }
       ]
     },
     shameContent: {
       title: "Skam",
       sections: [
-        { heading: "Hva er skam?", text: "Skam er en av de mest smertefulle menneskelige følelsene. Mens skyld sier \"jeg gjorde noe galt\", sier skam \"jeg ER galt\".\n\nSkam handler om identitet - følelsen av å være fundamentalt feil, uverdig eller uakseptabel som menneske." },
-        { heading: "Forskjellen på skam og skyld", text: "🔴 SKYLD handler om handling:\n• \"Jeg gjorde noe dumt\"\n• Kan repareres gjennom unnskyldning\n• Motiverer til å gjøre bedre\n\n🟤 SKAM handler om identitet:\n• \"Jeg er dum\"\n• Føles som om hele selvet er defekt\n• Fører ofte til tilbaketrekning" },
-        { heading: "Hvor kommer skam fra?", text: "Skam utvikles ofte i barndommen gjennom:\n\n• Kritikk og nedverdigelse\n• Emosjonell neglekt\n• Mobbing fra jevnaldrende\n• Å bli fortalt at du er \"for mye\" eller \"ikke nok\"\n• Traumer og overgrep\n• Kulturelle og religiøse budskap" },
-        { heading: "Tegn på dyp skam", text: "• Du føler deg fundamentalt annerledes eller feil\n• Du unngår intimitet av frykt for å bli \"avslørt\"\n• Du strever med perfeksjonisme\n• Du kritiserer deg selv konstant\n• Du føler deg uverdig til kjærlighet\n• Du isolerer deg fra andre" },
-        { heading: "Hvordan skam påvirker oss", text: "🔹 Relasjoner: Vanskelig å være sårbar\n🔹 Psykisk helse: Knyttet til depresjon og angst\n🔹 Atferd: Perfeksjonisme eller tilbaketrekning\n🔹 Selvbilde: Forsterker \"ikke god nok\"-følelsen" },
-        { heading: "Hvordan håndtere skam", text: "1️⃣ Gjenkjenn skammen - Navngi følelsen\n2️⃣ Snakk om det - Skam trives i hemmelighet\n3️⃣ Praktiser selvmedfølelse\n4️⃣ Skill handling fra identitet\n5️⃣ Søk støtte - Terapi kan være transformerende" },
-        { heading: "Brené Browns forskning", text: "• Skam er universell - alle føler det\n• Skam trives i hemmelighet og taushet\n• Empati er motgiften mot skam\n• Sårbarhet er nøkkelen til tilhørighet\n\n\"Skam kan ikke overleve å bli snakket om.\" - Brené Brown" },
-        { heading: "Husk dette", text: "Du er IKKE din skam. Følelsen av å være feil betyr ikke at du faktisk ER feil.\n\nSkam er en lært respons, og det som er lært kan avlæres. Med tid og støtte kan skammens grep løsne." }
+        {
+          heading: "Hva er skam?",
+          text: "Skam er en av de mest smertefulle menneskelige følelsene. Mens skyld sier \"jeg gjorde noe galt\", sier skam \"jeg ER galt\".\n\nSkam handler om identitet - følelsen av å være fundamentalt feil, uverdig eller uakseptabel som menneske."
+        },
+        {
+          heading: "Forskjellen på skam og skyld",
+          text: "🔴 SKYLD handler om handling:\n• \"Jeg gjorde noe dumt\"\n• Kan repareres gjennom unnskyldning\n• Motiverer til å gjøre bedre\n\n🟤 SKAM handler om identitet:\n• \"Jeg er dum\"\n• Føles som om hele selvet er defekt\n• Fører ofte til tilbaketrekning"
+        },
+        {
+          heading: "Hvor kommer skam fra?",
+          text: "Skam utvikles ofte i barndommen gjennom:\n\n• Kritikk og nedverdigelse\n• Emosjonell neglekt\n• Mobbing fra jevnaldrende\n• Å bli fortalt at du er \"for mye\" eller \"ikke nok\"\n• Traumer og overgrep\n• Kulturelle og religiøse budskap"
+        },
+        {
+          heading: "Tegn på dyp skam",
+          text: "• Du føler deg fundamentalt annerledes eller feil\n• Du unngår intimitet av frykt for å bli \"avslørt\"\n• Du strever med perfeksjonisme\n• Du kritiserer deg selv konstant\n• Du føler deg uverdig til kjærlighet\n• Du isolerer deg fra andre"
+        },
+        {
+          heading: "Hvordan skam påvirker oss",
+          text: "🔹 Relasjoner: Vanskelig å være sårbar\n🔹 Psykisk helse: Knyttet til depresjon og angst\n🔹 Atferd: Perfeksjonisme eller tilbaketrekning\n🔹 Selvbilde: Forsterker \"ikke god nok\"-følelsen"
+        },
+        {
+          heading: "Hvordan håndtere skam",
+          text: "1️⃣ Gjenkjenn skammen - Navngi følelsen\n2️⃣ Snakk om det - Skam trives i hemmelighet\n3️⃣ Praktiser selvmedfølelse\n4️⃣ Skill handling fra identitet\n5️⃣ Søk støtte - Terapi kan være transformerende"
+        },
+        {
+          heading: "Brené Browns forskning",
+          text: "• Skam er universell - alle føler det\n• Skam trives i hemmelighet og taushet\n• Empati er motgiften mot skam\n• Sårbarhet er nøkkelen til tilhørighet\n\n\"Skam kan ikke overleve å bli snakket om.\" - Brené Brown"
+        },
+        {
+          heading: "Husk dette",
+          text: "Du er IKKE din skam. Følelsen av å være feil betyr ikke at du faktisk ER feil.\n\nSkam er en lært respons, og det som er lært kan avlæres. Med tid og støtte kan skammens grep løsne."
+        }
       ]
     },
-    
     send: "Send",
-    
-    // Notes
     searchEntries: "Søk i innlegg...",
     noMatchingEntries: "Ingen matchende innlegg",
     deleteEntry: "Slett innlegg",
-    confirmDelete: "Er du sikker på at du vil slette dette innlegget?",
-    cancel: "Avbryt",
-    delete: "Slett",
-    
-    // Settings
     profile: "Profil",
     language: "Språk",
     notifications: "Varsler",
@@ -1088,16 +1027,12 @@ export const translations = {
     age: "Alder",
     selectGender: "Velg kjønn",
     enterAge: "Skriv inn alder",
-    male: "Mann",
-    female: "Kvinne",
     other: "Annet",
     preferNotToSay: "Vil ikke si",
     years: "år",
     profileInfo: "Profilinformasjon",
     editProfile: "Rediger profil",
     saveProfile: "Lagre",
-    
-    // Promo codes
     promoCode: "Promokode",
     enterPromoCode: "Skriv inn promokode",
     redeemCode: "Løs inn",
@@ -1122,26 +1057,21 @@ export const translations = {
     inactive: "Inaktiv",
     expiresAt: "Utløper",
     noExpiry: "Ingen utløp",
-    
-    // Admin mode
     adminMode: "Admin-modus",
     adminModeOnHint: "Du ser appen som administrator",
     adminModeOffHint: "Du ser appen som vanlig bruker",
-    
-    // Auth
     login: "Logg inn",
     register: "Registrer",
     email: "E-post",
     password: "Passord",
-    name: "Navn",
     confirmPassword: "Bekreft passord",
     forgotPassword: "Glemt passord?",
     orContinueWith: "Eller fortsett med",
     continueWithGoogle: "Fortsett med Google",
     continueWithApple: "Fortsett med Apple",
     dontHaveAccount: "Har du ikke konto?",
-    alreadyHaveAccount: "Har du allerede konto?",
-    signUp: "Registrer deg",
+    alreadyHaveAccount: "Har du allerede en konto?",
+    signUp: "Opprett konto",
     signIn: "Logg inn",
     welcomeBack: "Velkommen tilbake",
     enterEmail: "Skriv inn e-postadressen din",
@@ -1149,8 +1079,6 @@ export const translations = {
     fillAllFields: "Vennligst fyll ut alle felt",
     loginFailed: "Innlogging feilet",
     googleLoginFailed: "Google-innlogging feilet",
-    
-    // 2FA Authentication
     rememberMe: "Forbli innlogget",
     security: "Sikkerhet",
     twoFactorAuth: "Tofaktorautentisering",
@@ -1172,8 +1100,6 @@ export const translations = {
     biometricEnabled: "Biometrisk innlogging er aktivert",
     enable2FAForBiometric: "Aktiver tofaktorautentisering først for å bruke biometrisk innlogging",
     currentStatus: "Nåværende status",
-    active: "Aktiv",
-    inactive: "Inaktiv",
     loginWithBiometric: "Logg inn med biometri",
     biometricLoginFailed: "Biometrisk innlogging feilet",
     or: "eller",
@@ -1186,17 +1112,8 @@ export const translations = {
     verify: "Bekreft",
     resendCode: "Send ny kode",
     resendCodeIn: "Send ny kode om",
-    
-    // Registration
     createAccount: "Opprett konto",
-    startYourJourney: "Start din reise mot bedre selvforståelse",
     fullName: "Fullt navn",
-    confirmPassword: "Bekreft passord",
-    signUp: "Opprett konto",
-    alreadyHaveAccount: "Har du allerede en konto?",
-    signIn: "Logg inn",
-    
-    // Terms and Privacy
     iAccept: "Jeg godtar",
     termsOfUse: "vilkår for bruk",
     privacyPolicy: "personvernerklæringen",
@@ -1204,8 +1121,6 @@ export const translations = {
     passwordsDoNotMatch: "Passordene stemmer ikke overens",
     passwordTooShort: "Passordet må være minst 6 tegn",
     registrationFailed: "Registrering mislyktes",
-    
-    // Home screen
     goodMorning: "God morgen",
     goodAfternoon: "God ettermiddag",
     goodEvening: "God kveld",
@@ -1218,87 +1133,50 @@ export const translations = {
     startChattingToSeeHistory: "Start en samtale for å se historikken her",
     yesterday: "I går",
     recentReflections: "Siste refleksjoner",
-    seeAll: "Se alle",
     noReflectionsYet: "Ingen refleksjoner ennå",
     startFirstReflection: "Start din første refleksjon for å komme i gang",
     journalSummary: "Din journal",
     reflections: "Refleksjoner",
     goalsCompleted: "Mål fullført",
-    
-    // Goal categories (matching Life areas)
-    work: "Jobb/Karriere",
-    relationships: "Relasjoner",
-    health: "Helse",
-    finances: "Økonomi",
-    social: "Sosialt",
-    hobbies: "Hobbyer/Fritid",
-    spirituality: "Åndelig vekst",
-    personalGrowth: "Personlig utvikling",
-    
-    // Suggested goals section
     suggestedGoals: "Forslag til mål",
     selectSuggestion: "Velg et forslag",
-    
-    // Work goals
     workGoal1: "Fullføre et viktig prosjekt",
     workGoal2: "Lære en ny ferdighet",
     workGoal3: "Forbedre tidsstyring",
     workGoal4: "Søke ny jobb/forfremmelse",
-    
-    // Relationships goals
     relationshipsGoal1: "Tilbringe mer kvalitetstid med partner",
     relationshipsGoal2: "Ringe familie oftere",
     relationshipsGoal3: "Løse en konflikt",
     relationshipsGoal4: "Planlegge en romantisk date",
-    
-    // Health goals
     healthGoal1: "Trene 3 ganger i uken",
     healthGoal2: "Spise sunnere",
     healthGoal3: "Sove 8 timer hver natt",
     healthGoal4: "Gå 10.000 skritt daglig",
-    
-    // Finances goals
     financesGoal1: "Spare X kr per måned",
     financesGoal2: "Lage budsjett",
     financesGoal3: "Betale ned gjeld",
     financesGoal4: "Investere i fremtiden",
-    
-    // Social goals
     socialGoal1: "Møte venner ukentlig",
     socialGoal2: "Delta i en sosial aktivitet",
     socialGoal3: "Bli med i en klubb/gruppe",
     socialGoal4: "Planlegge en sammenkomst",
-    
-    // Hobbies goals
     hobbiesGoal1: "Starte en ny hobby",
     hobbiesGoal2: "Lese en bok i måneden",
     hobbiesGoal3: "Lære å spille et instrument",
     hobbiesGoal4: "Fullføre et kreativt prosjekt",
-    
-    // Spirituality goals
     spiritualityGoal1: "Meditere daglig",
     spiritualityGoal2: "Praktisere takknemlighet",
     spiritualityGoal3: "Tilbringe tid i naturen",
     spiritualityGoal4: "Journalføre refleksjoner",
-    
-    // Personal growth goals
     personalGrowthGoal1: "Lese selvutviklingsbøker",
     personalGrowthGoal2: "Ta et online-kurs",
     personalGrowthGoal3: "Overvinne en frykt",
     personalGrowthGoal4: "Sette og nå et stort mål",
     thisWeek: "Denne uken",
-    reflectionChat: "Chat",
-    dailyEncouragement: "Dagens oppmuntring",
+    reflectionChat: "Refleksjon",
     todaysMood: "Dagens humør",
-    
-    // Life section extra
     reflectOnLifeAreas: "Reflekter over ulike områder av livet ditt",
-    update: "Oppdater",
-    reflect: "Reflekter",
-    save: "Lagre",
     writeFreely: "Skriv fritt om dette området av livet ditt...",
-    
-    // Feedback
     support: "Støtte",
     sendFeedback: "Send tilbakemelding",
     feedbackDescription: "Vi setter pris på din tilbakemelding! Del gjerne tanker, forslag eller problemer du har opplevd.",
@@ -1307,11 +1185,8 @@ export const translations = {
     feedbackThanks: "Takk for din tilbakemelding! Vi leser alle meldinger.",
     feedbackError: "Kunne ikke sende tilbakemelding. Prøv igjen senere.",
     logoutConfirm: "Er du sikker på at du vil logge ut?",
-    
-    // Subscription
     freeTrial: "7 dagers gratis prøveperiode",
     trialEndsIn: "Prøveperioden utløper om",
-    days: "dager",
     monthly: "Månedlig",
     yearly: "Årlig",
     perMonth: "/mnd",
@@ -1323,8 +1198,6 @@ export const translations = {
     subscriptionRequired: "Abonnement påkrevd",
     subscriptionExpired: "Prøveperioden har utløpt",
     unlockAllFeatures: "Lås opp alle funksjoner",
-    
-    // Admin
     admin: "Admin",
     therapistPortal: "Terapeutportal",
     manageTherapists: "Administrer terapeuter",
@@ -1333,35 +1206,24 @@ export const translations = {
     setAvailability: "Angi tilgjengelighet",
     available: "Tilgjengelig",
     unavailable: "Ikke tilgjengelig",
-    
-    // Goal Reminders
     goalReminder: "Påminnelse",
     goalReminderTitle: "Gratulerer med fullført mål!",
     goalReminderMessage: "Det er 3 måneder siden du fullførte dette målet. Hvordan går det nå?",
     stillMaintaining: "Holder det fortsatt",
     needsWork: "Trenger litt arbeid",
     dismiss: "Lukk",
-    
-    // Disclaimer
     disclaimer: "Denne appen erstatter ikke profesjonell terapi. Søk hjelp hvis du trenger det.",
-    
-    // Errors
     errorOccurred: "En feil oppstod",
     tryAgain: "Prøv igjen",
     networkError: "Nettverksfeil. Sjekk tilkoblingen.",
-    
-    // Streak & Statistics (3)
     currentStreak: "Nåværende streak",
     longestStreak: "Lengste streak",
     daysInARow: "dager på rad",
     day: "dag",
-    days: "dager",
     keepItUp: "Fortsett sånn!",
     startStreak: "Reflekter i dag for å starte din streak!",
     weeklyProgress: "Ukentlig fremgang",
     monthlyProgress: "Månedlig fremgang",
-    
-    // Onboarding (4)
     welcomeTitle: "Velkommen til Mindary",
     welcomeSubtitle: "Din digitale dagbok for selvrefleksjon",
     onboardingStep1Title: "Reflekter daglig",
@@ -1372,8 +1234,6 @@ export const translations = {
     onboardingStep3Text: "Vår AI-veileder er her for å hjelpe deg med veiledning og støtte når du trenger det.",
     getStarted: "Kom i gang",
     skipOnboarding: "Hopp over",
-    
-    // About & Help (5)
     aboutApp: "Om appen",
     aboutAppDescription: "Mindary er en digital dagbok designet for å hjelpe deg med selvrefleksjon og mental velvære.",
     help: "Hjelp",
@@ -1384,25 +1244,18 @@ export const translations = {
     version: "Versjon",
     madeWith: "Laget med",
     forYourWellbeing: "for din velvære",
-    
-    // FAQ items
     faqReflectionTitle: "Hvordan skriver jeg en refleksjon?",
     faqReflectionAnswer: "Trykk på 'Start refleksjon' på hjemskjermen og følg de enkle stegene for å dokumentere dine tanker og følelser.",
     faqDataTitle: "Er mine data trygge?",
     faqDataAnswer: "Ja, all din data er kryptert og lagret sikkert. Vi deler aldri din personlige informasjon.",
     faqAITitle: "Hva kan AI-veilederen hjelpe meg med?",
     faqAIAnswer: "AI-veilederen kan gi deg veiledning, foreslå øvelser og hjelpe deg å reflektere over dine tanker. Den erstatter ikke profesjonell terapi.",
-    
-    // Chat improvements (6)
     chatSuggestions: "Forslag",
-    chatSuggestion1: "Hvordan kan jeg håndtere stress?",
-    chatSuggestion2: "Jeg trenger hjelp til å slappe av",
-    chatSuggestion3: "Fortell meg om tankemønstre",
+    chatSuggestion1: "\"Jeg føler meg stresset i dag\"",
+    chatSuggestion2: "\"Kan vi snakke om noe som plager meg?\"",
+    chatSuggestion3: "\"Jeg trenger noen å snakke med\"",
     newConversation: "Ny samtale",
     clearChat: "Tøm chat",
-    chatHistory: "Chathistorikk",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "Hvordan går dagen din?",
     howWasYourDay: "Så fint å se deg igjen!",
     timeToRelax: "Tid for litt ro og refleksjon",
@@ -1416,8 +1269,6 @@ export const translations = {
     dailyQuote8: "Hver refleksjon er et skritt mot selvforståelse.",
     dailyQuote9: "Det er styrke i å anerkjenne hvordan du egentlig har det.",
     dailyQuote10: "Du trenger ikke å ha alle svarene i dag.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Hva heter du?",
     setupNameUsedLocally: "Dette brukes kun lokalt på din enhet",
     setupYourName: "Ditt navn",
@@ -1445,8 +1296,6 @@ export const translations = {
     setupErrorPinMismatch: "PIN-kodene stemmer ikke overens",
     setupErrorSecurityQuestions: "Vennligst fyll ut begge sikkerhetsspørsmålene og svarene",
     setupErrorGeneric: "Kunne ikke opprette kontoen. Prøv igjen.",
-    
-    // === LOCK SCREEN ===
     lockWelcomeBack: "Velkommen tilbake",
     lockEnterPin: "Skriv inn PIN-kode",
     lockForgotPin: "Glemt PIN?",
@@ -1474,12 +1323,10 @@ export const translations = {
     lockPinResetError: "Kunne ikke oppdatere PIN-koden. Prøv igjen.",
     lockRecoverWithQuestionsDesc: "Svar på sikkerhetsspørsmålene dine for å tilbakestille PIN-koden.",
     lockEnterNewPinDesc: "Flott! Nå kan du sette en ny 6-sifret PIN-kode.",
-    
-    // === CHAT SCREEN ===
     chatTitle: "Refleksjonschat",
     chatSubtitle: "Trygt og privat",
     chatPrivacyNotice: "Meldingene dine lagres ikke og slettes når du forlater",
-    chatPlaceholder: "Skriv det som er på hjertet ditt...",
+    chatPlaceholder: "Skriv en melding...",
     chatWelcome: "Hei! 👋 Jeg er her for å lytte og stille refleksjonsspørsmål. Du kan skrive fritt om det som er på hjertet ditt. Alt du skriver her slettes når du forlater chatten - dette er et trygt rom bare for deg.",
     chatDeleteConversation: "Slett samtale",
     chatDeleteConfirm: "Er du sikker på at du vil slette hele samtalen?",
@@ -1487,19 +1334,12 @@ export const translations = {
     chatMessageSavedDesc: "Meldingen er lagret i \"Daglige refleksjoner\".",
     chatSaveError: "Kunne ikke lagre meldingen.",
     chatTyping: "Skriver...",
-    chatPlaceholder: "Skriv en melding...",
     chatOnline: "Online",
     chatOffline: "Frakoblet",
     chatOfflineMessage: "Beklager, jeg kunne ikke koble til akkurat nå. Prøv igjen om litt. 💙",
     chatAuthError: "Du må være logget inn for å chatte. 💙",
-    chatWelcomeAI: "Jeg er Mindary, din samtalepartner. Del det som er på hjertet ditt - jeg er her for å lytte og støtte deg.",
     chatSuggestionTitle: "Du kan for eksempel si:",
-    chatSuggestion1: "\"Jeg føler meg stresset i dag\"",
-    chatSuggestion2: "\"Kan vi snakke om noe som plager meg?\"",
-    chatSuggestion3: "\"Jeg trenger noen å snakke med\"",
     chatDisclaimer: "Mindary er en AI-samtalepartner og erstatter ikke profesjonell hjelp.",
-    
-    // === GUIDED CHAT (Button-based conversation) - kept for backwards compatibility ===
     chatGreeting: "Hei! 👋 Så fint å se deg! Hvordan har du det i dag?",
     chatGreeting2: "Hei der! 🌟 Hyggelig at du er her. Hvordan går det med deg?",
     chatGreeting3: "Velkommen tilbake! 💙 Hvordan føler du deg akkurat nå?",
@@ -1508,24 +1348,16 @@ export const translations = {
     chatWelcomeText: "Dette er et trygt sted for refleksjon og å sjekke inn med deg selv.",
     startChat: "Start samtale",
     startNewChat: "Start ny samtale",
-    reflectionChat: "Refleksjon",
     chatContinueMessage: "Selvfølgelig! Hva vil du snakke om?",
     chatGoodbye: "Ha det bra! 💙 Kom gjerne tilbake når du trenger en prat.",
-    
-    // Mood options - expanded
     moodTerrible: "Forferdelig",
     moodReallyBad: "Veldig dårlig",
     moodNotGood: "Ikke så bra",
     moodABitDown: "Litt nedfor",
-    moodOkay: "Helt greit",
     moodSoSo: "Sånn passe",
-    moodGood: "Bra",
     moodQuiteGood: "Ganske bra",
     moodVeryGood: "Veldig bra",
     moodFantastic: "Fantastisk",
-    moodAmazing: "Helt utrolig",
-    
-    // Mood responses - Very Negative (5 variants)
     moodResponseVeryNegative1: "Jeg er lei for at du har det så vanskelig. 💙 Det tar mot å innrømme det.",
     moodResponseVeryNegative2: "Takk for at du er ærlig med meg. Du fortjener støtte akkurat nå.",
     moodResponseVeryNegative3: "Det høres virkelig tungt ut. 💙 Jeg er glad du valgte å sjekke inn her.",
@@ -1534,8 +1366,6 @@ export const translations = {
     moodFollowUpVeryNegative: "Vil du fortelle mer om hva som gjør at du har det slik?",
     moodFollowUpVeryNegative2: "Hva tror du ligger bak disse følelsene?",
     moodFollowUpVeryNegative3: "Er det noe spesielt som har skjedd?",
-    
-    // Mood responses - Negative (5 variants)
     moodResponseNegative1: "Det høres ut som du har en tung dag. 💙 Det er helt greit å ikke ha det bra.",
     moodResponseNegative2: "Noen dager er bare vanskeligere enn andre. Du gjør så godt du kan.",
     moodResponseNegative3: "Jeg hører deg. 💙 Vanskelige følelser er en del av livet.",
@@ -1544,8 +1374,6 @@ export const translations = {
     moodFollowUpNegative: "Er det noe spesielt som tynger deg?",
     moodFollowUpNegative2: "Hva tror du påvirker humøret ditt mest?",
     moodFollowUpNegative3: "Vil du fortelle litt mer om hva som skjer?",
-    
-    // Mood responses - Neutral (5 variants)
     moodResponseNeutral1: "Helt greit er også helt greit! 🌿 Ikke alle dager trenger å være fantastiske.",
     moodResponseNeutral2: "Noen ganger er \"okay\" akkurat det vi trenger. Balanse er viktig.",
     moodResponseNeutral3: "En stabil dag har også verdi! 🌿 Rolige dager gir rom for refleksjon.",
@@ -1554,8 +1382,6 @@ export const translations = {
     moodFollowUpNeutral: "Er det noe du har lyst til å snakke om?",
     moodFollowUpNeutral2: "Hva kunne gjort dagen din enda bedre?",
     moodFollowUpNeutral3: "Er det noe på hjertet ditt akkurat nå?",
-    
-    // Mood responses - Positive (5 variants)
     moodResponsePositive1: "Så fint å høre! 😊 Det varmer å vite at du har det bra.",
     moodResponsePositive2: "Flott! Gode dager fortjener å bli lagt merke til. 🌟",
     moodResponsePositive3: "Det gleder meg! 😊 Det er viktig å verdsette de gode øyeblikkene.",
@@ -1564,8 +1390,6 @@ export const translations = {
     moodFollowUpPositive: "Hva har bidratt til den gode følelsen?",
     moodFollowUpPositive2: "Hva gjør at du har det så bra i dag?",
     moodFollowUpPositive3: "Hva vil du takke deg selv for i dag?",
-    
-    // Mood responses - Very Positive (5 variants)
     moodResponseVeryPositive1: "Fantastisk! 🎉 Det er herlig å høre at du har det så bra!",
     moodResponseVeryPositive2: "Wow! Det lyser av deg! ✨ Slike dager er verdifulle.",
     moodResponseVeryPositive3: "Så fantastisk! 🎉 Dette er verdt å feire!",
@@ -1574,12 +1398,6 @@ export const translations = {
     moodFollowUpVeryPositive: "Hva gjør denne dagen så spesiell?",
     moodFollowUpVeryPositive2: "Hva er det som får deg til å stråle sånn?",
     moodFollowUpVeryPositive3: "Fortell meg mer om hva som gjør deg så glad!",
-    
-    // Reasons - Negative - expanded
-    moodResponseVeryPositive2: "Wow! Det lyser av deg! ✨ Slike dager er verdifulle.",
-    moodFollowUpVeryPositive: "Hva gjør denne dagen så spesiell?",
-    
-    // Reasons - Negative - expanded
     reasonStress: "Stress og press",
     reasonLonely: "Føler meg ensom",
     reasonAnxiety: "Angst eller bekymring",
@@ -1600,8 +1418,6 @@ export const translations = {
     reasonFuture: "Usikker på fremtiden",
     reasonSelfDoubt: "Tviler på meg selv",
     reasonGeneral: "Bare en dårlig dag",
-    
-    // Options - Neutral - expanded
     optionReflect: "Vil reflektere litt",
     optionGratitude: "Tenke på det positive",
     optionGoals: "Snakke om mål",
@@ -1610,8 +1426,6 @@ export const translations = {
     optionMotivation: "Finne motivasjon",
     optionJustChat: "Bare slappe av her",
     optionEnd: "Det var godt å sjekke inn",
-    
-    // Reasons - Positive - expanded
     positiveReasonPeople: "Gode mennesker rundt meg",
     positiveReasonAchievement: "Fikk til noe bra",
     positiveReasonRest: "Fikk hvilt godt",
@@ -1631,8 +1445,6 @@ export const translations = {
     positiveReasonBreakthrough: "Et gjennombrudd",
     positiveReasonPeace: "Indre ro og fred",
     positiveReasonLife: "Livet er bare bra",
-    
-    // Deeper responses - with multiple variants
     deeperStress: "Stress kan være så utmattende. 💙 Kroppen og sinnet trenger pauser. Hva tror du ville hjulpet deg mest akkurat nå?",
     deeperStress2: "Stress tærer på oss over tid. 💙 Det er viktig å finne måter å lette på trykket. Hva pleier å hjelpe deg?",
     deeperStress3: "Jeg forstår at stress er krevende. 💙 La oss se på hva som kunne lettet byrden din.",
@@ -1678,8 +1490,6 @@ export const translations = {
     deeperReflect: "Refleksjon er viktig for selvforståelse. 💛 Hva vil du tenke over?",
     deeperReflect2: "Å stoppe opp og reflektere gir oss innsikt. 💛 Hva er på hjertet ditt?",
     deeperReflect3: "Tid til refleksjon er en gave til oss selv. 💛 Hva vil du utforske?",
-    
-    // Needs/Help options - expanded
     needRest: "Hvile og ro",
     needTalk: "Noen å snakke med",
     needBreak: "En pause fra det hele",
@@ -1706,8 +1516,6 @@ export const translations = {
     badSleep: "Sover dårlig",
     mentalTired: "Mentalt utslitt",
     bothTired: "Alt på en gang",
-    
-    // People options
     peoplFamily: "Familie",
     peopleFriends: "Venner",
     peoplePartner: "Partner",
@@ -1716,8 +1524,6 @@ export const translations = {
     peoplePets: "Kjæledyr",
     peopleStranger: "En snill fremmed",
     peopleCommunity: "Et fellesskap",
-    
-    // Achievement options - expanded
     achieveWork: "Noe på jobb/skole",
     achievePersonal: "Personlig mål",
     achieveChallenge: "Overvant en utfordring",
@@ -1726,8 +1532,6 @@ export const translations = {
     achieveLearning: "Lærte noe nytt",
     achieveHelping: "Hjalp noen andre",
     achieveCreative: "Skapte noe",
-    
-    // More options for different topics
     helpGrounding: "Grounding-øvelser",
     helpMovement: "Bevege meg",
     helpJournaling: "Skrive ned tankene",
@@ -1787,8 +1591,6 @@ export const translations = {
     reflectMyself: "Meg selv",
     reflectValues: "Mine verdier",
     nothingSpecific: "Bare generelt",
-    
-    // Reflection messages - expanded with multiple variants
     reflectionComfort: "Du fortjener omsorg og støtte. 💙 Husk at det å be om hjelp er en styrke, ikke en svakhet.",
     reflectionComfort2: "Vær snill med deg selv. 💙 Du gjør så godt du kan under vanskelige omstendigheter.",
     reflectionComfort3: "Det er ok å ikke ha alle svarene. 💙 Ta en dag av gangen.",
@@ -1813,15 +1615,11 @@ export const translations = {
     reflectionHope2: "Selv de mørkeste nettene ender med daggry. 💙",
     reflectionHope3: "Du har kommet gjennom vanskelige ting før. 💙 Du kan klare dette også.",
     reflectionHope4: "Det finnes alltid håp, selv når det er vanskelig å se. 💙",
-    
-    // Closing options - expanded
     closingThanks: "Takk, det var godt å prate",
     closingBetter: "Jeg føler meg litt bedre",
     closingHelped: "Dette hjalp",
     closingContinue: "Vil snakke mer",
     closingDifferentTopic: "Vil snakke om noe annet",
-    
-    // Topic selection - NEW
     topicCheckMood: "Sjekke hvordan jeg har det",
     topicStress: "Stress og bekymringer",
     topicRelationships: "Relasjoner og mennesker",
@@ -1833,8 +1631,6 @@ export const translations = {
     topicPositive: "Noe positivt som skjedde",
     topicOther: "Noe annet",
     topicGenericResponse: "Fortell meg mer om det. 💙 Jeg lytter.",
-    
-    // Topic responses - Stress
     topicResponseStress: "La oss snakke om stress. 💙 Hva er det som stresser deg mest akkurat nå?",
     topicResponseStress2: "Stress kan være så tungt. 💙 Fortell meg hva som tynger deg.",
     stressWork: "Jobb eller skole",
@@ -1843,8 +1639,6 @@ export const translations = {
     stressHealth: "Helse",
     stressFuture: "Fremtiden",
     stressEverything: "Alt på en gang",
-    
-    // Topic responses - Relationships
     topicResponseRelationships: "Relasjoner er så viktige for oss. 💙 Hva vil du snakke om?",
     topicResponseRelationships2: "Mennesker betyr mye. 💙 Hva er på hjertet ditt?",
     relFamily: "Familie",
@@ -1853,8 +1647,6 @@ export const translations = {
     relColleagues: "Kolleger",
     relLoneliness: "Ensomhet",
     relConflict: "Konflikter",
-    
-    // Topic responses - Gratitude
     topicResponseGratitude: "Takknemlighet er en superkraft! 💛 Hva setter du pris på akkurat nå?",
     topicResponseGratitude2: "Å fokusere på det gode gjør underverker. 💛 Hva er du takknemlig for?",
     gratPeople: "Mennesker i livet mitt",
@@ -1863,8 +1655,6 @@ export const translations = {
     gratSmall: "De små tingene",
     gratOpportunities: "Mulighetene mine",
     gratNature: "Naturen",
-    
-    // Topic responses - Goals
     topicResponseGoals: "Mål gir oss retning! 💛 Hva jobber du mot?",
     topicResponseGoals2: "Drømmer er viktige. 💛 Fortell meg om målene dine!",
     goalCareerTopic: "Karriere",
@@ -1873,8 +1663,6 @@ export const translations = {
     goalCreativeTopic: "Kreative prosjekter",
     goalRelationshipTopic: "Relasjoner",
     goalFinancialTopic: "Økonomi",
-    
-    // Topic responses - Feelings
     topicResponseFeelings: "Følelser er viktige å utforske. 💙 Hva føler du mest på akkurat nå?",
     topicResponseFeelings2: "Alle følelser har noe å si oss. 💙 Hva kjenner du på?",
     feelAnxious: "Engstelig eller urolig",
@@ -1883,8 +1671,6 @@ export const translations = {
     feelHappy: "Glad eller fornøyd",
     feelConfused: "Forvirret eller usikker",
     feelMixed: "Blandede følelser",
-    
-    // Topic responses - Selfcare
     topicResponseSelfcare: "Selvpleie er så viktig! 💙 Hvordan tar du vare på deg selv?",
     topicResponseSelfcare2: "Du fortjener omsorg. 💙 La oss snakke om selvpleie.",
     selfSleep: "Søvn og hvile",
@@ -1893,8 +1679,6 @@ export const translations = {
     selfHobbies: "Hobbyer og glede",
     selfBoundaries: "Grenser og nei",
     selfRelaxation: "Avslapning",
-    
-    // Topic responses - Positive
     topicResponsePositive: "Så fint at du vil dele noe positivt! 💛 Hva skjedde?",
     topicResponsePositive2: "Gode øyeblikk fortjener oppmerksomhet! 💛 Fortell meg!",
     posAchievement: "Noe jeg fikk til",
@@ -1904,13 +1688,9 @@ export const translations = {
     posSmall: "En liten glede",
     posMilestone: "En milepæl",
     closingRestart: "Start på nytt",
-    
-    // Crisis modal
     crisisTitle: "Du er ikke alene",
     crisisText: "Hvis du har det veldig vanskelig, er det hjelp å få.",
     callHelpline: "Ring Mental Helse: 116 123",
-    
-    // === CRISIS SUPPORT ===
     crisisMessage: "Det høres ut som du har det veldig vanskelig akkurat nå. Det finnes mennesker som ønsker å hjelpe deg.",
     crisisHelpline: "Mental Helse Hjelpetelefonen",
     crisisHelplineNumber: "116 123",
@@ -1922,8 +1702,6 @@ export const translations = {
     crisisBarnetelefon: "Alarmtelefonen for barn: 116 111",
     crisisClose: "Lukk",
     crisisSupportMessage: "Jeg ser at du har det veldig vanskelig akkurat nå. Det er modige av deg å dele dette. Du fortjener hjelp og støtte. Vennligst snakk med noen som kan hjelpe deg. ❤️",
-    
-    // === REFLECTIONS SCREEN ===
     reflectionsTitle: "Daglige refleksjoner",
     reflectionsTab: "Refleksjoner",
     reflectionsSavedTab: "Lagrede",
@@ -1942,12 +1720,8 @@ export const translations = {
     reflectionsFeelings: "Følelser",
     reflectionsThoughts: "Tanker",
     reflectionsAt: "kl.",
-    
-    // === HOME SCREEN ===
     homeDailyReflections: "Daglige refleksjoner",
     homeDailyReflectionsDesc: "Se dine lagrede tanker og innsikter",
-    
-    // === COMMON ===
     commonError: "Feil",
     commonCancel: "Avbryt",
     commonDelete: "Slett",
@@ -1956,8 +1730,6 @@ export const translations = {
     commonBack: "Tilbake",
     commonClose: "Lukk",
     commonOk: "OK",
-    
-    // === SESSION/DAILY REFLECTION SCREEN ===
     sessionMoodQuestion: "På en skala fra 1-10, hvordan har du det i dag?",
     sessionMoodScale: "1 = Veldig dårlig • 10 = Fantastisk",
     sessionMoodDesc1: "Det er helt greit å ha det vanskelig. Du er modig som er her.",
@@ -1997,8 +1769,6 @@ export const translations = {
     sessionExerciseCategoryBody: "🤸 Kroppsøvelse",
     sessionExerciseCategoryEmotional: "💝 Emosjonell",
     sessionExerciseCategoryCreative: "🎨 Kreativ",
-    
-    // === GAMES/QUIZ SCREEN ===
     gamesLoading: "Laster...",
     gamesTitle: "Lek & Lær",
     gamesSubtitle: "Velg en kategori og test kunnskapene dine!",
@@ -2018,8 +1788,6 @@ export const translations = {
     gamesBackToCategories: "Tilbake til kategorier",
     gamesQuestions: "spørsmål",
     gamesPlay: "Spill",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Utseende",
     backgroundImage: "Bakgrunnsbilde",
     selectBackground: "Velg bakgrunn",
@@ -2035,7 +1803,6 @@ export const translations = {
     backgroundMeadow: "Eng",
     backgroundLake: "Innsjø",
     backgroundClouds: "Skyer",
-    security: "Sikkerhet",
     lockApp: "Lås appen",
     privacyMessage: "All data lagres kun lokalt på din enhet. Ingen informasjon sendes til servere.",
     backup: "Sikkerhetskopi",
@@ -2043,26 +1810,8 @@ export const translations = {
     backupSubtext: "Lagre dagboken din i skyen",
     deleteAllData: "Slett all data",
     deleteAllDataConfirm: "Er du sikker på at du vil slette all data? Dette kan ikke angres.",
-    delete: "Slett",
-    years: "år",
     setAge: "Angi alder",
     invalidAge: "Vennligst skriv inn en gyldig alder",
-    enterName: "Skriv inn navn",
-    nameUpdated: "Navnet er oppdatert!",
-    success: "Suksess",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Livsområder",
-    lifeSubtitle: "Hold oversikt over ulike områder i livet ditt",
-    notYetAnswered: "Ikke besvart",
-    edit: "Rediger",
-    relationships: "Relasjoner",
-    finances: "Økonomi",
-    hobbies: "Hobbyer",
-    spirituality: "Åndelig",
-    personalGrowth: "Personlig utvikling",
-    
-    // Life area questions
     lifeStatus: "Status",
     lifeWorkplace: "Hvor jobber du?",
     lifeWorkplacePlaceholder: "Skriv arbeidssted...",
@@ -2071,37 +1820,21 @@ export const translations = {
     lifeFuturePlaceholder: "Beskriv fremtiden din...",
     lifeYes: "Ja",
     lifeNo: "Nei",
-    
-    // Work questions
     workSatisfiedQuestion: "Er du fornøyd med din karrieresituasjon?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Samlivsstatus",
     livingSituationLabel: "Bosituasjon",
     relationSatisfiedQuestion: "Er du fornøyd med dine nære relasjoner?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Fysisk helse",
     healthExerciseLabel: "Treningsvaner",
     healthSleepLabel: "Søvnkvalitet",
-    
-    // Finance questions and labels
     financeSituationLabel: "Økonomisk situasjon",
     financeSavingQuestion: "Sparer du penger regelmessig?",
     financeDebtLabel: "Gjeldssituasjon",
-    
-    // Social questions and labels
     socialFrequencyLabel: "Hvor ofte møter du venner?",
     socialQualityLabel: "Kvalitet på vennskap",
     socialSatisfiedQuestion: "Er du fornøyd med ditt sosiale liv?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Tid til hobbyer",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Åndelig/meningsfull praksis",
-    
-    // Work status options
     workFullTime: "Fast ansatt",
     workPartTime: "Deltidsansatt",
     workFreelance: "Frilanser",
@@ -2110,8 +1843,6 @@ export const translations = {
     workFurloughed: "Permittert",
     workRetired: "Pensjonist",
     workOther: "Annet",
-    
-    // Relationship status options
     relationSingle: "Singel",
     relationInRelationship: "I et forhold",
     relationCohabiting: "Samboer",
@@ -2120,65 +1851,47 @@ export const translations = {
     relationDivorced: "Skilt",
     relationWidowed: "Enke/Enkemann",
     relationComplicated: "Det er komplisert",
-    
-    // Living situation options
     livingAlone: "Bor alene",
     livingPartner: "Bor med partner",
     livingFamily: "Bor med familie",
     livingFriends: "Bor med venner",
     livingParents: "Bor med foreldre",
-    
-    // Health options
     healthVeryGood: "Veldig god",
     healthGood: "God",
     healthMedium: "Middels",
     healthCouldBeBetter: "Kunne vært bedre",
     healthStruggling: "Sliter",
-    
-    // Exercise options
     exerciseDaily: "Trener daglig",
     exerciseMultipleWeek: "Trener flere ganger i uken",
     exerciseWeekly: "Trener ukentlig",
     exerciseSometimes: "Trener av og til",
     exerciseRarely: "Trener sjelden",
     exerciseNever: "Trener ikke",
-    
-    // Sleep options
     sleepVeryWell: "Sover veldig godt",
     sleepWell: "Sover godt",
     sleepOk: "Sover ok",
     sleepBadly: "Sover dårlig",
     sleepStruggling: "Sliter med søvn",
-    
-    // Finance options
     financeVeryGood: "Veldig god",
     financeGood: "God",
     financeStable: "Stabil",
     financeTight: "Stramt",
     financeDifficult: "Vanskelig",
-    
-    // Debt options
     debtNone: "Ingen gjeld",
     debtMortgageOnly: "Kun boliglån",
     debtSome: "Har noe gjeld",
     debtPayingOff: "Jobber med å betale ned",
     debtStruggling: "Sliter med gjeld",
-    
-    // Social frequency options
     socialMultipleWeek: "Flere ganger i uken",
     socialWeekly: "Ukentlig",
     socialFewTimesMonth: "Et par ganger i måneden",
     socialMonthly: "Månedlig",
     socialRarely: "Sjelden",
-    
-    // Friendship quality options
     friendsManyClose: "Har mange nære venner",
     friendsSomeGood: "Har noen gode venner",
     friendsFewGood: "Har få men gode venner",
     friendsWantMore: "Ønsker flere venner",
     friendsLonely: "Føler meg ensom",
-    
-    // Hobby time options
     hobbyLotsTime: "Masse tid",
     hobbyEnoughTime: "Nok tid",
     hobbyMoreTime: "Kunne hatt mer tid",
@@ -2187,8 +1900,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Hva liker du å gjøre på fritiden?",
     hobbyActivitiesPlaceholder: "F.eks. lese, trene, spille...",
     hobbyEnoughTimeQuestion: "Bruker du nok tid på ting du liker?",
-    
-    // Spirituality options
     spiritMeditation: "Meditasjon",
     spiritReligion: "Religion/tro",
     spiritYoga: "Yoga",
@@ -2202,8 +1913,6 @@ export const translations = {
     spiritSometimes: "Av og til",
     spiritRarely: "Sjelden",
     spiritMeaningQuestion: "Føler du at livet har mening?",
-    
-    // Personal growth options
     growthLearningQuestion: "Lærer du nye ting?",
     growthAlways: "Ja, hele tiden",
     growthOften: "Ja, ofte",
@@ -2214,8 +1923,6 @@ export const translations = {
     growthReadingQuestion: "Leser du bøker/artikler for selvutvikling?",
     growthReadRegularly: "Ja, regelmessig",
     growthReadSometimes: "Ja, av og til",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Januar",
     monthJanuaryDesc: "Rolig vintermelodi",
     monthFebruary: "Februar",
@@ -2242,14 +1949,10 @@ export const translations = {
     monthDecemberDesc: "Magisk vintermelodi",
     ambientMusic: "Bakgrunnsmusikk",
     selectTrack: "Velg spor",
-    nowPlaying: "Spiller nå",
-    
-    // === TROPHIES ===
     trophies: "Trofeer",
     trophyEarned: "Trofe opptjent!",
     trophyLocked: "Låst",
     trophyProgress: "Fremgang",
-    // Trophy titles
     trophyFirstGoal: "Første mål",
     trophyFiveGoals: "5 mål",
     trophyTenGoals: "10 mål",
@@ -2306,7 +2009,6 @@ export const translations = {
     trophyFirstSteps: "Første skritt",
     trophyComebackKid: "Tilbake igjen",
     trophyAllRounder: "Allsidig",
-    // Trophy categories
     trophyCatGoals: "Mål",
     trophyCatStreaks: "Serier",
     trophyCatReflections: "Refleksjoner",
@@ -2315,28 +2017,26 @@ export const translations = {
     trophyCatSocial: "Sosialt",
     trophyCatMilestones: "Milepæler",
     trophyCatSpecial: "Spesielle",
-    // Trophy rarities
     rarityCommon: "Vanlig",
     rarityUncommon: "Uvanlig",
     rarityRare: "Sjelden",
     rarityEpic: "Episk",
-    rarityLegendary: "Legendarisk",
+    rarityLegendary: "Legendarisk"
   },
-  
   en: {
     appName: "Mindary",
     home: "Home",
-    today: "Today",
+    today: "Today!",
     life: "Life",
     chat: "Chat",
     myNotes: "My Notes",
     settings: "Settings",
     hi: "Hi",
     howAreYou: "How are you feeling today?",
-    howAreYouToday: "How are you today?",
+    howAreYouToday: "How are you feeling today?",
     howIsYourDayGoing: "How is your day going?",
-    howWasYourDay: "How was your day?",
-    timeToRelax: "Time to relax",
+    howWasYourDay: "So nice to see you again!",
+    timeToRelax: "Time for some peace and reflection",
     startReflection: "Start Reflection",
     recentEntries: "Recent Entries",
     noEntriesYet: "No entries yet",
@@ -2345,19 +2045,15 @@ export const translations = {
     noReflectionsToday: "No reflections today yet",
     noReflectionsYet: "No reflections yet",
     startFirstReflection: "Start your first reflection",
-    
-    // Home
     welcomeMessage: "Your journey starts here",
-    welcomeSubtext: "Remember that every day is a new opportunity to take care of yourself. You're doing a great job reflecting on your thoughts and feelings.",
+    welcomeSubtext: "Remember that every day is a new opportunity to take care of yourself. You're doing a fantastic job reflecting on your thoughts and feelings.",
     dailyEncouragement: "Daily encouragement",
-    journalSummary: "Journal summary",
+    journalSummary: "Your journal",
     diaryEntries: "Diary entries",
     goalsCompleted: "Goals completed",
-    lifeAreas: "Life areas",
-    reflectionChat: "Chat",
+    lifeAreas: "Life Areas",
+    reflectionChat: "Reflection",
     homeDailyReflections: "Daily reflections",
-    
-    // Goals
     myGoals: "My Goals",
     setAndTrackGoals: "Set and track your goals",
     all: "All",
@@ -2367,11 +2063,10 @@ export const translations = {
     startAddingGoals: "Start by adding your first goal to stay motivated!",
     addGoal: "Add goal",
     newGoal: "New goal",
-    goalTitle: "Goal",
-    goalDescription: "Description",
+    goalTitle: "Goal title",
+    goalDescription: "Description (optional)",
     category: "Category",
     duration: "Duration",
-    // Goal categories
     goalCatWork: "Work",
     goalCatRelationships: "Relationships",
     goalCatHealth: "Health",
@@ -2380,7 +2075,6 @@ export const translations = {
     goalCatHobbies: "Hobbies",
     goalCatSpirituality: "Spirituality",
     goalCatPersonalGrowth: "Personal growth",
-    // Goal form
     selectCategory: "Select category",
     suggestions: "Suggestions",
     whatIsYourGoal: "What is your goal?",
@@ -2388,56 +2082,44 @@ export const translations = {
     descriptionOptional: "Description (optional)",
     whyIsThisImportant: "Why is this important to you?",
     selectDuration: "Select duration",
-    // Duration options
     duration1Week: "1 week",
     duration1Month: "1 month",
     duration3Months: "3 months",
     duration6Months: "6 months",
-    // Days display
     daysOver: "days overdue",
     daysLeft: "days left",
-    today: "Today!",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Learn a new skill",
     goalSuggestWorkProject: "Complete an important project",
     goalSuggestWorkBalance: "Improve work-life balance",
     goalSuggestWorkFeedback: "Ask for feedback from colleagues",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Have more quality time with partner",
     goalSuggestRelFamily: "Call family more often",
     goalSuggestRelConflict: "Resolve a conflict",
     goalSuggestRelGratitude: "Express more gratitude",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Exercise 3 times a week",
     goalSuggestHealthSleep: "Sleep 8 hours every night",
     goalSuggestHealthWater: "Drink more water",
     goalSuggestHealthSteps: "Walk 10,000 steps daily",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Save 10% of salary",
     goalSuggestFinBudget: "Create a budget",
     goalSuggestFinDebt: "Pay off debt",
     goalSuggestFinEmergency: "Start an emergency fund",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Meet friends weekly",
     goalSuggestSocActivity: "Join a new activity",
     goalSuggestSocInitiate: "Take initiative for social events",
     goalSuggestSocMeet: "Meet new people",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Learn to play an instrument",
     goalSuggestHobRead: "Read a book a month",
     goalSuggestHobCreative: "Start a creative project",
     goalSuggestHobNew: "Try a new hobby",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Meditate daily",
     goalSuggestSpiNature: "Go to nature weekly",
     goalSuggestSpiGratitude: "Practice gratitude",
     goalSuggestSpiValues: "Reflect on values",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Take a course",
     goalSuggestGrowHabit: "Work on a bad habit",
     goalSuggestGrowDiscipline: "Develop self-discipline",
     goalSuggestGrowBoundaries: "Set clearer boundaries",
-    // Goal UI
     addNewGoal: "Add new goal",
     deleteGoal: "Delete goal",
     confirmDeleteGoal: "Are you sure you want to delete this goal?",
@@ -2445,7 +2127,6 @@ export const translations = {
     delete: "Delete",
     thanks: "Thanks! 🙏",
     checkYourTrophyCollection: "Check your trophy collection!",
-    // Celebration messages
     celebrationFantastic: "Fantastic!",
     celebrationFantasticMsg: "You did it! Completing a goal is no small feat. Take time to celebrate this victory!",
     celebrationBrilliant: "Brilliant!",
@@ -2462,7 +2143,6 @@ export const translations = {
     celebrationBullseyeMsg: "Another goal checked off! Your focus is inspiring. What's the next adventure?",
     celebrationBeautiful: "Beautiful!",
     celebrationBeautifulMsg: "You've proven you can set goals and actually reach them. That's a superpower!",
-    // Category celebration messages
     celebrationWorkMsg1: "Your career is advancing! This will open doors.",
     celebrationWorkMsg2: "Professional growth is a lifelong journey, and you're on the right track!",
     celebrationRelMsg1: "Investing in relationships is the most important thing we can do. Great priority!",
@@ -2481,12 +2161,10 @@ export const translations = {
     celebrationGrowthMsg2: "Working on yourself takes courage. You show you have what it takes!",
     health: "Health",
     personal: "Personal",
-    work: "Work",
+    work: "Work/Career",
     social: "Social",
     creative: "Creative",
     learning: "Learning",
-    
-    // Diary - redesigned
     diary: "Diary",
     writeNewEntry: "Write new entry",
     myDiary: "My Diary",
@@ -2518,9 +2196,6 @@ export const translations = {
     writeHere: "Write here...",
     needInspiration: "Need inspiration?",
     dearDiary: "Dear diary...",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
-    // Colors
     colorBurgundy: "Burgundy",
     colorNavy: "Navy",
     colorBrown: "Brown",
@@ -2555,8 +2230,6 @@ export const translations = {
     colorCharcoal: "Charcoal",
     colorSky: "Sky",
     colorButter: "Butter",
-    
-    // Patterns
     patternNone: "None",
     patternDots: "Dots",
     patternLines: "Lines",
@@ -2576,8 +2249,6 @@ export const translations = {
     patternTriangles: "Triangles",
     patternSquares: "Squares",
     patternSnowflakes: "Snowflakes",
-    
-    // Frames
     frameNone: "No frame",
     frameThin: "Thin",
     frameMedium: "Medium",
@@ -2594,8 +2265,6 @@ export const translations = {
     frameVintage: "Vintage",
     frameRounded: "Rounded",
     frameRoundedThick: "Rounded thick",
-    
-    // Decorations
     decoNone: "None",
     decoLeaf: "Leaf",
     decoFlower: "Flower",
@@ -2646,8 +2315,6 @@ export const translations = {
     decoStarText: "Star",
     decoHeartText: "Heart",
     decoFlowerText: "Flower",
-    
-    // Fonts
     fontDefault: "Default",
     fontSystem: "System",
     fontAmatic: "Amatic",
@@ -2669,29 +2336,21 @@ export const translations = {
     fontEngraver: "Engraver",
     fontDidot: "Didot",
     fontPapyrus: "Papyrus",
-    
-    // Font sizes
     sizeMini: "Mini",
     sizeSmall: "Small",
     sizeMedium: "Medium",
     sizeLarge: "Large",
     sizeExtraLarge: "Extra large",
     sizeMega: "Mega",
-    
-    // Positions
     positionTop: "Top",
     positionCenter: "Center",
     positionBottom: "Bottom",
-    
-    // Moods
     moodAmazing: "Amazing",
     moodHappy: "Happy",
     moodGood: "Good",
     moodOkay: "Okay",
     moodSad: "Sad",
     moodAnxious: "Anxious",
-    
-    // Diary UI labels
     fontType: "Font",
     fontSize: "Font size",
     titlePosition: "Title position",
@@ -2705,19 +2364,15 @@ export const translations = {
     camera: "Camera",
     selectBackgroundColor: "Select background color",
     selectFont: "Select font",
-    
-    // Avatar
     chooseAvatar: "Choose avatar",
     choose: "Choose",
     selectAvatarBelow: "Select an avatar below",
     female: "Female",
     male: "Male",
     neutral: "Neutral",
-    
-    // Profile/Settings
     profile: "Profile",
     myProfile: "My Profile",
-    editProfile: "Edit Profile",
+    editProfile: "Edit profile",
     saveChanges: "Save changes",
     language: "Language",
     notifications: "Notifications",
@@ -2731,7 +2386,6 @@ export const translations = {
     biometricLogin: "Biometric login",
     darkMode: "Dark mode",
     soundEffects: "Sound effects",
-    
     selectFeelings: "Select feelings",
     happy: "Happy",
     sad: "Sad",
@@ -2765,7 +2419,6 @@ export const translations = {
     back: "Back",
     finish: "Finish",
     skip: "Skip",
-    howAreYouToday: "How are you feeling today?",
     howAreYouPlaceholder: "Describe how you're feeling right now...",
     whatDidYouFeel: "What did you feel?",
     selectAllThatApply: "Select all that apply",
@@ -2782,20 +2435,16 @@ export const translations = {
     saveEntry: "Save Entry",
     entrySaved: "Entry saved!",
     summary: "Summary",
-    lifeOverview: "Life Overview",
-    lifeAreas: "Life Areas",
+    lifeOverview: "Life areas",
     updateLifeArea: "Update area",
     lastUpdated: "Last updated",
     update: "Update",
     reflect: "Reflect",
-    notYetAnswered: "Not yet answered",
-    work: "Work/Career",
-    relationships: "Relationships/Family",
-    health: "Health",
+    notYetAnswered: "Not answered yet",
+    relationships: "Relationships",
     finances: "Finances",
-    social: "Social connections",
-    hobbies: "Hobbies/Leisure",
-    spirituality: "Spirituality/Meaning",
+    hobbies: "Hobbies",
+    spirituality: "Spirituality",
     personalGrowth: "Personal growth",
     howIsThisArea: "How is this area of your life right now?",
     chatWithTherapist: "Chat with therapist",
@@ -2804,18 +2453,8 @@ export const translations = {
     aiResponding: "AI responding",
     typeMessage: "Type a message...",
     send: "Send",
-    
-    // Diary
-    diary: "Diary",
-    writeNewEntry: "Write new entry",
-    allYourReflections: "All your reflections",
-    noDiaryEntries: "No entries yet",
-    
-    // Goals
     goals: "Goals",
-    myGoals: "My Goals",
     myBadges: "My Trophies",
-    // Badge titles - OLD (keeping for backwards compatibility)
     badge_first_goal: "First Step",
     badge_streak_7: "7-Day Streak",
     badge_five_goals: "Goal Getter",
@@ -2828,16 +2467,12 @@ export const translations = {
     badge_mental_health_pro: "Mental Health Pro",
     badge_diary_starter: "Diary Starter",
     badge_reflection_master: "Reflection Master",
-    
-    // Trophy system - NEW
-    yourTrophies: "Your Trophies",
+    yourTrophies: "Your trophies",
     earnedTrophies: "Earned Trophies",
-    lockedTrophies: "Locked Trophies",
+    lockedTrophies: "Locked trophies",
     earned: "Earned",
     total: "Total",
     progress: "Progress",
-    
-    // Trophy categories
     trophyCategory_goals: "Goals",
     trophyCategory_streaks: "Streaks",
     trophyCategory_reflections: "Reflections",
@@ -2846,275 +2481,195 @@ export const translations = {
     trophyCategory_social: "Social",
     trophyCategory_milestones: "Milestones",
     trophyCategory_special: "Special",
-    
-    // Rarity levels
     rarity_common: "Common",
     rarity_uncommon: "Uncommon",
     rarity_rare: "Rare",
     rarity_epic: "Epic",
     rarity_legendary: "Legendary",
-    
-    // Goals trophies
     trophy_first_goal_title: "First Step",
     trophy_first_goal_desc: "You set your first goal!",
     trophy_first_goal_howTo: "Create your very first goal",
-    
     trophy_five_goals_title: "Goal Getter",
     trophy_five_goals_desc: "Completed 5 goals",
     trophy_five_goals_howTo: "Complete 5 goals",
-    
     trophy_ten_goals_title: "Ten Times",
     trophy_ten_goals_desc: "Completed 10 goals",
     trophy_ten_goals_howTo: "Complete 10 goals",
-    
     trophy_twenty_goals_title: "The Master",
     trophy_twenty_goals_desc: "Completed 20 goals",
     trophy_twenty_goals_howTo: "Complete 20 goals",
-    
     trophy_fifty_goals_title: "Goal King",
     trophy_fifty_goals_desc: "Completed 50 goals",
     trophy_fifty_goals_howTo: "Complete 50 goals",
-    
     trophy_hundred_goals_title: "The Legend",
     trophy_hundred_goals_desc: "Completed 100 goals",
     trophy_hundred_goals_howTo: "Complete 100 goals",
-    
     trophy_speed_demon_title: "Speed Demon",
     trophy_speed_demon_desc: "Completed a goal in under a day",
     trophy_speed_demon_howTo: "Complete a goal within 24 hours",
-    
     trophy_early_bird_title: "Early Bird",
     trophy_early_bird_desc: "Completed a goal before 8 AM",
     trophy_early_bird_howTo: "Complete a goal early in the morning",
-    
     trophy_night_owl_title: "Night Owl",
     trophy_night_owl_desc: "Completed a goal after midnight",
     trophy_night_owl_howTo: "Complete a goal late at night",
-    
     trophy_perfectionist_title: "Perfectionist",
     trophy_perfectionist_desc: "Completed all goals in a month",
     trophy_perfectionist_howTo: "Complete all your active goals in a calendar month",
-    
-    // Streaks trophies
     trophy_streak_3_title: "Good Start",
     trophy_streak_3_desc: "3 days in a row",
     trophy_streak_3_howTo: "Log activity for 3 consecutive days",
-    
     trophy_streak_7_title: "One Week!",
     trophy_streak_7_desc: "7 days in a row",
     trophy_streak_7_howTo: "Log activity for 7 consecutive days",
-    
     trophy_streak_14_title: "Two Weeks!",
     trophy_streak_14_desc: "14 days in a row",
     trophy_streak_14_howTo: "Log activity for 14 consecutive days",
-    
     trophy_streak_30_title: "One Month!",
     trophy_streak_30_desc: "30 days in a row",
     trophy_streak_30_howTo: "Log activity for 30 consecutive days",
-    
     trophy_streak_60_title: "Two Months!",
     trophy_streak_60_desc: "60 days in a row",
     trophy_streak_60_howTo: "Log activity for 60 consecutive days",
-    
     trophy_streak_90_title: "Quarter Master",
     trophy_streak_90_desc: "90 days in a row",
     trophy_streak_90_howTo: "Log activity for 90 consecutive days",
-    
     trophy_streak_180_title: "Half Year Hero",
     trophy_streak_180_desc: "180 days in a row",
     trophy_streak_180_howTo: "Log activity for 180 consecutive days",
-    
     trophy_streak_365_title: "Year Master",
     trophy_streak_365_desc: "365 days in a row!",
     trophy_streak_365_howTo: "Log activity every day for a full year",
-    
-    // Reflections trophies
     trophy_diary_starter_title: "Diary Starter",
     trophy_diary_starter_desc: "Wrote your first reflection",
     trophy_diary_starter_howTo: "Write your first diary entry",
-    
     trophy_reflection_10_title: "Reflective",
     trophy_reflection_10_desc: "10 reflections written",
     trophy_reflection_10_howTo: "Write 10 diary entries",
-    
     trophy_reflection_50_title: "Diary Author",
     trophy_reflection_50_desc: "50 reflections written",
     trophy_reflection_50_howTo: "Write 50 diary entries",
-    
     trophy_reflection_100_title: "Memoir Master",
     trophy_reflection_100_desc: "100 reflections written",
     trophy_reflection_100_howTo: "Write 100 diary entries",
-    
     trophy_deep_thinker_title: "Deep Thinker",
     trophy_deep_thinker_desc: "Wrote a reflection over 500 words",
     trophy_deep_thinker_howTo: "Write a long and detailed diary entry",
-    
     trophy_emotion_explorer_title: "Emotion Explorer",
     trophy_emotion_explorer_desc: "Explored all emotion categories",
     trophy_emotion_explorer_howTo: "Log reflections with all available emotions",
-    
     trophy_storyteller_title: "Storyteller",
     trophy_storyteller_desc: "Shared 10 meaningful experiences",
     trophy_storyteller_howTo: "Write detailed reflections about your experiences",
-    
     trophy_self_aware_title: "Self Aware",
     trophy_self_aware_desc: "Identified own growth areas",
     trophy_self_aware_howTo: "Reflect on personal growth in multiple entries",
-    
-    // Learning trophies
     trophy_quiz_beginner_title: "Quiz Beginner",
     trophy_quiz_beginner_desc: "Completed your first quiz",
     trophy_quiz_beginner_howTo: "Take your first quiz in the learning game",
-    
     trophy_quiz_10_title: "Quiz Enthusiast",
     trophy_quiz_10_desc: "Completed 10 quizzes",
     trophy_quiz_10_howTo: "Complete 10 quizzes",
-    
     trophy_quiz_50_title: "Quiz Veteran",
     trophy_quiz_50_desc: "Completed 50 quizzes",
     trophy_quiz_50_howTo: "Complete 50 quizzes",
-    
     trophy_quiz_master_title: "Quiz Master",
     trophy_quiz_master_desc: "Mastered all quiz categories",
     trophy_quiz_master_howTo: "Achieve high scores in all categories",
-    
     trophy_perfect_score_title: "Perfect Score",
     trophy_perfect_score_desc: "Got 100% on a quiz",
     trophy_perfect_score_howTo: "Answer all questions correctly in a quiz",
-    
     trophy_knowledge_seeker_title: "Knowledge Seeker",
     trophy_knowledge_seeker_desc: "Explored all learning categories",
     trophy_knowledge_seeker_howTo: "Take quizzes in all available categories",
-    
     trophy_category_master_title: "Category Master",
     trophy_category_master_desc: "Fully mastered a category",
     trophy_category_master_howTo: "Achieve 100% in all questions of a category",
-    
     trophy_scholar_title: "Scholar",
     trophy_scholar_desc: "Completed 100 quizzes with good scores",
     trophy_scholar_howTo: "Complete 100 quizzes with at least 80% correct answers",
-    
-    // Wellness trophies
     trophy_health_starter_title: "Health Focus",
     trophy_health_starter_desc: "Set your first health goal",
     trophy_health_starter_howTo: "Create your first goal in the health category",
-    
     trophy_health_hero_title: "Health Hero",
     trophy_health_hero_desc: "Completed 3 health goals",
     trophy_health_hero_howTo: "Complete 3 goals in the health category",
-    
     trophy_mindful_moment_title: "Mindful Moment",
     trophy_mindful_moment_desc: "Practiced mindfulness",
     trophy_mindful_moment_howTo: "Log a mindfulness or meditation session",
-    
     trophy_zen_master_title: "Zen Master",
     trophy_zen_master_desc: "30 days of mindfulness",
     trophy_zen_master_howTo: "Practice mindfulness for 30 days",
-    
     trophy_sleep_champion_title: "Sleep Champion",
     trophy_sleep_champion_desc: "Improved sleep routines",
     trophy_sleep_champion_howTo: "Achieve good sleep habits over time",
-    
     trophy_energy_boost_title: "Energy Boost",
     trophy_energy_boost_desc: "Increased energy levels",
     trophy_energy_boost_howTo: "Log improved energy over time",
-    
     trophy_balance_keeper_title: "Balance Keeper",
     trophy_balance_keeper_desc: "Maintained good balance",
     trophy_balance_keeper_howTo: "Have active goals in multiple life categories",
-    
     trophy_wellness_warrior_title: "Wellness Warrior",
     trophy_wellness_warrior_desc: "Dedicated to holistic wellness",
     trophy_wellness_warrior_howTo: "Complete 10 health-related goals",
-    
-    // Social trophies
     trophy_social_butterfly_title: "Social Butterfly",
     trophy_social_butterfly_desc: "Active in social goals",
     trophy_social_butterfly_howTo: "Complete 3 social goals",
-    
     trophy_relationship_builder_title: "Relationship Builder",
     trophy_relationship_builder_desc: "Strengthened important relationships",
     trophy_relationship_builder_howTo: "Complete 5 relationship goals",
-    
     trophy_family_first_title: "Family First",
     trophy_family_first_desc: "Prioritized family",
     trophy_family_first_howTo: "Complete family-oriented goals",
-    
     trophy_friend_maker_title: "Friend Maker",
     trophy_friend_maker_desc: "Developed new friendships",
     trophy_friend_maker_howTo: "Set and complete friendship goals",
-    
     trophy_communicator_title: "Communicator",
     trophy_communicator_desc: "Improved communication",
     trophy_communicator_howTo: "Work on communication goals",
-    
     trophy_empathy_expert_title: "Empathy Expert",
     trophy_empathy_expert_desc: "Showed great empathy",
     trophy_empathy_expert_howTo: "Reflect on empathy in your diary",
-    
-    // Milestone trophies
     trophy_one_week_title: "One Week",
     trophy_one_week_desc: "Used the app for one week",
     trophy_one_week_howTo: "Use the app actively for 7 days",
-    
     trophy_one_month_title: "One Month",
     trophy_one_month_desc: "Used the app for one month",
     trophy_one_month_howTo: "Use the app actively for 30 days",
-    
     trophy_three_months_title: "Three Months",
     trophy_three_months_desc: "Used the app for three months",
     trophy_three_months_howTo: "Use the app actively for 90 days",
-    
     trophy_six_months_title: "Six Months",
     trophy_six_months_desc: "Used the app for six months",
     trophy_six_months_howTo: "Use the app actively for 180 days",
-    
     trophy_one_year_title: "One Year!",
     trophy_one_year_desc: "Used the app for a full year",
     trophy_one_year_howTo: "Use the app actively for 365 days",
-    
-    // Special trophies
     trophy_first_steps_title: "First Steps",
     trophy_first_steps_desc: "Started the journey",
     trophy_first_steps_howTo: "Complete the initial onboarding",
-    
     trophy_comeback_kid_title: "Comeback Kid",
     trophy_comeback_kid_desc: "Came back after a break",
     trophy_comeback_kid_howTo: "Return to the app after 14 days",
-    
     trophy_all_rounder_title: "All Rounder",
     trophy_all_rounder_desc: "Mastered all areas",
     trophy_all_rounder_howTo: "Earn at least one trophy in each category",
-    
     setGoals: "Set your goals",
-    addGoal: "Add goal",
-    noGoalsYet: "No goals yet",
     startSettingGoals: "Start setting goals to track your progress",
     goalCompleted: "Completed",
     goalProgress: "Progress",
-    goalCompleted: "Completed",
     tapToOpen: "Tap to open",
     healthGoals: "Health",
     goalCategories: "Category",
-    healthGoals: "Health",
     personalGoals: "Personal",
     workGoals: "Work",
     relationshipsGoals: "Relationships",
     createNewGoal: "Create new goal",
-    goalTitle: "Goal title",
-    goalDescription: "Description (optional)",
     goalDeadline: "Deadline (optional)",
-    deleteGoal: "Delete goal",
-    confirmDelete: "Are you sure you want to delete this goal?",
-    cancel: "Cancel",
-    delete: "Delete",
+    confirmDelete: "Are you sure you want to delete this entry?",
     save: "Save",
-    seeAll: "All",
-    
-    // Photo permissions
+    seeAll: "See all",
     addPhotos: "Add photos",
-    gallery: "Gallery",
-    camera: "Camera",
     photos: "Photos",
     permissionRequired: "Permission required",
     photoPermissionNeeded: "We need access to your photo library to add images to your diary.",
@@ -3122,7 +2677,6 @@ export const translations = {
     cameraPermissionNeeded: "We need camera access to take photos for your diary.",
     cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
     openSettings: "Open Settings",
-    
     goalDuration: "Duration (optional)",
     goalFlexibilityNote: "Remember: You can always adjust or pause your goal. Focus on progress, not perfection!",
     quickOptions: "Quick options",
@@ -3130,13 +2684,9 @@ export const translations = {
     enterDays: "Number of days",
     days: "days",
     customDurationHint: "Enter the number of days you want to work towards this goal",
-    
-    // Badges & Gamification
     yourBadges: "Your Trophies",
     earnedBadges: "Earned Trophies",
     newBadge: "New Trophy!",
-    
-    // Learning Games
     learningGames: "Test Your Knowledge",
     learningGamesDesc: "Test your knowledge with fun quizzes!",
     gamesIntro: "Learn about mental health through fun quizzes! Choose a category and test your knowledge. Your progress is saved automatically.",
@@ -3150,7 +2700,6 @@ export const translations = {
     seeResult: "See result",
     quizComplete: "Quiz complete!",
     youGot: "You got",
-    of: "of",
     correctAnswers: "correct",
     perfectScore: "Fantastic! You've mastered this topic! 🌟",
     greatScore: "Impressive! You have great knowledge! 🎯",
@@ -3159,7 +2708,6 @@ export const translations = {
     totalProgress: "Total progress",
     playAgain: "Play again",
     done: "Done",
-    // Game categories
     gameCategory_concepts_title: "Concepts",
     gameCategory_concepts_desc: "Learn about important mental health concepts",
     gameCategory_patterns_title: "Thought Patterns",
@@ -3174,7 +2722,6 @@ export const translations = {
     gameCategory_relationships_desc: "Understand and improve your relationships",
     gameCategory_shame_title: "Shame",
     gameCategory_shame_desc: "Understand and manage feelings of shame",
-    // New categories matching Understanding section
     gameCategory_selfEsteem_title: "Self-Esteem",
     gameCategory_selfEsteem_desc: "Learn about self-esteem, confidence and shame",
     gameCategory_thoughtPatterns_title: "Thought Patterns",
@@ -3189,34 +2736,19 @@ export const translations = {
     gameCategory_gratitude_desc: "Practice appreciating the good",
     gameCategory_boundaries_title: "Boundaries",
     gameCategory_boundaries_desc: "Learn to set healthy boundaries",
-    
-    // Avatar
-    chooseAvatar: "Choose avatar",
-    choose: "Choose",
-    selectAvatarBelow: "Select an avatar below",
-    female: "Female",
-    male: "Male",
-    neutral: "Neutral",
     markAsComplete: "Mark as complete",
-    deleteGoal: "Delete goal",
-    
-    // Chat - AI only
     aiChat: "AI Guide",
     guidanceAndReflection: "Guidance and reflection",
     notHealthcare: "This is not healthcare but encouragement for reflection and self-help.",
     chatWelcomeAI: "Hi! I'm here to listen and support you with guidance and reflection. Feel free to tell me how you're doing.",
     chatAIFallback: "I understand this is important to you. Can you tell me more?",
     typing: "Typing...",
-    
-    // Crisis support
     crisisResponse: "I hear you, and what you're feeling is important. It sounds like you're going through a really difficult time right now. I would recommend talking to someone who can help:",
     crisisReminder: "You're not alone. Help is available, and it's brave to ask for it.",
     weCarAboutYou: "We care about you",
     crisisModalText: "What you're feeling is important. Please contact one of these helplines to talk to someone who can help.",
     iUnderstand: "I understand",
     importantInfo: "Important information",
-    
-    // Background music
     chooseBackgroundMusic: "Choose background music",
     calmMusicForReflection: "Calm music while you reflect",
     rain: "Rain",
@@ -3233,20 +2765,9 @@ export const translations = {
     meditation: "Meditation",
     stopMusic: "Stop music",
     nowPlaying: "Now playing",
-    
-    // Trophies
     trophyCollection: "Trophy Collection",
     trophiesEarned: "trophies earned",
-    yourTrophies: "Your trophies",
-    lockedTrophies: "Locked trophies",
-    earned: "Earned",
-    
-    // Common
-    save: "Save",
-    cancel: "Cancel",
-    delete: "Delete",
     edit: "Edit",
-    done: "Done",
     close: "Close",
     confirm: "Confirm",
     success: "Success",
@@ -3254,9 +2775,7 @@ export const translations = {
     loading: "Loading...",
     name: "Name",
     enterName: "Enter name",
-    nameUpdated: "Name updated!",
-    
-    // Understanding section
+    nameUpdated: "Name has been updated!",
     understanding: "Understanding",
     learnShort: "Learn",
     learnAboutMentalHealth: "Learn about mental health",
@@ -3270,170 +2789,230 @@ export const translations = {
     readMore: "Read more",
     understandingDisclaimer: "This information is for general knowledge only and does not replace professional advice or treatment.",
     seekHelpIfNeeded: "If you're struggling, don't hesitate to seek professional help. You deserve support.",
-    
-    // Topic Content - English
     selfEsteemContent: {
       title: "Self-esteem",
       sections: [
-        { heading: "What is self-esteem?", text: "Self-esteem is about the fundamental feeling you have about yourself - whether you feel valuable and good enough as a person. It's not the same as self-confidence.\n\nSelf-esteem is the deep feeling of being worthy, regardless of what you do or achieve." },
-        { heading: "The difference between self-esteem and self-confidence", text: "🔹 SELF-ESTEEM is about your inner worth:\n• \"I am good enough as a person\"\n• \"I deserve love and respect\"\n• Is stable and independent of performance\n\n🔹 SELF-CONFIDENCE is about your abilities:\n• \"I can handle this presentation\"\n• \"I'm good at drawing\"\n• Varies from situation to situation" },
-        { heading: "Signs of low self-esteem", text: "• You are constantly critical of yourself\n• You have difficulty accepting compliments\n• You compare yourself negatively to others\n• You avoid challenges for fear of failure\n• You always put others' needs before your own\n• You feel unworthy or \"not good enough\"" },
-        { heading: "Shame and self-esteem", text: "🟤 Shame is closely linked to low self-esteem. While guilt says \"I did something wrong,\" shame says \"I AM wrong.\" Shame is about identity - the feeling of being fundamentally flawed.\n\nShame can come from:\n• Criticism in childhood\n• Bullying or rejection\n• Trauma\n• Perfectionism\n\n💚 Empathy is the antidote to shame. Sharing shame with someone who meets you with understanding reduces its power." },
-        { heading: "How to build self-esteem", text: "1. Talk to yourself as you would to a good friend\n2. Acknowledge your achievements - even the small ones\n3. Accept that you have both strengths and weaknesses\n4. Surround yourself with supportive people\n5. Learn from mistakes instead of judging yourself\n6. Practice saying \"I am good enough\"" },
-        { heading: "Remember this", text: "Your worth as a person is not dependent on achievements, appearance, or others' opinions of you. You are valuable just as you are - with all your strengths and weaknesses.\n\nYou are NOT your shame. Feeling wrong doesn't mean you actually ARE wrong." }
+        {
+          heading: "What is self-esteem?",
+          text: "Self-esteem is about the fundamental feeling you have about yourself - whether you feel valuable and good enough as a person. It's not the same as self-confidence.\n\nSelf-esteem is the deep feeling of being worthy, regardless of what you do or achieve."
+        },
+        {
+          heading: "The difference between self-esteem and self-confidence",
+          text: "🔹 SELF-ESTEEM is about your inner worth:\n• \"I am good enough as a person\"\n• \"I deserve love and respect\"\n• Is stable and independent of performance\n\n🔹 SELF-CONFIDENCE is about your abilities:\n• \"I can handle this presentation\"\n• \"I'm good at drawing\"\n• Varies from situation to situation"
+        },
+        {
+          heading: "Signs of low self-esteem",
+          text: "• You are constantly critical of yourself\n• You have difficulty accepting compliments\n• You compare yourself negatively to others\n• You avoid challenges for fear of failure\n• You always put others' needs before your own\n• You feel unworthy or \"not good enough\""
+        },
+        {
+          heading: "Shame and self-esteem",
+          text: "🟤 Shame is closely linked to low self-esteem. While guilt says \"I did something wrong,\" shame says \"I AM wrong.\" Shame is about identity - the feeling of being fundamentally flawed.\n\nShame can come from:\n• Criticism in childhood\n• Bullying or rejection\n• Trauma\n• Perfectionism\n\n💚 Empathy is the antidote to shame. Sharing shame with someone who meets you with understanding reduces its power."
+        },
+        {
+          heading: "How to build self-esteem",
+          text: "1. Talk to yourself as you would to a good friend\n2. Acknowledge your achievements - even the small ones\n3. Accept that you have both strengths and weaknesses\n4. Surround yourself with supportive people\n5. Learn from mistakes instead of judging yourself\n6. Practice saying \"I am good enough\""
+        },
+        {
+          heading: "Remember this",
+          text: "Your worth as a person is not dependent on achievements, appearance, or others' opinions of you. You are valuable just as you are - with all your strengths and weaknesses.\n\nYou are NOT your shame. Feeling wrong doesn't mean you actually ARE wrong."
+        }
       ]
     },
     copingContent: {
       title: "Coping",
       sections: [
-        { heading: "What is coping?", text: "Coping is about how you handle stress, challenges, and difficult emotions in everyday life. Everyone copes in their own way, and there's no \"right\" way to do it.\n\nGood coping strategies are tools you can use when life gets difficult." },
-        { heading: "Healthy coping strategies", text: "💚 Social support:\n• Talk to someone you trust\n• Ask for help when you need it\n\n💚 Physical activity:\n• A short walk can do wonders\n• Movement releases endorphins\n\n💚 Creative expression:\n• Writing, drawing, music\n• It's about expressing yourself\n\n💚 Self-care:\n• Breathing techniques and mindfulness\n• Time in nature" },
-        { heading: "Unhealthy coping strategies", text: "Some strategies feel good in the moment but make things worse over time:\n\n⚠️ Avoidance - not addressing the problem\n⚠️ Substances - alcohol, medications\n⚠️ Overeating or undereating\n⚠️ Isolating from others\n\nIf you recognize yourself, it's important to seek help." },
-        { heading: "Build your own toolkit", text: "Create a personal list of things that help you:\n\n📝 Write down 5 activities that calm you\n📝 Who can you call when you need to talk?\n📝 What gives you energy?\n📝 Which places make you feel safe?" }
+        {
+          heading: "What is coping?",
+          text: "Coping is about how you handle stress, challenges, and difficult emotions in everyday life. Everyone copes in their own way, and there's no \"right\" way to do it.\n\nGood coping strategies are tools you can use when life gets difficult."
+        },
+        {
+          heading: "Healthy coping strategies",
+          text: "💚 Social support:\n• Talk to someone you trust\n• Ask for help when you need it\n\n💚 Physical activity:\n• A short walk can do wonders\n• Movement releases endorphins\n\n💚 Creative expression:\n• Writing, drawing, music\n• It's about expressing yourself\n\n💚 Self-care:\n• Breathing techniques and mindfulness\n• Time in nature"
+        },
+        {
+          heading: "Unhealthy coping strategies",
+          text: "Some strategies feel good in the moment but make things worse over time:\n\n⚠️ Avoidance - not addressing the problem\n⚠️ Substances - alcohol, medications\n⚠️ Overeating or undereating\n⚠️ Isolating from others\n\nIf you recognize yourself, it's important to seek help."
+        },
+        {
+          heading: "Build your own toolkit",
+          text: "Create a personal list of things that help you:\n\n📝 Write down 5 activities that calm you\n📝 Who can you call when you need to talk?\n📝 What gives you energy?\n📝 Which places make you feel safe?"
+        }
       ]
     },
     thoughtPatternsContent: {
       title: "Thought Patterns",
       sections: [
-        { heading: "What are thought patterns?", text: "Thought patterns are automatic ways you interpret what happens around you. We think thousands of thoughts every day, and many of them happen completely automatically.\n\nSome thought patterns are helpful, while others can be \"thought traps\" that reinforce painful emotions." },
-        { heading: "Common thought traps", text: "🔴 Black-and-white thinking\n\"If I'm not perfect, I'm a failure\"\n\n🔴 Catastrophizing\n\"This is definitely going to go wrong\"\n\n🔴 Mind reading\n\"She didn't smile - she probably doesn't like me\"\n\n🔴 Personalization\n\"It's my fault the mood got bad\"\n\n🔴 \"Should\" statements\n\"I should be able to do this without help\"" },
-        { heading: "How to challenge your thoughts", text: "1️⃣ Identify the thought\nWhat are you thinking right now?\n\n2️⃣ Ask questions\n• Is this fact or my interpretation?\n• What's the evidence for and against?\n• Would I say this to a friend?\n\n3️⃣ Find a more balanced thought\nWhat's a fairer way to see the situation?" },
-        { heading: "Tips", text: "It takes time to change thought patterns - be patient with yourself! Write down your thoughts. It makes them easier to work with." }
+        {
+          heading: "What are thought patterns?",
+          text: "Thought patterns are automatic ways you interpret what happens around you. We think thousands of thoughts every day, and many of them happen completely automatically.\n\nSome thought patterns are helpful, while others can be \"thought traps\" that reinforce painful emotions."
+        },
+        {
+          heading: "Common thought traps",
+          text: "🔴 Black-and-white thinking\n\"If I'm not perfect, I'm a failure\"\n\n🔴 Catastrophizing\n\"This is definitely going to go wrong\"\n\n🔴 Mind reading\n\"She didn't smile - she probably doesn't like me\"\n\n🔴 Personalization\n\"It's my fault the mood got bad\"\n\n🔴 \"Should\" statements\n\"I should be able to do this without help\""
+        },
+        {
+          heading: "How to challenge your thoughts",
+          text: "1️⃣ Identify the thought\nWhat are you thinking right now?\n\n2️⃣ Ask questions\n• Is this fact or my interpretation?\n• What's the evidence for and against?\n• Would I say this to a friend?\n\n3️⃣ Find a more balanced thought\nWhat's a fairer way to see the situation?"
+        },
+        {
+          heading: "Tips",
+          text: "It takes time to change thought patterns - be patient with yourself! Write down your thoughts. It makes them easier to work with."
+        }
       ]
     },
     stressContent: {
       title: "Stress",
       sections: [
-        { heading: "What is stress?", text: "Stress is the body's natural response to demands and pressure. A little stress can actually be good - it helps you stay alert and focused.\n\nThe problem arises when stress becomes too much or lasts too long." },
-        { heading: "Physical signs of stress", text: "• Headaches and tension in neck/shoulders\n• Muscle pain\n• Sleep problems\n• Constant fatigue\n• Stomach problems\n• Rapid heartbeat" },
-        { heading: "Mental signs of stress", text: "• Irritability and short temper\n• Difficulty concentrating\n• Constant worry\n• Feeling overwhelmed\n• Low mood\n• Feeling of losing control" },
-        { heading: "How to handle stress", text: "✓ Identify your stressors\n✓ Prioritize and delegate\n✓ Take breaks\n✓ Move your body\n✓ Breathe deeply\n✓ Say no - it's okay to set boundaries\n✓ Seek support" }
+        {
+          heading: "What is stress?",
+          text: "Stress is the body's natural response to demands and pressure. A little stress can actually be good - it helps you stay alert and focused.\n\nThe problem arises when stress becomes too much or lasts too long."
+        },
+        {
+          heading: "Physical signs of stress",
+          text: "• Headaches and tension in neck/shoulders\n• Muscle pain\n• Sleep problems\n• Constant fatigue\n• Stomach problems\n• Rapid heartbeat"
+        },
+        {
+          heading: "Mental signs of stress",
+          text: "• Irritability and short temper\n• Difficulty concentrating\n• Constant worry\n• Feeling overwhelmed\n• Low mood\n• Feeling of losing control"
+        },
+        {
+          heading: "How to handle stress",
+          text: "✓ Identify your stressors\n✓ Prioritize and delegate\n✓ Take breaks\n✓ Move your body\n✓ Breathe deeply\n✓ Say no - it's okay to set boundaries\n✓ Seek support"
+        }
       ]
     },
     anxietyContent: {
       title: "Anxiety",
       sections: [
-        { heading: "What is anxiety?", text: "Anxiety is the body's natural alarm system. It has helped humans survive for thousands of years.\n\nAnxiety becomes a problem when:\n• It occurs without real threat\n• It's much stronger than the situation warrants\n• It prevents you from daily activities" },
-        { heading: "How anxiety feels in the body", text: "When anxiety kicks in:\n\n• Heart beats faster\n• You breathe faster\n• You sweat\n• Stomach gets upset\n• You tremble\n\nThis is uncomfortable but not dangerous. The body is trying to protect you." },
-        { heading: "Different types of anxiety", text: "• Generalized anxiety - constant worry\n• Social anxiety - fear of others' judgment\n• Panic disorder - sudden, intense attacks\n• Specific phobias - fear of certain things\n• Health anxiety - excessive worry about illness" },
-        { heading: "What can help?", text: "🌬️ Breathing technique (4-7-8):\nBreathe in for 4 seconds, hold for 7, out for 8\n\n🦶 Grounding (5-4-3-2-1):\nSee 5 things, hear 4, feel 3, smell 2, taste 1\n\n💪 Gradual exposure:\nFace what you fear in small steps\n\n🏃 Physical activity:\nBurns stress hormones" }
+        {
+          heading: "What is anxiety?",
+          text: "Anxiety is the body's natural alarm system. It has helped humans survive for thousands of years.\n\nAnxiety becomes a problem when:\n• It occurs without real threat\n• It's much stronger than the situation warrants\n• It prevents you from daily activities"
+        },
+        {
+          heading: "How anxiety feels in the body",
+          text: "When anxiety kicks in:\n\n• Heart beats faster\n• You breathe faster\n• You sweat\n• Stomach gets upset\n• You tremble\n\nThis is uncomfortable but not dangerous. The body is trying to protect you."
+        },
+        {
+          heading: "Different types of anxiety",
+          text: "• Generalized anxiety - constant worry\n• Social anxiety - fear of others' judgment\n• Panic disorder - sudden, intense attacks\n• Specific phobias - fear of certain things\n• Health anxiety - excessive worry about illness"
+        },
+        {
+          heading: "What can help?",
+          text: "🌬️ Breathing technique (4-7-8):\nBreathe in for 4 seconds, hold for 7, out for 8\n\n🦶 Grounding (5-4-3-2-1):\nSee 5 things, hear 4, feel 3, smell 2, taste 1\n\n💪 Gradual exposure:\nFace what you fear in small steps\n\n🏃 Physical activity:\nBurns stress hormones"
+        }
       ]
     },
     depressionContent: {
       title: "Depression",
       sections: [
-        { heading: "What is depression?", text: "Depression is more than being sad or having a bad day. It's a condition that affects how you think, feel, and function.\n\nDepression can range from mild to severe, and can be treated." },
-        { heading: "Common signs of depression", text: "• Persistent sadness or emptiness\n• Lost interest in things you used to enjoy\n• Sleep problems\n• Constant fatigue\n• Concentration difficulties\n• Changed appetite\n• Feelings of worthlessness\n• Thoughts that nothing matters" },
-        { heading: "Important to know", text: "💚 Depression is NOT your fault\nIt's an illness, not a weakness\n\n💚 Depression CAN be treated\nWith the right help, most people get better\n\n💚 You are NOT alone\nMany experience depression\n\n💚 There IS hope" },
-        { heading: "What can help?", text: "• Talk to someone you trust\n• Try to maintain routines\n• Get outside - even a short walk helps\n• Be kind to yourself\n• Avoid alcohol\n• Seek professional help" },
-        { heading: "When should you seek help?", text: "Contact a doctor or psychologist if:\n• Symptoms last more than two weeks\n• You have difficulty functioning\n• You have thoughts of harming yourself\n\nIt's BRAVE to ask for help." }
+        {
+          heading: "What is depression?",
+          text: "Depression is more than being sad or having a bad day. It's a condition that affects how you think, feel, and function.\n\nDepression can range from mild to severe, and can be treated."
+        },
+        {
+          heading: "Common signs of depression",
+          text: "• Persistent sadness or emptiness\n• Lost interest in things you used to enjoy\n• Sleep problems\n• Constant fatigue\n• Concentration difficulties\n• Changed appetite\n• Feelings of worthlessness\n• Thoughts that nothing matters"
+        },
+        {
+          heading: "Important to know",
+          text: "💚 Depression is NOT your fault\nIt's an illness, not a weakness\n\n💚 Depression CAN be treated\nWith the right help, most people get better\n\n💚 You are NOT alone\nMany experience depression\n\n💚 There IS hope"
+        },
+        {
+          heading: "What can help?",
+          text: "• Talk to someone you trust\n• Try to maintain routines\n• Get outside - even a short walk helps\n• Be kind to yourself\n• Avoid alcohol\n• Seek professional help"
+        },
+        {
+          heading: "When should you seek help?",
+          text: "Contact a doctor or psychologist if:\n• Symptoms last more than two weeks\n• You have difficulty functioning\n• You have thoughts of harming yourself\n\nIt's BRAVE to ask for help."
+        }
       ]
     },
     shameContent: {
       title: "Shame",
       sections: [
-        { heading: "What is shame?", text: "Shame is one of the most painful human emotions. While guilt says \"I did something wrong,\" shame says \"I AM wrong.\"\n\nShame is about identity - the feeling of being fundamentally flawed, unworthy, or unacceptable as a person." },
-        { heading: "The difference between shame and guilt", text: "🔴 GUILT is about action:\n• \"I did something stupid\"\n• Can be repaired through apology\n• Motivates doing better\n\n🟤 SHAME is about identity:\n• \"I am stupid\"\n• Feels like the whole self is defective\n• Often leads to withdrawal" },
-        { heading: "Where does shame come from?", text: "Shame often develops in childhood through:\n\n• Criticism and humiliation\n• Emotional neglect\n• Bullying from peers\n• Being told you're \"too much\" or \"not enough\"\n• Trauma and abuse\n• Cultural and religious messages" },
-        { heading: "Signs of deep shame", text: "• You feel fundamentally different or wrong\n• You avoid intimacy for fear of being \"exposed\"\n• You struggle with perfectionism\n• You constantly criticize yourself\n• You feel unworthy of love\n• You isolate from others" },
-        { heading: "How shame affects us", text: "🔹 Relationships: Hard to be vulnerable\n🔹 Mental health: Linked to depression and anxiety\n🔹 Behavior: Perfectionism or withdrawal\n🔹 Self-image: Reinforces \"not good enough\" feeling" },
-        { heading: "How to handle shame", text: "1️⃣ Recognize the shame - Name the feeling\n2️⃣ Talk about it - Shame thrives in secrecy\n3️⃣ Practice self-compassion\n4️⃣ Separate action from identity\n5️⃣ Seek support - Therapy can be transformative" },
-        { heading: "Brené Brown's research", text: "• Shame is universal - everyone feels it\n• Shame thrives in secrecy and silence\n• Empathy is the antidote to shame\n• Vulnerability is the key to belonging\n\n\"Shame cannot survive being spoken.\" - Brené Brown" },
-        { heading: "Remember this", text: "You are NOT your shame. Feeling wrong doesn't mean you actually ARE wrong.\n\nShame is a learned response, and what is learned can be unlearned. With time and support, shame's grip can loosen." }
+        {
+          heading: "What is shame?",
+          text: "Shame is one of the most painful human emotions. While guilt says \"I did something wrong,\" shame says \"I AM wrong.\"\n\nShame is about identity - the feeling of being fundamentally flawed, unworthy, or unacceptable as a person."
+        },
+        {
+          heading: "The difference between shame and guilt",
+          text: "🔴 GUILT is about action:\n• \"I did something stupid\"\n• Can be repaired through apology\n• Motivates doing better\n\n🟤 SHAME is about identity:\n• \"I am stupid\"\n• Feels like the whole self is defective\n• Often leads to withdrawal"
+        },
+        {
+          heading: "Where does shame come from?",
+          text: "Shame often develops in childhood through:\n\n• Criticism and humiliation\n• Emotional neglect\n• Bullying from peers\n• Being told you're \"too much\" or \"not enough\"\n• Trauma and abuse\n• Cultural and religious messages"
+        },
+        {
+          heading: "Signs of deep shame",
+          text: "• You feel fundamentally different or wrong\n• You avoid intimacy for fear of being \"exposed\"\n• You struggle with perfectionism\n• You constantly criticize yourself\n• You feel unworthy of love\n• You isolate from others"
+        },
+        {
+          heading: "How shame affects us",
+          text: "🔹 Relationships: Hard to be vulnerable\n🔹 Mental health: Linked to depression and anxiety\n🔹 Behavior: Perfectionism or withdrawal\n🔹 Self-image: Reinforces \"not good enough\" feeling"
+        },
+        {
+          heading: "How to handle shame",
+          text: "1️⃣ Recognize the shame - Name the feeling\n2️⃣ Talk about it - Shame thrives in secrecy\n3️⃣ Practice self-compassion\n4️⃣ Separate action from identity\n5️⃣ Seek support - Therapy can be transformative"
+        },
+        {
+          heading: "Brené Brown's research",
+          text: "• Shame is universal - everyone feels it\n• Shame thrives in secrecy and silence\n• Empathy is the antidote to shame\n• Vulnerability is the key to belonging\n\n\"Shame cannot survive being spoken.\" - Brené Brown"
+        },
+        {
+          heading: "Remember this",
+          text: "You are NOT your shame. Feeling wrong doesn't mean you actually ARE wrong.\n\nShame is a learned response, and what is learned can be unlearned. With time and support, shame's grip can loosen."
+        }
       ]
     },
-    
-    // Home screen stats
     goodMorning: "Good morning",
     goodAfternoon: "Good afternoon",
     goodEvening: "Good evening",
     totalReflections: "Total reflections",
     reflectionsToday: "Reflections today",
     reflectionsThisWeek: "This week",
-    diaryEntries: "Diary entries",
     chatHistory: "Chat history",
     noChatHistory: "No chat history yet",
     startChattingToSeeHistory: "Start a conversation to see history here",
     yesterday: "Yesterday",
     recentReflections: "Recent reflections",
-    seeAll: "See all",
-    noReflectionsYet: "No reflections yet",
-    startFirstReflection: "Start your first reflection to begin your journey",
-    journalSummary: "Your journal",
     reflections: "Reflections",
-    goalsCompleted: "Goals completed",
-    
-    // Goal categories (matching Life areas)
-    work: "Work/Career",
-    relationships: "Relationships",
-    health: "Health",
-    finances: "Finances",
-    social: "Social",
-    hobbies: "Hobbies/Leisure",
-    spirituality: "Spiritual growth",
-    personalGrowth: "Personal growth",
-    
-    // Suggested goals section
     suggestedGoals: "Suggested goals",
     selectSuggestion: "Select a suggestion",
-    
-    // Work goals
     workGoal1: "Complete an important project",
     workGoal2: "Learn a new skill",
     workGoal3: "Improve time management",
     workGoal4: "Apply for new job/promotion",
-    
-    // Relationships goals
     relationshipsGoal1: "Spend more quality time with partner",
     relationshipsGoal2: "Call family more often",
     relationshipsGoal3: "Resolve a conflict",
     relationshipsGoal4: "Plan a romantic date",
-    
-    // Health goals
     healthGoal1: "Exercise 3 times a week",
     healthGoal2: "Eat healthier",
     healthGoal3: "Sleep 8 hours every night",
     healthGoal4: "Walk 10,000 steps daily",
-    
-    // Finances goals
     financesGoal1: "Save X amount per month",
     financesGoal2: "Create a budget",
     financesGoal3: "Pay off debt",
     financesGoal4: "Invest in the future",
-    
-    // Social goals
     socialGoal1: "Meet friends weekly",
     socialGoal2: "Join a social activity",
     socialGoal3: "Join a club/group",
     socialGoal4: "Plan a gathering",
-    
-    // Hobbies goals
     hobbiesGoal1: "Start a new hobby",
     hobbiesGoal2: "Read a book per month",
     hobbiesGoal3: "Learn to play an instrument",
     hobbiesGoal4: "Complete a creative project",
-    
-    // Spirituality goals
     spiritualityGoal1: "Meditate daily",
     spiritualityGoal2: "Practice gratitude",
     spiritualityGoal3: "Spend time in nature",
     spiritualityGoal4: "Journal reflections",
-    
-    // Personal growth goals
     personalGrowthGoal1: "Read self-improvement books",
     personalGrowthGoal2: "Take an online course",
     personalGrowthGoal3: "Overcome a fear",
     personalGrowthGoal4: "Set and achieve a big goal",
     thisWeek: "This week",
-    
-    // Life section extra
     reflectOnLifeAreas: "Reflect on different areas of your life",
-    update: "Update",
-    reflect: "Reflect",
-    save: "Save",
     writeFreely: "Write freely about this area of your life...",
-    
-    // Feedback
     support: "Support",
     sendFeedback: "Send feedback",
     feedbackDescription: "We appreciate your feedback! Feel free to share thoughts, suggestions, or issues you've experienced.",
@@ -3448,44 +3027,27 @@ export const translations = {
     fillAllFields: "Please fill in all fields",
     loginFailed: "Login failed",
     googleLoginFailed: "Google login failed",
-    howDoYouFeel: "How do you feel?",
     whatHappened: "What happened?",
     whatHappenedPlaceholder: "Describe the situation or event...",
     reflection: "Reflection",
     saving: "Saving...",
-    
     searchEntries: "Search entries...",
-    
-    // Apple Sign-In
     continueWithApple: "Continue with Apple",
     noMatchingEntries: "No matching entries",
     deleteEntry: "Delete entry",
-    confirmDelete: "Are you sure you want to delete this entry?",
-    cancel: "Cancel",
-    delete: "Delete",
-    profile: "Profile",
-    language: "Language",
-    notifications: "Notifications",
     dailyReminder: "Daily reminder",
     reminderTime: "Reminder time",
-    privacy: "Privacy",
     privacyNote: "All data is stored securely and privately",
-    logout: "Log out",
     subscription: "Subscription",
     gender: "Gender",
     age: "Age",
     selectGender: "Select gender",
     enterAge: "Enter age",
-    male: "Male",
-    female: "Female",
     other: "Other",
     preferNotToSay: "Prefer not to say",
     years: "years",
     profileInfo: "Profile information",
-    editProfile: "Edit profile",
     saveProfile: "Save",
-    
-    // Promo codes
     promoCode: "Promo code",
     enterPromoCode: "Enter promo code",
     redeemCode: "Redeem",
@@ -3510,17 +3072,13 @@ export const translations = {
     inactive: "Inactive",
     expiresAt: "Expires",
     noExpiry: "No expiry",
-    
-    // Admin mode
     adminMode: "Admin mode",
     adminModeOnHint: "You see the app as administrator",
     adminModeOffHint: "You see the app as regular user",
-    
     login: "Log in",
     register: "Register",
     email: "Email",
     password: "Password",
-    name: "Name",
     confirmPassword: "Confirm password",
     forgotPassword: "Forgot password?",
     orContinueWith: "Or continue with",
@@ -3531,7 +3089,6 @@ export const translations = {
     signIn: "Sign in",
     freeTrial: "7 days free trial",
     trialEndsIn: "Trial ends in",
-    days: "days",
     monthly: "Monthly",
     yearly: "Yearly",
     perMonth: "/month",
@@ -3555,8 +3112,6 @@ export const translations = {
     errorOccurred: "An error occurred",
     tryAgain: "Try again",
     networkError: "Network error. Check your connection.",
-    
-    // Streak & Statistics (3)
     currentStreak: "Current streak",
     longestStreak: "Longest streak",
     daysInARow: "days in a row",
@@ -3565,8 +3120,6 @@ export const translations = {
     startStreak: "Reflect today to start your streak!",
     weeklyProgress: "Weekly progress",
     monthlyProgress: "Monthly progress",
-    
-    // Onboarding (4)
     welcomeTitle: "Welcome to Therapy Diary",
     welcomeSubtitle: "Your digital diary for self-reflection",
     onboardingStep1Title: "Reflect daily",
@@ -3577,8 +3130,6 @@ export const translations = {
     onboardingStep3Text: "Our AI guide is here to help you with guidance and support when you need it.",
     getStarted: "Get started",
     skipOnboarding: "Skip",
-    
-    // About & Help (5)
     aboutApp: "About the app",
     aboutAppDescription: "Therapy Diary is a digital diary designed to help you with self-reflection and mental well-being.",
     help: "Help",
@@ -3589,28 +3140,18 @@ export const translations = {
     version: "Version",
     madeWith: "Made with",
     forYourWellbeing: "for your well-being",
-    
-    // FAQ items
     faqReflectionTitle: "How do I write a reflection?",
     faqReflectionAnswer: "Tap 'Start reflection' on the home screen and follow the simple steps to document your thoughts and feelings.",
     faqDataTitle: "Is my data safe?",
     faqDataAnswer: "Yes, all your data is encrypted and stored securely. We never share your personal information.",
     faqAITitle: "What can the AI guide help me with?",
     faqAIAnswer: "The AI guide can provide guidance, suggest exercises, and help you reflect on your thoughts. It does not replace professional therapy.",
-    
-    // Chat improvements (6)
     chatSuggestions: "Suggestions",
     chatSuggestion1: "How can I manage stress?",
     chatSuggestion2: "I need help relaxing",
     chatSuggestion3: "Tell me about thought patterns",
     newConversation: "New conversation",
     clearChat: "Clear chat",
-    chatHistory: "Chat history",
-    
-    // Dynamic home screen content
-    howIsYourDayGoing: "How is your day going?",
-    howWasYourDay: "So nice to see you again!",
-    timeToRelax: "Time for some peace and reflection",
     dailyQuote1: "Every day is a new opportunity to take care of yourself.",
     dailyQuote2: "You are stronger than you think, and you deserve care.",
     dailyQuote3: "Small steps forward are still progress.",
@@ -3621,8 +3162,6 @@ export const translations = {
     dailyQuote8: "Every reflection is a step towards self-understanding.",
     dailyQuote9: "There is strength in acknowledging how you really feel.",
     dailyQuote10: "You don't need to have all the answers today.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "What is your name?",
     setupNameUsedLocally: "This is only used locally on your device",
     setupYourName: "Your name",
@@ -3650,8 +3189,6 @@ export const translations = {
     setupErrorPinMismatch: "PIN codes do not match",
     setupErrorSecurityQuestions: "Please fill in both security questions and answers",
     setupErrorGeneric: "Could not create account. Please try again.",
-    
-    // === LOCK SCREEN ===
     lockWelcomeBack: "Welcome back",
     lockEnterPin: "Enter PIN code",
     lockForgotPin: "Forgot PIN?",
@@ -3677,8 +3214,6 @@ export const translations = {
     lockResetApp: "Reset app",
     lockReset: "Reset",
     lockPinResetError: "Could not update PIN code. Please try again.",
-    
-    // === CHAT SCREEN ===
     chatTitle: "Reflection Chat",
     chatSubtitle: "Safe and private",
     chatPrivacyNotice: "Your messages are not saved and are deleted when you leave",
@@ -3690,8 +3225,6 @@ export const translations = {
     chatMessageSavedDesc: "The message has been saved to \"Daily reflections\".",
     chatSaveError: "Could not save the message.",
     chatTyping: "Typing...",
-    
-    // === GUIDED CHAT (Button-based conversation) ===
     chatGreeting: "Hi! 👋 So nice to see you! How are you feeling today?",
     chatWelcomeTitle: "Hey there! 👋",
     chatWelcomeText: "This is a safe space for reflection and checking in with yourself.",
@@ -3699,45 +3232,28 @@ export const translations = {
     chatDisclaimer: "Mindary is an AI conversation partner and does not replace professional help.",
     startChat: "Start conversation",
     startNewChat: "Start new conversation",
-    reflectionChat: "Reflection",
     chatContinueMessage: "Of course! What would you like to talk about?",
     chatGoodbye: "Take care! 💙 Feel free to come back whenever you need a chat.",
-    
-    // Mood options
     moodTerrible: "Terrible",
     moodNotGood: "Not so good",
-    moodOkay: "Okay",
-    moodGood: "Good",
     moodQuiteGood: "Pretty good",
     moodVeryGood: "Very good",
     moodFantastic: "Fantastic",
-    
-    // Mood responses - Very Negative
     moodResponseVeryNegative1: "I'm sorry you're having such a hard time. 💙 It takes courage to admit it.",
     moodResponseVeryNegative2: "Thank you for being honest with me. You deserve support right now.",
     moodFollowUpVeryNegative: "Would you like to tell me more about what's making you feel this way?",
-    
-    // Mood responses - Negative
     moodResponseNegative1: "It sounds like you're having a tough day. 💙 It's okay not to be okay.",
     moodResponseNegative2: "Some days are just harder than others. You're doing the best you can.",
     moodFollowUpNegative: "Is there something specific weighing on you?",
-    
-    // Mood responses - Neutral
     moodResponseNeutral1: "Okay is also okay! 🌿 Not every day needs to be amazing.",
     moodResponseNeutral2: "Sometimes \"okay\" is exactly what we need. Balance is important.",
     moodFollowUpNeutral: "Is there anything you'd like to talk about?",
-    
-    // Mood responses - Positive
     moodResponsePositive1: "So nice to hear! 😊 It warms my heart to know you're doing well.",
     moodResponsePositive2: "Great! Good days deserve to be noticed. 🌟",
     moodFollowUpPositive: "What has contributed to this good feeling?",
-    
-    // Mood responses - Very Positive
     moodResponseVeryPositive1: "Fantastic! 🎉 It's wonderful to hear you're doing so well!",
     moodResponseVeryPositive2: "Wow! You're glowing! ✨ Days like these are precious.",
     moodFollowUpVeryPositive: "What makes this day so special?",
-    
-    // Reasons - Negative
     reasonStress: "Stress and pressure",
     reasonLonely: "Feeling lonely",
     reasonAnxiety: "Anxiety or worry",
@@ -3750,15 +3266,11 @@ export const translations = {
     reasonHealth: "Health",
     reasonSleep: "Poor sleep",
     reasonGeneral: "Just a bad day",
-    
-    // Options - Neutral
     optionReflect: "Want to reflect a bit",
     optionGratitude: "Think about positives",
     optionGoals: "Talk about goals",
     optionJustChat: "Just relax here",
     optionEnd: "It was nice to check in",
-    
-    // Reasons - Positive
     positiveReasonPeople: "Good people around me",
     positiveReasonAchievement: "Accomplished something good",
     positiveReasonRest: "Got good rest",
@@ -3769,8 +3281,6 @@ export const translations = {
     positiveReasonSuccess: "Achieved a goal",
     positiveReasonGrateful: "Feeling grateful",
     positiveReasonLife: "Life is just good",
-    
-    // Deeper responses
     deeperStress: "Stress can be so exhausting. 💙 Your body and mind need breaks. What do you think would help you most right now?",
     deeperLonely: "Loneliness is one of the heaviest feelings. 💙 You deserve to feel belonging. Is there someone you could reach out to?",
     deeperAnxiety: "Anxiety can feel overwhelming. 💙 Remember you've gotten through difficult things before. What usually helps when you're anxious?",
@@ -3778,8 +3288,6 @@ export const translations = {
     deeperTired: "Exhaustion affects everything - mood, thoughts, energy. 💙 Your body is telling you something important. Are you getting enough rest?",
     deeperPeople: "Good relationships are some of the most important things we have! 💛 Who made your day better?",
     deeperAchievement: "So great that you accomplished something! 🎉 It's important to celebrate your progress. What did you master?",
-    
-    // Needs/Help options
     needRest: "Rest and peace",
     needTalk: "Someone to talk to",
     needBreak: "A break from everything",
@@ -3799,37 +3307,24 @@ export const translations = {
     badSleep: "Sleeping poorly",
     mentalTired: "Mentally exhausted",
     bothTired: "All of the above",
-    
-    // People options
     peoplFamily: "Family",
     peopleFriends: "Friends",
     peoplePartner: "Partner",
     peopleColleagues: "Colleagues",
-    
-    // Achievement options
     achieveWork: "Something at work/school",
     achievePersonal: "Personal goal",
     achieveChallenge: "Overcame a challenge",
     achieveSmall: "A small victory",
-    
-    // Reflection messages
     reflectionComfort: "You deserve care and support. 💙 Remember that asking for help is a strength, not a weakness.",
     reflectionEncouragement: "You're doing the best you can, and that's enough. 💙 One day at a time.",
     reflectionGratitude: "Noticing the good in life is a superpower. 💛 Thank you for sharing that with me!",
     reflectionClosing: "Thank you for this conversation. 💙 Remember you can always come back here to check in with yourself.",
-    
-    // Closing options
     closingThanks: "Thanks, it was nice to talk",
     closingContinue: "Want to talk more",
     closingRestart: "Start over",
-    
-    // Crisis modal
     crisisTitle: "You are not alone",
     crisisText: "If you're struggling, help is available.",
     callHelpline: "Call Mental Health: 116 123",
-    
-    // === CRISIS SUPPORT ===
-    crisisTitle: "You are not alone",
     crisisMessage: "It sounds like you're having a very difficult time right now. There are people who want to help you.",
     crisisHelpline: "Mental Health Helpline",
     crisisHelplineNumber: "116 123",
@@ -3841,8 +3336,6 @@ export const translations = {
     crisisBarnetelefon: "Children's helpline: 116 111",
     crisisClose: "Close",
     crisisSupportMessage: "I see you're having a very difficult time right now. It's brave of you to share this. You deserve help and support. Please talk to someone who can help you. ❤️",
-    
-    // === REFLECTIONS SCREEN ===
     reflectionsTitle: "Daily reflections",
     reflectionsTab: "Reflections",
     reflectionsSavedTab: "Saved",
@@ -3861,12 +3354,7 @@ export const translations = {
     reflectionsFeelings: "Feelings",
     reflectionsThoughts: "Thoughts",
     reflectionsAt: "at",
-    
-    // === HOME SCREEN ===
-    homeDailyReflections: "Daily reflections",
     homeDailyReflectionsDesc: "View your saved thoughts and insights",
-    
-    // === COMMON ===
     commonError: "Error",
     commonCancel: "Cancel",
     commonDelete: "Delete",
@@ -3875,8 +3363,6 @@ export const translations = {
     commonBack: "Back",
     commonClose: "Close",
     commonOk: "OK",
-    
-    // === SESSION/DAILY REFLECTION SCREEN ===
     sessionMoodQuestion: "On a scale of 1-10, how are you feeling today?",
     sessionMoodScale: "1 = Very bad • 10 = Fantastic",
     sessionMoodDesc1: "It's okay to have a hard time. You're brave for being here.",
@@ -3916,8 +3402,6 @@ export const translations = {
     sessionExerciseCategoryBody: "🤸 Body exercise",
     sessionExerciseCategoryEmotional: "💝 Emotional",
     sessionExerciseCategoryCreative: "🎨 Creative",
-    
-    // === GAMES/QUIZ SCREEN ===
     gamesLoading: "Loading...",
     gamesTitle: "Play & Learn",
     gamesSubtitle: "Choose a category and test your knowledge!",
@@ -3937,8 +3421,6 @@ export const translations = {
     gamesBackToCategories: "Back to categories",
     gamesQuestions: "questions",
     gamesPlay: "Play",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Appearance",
     backgroundImage: "Background image",
     selectBackground: "Select background",
@@ -3954,34 +3436,15 @@ export const translations = {
     backgroundMeadow: "Meadow",
     backgroundLake: "Lake",
     backgroundClouds: "Clouds",
-    security: "Security",
     lockApp: "Lock app",
     privacyMessage: "All data is stored only locally on your device. No information is sent to servers.",
-    backup: "Backup",
     backupRestore: "Backup & Restore",
     backupSubtext: "Save your diary to the cloud",
     deleteAllData: "Delete all data",
     deleteAllDataConfirm: "Are you sure you want to delete all data? This cannot be undone.",
-    delete: "Delete",
-    years: "years",
     setAge: "Set age",
     invalidAge: "Please enter a valid age",
-    enterName: "Enter name",
-    nameUpdated: "Name has been updated!",
-    success: "Success",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Life areas",
     lifeSubtitle: "Keep track of different areas in your life",
-    notYetAnswered: "Not answered yet",
-    edit: "Edit",
-    relationships: "Relationships",
-    finances: "Finances",
-    hobbies: "Hobbies",
-    spirituality: "Spirituality",
-    personalGrowth: "Personal growth",
-    
-    // Life area questions
     lifeStatus: "Status",
     lifeWorkplace: "Where do you work?",
     lifeWorkplacePlaceholder: "Enter workplace...",
@@ -3990,37 +3453,21 @@ export const translations = {
     lifeFuturePlaceholder: "Describe your future...",
     lifeYes: "Yes",
     lifeNo: "No",
-    
-    // Work questions
     workSatisfiedQuestion: "Are you satisfied with your career situation?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Relationship status",
     livingSituationLabel: "Living situation",
     relationSatisfiedQuestion: "Are you satisfied with your close relationships?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Physical health",
     healthExerciseLabel: "Exercise habits",
     healthSleepLabel: "Sleep quality",
-    
-    // Finance questions and labels
     financeSituationLabel: "Financial situation",
     financeSavingQuestion: "Do you save money regularly?",
     financeDebtLabel: "Debt situation",
-    
-    // Social questions and labels
     socialFrequencyLabel: "How often do you meet friends?",
     socialQualityLabel: "Quality of friendships",
     socialSatisfiedQuestion: "Are you satisfied with your social life?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Time for hobbies",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Spiritual/meaningful practice",
-    
-    // Work status options
     workFullTime: "Full-time employed",
     workPartTime: "Part-time employed",
     workFreelance: "Freelancer",
@@ -4029,8 +3476,6 @@ export const translations = {
     workFurloughed: "Furloughed",
     workRetired: "Retired",
     workOther: "Other",
-    
-    // Relationship status options
     relationSingle: "Single",
     relationInRelationship: "In a relationship",
     relationCohabiting: "Cohabiting",
@@ -4039,65 +3484,47 @@ export const translations = {
     relationDivorced: "Divorced",
     relationWidowed: "Widowed",
     relationComplicated: "It's complicated",
-    
-    // Living situation options
     livingAlone: "Live alone",
     livingPartner: "Live with partner",
     livingFamily: "Live with family",
     livingFriends: "Live with friends",
     livingParents: "Live with parents",
-    
-    // Health options
     healthVeryGood: "Very good",
     healthGood: "Good",
     healthMedium: "Medium",
     healthCouldBeBetter: "Could be better",
     healthStruggling: "Struggling",
-    
-    // Exercise options
     exerciseDaily: "Exercise daily",
     exerciseMultipleWeek: "Exercise multiple times a week",
     exerciseWeekly: "Exercise weekly",
     exerciseSometimes: "Exercise sometimes",
     exerciseRarely: "Exercise rarely",
     exerciseNever: "Don't exercise",
-    
-    // Sleep options
     sleepVeryWell: "Sleep very well",
     sleepWell: "Sleep well",
     sleepOk: "Sleep ok",
     sleepBadly: "Sleep badly",
     sleepStruggling: "Struggling with sleep",
-    
-    // Finance options
     financeVeryGood: "Very good",
     financeGood: "Good",
     financeStable: "Stable",
     financeTight: "Tight",
     financeDifficult: "Difficult",
-    
-    // Debt options
     debtNone: "No debt",
     debtMortgageOnly: "Mortgage only",
     debtSome: "Some debt",
     debtPayingOff: "Paying off debt",
     debtStruggling: "Struggling with debt",
-    
-    // Social frequency options
     socialMultipleWeek: "Multiple times a week",
     socialWeekly: "Weekly",
     socialFewTimesMonth: "A few times a month",
     socialMonthly: "Monthly",
     socialRarely: "Rarely",
-    
-    // Friendship quality options
     friendsManyClose: "Many close friends",
     friendsSomeGood: "Some good friends",
     friendsFewGood: "Few but good friends",
     friendsWantMore: "Want more friends",
     friendsLonely: "Feel lonely",
-    
-    // Hobby time options
     hobbyLotsTime: "Lots of time",
     hobbyEnoughTime: "Enough time",
     hobbyMoreTime: "Could have more time",
@@ -4106,8 +3533,6 @@ export const translations = {
     hobbyActivitiesQuestion: "What do you like to do in your free time?",
     hobbyActivitiesPlaceholder: "E.g. reading, exercising, gaming...",
     hobbyEnoughTimeQuestion: "Do you spend enough time on things you enjoy?",
-    
-    // Spirituality options
     spiritMeditation: "Meditation",
     spiritReligion: "Religion/faith",
     spiritYoga: "Yoga",
@@ -4121,8 +3546,6 @@ export const translations = {
     spiritSometimes: "Sometimes",
     spiritRarely: "Rarely",
     spiritMeaningQuestion: "Do you feel that life has meaning?",
-    
-    // Personal growth options
     growthLearningQuestion: "Are you learning new things?",
     growthAlways: "Yes, all the time",
     growthOften: "Yes, often",
@@ -4133,19 +3556,7 @@ export const translations = {
     growthReadingQuestion: "Do you read books/articles for self-improvement?",
     growthReadRegularly: "Yes, regularly",
     growthReadSometimes: "Yes, sometimes",
-    
-    // Home screen
-    dailyEncouragement: "Daily encouragement",
-    welcomeMessage: "Your journey starts here",
-    welcomeSubtext: "Remember that every day is a new opportunity to take care of yourself. You're doing a fantastic job reflecting on your thoughts and feelings.",
-    recentReflections: "Recent reflections",
-    noReflectionsYet: "No reflections yet",
-    startFirstReflection: "Start your first reflection",
     reflectionsTotal: "Total reflections",
-    thisWeek: "This week",
-    seeAll: "See all",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "January",
     monthJanuaryDesc: "Calm winter melody",
     monthFebruary: "February",
@@ -4172,9 +3583,6 @@ export const translations = {
     monthDecemberDesc: "Magical winter melody",
     ambientMusic: "Background Music",
     selectTrack: "Select track",
-    nowPlaying: "Now playing",
-    
-    // === TROPHIES ===
     trophies: "Trophies",
     trophyEarned: "Trophy earned!",
     trophyLocked: "Locked",
@@ -4247,9 +3655,8 @@ export const translations = {
     rarityUncommon: "Uncommon",
     rarityRare: "Rare",
     rarityEpic: "Epic",
-    rarityLegendary: "Legendary",
+    rarityLegendary: "Legendary"
   },
-  
   de: {
     appName: "Therapietagebuch",
     home: "Startseite",
@@ -4314,7 +3721,7 @@ export const translations = {
     saveEntry: "Eintrag speichern",
     entrySaved: "Eintrag gespeichert!",
     summary: "Zusammenfassung",
-    lifeOverview: "Lebensübersicht",
+    lifeOverview: "Lebensbereiche",
     lifeAreas: "Lebensbereiche",
     updateLifeArea: "Bereich aktualisieren",
     lastUpdated: "Zuletzt aktualisiert",
@@ -4322,12 +3729,12 @@ export const translations = {
     reflect: "Reflektieren",
     notYetAnswered: "Noch nicht beantwortet",
     work: "Arbeit/Karriere",
-    relationships: "Beziehungen/Familie",
+    relationships: "Beziehungen",
     health: "Gesundheit",
     finances: "Finanzen",
-    social: "Soziale Kontakte",
-    hobbies: "Hobbys/Freizeit",
-    spirituality: "Spiritualität/Sinn",
+    social: "Soziales",
+    hobbies: "Hobbys",
+    spirituality: "Spiritualität",
     personalGrowth: "Persönliche Entwicklung",
     howIsThisArea: "Wie ist es mit diesem Lebensbereich gerade?",
     chatWithTherapist: "Chat mit Therapeut",
@@ -4390,8 +3797,6 @@ export const translations = {
     errorOccurred: "Ein Fehler ist aufgetreten",
     tryAgain: "Erneut versuchen",
     networkError: "Netzwerkfehler.",
-    
-    // Additional keys for German
     diary: "Tagebuch",
     writeNewEntry: "Neuen Eintrag schreiben",
     allYourReflections: "Alle deine Reflexionen",
@@ -4401,11 +3806,9 @@ export const translations = {
     addGoal: "Ziel hinzufügen",
     noGoalsYet: "Noch keine Ziele",
     startSettingGoals: "Setze Ziele, um deinen Fortschritt zu verfolgen",
-    goalCompleted: "Ziel erreicht!",
-    goalProgress: "Fortschritt",
     goalCompleted: "Abgeschlossen",
+    goalProgress: "Fortschritt",
     tapToOpen: "Tippen zum Öffnen",
-    // Goal categories
     goalCatWork: "Arbeit",
     goalCatRelationships: "Beziehungen",
     goalCatHealth: "Gesundheit",
@@ -4414,7 +3817,6 @@ export const translations = {
     goalCatHobbies: "Hobbys",
     goalCatSpirituality: "Spiritualität",
     goalCatPersonalGrowth: "Persönliches Wachstum",
-    // Goal form
     selectCategory: "Kategorie auswählen",
     suggestions: "Vorschläge",
     whatIsYourGoal: "Was ist dein Ziel?",
@@ -4422,60 +3824,48 @@ export const translations = {
     descriptionOptional: "Beschreibung (optional)",
     whyIsThisImportant: "Warum ist das wichtig für dich?",
     selectDuration: "Dauer auswählen",
-    // Duration options
     duration1Week: "1 Woche",
     duration1Month: "1 Monat",
     duration3Months: "3 Monate",
     duration6Months: "6 Monate",
-    // Days display
     daysOver: "Tage überfällig",
     daysLeft: "Tage übrig",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Eine neue Fähigkeit erlernen",
     goalSuggestWorkProject: "Ein wichtiges Projekt abschließen",
     goalSuggestWorkBalance: "Work-Life-Balance verbessern",
     goalSuggestWorkFeedback: "Feedback von Kollegen einholen",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Mehr Zeit mit Partner verbringen",
     goalSuggestRelFamily: "Familie öfter anrufen",
     goalSuggestRelConflict: "Einen Konflikt lösen",
     goalSuggestRelGratitude: "Mehr Dankbarkeit ausdrücken",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "3x pro Woche trainieren",
     goalSuggestHealthSleep: "8 Stunden pro Nacht schlafen",
     goalSuggestHealthWater: "Mehr Wasser trinken",
     goalSuggestHealthSteps: "10.000 Schritte täglich gehen",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "10% des Gehalts sparen",
     goalSuggestFinBudget: "Ein Budget erstellen",
     goalSuggestFinDebt: "Schulden abbezahlen",
     goalSuggestFinEmergency: "Notfallfonds starten",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Wöchentlich Freunde treffen",
     goalSuggestSocActivity: "An einer neuen Aktivität teilnehmen",
     goalSuggestSocInitiate: "Initiative für soziale Events ergreifen",
     goalSuggestSocMeet: "Neue Leute kennenlernen",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Ein Instrument lernen",
     goalSuggestHobRead: "Ein Buch pro Monat lesen",
     goalSuggestHobCreative: "Ein kreatives Projekt starten",
     goalSuggestHobNew: "Ein neues Hobby ausprobieren",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Täglich meditieren",
     goalSuggestSpiNature: "Wöchentlich in die Natur gehen",
     goalSuggestSpiGratitude: "Dankbarkeit üben",
     goalSuggestSpiValues: "Über Werte reflektieren",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Einen Kurs belegen",
     goalSuggestGrowHabit: "An einer schlechten Gewohnheit arbeiten",
     goalSuggestGrowDiscipline: "Selbstdisziplin entwickeln",
     goalSuggestGrowBoundaries: "Klarere Grenzen setzen",
-    // Goal UI
     addNewGoal: "Neues Ziel hinzufügen",
     confirmDeleteGoal: "Bist du sicher, dass du dieses Ziel löschen möchtest?",
     thanks: "Danke! 🙏",
     checkYourTrophyCollection: "Schau dir deine Trophäensammlung an!",
-    // Celebration messages
     celebrationFantastic: "Fantastisch!",
     celebrationFantasticMsg: "Du hast es geschafft! Ein Ziel zu erreichen ist keine Kleinigkeit. Nimm dir Zeit, diesen Sieg zu feiern!",
     celebrationBrilliant: "Brillant!",
@@ -4492,7 +3882,6 @@ export const translations = {
     celebrationBullseyeMsg: "Noch ein Ziel erreicht! Dein Fokus ist inspirierend. Was ist das nächste Abenteuer?",
     celebrationBeautiful: "Wunderschön!",
     celebrationBeautifulMsg: "Du hast bewiesen, dass du dir Ziele setzen und sie auch erreichen kannst. Das ist eine Superkraft!",
-    // Category celebration messages
     celebrationWorkMsg1: "Deine Karriere macht Fortschritte! Das wird Türen öffnen.",
     celebrationWorkMsg2: "Berufliches Wachstum ist eine lebenslange Reise, und du bist auf dem richtigen Weg!",
     celebrationRelMsg1: "In Beziehungen zu investieren ist das Wichtigste, was wir tun können. Großartige Priorität!",
@@ -4534,25 +3923,13 @@ export const translations = {
     goodAfternoon: "Guten Tag",
     goodEvening: "Guten Abend",
     totalReflections: "Reflexionen gesamt",
-    recentReflections: "Letzte Reflexionen",
+    recentReflections: "Neueste Reflexionen",
     seeAll: "Alle anzeigen",
     noReflectionsYet: "Noch keine Reflexionen",
-    startFirstReflection: "Starte deine erste Reflexion",
+    startFirstReflection: "Beginne deine erste Reflexion",
     journalSummary: "Dein Journal",
     reflections: "Reflexionen",
     goalsCompleted: "Ziele erreicht",
-    
-    // Goal categories
-    work: "Arbeit/Karriere",
-    relationships: "Beziehungen",
-    health: "Gesundheit",
-    finances: "Finanzen",
-    social: "Soziales",
-    hobbies: "Hobbys/Freizeit",
-    spirituality: "Spirituelles Wachstum",
-    personalGrowth: "Persönliches Wachstum",
-    
-    // Suggested goals
     suggestedGoals: "Vorgeschlagene Ziele",
     selectSuggestion: "Vorschlag auswählen",
     workGoal1: "Ein wichtiges Projekt abschließen",
@@ -4589,8 +3966,6 @@ export const translations = {
     personalGrowthGoal4: "Ein großes Ziel setzen und erreichen",
     thisWeek: "Diese Woche",
     reflectOnLifeAreas: "Reflektiere über verschiedene Lebensbereiche",
-    update: "Aktualisieren",
-    reflect: "Reflektieren",
     save: "Speichern",
     writeFreely: "Schreibe frei über diesen Lebensbereich...",
     support: "Support",
@@ -4611,8 +3986,6 @@ export const translations = {
     whatHappenedPlaceholder: "Beschreibe die Situation...",
     reflection: "Reflexion",
     saving: "Speichert...",
-    
-    // Additional missing keys for German
     chooseAvatar: "Avatar wählen",
     choose: "Wählen",
     selectAvatarBelow: "Wähle einen Avatar aus",
@@ -4623,7 +3996,6 @@ export const translations = {
     earnedBadges: "Verdiente Abzeichen",
     newBadge: "Neues Abzeichen!",
     myBadges: "Meine Abzeichen",
-    // Badge titles
     badge_first_goal: "Erster Schritt",
     badge_streak_7: "7-Tage-Serie",
     badge_five_goals: "Zielstrebig",
@@ -4640,7 +4012,6 @@ export const translations = {
     learningGamesDesc: "Teste dein Wissen mit unterhaltsamen Quiz!",
     gamesIntro: "Lerne über psychische Gesundheit durch unterhaltsame Quiz! Wähle eine Kategorie und teste dein Wissen. Dein Fortschritt wird automatisch gespeichert.",
     completed: "abgeschlossen",
-    tapToOpen: "Tippen zum Öffnen",
     loadingProgress: "Lade Fortschritt...",
     didYouKnow: "Wusstest du...",
     gamesTip: "Über psychische Gesundheit zu lernen macht es einfacher, dich selbst und andere zu verstehen. Das Spiel priorisiert Fragen, die du noch nicht beantwortet hast!",
@@ -4650,7 +4021,6 @@ export const translations = {
     seeResult: "Ergebnis anzeigen",
     quizComplete: "Quiz abgeschlossen!",
     youGot: "Du hast",
-    of: "von",
     correctAnswers: "richtig",
     perfectScore: "Fantastisch! Du beherrschst dieses Thema! 🌟",
     greatScore: "Beeindruckend! Du hast tolles Wissen! 🎯",
@@ -4686,8 +4056,6 @@ export const translations = {
     faq: "Häufig gestellte Fragen",
     contactUs: "Kontakt",
     version: "Version",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "Wie läuft dein Tag?",
     howWasYourDay: "Wie war dein Tag?",
     timeToRelax: "Zeit für etwas Ruhe und Reflexion",
@@ -4701,8 +4069,6 @@ export const translations = {
     dailyQuote8: "Jede Reflexion ist ein Schritt zur Selbsterkenntnis.",
     dailyQuote9: "Es liegt Stärke darin, anzuerkennen, wie du dich wirklich fühlst.",
     dailyQuote10: "Du brauchst nicht alle Antworten heute zu haben.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Wie heißt du?",
     setupNameUsedLocally: "Dies wird nur lokal auf deinem Gerät verwendet",
     setupYourName: "Dein Name",
@@ -4766,8 +4132,6 @@ export const translations = {
     chatMessageSavedDesc: "Die Nachricht wurde in \"Tägliche Reflexionen\" gespeichert.",
     chatSaveError: "Nachricht konnte nicht gespeichert werden.",
     chatTyping: "Schreibt...",
-    
-    // === GUIDED CHAT (Button-based conversation) ===
     chatGreeting: "Hallo! 👋 Schön dich zu sehen! Wie geht es dir heute?",
     chatWelcomeTitle: "Hallo! 👋",
     chatWelcomeText: "Dies ist ein sicherer Ort zur Reflexion und um bei dir selbst einzuchecken.",
@@ -4778,8 +4142,6 @@ export const translations = {
     reflectionChat: "Reflexion",
     chatContinueMessage: "Natürlich! Worüber möchtest du sprechen?",
     chatGoodbye: "Mach's gut! 💙 Komm gerne wieder, wenn du ein Gespräch brauchst.",
-    
-    // Mood options
     moodTerrible: "Schrecklich",
     moodNotGood: "Nicht so gut",
     moodOkay: "Okay",
@@ -4787,8 +4149,6 @@ export const translations = {
     moodQuiteGood: "Ziemlich gut",
     moodVeryGood: "Sehr gut",
     moodFantastic: "Fantastisch",
-    
-    // Mood responses
     moodResponseVeryNegative1: "Es tut mir leid, dass es dir so schlecht geht. 💙 Es braucht Mut, das zuzugeben.",
     moodResponseVeryNegative2: "Danke, dass du ehrlich zu mir bist. Du verdienst jetzt Unterstützung.",
     moodFollowUpVeryNegative: "Möchtest du mir mehr darüber erzählen, warum es dir so geht?",
@@ -4804,8 +4164,6 @@ export const translations = {
     moodResponseVeryPositive1: "Fantastisch! 🎉 Es ist wunderbar zu hören, dass es dir so gut geht!",
     moodResponseVeryPositive2: "Wow! Du strahlst! ✨ Solche Tage sind wertvoll.",
     moodFollowUpVeryPositive: "Was macht diesen Tag so besonders?",
-    
-    // Reasons
     reasonStress: "Stress und Druck",
     reasonLonely: "Fühle mich einsam",
     reasonAnxiety: "Angst oder Sorgen",
@@ -4833,8 +4191,6 @@ export const translations = {
     positiveReasonSuccess: "Ein Ziel erreicht",
     positiveReasonGrateful: "Fühle mich dankbar",
     positiveReasonLife: "Das Leben ist einfach gut",
-    
-    // Deeper responses
     deeperStress: "Stress kann so erschöpfend sein. 💙 Dein Körper und Geist brauchen Pausen. Was glaubst du, würde dir jetzt am meisten helfen?",
     deeperLonely: "Einsamkeit ist eines der schwersten Gefühle. 💙 Du verdienst es, Zugehörigkeit zu spüren. Gibt es jemanden, den du kontaktieren könntest?",
     deeperAnxiety: "Angst kann überwältigend sein. 💙 Denk daran, dass du schon schwierige Dinge überstanden hast. Was hilft dir normalerweise, wenn du ängstlich bist?",
@@ -4842,8 +4198,6 @@ export const translations = {
     deeperTired: "Erschöpfung beeinflusst alles - Stimmung, Gedanken, Energie. 💙 Dein Körper sagt dir etwas Wichtiges. Bekommst du genug Ruhe?",
     deeperPeople: "Gute Beziehungen gehören zu den wichtigsten Dingen! 💛 Wer hat deinen Tag besser gemacht?",
     deeperAchievement: "Toll, dass du etwas erreicht hast! 🎉 Es ist wichtig, deine Fortschritte zu feiern. Was hast du gemeistert?",
-    
-    // Options
     needRest: "Ruhe und Frieden",
     needTalk: "Jemand zum Reden",
     needBreak: "Eine Pause von allem",
@@ -4871,8 +4225,6 @@ export const translations = {
     achievePersonal: "Persönliches Ziel",
     achieveChallenge: "Eine Herausforderung überwunden",
     achieveSmall: "Ein kleiner Sieg",
-    
-    // Reflection messages
     reflectionComfort: "Du verdienst Fürsorge und Unterstützung. 💙 Denk daran, dass um Hilfe zu bitten eine Stärke ist, keine Schwäche.",
     reflectionEncouragement: "Du machst das Beste, was du kannst, und das ist genug. 💙 Ein Tag nach dem anderen.",
     reflectionGratitude: "Das Gute im Leben zu bemerken ist eine Superkraft. 💛 Danke, dass du das mit mir geteilt hast!",
@@ -4882,7 +4234,6 @@ export const translations = {
     closingRestart: "Neu starten",
     crisisText: "Wenn du es sehr schwer hast, ist Hilfe verfügbar.",
     callHelpline: "Telefonseelsorge anrufen: 0800 111 0 111",
-    
     crisisTitle: "Du bist nicht allein",
     crisisMessage: "Es klingt, als hättest du gerade eine sehr schwierige Zeit. Es gibt Menschen, die dir helfen möchten.",
     crisisHelpline: "Telefonseelsorge",
@@ -4923,8 +4274,6 @@ export const translations = {
     commonBack: "Zurück",
     commonClose: "Schließen",
     commonOk: "OK",
-    
-    // Game Categories
     gameCategory_selfEsteem_title: "Selbstwertgefühl",
     gameCategory_selfEsteem_desc: "Lerne über Selbstwertgefühl, Selbstvertrauen und Scham",
     gameCategory_coping_title: "Bewältigung",
@@ -4937,23 +4286,12 @@ export const translations = {
     gameCategory_anxiety_desc: "Lerne über Angst und was helfen kann",
     gameCategory_depression_title: "Depression",
     gameCategory_depression_desc: "Verstehe Depression und den Weg zur Genesung",
-    
-    // Home screen
     dailyEncouragement: "Tägliche Ermutigung",
     welcomeMessage: "Deine Reise beginnt hier",
     welcomeSubtext: "Denk daran, dass jeder Tag eine neue Gelegenheit ist, für dich selbst zu sorgen. Du machst einen fantastischen Job, indem du über deine Gedanken und Gefühle nachdenkst.",
-    recentReflections: "Neueste Reflexionen",
-    noReflectionsYet: "Noch keine Reflexionen",
-    startFirstReflection: "Beginne deine erste Reflexion",
     reflectionsTotal: "Reflexionen insgesamt",
-    thisWeek: "Diese Woche",
-    seeAll: "Alle anzeigen",
-    
-    // Feelings
     peaceful: "Friedlich",
     afraid: "Ängstlich",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Aussehen",
     backgroundImage: "Hintergrundbild",
     selectBackground: "Hintergrund wählen",
@@ -4977,65 +4315,37 @@ export const translations = {
     backupSubtext: "Speichere dein Tagebuch in der Cloud",
     deleteAllData: "Alle Daten löschen",
     deleteAllDataConfirm: "Bist du sicher, dass du alle Daten löschen möchtest? Dies kann nicht rückgängig gemacht werden.",
-    delete: "Löschen",
     years: "Jahre",
     setAge: "Alter eingeben",
     invalidAge: "Bitte gib ein gültiges Alter ein",
     enterName: "Name eingeben",
     nameUpdated: "Name wurde aktualisiert!",
     success: "Erfolg",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Lebensbereiche",
     lifeSubtitle: "Behalte verschiedene Bereiche deines Lebens im Blick",
-    notYetAnswered: "Noch nicht beantwortet",
     edit: "Bearbeiten",
-    relationships: "Beziehungen",
-    finances: "Finanzen",
-    hobbies: "Hobbys",
-    spirituality: "Spiritualität",
-    personalGrowth: "Persönliche Entwicklung",
     lifeYes: "Ja",
     lifeNo: "Nein",
-    
-    // Life area questions
     lifeStatus: "Status",
     lifeWorkplace: "Wo arbeitest du?",
     lifeWorkplacePlaceholder: "Arbeitsplatz eingeben...",
     lifeSatisfied: "Bist du zufrieden?",
     lifeFutureGoals: "Wie sieht dieser Lebensbereich in 5 Jahren aus?",
     lifeFuturePlaceholder: "Beschreibe deine Zukunft...",
-    
-    // Work questions
     workSatisfiedQuestion: "Bist du mit deiner Karrieresituation zufrieden?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Beziehungsstatus",
     livingSituationLabel: "Wohnsituation",
     relationSatisfiedQuestion: "Bist du mit deinen engen Beziehungen zufrieden?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Körperliche Gesundheit",
     healthExerciseLabel: "Trainingsgewohnheiten",
     healthSleepLabel: "Schlafqualität",
-    
-    // Finance questions and labels
     financeSituationLabel: "Finanzielle Situation",
     financeSavingQuestion: "Sparst du regelmäßig Geld?",
     financeDebtLabel: "Schuldensituation",
-    
-    // Social questions and labels
     socialFrequencyLabel: "Wie oft triffst du Freunde?",
     socialQualityLabel: "Qualität der Freundschaften",
     socialSatisfiedQuestion: "Bist du mit deinem sozialen Leben zufrieden?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Zeit für Hobbys",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Spirituelle/bedeutungsvolle Praxis",
-    
-    // Work status options
     workFullTime: "Vollzeitbeschäftigt",
     workPartTime: "Teilzeitbeschäftigt",
     workFreelance: "Freiberufler",
@@ -5044,8 +4354,6 @@ export const translations = {
     workFurloughed: "Beurlaubt",
     workRetired: "Im Ruhestand",
     workOther: "Andere",
-    
-    // Relationship status options
     relationSingle: "Single",
     relationInRelationship: "In einer Beziehung",
     relationCohabiting: "Zusammenlebend",
@@ -5054,65 +4362,47 @@ export const translations = {
     relationDivorced: "Geschieden",
     relationWidowed: "Verwitwet",
     relationComplicated: "Es ist kompliziert",
-    
-    // Living situation options
     livingAlone: "Allein lebend",
     livingPartner: "Mit Partner lebend",
     livingFamily: "Mit Familie lebend",
     livingFriends: "Mit Freunden lebend",
     livingParents: "Mit Eltern lebend",
-    
-    // Health options
     healthVeryGood: "Sehr gut",
     healthGood: "Gut",
     healthMedium: "Mittel",
     healthCouldBeBetter: "Könnte besser sein",
     healthStruggling: "Kämpfend",
-    
-    // Exercise options
     exerciseDaily: "Tägliches Training",
     exerciseMultipleWeek: "Mehrmals pro Woche",
     exerciseWeekly: "Wöchentlich",
     exerciseSometimes: "Manchmal",
     exerciseRarely: "Selten",
     exerciseNever: "Nie",
-    
-    // Sleep options
     sleepVeryWell: "Schlafe sehr gut",
     sleepWell: "Schlafe gut",
     sleepOk: "Schlafe okay",
     sleepBadly: "Schlafe schlecht",
     sleepStruggling: "Schlafprobleme",
-    
-    // Finance options
     financeVeryGood: "Sehr gut",
     financeGood: "Gut",
     financeStable: "Stabil",
     financeTight: "Knapp",
     financeDifficult: "Schwierig",
-    
-    // Debt options
     debtNone: "Keine Schulden",
     debtMortgageOnly: "Nur Hypothek",
     debtSome: "Einige Schulden",
     debtPayingOff: "Abbezahlen",
     debtStruggling: "Schuldenprobleme",
-    
-    // Social frequency options
     socialMultipleWeek: "Mehrmals pro Woche",
     socialWeekly: "Wöchentlich",
     socialFewTimesMonth: "Ein paar Mal im Monat",
     socialMonthly: "Monatlich",
     socialRarely: "Selten",
-    
-    // Friendship quality options
     friendsManyClose: "Viele enge Freunde",
     friendsSomeGood: "Einige gute Freunde",
     friendsFewGood: "Wenige aber gute Freunde",
     friendsWantMore: "Möchte mehr Freunde",
     friendsLonely: "Fühle mich einsam",
-    
-    // Hobby time options
     hobbyLotsTime: "Viel Zeit",
     hobbyEnoughTime: "Genug Zeit",
     hobbyMoreTime: "Könnte mehr Zeit haben",
@@ -5121,8 +4411,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Was machst du gerne in deiner Freizeit?",
     hobbyActivitiesPlaceholder: "Z.B. lesen, trainieren, spielen...",
     hobbyEnoughTimeQuestion: "Verbringst du genug Zeit mit Dingen, die du magst?",
-    
-    // Spirituality options
     spiritMeditation: "Meditation",
     spiritReligion: "Religion/Glaube",
     spiritYoga: "Yoga",
@@ -5136,8 +4424,6 @@ export const translations = {
     spiritSometimes: "Manchmal",
     spiritRarely: "Selten",
     spiritMeaningQuestion: "Fühlst du, dass das Leben einen Sinn hat?",
-    
-    // Personal growth options
     growthLearningQuestion: "Lernst du neue Dinge?",
     growthAlways: "Ja, ständig",
     growthOften: "Ja, oft",
@@ -5148,10 +4434,7 @@ export const translations = {
     growthReadingQuestion: "Liest du Bücher/Artikel zur Selbstverbesserung?",
     growthReadRegularly: "Ja, regelmäßig",
     growthReadSometimes: "Ja, manchmal",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Liebes Tagebuch...",
-    // Colors
     colorBurgundy: "Burgunderrot",
     colorNavy: "Marineblau",
     colorBrown: "Braun",
@@ -5186,7 +4469,6 @@ export const translations = {
     colorCharcoal: "Anthrazit",
     colorSky: "Himmel",
     colorButter: "Butter",
-    // Patterns
     patternNone: "Keine",
     patternDots: "Punkte",
     patternLines: "Linien",
@@ -5206,7 +4488,6 @@ export const translations = {
     patternTriangles: "Dreiecke",
     patternSquares: "Quadrate",
     patternSnowflakes: "Schneeflocken",
-    // Frames
     frameNone: "Kein Rahmen",
     frameThin: "Dünn",
     frameMedium: "Mittel",
@@ -5223,7 +4504,6 @@ export const translations = {
     frameVintage: "Vintage",
     frameRounded: "Abgerundet",
     frameRoundedThick: "Abgerundet dick",
-    // Decorations
     decoNone: "Keine",
     decoLeaf: "Blatt",
     decoFlower: "Blume",
@@ -5274,7 +4554,6 @@ export const translations = {
     decoStarText: "Stern",
     decoHeartText: "Herz",
     decoFlowerText: "Blume",
-    // Fonts
     fontDefault: "Standard",
     fontSystem: "System",
     fontAmatic: "Amatic",
@@ -5296,26 +4575,19 @@ export const translations = {
     fontEngraver: "Gravur",
     fontDidot: "Didot",
     fontPapyrus: "Papyrus",
-    // Font sizes
     sizeMini: "Mini",
     sizeSmall: "Klein",
     sizeMedium: "Mittel",
     sizeLarge: "Groß",
     sizeExtraLarge: "Sehr groß",
     sizeMega: "Mega",
-    // Positions
     positionTop: "Oben",
     positionCenter: "Mitte",
     positionBottom: "Unten",
-    // Moods
     moodAmazing: "Fantastisch",
     moodHappy: "Glücklich",
-    moodGood: "Gut",
-    moodOkay: "Okay",
     moodSad: "Traurig",
     moodAnxious: "Ängstlich",
-    
-    // Diary UI labels
     fontType: "Schriftart",
     fontSize: "Schriftgröße",
     titlePosition: "Titelposition",
@@ -5329,8 +4601,6 @@ export const translations = {
     camera: "Kamera",
     selectBackgroundColor: "Hintergrundfarbe wählen",
     selectFont: "Schriftart wählen",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Januar",
     monthJanuaryDesc: "Ruhige Wintermelodie",
     monthFebruary: "Februar",
@@ -5358,8 +4628,6 @@ export const translations = {
     ambientMusic: "Hintergrundmusik",
     selectTrack: "Titel auswählen",
     nowPlaying: "Spielt gerade",
-    
-    // === TROPHIES ===
     trophies: "Trophäen",
     trophyEarned: "Trophäe erhalten!",
     trophyLocked: "Gesperrt",
@@ -5432,9 +4700,8 @@ export const translations = {
     rarityUncommon: "Ungewöhnlich",
     rarityRare: "Selten",
     rarityEpic: "Episch",
-    rarityLegendary: "Legendär",
+    rarityLegendary: "Legendär"
   },
-
   fr: {
     appName: "Journal Thérapeutique",
     home: "Accueil",
@@ -5499,7 +4766,7 @@ export const translations = {
     saveEntry: "Sauvegarder",
     entrySaved: "Entrée sauvegardée!",
     summary: "Résumé",
-    lifeOverview: "Aperçu de vie",
+    lifeOverview: "Domaines de vie",
     lifeAreas: "Domaines de vie",
     updateLifeArea: "Mettre à jour",
     lastUpdated: "Dernière mise à jour",
@@ -5507,12 +4774,12 @@ export const translations = {
     reflect: "Réfléchir",
     notYetAnswered: "Pas encore répondu",
     work: "Travail/Carrière",
-    relationships: "Relations/Famille",
+    relationships: "Relations",
     health: "Santé",
     finances: "Finances",
-    social: "Relations sociales",
+    social: "Social",
     hobbies: "Loisirs",
-    spirituality: "Spiritualité/Sens",
+    spirituality: "Spiritualité",
     personalGrowth: "Développement personnel",
     howIsThisArea: "Comment va ce domaine de votre vie?",
     chatWithTherapist: "Chat avec thérapeute",
@@ -5575,8 +4842,6 @@ export const translations = {
     errorOccurred: "Une erreur s'est produite",
     tryAgain: "Réessayer",
     networkError: "Erreur réseau.",
-    
-    // Additional French translations
     diary: "Journal",
     writeNewEntry: "Écrire une nouvelle entrée",
     allYourReflections: "Toutes vos réflexions",
@@ -5586,11 +4851,9 @@ export const translations = {
     addGoal: "Ajouter un objectif",
     noGoalsYet: "Pas encore d'objectifs",
     startSettingGoals: "Commencez à définir des objectifs",
-    goalCompleted: "Objectif atteint!",
-    goalProgress: "Progrès",
     goalCompleted: "Terminé",
+    goalProgress: "Progrès",
     tapToOpen: "Appuyez pour ouvrir",
-    // Goal categories
     goalCatWork: "Travail",
     goalCatRelationships: "Relations",
     goalCatHealth: "Santé",
@@ -5599,7 +4862,6 @@ export const translations = {
     goalCatHobbies: "Loisirs",
     goalCatSpirituality: "Spiritualité",
     goalCatPersonalGrowth: "Développement personnel",
-    // Goal form
     selectCategory: "Sélectionner une catégorie",
     suggestions: "Suggestions",
     whatIsYourGoal: "Quel est votre objectif?",
@@ -5607,60 +4869,48 @@ export const translations = {
     descriptionOptional: "Description (optionnel)",
     whyIsThisImportant: "Pourquoi est-ce important pour vous?",
     selectDuration: "Sélectionner la durée",
-    // Duration options
     duration1Week: "1 semaine",
     duration1Month: "1 mois",
     duration3Months: "3 mois",
     duration6Months: "6 mois",
-    // Days display
     daysOver: "jours de retard",
     daysLeft: "jours restants",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Apprendre une nouvelle compétence",
     goalSuggestWorkProject: "Terminer un projet important",
     goalSuggestWorkBalance: "Améliorer l'équilibre travail-vie",
     goalSuggestWorkFeedback: "Demander des retours aux collègues",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Passer plus de temps de qualité avec le partenaire",
     goalSuggestRelFamily: "Appeler la famille plus souvent",
     goalSuggestRelConflict: "Résoudre un conflit",
     goalSuggestRelGratitude: "Exprimer plus de gratitude",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Faire du sport 3 fois par semaine",
     goalSuggestHealthSleep: "Dormir 8 heures par nuit",
     goalSuggestHealthWater: "Boire plus d'eau",
     goalSuggestHealthSteps: "Faire 10 000 pas par jour",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Économiser 10% du salaire",
     goalSuggestFinBudget: "Créer un budget",
     goalSuggestFinDebt: "Rembourser les dettes",
     goalSuggestFinEmergency: "Créer un fonds d'urgence",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Voir des amis chaque semaine",
     goalSuggestSocActivity: "Rejoindre une nouvelle activité",
     goalSuggestSocInitiate: "Prendre l'initiative pour des événements sociaux",
     goalSuggestSocMeet: "Rencontrer de nouvelles personnes",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Apprendre à jouer d'un instrument",
     goalSuggestHobRead: "Lire un livre par mois",
     goalSuggestHobCreative: "Commencer un projet créatif",
     goalSuggestHobNew: "Essayer un nouveau hobby",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Méditer quotidiennement",
     goalSuggestSpiNature: "Aller dans la nature chaque semaine",
     goalSuggestSpiGratitude: "Pratiquer la gratitude",
     goalSuggestSpiValues: "Réfléchir sur ses valeurs",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Suivre un cours",
     goalSuggestGrowHabit: "Travailler sur une mauvaise habitude",
     goalSuggestGrowDiscipline: "Développer l'autodiscipline",
     goalSuggestGrowBoundaries: "Fixer des limites plus claires",
-    // Goal UI
     addNewGoal: "Ajouter un nouvel objectif",
     confirmDeleteGoal: "Êtes-vous sûr de vouloir supprimer cet objectif?",
     thanks: "Merci! 🙏",
     checkYourTrophyCollection: "Consultez votre collection de trophées!",
-    // Celebration messages
     celebrationFantastic: "Fantastique!",
     celebrationFantasticMsg: "Vous l'avez fait! Atteindre un objectif n'est pas rien. Prenez le temps de célébrer cette victoire!",
     celebrationBrilliant: "Brillant!",
@@ -5677,7 +4927,6 @@ export const translations = {
     celebrationBullseyeMsg: "Encore un objectif atteint! Votre concentration est inspirante. Quelle est la prochaine aventure?",
     celebrationBeautiful: "Magnifique!",
     celebrationBeautifulMsg: "Vous avez prouvé que vous pouvez fixer des objectifs et les atteindre. C'est un super pouvoir!",
-    // Category celebration messages
     celebrationWorkMsg1: "Votre carrière avance! Cela ouvrira des portes.",
     celebrationWorkMsg2: "La croissance professionnelle est un voyage de toute une vie, et vous êtes sur la bonne voie!",
     celebrationRelMsg1: "Investir dans les relations est la chose la plus importante que nous puissions faire. Excellente priorité!",
@@ -5725,18 +4974,6 @@ export const translations = {
     journalSummary: "Votre journal",
     reflections: "Réflexions",
     goalsCompleted: "Objectifs atteints",
-    
-    // Goal categories
-    work: "Travail/Carrière",
-    relationships: "Relations",
-    health: "Santé",
-    finances: "Finances",
-    social: "Social",
-    hobbies: "Loisirs",
-    spirituality: "Croissance spirituelle",
-    personalGrowth: "Développement personnel",
-    
-    // Suggested goals
     suggestedGoals: "Objectifs suggérés",
     selectSuggestion: "Sélectionner une suggestion",
     workGoal1: "Terminer un projet important",
@@ -5773,8 +5010,6 @@ export const translations = {
     personalGrowthGoal4: "Fixer et atteindre un grand objectif",
     thisWeek: "Cette semaine",
     reflectOnLifeAreas: "Réfléchissez aux différents domaines de votre vie",
-    update: "Mettre à jour",
-    reflect: "Réfléchir",
     save: "Sauvegarder",
     writeFreely: "Écrivez librement...",
     support: "Support",
@@ -5795,8 +5030,6 @@ export const translations = {
     whatHappenedPlaceholder: "Décrivez la situation...",
     reflection: "Réflexion",
     saving: "Sauvegarde...",
-    
-    // Additional missing keys for French
     chooseAvatar: "Choisir un avatar",
     choose: "Choisir",
     selectAvatarBelow: "Sélectionnez un avatar ci-dessous",
@@ -5807,7 +5040,6 @@ export const translations = {
     earnedBadges: "Badges gagnés",
     newBadge: "Nouveau badge!",
     myBadges: "Mes badges",
-    // Badge titles
     badge_first_goal: "Premier pas",
     badge_streak_7: "Série de 7 jours",
     badge_five_goals: "Objectif atteint",
@@ -5824,7 +5056,6 @@ export const translations = {
     learningGamesDesc: "Testez vos connaissances avec des quiz amusants!",
     gamesIntro: "Apprenez sur la santé mentale à travers des quiz amusants! Choisissez une catégorie et testez vos connaissances. Votre progression est sauvegardée automatiquement.",
     completed: "terminé",
-    tapToOpen: "Appuyez pour ouvrir",
     loadingProgress: "Chargement de la progression...",
     didYouKnow: "Saviez-vous que...",
     gamesTip: "Apprendre sur la santé mentale facilite la compréhension de soi et des autres. Le jeu priorise les questions auxquelles vous n'avez pas encore répondu!",
@@ -5834,7 +5065,6 @@ export const translations = {
     seeResult: "Voir le résultat",
     quizComplete: "Quiz terminé!",
     youGot: "Vous avez obtenu",
-    of: "sur",
     correctAnswers: "bonnes réponses",
     perfectScore: "Fantastique! Vous maîtrisez ce sujet! 🌟",
     greatScore: "Impressionnant! Vous avez de bonnes connaissances! 🎯",
@@ -5863,7 +5093,6 @@ export const translations = {
     longestStreak: "Plus longue série",
     daysInARow: "jours consécutifs",
     day: "jour",
-    days: "jours",
     keepItUp: "Continuez comme ça!",
     startStreak: "Réfléchissez aujourd'hui pour commencer votre série!",
     aboutApp: "À propos de l'app",
@@ -5871,8 +5100,6 @@ export const translations = {
     faq: "Questions fréquentes",
     contactUs: "Contactez-nous",
     version: "Version",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "Comment se passe ta journée?",
     howWasYourDay: "Comment s'est passée ta journée?",
     timeToRelax: "Le moment de se détendre et réfléchir",
@@ -5886,8 +5113,6 @@ export const translations = {
     dailyQuote8: "Chaque réflexion est un pas vers la compréhension de soi.",
     dailyQuote9: "Il y a de la force à reconnaître comment tu te sens vraiment.",
     dailyQuote10: "Tu n'as pas besoin d'avoir toutes les réponses aujourd'hui.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Comment vous appelez-vous?",
     setupNameUsedLocally: "Ceci est utilisé uniquement localement sur votre appareil",
     setupYourName: "Votre nom",
@@ -5939,8 +5164,6 @@ export const translations = {
     chatMessageSaved: "Sauvegardé!",
     chatMessageSavedDesc: "Message sauvegardé.",
     chatTyping: "Écrit...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "Salut! 👋 Content(e) de te voir! Comment vas-tu aujourd'hui?",
     chatWelcomeTitle: "Salut! 👋",
     chatWelcomeText: "C'est un espace sûr pour la réflexion.",
@@ -5953,7 +5176,7 @@ export const translations = {
     chatGoodbye: "À bientôt! 💙 Reviens quand tu as besoin de parler.",
     moodTerrible: "Terrible",
     moodNotGood: "Pas très bien",
-    moodOkay: "Ça va",
+    moodOkay: "Correct",
     moodGood: "Bien",
     moodQuiteGood: "Assez bien",
     moodVeryGood: "Très bien",
@@ -6043,7 +5266,6 @@ export const translations = {
     closingRestart: "Recommencer",
     crisisText: "Si tu traverses une période très difficile, de l'aide est disponible.",
     callHelpline: "Appeler SOS Amitié: 09 72 39 40 50",
-    
     crisisTitle: "Vous n'êtes pas seul(e)",
     crisisMessage: "Il y a des gens qui veulent vous aider.",
     crisisHelpline: "SOS Amitié",
@@ -6073,8 +5295,6 @@ export const translations = {
     commonBack: "Retour",
     commonClose: "Fermer",
     commonOk: "OK",
-    
-    // Game Categories
     gameCategory_selfEsteem_title: "Estime de soi",
     gameCategory_selfEsteem_desc: "Apprenez sur l'estime de soi, la confiance et la honte",
     gameCategory_coping_title: "Adaptation",
@@ -6087,23 +5307,12 @@ export const translations = {
     gameCategory_anxiety_desc: "Apprenez sur l'anxiété et ce qui peut aider",
     gameCategory_depression_title: "Dépression",
     gameCategory_depression_desc: "Comprenez la dépression et le chemin vers le rétablissement",
-    
-    // Home screen
     dailyEncouragement: "Encouragement du jour",
     welcomeMessage: "Votre voyage commence ici",
     welcomeSubtext: "N'oubliez pas que chaque jour est une nouvelle opportunité de prendre soin de vous. Vous faites un travail fantastique en réfléchissant à vos pensées et sentiments.",
-    recentReflections: "Réflexions récentes",
-    noReflectionsYet: "Pas encore de réflexions",
-    startFirstReflection: "Commencez votre première réflexion",
     reflectionsTotal: "Réflexions totales",
-    thisWeek: "Cette semaine",
-    seeAll: "Voir tout",
-    
-    // Feelings
     peaceful: "Paisible",
     afraid: "Effrayé",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Apparence",
     backgroundImage: "Image de fond",
     selectBackground: "Choisir le fond",
@@ -6127,65 +5336,37 @@ export const translations = {
     backupSubtext: "Sauvegardez votre journal dans le cloud",
     deleteAllData: "Supprimer toutes les données",
     deleteAllDataConfirm: "Êtes-vous sûr de vouloir supprimer toutes les données? Cette action est irréversible.",
-    delete: "Supprimer",
     years: "ans",
     setAge: "Définir l'âge",
     invalidAge: "Veuillez entrer un âge valide",
     enterName: "Entrer le nom",
     nameUpdated: "Le nom a été mis à jour!",
     success: "Succès",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Domaines de vie",
     lifeSubtitle: "Suivez les différents aspects de votre vie",
-    notYetAnswered: "Pas encore répondu",
     edit: "Modifier",
-    relationships: "Relations",
-    finances: "Finances",
-    hobbies: "Loisirs",
-    spirituality: "Spiritualité",
-    personalGrowth: "Développement personnel",
     lifeYes: "Oui",
     lifeNo: "Non",
-    
-    // Life area questions
     lifeStatus: "Statut",
     lifeWorkplace: "Où travaillez-vous?",
     lifeWorkplacePlaceholder: "Entrez le lieu de travail...",
     lifeSatisfied: "Êtes-vous satisfait?",
     lifeFutureGoals: "Comment voyez-vous ce domaine de votre vie dans 5 ans?",
     lifeFuturePlaceholder: "Décrivez votre avenir...",
-    
-    // Work questions
     workSatisfiedQuestion: "Êtes-vous satisfait de votre situation professionnelle?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Statut relationnel",
     livingSituationLabel: "Situation de logement",
     relationSatisfiedQuestion: "Êtes-vous satisfait de vos relations proches?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Santé physique",
     healthExerciseLabel: "Habitudes d'exercice",
     healthSleepLabel: "Qualité du sommeil",
-    
-    // Finance questions and labels
     financeSituationLabel: "Situation financière",
     financeSavingQuestion: "Économisez-vous régulièrement?",
     financeDebtLabel: "Situation d'endettement",
-    
-    // Social questions and labels
     socialFrequencyLabel: "À quelle fréquence voyez-vous vos amis?",
     socialQualityLabel: "Qualité des amitiés",
     socialSatisfiedQuestion: "Êtes-vous satisfait de votre vie sociale?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Temps pour les loisirs",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Pratique spirituelle/significative",
-    
-    // Work status options
     workFullTime: "Emploi à temps plein",
     workPartTime: "Emploi à temps partiel",
     workFreelance: "Freelance",
@@ -6194,8 +5375,6 @@ export const translations = {
     workFurloughed: "En congé",
     workRetired: "Retraité",
     workOther: "Autre",
-    
-    // Relationship status options
     relationSingle: "Célibataire",
     relationInRelationship: "En couple",
     relationCohabiting: "En cohabitation",
@@ -6204,65 +5383,47 @@ export const translations = {
     relationDivorced: "Divorcé(e)",
     relationWidowed: "Veuf/Veuve",
     relationComplicated: "C'est compliqué",
-    
-    // Living situation options
     livingAlone: "Vit seul(e)",
     livingPartner: "Vit avec partenaire",
     livingFamily: "Vit avec famille",
     livingFriends: "Vit avec amis",
     livingParents: "Vit avec parents",
-    
-    // Health options
     healthVeryGood: "Très bonne",
     healthGood: "Bonne",
     healthMedium: "Moyenne",
     healthCouldBeBetter: "Pourrait être mieux",
     healthStruggling: "Difficile",
-    
-    // Exercise options
     exerciseDaily: "Exercice quotidien",
     exerciseMultipleWeek: "Plusieurs fois par semaine",
     exerciseWeekly: "Hebdomadaire",
     exerciseSometimes: "Parfois",
     exerciseRarely: "Rarement",
     exerciseNever: "Jamais",
-    
-    // Sleep options
     sleepVeryWell: "Dort très bien",
     sleepWell: "Dort bien",
     sleepOk: "Dort correctement",
     sleepBadly: "Dort mal",
     sleepStruggling: "Problèmes de sommeil",
-    
-    // Finance options
     financeVeryGood: "Très bonne",
     financeGood: "Bonne",
     financeStable: "Stable",
     financeTight: "Serrée",
     financeDifficult: "Difficile",
-    
-    // Debt options
     debtNone: "Pas de dettes",
     debtMortgageOnly: "Hypothèque uniquement",
     debtSome: "Quelques dettes",
     debtPayingOff: "En remboursement",
     debtStruggling: "Problèmes de dettes",
-    
-    // Social frequency options
     socialMultipleWeek: "Plusieurs fois par semaine",
     socialWeekly: "Hebdomadaire",
     socialFewTimesMonth: "Quelques fois par mois",
     socialMonthly: "Mensuel",
     socialRarely: "Rarement",
-    
-    // Friendship quality options
     friendsManyClose: "Beaucoup d'amis proches",
     friendsSomeGood: "Quelques bons amis",
     friendsFewGood: "Peu mais bons amis",
     friendsWantMore: "Veut plus d'amis",
     friendsLonely: "Se sent seul(e)",
-    
-    // Hobby time options
     hobbyLotsTime: "Beaucoup de temps",
     hobbyEnoughTime: "Assez de temps",
     hobbyMoreTime: "Pourrait avoir plus de temps",
@@ -6271,8 +5432,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Que faites-vous pendant votre temps libre?",
     hobbyActivitiesPlaceholder: "Ex: lire, faire du sport, jouer...",
     hobbyEnoughTimeQuestion: "Passez-vous assez de temps sur ce que vous aimez?",
-    
-    // Spirituality options
     spiritMeditation: "Méditation",
     spiritReligion: "Religion/foi",
     spiritYoga: "Yoga",
@@ -6286,8 +5445,6 @@ export const translations = {
     spiritSometimes: "Parfois",
     spiritRarely: "Rarement",
     spiritMeaningQuestion: "Sentez-vous que la vie a un sens?",
-    
-    // Personal growth options
     growthLearningQuestion: "Apprenez-vous de nouvelles choses?",
     growthAlways: "Oui, tout le temps",
     growthOften: "Oui, souvent",
@@ -6298,8 +5455,6 @@ export const translations = {
     growthReadingQuestion: "Lisez-vous des livres/articles pour le développement personnel?",
     growthReadRegularly: "Oui, régulièrement",
     growthReadSometimes: "Oui, parfois",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Cher journal...",
     colorBurgundy: "Bordeaux",
     colorNavy: "Marine",
@@ -6452,12 +5607,8 @@ export const translations = {
     positionBottom: "Bas",
     moodAmazing: "Fantastique",
     moodHappy: "Heureux",
-    moodGood: "Bien",
-    moodOkay: "Correct",
     moodSad: "Triste",
     moodAnxious: "Anxieux",
-    
-    // Diary UI labels
     fontType: "Police",
     fontSize: "Taille de police",
     titlePosition: "Position du titre",
@@ -6471,8 +5622,6 @@ export const translations = {
     camera: "Appareil photo",
     selectBackgroundColor: "Sélectionner la couleur de fond",
     selectFont: "Sélectionner la police",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Janvier",
     monthJanuaryDesc: "Mélodie d'hiver calme",
     monthFebruary: "Février",
@@ -6500,8 +5649,6 @@ export const translations = {
     ambientMusic: "Musique d'ambiance",
     selectTrack: "Sélectionner une piste",
     nowPlaying: "En cours de lecture",
-    
-    // === TROPHIES ===
     trophies: "Trophées",
     trophyEarned: "Trophée obtenu!",
     trophyLocked: "Verrouillé",
@@ -6574,12 +5721,10 @@ export const translations = {
     rarityUncommon: "Peu commun",
     rarityRare: "Rare",
     rarityEpic: "Épique",
-    rarityLegendary: "Légendaire",
+    rarityLegendary: "Légendaire"
   },
-
   es: {
     appName: "Diario Terapéutico",
-    // Navigation
     home: "Inicio",
     today: "Hoy",
     totalReflections: "Reflexiones totales",
@@ -6589,7 +5734,7 @@ export const translations = {
     writeNewEntry: "Escribir nueva entrada",
     goals: "Metas",
     myGoals: "Mis Metas",
-    myBadges: "Mis Insignias",
+    myBadges: "Mis insignias",
     understanding: "Comprensión",
     learnShort: "Aprender",
     myNotes: "Mis notas",
@@ -6650,24 +5795,20 @@ export const translations = {
     saveEntry: "Guardar entrada",
     entrySaved: "¡Entrada guardada!",
     summary: "Resumen",
-    lifeOverview: "Vista de vida",
+    lifeOverview: "Áreas de vida",
     reflectOnLifeAreas: "Reflexiona sobre diferentes áreas de tu vida",
     lifeAreas: "Áreas de vida",
     journalSummary: "Tu diario",
     reflections: "Reflexiones",
     goalsCompleted: "Metas completadas",
-    
-    // Goal categories
     work: "Trabajo/Carrera",
     relationships: "Relaciones",
     health: "Salud",
     finances: "Finanzas",
-    social: "Social",
-    hobbies: "Pasatiempos",
-    spirituality: "Crecimiento espiritual",
-    personalGrowth: "Desarrollo personal",
-    
-    // Suggested goals
+    social: "Conexiones sociales",
+    hobbies: "Hobbies",
+    spirituality: "Espiritualidad",
+    personalGrowth: "Crecimiento personal",
     suggestedGoals: "Metas sugeridas",
     selectSuggestion: "Seleccionar sugerencia",
     workGoal1: "Completar un proyecto importante",
@@ -6710,14 +5851,6 @@ export const translations = {
     update: "Actualizar",
     reflect: "Reflexionar",
     notYetAnswered: "Aún no respondido",
-    work: "Trabajo/Carrera",
-    relationships: "Relaciones/Familia",
-    health: "Salud",
-    finances: "Finanzas",
-    social: "Conexiones sociales",
-    hobbies: "Hobbies/Ocio",
-    spirituality: "Espiritualidad/Sentido",
-    personalGrowth: "Crecimiento personal",
     howIsThisArea: "¿Cómo está esta área de tu vida ahora?",
     chatWithTherapist: "Chat con terapeuta",
     therapistAvailable: "Terapeuta disponible",
@@ -6779,13 +5912,10 @@ export const translations = {
     errorOccurred: "Ocurrió un error",
     tryAgain: "Intentar de nuevo",
     networkError: "Error de red.",
-    
-    // Additional missing keys for Spanish
     chooseAvatar: "Elegir avatar",
     goalProgress: "Progreso",
     goalCompleted: "Completado",
     tapToOpen: "Toca para abrir",
-    // Goal categories
     goalCatWork: "Trabajo",
     goalCatRelationships: "Relaciones",
     goalCatHealth: "Salud",
@@ -6794,7 +5924,6 @@ export const translations = {
     goalCatHobbies: "Pasatiempos",
     goalCatSpirituality: "Espiritualidad",
     goalCatPersonalGrowth: "Crecimiento personal",
-    // Goal form
     selectCategory: "Seleccionar categoría",
     suggestions: "Sugerencias",
     whatIsYourGoal: "¿Cuál es tu objetivo?",
@@ -6802,60 +5931,48 @@ export const translations = {
     descriptionOptional: "Descripción (opcional)",
     whyIsThisImportant: "¿Por qué es importante para ti?",
     selectDuration: "Seleccionar duración",
-    // Duration options
     duration1Week: "1 semana",
     duration1Month: "1 mes",
     duration3Months: "3 meses",
     duration6Months: "6 meses",
-    // Days display
     daysOver: "días de retraso",
     daysLeft: "días restantes",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Aprender una nueva habilidad",
     goalSuggestWorkProject: "Completar un proyecto importante",
     goalSuggestWorkBalance: "Mejorar el equilibrio trabajo-vida",
     goalSuggestWorkFeedback: "Pedir retroalimentación a los colegas",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Pasar más tiempo de calidad con la pareja",
     goalSuggestRelFamily: "Llamar a la familia más a menudo",
     goalSuggestRelConflict: "Resolver un conflicto",
     goalSuggestRelGratitude: "Expresar más gratitud",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Hacer ejercicio 3 veces por semana",
     goalSuggestHealthSleep: "Dormir 8 horas cada noche",
     goalSuggestHealthWater: "Beber más agua",
     goalSuggestHealthSteps: "Caminar 10.000 pasos al día",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Ahorrar 10% del salario",
     goalSuggestFinBudget: "Crear un presupuesto",
     goalSuggestFinDebt: "Pagar deudas",
     goalSuggestFinEmergency: "Crear un fondo de emergencia",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Ver amigos cada semana",
     goalSuggestSocActivity: "Unirse a una nueva actividad",
     goalSuggestSocInitiate: "Tomar iniciativa para eventos sociales",
     goalSuggestSocMeet: "Conocer gente nueva",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Aprender a tocar un instrumento",
     goalSuggestHobRead: "Leer un libro al mes",
     goalSuggestHobCreative: "Empezar un proyecto creativo",
     goalSuggestHobNew: "Probar un nuevo hobby",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Meditar diariamente",
     goalSuggestSpiNature: "Ir a la naturaleza cada semana",
     goalSuggestSpiGratitude: "Practicar la gratitud",
     goalSuggestSpiValues: "Reflexionar sobre los valores",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Tomar un curso",
     goalSuggestGrowHabit: "Trabajar en un mal hábito",
     goalSuggestGrowDiscipline: "Desarrollar autodisciplina",
     goalSuggestGrowBoundaries: "Establecer límites más claros",
-    // Goal UI
     addNewGoal: "Añadir nuevo objetivo",
     confirmDeleteGoal: "¿Estás seguro de que quieres eliminar este objetivo?",
     thanks: "¡Gracias! 🙏",
     checkYourTrophyCollection: "¡Revisa tu colección de trofeos!",
-    // Celebration messages
     celebrationFantastic: "¡Fantástico!",
     celebrationFantasticMsg: "¡Lo lograste! Completar un objetivo no es poca cosa. ¡Tómate tiempo para celebrar esta victoria!",
     celebrationBrilliant: "¡Brillante!",
@@ -6872,7 +5989,6 @@ export const translations = {
     celebrationBullseyeMsg: "¡Otro objetivo logrado! Tu enfoque es inspirador. ¿Cuál es la próxima aventura?",
     celebrationBeautiful: "¡Hermoso!",
     celebrationBeautifulMsg: "Has demostrado que puedes establecer objetivos y alcanzarlos. ¡Eso es un superpoder!",
-    // Category celebration messages
     celebrationWorkMsg1: "¡Tu carrera avanza! Esto abrirá puertas.",
     celebrationWorkMsg2: "El crecimiento profesional es un viaje de toda la vida, ¡y vas por buen camino!",
     celebrationRelMsg1: "Invertir en relaciones es lo más importante que podemos hacer. ¡Excelente prioridad!",
@@ -6901,8 +6017,6 @@ export const translations = {
     yourBadges: "Tus insignias",
     earnedBadges: "Insignias ganadas",
     newBadge: "¡Nueva insignia!",
-    myBadges: "Mis insignias",
-    // Badge titles
     badge_first_goal: "Primer paso",
     badge_streak_7: "Racha de 7 días",
     badge_five_goals: "Perseverante",
@@ -6928,7 +6042,6 @@ export const translations = {
     seeResult: "Ver resultado",
     quizComplete: "¡Cuestionario completado!",
     youGot: "Has obtenido",
-    of: "de",
     correctAnswers: "correctas",
     perfectScore: "¡Fantástico! ¡Dominas este tema! 🌟",
     greatScore: "¡Impresionante! ¡Tienes buenos conocimientos! 🎯",
@@ -6945,7 +6058,6 @@ export const translations = {
     stress: "Estrés",
     anxiety: "Ansiedad",
     depression: "Depresión",
-    understanding: "Comprensión",
     learnAboutMentalHealth: "Aprende sobre salud mental",
     readMore: "Leer más",
     understandingDisclaimer: "Esta información es solo para conocimiento general y no reemplaza el consejo profesional.",
@@ -6963,7 +6075,6 @@ export const translations = {
     longestStreak: "Racha más larga",
     daysInARow: "días seguidos",
     day: "día",
-    days: "días",
     keepItUp: "¡Sigue así!",
     startStreak: "¡Reflexiona hoy para comenzar tu racha!",
     aboutApp: "Sobre la app",
@@ -6971,8 +6082,6 @@ export const translations = {
     faq: "Preguntas frecuentes",
     contactUs: "Contáctanos",
     version: "Versión",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "¿Cómo va tu día?",
     howWasYourDay: "¿Cómo ha sido tu día?",
     timeToRelax: "Momento de relajarte y reflexionar",
@@ -6986,8 +6095,6 @@ export const translations = {
     dailyQuote8: "Cada reflexión es un paso hacia la autocomprensión.",
     dailyQuote9: "Hay fortaleza en reconocer cómo te sientes realmente.",
     dailyQuote10: "No necesitas tener todas las respuestas hoy.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "¿Cómo te llamas?",
     setupNameUsedLocally: "Esto solo se usa localmente en tu dispositivo",
     setupYourName: "Tu nombre",
@@ -7039,8 +6146,6 @@ export const translations = {
     chatMessageSaved: "¡Guardado!",
     chatMessageSavedDesc: "Mensaje guardado.",
     chatTyping: "Escribiendo...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "¡Hola! 👋 ¡Qué bueno verte! ¿Cómo te sientes hoy?",
     chatWelcomeTitle: "¡Hola! 👋",
     chatWelcomeText: "Este es un espacio seguro para reflexionar.",
@@ -7053,7 +6158,7 @@ export const translations = {
     chatGoodbye: "¡Cuídate! 💙 Vuelve cuando necesites hablar.",
     moodTerrible: "Terrible",
     moodNotGood: "No muy bien",
-    moodOkay: "Bien",
+    moodOkay: "Regular",
     moodGood: "Bien",
     moodQuiteGood: "Bastante bien",
     moodVeryGood: "Muy bien",
@@ -7143,7 +6248,6 @@ export const translations = {
     closingRestart: "Empezar de nuevo",
     crisisText: "Si estás pasando por un momento muy difícil, hay ayuda disponible.",
     callHelpline: "Llamar al Teléfono de la Esperanza: 717 003 717",
-    
     crisisTitle: "No estás solo/a",
     crisisMessage: "Hay personas que quieren ayudarte.",
     crisisHelpline: "Teléfono de la Esperanza",
@@ -7173,23 +6277,14 @@ export const translations = {
     commonBack: "Atrás",
     commonClose: "Cerrar",
     commonOk: "OK",
-    
-    // Home screen
     dailyEncouragement: "Ánimo del día",
     welcomeMessage: "Tu viaje comienza aquí",
     welcomeSubtext: "Recuerda que cada día es una nueva oportunidad para cuidarte. Estás haciendo un gran trabajo al reflexionar sobre tus pensamientos y sentimientos.",
-    recentReflections: "Reflexiones recientes",
     noReflectionsYet: "Aún no hay reflexiones",
     startFirstReflection: "Comienza tu primera reflexión",
     reflectionsTotal: "Reflexiones totales",
-    thisWeek: "Esta semana",
-    seeAll: "Ver todo",
-    
-    // Feelings
     peaceful: "Tranquilo",
     afraid: "Asustado",
-    
-    // Game Categories
     gameCategory_selfEsteem_title: "Autoestima",
     gameCategory_selfEsteem_desc: "Aprende sobre autoestima, confianza y vergüenza",
     gameCategory_coping_title: "Afrontamiento",
@@ -7202,8 +6297,6 @@ export const translations = {
     gameCategory_anxiety_desc: "Aprende sobre la ansiedad y lo que puede ayudar",
     gameCategory_depression_title: "Depresión",
     gameCategory_depression_desc: "Entiende la depresión y el camino hacia la recuperación",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Apariencia",
     backgroundImage: "Imagen de fondo",
     selectBackground: "Seleccionar fondo",
@@ -7227,65 +6320,37 @@ export const translations = {
     backupSubtext: "Guarda tu diario en la nube",
     deleteAllData: "Eliminar todos los datos",
     deleteAllDataConfirm: "¿Estás seguro de que quieres eliminar todos los datos? Esta acción no se puede deshacer.",
-    delete: "Eliminar",
     years: "años",
     setAge: "Establecer edad",
     invalidAge: "Por favor, introduce una edad válida",
     enterName: "Introducir nombre",
     nameUpdated: "¡El nombre ha sido actualizado!",
     success: "Éxito",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Áreas de vida",
     lifeSubtitle: "Mantén un seguimiento de las diferentes áreas de tu vida",
-    notYetAnswered: "Aún no respondido",
     edit: "Editar",
-    relationships: "Relaciones",
-    finances: "Finanzas",
-    hobbies: "Hobbies",
-    spirituality: "Espiritualidad",
-    personalGrowth: "Crecimiento personal",
     lifeYes: "Sí",
     lifeNo: "No",
-    
-    // Life area questions
     lifeStatus: "Estado",
     lifeWorkplace: "¿Dónde trabajas?",
     lifeWorkplacePlaceholder: "Ingresa tu lugar de trabajo...",
     lifeSatisfied: "¿Estás satisfecho/a?",
     lifeFutureGoals: "¿Cómo ves esta área de tu vida en 5 años?",
     lifeFuturePlaceholder: "Describe tu futuro...",
-    
-    // Work questions
     workSatisfiedQuestion: "¿Estás satisfecho/a con tu situación profesional?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Estado de relación",
     livingSituationLabel: "Situación de vivienda",
     relationSatisfiedQuestion: "¿Estás satisfecho/a con tus relaciones cercanas?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Salud física",
     healthExerciseLabel: "Hábitos de ejercicio",
     healthSleepLabel: "Calidad del sueño",
-    
-    // Finance questions and labels
     financeSituationLabel: "Situación financiera",
     financeSavingQuestion: "¿Ahorras dinero regularmente?",
     financeDebtLabel: "Situación de deudas",
-    
-    // Social questions and labels
     socialFrequencyLabel: "¿Con qué frecuencia ves a tus amigos?",
     socialQualityLabel: "Calidad de las amistades",
     socialSatisfiedQuestion: "¿Estás satisfecho/a con tu vida social?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Tiempo para hobbies",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Práctica espiritual/significativa",
-    
-    // Work status options
     workFullTime: "Empleado a tiempo completo",
     workPartTime: "Empleado a tiempo parcial",
     workFreelance: "Freelance",
@@ -7294,8 +6359,6 @@ export const translations = {
     workFurloughed: "De baja",
     workRetired: "Jubilado",
     workOther: "Otro",
-    
-    // Relationship status options
     relationSingle: "Soltero/a",
     relationInRelationship: "En una relación",
     relationCohabiting: "Cohabitando",
@@ -7304,65 +6367,47 @@ export const translations = {
     relationDivorced: "Divorciado/a",
     relationWidowed: "Viudo/a",
     relationComplicated: "Es complicado",
-    
-    // Living situation options
     livingAlone: "Vive solo/a",
     livingPartner: "Vive con pareja",
     livingFamily: "Vive con familia",
     livingFriends: "Vive con amigos",
     livingParents: "Vive con padres",
-    
-    // Health options
     healthVeryGood: "Muy buena",
     healthGood: "Buena",
     healthMedium: "Media",
     healthCouldBeBetter: "Podría ser mejor",
     healthStruggling: "Con dificultades",
-    
-    // Exercise options
     exerciseDaily: "Ejercicio diario",
     exerciseMultipleWeek: "Varias veces por semana",
     exerciseWeekly: "Semanal",
     exerciseSometimes: "A veces",
     exerciseRarely: "Raramente",
     exerciseNever: "Nunca",
-    
-    // Sleep options
     sleepVeryWell: "Duerme muy bien",
     sleepWell: "Duerme bien",
     sleepOk: "Duerme aceptable",
     sleepBadly: "Duerme mal",
     sleepStruggling: "Problemas de sueño",
-    
-    // Finance options
     financeVeryGood: "Muy buena",
     financeGood: "Buena",
     financeStable: "Estable",
     financeTight: "Ajustada",
     financeDifficult: "Difícil",
-    
-    // Debt options
     debtNone: "Sin deudas",
     debtMortgageOnly: "Solo hipoteca",
     debtSome: "Algunas deudas",
     debtPayingOff: "Pagando deudas",
     debtStruggling: "Problemas con deudas",
-    
-    // Social frequency options
     socialMultipleWeek: "Varias veces por semana",
     socialWeekly: "Semanal",
     socialFewTimesMonth: "Algunas veces al mes",
     socialMonthly: "Mensual",
     socialRarely: "Raramente",
-    
-    // Friendship quality options
     friendsManyClose: "Muchos amigos cercanos",
     friendsSomeGood: "Algunos buenos amigos",
     friendsFewGood: "Pocos pero buenos amigos",
     friendsWantMore: "Quiere más amigos",
     friendsLonely: "Se siente solo/a",
-    
-    // Hobby time options
     hobbyLotsTime: "Mucho tiempo",
     hobbyEnoughTime: "Suficiente tiempo",
     hobbyMoreTime: "Podría tener más tiempo",
@@ -7371,8 +6416,6 @@ export const translations = {
     hobbyActivitiesQuestion: "¿Qué te gusta hacer en tu tiempo libre?",
     hobbyActivitiesPlaceholder: "Ej: leer, hacer ejercicio, jugar...",
     hobbyEnoughTimeQuestion: "¿Pasas suficiente tiempo en lo que te gusta?",
-    
-    // Spirituality options
     spiritMeditation: "Meditación",
     spiritReligion: "Religión/fe",
     spiritYoga: "Yoga",
@@ -7386,8 +6429,6 @@ export const translations = {
     spiritSometimes: "A veces",
     spiritRarely: "Raramente",
     spiritMeaningQuestion: "¿Sientes que la vida tiene sentido?",
-    
-    // Personal growth options
     growthLearningQuestion: "¿Estás aprendiendo cosas nuevas?",
     growthAlways: "Sí, todo el tiempo",
     growthOften: "Sí, a menudo",
@@ -7398,8 +6439,6 @@ export const translations = {
     growthReadingQuestion: "¿Lees libros/artículos para el desarrollo personal?",
     growthReadRegularly: "Sí, regularmente",
     growthReadSometimes: "Sí, a veces",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Querido diario...",
     colorBurgundy: "Burdeos",
     colorNavy: "Azul marino",
@@ -7552,12 +6591,8 @@ export const translations = {
     positionBottom: "Abajo",
     moodAmazing: "Increíble",
     moodHappy: "Feliz",
-    moodGood: "Bien",
-    moodOkay: "Regular",
     moodSad: "Triste",
     moodAnxious: "Ansioso",
-    
-    // Diary UI labels
     fontType: "Fuente",
     fontSize: "Tamaño de fuente",
     titlePosition: "Posición del título",
@@ -7571,8 +6606,6 @@ export const translations = {
     camera: "Cámara",
     selectBackgroundColor: "Seleccionar color de fondo",
     selectFont: "Seleccionar fuente",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Enero",
     monthJanuaryDesc: "Melodía invernal tranquila",
     monthFebruary: "Febrero",
@@ -7600,8 +6633,6 @@ export const translations = {
     ambientMusic: "Música ambiental",
     selectTrack: "Seleccionar pista",
     nowPlaying: "Reproduciendo ahora",
-    
-    // === TROPHIES ===
     trophies: "Trofeos",
     trophyEarned: "¡Trofeo obtenido!",
     trophyLocked: "Bloqueado",
@@ -7674,12 +6705,10 @@ export const translations = {
     rarityUncommon: "Poco común",
     rarityRare: "Raro",
     rarityEpic: "Épico",
-    rarityLegendary: "Legendario",
+    rarityLegendary: "Legendario"
   },
-
   ru: {
     appName: "Терапевтический дневник",
-    // Navigation
     home: "Главная",
     today: "Сегодня",
     totalReflections: "Всего размышлений",
@@ -7690,7 +6719,6 @@ export const translations = {
     goals: "Цели",
     myGoals: "Мои цели",
     myBadges: "Мои значки",
-    // Badge titles
     badge_first_goal: "Первый шаг",
     badge_streak_7: "7 дней подряд",
     badge_five_goals: "Целеустремлённый",
@@ -7763,24 +6791,20 @@ export const translations = {
     saveEntry: "Сохранить запись",
     entrySaved: "Запись сохранена!",
     summary: "Итог",
-    lifeOverview: "Обзор жизни",
+    lifeOverview: "Сферы жизни",
     reflectOnLifeAreas: "Размышляйте о разных сферах вашей жизни",
     lifeAreas: "Сферы жизни",
     journalSummary: "Ваш дневник",
     reflections: "Размышления",
     goalsCompleted: "Целей выполнено",
-    
-    // Goal categories
     work: "Работа/Карьера",
     relationships: "Отношения",
     health: "Здоровье",
     finances: "Финансы",
-    social: "Социальное",
-    hobbies: "Хобби/Досуг",
-    spirituality: "Духовный рост",
+    social: "Социальные связи",
+    hobbies: "Хобби",
+    spirituality: "Духовность",
     personalGrowth: "Личностный рост",
-    
-    // Suggested goals
     suggestedGoals: "Предложенные цели",
     selectSuggestion: "Выбрать предложение",
     workGoal1: "Завершить важный проект",
@@ -7815,22 +6839,14 @@ export const translations = {
     personalGrowthGoal2: "Пройти онлайн-курс",
     personalGrowthGoal3: "Преодолеть страх",
     personalGrowthGoal4: "Поставить и достичь большой цели",
-    thisWeek: "Эта неделя",
+    thisWeek: "На этой неделе",
     recentReflections: "Недавние размышления",
-    seeAll: "Все",
+    seeAll: "Смотреть все",
     updateLifeArea: "Обновить",
     lastUpdated: "Последнее обновление",
     update: "Обновить",
     reflect: "Размышлять",
     notYetAnswered: "Ещё не отвечено",
-    work: "Работа/Карьера",
-    relationships: "Отношения/Семья",
-    health: "Здоровье",
-    finances: "Финансы",
-    social: "Социальные связи",
-    hobbies: "Хобби/Досуг",
-    spirituality: "Духовность/Смысл",
-    personalGrowth: "Личностный рост",
     howIsThisArea: "Как обстоят дела в этой сфере жизни?",
     chatWithTherapist: "Чат с терапевтом",
     therapistAvailable: "Терапевт доступен",
@@ -7892,13 +6908,10 @@ export const translations = {
     errorOccurred: "Произошла ошибка",
     tryAgain: "Попробовать снова",
     networkError: "Ошибка сети.",
-    
-    // Additional missing keys for Russian
     chooseAvatar: "Выбрать аватар",
     goalProgress: "Прогресс",
     goalCompleted: "Завершено",
     tapToOpen: "Нажмите, чтобы открыть",
-    // Goal categories
     goalCatWork: "Работа",
     goalCatRelationships: "Отношения",
     goalCatHealth: "Здоровье",
@@ -7907,7 +6920,6 @@ export const translations = {
     goalCatHobbies: "Хобби",
     goalCatSpirituality: "Духовность",
     goalCatPersonalGrowth: "Личностный рост",
-    // Goal form
     selectCategory: "Выбрать категорию",
     suggestions: "Предложения",
     whatIsYourGoal: "Какова ваша цель?",
@@ -7915,60 +6927,48 @@ export const translations = {
     descriptionOptional: "Описание (необязательно)",
     whyIsThisImportant: "Почему это важно для вас?",
     selectDuration: "Выбрать продолжительность",
-    // Duration options
     duration1Week: "1 неделя",
     duration1Month: "1 месяц",
     duration3Months: "3 месяца",
     duration6Months: "6 месяцев",
-    // Days display
     daysOver: "дней просрочено",
     daysLeft: "дней осталось",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Изучить новый навык",
     goalSuggestWorkProject: "Завершить важный проект",
     goalSuggestWorkBalance: "Улучшить баланс работы и жизни",
     goalSuggestWorkFeedback: "Попросить обратную связь от коллег",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Больше качественного времени с партнёром",
     goalSuggestRelFamily: "Чаще звонить семье",
     goalSuggestRelConflict: "Разрешить конфликт",
     goalSuggestRelGratitude: "Выражать больше благодарности",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Тренироваться 3 раза в неделю",
     goalSuggestHealthSleep: "Спать 8 часов каждую ночь",
     goalSuggestHealthWater: "Пить больше воды",
     goalSuggestHealthSteps: "Делать 10 000 шагов в день",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Откладывать 10% зарплаты",
     goalSuggestFinBudget: "Создать бюджет",
     goalSuggestFinDebt: "Погасить долги",
     goalSuggestFinEmergency: "Создать резервный фонд",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Встречаться с друзьями еженедельно",
     goalSuggestSocActivity: "Присоединиться к новой активности",
     goalSuggestSocInitiate: "Проявлять инициативу в соц. мероприятиях",
     goalSuggestSocMeet: "Знакомиться с новыми людьми",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Научиться играть на инструменте",
     goalSuggestHobRead: "Читать книгу в месяц",
     goalSuggestHobCreative: "Начать творческий проект",
     goalSuggestHobNew: "Попробовать новое хобби",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Медитировать ежедневно",
     goalSuggestSpiNature: "Выходить на природу еженедельно",
     goalSuggestSpiGratitude: "Практиковать благодарность",
     goalSuggestSpiValues: "Размышлять о ценностях",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Пройти курс",
     goalSuggestGrowHabit: "Работать над плохой привычкой",
     goalSuggestGrowDiscipline: "Развивать самодисциплину",
     goalSuggestGrowBoundaries: "Устанавливать более чёткие границы",
-    // Goal UI
     addNewGoal: "Добавить новую цель",
     confirmDeleteGoal: "Вы уверены, что хотите удалить эту цель?",
     thanks: "Спасибо! 🙏",
     checkYourTrophyCollection: "Посмотрите свою коллекцию трофеев!",
-    // Celebration messages
     celebrationFantastic: "Фантастика!",
     celebrationFantasticMsg: "Вы сделали это! Достижение цели - это немалый подвиг. Найдите время отпраздновать эту победу!",
     celebrationBrilliant: "Блестяще!",
@@ -7985,7 +6985,6 @@ export const translations = {
     celebrationBullseyeMsg: "Ещё одна цель достигнута! Ваш фокус вдохновляет. Какое следующее приключение?",
     celebrationBeautiful: "Прекрасно!",
     celebrationBeautifulMsg: "Вы доказали, что можете ставить цели и достигать их. Это суперспособность!",
-    // Category celebration messages
     celebrationWorkMsg1: "Ваша карьера продвигается! Это откроет новые двери.",
     celebrationWorkMsg2: "Профессиональный рост - это путешествие длиною в жизнь, и вы на правильном пути!",
     celebrationRelMsg1: "Инвестировать в отношения - самое важное, что мы можем делать. Отличный приоритет!",
@@ -8014,20 +7013,6 @@ export const translations = {
     yourBadges: "Ваши значки",
     earnedBadges: "Заработанные значки",
     newBadge: "Новый значок!",
-    myBadges: "Мои значки",
-    // Badge titles
-    badge_first_goal: "Первый шаг",
-    badge_streak_7: "7 дней подряд",
-    badge_five_goals: "Целеустремлённый",
-    badge_ten_goals: "Мастер",
-    badge_health_hero: "Герой здоровья",
-    badge_consistency: "Постоянство",
-    badge_quiz_beginner: "Новичок в викторине",
-    badge_quiz_master: "Мастер викторины",
-    badge_knowledge_seeker: "Искатель знаний",
-    badge_mental_health_pro: "Эксперт псих. здоровья",
-    badge_diary_starter: "Начало дневника",
-    badge_reflection_master: "Мастер рефлексии",
     learningGames: "Проверь свои знания",
     learningGamesDesc: "Проверьте свои знания с веселыми викторинами!",
     gamesIntro: "Узнайте о психическом здоровье через увлекательные викторины! Выберите категорию и проверьте свои знания. Ваш прогресс сохраняется автоматически.",
@@ -8041,7 +7026,6 @@ export const translations = {
     seeResult: "Посмотреть результат",
     quizComplete: "Викторина завершена!",
     youGot: "Вы получили",
-    of: "из",
     correctAnswers: "правильных ответов",
     perfectScore: "Фантастика! Вы освоили эту тему! 🌟",
     greatScore: "Впечатляюще! У вас отличные знания! 🎯",
@@ -8057,7 +7041,6 @@ export const translations = {
     stress: "Стресс",
     anxiety: "Тревога",
     depression: "Депрессия",
-    understanding: "Понимание",
     learnAboutMentalHealth: "Узнайте о психическом здоровье",
     readMore: "Читать далее",
     chatSuggestions: "Предложения",
@@ -8069,15 +7052,12 @@ export const translations = {
     longestStreak: "Самая длинная серия",
     daysInARow: "дней подряд",
     day: "день",
-    days: "дней",
     keepItUp: "Так держать!",
     aboutApp: "О приложении",
     help: "Помощь",
     faq: "Частые вопросы",
     contactUs: "Связаться с нами",
     version: "Версия",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "Как проходит твой день?",
     howWasYourDay: "Как прошёл твой день?",
     timeToRelax: "Время отдохнуть и поразмышлять",
@@ -8091,8 +7071,6 @@ export const translations = {
     dailyQuote8: "Каждая рефлексия — шаг к самопознанию.",
     dailyQuote9: "Есть сила в признании того, что ты действительно чувствуешь.",
     dailyQuote10: "Тебе не нужно иметь все ответы сегодня.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Как тебя зовут?",
     setupNameUsedLocally: "Используется только локально на устройстве",
     setupYourName: "Твоё имя",
@@ -8144,8 +7122,6 @@ export const translations = {
     chatMessageSaved: "Сохранено!",
     chatMessageSavedDesc: "Сообщение сохранено.",
     chatTyping: "Печатает...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "Привет! 👋 Рад тебя видеть! Как ты себя чувствуешь сегодня?",
     chatWelcomeTitle: "Привет! 👋",
     chatWelcomeText: "Это безопасное пространство для рефлексии.",
@@ -8248,7 +7224,6 @@ export const translations = {
     closingRestart: "Начать заново",
     crisisText: "Если тебе очень тяжело, помощь доступна.",
     callHelpline: "Позвонить на телефон доверия: 8-800-2000-122",
-    
     crisisTitle: "Ты не один/одна",
     crisisMessage: "Есть люди, которые хотят помочь.",
     crisisHelpline: "Телефон доверия",
@@ -8278,8 +7253,6 @@ export const translations = {
     commonBack: "Назад",
     commonClose: "Закрыть",
     commonOk: "ОК",
-    
-    // Game Categories
     gameCategory_selfEsteem_title: "Самооценка",
     gameCategory_selfEsteem_desc: "Узнай о самооценке, уверенности и стыде",
     gameCategory_coping_title: "Совладание",
@@ -8292,23 +7265,14 @@ export const translations = {
     gameCategory_anxiety_desc: "Узнай о тревоге и что может помочь",
     gameCategory_depression_title: "Депрессия",
     gameCategory_depression_desc: "Понимай депрессию и путь к выздоровлению",
-    
-    // Home screen
     dailyEncouragement: "Ежедневное ободрение",
     welcomeMessage: "Твой путь начинается здесь",
     welcomeSubtext: "Помни, что каждый день — это новая возможность позаботиться о себе. Ты делаешь фантастическую работу, размышляя о своих мыслях и чувствах.",
-    recentReflections: "Недавние размышления",
     noReflectionsYet: "Размышлений пока нет",
     startFirstReflection: "Начни своё первое размышление",
     reflectionsTotal: "Всего размышлений",
-    thisWeek: "На этой неделе",
-    seeAll: "Смотреть все",
-    
-    // Feelings
     peaceful: "Мирный",
     afraid: "Испуганный",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Внешний вид",
     backgroundImage: "Фоновое изображение",
     selectBackground: "Выбрать фон",
@@ -8332,65 +7296,37 @@ export const translations = {
     backupSubtext: "Сохраните свой дневник в облаке",
     deleteAllData: "Удалить все данные",
     deleteAllDataConfirm: "Вы уверены, что хотите удалить все данные? Это действие нельзя отменить.",
-    delete: "Удалить",
     years: "лет",
     setAge: "Указать возраст",
     invalidAge: "Пожалуйста, введите корректный возраст",
     enterName: "Введите имя",
     nameUpdated: "Имя обновлено!",
     success: "Успех",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Сферы жизни",
     lifeSubtitle: "Отслеживайте различные области своей жизни",
-    notYetAnswered: "Ещё не отвечено",
     edit: "Редактировать",
-    relationships: "Отношения",
-    finances: "Финансы",
-    hobbies: "Хобби",
-    spirituality: "Духовность",
-    personalGrowth: "Личностный рост",
     lifeYes: "Да",
     lifeNo: "Нет",
-    
-    // Life area questions
     lifeStatus: "Статус",
     lifeWorkplace: "Где вы работаете?",
     lifeWorkplacePlaceholder: "Введите место работы...",
     lifeSatisfied: "Вы довольны?",
     lifeFutureGoals: "Как вы видите эту сферу жизни через 5 лет?",
     lifeFuturePlaceholder: "Опишите своё будущее...",
-    
-    // Work questions
     workSatisfiedQuestion: "Вы довольны своей карьерной ситуацией?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Семейное положение",
     livingSituationLabel: "Жилищная ситуация",
     relationSatisfiedQuestion: "Вы довольны своими близкими отношениями?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Физическое здоровье",
     healthExerciseLabel: "Привычки к тренировкам",
     healthSleepLabel: "Качество сна",
-    
-    // Finance questions and labels
     financeSituationLabel: "Финансовая ситуация",
     financeSavingQuestion: "Вы регулярно откладываете деньги?",
     financeDebtLabel: "Ситуация с долгами",
-    
-    // Social questions and labels
     socialFrequencyLabel: "Как часто вы встречаетесь с друзьями?",
     socialQualityLabel: "Качество дружбы",
     socialSatisfiedQuestion: "Вы довольны своей социальной жизнью?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Время для хобби",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Духовная/значимая практика",
-    
-    // Work status options
     workFullTime: "Полная занятость",
     workPartTime: "Частичная занятость",
     workFreelance: "Фриланс",
@@ -8399,8 +7335,6 @@ export const translations = {
     workFurloughed: "В отпуске",
     workRetired: "На пенсии",
     workOther: "Другое",
-    
-    // Relationship status options
     relationSingle: "Холост/Не замужем",
     relationInRelationship: "В отношениях",
     relationCohabiting: "Живём вместе",
@@ -8409,65 +7343,47 @@ export const translations = {
     relationDivorced: "Разведён(а)",
     relationWidowed: "Вдовец/Вдова",
     relationComplicated: "Всё сложно",
-    
-    // Living situation options
     livingAlone: "Живу один/одна",
     livingPartner: "Живу с партнёром",
     livingFamily: "Живу с семьёй",
     livingFriends: "Живу с друзьями",
     livingParents: "Живу с родителями",
-    
-    // Health options
     healthVeryGood: "Очень хорошее",
     healthGood: "Хорошее",
     healthMedium: "Среднее",
     healthCouldBeBetter: "Могло бы быть лучше",
     healthStruggling: "С трудом",
-    
-    // Exercise options
     exerciseDaily: "Ежедневные тренировки",
     exerciseMultipleWeek: "Несколько раз в неделю",
     exerciseWeekly: "Еженедельно",
     exerciseSometimes: "Иногда",
     exerciseRarely: "Редко",
     exerciseNever: "Никогда",
-    
-    // Sleep options
     sleepVeryWell: "Сплю очень хорошо",
     sleepWell: "Сплю хорошо",
     sleepOk: "Сплю нормально",
     sleepBadly: "Сплю плохо",
     sleepStruggling: "Проблемы со сном",
-    
-    // Finance options
     financeVeryGood: "Очень хорошая",
     financeGood: "Хорошая",
     financeStable: "Стабильная",
     financeTight: "Напряжённая",
     financeDifficult: "Сложная",
-    
-    // Debt options
     debtNone: "Нет долгов",
     debtMortgageOnly: "Только ипотека",
     debtSome: "Есть долги",
     debtPayingOff: "Выплачиваю долги",
     debtStruggling: "Проблемы с долгами",
-    
-    // Social frequency options
     socialMultipleWeek: "Несколько раз в неделю",
     socialWeekly: "Еженедельно",
     socialFewTimesMonth: "Несколько раз в месяц",
     socialMonthly: "Ежемесячно",
     socialRarely: "Редко",
-    
-    // Friendship quality options
     friendsManyClose: "Много близких друзей",
     friendsSomeGood: "Несколько хороших друзей",
     friendsFewGood: "Мало, но хорошие друзья",
     friendsWantMore: "Хочу больше друзей",
     friendsLonely: "Чувствую себя одиноким",
-    
-    // Hobby time options
     hobbyLotsTime: "Много времени",
     hobbyEnoughTime: "Достаточно времени",
     hobbyMoreTime: "Хотелось бы больше времени",
@@ -8476,8 +7392,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Чем вы любите заниматься в свободное время?",
     hobbyActivitiesPlaceholder: "Напр.: читать, заниматься спортом, играть...",
     hobbyEnoughTimeQuestion: "Вы уделяете достаточно времени тому, что любите?",
-    
-    // Spirituality options
     spiritMeditation: "Медитация",
     spiritReligion: "Религия/вера",
     spiritYoga: "Йога",
@@ -8491,8 +7405,6 @@ export const translations = {
     spiritSometimes: "Иногда",
     spiritRarely: "Редко",
     spiritMeaningQuestion: "Чувствуете ли вы, что жизнь имеет смысл?",
-    
-    // Personal growth options
     growthLearningQuestion: "Учитесь ли вы новому?",
     growthAlways: "Да, постоянно",
     growthOften: "Да, часто",
@@ -8503,8 +7415,6 @@ export const translations = {
     growthReadingQuestion: "Читаете ли вы книги/статьи для саморазвития?",
     growthReadRegularly: "Да, регулярно",
     growthReadSometimes: "Да, иногда",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Дорогой дневник...",
     colorBurgundy: "Бордовый",
     colorNavy: "Тёмно-синий",
@@ -8657,12 +7567,8 @@ export const translations = {
     positionBottom: "Внизу",
     moodAmazing: "Потрясающе",
     moodHappy: "Счастливый",
-    moodGood: "Хорошо",
-    moodOkay: "Нормально",
     moodSad: "Грустный",
     moodAnxious: "Тревожный",
-    
-    // Diary UI labels
     fontType: "Шрифт",
     fontSize: "Размер шрифта",
     titlePosition: "Позиция заголовка",
@@ -8676,8 +7582,6 @@ export const translations = {
     camera: "Камера",
     selectBackgroundColor: "Выбрать цвет фона",
     selectFont: "Выбрать шрифт",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Январь",
     monthJanuaryDesc: "Спокойная зимняя мелодия",
     monthFebruary: "Февраль",
@@ -8705,8 +7609,6 @@ export const translations = {
     ambientMusic: "Фоновая музыка",
     selectTrack: "Выбрать трек",
     nowPlaying: "Сейчас играет",
-    
-    // === TROPHIES ===
     trophies: "Трофеи",
     trophyEarned: "Трофей получен!",
     trophyLocked: "Заблокировано",
@@ -8779,12 +7681,10 @@ export const translations = {
     rarityUncommon: "Необычный",
     rarityRare: "Редкий",
     rarityEpic: "Эпический",
-    rarityLegendary: "Легендарный",
+    rarityLegendary: "Легендарный"
   },
-
   ar: {
     appName: "يوميات العلاج",
-    // Navigation
     home: "الرئيسية",
     today: "اليوم",
     totalReflections: "إجمالي التأملات",
@@ -8795,7 +7695,6 @@ export const translations = {
     goals: "أهداف",
     myGoals: "أهدافي",
     myBadges: "شاراتي",
-    // Badge titles
     badge_first_goal: "الخطوة الأولى",
     badge_streak_7: "سلسلة 7 أيام",
     badge_five_goals: "طموح",
@@ -8808,7 +7707,7 @@ export const translations = {
     badge_mental_health_pro: "خبير صحة نفسية",
     badge_diary_starter: "بداية اليوميات",
     badge_reflection_master: "سيد التأمل",
-    understanding: "فهم",
+    understanding: "الفهم",
     learnShort: "تعلم",
     myNotes: "ملاحظاتي",
     settings: "الإعدادات",
@@ -8868,24 +7767,20 @@ export const translations = {
     saveEntry: "حفظ الإدخال",
     entrySaved: "تم حفظ الإدخال!",
     summary: "ملخص",
-    lifeOverview: "نظرة على الحياة",
+    lifeOverview: "مجالات الحياة",
     reflectOnLifeAreas: "فكر في مختلف مجالات حياتك",
     lifeAreas: "مجالات الحياة",
     journalSummary: "يومياتك",
     reflections: "تأملات",
     goalsCompleted: "الأهداف المكتملة",
-    
-    // Goal categories
     work: "العمل/المهنة",
     relationships: "العلاقات",
     health: "الصحة",
     finances: "المالية",
-    social: "اجتماعي",
+    social: "العلاقات الاجتماعية",
     hobbies: "الهوايات",
-    spirituality: "النمو الروحي",
-    personalGrowth: "التطوير الشخصي",
-    
-    // Suggested goals
+    spirituality: "الروحانية",
+    personalGrowth: "النمو الشخصي",
     suggestedGoals: "أهداف مقترحة",
     selectSuggestion: "اختر اقتراحًا",
     workGoal1: "إتمام مشروع مهم",
@@ -8921,21 +7816,13 @@ export const translations = {
     personalGrowthGoal3: "التغلب على خوف",
     personalGrowthGoal4: "تحديد وتحقيق هدف كبير",
     thisWeek: "هذا الأسبوع",
-    recentReflections: "تأملات حديثة",
+    recentReflections: "التأملات الأخيرة",
     seeAll: "عرض الكل",
     updateLifeArea: "تحديث المجال",
     lastUpdated: "آخر تحديث",
     update: "تحديث",
     reflect: "تأمل",
-    notYetAnswered: "لم يتم الرد بعد",
-    work: "العمل/المهنة",
-    relationships: "العلاقات/العائلة",
-    health: "الصحة",
-    finances: "المالية",
-    social: "العلاقات الاجتماعية",
-    hobbies: "الهوايات/الترفيه",
-    spirituality: "الروحانية/المعنى",
-    personalGrowth: "النمو الشخصي",
+    notYetAnswered: "لم يتم الإجابة بعد",
     howIsThisArea: "كيف هذا المجال في حياتك الآن؟",
     chatWithTherapist: "محادثة مع معالج",
     therapistAvailable: "المعالج متاح",
@@ -8997,13 +7884,10 @@ export const translations = {
     errorOccurred: "حدث خطأ",
     tryAgain: "حاول مرة أخرى",
     networkError: "خطأ في الشبكة.",
-    
-    // Additional missing keys for Arabic
     chooseAvatar: "اختر صورة رمزية",
     goalProgress: "التقدم",
     goalCompleted: "مكتمل",
     tapToOpen: "اضغط للفتح",
-    // Goal categories
     goalCatWork: "العمل",
     goalCatRelationships: "العلاقات",
     goalCatHealth: "الصحة",
@@ -9012,7 +7896,6 @@ export const translations = {
     goalCatHobbies: "الهوايات",
     goalCatSpirituality: "الروحانية",
     goalCatPersonalGrowth: "النمو الشخصي",
-    // Goal form
     selectCategory: "اختر الفئة",
     suggestions: "اقتراحات",
     whatIsYourGoal: "ما هو هدفك؟",
@@ -9020,60 +7903,48 @@ export const translations = {
     descriptionOptional: "الوصف (اختياري)",
     whyIsThisImportant: "لماذا هذا مهم لك؟",
     selectDuration: "اختر المدة",
-    // Duration options
     duration1Week: "أسبوع واحد",
     duration1Month: "شهر واحد",
     duration3Months: "3 أشهر",
     duration6Months: "6 أشهر",
-    // Days display
     daysOver: "أيام متأخر",
     daysLeft: "أيام متبقية",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "تعلم مهارة جديدة",
     goalSuggestWorkProject: "إكمال مشروع مهم",
     goalSuggestWorkBalance: "تحسين التوازن بين العمل والحياة",
     goalSuggestWorkFeedback: "طلب ملاحظات من الزملاء",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "قضاء المزيد من الوقت الجيد مع الشريك",
     goalSuggestRelFamily: "الاتصال بالعائلة أكثر",
     goalSuggestRelConflict: "حل نزاع",
     goalSuggestRelGratitude: "التعبير عن المزيد من الامتنان",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "التمرين 3 مرات في الأسبوع",
     goalSuggestHealthSleep: "النوم 8 ساعات كل ليلة",
     goalSuggestHealthWater: "شرب المزيد من الماء",
     goalSuggestHealthSteps: "المشي 10,000 خطوة يومياً",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "توفير 10% من الراتب",
     goalSuggestFinBudget: "إنشاء ميزانية",
     goalSuggestFinDebt: "سداد الديون",
     goalSuggestFinEmergency: "إنشاء صندوق طوارئ",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "لقاء الأصدقاء أسبوعياً",
     goalSuggestSocActivity: "الانضمام لنشاط جديد",
     goalSuggestSocInitiate: "أخذ المبادرة للأحداث الاجتماعية",
     goalSuggestSocMeet: "التعرف على أشخاص جدد",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "تعلم العزف على آلة موسيقية",
     goalSuggestHobRead: "قراءة كتاب في الشهر",
     goalSuggestHobCreative: "بدء مشروع إبداعي",
     goalSuggestHobNew: "تجربة هواية جديدة",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "التأمل يومياً",
     goalSuggestSpiNature: "الخروج للطبيعة أسبوعياً",
     goalSuggestSpiGratitude: "ممارسة الامتنان",
     goalSuggestSpiValues: "التأمل في القيم",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "أخذ دورة تدريبية",
     goalSuggestGrowHabit: "العمل على عادة سيئة",
     goalSuggestGrowDiscipline: "تطوير الانضباط الذاتي",
     goalSuggestGrowBoundaries: "وضع حدود أوضح",
-    // Goal UI
     addNewGoal: "إضافة هدف جديد",
     confirmDeleteGoal: "هل أنت متأكد من حذف هذا الهدف؟",
     thanks: "شكراً! 🙏",
     checkYourTrophyCollection: "شاهد مجموعة جوائزك!",
-    // Celebration messages
     celebrationFantastic: "رائع!",
     celebrationFantasticMsg: "لقد فعلتها! تحقيق هدف ليس بالأمر السهل. خذ وقتاً للاحتفال بهذا الانتصار!",
     celebrationBrilliant: "مذهل!",
@@ -9090,7 +7961,6 @@ export const translations = {
     celebrationBullseyeMsg: "هدف آخر تحقق! تركيزك ملهم. ما المغامرة التالية؟",
     celebrationBeautiful: "جميل!",
     celebrationBeautifulMsg: "أثبت أنك تستطيع وضع أهداف وتحقيقها. هذه قوة خارقة!",
-    // Category celebration messages
     celebrationWorkMsg1: "مسيرتك المهنية تتقدم! هذا سيفتح أبواباً.",
     celebrationWorkMsg2: "النمو المهني رحلة حياة، وأنت على الطريق الصحيح!",
     celebrationRelMsg1: "الاستثمار في العلاقات أهم شيء يمكننا فعله. أولوية ممتازة!",
@@ -9119,20 +7989,6 @@ export const translations = {
     yourBadges: "شاراتك",
     earnedBadges: "الشارات المكتسبة",
     newBadge: "شارة جديدة!",
-    myBadges: "شاراتي",
-    // Badge titles
-    badge_first_goal: "الخطوة الأولى",
-    badge_streak_7: "سلسلة 7 أيام",
-    badge_five_goals: "طموح",
-    badge_ten_goals: "الماستر",
-    badge_health_hero: "بطل الصحة",
-    badge_consistency: "ثابت",
-    badge_quiz_beginner: "مبتدئ الاختبار",
-    badge_quiz_master: "سيد الاختبار",
-    badge_knowledge_seeker: "باحث عن المعرفة",
-    badge_mental_health_pro: "خبير صحة نفسية",
-    badge_diary_starter: "بداية اليوميات",
-    badge_reflection_master: "سيد التأمل",
     learningGames: "اختبر معرفتك",
     learningGamesDesc: "اختبر معرفتك مع اختبارات ممتعة!",
     gamesIntro: "تعلم عن الصحة النفسية من خلال اختبارات ممتعة! اختر فئة واختبر معرفتك. يتم حفظ تقدمك تلقائياً.",
@@ -9146,7 +8002,6 @@ export const translations = {
     seeResult: "عرض النتيجة",
     quizComplete: "تم إكمال الاختبار!",
     youGot: "حصلت على",
-    of: "من",
     correctAnswers: "إجابات صحيحة",
     perfectScore: "رائع! أنت متقن لهذا الموضوع! 🌟",
     greatScore: "مذهل! لديك معرفة ممتازة! 🎯",
@@ -9162,7 +8017,6 @@ export const translations = {
     stress: "التوتر",
     anxiety: "القلق",
     depression: "الاكتئاب",
-    understanding: "الفهم",
     learnAboutMentalHealth: "تعرف على الصحة النفسية",
     readMore: "اقرأ المزيد",
     chatSuggestions: "اقتراحات",
@@ -9174,15 +8028,12 @@ export const translations = {
     longestStreak: "أطول سلسلة",
     daysInARow: "أيام متتالية",
     day: "يوم",
-    days: "أيام",
     keepItUp: "استمر!",
     aboutApp: "عن التطبيق",
     help: "مساعدة",
     faq: "الأسئلة الشائعة",
     contactUs: "تواصل معنا",
     version: "الإصدار",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "كيف يسير يومك؟",
     howWasYourDay: "كيف كان يومك؟",
     timeToRelax: "حان وقت الاسترخاء والتأمل",
@@ -9196,8 +8047,6 @@ export const translations = {
     dailyQuote8: "كل تأمل هو خطوة نحو فهم الذات.",
     dailyQuote9: "هناك قوة في الاعتراف بما تشعر به حقًا.",
     dailyQuote10: "لا تحتاج إلى الحصول على كل الإجابات اليوم.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "ما اسمك؟",
     setupNameUsedLocally: "يُستخدم فقط محلياً على جهازك",
     setupYourName: "اسمك",
@@ -9249,8 +8098,6 @@ export const translations = {
     chatMessageSaved: "تم الحفظ!",
     chatMessageSavedDesc: "تم حفظ الرسالة.",
     chatTyping: "يكتب...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "مرحباً! 👋 سعيد برؤيتك! كيف حالك اليوم؟",
     chatWelcomeTitle: "مرحباً! 👋",
     chatWelcomeText: "هذا مكان آمن للتأمل والتفكير.",
@@ -9353,7 +8200,6 @@ export const translations = {
     closingRestart: "البدء من جديد",
     crisisText: "إذا كنت تمر بوقت صعب جداً، المساعدة متاحة.",
     callHelpline: "اتصل بخط المساعدة",
-    
     crisisTitle: "لست وحدك",
     crisisMessage: "هناك أشخاص يريدون مساعدتك.",
     crisisHelpline: "خط المساعدة",
@@ -9383,8 +8229,6 @@ export const translations = {
     commonBack: "رجوع",
     commonClose: "إغلاق",
     commonOk: "موافق",
-    
-    // Game Categories
     gameCategory_selfEsteem_title: "تقدير الذات",
     gameCategory_selfEsteem_desc: "تعلم عن تقدير الذات والثقة والعار",
     gameCategory_coping_title: "التكيف",
@@ -9397,23 +8241,14 @@ export const translations = {
     gameCategory_anxiety_desc: "تعلم عن القلق وما يمكن أن يساعد",
     gameCategory_depression_title: "الاكتئاب",
     gameCategory_depression_desc: "افهم الاكتئاب والطريق إلى التعافي",
-    
-    // Home screen
     dailyEncouragement: "تشجيع اليوم",
     welcomeMessage: "رحلتك تبدأ هنا",
     welcomeSubtext: "تذكر أن كل يوم هو فرصة جديدة للاعتناء بنفسك. أنت تقوم بعمل رائع في التفكير في أفكارك ومشاعرك.",
-    recentReflections: "التأملات الأخيرة",
     noReflectionsYet: "لا توجد تأملات بعد",
     startFirstReflection: "ابدأ تأملك الأول",
     reflectionsTotal: "إجمالي التأملات",
-    thisWeek: "هذا الأسبوع",
-    seeAll: "عرض الكل",
-    
-    // Feelings
     peaceful: "مسالم",
     afraid: "خائف",
-    
-    // === SETTINGS SCREEN ===
     appearance: "المظهر",
     backgroundImage: "صورة الخلفية",
     selectBackground: "اختر الخلفية",
@@ -9437,65 +8272,37 @@ export const translations = {
     backupSubtext: "احفظ يومياتك في السحابة",
     deleteAllData: "حذف جميع البيانات",
     deleteAllDataConfirm: "هل أنت متأكد من حذف جميع البيانات؟ لا يمكن التراجع عن هذا الإجراء.",
-    delete: "حذف",
     years: "سنوات",
     setAge: "تحديد العمر",
     invalidAge: "يرجى إدخال عمر صحيح",
     enterName: "أدخل الاسم",
     nameUpdated: "تم تحديث الاسم!",
     success: "نجاح",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "مجالات الحياة",
     lifeSubtitle: "تتبع مختلف مجالات حياتك",
-    notYetAnswered: "لم يتم الإجابة بعد",
     edit: "تعديل",
-    relationships: "العلاقات",
-    finances: "المالية",
-    hobbies: "الهوايات",
-    spirituality: "الروحانية",
-    personalGrowth: "النمو الشخصي",
     lifeYes: "نعم",
     lifeNo: "لا",
-    
-    // Life area questions
     lifeStatus: "الحالة",
     lifeWorkplace: "أين تعمل؟",
     lifeWorkplacePlaceholder: "أدخل مكان العمل...",
     lifeSatisfied: "هل أنت راضٍ؟",
     lifeFutureGoals: "كيف ترى هذا المجال من حياتك بعد 5 سنوات؟",
     lifeFuturePlaceholder: "صف مستقبلك...",
-    
-    // Work questions
     workSatisfiedQuestion: "هل أنت راضٍ عن وضعك المهني؟",
-    
-    // Relationship questions and labels
     relationStatusLabel: "الحالة الاجتماعية",
     livingSituationLabel: "وضع السكن",
     relationSatisfiedQuestion: "هل أنت راضٍ عن علاقاتك القريبة؟",
-    
-    // Health questions and labels
     healthPhysicalLabel: "الصحة البدنية",
     healthExerciseLabel: "عادات الرياضة",
     healthSleepLabel: "جودة النوم",
-    
-    // Finance questions and labels
     financeSituationLabel: "الوضع المالي",
     financeSavingQuestion: "هل تدخر المال بانتظام؟",
     financeDebtLabel: "وضع الديون",
-    
-    // Social questions and labels
     socialFrequencyLabel: "كم مرة تقابل أصدقاءك؟",
     socialQualityLabel: "جودة الصداقات",
     socialSatisfiedQuestion: "هل أنت راضٍ عن حياتك الاجتماعية؟",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "وقت للهوايات",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "ممارسة روحية/ذات معنى",
-    
-    // Work status options
     workFullTime: "موظف بدوام كامل",
     workPartTime: "موظف بدوام جزئي",
     workFreelance: "عمل حر",
@@ -9504,8 +8311,6 @@ export const translations = {
     workFurloughed: "في إجازة",
     workRetired: "متقاعد",
     workOther: "آخر",
-    
-    // Relationship status options
     relationSingle: "أعزب",
     relationInRelationship: "في علاقة",
     relationCohabiting: "يعيش مع شريك",
@@ -9514,65 +8319,47 @@ export const translations = {
     relationDivorced: "مطلق",
     relationWidowed: "أرمل",
     relationComplicated: "الأمر معقد",
-    
-    // Living situation options
     livingAlone: "يعيش وحده",
     livingPartner: "يعيش مع شريك",
     livingFamily: "يعيش مع العائلة",
     livingFriends: "يعيش مع أصدقاء",
     livingParents: "يعيش مع الوالدين",
-    
-    // Health options
     healthVeryGood: "جيدة جداً",
     healthGood: "جيدة",
     healthMedium: "متوسطة",
     healthCouldBeBetter: "يمكن أن تكون أفضل",
     healthStruggling: "أعاني",
-    
-    // Exercise options
     exerciseDaily: "تمارين يومية",
     exerciseMultipleWeek: "عدة مرات في الأسبوع",
     exerciseWeekly: "أسبوعياً",
     exerciseSometimes: "أحياناً",
     exerciseRarely: "نادراً",
     exerciseNever: "أبداً",
-    
-    // Sleep options
     sleepVeryWell: "أنام جيداً جداً",
     sleepWell: "أنام جيداً",
     sleepOk: "أنام بشكل مقبول",
     sleepBadly: "أنام سيئاً",
     sleepStruggling: "أعاني من مشاكل النوم",
-    
-    // Finance options
     financeVeryGood: "جيدة جداً",
     financeGood: "جيدة",
     financeStable: "مستقرة",
     financeTight: "ضيقة",
     financeDifficult: "صعبة",
-    
-    // Debt options
     debtNone: "لا ديون",
     debtMortgageOnly: "رهن عقاري فقط",
     debtSome: "بعض الديون",
     debtPayingOff: "أسدد الديون",
     debtStruggling: "أعاني من الديون",
-    
-    // Social frequency options
     socialMultipleWeek: "عدة مرات في الأسبوع",
     socialWeekly: "أسبوعياً",
     socialFewTimesMonth: "عدة مرات في الشهر",
     socialMonthly: "شهرياً",
     socialRarely: "نادراً",
-    
-    // Friendship quality options
     friendsManyClose: "أصدقاء مقربون كثيرون",
     friendsSomeGood: "بعض الأصدقاء الجيدين",
     friendsFewGood: "قليل لكن جيدون",
     friendsWantMore: "أريد المزيد من الأصدقاء",
     friendsLonely: "أشعر بالوحدة",
-    
-    // Hobby time options
     hobbyLotsTime: "وقت كثير",
     hobbyEnoughTime: "وقت كافٍ",
     hobbyMoreTime: "يمكن أن يكون أكثر",
@@ -9581,8 +8368,6 @@ export const translations = {
     hobbyActivitiesQuestion: "ماذا تحب أن تفعل في وقت فراغك؟",
     hobbyActivitiesPlaceholder: "مثال: القراءة، الرياضة، الألعاب...",
     hobbyEnoughTimeQuestion: "هل تقضي وقتاً كافياً فيما تحب؟",
-    
-    // Spirituality options
     spiritMeditation: "التأمل",
     spiritReligion: "الدين/الإيمان",
     spiritYoga: "اليوغا",
@@ -9596,8 +8381,6 @@ export const translations = {
     spiritSometimes: "أحياناً",
     spiritRarely: "نادراً",
     spiritMeaningQuestion: "هل تشعر أن للحياة معنى؟",
-    
-    // Personal growth options
     growthLearningQuestion: "هل تتعلم أشياء جديدة؟",
     growthAlways: "نعم، دائماً",
     growthOften: "نعم، غالباً",
@@ -9608,8 +8391,6 @@ export const translations = {
     growthReadingQuestion: "هل تقرأ كتب/مقالات للتطوير الذاتي؟",
     growthReadRegularly: "نعم، بانتظام",
     growthReadSometimes: "نعم، أحياناً",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "عزيزتي المذكرة...",
     colorBurgundy: "عنابي",
     colorNavy: "كحلي",
@@ -9762,12 +8543,8 @@ export const translations = {
     positionBottom: "أسفل",
     moodAmazing: "مذهل",
     moodHappy: "سعيد",
-    moodGood: "جيد",
-    moodOkay: "عادي",
     moodSad: "حزين",
     moodAnxious: "قلق",
-    
-    // Diary UI labels
     fontType: "الخط",
     fontSize: "حجم الخط",
     titlePosition: "موقع العنوان",
@@ -9781,8 +8558,6 @@ export const translations = {
     camera: "الكاميرا",
     selectBackgroundColor: "اختر لون الخلفية",
     selectFont: "اختر الخط",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "يناير",
     monthJanuaryDesc: "لحن شتوي هادئ",
     monthFebruary: "فبراير",
@@ -9810,8 +8585,6 @@ export const translations = {
     ambientMusic: "موسيقى خلفية",
     selectTrack: "اختر المقطع",
     nowPlaying: "يتم التشغيل الآن",
-    
-    // === TROPHIES ===
     trophies: "الجوائز",
     trophyEarned: "تم الحصول على جائزة!",
     trophyLocked: "مقفل",
@@ -9884,12 +8657,10 @@ export const translations = {
     rarityUncommon: "غير شائع",
     rarityRare: "نادر",
     rarityEpic: "ملحمي",
-    rarityLegendary: "أسطوري",
+    rarityLegendary: "أسطوري"
   },
-
   pl: {
     appName: "Dziennik Terapeutyczny",
-    // Navigation
     home: "Strona główna",
     today: "Dziś",
     totalReflections: "Refleksje łącznie",
@@ -9900,7 +8671,6 @@ export const translations = {
     goals: "Cele",
     myGoals: "Moje cele",
     myBadges: "Moje odznaki",
-    // Badge titles
     badge_first_goal: "Pierwszy krok",
     badge_streak_7: "7-dniowa seria",
     badge_five_goals: "Wytrwały",
@@ -9973,24 +8743,20 @@ export const translations = {
     saveEntry: "Zapisz wpis",
     entrySaved: "Wpis zapisany!",
     summary: "Podsumowanie",
-    lifeOverview: "Przegląd życia",
+    lifeOverview: "Obszary życia",
     reflectOnLifeAreas: "Przemyśl różne obszary swojego życia",
     lifeAreas: "Obszary życia",
     journalSummary: "Twój dziennik",
     reflections: "Refleksje",
     goalsCompleted: "Cele ukończone",
-    
-    // Goal categories
     work: "Praca/Kariera",
     relationships: "Relacje",
     health: "Zdrowie",
     finances: "Finanse",
-    social: "Społeczne",
-    hobbies: "Hobby/Rozrywka",
-    spirituality: "Rozwój duchowy",
+    social: "Kontakty społeczne",
+    hobbies: "Hobby",
+    spirituality: "Duchowość",
     personalGrowth: "Rozwój osobisty",
-    
-    // Suggested goals
     suggestedGoals: "Sugerowane cele",
     selectSuggestion: "Wybierz sugestię",
     workGoal1: "Ukończyć ważny projekt",
@@ -10025,7 +8791,7 @@ export const translations = {
     personalGrowthGoal2: "Wziąć udział w kursie online",
     personalGrowthGoal3: "Pokonać strach",
     personalGrowthGoal4: "Wyznaczyć i osiągnąć wielki cel",
-    thisWeek: "Ten tydzień",
+    thisWeek: "W tym tygodniu",
     recentReflections: "Ostatnie refleksje",
     seeAll: "Zobacz wszystko",
     updateLifeArea: "Aktualizuj",
@@ -10033,14 +8799,6 @@ export const translations = {
     update: "Zaktualizuj",
     reflect: "Reflektuj",
     notYetAnswered: "Jeszcze nie odpowiedziano",
-    work: "Praca/Kariera",
-    relationships: "Związki/Rodzina",
-    health: "Zdrowie",
-    finances: "Finanse",
-    social: "Kontakty społeczne",
-    hobbies: "Hobby/Czas wolny",
-    spirituality: "Duchowość/Sens",
-    personalGrowth: "Rozwój osobisty",
     howIsThisArea: "Jak wygląda ten obszar życia?",
     chatWithTherapist: "Czat z terapeutą",
     therapistAvailable: "Terapeuta dostępny",
@@ -10102,8 +8860,6 @@ export const translations = {
     errorOccurred: "Wystąpił błąd",
     tryAgain: "Spróbuj ponownie",
     networkError: "Błąd sieci.",
-    
-    // Additional missing keys for Polish
     chooseAvatar: "Wybierz awatar",
     choose: "Wybierz",
     selectAvatarBelow: "Wybierz awatar poniżej",
@@ -10113,20 +8869,6 @@ export const translations = {
     yourBadges: "Twoje odznaki",
     earnedBadges: "Zdobyte odznaki",
     newBadge: "Nowa odznaka!",
-    myBadges: "Moje odznaki",
-    // Badge titles
-    badge_first_goal: "Pierwszy krok",
-    badge_streak_7: "7-dniowa seria",
-    badge_five_goals: "Wytrwały",
-    badge_ten_goals: "Mistrz",
-    badge_health_hero: "Bohater zdrowia",
-    badge_consistency: "Konsekwentny",
-    badge_quiz_beginner: "Początkujący w quizie",
-    badge_quiz_master: "Mistrz quizu",
-    badge_knowledge_seeker: "Poszukiwacz wiedzy",
-    badge_mental_health_pro: "Ekspert zdrowia psych.",
-    badge_diary_starter: "Początek dziennika",
-    badge_reflection_master: "Mistrz refleksji",
     learningGames: "Sprawdź swoją wiedzę",
     learningGamesDesc: "Sprawdź swoją wiedzę z zabawnymi quizami!",
     gamesIntro: "Ucz się o zdrowiu psychicznym przez zabawne quizy! Wybierz kategorię i sprawdź swoją wiedzę. Twój postęp zapisuje się automatycznie.",
@@ -10140,7 +8882,6 @@ export const translations = {
     seeResult: "Zobacz wynik",
     quizComplete: "Quiz ukończony!",
     youGot: "Uzyskałeś",
-    of: "z",
     correctAnswers: "poprawnych odpowiedzi",
     perfectScore: "Fantastycznie! Opanowałeś ten temat! 🌟",
     greatScore: "Imponujące! Masz świetną wiedzę! 🎯",
@@ -10156,13 +8897,11 @@ export const translations = {
     stress: "Stres",
     anxiety: "Lęk",
     depression: "Depresja",
-    understanding: "Zrozumienie",
     learnAboutMentalHealth: "Dowiedz się o zdrowiu psychicznym",
     readMore: "Czytaj więcej",
     goalProgress: "Postęp",
     goalCompleted: "Ukończono",
     tapToOpen: "Dotknij, aby otworzyć",
-    // Goal categories
     goalCatWork: "Praca",
     goalCatRelationships: "Relacje",
     goalCatHealth: "Zdrowie",
@@ -10171,7 +8910,6 @@ export const translations = {
     goalCatHobbies: "Hobby",
     goalCatSpirituality: "Duchowość",
     goalCatPersonalGrowth: "Rozwój osobisty",
-    // Goal form
     selectCategory: "Wybierz kategorię",
     suggestions: "Sugestie",
     whatIsYourGoal: "Jaki jest Twój cel?",
@@ -10179,60 +8917,48 @@ export const translations = {
     descriptionOptional: "Opis (opcjonalnie)",
     whyIsThisImportant: "Dlaczego jest to dla Ciebie ważne?",
     selectDuration: "Wybierz czas trwania",
-    // Duration options
     duration1Week: "1 tydzień",
     duration1Month: "1 miesiąc",
     duration3Months: "3 miesiące",
     duration6Months: "6 miesięcy",
-    // Days display
     daysOver: "dni opóźnienia",
     daysLeft: "dni pozostało",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Nauczyć się nowej umiejętności",
     goalSuggestWorkProject: "Ukończyć ważny projekt",
     goalSuggestWorkBalance: "Poprawić równowagę praca-życie",
     goalSuggestWorkFeedback: "Poprosić o feedback od współpracowników",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Więcej jakościowego czasu z partnerem",
     goalSuggestRelFamily: "Częściej dzwonić do rodziny",
     goalSuggestRelConflict: "Rozwiązać konflikt",
     goalSuggestRelGratitude: "Wyrażać więcej wdzięczności",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Ćwiczyć 3 razy w tygodniu",
     goalSuggestHealthSleep: "Spać 8 godzin każdej nocy",
     goalSuggestHealthWater: "Pić więcej wody",
     goalSuggestHealthSteps: "Robić 10 000 kroków dziennie",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Oszczędzać 10% pensji",
     goalSuggestFinBudget: "Stworzyć budżet",
     goalSuggestFinDebt: "Spłacić długi",
     goalSuggestFinEmergency: "Stworzyć fundusz awaryjny",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Spotykać się z przyjaciółmi co tydzień",
     goalSuggestSocActivity: "Dołączyć do nowej aktywności",
     goalSuggestSocInitiate: "Brać inicjatywę na wydarzeniach towarzyskich",
     goalSuggestSocMeet: "Poznawać nowych ludzi",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Nauczyć się gry na instrumencie",
     goalSuggestHobRead: "Czytać książkę miesięcznie",
     goalSuggestHobCreative: "Rozpocząć projekt kreatywny",
     goalSuggestHobNew: "Wypróbować nowe hobby",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Medytować codziennie",
     goalSuggestSpiNature: "Wychodzić na łono natury co tydzień",
     goalSuggestSpiGratitude: "Praktykować wdzięczność",
     goalSuggestSpiValues: "Reflektować nad wartościami",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Ukończyć kurs",
     goalSuggestGrowHabit: "Pracować nad złym nawykiem",
     goalSuggestGrowDiscipline: "Rozwijać samodyscyplinę",
     goalSuggestGrowBoundaries: "Stawiać jaśniejsze granice",
-    // Goal UI
     addNewGoal: "Dodaj nowy cel",
     confirmDeleteGoal: "Czy na pewno chcesz usunąć ten cel?",
     thanks: "Dziękuję! 🙏",
     checkYourTrophyCollection: "Sprawdź swoją kolekcję trofeów!",
-    // Celebration messages
     celebrationFantastic: "Fantastycznie!",
     celebrationFantasticMsg: "Udało Ci się! Osiągnięcie celu to nie byle co. Poświęć chwilę na świętowanie tego zwycięstwa!",
     celebrationBrilliant: "Wspaniale!",
@@ -10249,7 +8975,6 @@ export const translations = {
     celebrationBullseyeMsg: "Kolejny cel osiągnięty! Twój fokus jest inspirujący. Co jest następną przygodą?",
     celebrationBeautiful: "Pięknie!",
     celebrationBeautifulMsg: "Udowodniłeś, że możesz wyznaczać cele i je osiągać. To supermoc!",
-    // Category celebration messages
     celebrationWorkMsg1: "Twoja kariera posuwa się naprzód! To otworzy drzwi.",
     celebrationWorkMsg2: "Rozwój zawodowy to podróż na całe życie, a Ty jesteś na dobrej drodze!",
     celebrationRelMsg1: "Inwestowanie w relacje to najważniejsza rzecz, jaką możemy robić. Świetna priorytetyzacja!",
@@ -10279,15 +9004,12 @@ export const translations = {
     longestStreak: "Najdłuższa seria",
     daysInARow: "dni z rzędu",
     day: "dzień",
-    days: "dni",
     keepItUp: "Tak trzymaj!",
     aboutApp: "O aplikacji",
     help: "Pomoc",
     faq: "Często zadawane pytania",
     contactUs: "Skontaktuj się",
     version: "Wersja",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "Jak mija Ci dzień?",
     howWasYourDay: "Jak minął Ci dzień?",
     timeToRelax: "Czas na odpoczynek i refleksję",
@@ -10301,8 +9023,6 @@ export const translations = {
     dailyQuote8: "Każda refleksja to krok ku samopoznaniu.",
     dailyQuote9: "Jest siła w uznaniu tego, co naprawdę czujesz.",
     dailyQuote10: "Nie musisz mieć wszystkich odpowiedzi dzisiaj.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Jak masz na imię?",
     setupNameUsedLocally: "Używane tylko lokalnie na Twoim urządzeniu",
     setupYourName: "Twoje imię",
@@ -10354,8 +9074,6 @@ export const translations = {
     chatMessageSaved: "Zapisano!",
     chatMessageSavedDesc: "Wiadomość zapisana.",
     chatTyping: "Pisze...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "Cześć! 👋 Miło cię widzieć! Jak się dzisiaj czujesz?",
     chatWelcomeTitle: "Cześć! 👋",
     chatWelcomeText: "To bezpieczna przestrzeń do refleksji.",
@@ -10458,7 +9176,6 @@ export const translations = {
     closingRestart: "Zacznij od nowa",
     crisisText: "Jeśli przechodzisz przez bardzo trudny czas, pomoc jest dostępna.",
     callHelpline: "Zadzwoń na telefon zaufania: 116 123",
-    
     crisisTitle: "Nie jesteś sam/sama",
     crisisMessage: "Są ludzie, którzy chcą pomóc.",
     crisisHelpline: "Telefon zaufania",
@@ -10488,8 +9205,6 @@ export const translations = {
     commonBack: "Wstecz",
     commonClose: "Zamknij",
     commonOk: "OK",
-    
-    // Game Categories
     gameCategory_selfEsteem_title: "Poczucie własnej wartości",
     gameCategory_selfEsteem_desc: "Dowiedz się o samoocenie, pewności siebie i wstydzie",
     gameCategory_coping_title: "Radzenie sobie",
@@ -10502,23 +9217,14 @@ export const translations = {
     gameCategory_anxiety_desc: "Dowiedz się o lęku i co może pomóc",
     gameCategory_depression_title: "Depresja",
     gameCategory_depression_desc: "Zrozum depresję i drogę do wyzdrowienia",
-    
-    // Home screen
     dailyEncouragement: "Codzienne zachęty",
     welcomeMessage: "Twoja podróż zaczyna się tutaj",
     welcomeSubtext: "Pamiętaj, że każdy dzień to nowa okazja, by zadbać o siebie. Robisz fantastyczną robotę, zastanawiając się nad swoimi myślami i uczuciami.",
-    recentReflections: "Ostatnie refleksje",
     noReflectionsYet: "Brak refleksji jeszcze",
     startFirstReflection: "Rozpocznij swoją pierwszą refleksję",
     reflectionsTotal: "Refleksje łącznie",
-    thisWeek: "W tym tygodniu",
-    seeAll: "Zobacz wszystko",
-    
-    // Feelings
     peaceful: "Spokojny",
     afraid: "Przestraszony",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Wygląd",
     backgroundImage: "Obraz tła",
     selectBackground: "Wybierz tło",
@@ -10542,65 +9248,37 @@ export const translations = {
     backupSubtext: "Zapisz swój dziennik w chmurze",
     deleteAllData: "Usuń wszystkie dane",
     deleteAllDataConfirm: "Czy na pewno chcesz usunąć wszystkie dane? Tej operacji nie można cofnąć.",
-    delete: "Usuń",
     years: "lat",
     setAge: "Ustaw wiek",
     invalidAge: "Proszę podać prawidłowy wiek",
     enterName: "Wprowadź imię",
     nameUpdated: "Imię zostało zaktualizowane!",
     success: "Sukces",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Obszary życia",
     lifeSubtitle: "Śledź różne obszary swojego życia",
-    notYetAnswered: "Jeszcze nie odpowiedziano",
     edit: "Edytuj",
-    relationships: "Relacje",
-    finances: "Finanse",
-    hobbies: "Hobby",
-    spirituality: "Duchowość",
-    personalGrowth: "Rozwój osobisty",
     lifeYes: "Tak",
     lifeNo: "Nie",
-    
-    // Life area questions
     lifeStatus: "Status",
     lifeWorkplace: "Gdzie pracujesz?",
     lifeWorkplacePlaceholder: "Wpisz miejsce pracy...",
     lifeSatisfied: "Czy jesteś zadowolony/a?",
     lifeFutureGoals: "Jak widzisz ten obszar życia za 5 lat?",
     lifeFuturePlaceholder: "Opisz swoją przyszłość...",
-    
-    // Work questions
     workSatisfiedQuestion: "Czy jesteś zadowolony/a ze swojej sytuacji zawodowej?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Status związku",
     livingSituationLabel: "Sytuacja mieszkaniowa",
     relationSatisfiedQuestion: "Czy jesteś zadowolony/a ze swoich bliskich relacji?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Zdrowie fizyczne",
     healthExerciseLabel: "Nawyki ćwiczeń",
     healthSleepLabel: "Jakość snu",
-    
-    // Finance questions and labels
     financeSituationLabel: "Sytuacja finansowa",
     financeSavingQuestion: "Czy regularnie oszczędzasz pieniądze?",
     financeDebtLabel: "Sytuacja zadłużenia",
-    
-    // Social questions and labels
     socialFrequencyLabel: "Jak często spotykasz się z przyjaciółmi?",
     socialQualityLabel: "Jakość przyjaźni",
     socialSatisfiedQuestion: "Czy jesteś zadowolony/a ze swojego życia towarzyskiego?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Czas na hobby",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Praktyka duchowa/znacząca",
-    
-    // Work status options
     workFullTime: "Pełny etat",
     workPartTime: "Pół etatu",
     workFreelance: "Freelancer",
@@ -10609,8 +9287,6 @@ export const translations = {
     workFurloughed: "Na urlopie",
     workRetired: "Na emeryturze",
     workOther: "Inne",
-    
-    // Relationship status options
     relationSingle: "Singiel/Singielka",
     relationInRelationship: "W związku",
     relationCohabiting: "Mieszkam z partnerem",
@@ -10619,65 +9295,47 @@ export const translations = {
     relationDivorced: "Rozwiedziony/a",
     relationWidowed: "Wdowiec/Wdowa",
     relationComplicated: "To skomplikowane",
-    
-    // Living situation options
     livingAlone: "Mieszkam sam/sama",
     livingPartner: "Mieszkam z partnerem",
     livingFamily: "Mieszkam z rodziną",
     livingFriends: "Mieszkam z przyjaciółmi",
     livingParents: "Mieszkam z rodzicami",
-    
-    // Health options
     healthVeryGood: "Bardzo dobre",
     healthGood: "Dobre",
     healthMedium: "Średnie",
     healthCouldBeBetter: "Mogłoby być lepiej",
     healthStruggling: "Mam problemy",
-    
-    // Exercise options
     exerciseDaily: "Ćwiczę codziennie",
     exerciseMultipleWeek: "Kilka razy w tygodniu",
     exerciseWeekly: "Raz w tygodniu",
     exerciseSometimes: "Czasami",
     exerciseRarely: "Rzadko",
     exerciseNever: "Nigdy",
-    
-    // Sleep options
     sleepVeryWell: "Śpię bardzo dobrze",
     sleepWell: "Śpię dobrze",
     sleepOk: "Śpię ok",
     sleepBadly: "Śpię źle",
     sleepStruggling: "Mam problemy ze snem",
-    
-    // Finance options
     financeVeryGood: "Bardzo dobra",
     financeGood: "Dobra",
     financeStable: "Stabilna",
     financeTight: "Napięta",
     financeDifficult: "Trudna",
-    
-    // Debt options
     debtNone: "Brak długów",
     debtMortgageOnly: "Tylko kredyt hipoteczny",
     debtSome: "Mam trochę długów",
     debtPayingOff: "Spłacam długi",
     debtStruggling: "Problemy z długami",
-    
-    // Social frequency options
     socialMultipleWeek: "Kilka razy w tygodniu",
     socialWeekly: "Raz w tygodniu",
     socialFewTimesMonth: "Kilka razy w miesiącu",
     socialMonthly: "Raz w miesiącu",
     socialRarely: "Rzadko",
-    
-    // Friendship quality options
     friendsManyClose: "Wielu bliskich przyjaciół",
     friendsSomeGood: "Kilku dobrych przyjaciół",
     friendsFewGood: "Niewielu ale dobrych",
     friendsWantMore: "Chcę więcej przyjaciół",
     friendsLonely: "Czuję się samotny/a",
-    
-    // Hobby time options
     hobbyLotsTime: "Dużo czasu",
     hobbyEnoughTime: "Wystarczająco czasu",
     hobbyMoreTime: "Mógłbym mieć więcej czasu",
@@ -10686,8 +9344,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Co lubisz robić w wolnym czasie?",
     hobbyActivitiesPlaceholder: "Np. czytanie, ćwiczenia, gry...",
     hobbyEnoughTimeQuestion: "Czy poświęcasz wystarczająco czasu na to, co lubisz?",
-    
-    // Spirituality options
     spiritMeditation: "Medytacja",
     spiritReligion: "Religia/wiara",
     spiritYoga: "Joga",
@@ -10701,8 +9357,6 @@ export const translations = {
     spiritSometimes: "Czasami",
     spiritRarely: "Rzadko",
     spiritMeaningQuestion: "Czy czujesz, że życie ma sens?",
-    
-    // Personal growth options
     growthLearningQuestion: "Czy uczysz się nowych rzeczy?",
     growthAlways: "Tak, cały czas",
     growthOften: "Tak, często",
@@ -10713,8 +9367,6 @@ export const translations = {
     growthReadingQuestion: "Czy czytasz książki/artykuły o samorozwoju?",
     growthReadRegularly: "Tak, regularnie",
     growthReadSometimes: "Tak, czasami",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Drogi pamiętniku...",
     colorBurgundy: "Burgundowy",
     colorNavy: "Granatowy",
@@ -10867,12 +9519,8 @@ export const translations = {
     positionBottom: "Dół",
     moodAmazing: "Niesamowicie",
     moodHappy: "Szczęśliwy",
-    moodGood: "Dobrze",
-    moodOkay: "W porządku",
     moodSad: "Smutny",
     moodAnxious: "Niespokojny",
-    
-    // Diary UI labels
     fontType: "Czcionka",
     fontSize: "Rozmiar czcionki",
     titlePosition: "Pozycja tytułu",
@@ -10886,8 +9534,6 @@ export const translations = {
     camera: "Aparat",
     selectBackgroundColor: "Wybierz kolor tła",
     selectFont: "Wybierz czcionkę",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Styczeń",
     monthJanuaryDesc: "Spokojna zimowa melodia",
     monthFebruary: "Luty",
@@ -10915,8 +9561,6 @@ export const translations = {
     ambientMusic: "Muzyka tła",
     selectTrack: "Wybierz utwór",
     nowPlaying: "Teraz gra",
-    
-    // === TROPHIES ===
     trophies: "Trofea",
     trophyEarned: "Zdobyto trofeum!",
     trophyLocked: "Zablokowane",
@@ -10989,12 +9633,10 @@ export const translations = {
     rarityUncommon: "Niezwykły",
     rarityRare: "Rzadki",
     rarityEpic: "Epicki",
-    rarityLegendary: "Legendarny",
+    rarityLegendary: "Legendarny"
   },
-
   sv: {
     appName: "Mindary",
-    // Navigation
     home: "Hem",
     today: "Idag",
     totalReflections: "Reflektioner totalt",
@@ -11005,7 +9647,6 @@ export const translations = {
     goals: "Mål",
     myGoals: "Mina mål",
     myBadges: "Mina märken",
-    // Badge titles
     badge_first_goal: "Första steget",
     badge_streak_7: "7-dagars streak",
     badge_five_goals: "Målmedveten",
@@ -11078,24 +9719,20 @@ export const translations = {
     saveEntry: "Spara inlägg",
     entrySaved: "Inlägg sparat!",
     summary: "Sammanfattning",
-    lifeOverview: "Livsöversikt",
+    lifeOverview: "Livsområden",
     reflectOnLifeAreas: "Reflektera över olika områden i ditt liv",
     lifeAreas: "Livsområden",
     journalSummary: "Din dagbok",
     reflections: "Reflektioner",
     goalsCompleted: "Mål uppnådda",
-    
-    // Goal categories
     work: "Arbete/Karriär",
     relationships: "Relationer",
     health: "Hälsa",
     finances: "Ekonomi",
-    social: "Socialt",
-    hobbies: "Hobbyer/Fritid",
-    spirituality: "Andlig tillväxt",
+    social: "Sociala kontakter",
+    hobbies: "Hobbyer",
+    spirituality: "Andlighet",
     personalGrowth: "Personlig utveckling",
-    
-    // Suggested goals
     suggestedGoals: "Föreslagna mål",
     selectSuggestion: "Välj ett förslag",
     workGoal1: "Slutföra ett viktigt projekt",
@@ -11131,21 +9768,13 @@ export const translations = {
     personalGrowthGoal3: "Övervinna en rädsla",
     personalGrowthGoal4: "Sätta och uppnå ett stort mål",
     thisWeek: "Denna vecka",
-    recentReflections: "Senaste reflektionerna",
+    recentReflections: "Senaste reflektioner",
     seeAll: "Se alla",
     updateLifeArea: "Uppdatera",
     lastUpdated: "Senast uppdaterad",
     update: "Uppdatera",
     reflect: "Reflektera",
     notYetAnswered: "Inte besvarad ännu",
-    work: "Arbete/Karriär",
-    relationships: "Relationer/Familj",
-    health: "Hälsa",
-    finances: "Ekonomi",
-    social: "Sociala kontakter",
-    hobbies: "Hobbyer/Fritid",
-    spirituality: "Spiritualitet/Mening",
-    personalGrowth: "Personlig utveckling",
     howIsThisArea: "Hur är det med detta livsområde just nu?",
     chatWithTherapist: "Chatta med terapeut",
     therapistAvailable: "Terapeut tillgänglig",
@@ -11158,7 +9787,7 @@ export const translations = {
     deleteEntry: "Ta bort inlägg",
     confirmDelete: "Är du säker?",
     cancel: "Avbryt",
-    delete: "Ta bort",
+    delete: "Radera",
     profile: "Profil",
     language: "Språk",
     notifications: "Notiser",
@@ -11207,8 +9836,6 @@ export const translations = {
     errorOccurred: "Ett fel uppstod",
     tryAgain: "Försök igen",
     networkError: "Nätverksfel.",
-    
-    // Additional missing keys for Swedish
     chooseAvatar: "Välj avatar",
     choose: "Välj",
     selectAvatarBelow: "Välj en avatar nedan",
@@ -11218,7 +9845,6 @@ export const translations = {
     yourBadges: "Dina märken",
     earnedBadges: "Intjänade märken",
     newBadge: "Nytt märke!",
-    myBadges: "Mina märken",
     learningGames: "Testa din kunskap",
     learningGamesDesc: "Testa dina kunskaper med roliga frågesporter!",
     gamesIntro: "Lär dig om psykisk hälsa genom roliga frågesporter! Välj en kategori och testa dina kunskaper. Dina framsteg sparas automatiskt.",
@@ -11232,7 +9858,6 @@ export const translations = {
     seeResult: "Se resultat",
     quizComplete: "Quiz avslutad!",
     youGot: "Du fick",
-    of: "av",
     correctAnswers: "rätt",
     perfectScore: "Fantastiskt! Du behärskar detta ämne! 🌟",
     greatScore: "Imponerande! Du har bra kunskaper! 🎯",
@@ -11248,7 +9873,6 @@ export const translations = {
     stress: "Stress",
     anxiety: "Ångest",
     depression: "Depression",
-    understanding: "Förståelse",
     learnAboutMentalHealth: "Lär dig om psykisk hälsa",
     readMore: "Läs mer",
     chatSuggestions: "Förslag",
@@ -11260,15 +9884,12 @@ export const translations = {
     longestStreak: "Längsta svit",
     daysInARow: "dagar i rad",
     day: "dag",
-    days: "dagar",
     keepItUp: "Fortsätt så!",
     aboutApp: "Om appen",
     help: "Hjälp",
     faq: "Vanliga frågor",
     contactUs: "Kontakta oss",
     version: "Version",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "Hur går din dag?",
     howWasYourDay: "Hur har din dag varit?",
     timeToRelax: "Dags för lite lugn och reflektion",
@@ -11282,8 +9903,6 @@ export const translations = {
     dailyQuote8: "Varje reflektion är ett steg mot självförståelse.",
     dailyQuote9: "Det finns styrka i att erkänna hur du verkligen mår.",
     dailyQuote10: "Du behöver inte ha alla svar idag.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Vad heter du?",
     setupNameUsedLocally: "Används endast lokalt på din enhet",
     setupYourName: "Ditt namn",
@@ -11335,8 +9954,6 @@ export const translations = {
     chatMessageSaved: "Sparat!",
     chatMessageSavedDesc: "Meddelandet sparat.",
     chatTyping: "Skriver...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "Hej! 👋 Så kul att se dig! Hur mår du idag?",
     chatWelcomeTitle: "Hej där! 👋",
     chatWelcomeText: "Det här är ett tryggt utrymme för reflektion.",
@@ -11439,7 +10056,6 @@ export const translations = {
     closingRestart: "Börja om",
     crisisText: "Om du har det väldigt svårt finns det hjälp att få.",
     callHelpline: "Ring Mind självmordslinjen: 90101",
-    
     crisisTitle: "Du är inte ensam",
     crisisMessage: "Det finns människor som vill hjälpa dig.",
     crisisHelpline: "Mind självmordslinjen",
@@ -11469,12 +10085,9 @@ export const translations = {
     commonBack: "Tillbaka",
     commonClose: "Stäng",
     commonOk: "OK",
-    
-    // Game Categories
     goalProgress: "Framsteg",
     goalCompleted: "Slutförd",
     tapToOpen: "Tryck för att öppna",
-    // Goal categories
     goalCatWork: "Arbete",
     goalCatRelationships: "Relationer",
     goalCatHealth: "Hälsa",
@@ -11483,7 +10096,6 @@ export const translations = {
     goalCatHobbies: "Hobbyer",
     goalCatSpirituality: "Andlighet",
     goalCatPersonalGrowth: "Personlig utveckling",
-    // Goal form
     selectCategory: "Välj kategori",
     suggestions: "Förslag",
     whatIsYourGoal: "Vad är ditt mål?",
@@ -11491,60 +10103,48 @@ export const translations = {
     descriptionOptional: "Beskrivning (valfritt)",
     whyIsThisImportant: "Varför är detta viktigt för dig?",
     selectDuration: "Välj varaktighet",
-    // Duration options
     duration1Week: "1 vecka",
     duration1Month: "1 månad",
     duration3Months: "3 månader",
     duration6Months: "6 månader",
-    // Days display
     daysOver: "dagar försenat",
     daysLeft: "dagar kvar",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Lär dig en ny färdighet",
     goalSuggestWorkProject: "Slutför ett viktigt projekt",
     goalSuggestWorkBalance: "Förbättra work-life-balansen",
     goalSuggestWorkFeedback: "Be om feedback från kollegor",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Ha mer kvalitetstid med partnern",
     goalSuggestRelFamily: "Ring familjen oftare",
     goalSuggestRelConflict: "Lös en konflikt",
     goalSuggestRelGratitude: "Uttryck mer tacksamhet",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Träna 3 gånger i veckan",
     goalSuggestHealthSleep: "Sov 8 timmar varje natt",
     goalSuggestHealthWater: "Drick mer vatten",
     goalSuggestHealthSteps: "Gå 10 000 steg dagligen",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Spara 10% av lönen",
     goalSuggestFinBudget: "Skapa en budget",
     goalSuggestFinDebt: "Betala av skulder",
     goalSuggestFinEmergency: "Starta en nödfond",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Träffa vänner varje vecka",
     goalSuggestSocActivity: "Gå med i en ny aktivitet",
     goalSuggestSocInitiate: "Ta initiativ till sociala evenemang",
     goalSuggestSocMeet: "Träffa nya människor",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Lär dig spela ett instrument",
     goalSuggestHobRead: "Läs en bok i månaden",
     goalSuggestHobCreative: "Starta ett kreativt projekt",
     goalSuggestHobNew: "Prova en ny hobby",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Meditera dagligen",
     goalSuggestSpiNature: "Gå ut i naturen varje vecka",
     goalSuggestSpiGratitude: "Öva tacksamhet",
     goalSuggestSpiValues: "Reflektera över värderingar",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Ta en kurs",
     goalSuggestGrowHabit: "Jobba med en dålig vana",
     goalSuggestGrowDiscipline: "Utveckla självdisciplin",
     goalSuggestGrowBoundaries: "Sätt tydligare gränser",
-    // Goal UI
     addNewGoal: "Lägg till nytt mål",
     confirmDeleteGoal: "Är du säker på att du vill ta bort detta mål?",
     thanks: "Tack! 🙏",
     checkYourTrophyCollection: "Kolla din trofésamling!",
-    // Celebration messages
     celebrationFantastic: "Fantastiskt!",
     celebrationFantasticMsg: "Du klarade det! Att nå ett mål är ingen liten sak. Ta dig tid att fira denna seger!",
     celebrationBrilliant: "Strålande!",
@@ -11561,7 +10161,6 @@ export const translations = {
     celebrationBullseyeMsg: "Ännu ett mål avklarat! Din fokus är inspirerande. Vad blir nästa äventyr?",
     celebrationBeautiful: "Vackert!",
     celebrationBeautifulMsg: "Du har bevisat att du kan sätta mål och faktiskt nå dem. Det är en superkraft!",
-    // Category celebration messages
     celebrationWorkMsg1: "Din karriär tar nya steg! Detta kommer öppna dörrar.",
     celebrationWorkMsg2: "Professionell tillväxt är en livslång resa, och du är på god väg!",
     celebrationRelMsg1: "Att investera i relationer är det viktigaste vi kan göra. Bra prioritering!",
@@ -11594,23 +10193,14 @@ export const translations = {
     gameCategory_anxiety_desc: "Lär dig om ångest och vad som kan hjälpa",
     gameCategory_depression_title: "Depression",
     gameCategory_depression_desc: "Förstå depression och vägen till återhämtning",
-    
-    // Home screen
     dailyEncouragement: "Dagens uppmuntran",
     welcomeMessage: "Din resa börjar här",
     welcomeSubtext: "Kom ihåg att varje dag är en ny möjlighet att ta hand om dig själv. Du gör ett fantastiskt jobb genom att reflektera över dina tankar och känslor.",
-    recentReflections: "Senaste reflektioner",
     noReflectionsYet: "Inga reflektioner ännu",
     startFirstReflection: "Börja din första reflektion",
     reflectionsTotal: "Reflektioner totalt",
-    thisWeek: "Denna vecka",
-    seeAll: "Se alla",
-    
-    // Feelings
     peaceful: "Fridfull",
     afraid: "Rädd",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Utseende",
     backgroundImage: "Bakgrundsbild",
     selectBackground: "Välj bakgrund",
@@ -11634,65 +10224,37 @@ export const translations = {
     backupSubtext: "Spara din dagbok i molnet",
     deleteAllData: "Radera all data",
     deleteAllDataConfirm: "Är du säker på att du vill radera all data? Detta kan inte ångras.",
-    delete: "Radera",
     years: "år",
     setAge: "Ange ålder",
     invalidAge: "Vänligen ange en giltig ålder",
     enterName: "Ange namn",
     nameUpdated: "Namnet har uppdaterats!",
     success: "Lyckat",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Livsområden",
     lifeSubtitle: "Håll koll på olika områden i ditt liv",
-    notYetAnswered: "Inte besvarad ännu",
     edit: "Redigera",
-    relationships: "Relationer",
-    finances: "Ekonomi",
-    hobbies: "Hobbyer",
-    spirituality: "Andlighet",
-    personalGrowth: "Personlig utveckling",
     lifeYes: "Ja",
     lifeNo: "Nej",
-    
-    // Life area questions
     lifeStatus: "Status",
     lifeWorkplace: "Var jobbar du?",
     lifeWorkplacePlaceholder: "Ange arbetsplats...",
     lifeSatisfied: "Är du nöjd?",
     lifeFutureGoals: "Hur ser du detta område av ditt liv om 5 år?",
     lifeFuturePlaceholder: "Beskriv din framtid...",
-    
-    // Work questions
     workSatisfiedQuestion: "Är du nöjd med din karriärsituation?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Relationsstatus",
     livingSituationLabel: "Boendesituation",
     relationSatisfiedQuestion: "Är du nöjd med dina nära relationer?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Fysisk hälsa",
     healthExerciseLabel: "Träningsvanor",
     healthSleepLabel: "Sömnkvalitet",
-    
-    // Finance questions and labels
     financeSituationLabel: "Ekonomisk situation",
     financeSavingQuestion: "Sparar du pengar regelbundet?",
     financeDebtLabel: "Skuldsituation",
-    
-    // Social questions and labels
     socialFrequencyLabel: "Hur ofta träffar du vänner?",
     socialQualityLabel: "Kvalitet på vänskap",
     socialSatisfiedQuestion: "Är du nöjd med ditt sociala liv?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Tid för hobbyer",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Andlig/meningsfull praktik",
-    
-    // Work status options
     workFullTime: "Heltidsanställd",
     workPartTime: "Deltidsanställd",
     workFreelance: "Frilansare",
@@ -11701,8 +10263,6 @@ export const translations = {
     workFurloughed: "Tjänstledig",
     workRetired: "Pensionerad",
     workOther: "Annat",
-    
-    // Relationship status options
     relationSingle: "Singel",
     relationInRelationship: "I ett förhållande",
     relationCohabiting: "Samboende",
@@ -11711,65 +10271,47 @@ export const translations = {
     relationDivorced: "Skild",
     relationWidowed: "Änka/Änkling",
     relationComplicated: "Det är komplicerat",
-    
-    // Living situation options
     livingAlone: "Bor ensam",
     livingPartner: "Bor med partner",
     livingFamily: "Bor med familj",
     livingFriends: "Bor med vänner",
     livingParents: "Bor med föräldrar",
-    
-    // Health options
     healthVeryGood: "Mycket bra",
     healthGood: "Bra",
     healthMedium: "Medel",
     healthCouldBeBetter: "Kunde vara bättre",
     healthStruggling: "Kämpar",
-    
-    // Exercise options
     exerciseDaily: "Tränar dagligen",
     exerciseMultipleWeek: "Flera gånger i veckan",
     exerciseWeekly: "Veckovis",
     exerciseSometimes: "Ibland",
     exerciseRarely: "Sällan",
     exerciseNever: "Aldrig",
-    
-    // Sleep options
     sleepVeryWell: "Sover mycket bra",
     sleepWell: "Sover bra",
     sleepOk: "Sover okej",
     sleepBadly: "Sover dåligt",
     sleepStruggling: "Sömnproblem",
-    
-    // Finance options
     financeVeryGood: "Mycket bra",
     financeGood: "Bra",
     financeStable: "Stabil",
     financeTight: "Stram",
     financeDifficult: "Svår",
-    
-    // Debt options
     debtNone: "Inga skulder",
     debtMortgageOnly: "Endast bolån",
     debtSome: "Vissa skulder",
     debtPayingOff: "Betalar av skulder",
     debtStruggling: "Skuldproblem",
-    
-    // Social frequency options
     socialMultipleWeek: "Flera gånger i veckan",
     socialWeekly: "Veckovis",
     socialFewTimesMonth: "Några gånger i månaden",
     socialMonthly: "Månadsvis",
     socialRarely: "Sällan",
-    
-    // Friendship quality options
     friendsManyClose: "Många nära vänner",
     friendsSomeGood: "Några bra vänner",
     friendsFewGood: "Få men bra vänner",
     friendsWantMore: "Vill ha fler vänner",
     friendsLonely: "Känner mig ensam",
-    
-    // Hobby time options
     hobbyLotsTime: "Mycket tid",
     hobbyEnoughTime: "Tillräckligt med tid",
     hobbyMoreTime: "Kunde ha mer tid",
@@ -11778,8 +10320,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Vad gillar du att göra på fritiden?",
     hobbyActivitiesPlaceholder: "T.ex. läsa, träna, spela...",
     hobbyEnoughTimeQuestion: "Spenderar du tillräckligt med tid på det du gillar?",
-    
-    // Spirituality options
     spiritMeditation: "Meditation",
     spiritReligion: "Religion/tro",
     spiritYoga: "Yoga",
@@ -11793,8 +10333,6 @@ export const translations = {
     spiritSometimes: "Ibland",
     spiritRarely: "Sällan",
     spiritMeaningQuestion: "Känner du att livet har mening?",
-    
-    // Personal growth options
     growthLearningQuestion: "Lär du dig nya saker?",
     growthAlways: "Ja, hela tiden",
     growthOften: "Ja, ofta",
@@ -11805,8 +10343,6 @@ export const translations = {
     growthReadingQuestion: "Läser du böcker/artiklar för självutveckling?",
     growthReadRegularly: "Ja, regelbundet",
     growthReadSometimes: "Ja, ibland",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Kära dagbok...",
     colorBurgundy: "Burgundy",
     colorNavy: "Marinblå",
@@ -11959,12 +10495,8 @@ export const translations = {
     positionBottom: "Nederst",
     moodAmazing: "Fantastiskt",
     moodHappy: "Glad",
-    moodGood: "Bra",
-    moodOkay: "Okej",
     moodSad: "Ledsen",
     moodAnxious: "Orolig",
-    
-    // Diary UI labels
     fontType: "Typsnitt",
     fontSize: "Teckenstorlek",
     titlePosition: "Titelposition",
@@ -11978,8 +10510,6 @@ export const translations = {
     camera: "Kamera",
     selectBackgroundColor: "Välj bakgrundsfärg",
     selectFont: "Välj typsnitt",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Januari",
     monthJanuaryDesc: "Lugn vintermelodi",
     monthFebruary: "Februari",
@@ -12007,8 +10537,6 @@ export const translations = {
     ambientMusic: "Bakgrundsmusik",
     selectTrack: "Välj spår",
     nowPlaying: "Spelar nu",
-    
-    // === TROPHIES ===
     trophies: "Troféer",
     trophyEarned: "Trofé erhållen!",
     trophyLocked: "Låst",
@@ -12081,12 +10609,10 @@ export const translations = {
     rarityUncommon: "Ovanlig",
     rarityRare: "Sällsynt",
     rarityEpic: "Episk",
-    rarityLegendary: "Legendarisk",
+    rarityLegendary: "Legendarisk"
   },
-
   da: {
     appName: "Terapidagbogen",
-    // Navigation
     home: "Hjem",
     today: "I dag",
     totalReflections: "Refleksioner i alt",
@@ -12097,7 +10623,6 @@ export const translations = {
     goals: "Mål",
     myGoals: "Mine mål",
     myBadges: "Mine badges",
-    // Badge titles
     badge_first_goal: "Første skridt",
     badge_streak_7: "7-dages streak",
     badge_five_goals: "Målbevidst",
@@ -12170,24 +10695,20 @@ export const translations = {
     saveEntry: "Gem indlæg",
     entrySaved: "Indlæg gemt!",
     summary: "Opsummering",
-    lifeOverview: "Livsoversigt",
+    lifeOverview: "Livsområder",
     reflectOnLifeAreas: "Reflekter over forskellige områder af dit liv",
     lifeAreas: "Livsområder",
     journalSummary: "Din dagbog",
     reflections: "Refleksioner",
     goalsCompleted: "Mål opnået",
-    
-    // Goal categories
     work: "Arbejde/Karriere",
     relationships: "Relationer",
-    health: "Sundhed",
+    health: "Helbred",
     finances: "Økonomi",
-    social: "Socialt",
-    hobbies: "Hobbyer/Fritid",
-    spirituality: "Åndelig vækst",
+    social: "Sociale forbindelser",
+    hobbies: "Hobbyer",
+    spirituality: "Åndelighed",
     personalGrowth: "Personlig udvikling",
-    
-    // Suggested goals
     suggestedGoals: "Foreslåede mål",
     selectSuggestion: "Vælg et forslag",
     workGoal1: "Fuldføre et vigtigt projekt",
@@ -12230,14 +10751,6 @@ export const translations = {
     update: "Opdater",
     reflect: "Reflekter",
     notYetAnswered: "Ikke besvaret endnu",
-    work: "Arbejde/Karriere",
-    relationships: "Relationer/Familie",
-    health: "Helbred",
-    finances: "Økonomi",
-    social: "Sociale forbindelser",
-    hobbies: "Hobbyer/Fritid",
-    spirituality: "Spiritualitet/Mening",
-    personalGrowth: "Personlig udvikling",
     howIsThisArea: "Hvordan er dette område i dit liv nu?",
     chatWithTherapist: "Chat med terapeut",
     therapistAvailable: "Terapeut tilgængelig",
@@ -12299,8 +10812,6 @@ export const translations = {
     errorOccurred: "Der opstod en fejl",
     tryAgain: "Prøv igen",
     networkError: "Netværksfejl.",
-    
-    // Additional missing keys for Danish
     chooseAvatar: "Vælg avatar",
     choose: "Vælg",
     selectAvatarBelow: "Vælg en avatar nedenfor",
@@ -12310,20 +10821,6 @@ export const translations = {
     yourBadges: "Dine badges",
     earnedBadges: "Optjente badges",
     newBadge: "Nyt badge!",
-    myBadges: "Mine badges",
-    // Badge titles
-    badge_first_goal: "Første skridt",
-    badge_streak_7: "7-dages streak",
-    badge_five_goals: "Målbevidst",
-    badge_ten_goals: "Mesteren",
-    badge_health_hero: "Sundhedshelt",
-    badge_consistency: "Konsekvent",
-    badge_quiz_beginner: "Quiz-begynder",
-    badge_quiz_master: "Quiz-mester",
-    badge_knowledge_seeker: "Vidensøger",
-    badge_mental_health_pro: "Psykisk sundhedsekspert",
-    badge_diary_starter: "Dagbog-start",
-    badge_reflection_master: "Refleksionsmester",
     learningGames: "Test din viden",
     learningGamesDesc: "Test din viden med sjove quizzer!",
     gamesIntro: "Lær om mental sundhed gennem sjove quizzer! Vælg en kategori og test din viden. Din fremgang gemmes automatisk.",
@@ -12337,7 +10834,6 @@ export const translations = {
     seeResult: "Se resultat",
     quizComplete: "Quiz fuldført!",
     youGot: "Du fik",
-    of: "af",
     correctAnswers: "rigtige",
     perfectScore: "Fantastisk! Du mestrer dette emne! 🌟",
     greatScore: "Imponerende! Du har god viden! 🎯",
@@ -12353,7 +10849,6 @@ export const translations = {
     stress: "Stress",
     anxiety: "Angst",
     depression: "Depression",
-    understanding: "Forståelse",
     learnAboutMentalHealth: "Lær om mental sundhed",
     readMore: "Læs mere",
     chatSuggestions: "Forslag",
@@ -12365,15 +10860,12 @@ export const translations = {
     longestStreak: "Længste streak",
     daysInARow: "dage i træk",
     day: "dag",
-    days: "dage",
     keepItUp: "Bliv ved!",
     aboutApp: "Om appen",
     help: "Hjælp",
     faq: "Ofte stillede spørgsmål",
     contactUs: "Kontakt os",
     version: "Version",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "Hvordan går din dag?",
     howWasYourDay: "Hvordan har din dag været?",
     timeToRelax: "Tid til lidt ro og refleksion",
@@ -12387,8 +10879,6 @@ export const translations = {
     dailyQuote8: "Hver refleksion er et skridt mod selvforståelse.",
     dailyQuote9: "Der er styrke i at anerkende, hvordan du virkelig har det.",
     dailyQuote10: "Du behøver ikke have alle svarene i dag.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Hvad hedder du?",
     setupNameUsedLocally: "Bruges kun lokalt på din enhed",
     setupYourName: "Dit navn",
@@ -12440,8 +10930,6 @@ export const translations = {
     chatMessageSaved: "Gemt!",
     chatMessageSavedDesc: "Besked gemt.",
     chatTyping: "Skriver...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "Hej! 👋 Dejligt at se dig! Hvordan har du det i dag?",
     chatWelcomeTitle: "Hej der! 👋",
     chatWelcomeText: "Dette er et trygt sted for refleksion.",
@@ -12455,7 +10943,7 @@ export const translations = {
     moodTerrible: "Forfærdeligt",
     moodNotGood: "Ikke så godt",
     moodOkay: "Okay",
-    moodGood: "Godt",
+    moodGood: "God",
     moodQuiteGood: "Ret godt",
     moodVeryGood: "Meget godt",
     moodFantastic: "Fantastisk",
@@ -12544,7 +11032,6 @@ export const translations = {
     closingRestart: "Start forfra",
     crisisText: "Hvis du har det meget svært, er der hjælp at få.",
     callHelpline: "Ring Livslinien: 70 201 201",
-    
     crisisTitle: "Du er ikke alene",
     crisisMessage: "Der er mennesker, der vil hjælpe dig.",
     crisisHelpline: "Livslinien",
@@ -12574,8 +11061,6 @@ export const translations = {
     commonBack: "Tilbage",
     commonClose: "Luk",
     commonOk: "OK",
-    
-    // Game Categories
     gameCategory_selfEsteem_title: "Selvværd",
     gameCategory_selfEsteem_desc: "Lær om selvværd, selvtillid og skam",
     gameCategory_coping_title: "Mestring",
@@ -12588,25 +11073,17 @@ export const translations = {
     gameCategory_anxiety_desc: "Lær om angst og hvad der kan hjælpe",
     gameCategory_depression_title: "Depression",
     gameCategory_depression_desc: "Forstå depression og vejen til bedring",
-    
-    // Home screen
     dailyEncouragement: "Dagens opmuntring",
     welcomeMessage: "Din rejse begynder her",
     welcomeSubtext: "Husk, at hver dag er en ny mulighed for at tage hånd om dig selv. Du gør et fantastisk stykke arbejde ved at reflektere over dine tanker og følelser.",
-    recentReflections: "Seneste refleksioner",
     noReflectionsYet: "Ingen refleksioner endnu",
     startFirstReflection: "Start din første refleksion",
     reflectionsTotal: "Refleksioner i alt",
-    thisWeek: "Denne uge",
-    seeAll: "Se alle",
-    
-    // Feelings
     peaceful: "Fredfyldt",
     afraid: "Bange",
     goalProgress: "Fremskridt",
     goalCompleted: "Fuldført",
     tapToOpen: "Tryk for at åbne",
-    // Goal categories
     goalCatWork: "Arbejde",
     goalCatRelationships: "Relationer",
     goalCatHealth: "Sundhed",
@@ -12615,7 +11092,6 @@ export const translations = {
     goalCatHobbies: "Hobbyer",
     goalCatSpirituality: "Spiritualitet",
     goalCatPersonalGrowth: "Personlig vækst",
-    // Goal form
     selectCategory: "Vælg kategori",
     suggestions: "Forslag",
     whatIsYourGoal: "Hvad er dit mål?",
@@ -12623,60 +11099,48 @@ export const translations = {
     descriptionOptional: "Beskrivelse (valgfrit)",
     whyIsThisImportant: "Hvorfor er dette vigtigt for dig?",
     selectDuration: "Vælg varighed",
-    // Duration options
     duration1Week: "1 uge",
     duration1Month: "1 måned",
     duration3Months: "3 måneder",
     duration6Months: "6 måneder",
-    // Days display
     daysOver: "dage forsinket",
     daysLeft: "dage tilbage",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Lær en ny færdighed",
     goalSuggestWorkProject: "Fuldfør et vigtigt projekt",
     goalSuggestWorkBalance: "Forbedre work-life-balancen",
     goalSuggestWorkFeedback: "Bed om feedback fra kolleger",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Hav mere kvalitetstid med partneren",
     goalSuggestRelFamily: "Ring til familien oftere",
     goalSuggestRelConflict: "Løs en konflikt",
     goalSuggestRelGratitude: "Udtrykke mere taknemmelighed",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Træn 3 gange om ugen",
     goalSuggestHealthSleep: "Sov 8 timer hver nat",
     goalSuggestHealthWater: "Drik mere vand",
     goalSuggestHealthSteps: "Gå 10.000 skridt dagligt",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Spar 10% af lønnen",
     goalSuggestFinBudget: "Lav et budget",
     goalSuggestFinDebt: "Betal gæld af",
     goalSuggestFinEmergency: "Start en nødfond",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Mød venner hver uge",
     goalSuggestSocActivity: "Deltag i en ny aktivitet",
     goalSuggestSocInitiate: "Tag initiativ til sociale arrangementer",
     goalSuggestSocMeet: "Mød nye mennesker",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Lær at spille et instrument",
     goalSuggestHobRead: "Læs en bog om måneden",
     goalSuggestHobCreative: "Start et kreativt projekt",
     goalSuggestHobNew: "Prøv en ny hobby",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Meditere dagligt",
     goalSuggestSpiNature: "Gå i naturen hver uge",
     goalSuggestSpiGratitude: "Øve taknemmelighed",
     goalSuggestSpiValues: "Reflektere over værdier",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Tag et kursus",
     goalSuggestGrowHabit: "Arbejd med en dårlig vane",
     goalSuggestGrowDiscipline: "Udvikle selvdisciplin",
     goalSuggestGrowBoundaries: "Sæt tydeligere grænser",
-    // Goal UI
     addNewGoal: "Tilføj nyt mål",
     confirmDeleteGoal: "Er du sikker på, at du vil slette dette mål?",
     thanks: "Tak! 🙏",
     checkYourTrophyCollection: "Tjek din trofæsamling!",
-    // Celebration messages
     celebrationFantastic: "Fantastisk!",
     celebrationFantasticMsg: "Du klarede det! At nå et mål er ikke nogen lille ting. Tag dig tid til at fejre denne sejr!",
     celebrationBrilliant: "Strålende!",
@@ -12693,7 +11157,6 @@ export const translations = {
     celebrationBullseyeMsg: "Endnu et mål nået! Dit fokus er inspirerende. Hvad bliver det næste eventyr?",
     celebrationBeautiful: "Smukt!",
     celebrationBeautifulMsg: "Du har bevist, at du kan sætte mål og faktisk nå dem. Det er en superkraft!",
-    // Category celebration messages
     celebrationWorkMsg1: "Din karriere tager nye skridt! Dette vil åbne døre.",
     celebrationWorkMsg2: "Professionel vækst er en livslang rejse, og du er på rette vej!",
     celebrationRelMsg1: "At investere i relationer er det vigtigste, vi kan gøre. Flot prioritering!",
@@ -12714,8 +11177,6 @@ export const translations = {
     personalGoals: "Personligt",
     workGoals: "Arbejde",
     relationshipsGoals: "Relationer",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Udseende",
     backgroundImage: "Baggrundsbillede",
     selectBackground: "Vælg baggrund",
@@ -12739,65 +11200,37 @@ export const translations = {
     backupSubtext: "Gem din dagbog i skyen",
     deleteAllData: "Slet alle data",
     deleteAllDataConfirm: "Er du sikker på, at du vil slette alle data? Dette kan ikke fortrydes.",
-    delete: "Slet",
     years: "år",
     setAge: "Angiv alder",
     invalidAge: "Indtast venligst en gyldig alder",
     enterName: "Indtast navn",
     nameUpdated: "Navnet er opdateret!",
     success: "Succes",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Livsområder",
     lifeSubtitle: "Hold styr på forskellige områder i dit liv",
-    notYetAnswered: "Ikke besvaret endnu",
     edit: "Rediger",
-    relationships: "Relationer",
-    finances: "Økonomi",
-    hobbies: "Hobbyer",
-    spirituality: "Åndelighed",
-    personalGrowth: "Personlig udvikling",
     lifeYes: "Ja",
     lifeNo: "Nej",
-    
-    // Life area questions
     lifeStatus: "Status",
     lifeWorkplace: "Hvor arbejder du?",
     lifeWorkplacePlaceholder: "Indtast arbejdsplads...",
     lifeSatisfied: "Er du tilfreds?",
     lifeFutureGoals: "Hvordan ser du dette område af dit liv om 5 år?",
     lifeFuturePlaceholder: "Beskriv din fremtid...",
-    
-    // Work questions
     workSatisfiedQuestion: "Er du tilfreds med din karrieresituation?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Relationsstatus",
     livingSituationLabel: "Boligsituation",
     relationSatisfiedQuestion: "Er du tilfreds med dine nære relationer?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Fysisk sundhed",
     healthExerciseLabel: "Træningsvaner",
     healthSleepLabel: "Søvnkvalitet",
-    
-    // Finance questions and labels
     financeSituationLabel: "Økonomisk situation",
     financeSavingQuestion: "Sparer du penge regelmæssigt?",
     financeDebtLabel: "Gældssituation",
-    
-    // Social questions and labels
     socialFrequencyLabel: "Hvor ofte mødes du med venner?",
     socialQualityLabel: "Kvalitet af venskaber",
     socialSatisfiedQuestion: "Er du tilfreds med dit sociale liv?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Tid til hobbyer",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Åndelig/meningsfuld praksis",
-    
-    // Work status options
     workFullTime: "Fuldtidsansat",
     workPartTime: "Deltidsansat",
     workFreelance: "Freelancer",
@@ -12806,8 +11239,6 @@ export const translations = {
     workFurloughed: "På orlov",
     workRetired: "Pensioneret",
     workOther: "Andet",
-    
-    // Relationship status options
     relationSingle: "Single",
     relationInRelationship: "I et forhold",
     relationCohabiting: "Samboende",
@@ -12816,65 +11247,47 @@ export const translations = {
     relationDivorced: "Skilt",
     relationWidowed: "Enke/Enkemand",
     relationComplicated: "Det er kompliceret",
-    
-    // Living situation options
     livingAlone: "Bor alene",
     livingPartner: "Bor med partner",
     livingFamily: "Bor med familie",
     livingFriends: "Bor med venner",
     livingParents: "Bor med forældre",
-    
-    // Health options
     healthVeryGood: "Meget godt",
     healthGood: "Godt",
     healthMedium: "Middel",
     healthCouldBeBetter: "Kunne være bedre",
     healthStruggling: "Kæmper",
-    
-    // Exercise options
     exerciseDaily: "Træner dagligt",
     exerciseMultipleWeek: "Flere gange om ugen",
     exerciseWeekly: "Ugentligt",
     exerciseSometimes: "Nogle gange",
     exerciseRarely: "Sjældent",
     exerciseNever: "Aldrig",
-    
-    // Sleep options
     sleepVeryWell: "Sover meget godt",
     sleepWell: "Sover godt",
     sleepOk: "Sover okay",
     sleepBadly: "Sover dårligt",
     sleepStruggling: "Søvnproblemer",
-    
-    // Finance options
     financeVeryGood: "Meget god",
     financeGood: "God",
     financeStable: "Stabil",
     financeTight: "Stram",
     financeDifficult: "Vanskelig",
-    
-    // Debt options
     debtNone: "Ingen gæld",
     debtMortgageOnly: "Kun boliglån",
     debtSome: "Noget gæld",
     debtPayingOff: "Afbetaler gæld",
     debtStruggling: "Gældsproblemer",
-    
-    // Social frequency options
     socialMultipleWeek: "Flere gange om ugen",
     socialWeekly: "Ugentligt",
     socialFewTimesMonth: "Få gange om måneden",
     socialMonthly: "Månedligt",
     socialRarely: "Sjældent",
-    
-    // Friendship quality options
     friendsManyClose: "Mange nære venner",
     friendsSomeGood: "Nogle gode venner",
     friendsFewGood: "Få men gode venner",
     friendsWantMore: "Ønsker flere venner",
     friendsLonely: "Føler mig ensom",
-    
-    // Hobby time options
     hobbyLotsTime: "Masser af tid",
     hobbyEnoughTime: "Nok tid",
     hobbyMoreTime: "Kunne have mere tid",
@@ -12883,8 +11296,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Hvad kan du lide at lave i din fritid?",
     hobbyActivitiesPlaceholder: "F.eks. læse, træne, spille...",
     hobbyEnoughTimeQuestion: "Bruger du nok tid på ting du kan lide?",
-    
-    // Spirituality options
     spiritMeditation: "Meditation",
     spiritReligion: "Religion/tro",
     spiritYoga: "Yoga",
@@ -12898,8 +11309,6 @@ export const translations = {
     spiritSometimes: "Nogle gange",
     spiritRarely: "Sjældent",
     spiritMeaningQuestion: "Føler du at livet har mening?",
-    
-    // Personal growth options
     growthLearningQuestion: "Lærer du nye ting?",
     growthAlways: "Ja, hele tiden",
     growthOften: "Ja, ofte",
@@ -12910,8 +11319,6 @@ export const translations = {
     growthReadingQuestion: "Læser du bøger/artikler til selvudvikling?",
     growthReadRegularly: "Ja, regelmæssigt",
     growthReadSometimes: "Ja, nogle gange",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Kære dagbog...",
     colorBurgundy: "Bordeaux",
     colorNavy: "Marineblå",
@@ -13064,12 +11471,8 @@ export const translations = {
     positionBottom: "Bund",
     moodAmazing: "Fantastisk",
     moodHappy: "Glad",
-    moodGood: "God",
-    moodOkay: "Okay",
     moodSad: "Trist",
     moodAnxious: "Urolig",
-    
-    // Diary UI labels
     fontType: "Skrifttype",
     fontSize: "Skriftstørrelse",
     titlePosition: "Titelposition",
@@ -13083,8 +11486,6 @@ export const translations = {
     camera: "Kamera",
     selectBackgroundColor: "Vælg baggrundsfarve",
     selectFont: "Vælg skrifttype",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Januar",
     monthJanuaryDesc: "Rolig vintermelodi",
     monthFebruary: "Februar",
@@ -13112,8 +11513,6 @@ export const translations = {
     ambientMusic: "Baggrundsmusik",
     selectTrack: "Vælg spor",
     nowPlaying: "Spiller nu",
-    
-    // === TROPHIES ===
     trophies: "Trofæer",
     trophyEarned: "Trofæ optjent!",
     trophyLocked: "Låst",
@@ -13186,12 +11585,10 @@ export const translations = {
     rarityUncommon: "Ualmindelig",
     rarityRare: "Sjælden",
     rarityEpic: "Episk",
-    rarityLegendary: "Legendarisk",
+    rarityLegendary: "Legendarisk"
   },
-
   it: {
     appName: "Diario Terapeutico",
-    // Navigation
     home: "Home",
     today: "Oggi",
     totalReflections: "Riflessioni totali",
@@ -13201,7 +11598,6 @@ export const translations = {
     writeNewEntry: "Scrivi nuova voce",
     goals: "Obiettivi",
     myGoals: "I miei obiettivi",
-    // Goal categories
     goalCatWork: "Lavoro",
     goalCatRelationships: "Relazioni",
     goalCatHealth: "Salute",
@@ -13210,7 +11606,6 @@ export const translations = {
     goalCatHobbies: "Hobby",
     goalCatSpirituality: "Spiritualità",
     goalCatPersonalGrowth: "Crescita personale",
-    // Goal form
     selectCategory: "Seleziona categoria",
     suggestions: "Suggerimenti",
     whatIsYourGoal: "Qual è il tuo obiettivo?",
@@ -13218,60 +11613,48 @@ export const translations = {
     descriptionOptional: "Descrizione (opzionale)",
     whyIsThisImportant: "Perché è importante per te?",
     selectDuration: "Seleziona durata",
-    // Duration options
     duration1Week: "1 settimana",
     duration1Month: "1 mese",
     duration3Months: "3 mesi",
     duration6Months: "6 mesi",
-    // Days display
     daysOver: "giorni in ritardo",
     daysLeft: "giorni rimasti",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Imparare una nuova abilità",
     goalSuggestWorkProject: "Completare un progetto importante",
     goalSuggestWorkBalance: "Migliorare l'equilibrio vita-lavoro",
     goalSuggestWorkFeedback: "Chiedere feedback ai colleghi",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Passare più tempo di qualità con il partner",
     goalSuggestRelFamily: "Chiamare la famiglia più spesso",
     goalSuggestRelConflict: "Risolvere un conflitto",
     goalSuggestRelGratitude: "Esprimere più gratitudine",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Allenarsi 3 volte a settimana",
     goalSuggestHealthSleep: "Dormire 8 ore ogni notte",
     goalSuggestHealthWater: "Bere più acqua",
     goalSuggestHealthSteps: "Camminare 10.000 passi al giorno",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Risparmiare il 10% dello stipendio",
     goalSuggestFinBudget: "Creare un budget",
     goalSuggestFinDebt: "Pagare i debiti",
     goalSuggestFinEmergency: "Creare un fondo di emergenza",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Vedere amici ogni settimana",
     goalSuggestSocActivity: "Partecipare a una nuova attività",
     goalSuggestSocInitiate: "Prendere l'iniziativa per eventi sociali",
     goalSuggestSocMeet: "Conoscere nuove persone",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Imparare a suonare uno strumento",
     goalSuggestHobRead: "Leggere un libro al mese",
     goalSuggestHobCreative: "Iniziare un progetto creativo",
     goalSuggestHobNew: "Provare un nuovo hobby",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Meditare quotidianamente",
     goalSuggestSpiNature: "Andare nella natura ogni settimana",
     goalSuggestSpiGratitude: "Praticare la gratitudine",
     goalSuggestSpiValues: "Riflettere sui valori",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Seguire un corso",
     goalSuggestGrowHabit: "Lavorare su una cattiva abitudine",
     goalSuggestGrowDiscipline: "Sviluppare l'autodisciplina",
     goalSuggestGrowBoundaries: "Stabilire confini più chiari",
-    // Goal UI
     addNewGoal: "Aggiungi nuovo obiettivo",
     confirmDeleteGoal: "Sei sicuro di voler eliminare questo obiettivo?",
     thanks: "Grazie! 🙏",
     checkYourTrophyCollection: "Controlla la tua collezione di trofei!",
-    // Celebration messages
     celebrationFantastic: "Fantastico!",
     celebrationFantasticMsg: "Ce l'hai fatta! Raggiungere un obiettivo non è poco. Prenditi il tempo per celebrare questa vittoria!",
     celebrationBrilliant: "Brillante!",
@@ -13288,7 +11671,6 @@ export const translations = {
     celebrationBullseyeMsg: "Un altro obiettivo raggiunto! La tua concentrazione è ispiratrice. Qual è la prossima avventura?",
     celebrationBeautiful: "Bellissimo!",
     celebrationBeautifulMsg: "Hai dimostrato che puoi fissare obiettivi e raggiungerli. È un superpotere!",
-    // Category celebration messages
     celebrationWorkMsg1: "La tua carriera sta avanzando! Questo aprirà porte.",
     celebrationWorkMsg2: "La crescita professionale è un viaggio di tutta la vita, e sei sulla strada giusta!",
     celebrationRelMsg1: "Investire nelle relazioni è la cosa più importante che possiamo fare. Ottima priorità!",
@@ -13306,7 +11688,6 @@ export const translations = {
     celebrationGrowthMsg1: "La crescita personale è l'investimento definitivo. Stai diventando una versione migliore di te stesso!",
     celebrationGrowthMsg2: "Lavorare su se stessi richiede coraggio. Dimostri di avere quello che serve!",
     myBadges: "I miei badge",
-    // Badge titles
     badge_first_goal: "Primo passo",
     badge_streak_7: "Serie di 7 giorni",
     badge_five_goals: "Perseverante",
@@ -13357,7 +11738,7 @@ export const translations = {
     numb: "Intorpidito",
     uncertain: "Incerto",
     step: "Passo",
-    of: "di",
+    of: "su",
     next: "Avanti",
     back: "Indietro",
     finish: "Fine",
@@ -13379,24 +11760,20 @@ export const translations = {
     saveEntry: "Salva voce",
     entrySaved: "Voce salvata!",
     summary: "Riepilogo",
-    lifeOverview: "Panoramica vita",
+    lifeOverview: "Aree della vita",
     reflectOnLifeAreas: "Rifletti su diverse aree della tua vita",
     lifeAreas: "Aree della vita",
     journalSummary: "Il tuo diario",
     reflections: "Riflessioni",
     goalsCompleted: "Obiettivi completati",
-    
-    // Goal categories
     work: "Lavoro/Carriera",
     relationships: "Relazioni",
     health: "Salute",
     finances: "Finanze",
-    social: "Sociale",
-    hobbies: "Hobby/Tempo libero",
-    spirituality: "Crescita spirituale",
-    personalGrowth: "Sviluppo personale",
-    
-    // Suggested goals
+    social: "Connessioni sociali",
+    hobbies: "Hobby",
+    spirituality: "Spiritualità",
+    personalGrowth: "Crescita personale",
     suggestedGoals: "Obiettivi suggeriti",
     selectSuggestion: "Seleziona un suggerimento",
     workGoal1: "Completare un progetto importante",
@@ -13439,14 +11816,6 @@ export const translations = {
     update: "Aggiorna",
     reflect: "Rifletti",
     notYetAnswered: "Non ancora risposto",
-    work: "Lavoro/Carriera",
-    relationships: "Relazioni/Famiglia",
-    health: "Salute",
-    finances: "Finanze",
-    social: "Connessioni sociali",
-    hobbies: "Hobby/Tempo libero",
-    spirituality: "Spiritualità/Significato",
-    personalGrowth: "Crescita personale",
     howIsThisArea: "Come sta quest'area della tua vita ora?",
     chatWithTherapist: "Chat con terapeuta",
     therapistAvailable: "Terapeuta disponibile",
@@ -13508,8 +11877,6 @@ export const translations = {
     errorOccurred: "Si è verificato un errore",
     tryAgain: "Riprova",
     networkError: "Errore di rete.",
-    
-    // Additional missing keys for Italian
     chooseAvatar: "Scegli avatar",
     choose: "Scegli",
     selectAvatarBelow: "Seleziona un avatar qui sotto",
@@ -13519,7 +11886,6 @@ export const translations = {
     yourBadges: "I tuoi badge",
     earnedBadges: "Badge guadagnati",
     newBadge: "Nuovo badge!",
-    myBadges: "I miei badge",
     learningGames: "Metti alla prova le tue conoscenze",
     learningGamesDesc: "Metti alla prova le tue conoscenze con quiz divertenti!",
     gamesIntro: "Impara sulla salute mentale attraverso quiz divertenti! Scegli una categoria e metti alla prova le tue conoscenze. I tuoi progressi vengono salvati automaticamente.",
@@ -13533,7 +11899,6 @@ export const translations = {
     seeResult: "Vedi risultato",
     quizComplete: "Quiz completato!",
     youGot: "Hai ottenuto",
-    of: "su",
     correctAnswers: "risposte corrette",
     perfectScore: "Fantastico! Hai padroneggiato questo argomento! 🌟",
     greatScore: "Impressionante! Hai buone conoscenze! 🎯",
@@ -13555,15 +11920,12 @@ export const translations = {
     longestStreak: "Serie più lunga",
     daysInARow: "giorni consecutivi",
     day: "giorno",
-    days: "giorni",
     keepItUp: "Continua così!",
     aboutApp: "Informazioni sull'app",
     help: "Aiuto",
     faq: "Domande frequenti",
     contactUs: "Contattaci",
     version: "Versione",
-    
-    // Dynamic home screen content
     howIsYourDayGoing: "Come sta andando la tua giornata?",
     howWasYourDay: "Com'è stata la tua giornata?",
     timeToRelax: "È il momento di rilassarsi e riflettere",
@@ -13577,8 +11939,6 @@ export const translations = {
     dailyQuote8: "Ogni riflessione è un passo verso la comprensione di sé.",
     dailyQuote9: "C'è forza nel riconoscere come ti senti davvero.",
     dailyQuote10: "Non hai bisogno di avere tutte le risposte oggi.",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Come ti chiami?",
     setupNameUsedLocally: "Usato solo localmente sul tuo dispositivo",
     setupYourName: "Il tuo nome",
@@ -13637,8 +11997,6 @@ export const translations = {
     chatMessageSavedDesc: "Messaggio salvato.",
     chatSaveError: "Impossibile salvare il messaggio.",
     chatTyping: "Scrivendo...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "Ciao! 👋 Che bello vederti! Come stai oggi?",
     chatWelcomeTitle: "Ciao! 👋",
     chatWelcomeText: "Questo è uno spazio sicuro per la riflessione.",
@@ -13741,7 +12099,6 @@ export const translations = {
     closingRestart: "Ricominciare",
     crisisText: "Se stai attraversando un momento molto difficile, c'è aiuto disponibile.",
     callHelpline: "Chiama Telefono Amico: 02 2327 2327",
-    
     crisisTitle: "Non sei solo/a",
     crisisMessage: "Ci sono persone che vogliono aiutarti.",
     crisisHelpline: "Telefono Amico",
@@ -13771,8 +12128,6 @@ export const translations = {
     commonBack: "Indietro",
     commonClose: "Chiudi",
     commonOk: "OK",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Aspetto",
     backgroundImage: "Immagine di sfondo",
     selectBackground: "Seleziona sfondo",
@@ -13796,65 +12151,37 @@ export const translations = {
     backupSubtext: "Salva il tuo diario nel cloud",
     deleteAllData: "Elimina tutti i dati",
     deleteAllDataConfirm: "Sei sicuro di voler eliminare tutti i dati? Questa azione non può essere annullata.",
-    delete: "Elimina",
     years: "anni",
     setAge: "Imposta età",
     invalidAge: "Inserisci un'età valida",
     enterName: "Inserisci nome",
     nameUpdated: "Il nome è stato aggiornato!",
     success: "Successo",
-    
-    // === LIFE AREAS SCREEN ===
-    lifeOverview: "Aree della vita",
     lifeSubtitle: "Tieni traccia delle diverse aree della tua vita",
-    notYetAnswered: "Non ancora risposto",
     edit: "Modifica",
-    relationships: "Relazioni",
-    finances: "Finanze",
-    hobbies: "Hobby",
-    spirituality: "Spiritualità",
-    personalGrowth: "Crescita personale",
     lifeYes: "Sì",
     lifeNo: "No",
-    
-    // Life area questions
     lifeStatus: "Stato",
     lifeWorkplace: "Dove lavori?",
     lifeWorkplacePlaceholder: "Inserisci luogo di lavoro...",
     lifeSatisfied: "Sei soddisfatto/a?",
     lifeFutureGoals: "Come vedi quest'area della tua vita tra 5 anni?",
     lifeFuturePlaceholder: "Descrivi il tuo futuro...",
-    
-    // Work questions
     workSatisfiedQuestion: "Sei soddisfatto/a della tua situazione lavorativa?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Stato sentimentale",
     livingSituationLabel: "Situazione abitativa",
     relationSatisfiedQuestion: "Sei soddisfatto/a delle tue relazioni strette?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Salute fisica",
     healthExerciseLabel: "Abitudini di esercizio",
     healthSleepLabel: "Qualità del sonno",
-    
-    // Finance questions and labels
     financeSituationLabel: "Situazione finanziaria",
     financeSavingQuestion: "Risparmi denaro regolarmente?",
     financeDebtLabel: "Situazione debiti",
-    
-    // Social questions and labels
     socialFrequencyLabel: "Quanto spesso incontri amici?",
     socialQualityLabel: "Qualità delle amicizie",
     socialSatisfiedQuestion: "Sei soddisfatto/a della tua vita sociale?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Tempo per gli hobby",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Pratica spirituale/significativa",
-    
-    // Work status options
     workFullTime: "Impiegato a tempo pieno",
     workPartTime: "Impiegato part-time",
     workFreelance: "Freelance",
@@ -13863,8 +12190,6 @@ export const translations = {
     workFurloughed: "In congedo",
     workRetired: "Pensionato",
     workOther: "Altro",
-    
-    // Relationship status options
     relationSingle: "Single",
     relationInRelationship: "In una relazione",
     relationCohabiting: "Convivente",
@@ -13873,65 +12198,47 @@ export const translations = {
     relationDivorced: "Divorziato/a",
     relationWidowed: "Vedovo/a",
     relationComplicated: "È complicato",
-    
-    // Living situation options
     livingAlone: "Vive da solo/a",
     livingPartner: "Vive con partner",
     livingFamily: "Vive con famiglia",
     livingFriends: "Vive con amici",
     livingParents: "Vive con genitori",
-    
-    // Health options
     healthVeryGood: "Molto buona",
     healthGood: "Buona",
     healthMedium: "Media",
     healthCouldBeBetter: "Potrebbe essere meglio",
     healthStruggling: "Faticoso",
-    
-    // Exercise options
     exerciseDaily: "Esercizio quotidiano",
     exerciseMultipleWeek: "Più volte a settimana",
     exerciseWeekly: "Settimanale",
     exerciseSometimes: "A volte",
     exerciseRarely: "Raramente",
     exerciseNever: "Mai",
-    
-    // Sleep options
     sleepVeryWell: "Dormo molto bene",
     sleepWell: "Dormo bene",
     sleepOk: "Dormo ok",
     sleepBadly: "Dormo male",
     sleepStruggling: "Problemi di sonno",
-    
-    // Finance options
     financeVeryGood: "Molto buona",
     financeGood: "Buona",
     financeStable: "Stabile",
     financeTight: "Stretta",
     financeDifficult: "Difficile",
-    
-    // Debt options
     debtNone: "Nessun debito",
     debtMortgageOnly: "Solo mutuo",
     debtSome: "Qualche debito",
     debtPayingOff: "Pagando i debiti",
     debtStruggling: "Problemi con i debiti",
-    
-    // Social frequency options
     socialMultipleWeek: "Più volte a settimana",
     socialWeekly: "Settimanale",
     socialFewTimesMonth: "Qualche volta al mese",
     socialMonthly: "Mensile",
     socialRarely: "Raramente",
-    
-    // Friendship quality options
     friendsManyClose: "Molti amici stretti",
     friendsSomeGood: "Alcuni buoni amici",
     friendsFewGood: "Pochi ma buoni amici",
     friendsWantMore: "Vorrei più amici",
     friendsLonely: "Mi sento solo/a",
-    
-    // Hobby time options
     hobbyLotsTime: "Molto tempo",
     hobbyEnoughTime: "Abbastanza tempo",
     hobbyMoreTime: "Potrei avere più tempo",
@@ -13940,8 +12247,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Cosa ti piace fare nel tempo libero?",
     hobbyActivitiesPlaceholder: "Es. leggere, allenarsi, giocare...",
     hobbyEnoughTimeQuestion: "Dedichi abbastanza tempo a ciò che ti piace?",
-    
-    // Spirituality options
     spiritMeditation: "Meditazione",
     spiritReligion: "Religione/fede",
     spiritYoga: "Yoga",
@@ -13955,8 +12260,6 @@ export const translations = {
     spiritSometimes: "A volte",
     spiritRarely: "Raramente",
     spiritMeaningQuestion: "Senti che la vita ha un senso?",
-    
-    // Personal growth options
     growthLearningQuestion: "Stai imparando cose nuove?",
     growthAlways: "Sì, sempre",
     growthOften: "Sì, spesso",
@@ -13967,8 +12270,6 @@ export const translations = {
     growthReadingQuestion: "Leggi libri/articoli per lo sviluppo personale?",
     growthReadRegularly: "Sì, regolarmente",
     growthReadSometimes: "Sì, a volte",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Caro diario...",
     colorBurgundy: "Borgogna",
     colorNavy: "Blu marina",
@@ -14121,12 +12422,8 @@ export const translations = {
     positionBottom: "Basso",
     moodAmazing: "Fantastico",
     moodHappy: "Felice",
-    moodGood: "Bene",
-    moodOkay: "Ok",
     moodSad: "Triste",
     moodAnxious: "Ansioso",
-    
-    // Diary UI labels
     fontType: "Carattere",
     fontSize: "Dimensione carattere",
     titlePosition: "Posizione titolo",
@@ -14140,8 +12437,6 @@ export const translations = {
     camera: "Fotocamera",
     selectBackgroundColor: "Seleziona colore sfondo",
     selectFont: "Seleziona carattere",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Gennaio",
     monthJanuaryDesc: "Melodia invernale tranquilla",
     monthFebruary: "Febbraio",
@@ -14169,8 +12464,6 @@ export const translations = {
     ambientMusic: "Musica di sottofondo",
     selectTrack: "Seleziona traccia",
     nowPlaying: "In riproduzione",
-    
-    // === TROPHIES ===
     trophies: "Trofei",
     trophyEarned: "Trofeo ottenuto!",
     trophyLocked: "Bloccato",
@@ -14243,10 +12536,8 @@ export const translations = {
     rarityUncommon: "Non comune",
     rarityRare: "Raro",
     rarityEpic: "Epico",
-    rarityLegendary: "Leggendario",
+    rarityLegendary: "Leggendario"
   },
-  
-  // === FINNISH ===
   fi: {
     appName: "Terapiapäiväkirja",
     home: "Koti",
@@ -14267,7 +12558,6 @@ export const translations = {
     writeNewEntry: "Kirjoita uusi merkintä",
     goals: "Tavoitteet",
     myGoals: "Tavoitteeni",
-    // Goal categories
     goalCatWork: "Työ",
     goalCatRelationships: "Suhteet",
     goalCatHealth: "Terveys",
@@ -14276,7 +12566,6 @@ export const translations = {
     goalCatHobbies: "Harrastukset",
     goalCatSpirituality: "Henkisyys",
     goalCatPersonalGrowth: "Henkilökohtainen kasvu",
-    // Goal form
     selectCategory: "Valitse kategoria",
     suggestions: "Ehdotukset",
     whatIsYourGoal: "Mikä on tavoitteesi?",
@@ -14284,60 +12573,48 @@ export const translations = {
     descriptionOptional: "Kuvaus (valinnainen)",
     whyIsThisImportant: "Miksi tämä on sinulle tärkeää?",
     selectDuration: "Valitse kesto",
-    // Duration options
     duration1Week: "1 viikko",
     duration1Month: "1 kuukausi",
     duration3Months: "3 kuukautta",
     duration6Months: "6 kuukautta",
-    // Days display
     daysOver: "päivää myöhässä",
     daysLeft: "päivää jäljellä",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Oppia uusi taito",
     goalSuggestWorkProject: "Suorittaa tärkeä projekti",
     goalSuggestWorkBalance: "Parantaa työ-elämä-tasapainoa",
     goalSuggestWorkFeedback: "Pyytää palautetta kollegoilta",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Viettää enemmän laatuaikaa kumppanin kanssa",
     goalSuggestRelFamily: "Soittaa perheelle useammin",
     goalSuggestRelConflict: "Ratkaista konflikti",
     goalSuggestRelGratitude: "Ilmaista enemmän kiitollisuutta",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "Treenata 3 kertaa viikossa",
     goalSuggestHealthSleep: "Nukkua 8 tuntia joka yö",
     goalSuggestHealthWater: "Juoda enemmän vettä",
     goalSuggestHealthSteps: "Kävellä 10 000 askelta päivittäin",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "Säästää 10% palkasta",
     goalSuggestFinBudget: "Tehdä budjetti",
     goalSuggestFinDebt: "Maksaa velat pois",
     goalSuggestFinEmergency: "Aloittaa hätärahasto",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Tavata ystäviä viikoittain",
     goalSuggestSocActivity: "Liittyä uuteen aktiviteettiin",
     goalSuggestSocInitiate: "Ottaa aloite sosiaalisissa tapahtumissa",
     goalSuggestSocMeet: "Tavata uusia ihmisiä",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Oppia soittamaan instrumenttia",
     goalSuggestHobRead: "Lukea kirja kuukaudessa",
     goalSuggestHobCreative: "Aloittaa luova projekti",
     goalSuggestHobNew: "Kokeilla uutta harrastusta",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Meditoida päivittäin",
     goalSuggestSpiNature: "Käydä luonnossa viikoittain",
     goalSuggestSpiGratitude: "Harjoittaa kiitollisuutta",
     goalSuggestSpiValues: "Pohtia arvoja",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Käydä kurssi",
     goalSuggestGrowHabit: "Työstää huonoa tapaa",
     goalSuggestGrowDiscipline: "Kehittää itsekuria",
     goalSuggestGrowBoundaries: "Asettaa selkeämmät rajat",
-    // Goal UI
     addNewGoal: "Lisää uusi tavoite",
     confirmDeleteGoal: "Haluatko varmasti poistaa tämän tavoitteen?",
     thanks: "Kiitos! 🙏",
     checkYourTrophyCollection: "Tarkista pokaalisi!",
-    // Celebration messages
     celebrationFantastic: "Mahtavaa!",
     celebrationFantasticMsg: "Teit sen! Tavoitteen saavuttaminen ei ole pieni asia. Juhli tätä voittoa!",
     celebrationBrilliant: "Loistavaa!",
@@ -14354,7 +12631,6 @@ export const translations = {
     celebrationBullseyeMsg: "Taas yksi tavoite saavutettu! Keskittymisesi on inspiroivaa. Mikä on seuraava seikkailu?",
     celebrationBeautiful: "Kaunista!",
     celebrationBeautifulMsg: "Olet todistanut, että voit asettaa tavoitteita ja saavuttaa ne. Se on supervoima!",
-    // Category celebration messages
     celebrationWorkMsg1: "Urasi etenee! Tämä avaa ovia.",
     celebrationWorkMsg2: "Ammatillinen kasvu on elinikäinen matka, ja olet oikealla tiellä!",
     celebrationRelMsg1: "Ihmissuhteisiin sijoittaminen on tärkeintä mitä voimme tehdä. Erinomainen prioriteetti!",
@@ -14396,8 +12672,6 @@ export const translations = {
     playAgain: "Pelaa uudelleen",
     done: "Valmis",
     settings: "Asetukset",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Mikä on nimesi?",
     setupNameUsedLocally: "Käytetään vain paikallisesti laitteellasi",
     setupYourName: "Nimesi",
@@ -14456,8 +12730,6 @@ export const translations = {
     chatMessageSavedDesc: "Viesti tallennettu.",
     chatSaveError: "Viestiä ei voitu tallentaa.",
     chatTyping: "Kirjoittaa...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "Hei! 👋 Kiva nähdä sinut! Miltä sinusta tuntuu tänään?",
     chatWelcomeTitle: "Hei! 👋",
     chatWelcomeText: "Tämä on turvallinen paikka pohdiskelulle.",
@@ -14470,7 +12742,7 @@ export const translations = {
     chatGoodbye: "Pidä huolta itsestäsi! 💙 Tule takaisin kun tarvitset juttukaveria.",
     moodTerrible: "Kamala",
     moodNotGood: "Ei kovin hyvä",
-    moodOkay: "Ihan ok",
+    moodOkay: "Ok",
     moodGood: "Hyvä",
     moodQuiteGood: "Aika hyvä",
     moodVeryGood: "Todella hyvä",
@@ -14560,7 +12832,6 @@ export const translations = {
     closingRestart: "Aloita alusta",
     crisisText: "Jos sinulla on todella vaikeaa, apua on saatavilla.",
     callHelpline: "Soita Kriisipuhelimeen: 09 2525 0111",
-    
     crisisTitle: "Et ole yksin",
     crisisMessage: "On ihmisiä, jotka haluavat auttaa sinua.",
     crisisHelpline: "Kriisipuhelin",
@@ -14590,8 +12861,6 @@ export const translations = {
     commonBack: "Takaisin",
     commonClose: "Sulje",
     commonOk: "OK",
-    
-    // Dynamic content
     howIsYourDayGoing: "Miten päiväsi sujuu?",
     howWasYourDay: "Miten päiväsi meni?",
     timeToRelax: "Aikaa rentoutua ja pohtia",
@@ -14605,8 +12874,6 @@ export const translations = {
     dailyQuote8: "Jokainen pohdinta on askel kohti itsetuntemusta.",
     dailyQuote9: "Voimaa on siinä, että tunnustaa miltä oikeasti tuntuu.",
     dailyQuote10: "Sinun ei tarvitse tietää kaikkia vastauksia tänään.",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Ulkoasu",
     backgroundImage: "Taustakuva",
     selectBackground: "Valitse tausta",
@@ -14637,8 +12904,6 @@ export const translations = {
     enterName: "Anna nimi",
     nameUpdated: "Nimi päivitetty!",
     success: "Onnistui",
-    
-    // === LIFE AREAS SCREEN ===
     lifeOverview: "Elämänalueet",
     lifeSubtitle: "Seuraa elämäsi eri alueita",
     notYetAnswered: "Ei vielä vastattu",
@@ -14650,45 +12915,27 @@ export const translations = {
     personalGrowth: "Henkilökohtainen kasvu",
     lifeYes: "Kyllä",
     lifeNo: "Ei",
-    
-    // Life area questions
     lifeStatus: "Tila",
     lifeWorkplace: "Missä työskentelet?",
     lifeWorkplacePlaceholder: "Syötä työpaikka...",
     lifeSatisfied: "Oletko tyytyväinen?",
     lifeFutureGoals: "Miltä tämä elämänalue näyttää 5 vuoden päästä?",
     lifeFuturePlaceholder: "Kuvaile tulevaisuuttasi...",
-    
-    // Work questions
     workSatisfiedQuestion: "Oletko tyytyväinen uraasi?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Parisuhdetilanne",
     livingSituationLabel: "Asumistilanne",
     relationSatisfiedQuestion: "Oletko tyytyväinen läheisiin suhteisiisi?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Fyysinen terveys",
     healthExerciseLabel: "Liikuntatottumukset",
     healthSleepLabel: "Unenlaatu",
-    
-    // Finance questions and labels
     financeSituationLabel: "Taloudellinen tilanne",
     financeSavingQuestion: "Säästätkö rahaa säännöllisesti?",
     financeDebtLabel: "Velkatilanne",
-    
-    // Social questions and labels
     socialFrequencyLabel: "Kuinka usein tapaat ystäviä?",
     socialQualityLabel: "Ystävyyksien laatu",
     socialSatisfiedQuestion: "Oletko tyytyväinen sosiaaliseen elämääsi?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Aikaa harrastuksille",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Henkinen/merkityksellinen harjoitus",
-    
-    // Work status options
     workFullTime: "Kokoaikainen",
     workPartTime: "Osa-aikainen",
     workFreelance: "Freelancer",
@@ -14697,8 +12944,6 @@ export const translations = {
     workFurloughed: "Lomautettu",
     workRetired: "Eläkkeellä",
     workOther: "Muu",
-    
-    // Relationship status options
     relationSingle: "Sinkku",
     relationInRelationship: "Suhteessa",
     relationCohabiting: "Avoliitossa",
@@ -14707,65 +12952,47 @@ export const translations = {
     relationDivorced: "Eronnut",
     relationWidowed: "Leski",
     relationComplicated: "Se on monimutkaista",
-    
-    // Living situation options
     livingAlone: "Asuu yksin",
     livingPartner: "Asuu kumppanin kanssa",
     livingFamily: "Asuu perheen kanssa",
     livingFriends: "Asuu ystävien kanssa",
     livingParents: "Asuu vanhempien luona",
-    
-    // Health options
     healthVeryGood: "Erittäin hyvä",
     healthGood: "Hyvä",
     healthMedium: "Keskitaso",
     healthCouldBeBetter: "Voisi olla parempi",
     healthStruggling: "Kamppailee",
-    
-    // Exercise options
     exerciseDaily: "Liikuntaa päivittäin",
     exerciseMultipleWeek: "Useita kertoja viikossa",
     exerciseWeekly: "Viikoittain",
     exerciseSometimes: "Joskus",
     exerciseRarely: "Harvoin",
     exerciseNever: "Ei koskaan",
-    
-    // Sleep options
     sleepVeryWell: "Nukun erittäin hyvin",
     sleepWell: "Nukun hyvin",
     sleepOk: "Nukun ok",
     sleepBadly: "Nukun huonosti",
     sleepStruggling: "Uniongelmia",
-    
-    // Finance options
     financeVeryGood: "Erittäin hyvä",
     financeGood: "Hyvä",
     financeStable: "Vakaa",
     financeTight: "Tiukka",
     financeDifficult: "Vaikea",
-    
-    // Debt options
     debtNone: "Ei velkoja",
     debtMortgageOnly: "Vain asuntolaina",
     debtSome: "Joitain velkoja",
     debtPayingOff: "Maksan velkoja pois",
     debtStruggling: "Velkaongelmia",
-    
-    // Social frequency options
     socialMultipleWeek: "Useita kertoja viikossa",
     socialWeekly: "Viikoittain",
     socialFewTimesMonth: "Muutaman kerran kuussa",
     socialMonthly: "Kuukausittain",
     socialRarely: "Harvoin",
-    
-    // Friendship quality options
     friendsManyClose: "Monta läheistä ystävää",
     friendsSomeGood: "Muutama hyvä ystävä",
     friendsFewGood: "Vähän mutta hyviä ystäviä",
     friendsWantMore: "Haluaisin lisää ystäviä",
     friendsLonely: "Tunnen itseni yksinäiseksi",
-    
-    // Hobby time options
     hobbyLotsTime: "Paljon aikaa",
     hobbyEnoughTime: "Tarpeeksi aikaa",
     hobbyMoreTime: "Voisi olla enemmän aikaa",
@@ -14774,8 +13001,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Mitä tykkäät tehdä vapaa-ajalla?",
     hobbyActivitiesPlaceholder: "Esim. lukea, liikkua, pelata...",
     hobbyEnoughTimeQuestion: "Käytätkö tarpeeksi aikaa asioihin, joista pidät?",
-    
-    // Spirituality options
     spiritMeditation: "Meditaatio",
     spiritReligion: "Uskonto/usko",
     spiritYoga: "Jooga",
@@ -14789,8 +13014,6 @@ export const translations = {
     spiritSometimes: "Joskus",
     spiritRarely: "Harvoin",
     spiritMeaningQuestion: "Tuntuuko sinusta, että elämällä on tarkoitus?",
-    
-    // Personal growth options
     growthLearningQuestion: "Opitko uusia asioita?",
     growthAlways: "Kyllä, koko ajan",
     growthOften: "Kyllä, usein",
@@ -14801,8 +13024,6 @@ export const translations = {
     growthReadingQuestion: "Luetko kirjoja/artikkeleita itsensä kehittämiseen?",
     growthReadRegularly: "Kyllä, säännöllisesti",
     growthReadSometimes: "Kyllä, joskus",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Rakas päiväkirja...",
     colorBurgundy: "Viininpunainen",
     colorNavy: "Laivastonsininen",
@@ -14955,12 +13176,8 @@ export const translations = {
     positionBottom: "Alhaalla",
     moodAmazing: "Mahtavaa",
     moodHappy: "Onnellinen",
-    moodGood: "Hyvä",
-    moodOkay: "Ok",
     moodSad: "Surullinen",
     moodAnxious: "Ahdistunut",
-    
-    // Diary UI labels
     fontType: "Fontti",
     fontSize: "Fonttikoko",
     titlePosition: "Otsikon sijainti",
@@ -14974,8 +13191,6 @@ export const translations = {
     camera: "Kamera",
     selectBackgroundColor: "Valitse taustaväri",
     selectFont: "Valitse fontti",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Tammikuu",
     monthJanuaryDesc: "Rauhallinen talvimelodi",
     monthFebruary: "Helmikuu",
@@ -15003,8 +13218,6 @@ export const translations = {
     ambientMusic: "Taustamusiikki",
     selectTrack: "Valitse kappale",
     nowPlaying: "Nyt soi",
-    
-    // === TROPHIES ===
     trophies: "Palkinnot",
     trophyEarned: "Palkinto ansaittu!",
     trophyLocked: "Lukittu",
@@ -15077,10 +13290,8 @@ export const translations = {
     rarityUncommon: "Harvinainen",
     rarityRare: "Harvinainen",
     rarityEpic: "Eeppinen",
-    rarityLegendary: "Legendaarinen",
+    rarityLegendary: "Legendaarinen"
   },
-  
-  // === DUTCH ===
   nl: {
     appName: "Therapiedagboek",
     home: "Home",
@@ -15101,7 +13312,6 @@ export const translations = {
     writeNewEntry: "Schrijf nieuw bericht",
     goals: "Doelen",
     myGoals: "Mijn doelen",
-    // Goal categories
     goalCatWork: "Werk",
     goalCatRelationships: "Relaties",
     goalCatHealth: "Gezondheid",
@@ -15110,7 +13320,6 @@ export const translations = {
     goalCatHobbies: "Hobby's",
     goalCatSpirituality: "Spiritualiteit",
     goalCatPersonalGrowth: "Persoonlijke groei",
-    // Goal form
     selectCategory: "Selecteer categorie",
     suggestions: "Suggesties",
     whatIsYourGoal: "Wat is je doel?",
@@ -15118,60 +13327,48 @@ export const translations = {
     descriptionOptional: "Beschrijving (optioneel)",
     whyIsThisImportant: "Waarom is dit belangrijk voor je?",
     selectDuration: "Selecteer duur",
-    // Duration options
     duration1Week: "1 week",
     duration1Month: "1 maand",
     duration3Months: "3 maanden",
     duration6Months: "6 maanden",
-    // Days display
     daysOver: "dagen te laat",
     daysLeft: "dagen over",
-    // Goal suggestions - Work
     goalSuggestWorkSkill: "Een nieuwe vaardigheid leren",
     goalSuggestWorkProject: "Een belangrijk project afronden",
     goalSuggestWorkBalance: "Work-life balans verbeteren",
     goalSuggestWorkFeedback: "Feedback vragen van collega's",
-    // Goal suggestions - Relationships
     goalSuggestRelQuality: "Meer quality time met partner",
     goalSuggestRelFamily: "Vaker familie bellen",
     goalSuggestRelConflict: "Een conflict oplossen",
     goalSuggestRelGratitude: "Meer dankbaarheid uiten",
-    // Goal suggestions - Health
     goalSuggestHealthExercise: "3x per week sporten",
     goalSuggestHealthSleep: "8 uur per nacht slapen",
     goalSuggestHealthWater: "Meer water drinken",
     goalSuggestHealthSteps: "10.000 stappen per dag",
-    // Goal suggestions - Finances
     goalSuggestFinSave: "10% van salaris sparen",
     goalSuggestFinBudget: "Een budget maken",
     goalSuggestFinDebt: "Schulden afbetalen",
     goalSuggestFinEmergency: "Noodfonds starten",
-    // Goal suggestions - Social
     goalSuggestSocFriends: "Wekelijks vrienden zien",
     goalSuggestSocActivity: "Deelnemen aan nieuwe activiteit",
     goalSuggestSocInitiate: "Initiatief nemen voor sociale evenementen",
     goalSuggestSocMeet: "Nieuwe mensen ontmoeten",
-    // Goal suggestions - Hobbies
     goalSuggestHobInstrument: "Instrument leren spelen",
     goalSuggestHobRead: "Een boek per maand lezen",
     goalSuggestHobCreative: "Creatief project starten",
     goalSuggestHobNew: "Nieuwe hobby uitproberen",
-    // Goal suggestions - Spirituality
     goalSuggestSpiMeditate: "Dagelijks mediteren",
     goalSuggestSpiNature: "Wekelijks de natuur in",
     goalSuggestSpiGratitude: "Dankbaarheid oefenen",
     goalSuggestSpiValues: "Reflecteren op waarden",
-    // Goal suggestions - Personal Growth
     goalSuggestGrowCourse: "Een cursus volgen",
     goalSuggestGrowHabit: "Aan slechte gewoonte werken",
     goalSuggestGrowDiscipline: "Zelfdiscipline ontwikkelen",
     goalSuggestGrowBoundaries: "Duidelijkere grenzen stellen",
-    // Goal UI
     addNewGoal: "Nieuw doel toevoegen",
     confirmDeleteGoal: "Weet je zeker dat je dit doel wilt verwijderen?",
     thanks: "Bedankt! 🙏",
     checkYourTrophyCollection: "Bekijk je trofeeëncollectie!",
-    // Celebration messages
     celebrationFantastic: "Fantastisch!",
     celebrationFantasticMsg: "Je hebt het gedaan! Een doel bereiken is geen kleinigheid. Neem de tijd om deze overwinning te vieren!",
     celebrationBrilliant: "Briljant!",
@@ -15188,7 +13385,6 @@ export const translations = {
     celebrationBullseyeMsg: "Weer een doel bereikt! Je focus is inspirerend. Wat is het volgende avontuur?",
     celebrationBeautiful: "Prachtig!",
     celebrationBeautifulMsg: "Je hebt bewezen dat je doelen kunt stellen en ze ook bereiken. Dat is een superkracht!",
-    // Category celebration messages
     celebrationWorkMsg1: "Je carrière maakt vooruitgang! Dit opent deuren.",
     celebrationWorkMsg2: "Professionele groei is een levenslange reis, en je bent op de goede weg!",
     celebrationRelMsg1: "Investeren in relaties is het belangrijkste wat we kunnen doen. Uitstekende prioriteit!",
@@ -15230,8 +13426,6 @@ export const translations = {
     playAgain: "Opnieuw spelen",
     done: "Klaar",
     settings: "Instellingen",
-    
-    // === SETUP SCREEN ===
     setupWhatIsYourName: "Hoe heet je?",
     setupNameUsedLocally: "Alleen lokaal gebruikt op je apparaat",
     setupYourName: "Je naam",
@@ -15290,8 +13484,6 @@ export const translations = {
     chatMessageSavedDesc: "Bericht opgeslagen.",
     chatSaveError: "Kon bericht niet opslaan.",
     chatTyping: "Typt...",
-    
-    // === GUIDED CHAT ===
     chatGreeting: "Hallo! 👋 Fijn om je te zien! Hoe voel je je vandaag?",
     chatWelcomeTitle: "Hallo daar! 👋",
     chatWelcomeText: "Dit is een veilige plek voor reflectie.",
@@ -15394,7 +13586,6 @@ export const translations = {
     closingRestart: "Opnieuw beginnen",
     crisisText: "Als je het heel moeilijk hebt, is er hulp beschikbaar.",
     callHelpline: "Bel 113 Zelfmoordpreventie: 113",
-    
     crisisTitle: "Je bent niet alleen",
     crisisMessage: "Er zijn mensen die je willen helpen.",
     crisisHelpline: "113 Zelfmoordpreventie",
@@ -15424,8 +13615,6 @@ export const translations = {
     commonBack: "Terug",
     commonClose: "Sluiten",
     commonOk: "OK",
-    
-    // Dynamic content
     howIsYourDayGoing: "Hoe gaat je dag?",
     howWasYourDay: "Hoe was je dag?",
     timeToRelax: "Tijd om te ontspannen en te reflecteren",
@@ -15439,8 +13628,6 @@ export const translations = {
     dailyQuote8: "Elke reflectie is een stap naar zelfbegrip.",
     dailyQuote9: "Er is kracht in het erkennen hoe je je echt voelt.",
     dailyQuote10: "Je hoeft vandaag niet alle antwoorden te hebben.",
-    
-    // === SETTINGS SCREEN ===
     appearance: "Uiterlijk",
     backgroundImage: "Achtergrondafbeelding",
     selectBackground: "Selecteer achtergrond",
@@ -15471,8 +13658,6 @@ export const translations = {
     enterName: "Naam invoeren",
     nameUpdated: "Naam is bijgewerkt!",
     success: "Gelukt",
-    
-    // === LIFE AREAS SCREEN ===
     lifeOverview: "Levensgebieden",
     lifeSubtitle: "Houd verschillende gebieden van je leven bij",
     notYetAnswered: "Nog niet beantwoord",
@@ -15484,45 +13669,27 @@ export const translations = {
     personalGrowth: "Persoonlijke groei",
     lifeYes: "Ja",
     lifeNo: "Nee",
-    
-    // Life area questions
     lifeStatus: "Status",
     lifeWorkplace: "Waar werk je?",
     lifeWorkplacePlaceholder: "Voer werkplek in...",
     lifeSatisfied: "Ben je tevreden?",
     lifeFutureGoals: "Hoe zie je dit gebied van je leven over 5 jaar?",
     lifeFuturePlaceholder: "Beschrijf je toekomst...",
-    
-    // Work questions
     workSatisfiedQuestion: "Ben je tevreden met je carrièresituatie?",
-    
-    // Relationship questions and labels
     relationStatusLabel: "Relatiestatus",
     livingSituationLabel: "Woonsituatie",
     relationSatisfiedQuestion: "Ben je tevreden met je hechte relaties?",
-    
-    // Health questions and labels
     healthPhysicalLabel: "Fysieke gezondheid",
     healthExerciseLabel: "Sportgewoonten",
     healthSleepLabel: "Slaapkwaliteit",
-    
-    // Finance questions and labels
     financeSituationLabel: "Financiële situatie",
     financeSavingQuestion: "Spaar je regelmatig geld?",
     financeDebtLabel: "Schuldensituatie",
-    
-    // Social questions and labels
     socialFrequencyLabel: "Hoe vaak zie je vrienden?",
     socialQualityLabel: "Kwaliteit van vriendschappen",
     socialSatisfiedQuestion: "Ben je tevreden met je sociale leven?",
-    
-    // Hobby questions and labels
     hobbyTimeLabel: "Tijd voor hobby's",
-    
-    // Spirituality questions and labels
     spiritPracticeLabel: "Spirituele/betekenisvolle praktijk",
-    
-    // Work status options
     workFullTime: "Fulltime",
     workPartTime: "Parttime",
     workFreelance: "Freelancer",
@@ -15531,8 +13698,6 @@ export const translations = {
     workFurloughed: "Met verlof",
     workRetired: "Gepensioneerd",
     workOther: "Anders",
-    
-    // Relationship status options
     relationSingle: "Single",
     relationInRelationship: "In een relatie",
     relationCohabiting: "Samenwonend",
@@ -15541,65 +13706,47 @@ export const translations = {
     relationDivorced: "Gescheiden",
     relationWidowed: "Weduwe/Weduwnaar",
     relationComplicated: "Het is ingewikkeld",
-    
-    // Living situation options
     livingAlone: "Woont alleen",
     livingPartner: "Woont met partner",
     livingFamily: "Woont met familie",
     livingFriends: "Woont met vrienden",
     livingParents: "Woont met ouders",
-    
-    // Health options
     healthVeryGood: "Zeer goed",
     healthGood: "Goed",
     healthMedium: "Gemiddeld",
     healthCouldBeBetter: "Kan beter",
     healthStruggling: "Worstelt",
-    
-    // Exercise options
     exerciseDaily: "Dagelijks sporten",
     exerciseMultipleWeek: "Meerdere keren per week",
     exerciseWeekly: "Wekelijks",
     exerciseSometimes: "Soms",
     exerciseRarely: "Zelden",
     exerciseNever: "Nooit",
-    
-    // Sleep options
     sleepVeryWell: "Slaap zeer goed",
     sleepWell: "Slaap goed",
     sleepOk: "Slaap ok",
     sleepBadly: "Slaap slecht",
     sleepStruggling: "Slaapproblemen",
-    
-    // Finance options
     financeVeryGood: "Zeer goed",
     financeGood: "Goed",
     financeStable: "Stabiel",
     financeTight: "Krap",
     financeDifficult: "Moeilijk",
-    
-    // Debt options
     debtNone: "Geen schulden",
     debtMortgageOnly: "Alleen hypotheek",
     debtSome: "Enkele schulden",
     debtPayingOff: "Schulden aflossen",
     debtStruggling: "Schuldenproblemen",
-    
-    // Social frequency options
     socialMultipleWeek: "Meerdere keren per week",
     socialWeekly: "Wekelijks",
     socialFewTimesMonth: "Een paar keer per maand",
     socialMonthly: "Maandelijks",
     socialRarely: "Zelden",
-    
-    // Friendship quality options
     friendsManyClose: "Veel hechte vrienden",
     friendsSomeGood: "Enkele goede vrienden",
     friendsFewGood: "Weinig maar goede vrienden",
     friendsWantMore: "Wil meer vrienden",
     friendsLonely: "Voel me eenzaam",
-    
-    // Hobby time options
     hobbyLotsTime: "Veel tijd",
     hobbyEnoughTime: "Genoeg tijd",
     hobbyMoreTime: "Zou meer tijd kunnen hebben",
@@ -15608,8 +13755,6 @@ export const translations = {
     hobbyActivitiesQuestion: "Wat doe je graag in je vrije tijd?",
     hobbyActivitiesPlaceholder: "Bijv. lezen, sporten, gamen...",
     hobbyEnoughTimeQuestion: "Besteed je genoeg tijd aan dingen die je leuk vindt?",
-    
-    // Spirituality options
     spiritMeditation: "Meditatie",
     spiritReligion: "Religie/geloof",
     spiritYoga: "Yoga",
@@ -15623,8 +13768,6 @@ export const translations = {
     spiritSometimes: "Soms",
     spiritRarely: "Zelden",
     spiritMeaningQuestion: "Voel je dat het leven zin heeft?",
-    
-    // Personal growth options
     growthLearningQuestion: "Leer je nieuwe dingen?",
     growthAlways: "Ja, altijd",
     growthOften: "Ja, vaak",
@@ -15635,8 +13778,6 @@ export const translations = {
     growthReadingQuestion: "Lees je boeken/artikelen voor zelfontwikkeling?",
     growthReadRegularly: "Ja, regelmatig",
     growthReadSometimes: "Ja, soms",
-    
-    // === DIARY COLOR/PATTERN/DECORATION TRANSLATIONS ===
     dearDiary: "Lief dagboek...",
     colorBurgundy: "Bordeaux",
     colorNavy: "Marineblauw",
@@ -15789,12 +13930,8 @@ export const translations = {
     positionBottom: "Onder",
     moodAmazing: "Geweldig",
     moodHappy: "Blij",
-    moodGood: "Goed",
-    moodOkay: "Oké",
     moodSad: "Verdrietig",
     moodAnxious: "Angstig",
-    
-    // Diary UI labels
     fontType: "Lettertype",
     fontSize: "Lettergrootte",
     titlePosition: "Titelpositie",
@@ -15808,8 +13945,6 @@ export const translations = {
     camera: "Camera",
     selectBackgroundColor: "Selecteer achtergrondkleur",
     selectFont: "Selecteer lettertype",
-    
-    // === AMBIENT SOUNDS / MONTHLY MELODIES ===
     monthJanuary: "Januari",
     monthJanuaryDesc: "Rustige wintermelodie",
     monthFebruary: "Februari",
@@ -15837,8 +13972,6 @@ export const translations = {
     ambientMusic: "Achtergrondmuziek",
     selectTrack: "Selecteer nummer",
     nowPlaying: "Nu aan het spelen",
-    
-    // === TROPHIES ===
     trophies: "Trofeeën",
     trophyEarned: "Trofee behaald!",
     trophyLocked: "Vergrendeld",
@@ -15911,8 +14044,8 @@ export const translations = {
     rarityUncommon: "Ongewoon",
     rarityRare: "Zeldzaam",
     rarityEpic: "Episch",
-    rarityLegendary: "Legendarisch",
-  },
+    rarityLegendary: "Legendarisch"
+  }
 };
 
 export const LANGUAGES = [
