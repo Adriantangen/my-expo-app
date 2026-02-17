@@ -555,7 +555,7 @@ export default function GoalsScreen() {
       <Modal
         visible={showAddModal}
         animationType="slide"
-        presentationStyle="pageSheet"
+        transparent={false}
         onRequestClose={() => {
           resetForm();
           setShowAddModal(false);
