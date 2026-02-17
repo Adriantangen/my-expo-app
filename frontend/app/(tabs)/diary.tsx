@@ -1242,8 +1242,8 @@ export default function DiaryScreen() {
         resizeMode="cover"
       >
         <LinearGradient
-          colors={['rgba(255,255,255,0.1)', 'rgba(255,255,255,0.4)', 'rgba(255,255,255,0.75)']}
-          locations={[0, 0.5, 1]}
+          colors={['rgba(255,255,255,0)', 'rgba(255,255,255,0.2)', 'rgba(255,255,255,0.6)']}
+          locations={[0, 0.6, 1]}
           style={styles.gradientOverlay}
         >
           <SafeAreaView style={styles.calendarContainer} edges={['top']}>
