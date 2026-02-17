@@ -3,63 +3,69 @@ const fs = require('fs');
 // Read the translations file
 const content = fs.readFileSync('/app/frontend/src/i18n/translations.ts', 'utf8');
 
-// Use a simpler approach - parse as JavaScript object by evaluating it
-// First, extract just the object part
-const objectMatch = content.match(/export const translations = (\{[\s\S]*\});?$/);
-
-if (!objectMatch) {
-    console.error('Could not find translations object');
+// Find where translations object starts and ends
+const startMatch = content.indexOf('export const translations = {');
+if (startMatch === -1) {
+    console.error('Could not find translations object start');
     process.exit(1);
 }
 
-// Create a function to dedupe an object
-function dedupeObject(obj) {
-    const result = {};
-    for (const [key, value] of Object.entries(obj)) {
-        if (typeof value === 'object' && value !== null && !Array.isArray(value)) {
-            result[key] = dedupeObject(value);
-        } else {
-            result[key] = value;
+// Find the matching closing brace
+let braceCount = 0;
+let endIndex = startMatch;
+let foundStart = false;
+
+for (let i = startMatch; i < content.length; i++) {
+    if (content[i] === '{') {
+        braceCount++;
+        foundStart = true;
+    } else if (content[i] === '}') {
+        braceCount--;
+        if (foundStart && braceCount === 0) {
+            endIndex = i + 1;
+            break;
         }
     }
-    return result;
 }
 
-// Try to evaluate the object (risky but works for simple cases)
+const translationsStr = content.substring(startMatch + 'export const translations = '.length, endIndex);
+const afterTranslations = content.substring(endIndex);
+
+console.log('Found translations object, length:', translationsStr.length);
+
+// Write to temp file for evaluation
+const tempContent = 'module.exports = ' + translationsStr;
+fs.writeFileSync('/tmp/temp_trans.js', tempContent);
+
 try {
-    // Replace the export statement to make it evaluable
-    const evalContent = content
-        .replace('export const translations = ', 'const translations = ')
-        .replace(/;?\s*$/, '');
+    // Clear require cache
+    delete require.cache[require.resolve('/tmp/temp_trans.js')];
+    const translations = require('/tmp/temp_trans.js');
     
-    // Create a temporary file and require it
-    const tempFile = '/tmp/temp_translations.js';
-    fs.writeFileSync(tempFile, evalContent + '\nmodule.exports = translations;');
-    
-    const translations = require(tempFile);
-    
-    // Dedupe each language
-    const cleanedTranslations = {};
+    // Count keys per language
     for (const [lang, langObj] of Object.entries(translations)) {
-        cleanedTranslations[lang] = dedupeObject(langObj);
-        console.log(`${lang}: ${Object.keys(cleanedTranslations[lang]).length} keys`);
+        if (typeof langObj === 'object') {
+            console.log(`${lang}: ${Object.keys(langObj).length} keys`);
+        }
     }
     
     // Generate the new file content
     let output = 'export const translations = ';
-    output += JSON.stringify(cleanedTranslations, null, 2);
+    output += JSON.stringify(translations, null, 2);
     
-    // Fix JSON to TypeScript (quotes on keys are optional in TS)
+    // Fix JSON to TypeScript style
     output = output.replace(/"([a-zA-Z_][a-zA-Z0-9_]*)"\s*:/g, '$1:');
+    
+    // Add the rest of the file (LANGUAGES export, etc.)
+    output += afterTranslations;
     
     // Write the cleaned file
     fs.writeFileSync('/app/frontend/src/i18n/translations_cleaned.ts', output);
-    console.log('Cleaned file written to translations_cleaned.ts');
-    
-    // Clean up temp file
-    fs.unlinkSync(tempFile);
+    console.log('\nCleaned file written to translations_cleaned.ts');
+    console.log('New file size:', output.length, 'chars');
     
 } catch (error) {
-    console.error('Error:', error.message);
+    console.error('Error parsing translations:', error.message);
+    console.error(error.stack);
     process.exit(1);
 }
