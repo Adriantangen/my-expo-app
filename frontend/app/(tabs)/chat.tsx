@@ -746,7 +746,7 @@ const styles = StyleSheet.create({
     paddingBottom: Platform.OS === 'ios' ? spacing.md : spacing.sm,
     borderTopWidth: 1,
     borderTopColor: colors.ui.border,
-    backgroundColor: 'rgba(255,255,255,0.9)',
+    backgroundColor: 'rgba(255,255,255,0.7)',
   },
   inputWrapper: {
     flexDirection: 'row',
