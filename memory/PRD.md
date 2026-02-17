@@ -28,6 +28,9 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 
 ## Changelog
 
+### February 2026
+- **Goals Page "Add Goal" Button Fix**: Fixed critical bug where users could not add more than one goal. Implemented a Floating Action Button (FAB) with absolute positioning (bottom: 100, right: 24, zIndex: 999) placed outside ScrollView. Changed condition from `activeGoals.length > 0` to `goals.length > 0` to ensure FAB shows when any goals exist (active or completed).
+
 ### December 2025
 - **translations.ts Cleanup**: Removed 1321 duplicate keys, reduced file from 15935 to 14068 lines. Created backup at translations_backup.ts.
 - **Chat & Diary Background Fix**: Fixed JSX structure issues preventing background from rendering on chat and diary pages. Added ImageBackground + LinearGradient to diary cover view.
@@ -40,6 +43,10 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 
 ## Known Issues (Backlog)
 1. **P2 - Biometric Login (Face ID)**: Not working, needs debugging
+
+## Pending Tasks
+1. **P1 - Finalize Quiz Content**: Review all quiz categories and ensure each has 50 relevant questions
+2. **P2 - Translate Quiz Questions**: Translate 50 questions per category to remaining 11 languages
 
 ## Technical Notes
 - Background implementation uses `ImageBackground` + `LinearGradient` from `expo-linear-gradient`
