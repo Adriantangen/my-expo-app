@@ -1236,16 +1236,26 @@ export default function DiaryScreen() {
   // ============ CALENDAR VIEW ============
   if (currentView === 'calendar') {
     return (
-      <SafeAreaView style={styles.container} edges={['top']}>
-        <View style={styles.diaryPage}>
-          {/* Page header with back button */}
-          <View style={styles.pageHeader}>
-            <TouchableOpacity onPress={() => setCurrentView('cover')} style={styles.backButton}>
-              <Ionicons name="book-outline" size={24} color="#5D4037" />
-            </TouchableOpacity>
-            <Text style={styles.pageTitle}>{t('myDiary')}</Text>
-            <View style={{ width: 40 }} />
-          </View>
+      <ImageBackground
+        source={{ uri: currentBackground }}
+        style={styles.backgroundImage}
+        resizeMode="cover"
+      >
+        <LinearGradient
+          colors={['transparent', 'rgba(255,255,255,0.3)', 'rgba(255,255,255,0.85)']}
+          locations={[0, 0.4, 1]}
+          style={styles.gradientOverlay}
+        >
+          <SafeAreaView style={styles.container} edges={['top']}>
+            <View style={styles.diaryPage}>
+              {/* Page header with back button */}
+              <View style={styles.pageHeader}>
+                <TouchableOpacity onPress={() => setCurrentView('cover')} style={styles.backButton}>
+                  <Ionicons name="book-outline" size={24} color="#5D4037" />
+                </TouchableOpacity>
+                <Text style={styles.pageTitle}>{t('myDiary')}</Text>
+                <View style={{ width: 40 }} />
+              </View>
 
           <ScrollView 
             style={styles.pageContent}
