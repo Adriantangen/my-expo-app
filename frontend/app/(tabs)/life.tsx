@@ -170,12 +170,28 @@ export default function LifeScreen() {
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
+  const [selectedSeason, setSelectedSeason] = useState<string>('summer');
 
+  // Load background preference when screen comes into focus
   useFocusEffect(
     useCallback(() => {
+      const loadBackgroundPreference = async () => {
+        try {
+          const saved = await AsyncStorage.getItem('backgroundSeason');
+          if (saved) {
+            setSelectedSeason(saved);
+          }
+        } catch (error) {
+          console.log('Error loading background preference');
+        }
+      };
+      loadBackgroundPreference();
       fetchLifeEntries();
     }, [])
   );
+
+  // Get current background URL
+  const currentBackground = SEASONAL_BACKGROUNDS[selectedSeason] || SEASONAL_BACKGROUNDS.summer;
 
   const fetchLifeEntries = async () => {
     try {
