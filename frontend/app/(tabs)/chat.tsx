@@ -646,7 +646,7 @@ const styles = StyleSheet.create({
     marginBottom: spacing.sm,
   },
   suggestionChip: {
-    backgroundColor: colors.background.card,
+    backgroundColor: 'rgba(255,255,255,0.7)',
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
     borderRadius: borderRadius.lg,
