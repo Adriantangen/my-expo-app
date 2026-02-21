@@ -61,7 +61,7 @@ SUBSCRIPTION_PLANS = {
 }
 
 async def call_ai_with_emergent(system_message: str, user_message: str, max_tokens: int = 500) -> Optional[str]:
-    """Call AI using emergentintegrations library with Claude Sonnet"""
+    """Call AI using emergentintegrations library with OpenAI GPT-5.2"""
     if not EMERGENT_LLM_KEY:
         logger.warning("EMERGENT_LLM_KEY not configured")
         return None
@@ -71,7 +71,7 @@ async def call_ai_with_emergent(system_message: str, user_message: str, max_toke
             api_key=EMERGENT_LLM_KEY,
             session_id=f"therapy-{uuid.uuid4().hex[:8]}",
             system_message=system_message
-        ).with_model("anthropic", "claude-sonnet-4-20250514")
+        ).with_model("openai", "gpt-5.2")
         
         msg = UserMessage(text=user_message)
         response = await chat.send_message(msg)
