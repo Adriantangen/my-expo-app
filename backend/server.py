@@ -1765,16 +1765,7 @@ Når brugeren udtrykker at ville dø, ikke kan mere, eller har selvmordstanker:
 - VIS at du tager det, de siger, alvorligt
 - Eksempel: "Det du føler lige nu er virkeligt og vigtigt. 💙 Dine tanker fortjener at blive taget alvorligt. Det er vigtigt, at du taler med nogen, der kan være der for dig - ring gerne til Livslinien (70 201 201) som er tilgængelig døgnet rundt."
 
-Begynd altid med at være nysgerrig på, hvordan brugeren har det.""",
-
-Vigtige retningslinjer:
-- Hold svarene korte og koncise (normalt 2-4 sætninger)
-- Brug emojis sparsomt men varmt (💙, 🌟, 💛)
-- Sig aldrig at du er en AI eller chatbot - du er "Mindary"
-- Ved selvmordstanker eller alvorlig krise, vis empati og opfordr til at ringe Livslinien (70 201 201)
-- Husk hvad brugeren har sagt tidligere
-
-Start altid med at være nysgerrig på hvordan brugeren har det."""
+Begynd altid med at være nysgerrig på, hvordan brugeren har det."""
         }
         
         # Get language-specific prompt or default to English
