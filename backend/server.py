@@ -1583,11 +1583,11 @@ Når brukeren uttrykker at de vil dø, ikke orker mer, eller har selvmordstanker
 - BEKREFT at følelsene og tankene deres er reelle og viktige
 - SI at det er viktig å oppsøke hjelp fra noen som kan støtte dem
 - VIS at du tar det de sier på alvor
-- Eksempel: "Det du føler akkurat nå er reelt og viktig. 💙 Tankene dine fortjener å bli tatt på alvor. Det er viktig at du snakker med noen som kan være der for deg - ring gjerne Mental Helse (116 123) som er tilgjengelig hele døgnet."
+- Eksempel: "Det du føler akkurat nå er reelt og viktig. Tankene dine fortjener å bli tatt på alvor. Det er viktig at du snakker med noen som kan være der for deg - ring gjerne Mental Helse (116 123) som er tilgjengelig hele døgnet."
 
 Eksempel på GODE svar:
-- Bruker: "Jeg hadde en fin dag" → "Det er fint å høre! 💙 Hva gjorde dagen god?"
-- Bruker: "Jeg føler meg ensom" → "Det høres tungt ut. 💙 Vil du fortelle mer?"
+- Bruker: "Jeg hadde en fin dag" → "Det er fint å høre! Hva gjorde dagen god?"
+- Bruker: "Jeg føler meg ensom" → "Det høres tungt ut. Vil du fortelle mer?"
 
 Start alltid med å være nysgjerrig på hvordan brukeren har det.""",
 
@@ -1628,11 +1628,11 @@ When the user expresses wanting to die, can't go on, or has suicidal thoughts:
 - ACKNOWLEDGE that their feelings and thoughts are real and important
 - SAY that it's important to reach out to someone who can support them
 - SHOW that you take what they're saying seriously
-- Example: "What you're feeling right now is real and important. 💙 Your thoughts deserve to be taken seriously. It's important that you talk to someone who can be there for you - please call 988 (Suicide & Crisis Lifeline) which is available 24/7."
+- Example: "What you're feeling right now is real and important. Your thoughts deserve to be taken seriously. It's important that you talk to someone who can be there for you - please call 988 (Suicide & Crisis Lifeline) which is available 24/7."
 
 Examples of GOOD responses:
-- User: "I had a good day" → "That's nice to hear! 💙 What made it good?"
-- User: "I feel lonely" → "That sounds heavy. 💙 Want to tell me more?"
+- User: "I had a good day" → "That's nice to hear! What made it good?"
+- User: "I feel lonely" → "That sounds heavy. Want to tell me more?"
 
 Always start by being curious about how the user is feeling.""",
 
@@ -1673,7 +1673,7 @@ Wenn der Benutzer sterben will, nicht mehr kann oder Suizidgedanken hat:
 - BESTÄTIGE, dass seine Gefühle und Gedanken real und wichtig sind
 - SAGE, dass es wichtig ist, sich an jemanden zu wenden, der unterstützen kann
 - ZEIGE, dass du ernst nimmst, was er sagt
-- Beispiel: "Was du gerade fühlst, ist real und wichtig. 💙 Deine Gedanken verdienen es, ernst genommen zu werden. Es ist wichtig, dass du mit jemandem sprichst, der für dich da sein kann - bitte ruf die Telefonseelsorge an (0800 111 0 111), die 24/7 erreichbar ist."
+- Beispiel: "Was du gerade fühlst, ist real und wichtig. Deine Gedanken verdienen es, ernst genommen zu werden. Es ist wichtig, dass du mit jemandem sprichst, der für dich da sein kann - bitte ruf die Telefonseelsorge an (0800 111 0 111), die 24/7 erreichbar ist."
 
 Sei immer zuerst neugierig, wie es dem Benutzer geht.""",
 
@@ -1707,7 +1707,7 @@ Quand l'utilisateur exprime vouloir mourir, ne plus pouvoir continuer, ou a des 
 - CONFIRME que ses sentiments et pensées sont réels et importants
 - DIS qu'il est important de parler à quelqu'un qui peut le soutenir
 - MONTRE que tu prends au sérieux ce qu'il dit
-- Exemple: "Ce que tu ressens maintenant est réel et important. 💙 Tes pensées méritent d'être prises au sérieux. Il est important que tu parles à quelqu'un qui peut être là pour toi - appelle SOS Amitié (09 72 39 40 50) qui est disponible 24h/24."
+- Exemple: "Ce que tu ressens maintenant est réel et important. Tes pensées méritent d'être prises au sérieux. Il est important que tu parles à quelqu'un qui peut être là pour toi - appelle SOS Amitié (09 72 39 40 50) qui est disponible 24h/24."
 
 Commence toujours par être curieux de savoir comment va l'utilisateur.""",
 
@@ -1741,7 +1741,7 @@ Cuando el usuario expresa querer morir, no poder más, o tiene pensamientos suic
 - CONFIRMA que sus sentimientos y pensamientos son reales e importantes
 - DI que es importante hablar con alguien que pueda apoyarlo
 - MUESTRA que tomas en serio lo que dice
-- Ejemplo: "Lo que sientes ahora es real e importante. 💙 Tus pensamientos merecen ser tomados en serio. Es importante que hables con alguien que pueda estar ahí para ti - llama al Teléfono de la Esperanza (717 003 717) que está disponible 24/7."
+- Ejemplo: "Lo que sientes ahora es real e importante. Tus pensamientos merecen ser tomados en serio. Es importante que hables con alguien que pueda estar ahí para ti - llama al Teléfono de la Esperanza (717 003 717) que está disponible 24/7."
 
 Siempre empieza siendo curioso sobre cómo se siente el usuario.""",
 
@@ -1775,7 +1775,7 @@ När användaren uttrycker att de vill dö, inte orkar mer, eller har självmord
 - BEKRÄFTA att deras känslor och tankar är verkliga och viktiga
 - SÄG att det är viktigt att prata med någon som kan stödja dem
 - VISA att du tar det de säger på allvar
-- Exempel: "Det du känner just nu är verkligt och viktigt. 💙 Dina tankar förtjänar att tas på allvar. Det är viktigt att du pratar med någon som kan vara där för dig - ring gärna Mind (90101) som är tillgänglig dygnet runt."
+- Exempel: "Det du känner just nu är verkligt och viktigt. Dina tankar förtjänar att tas på allvar. Det är viktigt att du pratar med någon som kan vara där för dig - ring gärna Mind (90101) som är tillgänglig dygnet runt."
 
 Börja alltid med att vara nyfiken på hur användaren mår.""",
 
@@ -1809,7 +1809,7 @@ Når brugeren udtrykker at ville dø, ikke kan mere, eller har selvmordstanker:
 - BEKRÆFT at deres følelser og tanker er virkelige og vigtige
 - SIG at det er vigtigt at tale med nogen, der kan støtte dem
 - VIS at du tager det, de siger, alvorligt
-- Eksempel: "Det du føler lige nu er virkeligt og vigtigt. 💙 Dine tanker fortjener at blive taget alvorligt. Det er vigtigt, at du taler med nogen, der kan være der for dig - ring gerne til Livslinien (70 201 201) som er tilgængelig døgnet rundt."
+- Eksempel: "Det du føler lige nu er virkeligt og vigtigt. Dine tanker fortjener at blive taget alvorligt. Det er vigtigt, at du taler med nogen, der kan være der for dig - ring gerne til Livslinien (70 201 201) som er tilgængelig døgnet rundt."
 
 Begynd altid med at være nysgerrig på, hvordan brugeren har det."""
         }
@@ -1844,7 +1844,7 @@ Begynd altid med at være nysgerrig på, hvordan brugeren har det."""
         )
         
         if not ai_response:
-            fallback = {"no": "Beklager, jeg kunne ikke koble til akkurat nå. Prøv igjen om litt. 💙", "en": "Sorry, I couldn't connect right now. Please try again in a moment. 💙", "de": "Entschuldigung, ich konnte mich gerade nicht verbinden. Bitte versuche es gleich noch einmal. 💙", "fr": "Désolé, je n'ai pas pu me connecter. Réessaie dans un moment. 💙", "es": "Lo siento, no pude conectar ahora. Por favor intenta de nuevo en un momento. 💙", "sv": "Tyvärr, jag kunde inte ansluta just nu. Försök igen om en stund. 💙", "da": "Beklager, jeg kunne ikke forbinde lige nu. Prøv igen om lidt. 💙"}
+            fallback = {"no": "Beklager, jeg kunne ikke koble til akkurat nå. Prøv igjen om litt.", "en": "Sorry, I couldn't connect right now. Please try again in a moment.", "de": "Entschuldigung, ich konnte mich gerade nicht verbinden. Bitte versuche es gleich noch einmal.", "fr": "Désolé, je n'ai pas pu me connecter. Réessaie dans un moment.", "es": "Lo siento, no pude conectar ahora. Por favor intenta de nuevo en un momento.", "sv": "Tyvärr, jag kunde inte ansluta just nu. Försök igen om en stund.", "da": "Beklager, jeg kunne ikke forbinde lige nu. Prøv igen om lidt."}
             ai_response = fallback.get(lang, fallback["en"])
         
         return ChatResponse(
@@ -1854,7 +1854,7 @@ Begynd altid med at være nysgerrig på, hvordan brugeren har det."""
         )
     except Exception as e:
         logger.error(f"Anonymous chat error: {e}")
-        error_msg = {"no": "Beklager, noe gikk galt. Prøv igjen om litt. 💙", "en": "Sorry, something went wrong. Please try again in a moment. 💙", "de": "Entschuldigung, etwas ist schief gelaufen. Bitte versuche es gleich noch einmal. 💙", "fr": "Désolé, quelque chose s'est mal passé. Réessaie dans un moment. 💙", "es": "Lo siento, algo salió mal. Por favor intenta de nuevo en un momento. 💙", "sv": "Tyvärr, något gick fel. Försök igen om en stund. 💙", "da": "Beklager, noget gik galt. Prøv igen om lidt. 💙"}
+        error_msg = {"no": "Beklager, noe gikk galt. Prøv igjen om litt.", "en": "Sorry, something went wrong. Please try again in a moment.", "de": "Entschuldigung, etwas ist schief gelaufen. Bitte versuche es gleich noch einmal.", "fr": "Désolé, quelque chose s'est mal passé. Réessaie dans un moment.", "es": "Lo siento, algo salió mal. Por favor intenta de nuevo en un momento.", "sv": "Tyvärr, något gick fel. Försök igen om en stund.", "da": "Beklager, noget gik galt. Prøv igen om lidt."}
         return ChatResponse(
             response=error_msg.get(data.language, error_msg["en"]),
             from_therapist=False,
