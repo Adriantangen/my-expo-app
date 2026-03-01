@@ -10794,7 +10794,52 @@ export const translations = {
     rarityUncommon: "Ovanlig",
     rarityRare: "Sällsynt",
     rarityEpic: "Episk",
-    rarityLegendary: "Legendarisk"
+    rarityLegendary: "Legendarisk",
+    thoughtPatternsContent: {
+      title: "Tankemönster",
+      sections: [
+        {
+          heading: "📖 Vad är tankemönster?",
+          text: "Tankemönster är automatiska sätt att tolka det som händer omkring dig. Vi tänker tusentals tankar varje dag, och många av dem sker helt automatiskt.\n\nVissa tankemönster är hjälpsamma, medan andra är \"tankefällor\" som förstärker smärtsamma känslor. Det fina är att tankemönster kan ändras när du blir medveten om dem."
+        },
+        {
+          heading: "🧠 Varför tankemönster är viktiga",
+          text: "Sättet vi tänker på påverkar direkt hur vi mår:\n\n• Våra tankar formar våra känslor\n• Våra känslor påverkar våra handlingar\n• Våra handlingar skapar våra liv\n\nGenom att ändra ohälsosamma tankemönster kan du uppleva mindre stress, bättre humör och ökad livskvalitet."
+        },
+        {
+          heading: "🔄 Tankar påverkar känslor",
+          text: "Samma situation kan ge helt olika känslor beroende på hur du tänker:\n\nEn vän svarar inte på meddelandet:\n• \"Hon är säkert upptagen\" → Lugn, väntar tålmodigt\n• \"Hon gillar mig inte längre\" → Ledsen, skickar fler meddelanden\n\nDet är inte situationen i sig, utan din tolkning som skapar känslan."
+        },
+        {
+          heading: "⚠️ De 10 vanligaste tankefällorna",
+          text: "1. Svart-vitt tänkande: Allt är antingen perfekt eller misslyckat.\n\n2. Katastrofiering: Du förväntar dig alltid det värsta.\n\n3. Tankeläsning: Du tror dig veta vad andra tänker om dig.\n\n4. Övergeneralisering: Ett negativt tillfälle blir till \"alltid\" eller \"aldrig\".\n\n5. Emotionellt resonerande: \"Jag känner mig dum, alltså är jag dum.\""
+        },
+        {
+          heading: "⚠️ Fler tankefällor",
+          text: "6. \"Bör\"-tankar: Stränga regler om hur du eller andra borde vara.\n\n7. Personalisering: Du tar på dig skulden för saker utanför din kontroll.\n\n8. Mentalt filter: Du fokuserar bara på det negativa.\n\n9. Minimering: Du nedvärderar dina egna prestationer.\n\n10. Spådomskonst: Du \"vet\" att framtiden blir negativ."
+        },
+        {
+          heading: "💡 Hur tankefällor uppstår",
+          text: "Tankefällor utvecklas ofta i barndomen som skyddsmekanismer:\n\n• Tidiga erfarenheter formar hur vi tolkar världen\n• Upprepade negativa upplevelser kan skapa fastlåsta mönster\n• Tankemönster blir automatiska med tiden\n\nGod nyhet: Hjärnan är plastisk! Den kan lära sig nya tankemönster genom hela livet."
+        },
+        {
+          heading: "🔧 Så utmanar du dina tankar",
+          text: "1. Identifiera tanken - skriv ner den\n2. Ställ frågor:\n   • Är detta fakta eller min tolkning?\n   • Vad är bevisen för och emot?\n   • Skulle jag säga detta till en vän?\n3. Hitta en mer balanserad tanke\n\nExempel: \"Jag är så dum\" → \"Det här är svårt, men jag behöver bara mer tid att förstå.\""
+        },
+        {
+          heading: "📝 Praktisk övning: Tankedagbok",
+          text: "Skriv ner när du märker svåra känslor:\n\n1. Situation: Vad hände?\n2. Automatisk tanke: Vad tänkte du?\n3. Känsla: Hur kände du dig? (0-100)\n4. Tankefälla: Vilken fälla är detta?\n5. Alternativ tanke: En mer balanserad tolkning\n6. Ny känsla: Hur känns det nu? (0-100)"
+        },
+        {
+          heading: "🧘 Mindfulness och tankar",
+          text: "Mindfulness lär oss att observera tankar utan att fastna i dem:\n\n• Tankar är inte fakta\n• Du är inte dina tankar\n• Du kan välja vilka tankar du ger uppmärksamhet\n\nAtt ha negativa tankar är mänskligt. Målet är inte att eliminera dem, utan att förhålla sig till dem på ett hälsosammare sätt."
+        },
+        {
+          heading: "🌱 Vägen till bättre tankemönster",
+          text: "Att ändra tankemönster tar tid, men är möjligt:\n\n• Var tålmodig med dig själv\n• Fira små framsteg\n• Öva dagligen - det blir lättare\n• Sök stöd när du behöver det\n\nVarje gång du väljer en mer balanserad tanke, stärker du nya nervbanor i hjärnan."
+        }
+      ]
+    }
   },
   da: {
     appName: "Terapidagbogen",
