@@ -5816,7 +5816,52 @@ export const translations = {
     rarityUncommon: "Peu commun",
     rarityRare: "Rare",
     rarityEpic: "Épique",
-    rarityLegendary: "Légendaire"
+    rarityLegendary: "Légendaire",
+    thoughtPatternsContent: {
+      title: "Schémas de pensée",
+      sections: [
+        {
+          heading: "📖 Que sont les schémas de pensée?",
+          text: "Les schémas de pensée sont des façons automatiques d'interpréter ce qui se passe autour de vous. Nous avons des milliers de pensées chaque jour, et beaucoup d'entre elles se produisent de façon totalement automatique.\n\nCertains schémas de pensée sont utiles, tandis que d'autres sont des \"pièges de pensée\" qui renforcent les émotions douloureuses. La bonne nouvelle est que les schémas de pensée peuvent être modifiés une fois que vous en prenez conscience."
+        },
+        {
+          heading: "🧠 Pourquoi les schémas de pensée sont importants",
+          text: "La façon dont nous pensons affecte directement comment nous nous sentons:\n\n• Nos pensées façonnent nos émotions\n• Nos émotions influencent nos actions\n• Nos actions créent notre vie\n\nEn changeant les schémas de pensée malsains, vous pouvez ressentir moins de stress, une meilleure humeur et une qualité de vie améliorée."
+        },
+        {
+          heading: "🔄 Les pensées affectent les émotions",
+          text: "La même situation peut créer des émotions complètement différentes selon votre façon de penser:\n\nUn ami ne répond pas à votre message:\n• \"Elle est probablement occupée\" → Calme, attendre patiemment\n• \"Elle ne m'aime plus\" → Triste, envoyer plus de messages\n\nCe n'est pas la situation elle-même, mais votre interprétation qui crée l'émotion."
+        },
+        {
+          heading: "⚠️ Les 10 pièges de pensée les plus courants",
+          text: "1. Pensée tout-ou-rien: Tout est soit parfait, soit un échec.\n\n2. Catastrophisation: Vous attendez toujours le pire résultat.\n\n3. Lecture de pensées: Vous pensez savoir ce que les autres pensent de vous.\n\n4. Surgénéralisation: Un événement négatif devient \"toujours\" ou \"jamais\".\n\n5. Raisonnement émotionnel: \"Je me sens stupide, donc je suis stupide.\""
+        },
+        {
+          heading: "⚠️ Autres pièges de pensée",
+          text: "6. Déclarations \"devrait\": Règles strictes sur comment vous ou les autres devriez être.\n\n7. Personnalisation: Vous vous blâmez pour des choses hors de votre contrôle.\n\n8. Filtre mental: Vous vous concentrez uniquement sur le négatif.\n\n9. Minimisation: Vous dévalorisez vos propres réalisations.\n\n10. Prédiction de l'avenir: Vous \"savez\" que l'avenir sera négatif."
+        },
+        {
+          heading: "💡 Comment les pièges de pensée se développent",
+          text: "Les pièges de pensée se développent souvent dans l'enfance comme mécanismes de protection:\n\n• Les expériences précoces façonnent notre interprétation du monde\n• Les expériences négatives répétées peuvent créer des schémas fixes\n• Les schémas de pensée deviennent automatiques avec le temps\n\nBonne nouvelle: Le cerveau est plastique! Il peut apprendre de nouveaux schémas de pensée tout au long de la vie."
+        },
+        {
+          heading: "🔧 Comment remettre en question vos pensées",
+          text: "1. Identifiez la pensée - écrivez-la\n2. Posez des questions:\n   • Est-ce un fait ou mon interprétation?\n   • Quelles sont les preuves pour et contre?\n   • Dirais-je cela à un ami?\n3. Trouvez une pensée plus équilibrée\n\nExemple: \"Je suis si stupide\" → \"C'est difficile, mais j'ai juste besoin de plus de temps pour comprendre.\""
+        },
+        {
+          heading: "📝 Exercice pratique: Journal de pensées",
+          text: "Notez quand vous remarquez des émotions difficiles:\n\n1. Situation: Que s'est-il passé?\n2. Pensée automatique: Qu'avez-vous pensé?\n3. Émotion: Comment vous êtes-vous senti? (0-100)\n4. Piège de pensée: Quel piège est-ce?\n5. Pensée alternative: Une interprétation plus équilibrée\n6. Nouvelle émotion: Comment vous sentez-vous maintenant? (0-100)"
+        },
+        {
+          heading: "🧘 Pleine conscience et pensées",
+          text: "La pleine conscience nous apprend à observer les pensées sans nous y laisser prendre:\n\n• Les pensées ne sont pas des faits\n• Vous n'êtes pas vos pensées\n• Vous pouvez choisir à quelles pensées accorder de l'attention\n\nAvoir des pensées négatives est humain. L'objectif n'est pas de les éliminer, mais de s'y rapporter de manière plus saine."
+        },
+        {
+          heading: "🌱 Le chemin vers de meilleurs schémas de pensée",
+          text: "Changer les schémas de pensée prend du temps, mais c'est possible:\n\n• Soyez patient avec vous-même\n• Célébrez les petits progrès\n• Pratiquez quotidiennement - ça devient plus facile\n• Cherchez du soutien quand vous en avez besoin\n\nChaque fois que vous choisissez une pensée plus équilibrée, vous renforcez de nouvelles connexions neuronales dans le cerveau."
+        }
+      ]
+    }
   },
   es: {
     appName: "Diario Terapéutico",
