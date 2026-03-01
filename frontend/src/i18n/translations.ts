@@ -6845,7 +6845,52 @@ export const translations = {
     rarityUncommon: "Poco común",
     rarityRare: "Raro",
     rarityEpic: "Épico",
-    rarityLegendary: "Legendario"
+    rarityLegendary: "Legendario",
+    thoughtPatternsContent: {
+      title: "Patrones de pensamiento",
+      sections: [
+        {
+          heading: "📖 ¿Qué son los patrones de pensamiento?",
+          text: "Los patrones de pensamiento son formas automáticas de interpretar lo que sucede a tu alrededor. Tenemos miles de pensamientos cada día, y muchos de ellos ocurren de forma completamente automática.\n\nAlgunos patrones de pensamiento son útiles, mientras que otros son \"trampas de pensamiento\" que refuerzan emociones dolorosas. La buena noticia es que los patrones de pensamiento pueden cambiarse una vez que tomas conciencia de ellos."
+        },
+        {
+          heading: "🧠 Por qué importan los patrones de pensamiento",
+          text: "La forma en que pensamos afecta directamente cómo nos sentimos:\n\n• Nuestros pensamientos moldean nuestras emociones\n• Nuestras emociones influyen en nuestras acciones\n• Nuestras acciones crean nuestra vida\n\nAl cambiar patrones de pensamiento poco saludables, puedes experimentar menos estrés, mejor humor y mayor calidad de vida."
+        },
+        {
+          heading: "🔄 Los pensamientos afectan las emociones",
+          text: "La misma situación puede crear emociones completamente diferentes según cómo pienses:\n\nUn amigo no responde a tu mensaje:\n• \"Probablemente está ocupada\" → Tranquilo, esperar pacientemente\n• \"Ya no le gusto\" → Triste, enviar más mensajes\n\nNo es la situación en sí, sino tu interpretación la que crea la emoción."
+        },
+        {
+          heading: "⚠️ Las 10 trampas de pensamiento más comunes",
+          text: "1. Pensamiento todo-o-nada: Todo es perfecto o es un fracaso.\n\n2. Catastrofización: Siempre esperas el peor resultado.\n\n3. Lectura de mentes: Crees saber lo que otros piensan de ti.\n\n4. Sobregeneralización: Un evento negativo se convierte en \"siempre\" o \"nunca\".\n\n5. Razonamiento emocional: \"Me siento estúpido, por lo tanto soy estúpido.\""
+        },
+        {
+          heading: "⚠️ Más trampas de pensamiento",
+          text: "6. Declaraciones \"debería\": Reglas estrictas sobre cómo deberías ser tú o los demás.\n\n7. Personalización: Te culpas por cosas fuera de tu control.\n\n8. Filtro mental: Solo te enfocas en lo negativo.\n\n9. Minimización: Desvalorizas tus propios logros.\n\n10. Adivinación del futuro: \"Sabes\" que el futuro será negativo."
+        },
+        {
+          heading: "💡 Cómo se desarrollan las trampas de pensamiento",
+          text: "Las trampas de pensamiento a menudo se desarrollan en la infancia como mecanismos de protección:\n\n• Las experiencias tempranas moldean cómo interpretamos el mundo\n• Las experiencias negativas repetidas pueden crear patrones fijos\n• Los patrones de pensamiento se vuelven automáticos con el tiempo\n\nBuena noticia: ¡El cerebro es plástico! Puede aprender nuevos patrones de pensamiento durante toda la vida."
+        },
+        {
+          heading: "🔧 Cómo cuestionar tus pensamientos",
+          text: "1. Identifica el pensamiento - escríbelo\n2. Haz preguntas:\n   • ¿Es esto un hecho o mi interpretación?\n   • ¿Cuáles son las evidencias a favor y en contra?\n   • ¿Le diría esto a un amigo?\n3. Encuentra un pensamiento más equilibrado\n\nEjemplo: \"Soy tan estúpido\" → \"Esto es difícil, pero solo necesito más tiempo para entender.\""
+        },
+        {
+          heading: "📝 Ejercicio práctico: Diario de pensamientos",
+          text: "Escribe cuando notes emociones difíciles:\n\n1. Situación: ¿Qué pasó?\n2. Pensamiento automático: ¿Qué pensaste?\n3. Emoción: ¿Cómo te sentiste? (0-100)\n4. Trampa de pensamiento: ¿Qué trampa es esta?\n5. Pensamiento alternativo: Una interpretación más equilibrada\n6. Nueva emoción: ¿Cómo te sientes ahora? (0-100)"
+        },
+        {
+          heading: "🧘 Mindfulness y pensamientos",
+          text: "El mindfulness nos enseña a observar pensamientos sin quedar atrapados en ellos:\n\n• Los pensamientos no son hechos\n• No eres tus pensamientos\n• Puedes elegir a qué pensamientos prestar atención\n\nTener pensamientos negativos es humano. El objetivo no es eliminarlos, sino relacionarse con ellos de manera más saludable."
+        },
+        {
+          heading: "🌱 El camino hacia mejores patrones de pensamiento",
+          text: "Cambiar patrones de pensamiento toma tiempo, pero es posible:\n\n• Sé paciente contigo mismo\n• Celebra los pequeños progresos\n• Practica diariamente - se vuelve más fácil\n• Busca apoyo cuando lo necesites\n\nCada vez que eliges un pensamiento más equilibrado, fortaleces nuevas conexiones neuronales en el cerebro."
+        }
+      ]
+    }
   },
   ru: {
     appName: "Терапевтический дневник",
