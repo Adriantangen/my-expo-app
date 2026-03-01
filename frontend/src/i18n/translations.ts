@@ -9908,7 +9908,52 @@ export const translations = {
     rarityUncommon: "Niezwykły",
     rarityRare: "Rzadki",
     rarityEpic: "Epicki",
-    rarityLegendary: "Legendarny"
+    rarityLegendary: "Legendarny",
+    thoughtPatternsContent: {
+      title: "Wzorce myślenia",
+      sections: [
+        {
+          heading: "📖 Czym są wzorce myślenia?",
+          text: "Wzorce myślenia to automatyczne sposoby interpretowania tego, co dzieje się wokół ciebie. Mamy tysiące myśli każdego dnia, a wiele z nich pojawia się całkowicie automatycznie.\n\nNiektóre wzorce myślenia są pomocne, podczas gdy inne to \"pułapki myślowe\", które wzmacniają bolesne emocje. Dobra wiadomość jest taka, że wzorce myślenia można zmienić, gdy staniesz się ich świadomy."
+        },
+        {
+          heading: "🧠 Dlaczego wzorce myślenia są ważne",
+          text: "Sposób, w jaki myślimy, bezpośrednio wpływa na to, jak się czujemy:\n\n• Nasze myśli kształtują nasze emocje\n• Nasze emocje wpływają na nasze działania\n• Nasze działania tworzą nasze życie\n\nZmieniając niezdrowe wzorce myślenia, możesz doświadczyć mniejszego stresu, lepszego nastroju i wyższej jakości życia."
+        },
+        {
+          heading: "🔄 Myśli wpływają na uczucia",
+          text: "Ta sama sytuacja może wywołać zupełnie różne emocje w zależności od tego, jak myślisz:\n\nPrzyjaciel nie odpowiada na twoją wiadomość:\n• \"Pewnie jest zajęta\" → Spokojny, cierpliwie czekać\n• \"Już mnie nie lubi\" → Smutny, wysłać więcej wiadomości\n\nTo nie sytuacja sama w sobie, ale twoja interpretacja tworzy uczucie."
+        },
+        {
+          heading: "⚠️ 10 najczęstszych pułapek myślowych",
+          text: "1. Myślenie czarno-białe: Wszystko jest albo idealne, albo porażką.\n\n2. Katastrofizowanie: Zawsze oczekujesz najgorszego.\n\n3. Czytanie w myślach: Myślisz, że wiesz, co inni o tobie myślą.\n\n4. Nadmierne uogólnianie: Jedno negatywne zdarzenie staje się \"zawsze\" lub \"nigdy\".\n\n5. Rozumowanie emocjonalne: \"Czuję się głupi, więc jestem głupi.\""
+        },
+        {
+          heading: "⚠️ Więcej pułapek myślowych",
+          text: "6. Stwierdzenia \"powinienem\": Surowe zasady dotyczące tego, jaki powinieneś być ty lub inni.\n\n7. Personalizacja: Obwiniasz siebie za rzeczy poza twoją kontrolą.\n\n8. Filtr mentalny: Skupiasz się tylko na negatywach.\n\n9. Minimalizowanie: Umniejszasz własne osiągnięcia.\n\n10. Przepowiadanie przyszłości: \"Wiesz\", że przyszłość będzie negatywna."
+        },
+        {
+          heading: "💡 Jak rozwijają się pułapki myślowe",
+          text: "Pułapki myślowe często rozwijają się w dzieciństwie jako mechanizmy obronne:\n\n• Wczesne doświadczenia kształtują sposób, w jaki interpretujemy świat\n• Powtarzające się negatywne doświadczenia mogą tworzyć stałe wzorce\n• Wzorce myślenia stają się automatyczne z czasem\n\nDobra wiadomość: Mózg jest plastyczny! Może uczyć się nowych wzorców myślenia przez całe życie."
+        },
+        {
+          heading: "🔧 Jak kwestionować swoje myśli",
+          text: "1. Zidentyfikuj myśl - zapisz ją\n2. Zadaj pytania:\n   • Czy to fakt czy moja interpretacja?\n   • Jakie są dowody za i przeciw?\n   • Czy powiedziałbym to przyjacielowi?\n3. Znajdź bardziej zrównoważoną myśl\n\nPrzykład: \"Jestem taki głupi\" → \"To jest trudne, ale po prostu potrzebuję więcej czasu, żeby zrozumieć.\""
+        },
+        {
+          heading: "📝 Ćwiczenie praktyczne: Dziennik myśli",
+          text: "Zapisuj, gdy zauważysz trudne emocje:\n\n1. Sytuacja: Co się stało?\n2. Automatyczna myśl: Co pomyślałeś?\n3. Emocja: Jak się czułeś? (0-100)\n4. Pułapka myślowa: Która to pułapka?\n5. Alternatywna myśl: Bardziej zrównoważona interpretacja\n6. Nowa emocja: Jak się teraz czujesz? (0-100)"
+        },
+        {
+          heading: "🧘 Uważność i myśli",
+          text: "Uważność uczy nas obserwować myśli bez wpadania w ich pułapkę:\n\n• Myśli nie są faktami\n• Nie jesteś swoimi myślami\n• Możesz wybrać, którym myślom poświęcasz uwagę\n\nMieć negatywne myśli to coś ludzkiego. Celem nie jest ich wyeliminowanie, ale odnoszenie się do nich w zdrowszy sposób."
+        },
+        {
+          heading: "🌱 Droga do lepszych wzorców myślenia",
+          text: "Zmiana wzorców myślenia wymaga czasu, ale jest możliwa:\n\n• Bądź cierpliwy wobec siebie\n• Świętuj małe postępy\n• Ćwicz codziennie - staje się łatwiej\n• Szukaj wsparcia, gdy go potrzebujesz\n\nZa każdym razem, gdy wybierasz bardziej zrównoważoną myśl, wzmacniasz nowe ścieżki neuronowe w mózgu."
+        }
+      ]
+    }
   },
   sv: {
     appName: "Mindary",
