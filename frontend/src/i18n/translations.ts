@@ -2866,20 +2866,44 @@ export const translations = {
       title: "Thought Patterns",
       sections: [
         {
-          heading: "What are thought patterns?",
-          text: "Thought patterns are automatic ways you interpret what happens around you. We think thousands of thoughts every day, and many of them happen completely automatically.\n\nSome thought patterns are helpful, while others can be \"thought traps\" that reinforce painful emotions."
+          heading: "📖 What are thought patterns?",
+          text: "Thought patterns are automatic ways you interpret what happens around you. We think thousands of thoughts every day, and many of them happen completely automatically.\n\nSome thought patterns are helpful, while others can be \"thought traps\" that reinforce painful emotions. The good news is that thought patterns can be changed once you become aware of them."
         },
         {
-          heading: "Common thought traps",
-          text: "🔴 Black-and-white thinking\n\"If I'm not perfect, I'm a failure\"\n\n🔴 Catastrophizing\n\"This is definitely going to go wrong\"\n\n🔴 Mind reading\n\"She didn't smile - she probably doesn't like me\"\n\n🔴 Personalization\n\"It's my fault the mood got bad\"\n\n🔴 \"Should\" statements\n\"I should be able to do this without help\""
+          heading: "🧠 Why thought patterns matter",
+          text: "The way we think directly affects how we feel:\n\n• Our thoughts shape our emotions\n• Our emotions influence our actions\n• Our actions create our lives\n\nBy changing unhelpful thought patterns, you can experience less stress, better mood, and improved quality of life. Research shows that awareness of your own thoughts is one of the most important factors for good mental health."
         },
         {
-          heading: "How to challenge your thoughts",
-          text: "1️⃣ Identify the thought\nWhat are you thinking right now?\n\n2️⃣ Ask questions\n• Is this fact or my interpretation?\n• What's the evidence for and against?\n• Would I say this to a friend?\n\n3️⃣ Find a more balanced thought\nWhat's a fairer way to see the situation?"
+          heading: "🔄 Thoughts affect feelings",
+          text: "The same situation can create completely different emotions depending on how you think:\n\nA friend doesn't reply to your message:\n• \"She's probably busy\" → Calm, wait patiently\n• \"She doesn't like me anymore\" → Sad, send more messages\n\nIt's not the situation itself, but your interpretation that creates the feeling."
         },
         {
-          heading: "Tips",
-          text: "It takes time to change thought patterns - be patient with yourself! Write down your thoughts. It makes them easier to work with."
+          heading: "⚠️ The 10 most common thought traps",
+          text: "1. Black-and-white thinking: Everything is either perfect or a failure. No middle ground.\n\n2. Catastrophizing: You always expect the worst outcome.\n\n3. Mind reading: You think you know what others think about you, without evidence.\n\n4. Overgeneralization: One negative instance becomes \"always\" or \"never\".\n\n5. Emotional reasoning: \"I feel stupid, therefore I am stupid.\""
+        },
+        {
+          heading: "⚠️ More thought traps",
+          text: "6. \"Should\" statements: Strict rules about how you or others should be.\n\n7. Personalization: You blame yourself for things outside your control.\n\n8. Mental filter: You focus only on the negative and ignore the positive.\n\n9. Minimization: You downplay your own achievements and strengths.\n\n10. Fortune telling: You \"know\" the future will be negative without evidence."
+        },
+        {
+          heading: "💡 How thought traps develop",
+          text: "Thought traps often develop in childhood as protection mechanisms:\n\n• Early experiences shape how we interpret the world\n• Repeated negative experiences can create fixed patterns\n• Thought patterns become automatic over time\n\nGood news: The brain is plastic! It can learn new thought patterns throughout life."
+        },
+        {
+          heading: "🔧 How to challenge your thoughts",
+          text: "1. Identify the thought - write it down\n2. Ask questions:\n   • Is this fact or my interpretation?\n   • What's the evidence for and against?\n   • Would I say this to a friend?\n   • Are there other ways to see this?\n3. Find a more balanced thought\n\nExample: \"I'm so stupid\" → \"This is difficult, but I just need more time to understand.\""
+        },
+        {
+          heading: "📝 Practical exercise: Thought diary",
+          text: "Write down when you notice difficult emotions:\n\n1. Situation: What happened?\n2. Automatic thought: What did you think?\n3. Emotion: How did you feel? (0-100)\n4. Thought trap: Which trap is this?\n5. Alternative thought: A more balanced interpretation\n6. New emotion: How does it feel now? (0-100)\n\nThis helps you see patterns and break negative cycles."
+        },
+        {
+          heading: "🧘 Mindfulness and thoughts",
+          text: "Mindfulness teaches us to observe thoughts without getting caught up in them:\n\n• Thoughts are not facts\n• You are not your thoughts\n• You can choose which thoughts to give attention to\n\nHaving negative thoughts is human. The goal is not to eliminate them, but to relate to them in a healthier way."
+        },
+        {
+          heading: "🌱 The path to better thought patterns",
+          text: "Changing thought patterns takes time, but is possible:\n\n• Be patient with yourself\n• Celebrate small progress\n• Practice daily - it gets easier\n• Seek support when you need it\n\nEvery time you choose a more balanced thought, you strengthen new neural pathways in the brain. Over time, healthy thought patterns become the automatic ones."
         }
       ]
     },
