@@ -13610,7 +13610,52 @@ export const translations = {
     rarityUncommon: "Harvinainen",
     rarityRare: "Harvinainen",
     rarityEpic: "Eeppinen",
-    rarityLegendary: "Legendaarinen"
+    rarityLegendary: "Legendaarinen",
+    thoughtPatternsContent: {
+      title: "Ajatusmallit",
+      sections: [
+        {
+          heading: "📖 Mitä ovat ajatusmallit?",
+          text: "Ajatusmallit ovat automaattisia tapoja tulkita ympärilläsi tapahtuvia asioita. Meillä on tuhansia ajatuksia joka päivä, ja monet niistä tapahtuvat täysin automaattisesti.\n\nJotkut ajatusmallit ovat hyödyllisiä, kun taas toiset ovat \"ajatusansoja\", jotka vahvistavat kipeitä tunteita. Hyvä uutinen on, että ajatusmallit voidaan muuttaa, kun tulet niistä tietoiseksi."
+        },
+        {
+          heading: "🧠 Miksi ajatusmallit ovat tärkeitä",
+          text: "Tapa, jolla ajattelemme, vaikuttaa suoraan siihen, miltä meistä tuntuu:\n\n• Ajatuksemme muokkaavat tunteitamme\n• Tunteemme vaikuttavat tekoihimme\n• Tekomme luovat elämämme\n\nMuuttamalla epäterveitä ajatusmallejasi voit kokea vähemmän stressiä, parempaa mielialaa ja parempaa elämänlaatua."
+        },
+        {
+          heading: "🔄 Ajatukset vaikuttavat tunteisiin",
+          text: "Sama tilanne voi luoda täysin erilaisia tunteita riippuen siitä, miten ajattelet:\n\nYstävä ei vastaa viestiisi:\n• \"Hän on varmaan kiireinen\" → Rauhallinen, odottaa kärsivällisesti\n• \"Hän ei pidä minusta enää\" → Surullinen, lähettää lisää viestejä\n\nEi tilanne itse, vaan tulkintasi luo tunteen."
+        },
+        {
+          heading: "⚠️ 10 yleisintä ajatusansaa",
+          text: "1. Mustavalkoinen ajattelu: Kaikki on joko täydellistä tai epäonnistumista.\n\n2. Katastrofisointi: Odotat aina pahinta.\n\n3. Ajatustenluku: Uskot tietäväsi, mitä muut ajattelevat sinusta.\n\n4. Yliyleistäminen: Yksi negatiivinen tapahtuma muuttuu \"aina\" tai \"ei koskaan\".\n\n5. Emotionaalinen päättely: \"Tunnen itseni tyhmäksi, joten olen tyhmä.\""
+        },
+        {
+          heading: "⚠️ Lisää ajatusansoja",
+          text: "6. \"Pitäisi\"-lauseet: Tiukat säännöt siitä, millainen sinun tai muiden pitäisi olla.\n\n7. Personalisointi: Syytät itseäsi asioista, jotka eivät ole hallinnassasi.\n\n8. Mentaalinen suodatus: Keskityt vain negatiiviseen.\n\n9. Minimointi: Vähättelet omia saavutuksiasi.\n\n10. Ennustaminen: \"Tiedät\", että tulevaisuus on negatiivinen."
+        },
+        {
+          heading: "💡 Miten ajatusansat kehittyvät",
+          text: "Ajatusansat kehittyvät usein lapsuudessa suojamekanismeina:\n\n• Varhaiset kokemukset muokkaavat tapaamme tulkita maailmaa\n• Toistuvat negatiiviset kokemukset voivat luoda kiinteitä malleja\n• Ajatusmallit muuttuvat automaattisiksi ajan myötä\n\nHyvä uutinen: Aivot ovat plastiset! Ne voivat oppia uusia ajatusmalleja koko elämän ajan."
+        },
+        {
+          heading: "🔧 Kuinka haastaa ajatuksesi",
+          text: "1. Tunnista ajatus - kirjoita se ylös\n2. Kysy kysymyksiä:\n   • Onko tämä tosiasia vai tulkintani?\n   • Mitkä ovat todisteet puolesta ja vastaan?\n   • Sanoisinko tämän ystävälle?\n3. Löydä tasapainoisempi ajatus\n\nEsimerkki: \"Olen niin tyhmä\" → \"Tämä on vaikeaa, mutta tarvitsen vain enemmän aikaa ymmärtääkseni.\""
+        },
+        {
+          heading: "📝 Käytännön harjoitus: Ajatuspäiväkirja",
+          text: "Kirjoita ylös, kun huomaat vaikeita tunteita:\n\n1. Tilanne: Mitä tapahtui?\n2. Automaattinen ajatus: Mitä ajattelit?\n3. Tunne: Miltä sinusta tuntui? (0-100)\n4. Ajatusansa: Mikä ansa tämä on?\n5. Vaihtoehtoinen ajatus: Tasapainoisempi tulkinta\n6. Uusi tunne: Miltä sinusta tuntuu nyt? (0-100)"
+        },
+        {
+          heading: "🧘 Mindfulness ja ajatukset",
+          text: "Mindfulness opettaa meitä tarkkailemaan ajatuksia jäämättä niihin kiinni:\n\n• Ajatukset eivät ole tosiasioita\n• Et ole ajatuksesi\n• Voit valita, mille ajatuksille annat huomiota\n\nNegatiivisten ajatusten saaminen on inhimillistä. Tavoite ei ole poistaa niitä, vaan suhtautua niihin terveemmällä tavalla."
+        },
+        {
+          heading: "🌱 Tie parempiin ajatusmalleihin",
+          text: "Ajatusmallien muuttaminen vie aikaa, mutta on mahdollista:\n\n• Ole kärsivällinen itsellesi\n• Juhli pieniä edistysaskeleita\n• Harjoittele päivittäin - se helpottuu\n• Hae tukea tarvittaessa\n\nJoka kerta kun valitset tasapainoisemman ajatuksen, vahvistat uusia hermoratoja aivoissa."
+        }
+      ]
+    }
   },
   nl: {
     appName: "Therapiedagboek",
