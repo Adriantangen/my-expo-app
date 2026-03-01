@@ -827,20 +827,40 @@ export const translations = {
           text: "Tankemønstre er automatiske måter du tolker det som skjer rundt deg. Vi tenker tusenvis av tanker hver dag, og mange skjer helt automatisk.\n\nNoen tankemønstre er hjelpsomme, mens andre er \"tankefeller\" som forsterker vonde følelser. Det fine er at tankemønstre kan endres når du blir bevisst på dem."
         },
         {
+          heading: "🧠 Hvorfor tankemønstre er viktige",
+          text: "Måten vi tenker på påvirker direkte hvordan vi har det:\n\n• Tankene våre former følelsene våre\n• Følelsene påvirker handlingene våre\n• Handlingene skaper livet vårt\n\nVed å endre uhensiktsmessige tankemønstre kan du oppleve mindre stress, bedre humør og økt livskvalitet. Forskning viser at bevissthet rundt egne tanker er en av de viktigste faktorene for god psykisk helse."
+        },
+        {
           heading: "🔄 Tanker påvirker følelser",
           text: "Samme situasjon kan gi helt ulike følelser avhengig av hvordan du tenker:\n\nEn venn svarer ikke på meldingen:\n• \"Hun er sikkert opptatt\" → Rolig, venter tålmodig\n• \"Hun liker meg ikke lenger\" → Trist, sender flere meldinger\n\nDet er ikke situasjonen i seg selv, men tolkningen din som skaper følelsen."
         },
         {
-          heading: "⚠️ Vanlige tankefeller",
-          text: "• Svart-hvitt tenkning: \"Hvis ikke perfekt, så mislykket\"\n• Katastrofetenkning: \"Dette kommer garantert til å gå galt\"\n• Tankelesning: \"Hun liker meg nok ikke\" (uten bevis)\n• Overgeneralisering: \"Jeg mislykkes alltid\"\n• Emosjonell resonnering: \"Jeg føler meg dum, så jeg er dum\"\n• \"Bør\"-tanker: \"Jeg burde klare dette uten hjelp\""
+          heading: "⚠️ De 10 vanligste tankefellene",
+          text: "1. Svart-hvitt tenkning: Alt er enten perfekt eller mislykket. Ingen mellomting.\n\n2. Katastrofetenkning: Du forventer alltid det verste utfallet.\n\n3. Tankelesning: Du tror du vet hva andre tenker om deg, uten bevis.\n\n4. Overgeneralisering: Ett negativt tilfelle blir til \"alltid\" eller \"aldri\".\n\n5. Emosjonell resonnering: \"Jeg føler meg dum, altså er jeg dum.\""
+        },
+        {
+          heading: "⚠️ Flere tankefeller",
+          text: "6. \"Bør\"-tanker: Strenge regler om hvordan du eller andre burde være.\n\n7. Personalisering: Du tar på deg skylden for ting utenfor din kontroll.\n\n8. Mentalt filter: Du fokuserer kun på det negative og ignorerer det positive.\n\n9. Minimering: Du nedvurderer egne prestasjoner og styrker.\n\n10. Spådomskunst: Du \"vet\" at fremtiden blir negativ uten bevis."
+        },
+        {
+          heading: "💡 Hvordan tankefeller oppstår",
+          text: "Tankefeller utvikles ofte i barndommen som beskyttelsesmekanismer:\n\n• Tidlige erfaringer former hvordan vi tolker verden\n• Gjentatte negative opplevelser kan skape fastlåste mønstre\n• Tankemønstre blir automatiske over tid\n\nGod nyhet: Hjernen er plastisk! Den kan lære nye tankemønstre gjennom hele livet."
         },
         {
           heading: "🔧 Slik utfordrer du tankene",
           text: "1. Identifiser tanken - skriv den ned\n2. Still spørsmål:\n   • Er dette fakta eller min tolkning?\n   • Hva er bevisene for og imot?\n   • Ville jeg sagt dette til en venn?\n   • Finnes andre måter å se det på?\n3. Finn en mer balansert tanke\n\nEksempel: \"Jeg er så dum\" → \"Dette er vanskelig, men jeg trenger bare mer tid til å forstå.\""
         },
         {
-          heading: "🧘 Mindfulness",
+          heading: "📝 Praktisk øvelse: Tankedagbok",
+          text: "Skriv ned når du merker vonde følelser:\n\n1. Situasjon: Hva skjedde?\n2. Automatisk tanke: Hva tenkte du?\n3. Følelse: Hvordan følte du deg? (0-100)\n4. Tankefelle: Hvilken felle er dette?\n5. Alternativ tanke: En mer balansert tolkning\n6. Ny følelse: Hvordan føles det nå? (0-100)\n\nDette hjelper deg å se mønstre og bryte negative sykluser."
+        },
+        {
+          heading: "🧘 Mindfulness og tanker",
           text: "Mindfulness lærer oss å observere tanker uten å bli fanget av dem:\n\n• Tanker er ikke fakta\n• Du er ikke tankene dine\n• Du kan velge hvilke tanker du gir oppmerksomhet\n\nÅ ha negative tanker er menneskelig. Målet er ikke å eliminere dem, men å forholde seg til dem på en sunnere måte."
+        },
+        {
+          heading: "🌱 Veien til bedre tankemønstre",
+          text: "Å endre tankemønstre tar tid, men er mulig:\n\n• Vær tålmodig med deg selv\n• Feir små fremskritt\n• Øv daglig - det blir lettere\n• Søk støtte når du trenger det\n\nHver gang du velger en mer balansert tanke, styrker du nye nervebaner i hjernen. Over tid blir de sunne tankemønstrene de automatiske."
         }
       ]
     },
