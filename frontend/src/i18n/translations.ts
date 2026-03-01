@@ -14409,7 +14409,52 @@ export const translations = {
     rarityUncommon: "Ongewoon",
     rarityRare: "Zeldzaam",
     rarityEpic: "Episch",
-    rarityLegendary: "Legendarisch"
+    rarityLegendary: "Legendarisch",
+    thoughtPatternsContent: {
+      title: "Denkpatronen",
+      sections: [
+        {
+          heading: "📖 Wat zijn denkpatronen?",
+          text: "Denkpatronen zijn automatische manieren om te interpreteren wat er om je heen gebeurt. We hebben elke dag duizenden gedachten, en veel daarvan gebeuren volledig automatisch.\n\nSommige denkpatronen zijn nuttig, terwijl andere \"denkvallen\" zijn die pijnlijke emoties versterken. Het goede nieuws is dat denkpatronen kunnen worden veranderd zodra je je ervan bewust wordt."
+        },
+        {
+          heading: "🧠 Waarom denkpatronen belangrijk zijn",
+          text: "De manier waarop we denken beïnvloedt direct hoe we ons voelen:\n\n• Onze gedachten vormen onze emoties\n• Onze emoties beïnvloeden onze acties\n• Onze acties creëren ons leven\n\nDoor ongezonde denkpatronen te veranderen, kun je minder stress, een betere stemming en een hogere levenskwaliteit ervaren."
+        },
+        {
+          heading: "🔄 Gedachten beïnvloeden gevoelens",
+          text: "Dezelfde situatie kan compleet verschillende emoties creëren, afhankelijk van hoe je denkt:\n\nEen vriend reageert niet op je bericht:\n• \"Ze is waarschijnlijk druk\" → Kalm, geduldig wachten\n• \"Ze mag me niet meer\" → Verdrietig, meer berichten sturen\n\nHet is niet de situatie zelf, maar jouw interpretatie die het gevoel creëert."
+        },
+        {
+          heading: "⚠️ De 10 meest voorkomende denkvallen",
+          text: "1. Zwart-wit denken: Alles is óf perfect óf een mislukking.\n\n2. Catastroferen: Je verwacht altijd het ergste.\n\n3. Gedachten lezen: Je denkt te weten wat anderen over je denken.\n\n4. Overgeneraliseren: Eén negatieve gebeurtenis wordt \"altijd\" of \"nooit\".\n\n5. Emotioneel redeneren: \"Ik voel me dom, dus ben ik dom.\""
+        },
+        {
+          heading: "⚠️ Meer denkvallen",
+          text: "6. \"Moeten\"-uitspraken: Strikte regels over hoe jij of anderen moeten zijn.\n\n7. Personalisatie: Je geeft jezelf de schuld van dingen buiten je controle.\n\n8. Mentale filter: Je focust alleen op het negatieve.\n\n9. Minimaliseren: Je onderwaardeert je eigen prestaties.\n\n10. Toekomst voorspellen: Je \"weet\" dat de toekomst negatief zal zijn."
+        },
+        {
+          heading: "💡 Hoe denkvallen ontstaan",
+          text: "Denkvallen ontwikkelen zich vaak in de kindertijd als beschermingsmechanismen:\n\n• Vroege ervaringen vormen hoe we de wereld interpreteren\n• Herhaalde negatieve ervaringen kunnen vaste patronen creëren\n• Denkpatronen worden na verloop van tijd automatisch\n\nGoed nieuws: De hersenen zijn plastisch! Ze kunnen het hele leven lang nieuwe denkpatronen leren."
+        },
+        {
+          heading: "🔧 Hoe je je gedachten uitdaagt",
+          text: "1. Identificeer de gedachte - schrijf hem op\n2. Stel vragen:\n   • Is dit een feit of mijn interpretatie?\n   • Wat is het bewijs voor en tegen?\n   • Zou ik dit tegen een vriend zeggen?\n3. Vind een meer gebalanceerde gedachte\n\nVoorbeeld: \"Ik ben zo dom\" → \"Dit is moeilijk, maar ik heb gewoon meer tijd nodig om het te begrijpen.\""
+        },
+        {
+          heading: "📝 Praktische oefening: Gedachtendagboek",
+          text: "Schrijf op wanneer je moeilijke emoties opmerkt:\n\n1. Situatie: Wat gebeurde er?\n2. Automatische gedachte: Wat dacht je?\n3. Emotie: Hoe voelde je je? (0-100)\n4. Denkval: Welke val is dit?\n5. Alternatieve gedachte: Een meer gebalanceerde interpretatie\n6. Nieuwe emotie: Hoe voel je je nu? (0-100)"
+        },
+        {
+          heading: "🧘 Mindfulness en gedachten",
+          text: "Mindfulness leert ons gedachten te observeren zonder erin verstrikt te raken:\n\n• Gedachten zijn geen feiten\n• Je bent niet je gedachten\n• Je kunt kiezen aan welke gedachten je aandacht geeft\n\nNegatieve gedachten hebben is menselijk. Het doel is niet om ze te elimineren, maar om er op een gezondere manier mee om te gaan."
+        },
+        {
+          heading: "🌱 De weg naar betere denkpatronen",
+          text: "Denkpatronen veranderen kost tijd, maar is mogelijk:\n\n• Wees geduldig met jezelf\n• Vier kleine vooruitgang\n• Oefen dagelijks - het wordt makkelijker\n• Zoek ondersteuning wanneer je die nodig hebt\n\nElke keer dat je een meer gebalanceerde gedachte kiest, versterk je nieuwe neurale verbindingen in de hersenen."
+        }
+      ]
+    }
   }
 };
 
