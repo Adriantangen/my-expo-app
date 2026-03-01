@@ -12811,7 +12811,52 @@ export const translations = {
     rarityUncommon: "Non comune",
     rarityRare: "Raro",
     rarityEpic: "Epico",
-    rarityLegendary: "Leggendario"
+    rarityLegendary: "Leggendario",
+    thoughtPatternsContent: {
+      title: "Schemi di pensiero",
+      sections: [
+        {
+          heading: "📖 Cosa sono gli schemi di pensiero?",
+          text: "Gli schemi di pensiero sono modi automatici di interpretare ciò che accade intorno a te. Abbiamo migliaia di pensieri ogni giorno, e molti di essi avvengono in modo completamente automatico.\n\nAlcuni schemi di pensiero sono utili, mentre altri sono \"trappole di pensiero\" che rafforzano emozioni dolorose. La buona notizia è che gli schemi di pensiero possono essere cambiati una volta che ne diventi consapevole."
+        },
+        {
+          heading: "🧠 Perché gli schemi di pensiero sono importanti",
+          text: "Il modo in cui pensiamo influenza direttamente come ci sentiamo:\n\n• I nostri pensieri plasmano le nostre emozioni\n• Le nostre emozioni influenzano le nostre azioni\n• Le nostre azioni creano la nostra vita\n\nCambiando schemi di pensiero malsani, puoi sperimentare meno stress, umore migliore e maggiore qualità della vita."
+        },
+        {
+          heading: "🔄 I pensieri influenzano le emozioni",
+          text: "La stessa situazione può creare emozioni completamente diverse a seconda di come pensi:\n\nUn amico non risponde al tuo messaggio:\n• \"Probabilmente è occupata\" → Calmo, aspettare pazientemente\n• \"Non le piaccio più\" → Triste, inviare più messaggi\n\nNon è la situazione in sé, ma la tua interpretazione a creare l'emozione."
+        },
+        {
+          heading: "⚠️ Le 10 trappole di pensiero più comuni",
+          text: "1. Pensiero tutto-o-nulla: Tutto è perfetto o è un fallimento.\n\n2. Catastrofizzazione: Ti aspetti sempre il peggio.\n\n3. Lettura del pensiero: Credi di sapere cosa gli altri pensano di te.\n\n4. Ipergeneralizzazione: Un evento negativo diventa \"sempre\" o \"mai\".\n\n5. Ragionamento emotivo: \"Mi sento stupido, quindi sono stupido.\""
+        },
+        {
+          heading: "⚠️ Altre trappole di pensiero",
+          text: "6. Affermazioni \"dovrei\": Regole rigide su come tu o gli altri dovreste essere.\n\n7. Personalizzazione: Ti dai la colpa per cose fuori dal tuo controllo.\n\n8. Filtro mentale: Ti concentri solo sul negativo.\n\n9. Minimizzazione: Svaluti i tuoi risultati.\n\n10. Previsione del futuro: \"Sai\" che il futuro sarà negativo."
+        },
+        {
+          heading: "💡 Come si sviluppano le trappole di pensiero",
+          text: "Le trappole di pensiero spesso si sviluppano nell'infanzia come meccanismi di protezione:\n\n• Le prime esperienze plasmano come interpretiamo il mondo\n• Esperienze negative ripetute possono creare schemi fissi\n• Gli schemi di pensiero diventano automatici nel tempo\n\nBuona notizia: Il cervello è plastico! Può imparare nuovi schemi di pensiero per tutta la vita."
+        },
+        {
+          heading: "🔧 Come sfidare i tuoi pensieri",
+          text: "1. Identifica il pensiero - scrivilo\n2. Fai domande:\n   • È un fatto o la mia interpretazione?\n   • Quali sono le prove a favore e contro?\n   • Lo direi a un amico?\n3. Trova un pensiero più equilibrato\n\nEsempio: \"Sono così stupido\" → \"Questo è difficile, ma ho solo bisogno di più tempo per capire.\""
+        },
+        {
+          heading: "📝 Esercizio pratico: Diario dei pensieri",
+          text: "Scrivi quando noti emozioni difficili:\n\n1. Situazione: Cosa è successo?\n2. Pensiero automatico: Cosa hai pensato?\n3. Emozione: Come ti sei sentito? (0-100)\n4. Trappola di pensiero: Quale trappola è questa?\n5. Pensiero alternativo: Un'interpretazione più equilibrata\n6. Nuova emozione: Come ti senti ora? (0-100)"
+        },
+        {
+          heading: "🧘 Mindfulness e pensieri",
+          text: "La mindfulness ci insegna a osservare i pensieri senza rimanerne intrappolati:\n\n• I pensieri non sono fatti\n• Non sei i tuoi pensieri\n• Puoi scegliere a quali pensieri dare attenzione\n\nAvere pensieri negativi è umano. L'obiettivo non è eliminarli, ma relazionarsi con essi in modo più sano."
+        },
+        {
+          heading: "🌱 Il percorso verso migliori schemi di pensiero",
+          text: "Cambiare gli schemi di pensiero richiede tempo, ma è possibile:\n\n• Sii paziente con te stesso\n• Celebra i piccoli progressi\n• Pratica quotidianamente - diventa più facile\n• Cerca supporto quando ne hai bisogno\n\nOgni volta che scegli un pensiero più equilibrato, rafforzi nuove connessioni neurali nel cervello."
+        }
+      ]
+    }
   },
   fi: {
     appName: "Terapiapäiväkirja",
