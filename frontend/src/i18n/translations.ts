@@ -11815,7 +11815,52 @@ export const translations = {
     rarityUncommon: "Ualmindelig",
     rarityRare: "Sjælden",
     rarityEpic: "Episk",
-    rarityLegendary: "Legendarisk"
+    rarityLegendary: "Legendarisk",
+    thoughtPatternsContent: {
+      title: "Tankemønstre",
+      sections: [
+        {
+          heading: "📖 Hvad er tankemønstre?",
+          text: "Tankemønstre er automatiske måder at fortolke det, der sker omkring dig. Vi tænker tusindvis af tanker hver dag, og mange af dem sker helt automatisk.\n\nNogle tankemønstre er hjælpsomme, mens andre er \"tankefælder\", der forstærker smertefulde følelser. Det gode er, at tankemønstre kan ændres, når du bliver bevidst om dem."
+        },
+        {
+          heading: "🧠 Hvorfor tankemønstre er vigtige",
+          text: "Måden vi tænker på påvirker direkte, hvordan vi har det:\n\n• Vores tanker former vores følelser\n• Vores følelser påvirker vores handlinger\n• Vores handlinger skaber vores liv\n\nVed at ændre usunde tankemønstre kan du opleve mindre stress, bedre humør og øget livskvalitet."
+        },
+        {
+          heading: "🔄 Tanker påvirker følelser",
+          text: "Den samme situation kan give helt forskellige følelser afhængigt af, hvordan du tænker:\n\nEn ven svarer ikke på beskeden:\n• \"Hun er sikkert optaget\" → Rolig, venter tålmodigt\n• \"Hun kan ikke lide mig mere\" → Trist, sender flere beskeder\n\nDet er ikke situationen i sig selv, men din fortolkning, der skaber følelsen."
+        },
+        {
+          heading: "⚠️ De 10 mest almindelige tankefælder",
+          text: "1. Sort-hvid tænkning: Alt er enten perfekt eller mislykket.\n\n2. Katastrofetænkning: Du forventer altid det værste.\n\n3. Tankelæsning: Du tror, du ved, hvad andre tænker om dig.\n\n4. Overgeneralisering: Ét negativt tilfælde bliver til \"altid\" eller \"aldrig\".\n\n5. Emotionel ræsonnering: \"Jeg føler mig dum, altså er jeg dum.\""
+        },
+        {
+          heading: "⚠️ Flere tankefælder",
+          text: "6. \"Bør\"-tanker: Strenge regler om, hvordan du eller andre burde være.\n\n7. Personalisering: Du tager skylden for ting uden for din kontrol.\n\n8. Mentalt filter: Du fokuserer kun på det negative.\n\n9. Minimering: Du nedvurderer dine egne præstationer.\n\n10. Spådomskunst: Du \"ved\", at fremtiden bliver negativ."
+        },
+        {
+          heading: "💡 Hvordan tankefælder opstår",
+          text: "Tankefælder udvikles ofte i barndommen som beskyttelsesmekanismer:\n\n• Tidlige erfaringer former, hvordan vi fortolker verden\n• Gentagne negative oplevelser kan skabe fastlåste mønstre\n• Tankemønstre bliver automatiske over tid\n\nGod nyhed: Hjernen er plastisk! Den kan lære nye tankemønstre gennem hele livet."
+        },
+        {
+          heading: "🔧 Sådan udfordrer du dine tanker",
+          text: "1. Identificer tanken - skriv den ned\n2. Stil spørgsmål:\n   • Er dette fakta eller min fortolkning?\n   • Hvad er beviserne for og imod?\n   • Ville jeg sige dette til en ven?\n3. Find en mere balanceret tanke\n\nEksempel: \"Jeg er så dum\" → \"Dette er svært, men jeg har bare brug for mere tid til at forstå.\""
+        },
+        {
+          heading: "📝 Praktisk øvelse: Tankedagbog",
+          text: "Skriv ned, når du bemærker svære følelser:\n\n1. Situation: Hvad skete der?\n2. Automatisk tanke: Hvad tænkte du?\n3. Følelse: Hvordan følte du dig? (0-100)\n4. Tankefælde: Hvilken fælde er dette?\n5. Alternativ tanke: En mere balanceret fortolkning\n6. Ny følelse: Hvordan føles det nu? (0-100)"
+        },
+        {
+          heading: "🧘 Mindfulness og tanker",
+          text: "Mindfulness lærer os at observere tanker uden at blive fanget af dem:\n\n• Tanker er ikke fakta\n• Du er ikke dine tanker\n• Du kan vælge, hvilke tanker du giver opmærksomhed\n\nAt have negative tanker er menneskeligt. Målet er ikke at eliminere dem, men at forholde sig til dem på en sundere måde."
+        },
+        {
+          heading: "🌱 Vejen til bedre tankemønstre",
+          text: "At ændre tankemønstre tager tid, men er muligt:\n\n• Vær tålmodig med dig selv\n• Fejr små fremskridt\n• Øv dagligt - det bliver lettere\n• Søg støtte, når du har brug for det\n\nHver gang du vælger en mere balanceret tanke, styrker du nye nervebaner i hjernen."
+        }
+      ]
+    }
   },
   it: {
     appName: "Diario Terapeutico",
