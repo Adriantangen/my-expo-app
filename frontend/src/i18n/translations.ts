@@ -4750,7 +4750,52 @@ export const translations = {
     rarityUncommon: "Ungewöhnlich",
     rarityRare: "Selten",
     rarityEpic: "Episch",
-    rarityLegendary: "Legendär"
+    rarityLegendary: "Legendär",
+    thoughtPatternsContent: {
+      title: "Denkmuster",
+      sections: [
+        {
+          heading: "📖 Was sind Denkmuster?",
+          text: "Denkmuster sind automatische Arten, wie du das, was um dich herum passiert, interpretierst. Wir denken jeden Tag tausende Gedanken, und viele davon geschehen völlig automatisch.\n\nManche Denkmuster sind hilfreich, während andere \"Denkfallen\" sind, die schmerzhafte Gefühle verstärken. Das Gute ist, dass Denkmuster verändert werden können, wenn du dir ihrer bewusst wirst."
+        },
+        {
+          heading: "🧠 Warum Denkmuster wichtig sind",
+          text: "Die Art, wie wir denken, beeinflusst direkt, wie wir uns fühlen:\n\n• Unsere Gedanken formen unsere Gefühle\n• Unsere Gefühle beeinflussen unsere Handlungen\n• Unsere Handlungen gestalten unser Leben\n\nDurch das Ändern ungesunder Denkmuster kannst du weniger Stress, bessere Stimmung und höhere Lebensqualität erleben."
+        },
+        {
+          heading: "🔄 Gedanken beeinflussen Gefühle",
+          text: "Dieselbe Situation kann völlig unterschiedliche Gefühle auslösen, je nachdem wie du denkst:\n\nEin Freund antwortet nicht auf deine Nachricht:\n• \"Sie ist wahrscheinlich beschäftigt\" → Ruhig, warte geduldig\n• \"Sie mag mich nicht mehr\" → Traurig, sende mehr Nachrichten\n\nEs ist nicht die Situation selbst, sondern deine Interpretation, die das Gefühl erzeugt."
+        },
+        {
+          heading: "⚠️ Die 10 häufigsten Denkfallen",
+          text: "1. Schwarz-Weiß-Denken: Alles ist entweder perfekt oder ein Versagen.\n\n2. Katastrophisieren: Du erwartest immer das Schlimmste.\n\n3. Gedankenlesen: Du glaubst zu wissen, was andere über dich denken.\n\n4. Übergeneralisierung: Ein negatives Ereignis wird zu \"immer\" oder \"nie\".\n\n5. Emotionales Schlussfolgern: \"Ich fühle mich dumm, also bin ich dumm.\""
+        },
+        {
+          heading: "⚠️ Weitere Denkfallen",
+          text: "6. \"Sollte\"-Aussagen: Strenge Regeln, wie du oder andere sein sollten.\n\n7. Personalisierung: Du gibst dir die Schuld für Dinge außerhalb deiner Kontrolle.\n\n8. Mentaler Filter: Du fokussierst nur auf das Negative.\n\n9. Minimierung: Du wertest deine eigenen Leistungen ab.\n\n10. Wahrsagerei: Du \"weißt\", dass die Zukunft negativ sein wird."
+        },
+        {
+          heading: "💡 Wie Denkfallen entstehen",
+          text: "Denkfallen entwickeln sich oft in der Kindheit als Schutzmechanismen:\n\n• Frühe Erfahrungen formen, wie wir die Welt interpretieren\n• Wiederholte negative Erlebnisse können feste Muster schaffen\n• Denkmuster werden mit der Zeit automatisch\n\nGute Nachricht: Das Gehirn ist plastisch! Es kann ein Leben lang neue Denkmuster lernen."
+        },
+        {
+          heading: "🔧 So hinterfragst du deine Gedanken",
+          text: "1. Identifiziere den Gedanken - schreib ihn auf\n2. Stelle Fragen:\n   • Ist das Fakt oder meine Interpretation?\n   • Was sind die Beweise dafür und dagegen?\n   • Würde ich das zu einem Freund sagen?\n3. Finde einen ausgewogeneren Gedanken\n\nBeispiel: \"Ich bin so dumm\" → \"Das ist schwierig, aber ich brauche nur mehr Zeit zum Verstehen.\""
+        },
+        {
+          heading: "📝 Praktische Übung: Gedankentagebuch",
+          text: "Schreib auf, wenn du schwierige Gefühle bemerkst:\n\n1. Situation: Was ist passiert?\n2. Automatischer Gedanke: Was hast du gedacht?\n3. Gefühl: Wie hast du dich gefühlt? (0-100)\n4. Denkfalle: Welche Falle ist das?\n5. Alternativer Gedanke: Eine ausgewogenere Interpretation\n6. Neues Gefühl: Wie fühlt es sich jetzt an? (0-100)"
+        },
+        {
+          heading: "🧘 Achtsamkeit und Gedanken",
+          text: "Achtsamkeit lehrt uns, Gedanken zu beobachten, ohne von ihnen gefangen zu werden:\n\n• Gedanken sind keine Fakten\n• Du bist nicht deine Gedanken\n• Du kannst wählen, welchen Gedanken du Aufmerksamkeit schenkst\n\nNegative Gedanken zu haben ist menschlich. Das Ziel ist nicht, sie zu eliminieren, sondern gesünder mit ihnen umzugehen."
+        },
+        {
+          heading: "🌱 Der Weg zu besseren Denkmustern",
+          text: "Denkmuster zu ändern braucht Zeit, ist aber möglich:\n\n• Sei geduldig mit dir selbst\n• Feiere kleine Fortschritte\n• Übe täglich - es wird leichter\n• Suche Unterstützung, wenn du sie brauchst\n\nJedes Mal, wenn du einen ausgewogeneren Gedanken wählst, stärkst du neue Nervenbahnen im Gehirn."
+        }
+      ]
+    }
   },
   fr: {
     appName: "Journal Thérapeutique",
