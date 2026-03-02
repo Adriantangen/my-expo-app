@@ -9,6 +9,8 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 - Custom background images on home and category pages
 - Local storage for user data and preferences
 - 13 supported languages
+- Diary with customization options (cover color, font, patterns, decorations)
+- 3-step diary reset confirmation with irreversibility warning
 
 ## Architecture
 - **Frontend**: React Native (Expo)
@@ -25,8 +27,15 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 - `frontend/app/(tabs)/settings.tsx` - Settings with background selection
 - `frontend/src/data/gameQuestions.ts` - Quiz questions database
 - `frontend/src/i18n/translations.ts` - All translations (13 languages)
+- `frontend/src/storage/LocalStorage.ts` - Local storage utilities
 
 ## Changelog
+
+### December 2025 (Latest Session)
+- **3-Step Diary Reset**: Implemented full 3-step confirmation for diary reset with escalating warnings (yellow → orange → red icons), final step warns that deletion is irreversible
+- **Default Brown Diary Color Fix**: Fixed bug where diary showed green after reset. Now saves default brown (#5D4037) to AsyncStorage during reset to ensure persistence
+- **Added clearAllDiaryEntries function**: Added utility function in LocalStorage.ts to properly clear diary entries
+- **Translation Updates**: Added Norwegian and English translations for reset confirmation modals (resetDiary, resetConfirmTitle, secondResetTitle, finalResetTitle, dataCannotBeRecovered, etc.)
 
 ### February 2026
 - **Goals Page "Add Goal" Button Fix**: Fixed critical bug where users could not add more than one goal. Implemented a Floating Action Button (FAB) with absolute positioning (bottom: 100, right: 24, zIndex: 999) placed outside ScrollView. Changed condition from `activeGoals.length > 0` to `goals.length > 0` to ensure FAB shows when any goals exist (active or completed).
@@ -52,3 +61,4 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 - Background implementation uses `ImageBackground` + `LinearGradient` from `expo-linear-gradient`
 - Gradient colors: `['transparent', 'rgba(255,255,255,0.3)', 'rgba(255,255,255,0.85)']`
 - Background preference stored in AsyncStorage with key `backgroundSeason`
+- Default diary cover color is brown (#5D4037) - explicitly saved to AsyncStorage during reset
