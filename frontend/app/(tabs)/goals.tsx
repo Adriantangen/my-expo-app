@@ -818,10 +818,16 @@ const styles = StyleSheet.create({
   },
   sectionTitle: {
     fontSize: typography.sizes.sm,
-    fontWeight: typography.weights.semibold as any,
-    color: colors.text.secondary,
+    fontWeight: typography.weights.bold as any,
+    color: colors.text.primary,
     textTransform: 'uppercase',
+    letterSpacing: 0.5,
     marginBottom: spacing.md,
+    backgroundColor: 'rgba(255, 255, 255, 0.7)',
+    alignSelf: 'flex-start',
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
+    borderRadius: borderRadius.sm,
   },
   goalCard: {
     flexDirection: 'row',
