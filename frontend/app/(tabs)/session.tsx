@@ -195,42 +195,42 @@ export default function SessionScreen() {
       const summaryPrompt = language === 'no' 
         ? `Du er en varm, støttende mental helse-veileder. En bruker har nettopp fullført sin daglige refleksjon. Her er det de delte:
 
-📊 Humør: ${moodRating}/10
-💭 Følelser: ${feelingsText}
-✍️ Tanker: ${thoughts}
-${bodySensations ? `🧘 Kroppslige fornemmelser: ${bodySensations}` : ''}
-${whyFeelThisWay ? `❓ Hvorfor de føler det slik: ${whyFeelThisWay}` : ''}
-${gratitude ? `🙏 Takknemlig for: ${gratitude}` : ''}
-${todayHighlight ? `⭐ Dagens høydepunkt: ${todayHighlight}` : ''}
+Humør: ${moodRating}/10
+Følelser: ${feelingsText}
+Tanker: ${thoughts}
+${bodySensations ? `Kroppslige fornemmelser: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Hvorfor de føler det slik: ${whyFeelThisWay}` : ''}
+${gratitude ? `Takknemlig for: ${gratitude}` : ''}
+${todayHighlight ? `Dagens høydepunkt: ${todayHighlight}` : ''}
 
-Gi en personlig, varm respons som:
+Skriv en sammenhengende, varm og personlig oppsummering uten overskrifter eller punktlister. Teksten skal flyte naturlig og inkludere:
 
-1. **Anerkjennelse** (2-3 setninger): Start med å bekrefte og validere følelsene deres. Vis at du ser dem og at det de føler er helt normalt og menneskelig.
+1. Start med å bekrefte og validere følelsene deres på en varm måte (2-3 setninger). Vis at du ser dem og at det de føler er helt normalt.
 
-2. **Refleksjon** (2-3 setninger): Gi et støttende perspektiv eller innsikt basert på det de har delt. Vær oppmuntrende uten å være overfladisk.
+2. Fortsett med noen støttende tanker eller perspektiver basert på det de har delt (2-3 setninger). Vær oppmuntrende uten å være overfladisk.
 
-3. **Anbefalt øvelse** (3-4 setninger): Foreslå EN enkel, konkret øvelse de kan gjøre akkurat nå (2-5 minutter) som er relevant for følelsene deres. Forklar kort hvordan den gjøres og hvorfor den kan hjelpe.
+3. Avslutt med å foreslå én enkel, konkret øvelse de kan gjøre akkurat nå (2-5 minutter) som passer til følelsene deres. Forklar kort hvordan den gjøres og hvorfor den kan hjelpe.
 
-Hold tonen varm, personlig og støttende. Unngå klisjeer. Bruk "du" og snakk direkte til brukeren.`
+Skriv alt som sammenhengende tekst med naturlige avsnitt. Ikke bruk overskrifter, stjernetegn, punktlister eller formatering. Hold tonen varm og personlig. Bruk "du" og snakk direkte til brukeren.`
         : `You are a warm, supportive mental health guide. A user just completed their daily reflection. Here's what they shared:
 
-📊 Mood: ${moodRating}/10
-💭 Feelings: ${feelingsText}
-✍️ Thoughts: ${thoughts}
-${bodySensations ? `🧘 Body sensations: ${bodySensations}` : ''}
-${whyFeelThisWay ? `❓ Why they feel this way: ${whyFeelThisWay}` : ''}
-${gratitude ? `🙏 Grateful for: ${gratitude}` : ''}
-${todayHighlight ? `⭐ Today's highlight: ${todayHighlight}` : ''}
+Mood: ${moodRating}/10
+Feelings: ${feelingsText}
+Thoughts: ${thoughts}
+${bodySensations ? `Body sensations: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Why they feel this way: ${whyFeelThisWay}` : ''}
+${gratitude ? `Grateful for: ${gratitude}` : ''}
+${todayHighlight ? `Today's highlight: ${todayHighlight}` : ''}
 
-Provide a personal, warm response that includes:
+Write a cohesive, warm and personal summary without headings or bullet points. The text should flow naturally and include:
 
-1. **Acknowledgment** (2-3 sentences): Start by validating their feelings. Show that you see them and that what they're feeling is completely normal and human.
+1. Start by validating their feelings in a warm way (2-3 sentences). Show that you see them and that what they're feeling is completely normal.
 
-2. **Reflection** (2-3 sentences): Offer a supportive perspective or insight based on what they shared. Be encouraging without being superficial.
+2. Continue with some supportive thoughts or perspectives based on what they shared (2-3 sentences). Be encouraging without being superficial.
 
-3. **Recommended exercise** (3-4 sentences): Suggest ONE simple, concrete exercise they can do right now (2-5 minutes) that's relevant to their feelings. Briefly explain how to do it and why it might help.
+3. End by suggesting one simple, concrete exercise they can do right now (2-5 minutes) that fits their feelings. Briefly explain how to do it and why it might help.
 
-Keep the tone warm, personal and supportive. Avoid clichés. Use "you" and speak directly to the user.`;
+Write everything as flowing text with natural paragraphs. Do not use headings, asterisks, bullet points or formatting. Keep the tone warm and personal. Use "you" and speak directly to the user.`;
 
       const response = await fetch(`${BACKEND_URL}/api/chat/anonymous`, {
         method: 'POST',
@@ -554,7 +554,7 @@ Keep the tone warm, personal and supportive. Avoid clichés. Use "you" and speak
               <View style={styles.aiReflectionHeader}>
                 <Ionicons name="sparkles" size={32} color={colors.accent.primary} />
                 <Text style={styles.aiReflectionTitle}>
-                  {language === 'no' ? 'Din personlige refleksjon' : 'Your Personal Reflection'}
+                  {language === 'no' ? 'Oppsummering' : 'Summary'}
                 </Text>
               </View>
               
