@@ -931,6 +931,8 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.1,
     shadowRadius: 8,
     elevation: 4,
+    borderWidth: 2,
+    borderColor: 'rgba(74, 124, 89, 0.3)',
   },
   emptyStateTitle: {
     fontSize: typography.sizes.xl,
