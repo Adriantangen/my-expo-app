@@ -844,15 +844,16 @@ const styles = StyleSheet.create({
   },
   goalCheckbox: {
     marginRight: spacing.md,
-    paddingTop: 2,
+    paddingTop: 4,
   },
   checkbox: {
-    width: 24,
-    height: 24,
-    borderRadius: 12,
-    borderWidth: 2,
+    width: 26,
+    height: 26,
+    borderRadius: 13,
+    borderWidth: 2.5,
     justifyContent: 'center',
     alignItems: 'center',
+    backgroundColor: 'rgba(255, 255, 255, 0.9)',
   },
   checkboxCompleted: {
     borderWidth: 0,
