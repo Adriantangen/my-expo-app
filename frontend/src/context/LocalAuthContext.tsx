@@ -129,13 +129,23 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
   const checkBiometricAvailability = async (): Promise<boolean> => {
     try {
       if (Platform.OS === 'web') {
+        console.log('Biometric check: Web platform - not available');
         setBiometricAvailable(false);
         return false;
       }
       
       const compatible = await LocalAuthentication.hasHardwareAsync();
+      console.log('Biometric check: hasHardware =', compatible);
+      
       const enrolled = await LocalAuthentication.isEnrolledAsync();
+      console.log('Biometric check: isEnrolled =', enrolled);
+      
+      const types = await LocalAuthentication.supportedAuthenticationTypesAsync();
+      console.log('Biometric check: supportedTypes =', types);
+      
       const isAvailable = compatible && enrolled;
+      console.log('Biometric check: final isAvailable =', isAvailable);
+      
       setBiometricAvailable(isAvailable);
       return isAvailable;
     } catch (error) {
@@ -314,12 +324,28 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
 
   const toggleBiometric = async (enable: boolean): Promise<void> => {
     try {
-      if (enable && !biometricAvailable) {
-        throw new Error('Biometri er ikke tilgjengelig på denne enheten');
+      if (enable) {
+        // Re-check availability when enabling
+        const compatible = await LocalAuthentication.hasHardwareAsync();
+        const enrolled = await LocalAuthentication.isEnrolledAsync();
+        
+        console.log('toggleBiometric: enable=true, compatible=', compatible, 'enrolled=', enrolled);
+        
+        if (!compatible) {
+          throw new Error('Enheten din støtter ikke biometrisk autentisering');
+        }
+        
+        if (!enrolled) {
+          throw new Error('Du må først sette opp Face ID eller Touch ID i telefonens innstillinger');
+        }
+        
+        // Update availability state
+        setBiometricAvailable(true);
       }
       
       await LocalStorage.setBiometricEnabled(enable);
       setBiometricEnabled(enable);
+      console.log('toggleBiometric: Successfully set biometricEnabled to', enable);
     } catch (error) {
       console.error('Failed to toggle biometric:', error);
       throw error;

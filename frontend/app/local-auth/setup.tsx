@@ -52,6 +52,7 @@ export default function SetupScreen() {
   useEffect(() => {
     const checkBiometric = async () => {
       if (Platform.OS === 'web') {
+        console.log('Setup: Web platform detected - biometric not available');
         setLocalBiometricAvailable(false);
         return;
       }
@@ -59,10 +60,24 @@ export default function SetupScreen() {
         const compatible = await LocalAuthentication.hasHardwareAsync();
         const enrolled = await LocalAuthentication.isEnrolledAsync();
         const supportedTypes = await LocalAuthentication.supportedAuthenticationTypesAsync();
-        console.log('Biometric check - compatible:', compatible, 'enrolled:', enrolled, 'types:', supportedTypes);
-        setLocalBiometricAvailable(compatible && enrolled);
+        
+        console.log('Setup Biometric check:');
+        console.log('  - Platform:', Platform.OS);
+        console.log('  - hasHardware:', compatible);
+        console.log('  - isEnrolled:', enrolled);
+        console.log('  - supportedTypes:', supportedTypes);
+        
+        const isAvailable = compatible && enrolled;
+        console.log('  - Final result:', isAvailable);
+        
+        setLocalBiometricAvailable(isAvailable);
+        
+        // If hardware exists but not enrolled, show helpful message
+        if (compatible && !enrolled) {
+          console.log('Setup: Biometric hardware exists but user has not enrolled biometrics in device settings');
+        }
       } catch (error) {
-        console.error('Biometric check error:', error);
+        console.error('Setup Biometric check error:', error);
         setLocalBiometricAvailable(false);
       }
     };
@@ -238,7 +253,7 @@ export default function SetupScreen() {
           : t('setupBiometricNotAvailable')}
       </Text>
       
-      {biometricAvailable && (
+      {biometricAvailable ? (
         <View style={styles.biometricOption}>
           <View style={styles.biometricIconContainer}>
             <Ionicons name="finger-print" size={48} color="#4A7C59" />
@@ -253,6 +268,18 @@ export default function SetupScreen() {
               thumbColor="#fff"
             />
           </View>
+        </View>
+      ) : (
+        <View style={styles.biometricNotAvailableContainer}>
+          <Ionicons name="finger-print-outline" size={48} color="#999" />
+          <Text style={styles.biometricNotAvailableText}>
+            {Platform.OS === 'ios' 
+              ? 'For å bruke Face ID/Touch ID, må du først aktivere det i telefonens Innstillinger → Face ID og kode'
+              : 'For å bruke fingeravtrykk, må du først aktivere det i telefonens Innstillinger → Sikkerhet → Fingeravtrykk'}
+          </Text>
+          <Text style={styles.biometricSkipText}>
+            Du kan aktivere dette senere i Innstillinger
+          </Text>
         </View>
       )}
       
@@ -543,6 +570,27 @@ const styles = StyleSheet.create({
   biometricLabel: {
     fontSize: 16,
     color: '#333',
+  },
+  biometricNotAvailableContainer: {
+    alignItems: 'center',
+    marginBottom: 24,
+    padding: 16,
+    backgroundColor: '#f5f5f5',
+    borderRadius: 12,
+  },
+  biometricNotAvailableText: {
+    fontSize: 14,
+    color: '#666',
+    textAlign: 'center',
+    marginTop: 12,
+    lineHeight: 20,
+  },
+  biometricSkipText: {
+    fontSize: 12,
+    color: '#999',
+    textAlign: 'center',
+    marginTop: 8,
+    fontStyle: 'italic',
   },
   completeButton: {
     backgroundColor: '#2E7D32',
