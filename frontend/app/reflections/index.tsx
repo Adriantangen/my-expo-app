@@ -15,6 +15,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
+import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { LineChart } from 'react-native-chart-kit';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
@@ -24,6 +25,7 @@ const screenWidth = Dimensions.get('window').width;
 
 export default function ReflectionsScreen() {
   const router = useRouter();
+  const { t } = useTranslation();
   const [reflections, setReflections] = useState<LocalStorage.DailyReflection[]>([]);
   const [savedMessages, setSavedMessages] = useState<LocalStorage.SavedChatMessage[]>([]);
   const [moodHistory, setMoodHistory] = useState<{ date: string; rating: number }[]>([]);
@@ -156,7 +158,12 @@ export default function ReflectionsScreen() {
             <Ionicons name="happy" size={16} color="#9B7EBD" />
             <Text style={styles.sectionTitle}>Følelser</Text>
           </View>
-          <Text style={styles.sectionContent}>{reflection.responses.feelings}</Text>
+          <Text style={styles.sectionContent}>
+            {reflection.responses.feelings
+              .split(', ')
+              .map((feeling: string) => t(feeling.trim()) || feeling.trim())
+              .join(', ')}
+          </Text>
         </View>
       )}
 
@@ -306,7 +313,7 @@ export default function ReflectionsScreen() {
               <View style={styles.chartPlaceholder}>
                 <Ionicons name="analytics-outline" size={40} color={colors.text.tertiary} />
                 <Text style={styles.chartPlaceholderText}>
-                  Etter din andre refleksjon vil du se en graf over humørutviklingen din her
+                  Etter din andre refleksjon vil du se en graf over hvordan du har det
                 </Text>
               </View>
             )}
