@@ -342,11 +342,6 @@ export default function DiaryScreen() {
   const [coverTitlePosition, setCoverTitlePosition] = useState('center'); // Default center position
   const [showCoverCustomize, setShowCoverCustomize] = useState(false);
   
-  // Reset confirmation state - 3 steps
-  const [showResetConfirm, setShowResetConfirm] = useState(false);
-  const [showSecondResetConfirm, setShowSecondResetConfirm] = useState(false);
-  const [showFinalResetConfirm, setShowFinalResetConfirm] = useState(false);
-  
   // Write state
   const [diaryText, setDiaryText] = useState('');
   const [selectedMood, setSelectedMood] = useState<string | null>(null);
