@@ -1,13 +1,39 @@
 import React from 'react';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import { View, ActivityIndicator, StyleSheet, Text } from 'react-native';
+import { View, ActivityIndicator, StyleSheet, Text, Platform } from 'react-native';
 import { LocalAuthProvider } from '../src/context/LocalAuthContext';
 import { LanguageProvider } from '../src/context/LanguageContext';
 import { useFonts, Poppins_600SemiBold, Poppins_700Bold } from '@expo-google-fonts/poppins';
 import { DancingScript_700Bold } from '@expo-google-fonts/dancing-script';
 import { AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
+import { NavigationContainer } from '@react-navigation/native';
 import '../src/i18n';
+
+// Web-specific linking configuration
+const linking = {
+  prefixes: ['http://localhost:3000', 'https://mental-health-ui-5.preview.emergentagent.com'],
+  config: {
+    screens: {
+      index: '',
+    },
+  },
+};
+
+function AppContent() {
+  return (
+    <>
+      <StatusBar style="light" />
+      <Stack
+        screenOptions={{
+          headerShown: false,
+          contentStyle: { backgroundColor: '#1a1f2e' },
+          animation: 'slide_from_right',
+        }}
+      />
+    </>
+  );
+}
 
 export default function RootLayout() {
   const [fontsLoaded, fontError] = useFonts({
@@ -39,17 +65,23 @@ export default function RootLayout() {
     );
   }
 
+  // On web, wrap with NavigationContainer for linking support
+  if (Platform.OS === 'web') {
+    return (
+      <NavigationContainer linking={linking} documentTitle={{ enabled: false }}>
+        <LocalAuthProvider>
+          <LanguageProvider>
+            <AppContent />
+          </LanguageProvider>
+        </LocalAuthProvider>
+      </NavigationContainer>
+    );
+  }
+
   return (
     <LocalAuthProvider>
       <LanguageProvider>
-        <StatusBar style="light" />
-        <Stack
-          screenOptions={{
-            headerShown: false,
-            contentStyle: { backgroundColor: '#1a1f2e' },
-            animation: 'slide_from_right',
-          }}
-        />
+        <AppContent />
       </LanguageProvider>
     </LocalAuthProvider>
   );
