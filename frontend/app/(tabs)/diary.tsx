@@ -490,6 +490,7 @@ export default function DiaryScreen() {
       
       // Close modals
       setShowFinalResetConfirm(false);
+      setShowSecondResetConfirm(false);
       setShowResetConfirm(false);
       setShowCoverCustomize(false);
     } catch (e) {
