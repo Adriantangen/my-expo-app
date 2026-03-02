@@ -455,18 +455,18 @@ export default function GoalsScreen() {
             </View>
 
             {/* ADD NEW GOAL BUTTON - ALWAYS VISIBLE */}
-            <View style={{ marginHorizontal: spacing.lg, marginTop: spacing.md, marginBottom: spacing.lg, borderRadius: 20, borderWidth: 3, borderColor: '#4A7C59', overflow: 'hidden' }}>
+            <View style={{ marginHorizontal: spacing.lg, marginTop: spacing.md, marginBottom: spacing.lg, borderRadius: 20, borderWidth: 3, borderColor: '#2E7D32', overflow: 'hidden' }}>
               <TouchableOpacity 
                 style={[styles.addNewGoalCard, { marginHorizontal: 0, marginTop: 0, marginBottom: 0, borderWidth: 0 }]}
                 onPress={() => setShowAddModal(true)}
               >
                 <View style={styles.addNewGoalContent}>
-                  <View style={styles.addNewGoalIcon}>
-                    <Ionicons name="add" size={28} color="#4A7C59" />
+                  <View style={[styles.addNewGoalIcon, { backgroundColor: 'rgba(46, 125, 50, 0.15)' }]}>
+                    <Ionicons name="add" size={28} color="#2E7D32" />
                   </View>
                   <Text style={styles.addNewGoalTitle}>{t('addNewGoal') || 'Legg til nytt mål'}</Text>
                 </View>
-                <Ionicons name="chevron-forward" size={22} color={colors.text.tertiary} />
+                <Ionicons name="chevron-forward" size={22} color="#2E7D32" />
               </TouchableOpacity>
             </View>
 
