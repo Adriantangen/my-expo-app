@@ -564,12 +564,14 @@ export default function GoalsScreen() {
 
             {/* Empty State - Only when NO goals at all */}
             {goals.length === 0 && (
-              <View style={styles.emptyState}>
-                <Ionicons name="flag-outline" size={64} color={colors.text.tertiary} />
-                <Text style={styles.emptyStateTitle}>{t('noGoalsYet') || 'Ingen mål ennå'}</Text>
-                <Text style={styles.emptyStateText}>
-                  {t('startAddingGoals') || 'Trykk på knappen over for å legge til ditt første mål!'}
-                </Text>
+              <View style={{ marginHorizontal: spacing.lg, borderRadius: 20, borderWidth: 3, borderColor: '#7CB69F', overflow: 'hidden' }}>
+                <View style={[styles.emptyState, { marginHorizontal: 0, borderWidth: 0 }]}>
+                  <Ionicons name="flag-outline" size={64} color="#7CB69F" />
+                  <Text style={styles.emptyStateTitle}>{t('noGoalsYet') || 'Ingen mål ennå'}</Text>
+                  <Text style={styles.emptyStateText}>
+                    {t('startAddingGoals') || 'Start med å legge til ditt første mål for å holde deg motivert!'}
+                  </Text>
+                </View>
               </View>
             )}
           </ScrollView>
