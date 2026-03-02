@@ -77,7 +77,13 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
    - boundaries: 49 questions × 13 languages ✅ NEW
 
 ## Pending Tasks
-1. **P2 - Fix Biometric Login**: Debug Face ID/Touch ID functionality
+1. ~~**P2 - Fix Biometric Login**: Debug Face ID/Touch ID functionality~~ ✅ FIXED (March 2, 2026)
+
+## Biometric Login Fix Details
+- Added biometric toggle in Settings > Security section (only visible on mobile devices with biometric hardware)
+- Fixed auto-trigger logic in lock.tsx - now waits for biometricEnabled flag
+- Biometric button shows disabled state when feature is turned off
+- Users can now enable/disable Face ID/Touch ID from settings
 
 ## Translation Scripts
 - `/app/backend/translate_quizzes.py` - Generate quiz translations using GPT-4o

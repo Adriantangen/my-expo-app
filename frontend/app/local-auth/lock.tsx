@@ -100,6 +100,12 @@ export default function LockScreen() {
             setBiometricType('fingerprint');
             console.log('Touch ID/Fingerprint detected');
           }
+          
+          // Auto-trigger biometric if enabled in settings
+          if (biometricEnabled) {
+            console.log('Auto-triggering biometric authentication...');
+            handleBiometric();
+          }
         } else {
           console.log('Biometrics not available');
         }
@@ -108,20 +114,13 @@ export default function LockScreen() {
       }
     };
     checkBiometrics();
-  }, []);
+  }, [biometricEnabled]);
 
   // Shake animation for wrong PIN
   const shakeX = useSharedValue(0);
   const animatedStyle = useAnimatedStyle(() => ({
     transform: [{ translateX: shakeX.value }],
   }));
-
-  // Try biometric on mount if available
-  useEffect(() => {
-    if (biometricEnabled && biometricAvailable) {
-      handleBiometric();
-    }
-  }, []);
 
   // Countdown timer for lockout
   useEffect(() => {
@@ -364,23 +363,24 @@ export default function LockScreen() {
       <View key={rowIndex} style={styles.numberRow}>
         {row.map((item) => {
           if (item === 'bio') {
-            // Show biometric button on mobile devices
-            if (Platform.OS === 'web') {
+            // Show biometric button on mobile devices only if biometric is available
+            if (Platform.OS === 'web' || !localBiometricAvailable) {
               return <View key={item} style={styles.numberButtonEmpty} />;
             }
             
             return (
               <TouchableOpacity
                 key={item}
-                style={styles.numberButton}
+                style={[styles.numberButton, !biometricEnabled && styles.numberButtonDisabled]}
                 onPress={handleBiometric}
+                disabled={!biometricEnabled}
               >
                 <Ionicons 
                   name={biometricType === 'face' ? 'scan' : 'finger-print'} 
                   size={32} 
-                  color="#4A7C59" 
+                  color={biometricEnabled ? "#4A7C59" : "#ccc"} 
                 />
-                <Text style={styles.biometricLabel}>
+                <Text style={[styles.biometricLabel, !biometricEnabled && { color: '#ccc' }]}>
                   {biometricType === 'face' ? 'Face ID' : 'Biometri'}
                 </Text>
               </TouchableOpacity>
@@ -695,6 +695,9 @@ const styles = StyleSheet.create({
   numberButtonEmpty: {
     width: 72,
     height: 72,
+  },
+  numberButtonDisabled: {
+    opacity: 0.5,
   },
   numberText: {
     fontSize: 28,
