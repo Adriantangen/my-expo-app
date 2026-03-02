@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Was ist Bewältigung?",
+    "options": [
+      "Probleme zu vermeiden",
+      "Strategien, um mit Herausforderungen umzugehen",
+      "Immer positiv zu sein",
+      "Keinen Stress zu spüren"
+    ],
+    "correct": 1,
+    "explanation": "Bewältigung umfasst Strategien und Methoden, die wir nutzen, um mit Herausforderungen und Stress umzugehen."
+  },
+  {
+    "question": "Was ist eine gesunde Bewältigungsstrategie?",
+    "options": [
+      "Gefühle zu unterdrücken",
+      "Mit jemandem zu sprechen, dem du vertraust",
+      "Das Problem zu ignorieren",
+      "Sich zu isolieren"
+    ],
+    "correct": 1,
+    "explanation": "Mit jemandem zu sprechen, dem du vertraust, ist eine gesunde Art, mit schwierigen Situationen umzugehen."
+  },
+  {
+    "question": "Was ist eine ungesunde Bewältigungsstrategie?",
+    "options": [
+      "Körperliche Aktivität",
+      "Übermäßiger Alkoholkonsum",
+      "Meditation",
+      "Schlaf"
+    ],
+    "correct": 1,
+    "explanation": "Übermäßiger Alkoholkonsum ist eine ungesunde Bewältigungsstrategie, die Probleme verschlimmern kann."
+  },
+  {
+    "question": "Warum ist Atmen bei der Bewältigung wichtig?",
+    "options": [
+      "Es ist nicht wichtig",
+      "Es beruhigt das Nervensystem",
+      "Es erhöht Stress",
+      "Nur für Yoga"
+    ],
+    "correct": 1,
+    "explanation": "Tiefes Atmen aktiviert die Entspannungsreaktion des Körpers und beruhigt das Nervensystem."
+  },
+  {
+    "question": "Was bedeutet problemorientierte Bewältigung?",
+    "options": [
+      "Sich auf das Problem zu konzentrieren, ohne es zu lösen",
+      "Aktiv zu versuchen, die Situation zu lösen oder zu verändern",
+      "Das Problem zu ignorieren",
+      "Sich bei anderen zu beschweren"
+    ],
+    "correct": 1,
+    "explanation": "Problemorientierte Bewältigung bedeutet, aktiv daran zu arbeiten, die Situation zu lösen oder zu verändern."
+  },
+  {
+    "question": "Was ist emotionsorientierte Bewältigung?",
+    "options": [
+      "Gefühle zu unterdrücken",
+      "Mit den emotionalen Reaktionen auf Stress umzugehen",
+      "Wütend zu werden",
+      "Die ganze Zeit zu weinen"
+    ],
+    "correct": 1,
+    "explanation": "Emotionsorientierte Bewältigung bedeutet, die entstehenden Gefühle zu regulieren und damit umzugehen."
+  },
+  {
+    "question": "Kann körperliche Aktivität bei der Bewältigung helfen?",
+    "options": [
+      "Nein",
+      "Ja, sie setzt Endorphine frei",
+      "Nur bei körperlichen Problemen",
+      "Sie macht es schlimmer"
+    ],
+    "correct": 1,
+    "explanation": "Körperliche Aktivität setzt Endorphine frei, die die Stimmung verbessern und Stress reduzieren."
+  },
+  {
+    "question": "Was ist soziale Unterstützung bei der Bewältigung?",
+    "options": [
+      "Allein zu sein",
+      "Hilfe und Unterstützung bei anderen zu suchen",
+      "Soziale Medien",
+      "Zuerst anderen zu helfen"
+    ],
+    "correct": 1,
+    "explanation": "Soziale Unterstützung bedeutet, Hilfe, Rat oder emotionale Unterstützung von anderen zu suchen."
+  },
+  {
+    "question": "Was ist Achtsamkeit bei der Bewältigung?",
+    "options": [
+      "Nicht zu denken",
+      "Im Moment präsent zu sein, ohne zu urteilen",
+      "Nur Meditation",
+      "Religiöse Praxis"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit bedeutet, bewusst im Moment präsent zu sein, ohne zu urteilen."
+  },
+  {
+    "question": "Warum ist Schlaf für die Bewältigung wichtig?",
+    "options": [
+      "Er ist nicht wichtig",
+      "Körper und Geist regenerieren sich",
+      "Dann muss man nicht nachdenken",
+      "Um Probleme zu vermeiden"
+    ],
+    "correct": 1,
+    "explanation": "Guter Schlaf ist essenziell, damit Körper und Geist regenerieren und Stress besser bewältigen können."
+  },
+  {
+    "question": "Was ist Vermeidungsbewältigung?",
+    "options": [
+      "Eine gesunde Strategie",
+      "Zu vermeiden, das Problem zu konfrontieren",
+      "Die beste Lösung",
+      "Pausen zu machen"
+    ],
+    "correct": 1,
+    "explanation": "Vermeidungsbewältigung bedeutet, das Problem nicht zu konfrontieren, was die Situation oft verschlimmert."
+  },
+  {
+    "question": "Wie kann Tagebuchschreiben bei der Bewältigung helfen?",
+    "options": [
+      "Es hilft nicht",
+      "Es ermöglicht dir, Gedanken und Gefühle zu verarbeiten",
+      "Es erhöht Stress",
+      "Nur für Schriftsteller"
+    ],
+    "correct": 1,
+    "explanation": "Tagebuchschreiben hilft, Gedanken und Gefühle zu verarbeiten, und schafft Klarheit in schwierigen Situationen."
+  },
+  {
+    "question": "Was ist adaptive Bewältigung?",
+    "options": [
+      "Aufzugeben",
+      "Strategien, die Stress wirksam reduzieren",
+      "Gefühle zu ignorieren",
+      "Alle Probleme zu vermeiden"
+    ],
+    "correct": 1,
+    "explanation": "Adaptive Bewältigung umfasst Strategien, die Stress wirksam reduzieren und das Wohlbefinden fördern."
+  },
+  {
+    "question": "Was ist maladaptive Bewältigung?",
+    "options": [
+      "Gesunde Strategien",
+      "Strategien, die kurzfristig entlasten, aber langfristige Probleme verursachen",
+      "Effektive Problemlösung",
+      "Hilfe zu suchen"
+    ],
+    "correct": 1,
+    "explanation": "Maladaptive Bewältigung bringt kurzfristige Entlastung, kann aber langfristig zu Problemen führen."
+  },
+  {
+    "question": "Warum ist Selbstfürsorge bei der Bewältigung wichtig?",
+    "options": [
+      "Das ist egoistisch",
+      "Sie stärkt die Widerstandskraft und baut Ressourcen auf",
+      "Das ist nicht wichtig",
+      "Nur für Schwache"
+    ],
+    "correct": 1,
+    "explanation": "Selbstfürsorge stärkt die Widerstandskraft und gibt dir Ressourcen, um Herausforderungen zu bewältigen."
+  },
+  {
+    "question": "Was ist kognitive Umstrukturierung?",
+    "options": [
+      "Gedanken zu ignorieren",
+      "Negative Denkmuster in realistischere zu verändern",
+      "Die ganze Zeit positiv zu denken",
+      "Zu vermeiden, zu denken"
+    ],
+    "correct": 1,
+    "explanation": "Kognitive Umstrukturierung bedeutet, ungünstige Denkmuster zu erkennen und zu verändern."
+  },
+  {
+    "question": "Wie kann Musik bei der Bewältigung helfen?",
+    "options": [
+      "Sie hilft nicht",
+      "Sie kann Gefühle regulieren und Stress reduzieren",
+      "Nur für Musiker",
+      "Sie lenkt nur ab"
+    ],
+    "correct": 1,
+    "explanation": "Musik kann die Stimmung beeinflussen, Gefühle regulieren und eine wirksame stressreduzierende Aktivität sein."
+  },
+  {
+    "question": "Was ist aktive Bewältigung?",
+    "options": [
+      "Warten, bis sich das Problem von selbst löst",
+      "Konkrete Schritte zu unternehmen, um mit der Situation umzugehen",
+      "Die Situation zu ignorieren",
+      "Sich zu beschweren"
+    ],
+    "correct": 1,
+    "explanation": "Aktive Bewältigung bedeutet, konkrete, zielgerichtete Maßnahmen zu ergreifen, um mit der Situation umzugehen."
+  },
+  {
+    "question": "Warum ist Grenzen setzen wichtig für die Bewältigung?",
+    "options": [
+      "Das ist unhöflich",
+      "Es schützt deine psychische Gesundheit und Energie",
+      "Das ist nicht wichtig",
+      "Nur für schwierige Menschen"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen zu setzen schützt deine psychische Gesundheit und beugt Burnout vor."
+  },
+  {
+    "question": "Was sind Bewältigungsressourcen?",
+    "options": [
+      "Nur Geld",
+      "Innere und äußere Ressourcen, die dir helfen, mit Stress umzugehen",
+      "Nur professionelle Hilfe",
+      "Materielle Dinge"
+    ],
+    "correct": 1,
+    "explanation": "Bewältigungsressourcen umfassen innere Stärken, soziale Unterstützung, Fähigkeiten und äußere Ressourcen."
+  },
+  {
+    "question": "Wie beeinflusst die Ernährung die Bewältigung?",
+    "options": [
+      "Kein Zusammenhang",
+      "Gute Ernährung unterstützt die psychische Gesundheit und die Stresstoleranz",
+      "Nur für die körperliche Gesundheit",
+      "Ernährung ist irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Gute Ernährung versorgt Körper und Gehirn mit den Ressourcen, die sie brauchen, um Stress zu bewältigen."
+  },
+  {
+    "question": "Welche Bedeutung haben Routinen für die Bewältigung?",
+    "options": [
+      "Routinen sind langweilig",
+      "Sie geben Vorhersehbarkeit und reduzieren Stress",
+      "Sie sind nicht wichtig",
+      "Nur für Kinder"
+    ],
+    "correct": 1,
+    "explanation": "Routinen geben Struktur und Vorhersehbarkeit, was Stress und Angst reduzieren kann."
+  },
+  {
+    "question": "Wie können kreative Aktivitäten bei der Bewältigung helfen?",
+    "options": [
+      "Sie helfen nicht",
+      "Sie bieten ein Ventil für Gefühle und fördern Flow",
+      "Nur für Künstler",
+      "Sie sind Zeitverschwendung"
+    ],
+    "correct": 1,
+    "explanation": "Kreative Aktivitäten können emotionalen Ausdruck ermöglichen und einen Zustand von Flow und Wohlbefinden fördern."
+  },
+  {
+    "question": "Welche Bedeutung hat Humor für die Bewältigung?",
+    "options": [
+      "Das ist nicht ernst zu nehmen",
+      "Humor kann Stress mindern und Perspektive geben",
+      "Das ist unpassend",
+      "Nur für Komiker"
+    ],
+    "correct": 1,
+    "explanation": "Humor kann Stress reduzieren, Perspektive schaffen und soziale Bindungen stärken."
+  },
+  {
+    "question": "Warum ist es wichtig, Stressauslöser zu identifizieren?",
+    "options": [
+      "Das ist nicht wichtig",
+      "Es hilft dir, dich vorzubereiten und Bewältigung zu planen",
+      "Es erhöht Stress",
+      "Nur für Therapeuten"
+    ],
+    "correct": 1,
+    "explanation": "Deine Stressauslöser zu kennen hilft dir, dich vorzubereiten und passende Bewältigungsstrategien auszuwählen."
+  },
+  {
+    "question": "Was ist progressive Muskelentspannung?",
+    "options": [
+      "Intensives Training",
+      "Eine Technik, bei der Muskelgruppen systematisch angespannt und wieder entspannt werden",
+      "Nur Massage",
+      "Schlafen"
+    ],
+    "correct": 1,
+    "explanation": "Progressive Muskelentspannung ist eine Technik, bei der du Muskelgruppen systematisch anspannst und wieder entspannst, um körperliche Anspannung zu reduzieren."
+  },
+  {
+    "question": "Wie kann die Natur bei der Bewältigung helfen?",
+    "options": [
+      "Die Natur hilft nicht",
+      "Zeit in der Natur reduziert Stress und verbessert die Stimmung",
+      "Nur für Outdoor-Fans",
+      "Das ist gefährlich"
+    ],
+    "correct": 1,
+    "explanation": "Forschung zeigt, dass Zeit in der Natur Stresshormone reduziert und die psychische Gesundheit verbessert."
+  },
+  {
+    "question": "Was ist akzeptanzbasierte Bewältigung?",
+    "options": [
+      "Aufzugeben",
+      "Das zu akzeptieren, was du nicht ändern kannst, und dich auf das zu konzentrieren, was du kannst",
+      "Alles zu mögen",
+      "Sich nicht zu kümmern"
+    ],
+    "correct": 1,
+    "explanation": "Akzeptanzbasierte Bewältigung bedeutet, schwierige Gefühle und Situationen zu akzeptieren, die du nicht ändern kannst."
+  },
+  {
+    "question": "Warum sind Pausen wichtig für die Bewältigung?",
+    "options": [
+      "Sie sind nicht wichtig",
+      "Sie beugen Burnout vor und stellen Energie wieder her",
+      "Sie sind ein Zeichen von Schwäche",
+      "Nur für faule Menschen"
+    ],
+    "correct": 1,
+    "explanation": "Regelmäßige Pausen beugen Burnout vor und helfen dir, mentale Klarheit zu bewahren."
+  },
+  {
+    "question": "Was ist Selbstfürsorge in Krisensituationen?",
+    "options": [
+      "Die Krise zu ignorieren",
+      "Grundlegende Maßnahmen, um unter Stress gut für sich zu sorgen",
+      "Egoistisch zu sein",
+      "Luxus"
+    ],
+    "correct": 1,
+    "explanation": "Selbstfürsorge in Krisen umfasst grundlegende Dinge wie Schlaf, Essen und soziale Unterstützung."
+  },
+  {
+    "question": "Wie kann Visualisierung bei der Bewältigung helfen?",
+    "options": [
+      "Sie hilft nicht",
+      "Sie kann Angst reduzieren und dich mental vorbereiten",
+      "Nur für Sportler",
+      "Sie ist unrealistisch"
+    ],
+    "correct": 1,
+    "explanation": "Visualisierung kann dir helfen, dich besser vorbereitet zu fühlen und Angst vor herausfordernden Situationen zu reduzieren."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen Stress und einer Herausforderung?",
+    "options": [
+      "Kein Unterschied",
+      "Herausforderungen können motivierend sein, während Stress überfordert",
+      "Herausforderung ist schlimmer",
+      "Stress ist immer schlecht"
+    ],
+    "correct": 1,
+    "explanation": "Herausforderungen können motivierend sein und Wachstum fördern, während Stress sich oft überwältigend anfühlt."
+  },
+  {
+    "question": "Warum ist es wichtig, Fortschritte zu feiern?",
+    "options": [
+      "Das ist nicht wichtig",
+      "Das motiviert und stärkt das Selbstvertrauen",
+      "Das ist Angeberei",
+      "Nur für Kinder"
+    ],
+    "correct": 1,
+    "explanation": "Fortschritte anzuerkennen stärkt die Motivation und den Glauben an die eigene Bewältigungsfähigkeit."
+  },
+  {
+    "question": "Welche Bedeutung hat Perspektivwechsel bei der Bewältigung?",
+    "options": [
+      "Das ist nicht wichtig",
+      "Das kann dir helfen, die Situation auf neue Weise zu sehen",
+      "Das bedeutet, Gefühle zu ignorieren",
+      "Nur für Philosophen"
+    ],
+    "correct": 1,
+    "explanation": "Ein Perspektivwechsel kann dir helfen, neue Lösungen zu finden und die emotionale Intensität zu reduzieren."
+  },
+  {
+    "question": "Wie kann Dankbarkeit bei der Bewältigung helfen?",
+    "options": [
+      "Sie hilft nicht",
+      "Sie verlagert den Fokus auf positive Aspekte",
+      "Das ist naiv",
+      "Nur für Optimisten"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit kann den Fokus von Problemen auf Ressourcen und positive Aspekte des Lebens lenken."
+  },
+  {
+    "question": "Was ist geplante Problemlösung?",
+    "options": [
+      "Sich Sorgen zu machen",
+      "Ein systematischer Ansatz zur Lösung von Problemen",
+      "Auf die Lösung zu warten",
+      "Das Problem zu vermeiden"
+    ],
+    "correct": 1,
+    "explanation": "Geplante Problemlösung ist ein systematischer Ansatz, bei dem du das Problem identifizierst, Alternativen abwägst und eine Lösung auswählst."
+  },
+  {
+    "question": "Warum ist Flexibilität bei der Bewältigung wichtig?",
+    "options": [
+      "Das ist nicht wichtig",
+      "Unterschiedliche Situationen erfordern unterschiedliche Strategien",
+      "Man sollte immer das Gleiche tun",
+      "Flexibilität ist Schwäche"
+    ],
+    "correct": 1,
+    "explanation": "Flexibilität ermöglicht es dir, Bewältigungsstrategien an unterschiedliche Situationen und Bedürfnisse anzupassen."
+  },
+  {
+    "question": "Was ist sozialer Vergleich bei der Bewältigung?",
+    "options": [
+      "Immer hilfreich",
+      "Kann schädlich sein, wenn er zu einer negativen Selbstbewertung führt",
+      "Die beste Strategie",
+      "Irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Sozialer Vergleich kann schädlich sein, wenn er dazu führt, sich unzulänglich zu fühlen."
+  },
+  {
+    "question": "Wie können Erdungstechniken helfen?",
+    "options": [
+      "Sie helfen nicht",
+      "Sie bringen dich zurück in die Gegenwart und reduzieren Angst",
+      "Nur für schwere Fälle",
+      "Sie sind kompliziert"
+    ],
+    "correct": 1,
+    "explanation": "Erdungstechniken nutzen die Sinne, um dich zurück in die Gegenwart zu bringen und Angst zu reduzieren."
+  },
+  {
+    "question": "Was ist Selbstwirksamkeit in der Bewältigung?",
+    "options": [
+      "Blinder Optimismus",
+      "Der Glaube an die eigene Fähigkeit, Herausforderungen zu bewältigen",
+      "Zu glauben, dass alles gut wird",
+      "Unrealistische Erwartungen"
+    ],
+    "correct": 1,
+    "explanation": "Selbstwirksamkeit in der Bewältigung ist der Glaube, dass du die Fähigkeit hast, Herausforderungen zu meistern und Ergebnisse zu beeinflussen."
+  },
+  {
+    "question": "Warum ist es wichtig, die eigenen Grenzen zu kennen?",
+    "options": [
+      "Das ist nicht wichtig",
+      "Das beugt Burnout und Überforderung vor",
+      "Grenzen sind für Schwache",
+      "Man sollte sich immer pushen"
+    ],
+    "correct": 1,
+    "explanation": "Die eigenen Grenzen zu kennen hilft dir zu erkennen, wann du eine Pause brauchst oder Hilfe suchen solltest."
+  },
+  {
+    "question": "Welche Rolle spielt Hoffnung bei der Bewältigung?",
+    "options": [
+      "Hoffnung ist naiv",
+      "Hoffnung gibt Motivation und Ausdauer",
+      "Hoffnung ist unrealistisch",
+      "Nur für Optimisten"
+    ],
+    "correct": 1,
+    "explanation": "Hoffnung motiviert, weiterzumachen, und daran zu glauben, dass es besser werden kann."
+  },
+  {
+    "question": "Wie beeinflusst Selbstgespräch die Bewältigung?",
+    "options": [
+      "Keinen Einfluss",
+      "Negatives Selbstgespräch kann Stress verstärken, während positives die Bewältigung unterstützt",
+      "Selbstgespräch ist komisch",
+      "Nur für Kinder"
+    ],
+    "correct": 1,
+    "explanation": "Wie du mit dir selbst sprichst, beeinflusst, wie du Stress und Herausforderungen bewältigst."
+  },
+  {
+    "question": "Welche Bedeutung hat Sinn bei der Bewältigung?",
+    "options": [
+      "Sinn ist irrelevant",
+      "Sinn zu finden kann dir durch schwierige Zeiten helfen",
+      "Sinn ist nur Philosophie",
+      "Nicht praktisch"
+    ],
+    "correct": 1,
+    "explanation": "In schwierigen Erfahrungen Sinn zu finden kann die Widerstandskraft stärken und Wachstum fördern."
+  },
+  {
+    "question": "Warum ist es wichtig, Gefühle auszudrücken?",
+    "options": [
+      "Das ist Schwäche",
+      "Das fördert emotionale Verarbeitung und Gesundheit",
+      "Gefühle sollten unterdrückt werden",
+      "Nur für sensible Menschen"
+    ],
+    "correct": 1,
+    "explanation": "Gefühle auf gesunde Weise auszudrücken fördert emotionale Verarbeitung und psychische Gesundheit."
+  },
+  {
+    "question": "Welche Rolle spielen Freunde bei der Bewältigung?",
+    "options": [
+      "Freunde sind nicht wichtig",
+      "Sie geben Unterstützung, Perspektive und praktische Hilfe",
+      "Freunde erhöhen Stress",
+      "Man sollte allein zurechtkommen"
+    ],
+    "correct": 1,
+    "explanation": "Freunde können emotionale Unterstützung, neue Perspektiven und praktische Hilfe in schwierigen Zeiten geben."
+  },
+  {
+    "question": "Wie kann Struktur bei der Bewältigung helfen?",
+    "options": [
+      "Struktur ist einschränkend",
+      "Sie gibt Vorhersehbarkeit und Kontrolle",
+      "Struktur erhöht Stress",
+      "Nur für Kontrollfreaks"
+    ],
+    "correct": 1,
+    "explanation": "Struktur und Routinen vermitteln ein Gefühl von Kontrolle und Vorhersehbarkeit, was Stress reduzieren kann."
+  },
+  {
+    "question": "Was ist posttraumatisches Wachstum?",
+    "options": [
+      "Ein Problem",
+      "Positive psychologische Veränderung nach der Bewältigung schwieriger Erfahrungen",
+      "Unmöglich",
+      "Nur für manche"
+    ],
+    "correct": 1,
+    "explanation": "Posttraumatisches Wachstum ist eine positive persönliche Entwicklung, die aus der Bewältigung schwerer Herausforderungen entstehen kann."
+  },
+  {
+    "question": "Warum ist Erholung ein Teil der Bewältigung?",
+    "options": [
+      "Erholung ist Faulheit",
+      "Körper und Geist brauchen Erholung, um optimal zu funktionieren",
+      "Erholung ist nicht wichtig",
+      "Man sollte immer aktiv sein"
+    ],
+    "correct": 1,
+    "explanation": "Erholung ist essenziell, damit Körper und Geist regenerieren und Stress wirksam bewältigen können."
+  },
+  {
+    "question": "Was ist Bewältigungsflexibilität?",
+    "options": [
+      "Immer dieselbe Strategie zu verwenden",
+      "Die Fähigkeit, Strategien an die Situation anzupassen",
+      "Schnell aufzugeben",
+      "Keine besondere Bedeutung"
+    ],
+    "correct": 1,
+    "explanation": "Bewältigungsflexibilität ist die Fähigkeit, Strategien auszuwählen und anzupassen, je nachdem, was die Situation erfordert."
+  }
+]

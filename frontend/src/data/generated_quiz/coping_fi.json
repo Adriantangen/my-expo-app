@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Mitä on selviytyminen?",
+    "options": [
+      "Ongelmien välttäminen",
+      "Strategioita haasteiden käsittelemiseksi",
+      "Aina positiivisena oleminen",
+      "Ei koskaan stressin tunteminen"
+    ],
+    "correct": 1,
+    "explanation": "Selviytyminen tarkoittaa strategioita ja keinoja, joita käytämme kohdataksemme haasteita ja stressiä."
+  },
+  {
+    "question": "Mikä on terve selviytymiskeino?",
+    "options": [
+      "Tunteiden tukahduttaminen",
+      "Puhuminen jollekin, johon luotat",
+      "Ongelman sivuuttaminen",
+      "Eristäytyminen"
+    ],
+    "correct": 1,
+    "explanation": "Puhuminen jollekin, johon luotat, on terve tapa käsitellä vaikeita tilanteita."
+  },
+  {
+    "question": "Mikä on epäterve selviytymiskeino?",
+    "options": [
+      "Liikunta",
+      "Liiallinen alkoholin käyttö",
+      "Meditaatio",
+      "Uni"
+    ],
+    "correct": 1,
+    "explanation": "Liiallinen alkoholin käyttö on epäterve selviytymiskeino, joka voi pahentaa ongelmia."
+  },
+  {
+    "question": "Miksi hengitys on tärkeää selviytymisessä?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Se rauhoittaa hermostoa",
+      "Se lisää stressiä",
+      "Vain joogaa varten"
+    ],
+    "correct": 1,
+    "explanation": "Syvähengitys aktivoi kehon rentoutumisvasteen ja rauhoittaa hermostoa."
+  },
+  {
+    "question": "Mitä tarkoittaa ongelmakeskeinen selviytyminen?",
+    "options": [
+      "Ongelmaan keskittymistä ilman että sitä ratkaistaan",
+      "Tilanteen ratkaisemista tai muuttamista aktiivisesti",
+      "Ongelman sivuuttamista",
+      "Muille valittamista"
+    ],
+    "correct": 1,
+    "explanation": "Ongelmakeskeinen selviytyminen tarkoittaa tilanteen ratkaisemista tai muuttamista aktiivisesti."
+  },
+  {
+    "question": "Mitä on tunnekeskeinen selviytyminen?",
+    "options": [
+      "Tunteiden tukahduttamista",
+      "Stressiin liittyvien tunne-reaktioiden käsittelyä",
+      "Vihastumista",
+      "Aina vain itkemistä"
+    ],
+    "correct": 1,
+    "explanation": "Tunnekeskeinen selviytyminen tarkoittaa syntyvien tunteiden säätelyä ja käsittelyä."
+  },
+  {
+    "question": "Voiko liikunta auttaa selviytymisessä?",
+    "options": [
+      "Ei",
+      "Kyllä, se vapauttaa endorfiineja",
+      "Vain fyysisiin ongelmiin",
+      "Se pahentaa sitä"
+    ],
+    "correct": 1,
+    "explanation": "Liikunta vapauttaa endorfiineja, jotka parantavat mielialaa ja vähentävät stressiä."
+  },
+  {
+    "question": "Mitä on sosiaalinen tuki selviytymisessä?",
+    "options": [
+      "Yksin oleminen",
+      "Avun ja tuen hakeminen muilta",
+      "Sosiaalinen media",
+      "Muiden auttaminen ensin"
+    ],
+    "correct": 1,
+    "explanation": "Sosiaalinen tuki tarkoittaa avun, neuvojen tai emotionaalisen tuen hakemista muilta."
+  },
+  {
+    "question": "Mitä mindfulness on selviytymisessä?",
+    "options": [
+      "Että ei ajattele",
+      "Läsnä olemista tässä hetkessä ilman arvostelua",
+      "Vain meditaatiota",
+      "Uskonnollinen harjoitus"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness tarkoittaa tietoista läsnäoloa tässä hetkessä ilman arvostelua."
+  },
+  {
+    "question": "Miksi uni on tärkeää selviytymiselle?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Keho ja mieli palautuvat",
+      "Silloin ei tarvitse ajatella",
+      "Ongelmien välttämiseksi"
+    ],
+    "correct": 1,
+    "explanation": "Hyvä uni on olennaista, jotta keho ja mieli palautuvat ja pystyvät käsittelemään stressiä paremmin."
+  },
+  {
+    "question": "Mitä on välttelyyn perustuva selviytyminen?",
+    "options": [
+      "Terve strategia",
+      "Ongelman kohtaamisen välttäminen",
+      "Paras ratkaisu",
+      "Taukojen pitäminen"
+    ],
+    "correct": 1,
+    "explanation": "Välttelyyn perustuva selviytyminen tarkoittaa ongelman kohtaamisen välttämistä, mikä usein pahentaa tilannetta."
+  },
+  {
+    "question": "Miten päiväkirjan kirjoittaminen voi auttaa selviytymisessä?",
+    "options": [
+      "Siitä ei ole apua",
+      "Se auttaa jäsentämään ajatuksia ja tunteita",
+      "Se lisää stressiä",
+      "Vain kirjailijoille"
+    ],
+    "correct": 1,
+    "explanation": "Päiväkirjan kirjoittaminen auttaa käsittelemään ajatuksia ja tunteita ja tuo selkeyttä vaikeisiin tilanteisiin."
+  },
+  {
+    "question": "Mitä on adaptiivinen selviytyminen?",
+    "options": [
+      "Luovuttamista",
+      "Strategioita, jotka vähentävät stressiä tehokkaasti",
+      "Tunteiden sivuuttamista",
+      "Kaikkien ongelmien välttämistä"
+    ],
+    "correct": 1,
+    "explanation": "Adaptiivinen selviytyminen tarkoittaa strategioita, jotka vähentävät stressiä tehokkaasti ja edistävät hyvinvointia."
+  },
+  {
+    "question": "Mitä on maladaptiivinen selviytyminen?",
+    "options": [
+      "Terveitä strategioita",
+      "Strategioita, jotka tuovat lyhytaikaista helpotusta mutta pitkäaikaisia ongelmia",
+      "Tehokasta ongelmanratkaisua",
+      "Avun hakemista"
+    ],
+    "correct": 1,
+    "explanation": "Maladaptiivinen selviytyminen tuo lyhytaikaista helpotusta, mutta voi johtaa pitkäaikaisiin ongelmiin."
+  },
+  {
+    "question": "Miksi itsestä huolehtiminen on tärkeää selviytymisessä?",
+    "options": [
+      "Se on itsekästä",
+      "Se rakentaa resilienssiä ja voimavaroja",
+      "Se ei ole tärkeää",
+      "Vain heikoille"
+    ],
+    "correct": 1,
+    "explanation": "Itsestä huolehtiminen rakentaa resilienssiä ja antaa sinulle voimavaroja kohdata haasteita."
+  },
+  {
+    "question": "Mitä on kognitiivinen uudelleenmuotoilu?",
+    "options": [
+      "Ajatusten sivuuttamista",
+      "Kielteisten ajatusmallien muuttamista realistisemmiksi",
+      "Positiivista ajattelua koko ajan",
+      "Ajattelemisen välttämistä"
+    ],
+    "correct": 1,
+    "explanation": "Kognitiivinen uudelleenmuotoilu tarkoittaa haitallisten ajatusmallien tunnistamista ja muuttamista."
+  },
+  {
+    "question": "Miten musiikki voi auttaa selviytymisessä?",
+    "options": [
+      "Siitä ei ole apua",
+      "Se voi säädellä tunteita ja vähentää stressiä",
+      "Vain muusikoille",
+      "Se vain vie ajatukset pois"
+    ],
+    "correct": 1,
+    "explanation": "Musiikki voi vaikuttaa mielialaan, auttaa tunteiden säätelyssä ja olla tehokas stressiä vähentävä toiminta."
+  },
+  {
+    "question": "Mitä on aktiivinen selviytyminen?",
+    "options": [
+      "Odottaa, että ongelma ratkeaa itsestään",
+      "Konkreettisten askelten ottamista tilanteen käsittelemiseksi",
+      "Tilanteen sivuuttamista",
+      "Valittamista"
+    ],
+    "correct": 1,
+    "explanation": "Aktiivinen selviytyminen tarkoittaa konkreettisia, tavoitteellisia toimia tilanteen käsittelemiseksi."
+  },
+  {
+    "question": "Miksi rajojen asettaminen on tärkeää selviytymisessä?",
+    "options": [
+      "Se on epäkohteliasta",
+      "Se suojaa mielenterveyttäsi ja energiaasi",
+      "Se ei ole tärkeää",
+      "Vain hankalille ihmisille"
+    ],
+    "correct": 1,
+    "explanation": "Rajojen asettaminen suojaa mielenterveyttäsi ja ehkäisee uupumusta."
+  },
+  {
+    "question": "Mitä ovat selviytymisen voimavarat?",
+    "options": [
+      "Vain rahaa",
+      "Sisäisiä ja ulkoisia voimavaroja, jotka auttavat sinua selviytymään stressistä",
+      "Vain ammattilaisapu",
+      "Materiaalista omaisuutta"
+    ],
+    "correct": 1,
+    "explanation": "Selviytymisen voimavarat sisältävät sisäisiä vahvuuksia, sosiaalista tukea, taitoja ja ulkoisia resursseja."
+  },
+  {
+    "question": "Miten ruokavalio vaikuttaa selviytymiseen?",
+    "options": [
+      "Ei mitään yhteyttä",
+      "Hyvä ravitsemus tukee mielenterveyttä ja stressinsietokykyä",
+      "Vain fyysistä terveyttä varten",
+      "Ruokavaliolla ei ole merkitystä"
+    ],
+    "correct": 1,
+    "explanation": "Hyvä ravitsemus antaa keholle ja aivoille ne voimavarat, joita ne tarvitsevat stressin käsittelyyn."
+  },
+  {
+    "question": "Mikä merkitys rutiineilla on selviytymisessä?",
+    "options": [
+      "Rutiinit ovat tylsiä",
+      "Ne tuovat ennakoitavuutta ja vähentävät stressiä",
+      "Ne eivät ole tärkeitä",
+      "Vain lapsille"
+    ],
+    "correct": 1,
+    "explanation": "Rutiinit tuovat rakennetta ja ennakoitavuutta, mikä voi vähentää stressiä ja ahdistusta."
+  },
+  {
+    "question": "Miten luovat aktiviteetit voivat auttaa selviytymisessä?",
+    "options": [
+      "Niistä ei ole apua",
+      "Ne antavat tunteille kanavan ja edistävät flow-tilaa",
+      "Vain taiteilijoille",
+      "Ne ovat ajanhukkaa"
+    ],
+    "correct": 1,
+    "explanation": "Luovat aktiviteetit voivat tarjota tunteille purkukanavan ja edistää flow-tilaa sekä hyvinvointia."
+  },
+  {
+    "question": "Mikä on huumorin merkitys selviytymisessä?",
+    "options": [
+      "Se on epäasiallista",
+      "Huumori voi keventää stressiä ja antaa perspektiiviä",
+      "Se on sopimatonta",
+      "Vain koomikoille"
+    ],
+    "correct": 1,
+    "explanation": "Huumori voi vähentää stressiä, tuoda perspektiiviä ja vahvistaa sosiaalisia suhteita."
+  },
+  {
+    "question": "Miksi stressin laukaisevien tekijöiden tunnistaminen on tärkeää?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Se auttaa sinua valmistautumaan ja suunnittelemaan selviytymistä",
+      "Se lisää stressiä",
+      "Vain terapeuteille"
+    ],
+    "correct": 1,
+    "explanation": "Kun tunnet stressin laukaisijat, voit valmistautua ja valita sopivia selviytymiskeinoja."
+  },
+  {
+    "question": "Mitä on progressiivinen lihasrentoutus?",
+    "options": [
+      "Intensiivistä harjoittelua",
+      "Tekniikka, jossa lihasryhmiä jännitetään ja rentoutetaan järjestelmällisesti",
+      "Vain hierontaa",
+      "Nukkumista"
+    ],
+    "correct": 1,
+    "explanation": "Progressiivinen lihasrentoutus on tekniikka, jossa lihasryhmiä jännitetään ja rentoutetaan järjestelmällisesti fyysisen jännityksen vähentämiseksi."
+  },
+  {
+    "question": "Miten luonto voi auttaa selviytymisessä?",
+    "options": [
+      "Luonnosta ei ole apua",
+      "Luonnossa vietetty aika vähentää stressiä ja parantaa mielialaa",
+      "Vain ulkoilmaihmisille",
+      "Se on vaarallista"
+    ],
+    "correct": 1,
+    "explanation": "Tutkimukset osoittavat, että luonnossa vietetty aika vähentää stressihormoneja ja parantaa mielenterveyttä."
+  },
+  {
+    "question": "Mitä on hyväksyntään perustuva selviytyminen?",
+    "options": [
+      "Luovuttamista",
+      "Sen hyväksymistä, mitä et voi muuttaa, ja keskittymistä siihen, mihin voit vaikuttaa",
+      "Kaiken pitämistä hyvänä",
+      "Välinpitämättömyyttä"
+    ],
+    "correct": 1,
+    "explanation": "Hyväksyntään perustuva selviytyminen tarkoittaa vaikeiden tunteiden ja sellaisten tilanteiden hyväksymistä, joita et voi muuttaa."
+  },
+  {
+    "question": "Miksi tauot ovat tärkeitä selviytymisessä?",
+    "options": [
+      "Ne eivät ole tärkeitä",
+      "Ne ehkäisevät uupumusta ja palauttavat energiaa",
+      "Ne ovat heikkouden merkki",
+      "Vain laiskoille ihmisille"
+    ],
+    "correct": 1,
+    "explanation": "Säännölliset tauot ehkäisevät uupumusta ja auttavat ylläpitämään mielen selkeyttä."
+  },
+  {
+    "question": "Mitä on itsestä huolehtiminen kriisitilanteissa?",
+    "options": [
+      "Kriisin sivuuttamista",
+      "Perustoimia, joilla pidät huolta itsestäsi stressin aikana",
+      "Itsekkyyttä",
+      "Luksusta"
+    ],
+    "correct": 1,
+    "explanation": "Itsestä huolehtiminen kriiseissä tarkoittaa perustoimia, kuten unta, ruokaa ja sosiaalista tukea."
+  },
+  {
+    "question": "Miten visualisointi voi auttaa selviytymisessä?",
+    "options": [
+      "Siitä ei ole apua",
+      "Se voi vähentää ahdistusta ja valmistaa sinua henkisesti",
+      "Vain urheilijoille",
+      "Se on epärealistista"
+    ],
+    "correct": 1,
+    "explanation": "Visualisointi voi auttaa sinua tuntemaan olosi valmistautuneemmaksi ja vähentää ahdistusta ennen haastavia tilanteita."
+  },
+  {
+    "question": "Mikä on stressin ja haasteen ero?",
+    "options": [
+      "Ei mitään eroa",
+      "Haasteet voivat motivoida, kun taas stressi kuormittaa liikaa",
+      "Haaste on pahempi",
+      "Stressi on aina huonoa"
+    ],
+    "correct": 1,
+    "explanation": "Haasteet voivat olla motivoivia ja edistää kasvua, kun taas stressi tuntuu usein ylivoimaiselta."
+  },
+  {
+    "question": "Miksi edistymisen juhlistaminen on tärkeää?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Se motivoi ja vahvistaa itseluottamusta",
+      "Se on kehuskelua",
+      "Vain lapsille"
+    ],
+    "correct": 1,
+    "explanation": "Edistymisen tunnistaminen vahvistaa motivaatiota ja lisää uskoa omaan selviytymiskykyyn."
+  },
+  {
+    "question": "Mikä merkitys näkökulman ottamisella on selviytymisessä?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Se voi auttaa näkemään tilanteen uusilla tavoilla",
+      "Se on tunteiden sivuuttamista",
+      "Vain filosofeille"
+    ],
+    "correct": 1,
+    "explanation": "Näkökulman ottaminen voi auttaa löytämään uusia ratkaisuja ja vähentämään tunteiden voimakkuutta."
+  },
+  {
+    "question": "Miten kiitollisuus voi auttaa selviytymisessä?",
+    "options": [
+      "Siitä ei ole apua",
+      "Se siirtää huomion myönteisiin puoliin",
+      "Se on naiivia",
+      "Vain optimisteille"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus voi siirtää huomion ongelmista voimavaroihin ja elämän myönteisiin puoliin."
+  },
+  {
+    "question": "Mitä on suunnitelmallinen ongelmanratkaisu?",
+    "options": [
+      "Huolehtimista",
+      "Järjestelmällinen tapa ratkaista ongelmia",
+      "Ratkaisun odottamista",
+      "Ongelman välttämistä"
+    ],
+    "correct": 1,
+    "explanation": "Suunnitelmallinen ongelmanratkaisu on järjestelmällinen lähestymistapa, jossa tunnistat ongelman, arvioit vaihtoehtoja ja valitset ratkaisun."
+  },
+  {
+    "question": "Miksi joustavuus on tärkeää selviytymisessä?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Eri tilanteet vaativat erilaisia strategioita",
+      "Pitäisi aina tehdä samoin",
+      "Joustavuus on heikkoutta"
+    ],
+    "correct": 1,
+    "explanation": "Joustavuus auttaa mukauttamaan selviytymisstrategioita eri tilanteisiin ja tarpeisiin."
+  },
+  {
+    "question": "Mitä on sosiaalinen vertailu selviytymisessä?",
+    "options": [
+      "Aina hyödyllistä",
+      "Se voi olla haitallista, jos se johtaa kielteiseen itsearviointiin",
+      "Paras strategia",
+      "Merkityksetöntä"
+    ],
+    "correct": 1,
+    "explanation": "Sosiaalinen vertailu voi olla haitallista, jos se johtaa riittämättömyyden tunteeseen."
+  },
+  {
+    "question": "Miten maadoittumistekniikat voivat auttaa?",
+    "options": [
+      "Niistä ei ole apua",
+      "Ne tuovat sinut takaisin nykyhetkeen ja vähentävät ahdistusta",
+      "Vain vakaviin tapauksiin",
+      "Ne ovat monimutkaisia"
+    ],
+    "correct": 1,
+    "explanation": "Maadoittumistekniikat hyödyntävät aisteja, jotta palaat nykyhetkeen ja ahdistus vähenee."
+  },
+  {
+    "question": "Mitä on selviytymisusko?",
+    "options": [
+      "Sokeaa optimismia",
+      "Usko omaan kykyyn selviytyä haasteista",
+      "Uskomus, että kaikki menee hyvin",
+      "Epärealistisia odotuksia"
+    ],
+    "correct": 1,
+    "explanation": "Selviytymisusko tarkoittaa uskoa siihen, että sinulla on kyky kohdata haasteita ja vaikuttaa lopputulokseen."
+  },
+  {
+    "question": "Miksi on tärkeää tuntea omat rajansa?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Se ehkäisee uupumusta ja ylikuormittumista",
+      "Rajat ovat heikkoja varten",
+      "Itsensä pitäisi aina pakottaa"
+    ],
+    "correct": 1,
+    "explanation": "Omien rajojen tunteminen auttaa sinua huomaamaan, milloin tarvitset taukoa tai milloin on hyvä hakea apua."
+  },
+  {
+    "question": "Mikä on toivon rooli selviytymisessä?",
+    "options": [
+      "Toivo on naiivia",
+      "Toivo antaa motivaatiota ja sitkeyttä",
+      "Toivo on epärealistista",
+      "Vain optimisteille"
+    ],
+    "correct": 1,
+    "explanation": "Toivo antaa motivaatiota jatkaa ja uskoa siihen, että asiat voivat muuttua paremmiksi."
+  },
+  {
+    "question": "Miten sisäinen puhe vaikuttaa selviytymiseen?",
+    "options": [
+      "Ei mitenkään",
+      "Kielteinen sisäinen puhe voi lisätä stressiä, kun taas myönteinen tukee selviytymistä",
+      "Sisäinen puhe on outoa",
+      "Vain lapsille"
+    ],
+    "correct": 1,
+    "explanation": "Se, miten puhut itsellesi, vaikuttaa siihen, miten käsittelet stressiä ja haasteita."
+  },
+  {
+    "question": "Mikä merkitys merkityksellisyydellä on selviytymisessä?",
+    "options": [
+      "Merkityksellisyydellä ei ole väliä",
+      "Merkityksen löytäminen voi auttaa vaikeiden aikojen yli",
+      "Merkitys on pelkkää filosofiaa",
+      "Ei käytännöllistä"
+    ],
+    "correct": 1,
+    "explanation": "Merkityksen löytäminen vaikeista kokemuksista voi vahvistaa resilienssiä ja edistää kasvua."
+  },
+  {
+    "question": "Miksi tunteiden ilmaiseminen on tärkeää?",
+    "options": [
+      "Se on heikkoutta",
+      "Se edistää tunteiden käsittelyä ja hyvinvointia",
+      "Tunteet pitäisi tukahduttaa",
+      "Vain herkille ihmisille"
+    ],
+    "correct": 1,
+    "explanation": "Tunteiden ilmaiseminen terveillä tavoilla edistää tunteiden käsittelyä ja mielenterveyttä."
+  },
+  {
+    "question": "Mikä on ystävien rooli selviytymisessä?",
+    "options": [
+      "Ystävät eivät ole tärkeitä",
+      "He antavat tukea, näkökulmaa ja käytännön apua",
+      "Ystävät lisäävät stressiä",
+      "Pitäisi pärjätä itse"
+    ],
+    "correct": 1,
+    "explanation": "Ystävät voivat tarjota emotionaalista tukea, uusia näkökulmia ja käytännön apua vaikeina aikoina."
+  },
+  {
+    "question": "Miten rakenne voi auttaa selviytymisessä?",
+    "options": [
+      "Rakenne rajoittaa",
+      "Se tuo ennakoitavuutta ja hallinnan tunnetta",
+      "Rakenne lisää stressiä",
+      "Vain kontrollifriikeille"
+    ],
+    "correct": 1,
+    "explanation": "Rakenne ja rutiinit luovat hallinnan ja ennakoitavuuden tunnetta, mikä voi vähentää stressiä."
+  },
+  {
+    "question": "Mitä on posttraumaattinen kasvu?",
+    "options": [
+      "Ongelma",
+      "Myönteinen psykologinen muutos vaikeista kokemuksista selviytymisen jälkeen",
+      "Mahdotonta",
+      "Vain joillekin"
+    ],
+    "correct": 1,
+    "explanation": "Posttraumaattinen kasvu tarkoittaa myönteistä henkilökohtaista kehitystä, joka voi syntyä vakavista haasteista selviytymisen myötä."
+  },
+  {
+    "question": "Miksi lepo on osa selviytymistä?",
+    "options": [
+      "Lepo on laiskuutta",
+      "Keho ja mieli tarvitsevat lepoa toimiakseen optimaalisesti",
+      "Lepo ei ole tärkeää",
+      "Pitäisi aina olla aktiivinen"
+    ],
+    "correct": 1,
+    "explanation": "Lepo on välttämätöntä, jotta keho ja mieli voivat palautua ja käsitellä stressiä tehokkaasti."
+  },
+  {
+    "question": "Mitä on selviytymisjoustavuus?",
+    "options": [
+      "Aina saman strategian käyttäminen",
+      "Kyky mukauttaa strategioita tilanteen mukaan",
+      "Nopea luovuttaminen",
+      "Ei mitään erityistä merkitystä"
+    ],
+    "correct": 1,
+    "explanation": "Selviytymisjoustavuus on kyky valita ja mukauttaa strategioita sen mukaan, mitä tilanne vaatii."
+  }
+]

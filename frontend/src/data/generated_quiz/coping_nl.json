@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Wat is coping?",
+    "options": [
+      "Problemen vermijden",
+      "Strategieën om met uitdagingen om te gaan",
+      "Altijd positief zijn",
+      "Geen stress voelen"
+    ],
+    "correct": 1,
+    "explanation": "Coping zijn strategieën en methoden die we gebruiken om met uitdagingen en stress om te gaan."
+  },
+  {
+    "question": "Wat is een gezonde copingstrategie?",
+    "options": [
+      "Gevoelens onderdrukken",
+      "Praten met iemand die je vertrouwt",
+      "Het probleem negeren",
+      "Je isoleren"
+    ],
+    "correct": 1,
+    "explanation": "Praten met iemand die je vertrouwt is een gezonde manier om met moeilijke situaties om te gaan."
+  },
+  {
+    "question": "Wat is een ongezonde copingstrategie?",
+    "options": [
+      "Lichaamsbeweging",
+      "Overmatig alcoholgebruik",
+      "Meditatie",
+      "Slaap"
+    ],
+    "correct": 1,
+    "explanation": "Overmatig alcoholgebruik is een ongezonde copingstrategie die problemen kan verergeren."
+  },
+  {
+    "question": "Waarom is ademhaling belangrijk bij coping?",
+    "options": [
+      "Het is niet belangrijk",
+      "Het kalmeert het zenuwstelsel",
+      "Het verhoogt stress",
+      "Alleen voor yoga"
+    ],
+    "correct": 1,
+    "explanation": "Diep ademhalen activeert de ontspanningsrespons van het lichaam en kalmeert het zenuwstelsel."
+  },
+  {
+    "question": "Wat betekent probleemgerichte coping?",
+    "options": [
+      "Je op het probleem richten zonder het op te lossen",
+      "Actief proberen de situatie op te lossen of te veranderen",
+      "Het probleem negeren",
+      "Bij anderen klagen"
+    ],
+    "correct": 1,
+    "explanation": "Probleemgerichte coping gaat over actief werken aan het oplossen of veranderen van de situatie."
+  },
+  {
+    "question": "Wat is emotiegerichte coping?",
+    "options": [
+      "Gevoelens onderdrukken",
+      "Omgaan met de emotionele reacties op stress",
+      "Boos worden",
+      "De hele tijd huilen"
+    ],
+    "correct": 1,
+    "explanation": "Emotiegerichte coping gaat over het reguleren en hanteren van de gevoelens die ontstaan."
+  },
+  {
+    "question": "Kan lichaamsbeweging helpen bij coping?",
+    "options": [
+      "Nee",
+      "Ja, het maakt endorfines vrij",
+      "Alleen bij lichamelijke problemen",
+      "Het maakt het erger"
+    ],
+    "correct": 1,
+    "explanation": "Lichaamsbeweging maakt endorfines vrij die de stemming verbeteren en stress verminderen."
+  },
+  {
+    "question": "Wat is sociale steun bij coping?",
+    "options": [
+      "Alleen zijn",
+      "Hulp en steun zoeken bij anderen",
+      "Sociale media",
+      "Eerst anderen helpen"
+    ],
+    "correct": 1,
+    "explanation": "Sociale steun houdt in dat je hulp, advies of emotionele steun zoekt bij anderen."
+  },
+  {
+    "question": "Wat is mindfulness bij coping?",
+    "options": [
+      "Niet denken",
+      "In het moment aanwezig zijn zonder te oordelen",
+      "Alleen meditatie",
+      "Religieuze praktijk"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness gaat over bewust in het moment aanwezig zijn zonder te oordelen."
+  },
+  {
+    "question": "Waarom is slaap belangrijk voor coping?",
+    "options": [
+      "Het is niet belangrijk",
+      "Lichaam en geest herstellen zich",
+      "Dan hoef je niet te denken",
+      "Om problemen te vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Goede slaap is essentieel zodat lichaam en geest kunnen herstellen en beter met stress om kunnen gaan."
+  },
+  {
+    "question": "Wat is vermijdende coping?",
+    "options": [
+      "Een gezonde strategie",
+      "Het probleem vermijden in plaats van het aan te gaan",
+      "De beste oplossing",
+      "Pauzes nemen"
+    ],
+    "correct": 1,
+    "explanation": "Vermijdende coping is het vermijden van het probleem in plaats van het aan te gaan, wat de situatie vaak verergert."
+  },
+  {
+    "question": "Hoe kan dagboekschrijven helpen bij coping?",
+    "options": [
+      "Het helpt niet",
+      "Het helpt je gedachten en gevoelens te verwerken",
+      "Het verhoogt stress",
+      "Alleen voor schrijvers"
+    ],
+    "correct": 1,
+    "explanation": "Dagboekschrijven helpt om gedachten en gevoelens te verwerken en geeft helderheid in moeilijke situaties."
+  },
+  {
+    "question": "Wat is adaptieve coping?",
+    "options": [
+      "Opgeven",
+      "Strategieën die stress effectief verminderen",
+      "Gevoelens negeren",
+      "Alle problemen vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Adaptieve coping zijn strategieën die stress effectief verminderen en het welbevinden bevorderen."
+  },
+  {
+    "question": "Wat is maladaptieve coping?",
+    "options": [
+      "Gezonde strategieën",
+      "Strategieën die op korte termijn verlichting geven maar op lange termijn problemen veroorzaken",
+      "Effectieve probleemoplossing",
+      "Hulp zoeken"
+    ],
+    "correct": 1,
+    "explanation": "Maladaptieve coping geeft op korte termijn verlichting, maar kan op lange termijn tot problemen leiden."
+  },
+  {
+    "question": "Waarom is zelfzorg belangrijk bij coping?",
+    "options": [
+      "Het is egoïstisch",
+      "Het bouwt veerkracht en hulpbronnen op",
+      "Het is niet belangrijk",
+      "Alleen voor zwakkeren"
+    ],
+    "correct": 1,
+    "explanation": "Zelfzorg bouwt veerkracht op en geeft je hulpbronnen om met uitdagingen om te gaan."
+  },
+  {
+    "question": "Wat is cognitieve herstructurering?",
+    "options": [
+      "Gedachten negeren",
+      "Negatieve denkpatronen veranderen naar meer realistische",
+      "Altijd positief denken",
+      "Vermijden om te denken"
+    ],
+    "correct": 1,
+    "explanation": "Cognitieve herstructurering gaat over het herkennen en veranderen van niet-helpende denkpatronen."
+  },
+  {
+    "question": "Hoe kan muziek helpen bij coping?",
+    "options": [
+      "Het helpt niet",
+      "Het kan emoties reguleren en stress verminderen",
+      "Alleen voor muzikanten",
+      "Het leidt alleen maar af"
+    ],
+    "correct": 1,
+    "explanation": "Muziek kan je stemming beïnvloeden, emoties reguleren en een effectieve activiteit zijn om stress te verminderen."
+  },
+  {
+    "question": "Wat is actieve coping?",
+    "options": [
+      "Wachten tot het probleem zichzelf oplost",
+      "Concrete stappen zetten om met de situatie om te gaan",
+      "De situatie negeren",
+      "Klagen"
+    ],
+    "correct": 1,
+    "explanation": "Actieve coping houdt in dat je concrete, doelgerichte acties onderneemt om met de situatie om te gaan."
+  },
+  {
+    "question": "Waarom is grenzen stellen belangrijk voor coping?",
+    "options": [
+      "Het is onbeleefd",
+      "Het beschermt je mentale gezondheid en energie",
+      "Het is niet belangrijk",
+      "Alleen voor moeilijke mensen"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen stellen beschermt je mentale gezondheid en helpt burn-out te voorkomen."
+  },
+  {
+    "question": "Wat zijn copingbronnen?",
+    "options": [
+      "Alleen geld",
+      "Interne en externe hulpbronnen die je helpen met stress om te gaan",
+      "Alleen professionele hulp",
+      "Materiële dingen"
+    ],
+    "correct": 1,
+    "explanation": "Copingbronnen omvatten innerlijke kracht, sociale steun, vaardigheden en externe hulpbronnen."
+  },
+  {
+    "question": "Hoe beïnvloedt voeding coping?",
+    "options": [
+      "Geen verband",
+      "Goede voeding ondersteunt de mentale gezondheid en stresstolerantie",
+      "Alleen voor de lichamelijke gezondheid",
+      "Voeding is irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Goede voeding geeft het lichaam en de hersenen de hulpbronnen die ze nodig hebben om met stress om te gaan."
+  },
+  {
+    "question": "Wat is het belang van routines bij coping?",
+    "options": [
+      "Routines zijn saai",
+      "Ze geven voorspelbaarheid en verminderen stress",
+      "Ze zijn niet belangrijk",
+      "Alleen voor kinderen"
+    ],
+    "correct": 1,
+    "explanation": "Routines geven structuur en voorspelbaarheid, wat stress en angst kan verminderen."
+  },
+  {
+    "question": "Hoe kunnen creatieve activiteiten helpen bij coping?",
+    "options": [
+      "Ze helpen niet",
+      "Ze bieden een uitlaatklep voor gevoelens en bevorderen flow",
+      "Alleen voor kunstenaars",
+      "Ze zijn tijdverspilling"
+    ],
+    "correct": 1,
+    "explanation": "Creatieve activiteiten kunnen emotionele ontlading geven en een staat van flow en welbevinden bevorderen."
+  },
+  {
+    "question": "Wat is het belang van humor bij coping?",
+    "options": [
+      "Het is niet serieus",
+      "Humor kan stress verlichten en perspectief bieden",
+      "Het is ongepast",
+      "Alleen voor komieken"
+    ],
+    "correct": 1,
+    "explanation": "Humor kan stress verminderen, perspectief bieden en sociale banden versterken."
+  },
+  {
+    "question": "Waarom is het belangrijk om stressprikkels te identificeren?",
+    "options": [
+      "Het is niet belangrijk",
+      "Het helpt je je voor te bereiden en coping te plannen",
+      "Het verhoogt stress",
+      "Alleen voor therapeuten"
+    ],
+    "correct": 1,
+    "explanation": "Weten wat jouw stressprikkels zijn helpt je om je voor te bereiden en passende copingstrategieën te kiezen."
+  },
+  {
+    "question": "Wat is progressieve spierontspanning?",
+    "options": [
+      "Intensieve training",
+      "Een techniek waarbij je spiergroepen systematisch aanspant en ontspant",
+      "Alleen massage",
+      "Slapen"
+    ],
+    "correct": 1,
+    "explanation": "Progressieve spierontspanning is een techniek waarbij je spiergroepen systematisch aanspant en ontspant om lichamelijke spanning te verminderen."
+  },
+  {
+    "question": "Hoe kan de natuur helpen bij coping?",
+    "options": [
+      "De natuur helpt niet",
+      "Tijd in de natuur vermindert stress en verbetert je stemming",
+      "Alleen voor buitenmensen",
+      "Het is gevaarlijk"
+    ],
+    "correct": 1,
+    "explanation": "Onderzoek laat zien dat tijd in de natuur stresshormonen verlaagt en de mentale gezondheid verbetert."
+  },
+  {
+    "question": "Wat is acceptatiegerichte coping?",
+    "options": [
+      "Opgeven",
+      "Accepteren wat je niet kunt veranderen en je richten op wat je wel kunt",
+      "Alles leuk vinden",
+      "Het je niet aantrekken"
+    ],
+    "correct": 1,
+    "explanation": "Acceptatiegerichte coping houdt in dat je moeilijke gevoelens en situaties accepteert die je niet kunt veranderen."
+  },
+  {
+    "question": "Waarom zijn pauzes belangrijk voor coping?",
+    "options": [
+      "Ze zijn niet belangrijk",
+      "Ze voorkomen burn-out en herstellen je energie",
+      "Ze zijn een teken van zwakte",
+      "Alleen voor luie mensen"
+    ],
+    "correct": 1,
+    "explanation": "Regelmatige pauzes helpen burn-out te voorkomen en je mentale helderheid te behouden."
+  },
+  {
+    "question": "Wat is zelfzorg in crisissituaties?",
+    "options": [
+      "De crisis negeren",
+      "Basisacties om goed voor jezelf te zorgen onder stress",
+      "Egoïstisch zijn",
+      "Luxe"
+    ],
+    "correct": 1,
+    "explanation": "Zelfzorg in crisissituaties omvat basisacties zoals slapen, eten en sociale steun."
+  },
+  {
+    "question": "Hoe kan visualisatie helpen bij coping?",
+    "options": [
+      "Het helpt niet",
+      "Het kan angst verminderen en je mentaal voorbereiden",
+      "Alleen voor atleten",
+      "Het is onrealistisch"
+    ],
+    "correct": 1,
+    "explanation": "Visualisatie kan je helpen je beter voorbereid te voelen en angst te verminderen voor uitdagende situaties."
+  },
+  {
+    "question": "Wat is het verschil tussen stress en een uitdaging?",
+    "options": [
+      "Geen verschil",
+      "Uitdagingen kunnen motiverend zijn, terwijl stress overweldigt",
+      "Een uitdaging is erger",
+      "Stress is altijd slecht"
+    ],
+    "correct": 1,
+    "explanation": "Uitdagingen kunnen motiverend zijn en groei bevorderen, terwijl stress vaak overweldigend aanvoelt."
+  },
+  {
+    "question": "Waarom is het belangrijk om vooruitgang te vieren?",
+    "options": [
+      "Het is niet belangrijk",
+      "Het motiveert en vergroot het zelfvertrouwen",
+      "Het is opscheppen",
+      "Alleen voor kinderen"
+    ],
+    "correct": 1,
+    "explanation": "Vooruitgang erkennen versterkt de motivatie en het geloof in je eigen copingvaardigheden."
+  },
+  {
+    "question": "Wat is het belang van perspectief nemen bij coping?",
+    "options": [
+      "Het is niet belangrijk",
+      "Het kan je helpen de situatie op nieuwe manieren te bekijken",
+      "Het is je gevoelens negeren",
+      "Alleen voor filosofen"
+    ],
+    "correct": 1,
+    "explanation": "Perspectief nemen kan je helpen nieuwe oplossingen te vinden en de emotionele intensiteit te verminderen."
+  },
+  {
+    "question": "Hoe kan dankbaarheid helpen bij coping?",
+    "options": [
+      "Het helpt niet",
+      "Het verlegt de focus naar positieve aspecten",
+      "Het is naïef",
+      "Alleen voor optimisten"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid kan de focus verleggen van problemen naar hulpbronnen en positieve aspecten in het leven."
+  },
+  {
+    "question": "Wat is geplande probleemoplossing?",
+    "options": [
+      "Je zorgen maken",
+      "Een systematische aanpak om problemen op te lossen",
+      "Wachten op de oplossing",
+      "Het probleem vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Geplande probleemoplossing is een systematische aanpak waarbij je het probleem identificeert, alternatieven afweegt en een oplossing kiest."
+  },
+  {
+    "question": "Waarom is flexibiliteit belangrijk bij coping?",
+    "options": [
+      "Het is niet belangrijk",
+      "Verschillende situaties vragen om verschillende strategieën",
+      "Je moet altijd hetzelfde doen",
+      "Flexibiliteit is zwakte"
+    ],
+    "correct": 1,
+    "explanation": "Flexibiliteit maakt het mogelijk copingstrategieën aan te passen aan verschillende situaties en behoeften."
+  },
+  {
+    "question": "Wat is sociale vergelijking bij coping?",
+    "options": [
+      "Altijd nuttig",
+      "Kan schadelijk zijn wanneer het leidt tot een negatieve zelfbeoordeling",
+      "De beste strategie",
+      "Irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Sociale vergelijking kan schadelijk zijn wanneer het ertoe leidt dat je je ontoereikend voelt."
+  },
+  {
+    "question": "Hoe kunnen groundingtechnieken helpen?",
+    "options": [
+      "Ze helpen niet",
+      "Ze brengen je terug naar het hier-en-nu en verminderen angst",
+      "Alleen voor ernstige gevallen",
+      "Ze zijn ingewikkeld"
+    ],
+    "correct": 1,
+    "explanation": "Groundingtechnieken gebruiken de zintuigen om je terug te brengen naar het hier-en-nu en angst te verminderen."
+  },
+  {
+    "question": "Wat is copingzelfvertrouwen?",
+    "options": [
+      "Blind optimisme",
+      "Geloof in je eigen vermogen om met uitdagingen om te gaan",
+      "Geloven dat alles goed komt",
+      "Onrealistische verwachtingen"
+    ],
+    "correct": 1,
+    "explanation": "Copingzelfvertrouwen is het geloof dat je het vermogen hebt om met uitdagingen om te gaan en invloed uit te oefenen op de uitkomst."
+  },
+  {
+    "question": "Waarom is het belangrijk om je eigen grenzen te kennen?",
+    "options": [
+      "Het is niet belangrijk",
+      "Het voorkomt burn-out en overweldiging",
+      "Grenzen zijn voor zwakkeren",
+      "Je moet jezelf altijd pushen"
+    ],
+    "correct": 1,
+    "explanation": "Je eigen grenzen kennen helpt je te weten wanneer je een pauze nodig hebt of hulp moet zoeken."
+  },
+  {
+    "question": "Wat is de rol van hoop bij coping?",
+    "options": [
+      "Hoop is naïef",
+      "Hoop geeft motivatie en doorzettingsvermogen",
+      "Hoop is onrealistisch",
+      "Alleen voor optimisten"
+    ],
+    "correct": 1,
+    "explanation": "Hoop geeft motivatie om door te gaan en te geloven dat het beter kan worden."
+  },
+  {
+    "question": "Hoe beïnvloedt zelfspraak coping?",
+    "options": [
+      "Geen invloed",
+      "Negatieve zelfspraak kan stress verhogen, terwijl positieve zelfspraak coping ondersteunt",
+      "Zelfspraak is raar",
+      "Alleen voor kinderen"
+    ],
+    "correct": 1,
+    "explanation": "Hoe je tegen jezelf praat beïnvloedt hoe je met stress en uitdagingen omgaat."
+  },
+  {
+    "question": "Wat is het belang van betekenis bij coping?",
+    "options": [
+      "Betekenis is irrelevant",
+      "Betekenis vinden kan je door moeilijke tijden helpen",
+      "Betekenis is alleen filosofie",
+      "Niet praktisch"
+    ],
+    "correct": 1,
+    "explanation": "Betekenis vinden in moeilijke ervaringen kan veerkracht versterken en groei bevorderen."
+  },
+  {
+    "question": "Waarom is het belangrijk om gevoelens te uiten?",
+    "options": [
+      "Het is zwakte",
+      "Het bevordert emotionele verwerking en gezondheid",
+      "Gevoelens moeten onderdrukt worden",
+      "Alleen voor gevoelige mensen"
+    ],
+    "correct": 1,
+    "explanation": "Gevoelens op een gezonde manier uiten bevordert emotionele verwerking en mentale gezondheid."
+  },
+  {
+    "question": "Wat zijn de rollen van vrienden bij coping?",
+    "options": [
+      "Vrienden zijn niet belangrijk",
+      "Ze bieden steun, perspectief en praktische hulp",
+      "Vrienden verhogen stress",
+      "Je moet het zelf redden"
+    ],
+    "correct": 1,
+    "explanation": "Vrienden kunnen emotionele steun geven, nieuwe perspectieven bieden en praktische hulp in moeilijke tijden."
+  },
+  {
+    "question": "Hoe kan structuur helpen bij coping?",
+    "options": [
+      "Structuur is beperkend",
+      "Het geeft voorspelbaarheid en controle",
+      "Structuur verhoogt stress",
+      "Alleen voor controlfreaks"
+    ],
+    "correct": 1,
+    "explanation": "Structuur en routines geven een gevoel van controle en voorspelbaarheid, wat stress kan verminderen."
+  },
+  {
+    "question": "Wat is posttraumatische groei?",
+    "options": [
+      "Een probleem",
+      "Positieve psychologische verandering na het omgaan met moeilijke ervaringen",
+      "Onmogelijk",
+      "Alleen voor sommigen"
+    ],
+    "correct": 1,
+    "explanation": "Posttraumatische groei is een positieve persoonlijke ontwikkeling die kan voortkomen uit het omgaan met ingrijpende uitdagingen."
+  },
+  {
+    "question": "Waarom is rust een onderdeel van coping?",
+    "options": [
+      "Rust is luiheid",
+      "Lichaam en geest hebben rust nodig om optimaal te functioneren",
+      "Rust is niet belangrijk",
+      "Je moet altijd actief zijn"
+    ],
+    "correct": 1,
+    "explanation": "Rust is essentieel zodat lichaam en geest kunnen herstellen en stress effectief kunnen hanteren."
+  },
+  {
+    "question": "Wat is copingflexibiliteit?",
+    "options": [
+      "Altijd dezelfde strategie gebruiken",
+      "Het vermogen om strategieën aan te passen aan de situatie",
+      "Snel opgeven",
+      "Geen speciale betekenis"
+    ],
+    "correct": 1,
+    "explanation": "Copingflexibiliteit is het vermogen om strategieën te kiezen en aan te passen aan wat de situatie vraagt."
+  }
+]

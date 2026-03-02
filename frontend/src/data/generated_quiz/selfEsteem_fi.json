@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Mitä itsetunto tarkoittaa?",
+    "options": [
+      "Kuinka hyvä olet työssäsi",
+      "Se perustavanlaatuinen tunne, joka sinulla on itsestäsi",
+      "Miten muut näkevät sinut",
+      "Fyysiset ominaisuutesi"
+    ],
+    "correct": 1,
+    "explanation": "Itsetunto tarkoittaa perustavanlaatuista tunnetta, joka sinulla on itsestäsi."
+  },
+  {
+    "question": "Ovatko itsetunto ja itseluottamus sama asia?",
+    "options": [
+      "Kyllä, ne ovat täysin samat",
+      "Ei, ne ovat eri asioita",
+      "Itseluottamus on osa itsetuntoa",
+      "Niitä käytetään synonyymeina"
+    ],
+    "correct": 1,
+    "explanation": "Itsetunto liittyy siihen, kuka OLET, itseluottamus siihen, mitä TEET."
+  },
+  {
+    "question": "Mihin itsetunto EI liity?",
+    "options": [
+      "Arvoosi ihmisenä",
+      "Saavutuksiisi",
+      "Siihen, että koet olevasi riittävän hyvä",
+      "Sisäiseen arvoon"
+    ],
+    "correct": 1,
+    "explanation": "Itsetunto liittyy synnynnäiseen arvoosi, ei suorituksiin."
+  },
+  {
+    "question": "Voiko itsetunto olla hyvä, vaikka et ole täydellinen?",
+    "options": [
+      "Ei, täytyy olla täydellinen",
+      "Kyllä, itsetunto ei liity täydellisyyteen",
+      "Vain osittain",
+      "Se riippuu tilanteesta"
+    ],
+    "correct": 1,
+    "explanation": "Hyvä itsetunto tarkoittaa itsensä hyväksymistä sekä vahvuuksineen että heikkouksineen."
+  },
+  {
+    "question": "Mikä on merkki terveestä itsetunnosta?",
+    "options": [
+      "Että ei koskaan tee virheitä",
+      "Että hyväksyy itsensä vahvuuksineen ja heikkouksineen",
+      "Että on parempi kuin kaikki muut",
+      "Että ei koskaan tarvitse apua"
+    ],
+    "correct": 1,
+    "explanation": "Terve itsetunto tarkoittaa, että hyväksyy itsensä sellaisena kuin on."
+  },
+  {
+    "question": "Liittyykö itsetunto siihen, kuka olet, vai siihen, mitä teet?",
+    "options": [
+      "Siihen, mitä teet",
+      "Siihen, kuka OLET",
+      "Molempiin yhtä paljon",
+      "Ei kumpaankaan"
+    ],
+    "correct": 1,
+    "explanation": "Itsetunto liittyy siihen, kuka OLET ihmisenä."
+  },
+  {
+    "question": "Mikä on hyvän itsetunnon perusta?",
+    "options": [
+      "Menestys uralla",
+      "Se, että kokee itsensä arvokkaaksi riippumatta suorituksista",
+      "Että on paljon ystäviä",
+      "Että näyttää hyvältä"
+    ],
+    "correct": 1,
+    "explanation": "Perusta on se, että kokee itsensä arvokkaaksi ulkoisista tekijöistä riippumatta."
+  },
+  {
+    "question": "Onko itsetunto synnynnäinen vai voiko sitä kehittää?",
+    "options": [
+      "100% synnynnäinen",
+      "Sitä voi kehittää ja se voi muuttua",
+      "Se määräytyy lapsuudessa",
+      "Vain geneettinen"
+    ],
+    "correct": 1,
+    "explanation": "Itsetuntoa voi kehittää ja vahvistaa läpi elämän."
+  },
+  {
+    "question": "Mikä on itsetunnon ja itseluottamuksen ero?",
+    "options": [
+      "Niillä ei ole eroa",
+      "Itsetunto = kuka olet, itseluottamus = mitä teet",
+      "Itseluottamus on tärkeämpää",
+      "Itsetunto on sama asia kuin minäkuva"
+    ],
+    "correct": 1,
+    "explanation": "Itsetunto liittyy arvoosi ihmisenä, itseluottamus taitoihisi."
+  },
+  {
+    "question": "Mikä voi vahvistaa itsetuntoa?",
+    "options": [
+      "Itsensä vertaaminen muihin",
+      "Itsemyötätunto ja hyväksyntä",
+      "Että on täydellinen",
+      "Haasteiden välttely"
+    ],
+    "correct": 1,
+    "explanation": "Itsemyötätunto ja hyväksyntä ovat hyvän itsetunnon avain."
+  },
+  {
+    "question": "Miten sisäinen kritiikki vaikuttaa itsetuntoon?",
+    "options": [
+      "Sillä ei ole mitään vaikutusta",
+      "Se voi heikentää itsetuntoa",
+      "Se vahvistaa aina itsetuntoa",
+      "Se on välttämätöntä kehittymiselle"
+    ],
+    "correct": 1,
+    "explanation": "Sisäinen kritiikki voi heikentää itsetuntoa, jos se muuttuu liian ankaraksi."
+  },
+  {
+    "question": "Mikä on minäkuva?",
+    "options": [
+      "Miltä näytät",
+      "Käsitys, joka sinulla on itsestäsi",
+      "Mitä muut ajattelevat sinusta",
+      "Roolisi yhteiskunnassa"
+    ],
+    "correct": 1,
+    "explanation": "Minäkuva on käsitys, joka sinulla on itsestäsi ihmisenä."
+  },
+  {
+    "question": "Voiko matala itsetunto muuttua?",
+    "options": [
+      "Ei, se on pysyvää",
+      "Kyllä, ajan ja ponnistelun myötä",
+      "Vain ammattilaisen avulla",
+      "Vain nuorena"
+    ],
+    "correct": 1,
+    "explanation": "Matalaa itsetuntoa voi parantaa tietoisella ponnistelulla ja itsensä kehittämisellä."
+  },
+  {
+    "question": "Mikä on yleinen syy matalaan itsetuntoon?",
+    "options": [
+      "Liian paljon unta",
+      "Negatiiviset lapsuuden kokemukset",
+      "Liian hyvä terveys",
+      "Liian monta ystävää"
+    ],
+    "correct": 1,
+    "explanation": "Negatiiviset lapsuuden kokemukset voivat myötävaikuttaa matalan itsetunnon kehittymiseen."
+  },
+  {
+    "question": "Miten voit puhua itsellesi myönteisemmin?",
+    "options": [
+      "Sivuuttaa kaikki tunteet",
+      "Korvata negatiiviset ajatukset realistisilla",
+      "Ei koskaan kritisoida itseään",
+      "Verrata itseäsi muihin"
+    ],
+    "correct": 1,
+    "explanation": "Negatiivisten ajatusten korvaaminen realistisemmilla ja ystävällisemmillä ajatuksilla auttaa."
+  },
+  {
+    "question": "Mitä tarkoittaa terveiden rajojen asettaminen?",
+    "options": [
+      "Että ei koskaan sano ei",
+      "Omien tarpeiden ja arvojen suojelemista",
+      "Eristäytymistä muista",
+      "Muiden asettamista aina etusijalle"
+    ],
+    "correct": 1,
+    "explanation": "Terveet rajat tarkoittavat omien tarpeiden ja arvojen suojelemista."
+  },
+  {
+    "question": "Miksi itsensä hyväksyminen on tärkeää?",
+    "options": [
+      "Se tekee sinusta täydellisen",
+      "Se on hyvän itsetunnon perusta",
+      "Se pysäyttää kaiken kasvun",
+      "Se on itsekästä"
+    ],
+    "correct": 1,
+    "explanation": "Itsensä hyväksyminen on terveen itsetunnon rakentamisen perusta."
+  },
+  {
+    "question": "Mikä on merkki matalasta itsetunnosta?",
+    "options": [
+      "Korkea itseluottamus",
+      "Jatkuva itsensä vertaaminen muihin",
+      "Kohteliaisuuksien vastaanottaminen",
+      "Terveiden rajojen asettaminen"
+    ],
+    "correct": 1,
+    "explanation": "Jatkuva itsensä vertaaminen muihin voi olla merkki matalasta itsetunnosta."
+  },
+  {
+    "question": "Miten sosiaalinen media vaikuttaa itsetuntoon?",
+    "options": [
+      "Aina myönteisesti",
+      "Voi johtaa vertailuun ja epävarmuuteen",
+      "Sillä ei ole mitään vaikutusta",
+      "Vahvistaa aina minäkuvaa"
+    ],
+    "correct": 1,
+    "explanation": "Sosiaalinen media voi johtaa vertailuun, joka heikentää itsetuntoa."
+  },
+  {
+    "question": "Mikä on hyvän itsetunnon vahvuus?",
+    "options": [
+      "Että ei koskaan tunne epäilystä",
+      "Parempi kyky selviytyä vastoinkäymisistä",
+      "Olla parempi kuin kaikki muut",
+      "Että ei koskaan tarvitse muita"
+    ],
+    "correct": 1,
+    "explanation": "Hyvä itsetunto lisää resilienssiä ja auttaa kohtaamaan haasteita."
+  },
+  {
+    "question": "Miksi on tärkeää juhlia pieniä voittoja?",
+    "options": [
+      "Se on ajan hukkaa",
+      "Se rakentaa myönteistä itsetuntoa",
+      "Se tekee sinusta ylimielisen",
+      "Sillä ei ole mitään arvoa"
+    ],
+    "correct": 1,
+    "explanation": "Pienten voittojen juhliminen vahvistaa itsetuntoa ja motivaatiota."
+  },
+  {
+    "question": "Mitä itsemyötätunto on?",
+    "options": [
+      "Itsesääliä",
+      "Itsensä kohtelua ystävällisesti",
+      "Omien virheiden sivuuttamista",
+      "Itsekkyyttä"
+    ],
+    "correct": 1,
+    "explanation": "Itsemyötätunto tarkoittaa, että on itselleen ystävällinen, erityisesti vaikeina aikoina."
+  },
+  {
+    "question": "Miten negatiiviset kokemukset voivat vaikuttaa itsetuntoon?",
+    "options": [
+      "Niillä ei ole mitään vaikutusta",
+      "Ne voivat heikentää itsetuntoa tilapäisesti tai pitkäaikaisesti",
+      "Ne vahvistavat aina itsetuntoa",
+      "Ne ovat aina myönteisiä"
+    ],
+    "correct": 1,
+    "explanation": "Negatiiviset kokemukset voivat vaikuttaa itsetuntoon, mutta vaikutusta voi työstää."
+  },
+  {
+    "question": "Mikä on terve suhtautuminen virheisiin?",
+    "options": [
+      "Ei tehdä koskaan virheitä",
+      "Nähdä virheet oppimismahdollisuuksina",
+      "Rangaista itseään virheistä",
+      "Sivuuttaa kaikki virheet"
+    ],
+    "correct": 1,
+    "explanation": "Terve suhtautuminen virheisiin tarkoittaa, että näkee ne oppimismahdollisuuksina."
+  },
+  {
+    "question": "Miksi on tärkeää tunnistaa omat vahvuutensa?",
+    "options": [
+      "Jotta voi kehuskella",
+      "Jotta voi rakentaa itseluottamusta ja itsetuntoa",
+      "Se ei ole tärkeää",
+      "Jotta voi verrata itseään muihin"
+    ],
+    "correct": 1,
+    "explanation": "Omien vahvuuksien tunnistaminen auttaa rakentamaan myönteistä itsetuntoa."
+  },
+  {
+    "question": "Mitä perfektionismi on?",
+    "options": [
+      "Myönteinen ominaisuus",
+      "Epärealistisen korkeat vaatimukset, jotka voivat vahingoittaa itsetuntoa",
+      "Onnistumisen avain",
+      "Terve itsekritiikki"
+    ],
+    "correct": 1,
+    "explanation": "Perfektionismi tarkoittaa epärealistisen korkeita vaatimuksia, jotka usein vahingoittavat itsetuntoa."
+  },
+  {
+    "question": "Miten voit vahvistaa sisäistä ääntäsi?",
+    "options": [
+      "Sivuuttamalla sen",
+      "Harjoittelemalla myönteistä itsepuhetta",
+      "Kritisomalla itseäsi enemmän",
+      "Välttämällä itsereflektiota"
+    ],
+    "correct": 1,
+    "explanation": "Myönteinen itsepuhe vahvistaa sisäistä ääntä ja itsetuntoa."
+  },
+  {
+    "question": "Mikä on tärkeä osa itsensä hyväksymistä?",
+    "options": [
+      "Että on täydellinen",
+      "Sekä vahvuuksien että heikkouksien tunnistaminen",
+      "Heikkouksien sivuuttaminen",
+      "Itsensä vertaaminen muihin"
+    ],
+    "correct": 1,
+    "explanation": "Itsensä hyväksyminen tarkoittaa koko itsensä tunnistamista ja hyväksymistä kaikkine puolineen."
+  },
+  {
+    "question": "Miksi on tärkeää pitää huolta itsestään?",
+    "options": [
+      "Se on itsekästä",
+      "Se vahvistaa itsetuntoa ja hyvinvointia",
+      "Sillä ei ole mitään arvoa",
+      "Muiden pitäisi aina tulla ensin"
+    ],
+    "correct": 1,
+    "explanation": "Itsestä huolehtiminen on perustavanlaatuista hyvän itsetunnon ja mielenterveyden kannalta."
+  },
+  {
+    "question": "Mikä on jatkuvan itsekritiikin seuraus?",
+    "options": [
+      "Paremmat suoritukset",
+      "Heikentynyt itsetunto ja lisääntynyt stressi",
+      "Ei mitään vaikutusta",
+      "Paremmat ihmissuhteet"
+    ],
+    "correct": 1,
+    "explanation": "Jatkuva itsekritiikki heikentää itsetuntoa ja lisää stressitasoa."
+  },
+  {
+    "question": "Miten varhaiset ihmissuhteet vaikuttavat itsetuntoon?",
+    "options": [
+      "Niillä ei ole mitään vaikutusta",
+      "Ne luovat perustan itsetunnolle",
+      "Ne ovat aikuisena merkityksettömiä",
+      "Vain negatiiviset kokemukset merkitsevät"
+    ],
+    "correct": 1,
+    "explanation": "Varhaiset ihmissuhteet, erityisesti hoivaajiin, muovaavat itsetunnon perustaa."
+  },
+  {
+    "question": "Mikä voi auttaa rakentamaan itsetuntoa?",
+    "options": [
+      "Itsensä vertaaminen muihin",
+      "Realististen tavoitteiden asettaminen ja niiden saavuttaminen",
+      "Kaikkien haasteiden välttäminen",
+      "Uusien asioiden kokeilemattomuus"
+    ],
+    "correct": 1,
+    "explanation": "Realististen tavoitteiden asettaminen ja saavuttaminen vahvistaa itsetuntoa vähitellen."
+  },
+  {
+    "question": "Miksi on tärkeää olla aito?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Aitous tukee tervettä itsetuntoa",
+      "Se on liian riskialtista",
+      "Muut eivät pidä siitä"
+    ],
+    "correct": 1,
+    "explanation": "Aitona oleminen vahvistaa itsetuntoa, koska elät arvojesi mukaisesti."
+  },
+  {
+    "question": "Mikä on merkki siitä, että olet hyväksynyt itsesi?",
+    "options": [
+      "Koet olevasi täydellinen",
+      "Pystyt tunnistamaan virheet ilman itsensä halveksuntaa",
+      "Et välitä mistään",
+      "Et koskaan tee virheitä"
+    ],
+    "correct": 1,
+    "explanation": "Itsensä hyväksyminen tarkoittaa, että näet omat virheesi tuomitsematta itseäsi ankarasti."
+  },
+  {
+    "question": "Miten suorituspaine vaikuttaa itsetuntoon?",
+    "options": [
+      "Se vahvistaa aina itsetuntoa",
+      "Se voi luoda epävarmuutta ja epäilyä",
+      "Sillä ei ole mitään vaikutusta",
+      "Se on aina myönteistä"
+    ],
+    "correct": 1,
+    "explanation": "Kova suorituspaine voi johtaa siihen, että itsetunto kytkeytyy tuloksiin."
+  },
+  {
+    "question": "Mitä on tärkeää muistaa itsetunnosta?",
+    "options": [
+      "Se on muuttumaton",
+      "Se voi vaihdella ja siihen voi vaikuttaa",
+      "Sen määräävät muut",
+      "Se ei voi muuttua"
+    ],
+    "correct": 1,
+    "explanation": "Itsetunto voi vaihdella ajan myötä, ja siihen vaikuttavat monet tekijät."
+  },
+  {
+    "question": "Miksi on tärkeää tuntea itsemyötätuntoa?",
+    "options": [
+      "Se on itsekästä",
+      "Se auttaa toipumaan vastoinkäymisistä",
+      "Se pysäyttää kehittymisen",
+      "Se on tarpeetonta"
+    ],
+    "correct": 1,
+    "explanation": "Itsemyötätunto auttaa käsittelemään vaikeita tunteita ja jatkamaan eteenpäin."
+  },
+  {
+    "question": "Mitä voi tapahtua, kun itsetunto on hyvin matala?",
+    "options": [
+      "Paremmat ihmissuhteet",
+      "Kohonnut riski masennukseen ja ahdistukseen",
+      "Korkeampi tuottavuus",
+      "Parempi fyysinen terveys"
+    ],
+    "correct": 1,
+    "explanation": "Hyvin matala itsetunto voi lisätä riskiä mielenterveyden haasteisiin."
+  },
+  {
+    "question": "Miten voit alkaa työstää itsetuntoasi?",
+    "options": [
+      "Sivuuttaa ongelman",
+      "Tulla tietoiseksi negatiivisista ajatusmalleista",
+      "Verrata itseäsi enemmän muihin",
+      "Odottaa, että se menee ohi"
+    ],
+    "correct": 1,
+    "explanation": "Ensimmäinen askel on tulla tietoiseksi negatiivisista ajatusmalleista ja siitä, miten ne vaikuttavat sinuun."
+  },
+  {
+    "question": "Mikä on myytti itsetunnosta?",
+    "options": [
+      "Itsetuntoa voi rakentaa",
+      "Itsetunto pitää ansaita suoritusten kautta",
+      "Itsetunto liittyy siihen, kuka olet",
+      "Itsetunto voi muuttua"
+    ],
+    "correct": 1,
+    "explanation": "Yleinen myytti on, että itsetunto pitää ansaita – se liittyy synnynnäiseen arvoosi."
+  },
+  {
+    "question": "Miten negatiiviset ajatukset vaikuttavat itsetuntoon?",
+    "options": [
+      "Niillä ei ole mitään vaikutusta",
+      "Ne voivat heikentää itsetuntoa ajan myötä",
+      "Ne vahvistavat itsetuntoa",
+      "Ne ovat aina totta"
+    ],
+    "correct": 1,
+    "explanation": "Toistuvat negatiiviset ajatukset voivat vähitellen heikentää itsetuntoa."
+  },
+  {
+    "question": "Mitä tarkoittaa realistinen minäkuva?",
+    "options": [
+      "Että näkee vain negatiivisen",
+      "Että näkee sekä vahvuudet että kehittymiskohteet",
+      "Että näkee vain positiivisen",
+      "Että sivuuttaa kaiken itsestään"
+    ],
+    "correct": 1,
+    "explanation": "Realistinen minäkuva tarkoittaa, että näkee kokonaisuuden: sekä vahvuudet että kehittämisalueet."
+  },
+  {
+    "question": "Miksi on tärkeää välttää vertailua?",
+    "options": [
+      "Vertailu on aina hyväksi",
+      "Se voi heikentää itsetuntoa",
+      "Se motivoi aina",
+      "Sillä ei ole mitään vaikutusta"
+    ],
+    "correct": 1,
+    "explanation": "Itsensä vertaaminen muihin voi herättää negatiivisia tunteita itsestä."
+  },
+  {
+    "question": "Mikä on myönteinen itsevahvistus?",
+    "options": [
+      "Itsellä kehuskelua",
+      "Itsestä kertova myönteinen lause, jota toistat",
+      "Ongelmien sivuuttamista",
+      "Itselle valehtelua"
+    ],
+    "correct": 1,
+    "explanation": "Myönteiset itsevahvistukset ovat tukevia lauseita, jotka vahvistavat itsetuntoa."
+  },
+  {
+    "question": "Miten ihmissuhteet vaikuttavat itsetuntoon?",
+    "options": [
+      "Niillä ei ole mitään vaikutusta",
+      "Tukevat ihmissuhteet vahvistavat itsetuntoa",
+      "Kaikki ihmissuhteet ovat kielteisiä",
+      "Ihmissuhteet ovat merkityksettömiä"
+    ],
+    "correct": 1,
+    "explanation": "Tukevat ja terveet ihmissuhteet voivat vahvistaa itsetuntoa merkittävästi."
+  },
+  {
+    "question": "Mitä on tärkeää muistaa, kun tunnet epävarmuutta?",
+    "options": [
+      "Tunteet ovat tosiasioita",
+      "Tunteet ovat ohimeneviä eivätkä tosiasioita",
+      "Tunteet pitäisi aina sivuuttaa",
+      "Epävarmuus on pysyvää"
+    ],
+    "correct": 1,
+    "explanation": "Tunteet, myös epävarmuus, ovat ohimeneviä eivätkä aina heijasta todellisuutta."
+  },
+  {
+    "question": "Miten voit osoittaa itsellesi enemmän kunnioitusta?",
+    "options": [
+      "Asettamalla epärealistisia vaatimuksia",
+      "Asettamalla terveet rajat ja pitämällä huolta itsestäsi",
+      "Sivuuttamalla omat tarpeesi",
+      "Ettämällä koskaan sano ei"
+    ],
+    "correct": 1,
+    "explanation": "Itsekunnioitus näkyy terveinä rajoina ja itsestä huolehtimisena."
+  },
+  {
+    "question": "Mikä on tärkeä oivallus itsetunnosta?",
+    "options": [
+      "Se riippuu täysin muista",
+      "Voit vaikuttaa omaan itsetuntoosi",
+      "Sitä ei voi muuttaa",
+      "Se on geneettisesti määräytynyt"
+    ],
+    "correct": 1,
+    "explanation": "Sinulla on mahdollisuus vaikuttaa omaan itsetuntoosi ja vahvistaa sitä."
+  },
+  {
+    "question": "Miksi on tärkeää tunnistaa omat tunteensa?",
+    "options": [
+      "Se on ajan hukkaa",
+      "Se on osa itsensä hyväksymistä ja itsetuntoa",
+      "Tunteet pitäisi sivuuttaa",
+      "Se tekee sinusta heikon"
+    ],
+    "correct": 1,
+    "explanation": "Tunteiden tunnistaminen on tärkeää itsensä hyväksymisen ja terveen itsetunnon kannalta."
+  },
+  {
+    "question": "Mitä voit tehdä, kun sisäinen kritiikki muuttuu liian voimakkaaksi?",
+    "options": [
+      "Kuunnella sitä",
+      "Haastaa se tasapainoisemmilla ajatuksilla",
+      "Sivuuttaa kaikki ajatukset",
+      "Luovuttaa"
+    ],
+    "correct": 1,
+    "explanation": "Sisäisen kritiikin haastaminen tasapainoisemmilla näkökulmilla auttaa."
+  }
+]

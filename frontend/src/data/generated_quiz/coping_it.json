@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Che cos’è il coping?",
+    "options": [
+      "Evitare i problemi",
+      "Strategie per affrontare le sfide",
+      "Essere sempre positivi",
+      "Non provare stress"
+    ],
+    "correct": 1,
+    "explanation": "Il coping è l’insieme di strategie e metodi che usiamo per affrontare le sfide e lo stress."
+  },
+  {
+    "question": "Che cos’è una strategia di coping sana?",
+    "options": [
+      "Reprimere le emozioni",
+      "Parlare con qualcuno di cui ti fidi",
+      "Ignorare il problema",
+      "Isolarsi"
+    ],
+    "correct": 1,
+    "explanation": "Parlare con qualcuno di cui ti fidi è un modo sano per gestire situazioni difficili."
+  },
+  {
+    "question": "Che cos’è una strategia di coping malsana?",
+    "options": [
+      "Attività fisica",
+      "Consumo eccessivo di alcol",
+      "Meditazione",
+      "Sonno"
+    ],
+    "correct": 1,
+    "explanation": "Il consumo eccessivo di alcol è una strategia di coping malsana che può peggiorare i problemi."
+  },
+  {
+    "question": "Perché la respirazione è importante nel coping?",
+    "options": [
+      "Non è importante",
+      "Calma il sistema nervoso",
+      "Aumenta lo stress",
+      "Solo per lo yoga"
+    ],
+    "correct": 1,
+    "explanation": "La respirazione profonda attiva la risposta di rilassamento del corpo e calma il sistema nervoso."
+  },
+  {
+    "question": "Che cosa significa coping focalizzato sul problema?",
+    "options": [
+      "Concentrarsi sul problema senza risolverlo",
+      "Cercare attivamente di risolvere o cambiare la situazione",
+      "Ignorare il problema",
+      "Lamentarsi con gli altri"
+    ],
+    "correct": 1,
+    "explanation": "Il coping focalizzato sul problema consiste nel lavorare attivamente per risolvere o modificare la situazione."
+  },
+  {
+    "question": "Che cos’è il coping focalizzato sulle emozioni?",
+    "options": [
+      "Reprimere le emozioni",
+      "Gestire le reazioni emotive allo stress",
+      "Arrabbiarsi",
+      "Piangere continuamente"
+    ],
+    "correct": 1,
+    "explanation": "Il coping focalizzato sulle emozioni riguarda la regolazione e la gestione delle emozioni che emergono."
+  },
+  {
+    "question": "L’attività fisica può aiutare nel coping?",
+    "options": [
+      "No",
+      "Sì, libera endorfine",
+      "Solo per problemi fisici",
+      "Lo peggiora"
+    ],
+    "correct": 1,
+    "explanation": "L’attività fisica libera endorfine che migliorano l’umore e riducono lo stress."
+  },
+  {
+    "question": "Che cos’è il supporto sociale nel coping?",
+    "options": [
+      "Stare da soli",
+      "Cercare aiuto e sostegno dagli altri",
+      "Social media",
+      "Aiutare prima gli altri"
+    ],
+    "correct": 1,
+    "explanation": "Il supporto sociale implica cercare aiuto, consigli o sostegno emotivo dagli altri."
+  },
+  {
+    "question": "Che cos’è la mindfulness nel coping?",
+    "options": [
+      "Non pensare",
+      "Essere presenti nel momento senza giudicare",
+      "Solo meditazione",
+      "Pratica religiosa"
+    ],
+    "correct": 1,
+    "explanation": "La mindfulness consiste nell’essere consapevolmente presenti nel momento, senza giudizio."
+  },
+  {
+    "question": "Perché il sonno è importante per il coping?",
+    "options": [
+      "Non è importante",
+      "Corpo e mente si rigenerano",
+      "Così non si pensa",
+      "Per evitare i problemi"
+    ],
+    "correct": 1,
+    "explanation": "Un buon sonno è essenziale perché corpo e mente possano rigenerarsi e gestire meglio lo stress."
+  },
+  {
+    "question": "Che cos’è il coping evitante?",
+    "options": [
+      "Una strategia sana",
+      "Evitare di affrontare il problema",
+      "La soluzione migliore",
+      "Fare delle pause"
+    ],
+    "correct": 1,
+    "explanation": "Il coping evitante consiste nell’evitare di affrontare il problema, cosa che spesso peggiora la situazione."
+  },
+  {
+    "question": "In che modo scrivere un diario può aiutare nel coping?",
+    "options": [
+      "Non aiuta",
+      "Ti permette di elaborare pensieri ed emozioni",
+      "Aumenta lo stress",
+      "Solo per gli scrittori"
+    ],
+    "correct": 1,
+    "explanation": "Scrivere un diario aiuta a elaborare pensieri ed emozioni e porta chiarezza nelle situazioni difficili."
+  },
+  {
+    "question": "Che cos’è il coping adattivo?",
+    "options": [
+      "Arrendersi",
+      "Strategie che riducono efficacemente lo stress",
+      "Ignorare le emozioni",
+      "Evitare tutti i problemi"
+    ],
+    "correct": 1,
+    "explanation": "Il coping adattivo comprende strategie che riducono efficacemente lo stress e promuovono il benessere."
+  },
+  {
+    "question": "Che cos’è il coping maladattivo?",
+    "options": [
+      "Strategie sane",
+      "Strategie che danno sollievo a breve termine ma problemi a lungo termine",
+      "Risoluzione efficace dei problemi",
+      "Cercare aiuto"
+    ],
+    "correct": 1,
+    "explanation": "Il coping maladattivo offre un sollievo a breve termine ma può portare a problemi a lungo termine."
+  },
+  {
+    "question": "Perché la cura di sé è importante nel coping?",
+    "options": [
+      "È egoista",
+      "Costruisce resilienza e risorse",
+      "Non è importante",
+      "Solo per i deboli"
+    ],
+    "correct": 1,
+    "explanation": "La cura di sé costruisce resilienza e ti dà risorse per affrontare le sfide."
+  },
+  {
+    "question": "Che cos’è la ristrutturazione cognitiva?",
+    "options": [
+      "Ignorare i pensieri",
+      "Modificare schemi di pensiero negativi rendendoli più realistici",
+      "Pensare positivo in continuazione",
+      "Evitare di pensare"
+    ],
+    "correct": 1,
+    "explanation": "La ristrutturazione cognitiva consiste nell’identificare e modificare schemi di pensiero disfunzionali."
+  },
+  {
+    "question": "In che modo la musica può aiutare nel coping?",
+    "options": [
+      "Non aiuta",
+      "Può regolare le emozioni e ridurre lo stress",
+      "Solo per i musicisti",
+      "Serve solo a distrarre"
+    ],
+    "correct": 1,
+    "explanation": "La musica può influenzare l’umore, regolare le emozioni ed essere un’attività efficace per ridurre lo stress."
+  },
+  {
+    "question": "Che cos’è il coping attivo?",
+    "options": [
+      "Aspettare che il problema si risolva da solo",
+      "Fare passi concreti per gestire la situazione",
+      "Ignorare la situazione",
+      "Lamentarsi"
+    ],
+    "correct": 1,
+    "explanation": "Il coping attivo implica intraprendere azioni concrete e mirate per gestire la situazione."
+  },
+  {
+    "question": "Perché stabilire dei confini è importante per il coping?",
+    "options": [
+      "È scortese",
+      "Protegge la tua salute mentale e le tue energie",
+      "Non è importante",
+      "Solo per persone difficili"
+    ],
+    "correct": 1,
+    "explanation": "Stabilire dei confini protegge la tua salute mentale e previene il burnout."
+  },
+  {
+    "question": "Che cosa sono le risorse di coping?",
+    "options": [
+      "Solo soldi",
+      "Risorse interne ed esterne che ti aiutano a gestire lo stress",
+      "Solo aiuto professionale",
+      "Beni materiali"
+    ],
+    "correct": 1,
+    "explanation": "Le risorse di coping includono punti di forza interiori, supporto sociale, competenze e risorse esterne."
+  },
+  {
+    "question": "In che modo l’alimentazione influisce sul coping?",
+    "options": [
+      "Nessuna relazione",
+      "Una buona alimentazione sostiene la salute mentale e la tolleranza allo stress",
+      "Solo per la salute fisica",
+      "L’alimentazione è irrilevante"
+    ],
+    "correct": 1,
+    "explanation": "Una buona alimentazione fornisce al corpo e al cervello le risorse necessarie per gestire lo stress."
+  },
+  {
+    "question": "Qual è l’importanza delle routine nel coping?",
+    "options": [
+      "Le routine sono noiose",
+      "Danno prevedibilità e riducono lo stress",
+      "Non sono importanti",
+      "Solo per i bambini"
+    ],
+    "correct": 1,
+    "explanation": "Le routine offrono struttura e prevedibilità, che possono ridurre stress e ansia."
+  },
+  {
+    "question": "In che modo le attività creative possono aiutare nel coping?",
+    "options": [
+      "Non aiutano",
+      "Offrono uno sfogo per le emozioni e favoriscono lo stato di flow",
+      "Solo per gli artisti",
+      "Sono una perdita di tempo"
+    ],
+    "correct": 1,
+    "explanation": "Le attività creative possono offrire uno sfogo emotivo e favorire uno stato di flow e benessere."
+  },
+  {
+    "question": "Qual è l’importanza dell’umorismo nel coping?",
+    "options": [
+      "Non è una cosa seria",
+      "L’umorismo può alleggerire lo stress e dare prospettiva",
+      "È inappropriato",
+      "Solo per i comici"
+    ],
+    "correct": 1,
+    "explanation": "L’umorismo può ridurre lo stress, offrire prospettiva e rafforzare i legami sociali."
+  },
+  {
+    "question": "Perché è importante identificare i fattori scatenanti dello stress?",
+    "options": [
+      "Non è importante",
+      "Ti aiuta a prepararti e a pianificare come affrontarlo",
+      "Aumenta lo stress",
+      "Solo per i terapeuti"
+    ],
+    "correct": 1,
+    "explanation": "Conoscere i tuoi fattori scatenanti dello stress ti aiuta a prepararti e a scegliere strategie di coping adeguate."
+  },
+  {
+    "question": "Che cos’è il rilassamento muscolare progressivo?",
+    "options": [
+      "Allenamento intenso",
+      "Una tecnica che tende e rilassa sistematicamente gruppi muscolari",
+      "Solo massaggio",
+      "Dormire"
+    ],
+    "correct": 1,
+    "explanation": "Il rilassamento muscolare progressivo è una tecnica in cui si contraggono e si rilassano sistematicamente gruppi muscolari per ridurre la tensione fisica."
+  },
+  {
+    "question": "In che modo la natura può aiutare nel coping?",
+    "options": [
+      "La natura non aiuta",
+      "Stare nella natura riduce lo stress e migliora l’umore",
+      "Solo per chi ama la vita all’aria aperta",
+      "È pericoloso"
+    ],
+    "correct": 1,
+    "explanation": "Le ricerche mostrano che trascorrere tempo nella natura riduce gli ormoni dello stress e migliora la salute mentale."
+  },
+  {
+    "question": "Che cos’è il coping basato sull’accettazione?",
+    "options": [
+      "Arrendersi",
+      "Accettare ciò che non puoi cambiare e concentrarti su ciò che puoi",
+      "Piacere tutto",
+      "Non importarsene"
+    ],
+    "correct": 1,
+    "explanation": "Il coping basato sull’accettazione implica accettare emozioni e situazioni difficili che non puoi cambiare."
+  },
+  {
+    "question": "Perché le pause sono importanti per il coping?",
+    "options": [
+      "Non sono importanti",
+      "Prevengono il burnout e ripristinano le energie",
+      "Sono un segno di debolezza",
+      "Solo per persone pigre"
+    ],
+    "correct": 1,
+    "explanation": "Pause regolari prevengono il burnout e ti aiutano a mantenere chiarezza mentale."
+  },
+  {
+    "question": "Che cos’è la cura di sé in situazioni di crisi?",
+    "options": [
+      "Ignorare la crisi",
+      "Azioni di base per prendersi cura di sé durante lo stress",
+      "Essere egoisti",
+      "Lusso"
+    ],
+    "correct": 1,
+    "explanation": "La cura di sé in caso di crisi comprende azioni fondamentali come sonno, alimentazione e supporto sociale."
+  },
+  {
+    "question": "In che modo la visualizzazione può aiutare nel coping?",
+    "options": [
+      "Non aiuta",
+      "Può ridurre l’ansia e prepararti mentalmente",
+      "Solo per gli atleti",
+      "È irrealistica"
+    ],
+    "correct": 1,
+    "explanation": "La visualizzazione può aiutarti a sentirti più preparato e a ridurre l’ansia prima di situazioni impegnative."
+  },
+  {
+    "question": "Qual è la differenza tra stress e sfida?",
+    "options": [
+      "Non c’è differenza",
+      "Le sfide possono motivare, mentre lo stress travolge",
+      "La sfida è peggiore",
+      "Lo stress è sempre negativo"
+    ],
+    "correct": 1,
+    "explanation": "Le sfide possono essere motivanti e favorire la crescita, mentre lo stress spesso viene vissuto come opprimente."
+  },
+  {
+    "question": "Perché è importante celebrare i progressi?",
+    "options": [
+      "Non è importante",
+      "Motiva e rafforza la fiducia in sé",
+      "È vantarsi",
+      "Solo per i bambini"
+    ],
+    "correct": 1,
+    "explanation": "Riconoscere i progressi rafforza la motivazione e la fiducia nelle proprie capacità di coping."
+  },
+  {
+    "question": "Qual è l’importanza di assumere una prospettiva diversa nel coping?",
+    "options": [
+      "Non è importante",
+      "Può aiutarti a vedere la situazione in modi nuovi",
+      "Significa ignorare le emozioni",
+      "Solo per i filosofi"
+    ],
+    "correct": 1,
+    "explanation": "Assumere una prospettiva diversa può aiutarti a trovare nuove soluzioni e a ridurre l’intensità emotiva."
+  },
+  {
+    "question": "In che modo la gratitudine può aiutare nel coping?",
+    "options": [
+      "Non aiuta",
+      "Sposta l’attenzione sugli aspetti positivi",
+      "È ingenua",
+      "Solo per gli ottimisti"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine può spostare l’attenzione dai problemi alle risorse e agli aspetti positivi della vita."
+  },
+  {
+    "question": "Che cos’è la risoluzione pianificata dei problemi?",
+    "options": [
+      "Preoccuparsi",
+      "Un approccio sistematico alla risoluzione dei problemi",
+      "Aspettare la soluzione",
+      "Evitare il problema"
+    ],
+    "correct": 1,
+    "explanation": "La risoluzione pianificata dei problemi è un approccio sistematico in cui identifichi il problema, valuti le alternative e scegli una soluzione."
+  },
+  {
+    "question": "Perché la flessibilità è importante nel coping?",
+    "options": [
+      "Non è importante",
+      "Situazioni diverse richiedono strategie diverse",
+      "Si dovrebbe sempre fare la stessa cosa",
+      "La flessibilità è debolezza"
+    ],
+    "correct": 1,
+    "explanation": "La flessibilità ti permette di adattare le strategie di coping a situazioni e bisogni diversi."
+  },
+  {
+    "question": "Che cos’﻿è il confronto sociale nel coping?",
+    "options": [
+      "Sempre utile",
+      "Può essere dannoso quando porta a una valutazione negativa di sé",
+      "La strategia migliore",
+      "Irrilevante"
+    ],
+    "correct": 1,
+    "explanation": "Il confronto sociale può essere dannoso quando porta a sentirsi inadeguati."
+  },
+  {
+    "question": "In che modo le tecniche di grounding possono aiutare?",
+    "options": [
+      "Non aiutano",
+      "Ti riportano al presente e riducono l’ansia",
+      "Solo per i casi gravi",
+      "Sono complicate"
+    ],
+    "correct": 1,
+    "explanation": "Le tecniche di grounding usano i sensi per riportarti al presente e ridurre l’ansia."
+  },
+  {
+    "question": "Che cos’è l’autoefficacia nel coping?",
+    "options": [
+      "Ottimismo cieco",
+      "Fiducia nella propria capacità di affrontare le sfide",
+      "Credere che andrà tutto bene",
+      "Aspettative irrealistiche"
+    ],
+    "correct": 1,
+    "explanation": "L’autoefficacia nel coping è la convinzione di avere la capacità di affrontare le sfide e influenzare gli esiti."
+  },
+  {
+    "question": "Perché è importante conoscere i propri limiti?",
+    "options": [
+      "Non è importante",
+      "Previene il burnout e il sovraccarico",
+      "I limiti sono per i deboli",
+      "Bisogna sempre spingersi oltre"
+    ],
+    "correct": 1,
+    "explanation": "Conoscere i propri limiti ti aiuta a capire quando hai bisogno di fare una pausa o chiedere aiuto."
+  },
+  {
+    "question": "Qual è il ruolo della speranza nel coping?",
+    "options": [
+      "La speranza è ingenua",
+      "La speranza dà motivazione e perseveranza",
+      "La speranza è irrealistica",
+      "Solo per gli ottimisti"
+    ],
+    "correct": 1,
+    "explanation": "La speranza dà la motivazione per andare avanti e credere che le cose possano migliorare."
+  },
+  {
+    "question": "In che modo il dialogo interiore influisce sul coping?",
+    "options": [
+      "Non ha alcun effetto",
+      "Il dialogo interiore negativo può aumentare lo stress, mentre quello positivo sostiene il coping",
+      "Parlarsi da soli è strano",
+      "Solo per i bambini"
+    ],
+    "correct": 1,
+    "explanation": "Il modo in cui ti parli influisce su come gestisci lo stress e le sfide."
+  },
+  {
+    "question": "Qual è l’importanza del significato nel coping?",
+    "options": [
+      "Il significato è irrilevante",
+      "Trovare un significato può aiutarti a superare i momenti difficili",
+      "Il significato è solo filosofia",
+      "Non è pratico"
+    ],
+    "correct": 1,
+    "explanation": "Trovare un significato nelle esperienze difficili può rafforzare la resilienza e favorire la crescita."
+  },
+  {
+    "question": "Perché è importante esprimere le emozioni?",
+    "options": [
+      "È un segno di debolezza",
+      "Favorisce l’elaborazione emotiva e la salute",
+      "Le emozioni vanno represse",
+      "Solo per persone sensibili"
+    ],
+    "correct": 1,
+    "explanation": "Esprimere le emozioni in modi sani favorisce l’elaborazione emotiva e la salute mentale."
+  },
+  {
+    "question": "Qual è il ruolo degli amici nel coping?",
+    "options": [
+      "Gli amici non sono importanti",
+      "Offrono sostegno, prospettiva e aiuto pratico",
+      "Gli amici aumentano lo stress",
+      "Bisogna farcela da soli"
+    ],
+    "correct": 1,
+    "explanation": "Gli amici possono offrire sostegno emotivo, nuove prospettive e aiuto pratico nei momenti difficili."
+  },
+  {
+    "question": "In che modo la struttura può aiutare nel coping?",
+    "options": [
+      "La struttura è limitante",
+      "Dà prevedibilità e controllo",
+      "La struttura aumenta lo stress",
+      "Solo per i maniaci del controllo"
+    ],
+    "correct": 1,
+    "explanation": "Struttura e routine danno una sensazione di controllo e prevedibilità che può ridurre lo stress."
+  },
+  {
+    "question": "Che cos’è la crescita post-traumatica?",
+    "options": [
+      "Un problema",
+      "Un cambiamento psicologico positivo dopo aver affrontato esperienze difficili",
+      "Impossibile",
+      "Solo per alcuni"
+    ],
+    "correct": 1,
+    "explanation": "La crescita post-traumatica è uno sviluppo personale positivo che può derivare dall’affrontare gravi difficoltà."
+  },
+  {
+    "question": "Perché il riposo fa parte del coping?",
+    "options": [
+      "Riposare è pigrizia",
+      "Corpo e mente hanno bisogno di riposo per funzionare al meglio",
+      "Il riposo non è importante",
+      "Bisogna essere sempre attivi"
+    ],
+    "correct": 1,
+    "explanation": "Il riposo è essenziale perché corpo e mente possano rigenerarsi e gestire lo stress in modo efficace."
+  },
+  {
+    "question": "Che cos’è la flessibilità nel coping?",
+    "options": [
+      "Usare sempre la stessa strategia",
+      "La capacità di adattare le strategie in base alla situazione",
+      "Arrendersi in fretta",
+      "Nessun significato particolare"
+    ],
+    "correct": 1,
+    "explanation": "La flessibilità nel coping è la capacità di scegliere e adattare le strategie in base a ciò che la situazione richiede."
+  }
+]

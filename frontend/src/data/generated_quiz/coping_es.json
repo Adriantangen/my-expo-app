@@ -1,0 +1,552 @@
+[
+  {
+    "question": "¿Qué es el afrontamiento?",
+    "options": [
+      "Evitar los problemas",
+      "Estrategias para manejar los desafíos",
+      "Estar siempre positivo",
+      "No sentir estrés"
+    ],
+    "correct": 1,
+    "explanation": "El afrontamiento son las estrategias y métodos que usamos para manejar los desafíos y el estrés."
+  },
+  {
+    "question": "¿Qué es una estrategia de afrontamiento saludable?",
+    "options": [
+      "Reprimir las emociones",
+      "Hablar con alguien de confianza",
+      "Ignorar el problema",
+      "Aislarse"
+    ],
+    "correct": 1,
+    "explanation": "Hablar con alguien de confianza es una forma saludable de afrontar situaciones difíciles."
+  },
+  {
+    "question": "¿Qué es una estrategia de afrontamiento poco saludable?",
+    "options": [
+      "Actividad física",
+      "Consumo excesivo de alcohol",
+      "Meditación",
+      "Dormir"
+    ],
+    "correct": 1,
+    "explanation": "El consumo excesivo de alcohol es una estrategia de afrontamiento poco saludable que puede empeorar los problemas."
+  },
+  {
+    "question": "¿Por qué es importante la respiración en el afrontamiento?",
+    "options": [
+      "No es importante",
+      "Calma el sistema nervioso",
+      "Aumenta el estrés",
+      "Solo para el yoga"
+    ],
+    "correct": 1,
+    "explanation": "La respiración profunda activa la respuesta de relajación del cuerpo y calma el sistema nervioso."
+  },
+  {
+    "question": "¿Qué significa el afrontamiento centrado en el problema?",
+    "options": [
+      "Centrarse en el problema sin resolverlo",
+      "Intentar activamente resolver o cambiar la situación",
+      "Ignorar el problema",
+      "Quejarse a los demás"
+    ],
+    "correct": 1,
+    "explanation": "El afrontamiento centrado en el problema consiste en trabajar activamente para resolver o cambiar la situación."
+  },
+  {
+    "question": "¿Qué es el afrontamiento centrado en las emociones?",
+    "options": [
+      "Reprimir las emociones",
+      "Manejar las reacciones emocionales ante el estrés",
+      "Enfadarse",
+      "Llorar todo el tiempo"
+    ],
+    "correct": 1,
+    "explanation": "El afrontamiento centrado en las emociones consiste en regular y manejar las emociones que surgen."
+  },
+  {
+    "question": "¿Puede la actividad física ayudar con el afrontamiento?",
+    "options": [
+      "No",
+      "Sí, libera endorfinas",
+      "Solo para problemas físicos",
+      "Lo empeora"
+    ],
+    "correct": 1,
+    "explanation": "La actividad física libera endorfinas que mejoran el estado de ánimo y reducen el estrés."
+  },
+  {
+    "question": "¿Qué es el apoyo social en el afrontamiento?",
+    "options": [
+      "Estar solo",
+      "Buscar ayuda y apoyo de otras personas",
+      "Redes sociales",
+      "Ayudar primero a los demás"
+    ],
+    "correct": 1,
+    "explanation": "El apoyo social implica buscar ayuda, consejos o apoyo emocional de otras personas."
+  },
+  {
+    "question": "¿Qué es el mindfulness en el afrontamiento?",
+    "options": [
+      "No pensar",
+      "Estar presente en el momento sin juzgar",
+      "Solo meditación",
+      "Práctica religiosa"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness consiste en estar conscientemente presente en el momento sin juzgar."
+  },
+  {
+    "question": "¿Por qué es importante el sueño para el afrontamiento?",
+    "options": [
+      "No es importante",
+      "El cuerpo y la mente se regeneran",
+      "Para dejar de pensar",
+      "Para evitar problemas"
+    ],
+    "correct": 1,
+    "explanation": "Dormir bien es esencial para que el cuerpo y la mente se regeneren y puedan manejar mejor el estrés."
+  },
+  {
+    "question": "¿Qué es el afrontamiento evitativo?",
+    "options": [
+      "Una estrategia saludable",
+      "Evitar confrontar el problema",
+      "La mejor solución",
+      "Tomarse descansos"
+    ],
+    "correct": 1,
+    "explanation": "El afrontamiento evitativo consiste en evitar confrontar el problema, lo que a menudo empeora la situación."
+  },
+  {
+    "question": "¿Cómo puede ayudar escribir un diario con el afrontamiento?",
+    "options": [
+      "No ayuda",
+      "Te permite procesar pensamientos y emociones",
+      "Aumenta el estrés",
+      "Solo para escritores"
+    ],
+    "correct": 1,
+    "explanation": "Escribir un diario ayuda a procesar pensamientos y emociones y aporta claridad en situaciones difíciles."
+  },
+  {
+    "question": "¿Qué es el afrontamiento adaptativo?",
+    "options": [
+      "Rendirse",
+      "Estrategias que reducen el estrés de forma eficaz",
+      "Ignorar las emociones",
+      "Evitar todos los problemas"
+    ],
+    "correct": 1,
+    "explanation": "El afrontamiento adaptativo son estrategias que reducen el estrés de forma eficaz y promueven el bienestar."
+  },
+  {
+    "question": "¿Qué es el afrontamiento maladaptativo?",
+    "options": [
+      "Estrategias saludables",
+      "Estrategias que brindan alivio a corto plazo pero problemas a largo plazo",
+      "Resolución eficaz de problemas",
+      "Buscar ayuda"
+    ],
+    "correct": 1,
+    "explanation": "El afrontamiento maladaptativo brinda alivio a corto plazo, pero puede generar problemas a largo plazo."
+  },
+  {
+    "question": "¿Por qué es importante el autocuidado en el afrontamiento?",
+    "options": [
+      "Es egoísta",
+      "Desarrolla resiliencia y recursos",
+      "No es importante",
+      "Solo para los débiles"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado desarrolla resiliencia y te aporta recursos para afrontar los desafíos."
+  },
+  {
+    "question": "¿Qué es la reestructuración cognitiva?",
+    "options": [
+      "Ignorar los pensamientos",
+      "Cambiar patrones de pensamiento negativos por otros más realistas",
+      "Pensar positivo todo el tiempo",
+      "Evitar pensar"
+    ],
+    "correct": 1,
+    "explanation": "La reestructuración cognitiva consiste en identificar y cambiar patrones de pensamiento poco útiles."
+  },
+  {
+    "question": "¿Cómo puede ayudar la música con el afrontamiento?",
+    "options": [
+      "No ayuda",
+      "Puede regular las emociones y reducir el estrés",
+      "Solo para músicos",
+      "Solo distrae"
+    ],
+    "correct": 1,
+    "explanation": "La música puede influir en el estado de ánimo, regular las emociones y ser una actividad eficaz para reducir el estrés."
+  },
+  {
+    "question": "¿Qué es el afrontamiento activo?",
+    "options": [
+      "Esperar a que el problema se resuelva solo",
+      "Dar pasos concretos para manejar la situación",
+      "Ignorar la situación",
+      "Quejarse"
+    ],
+    "correct": 1,
+    "explanation": "El afrontamiento activo implica llevar a cabo acciones concretas y orientadas a un objetivo para manejar la situación."
+  },
+  {
+    "question": "¿Por qué es importante poner límites para el afrontamiento?",
+    "options": [
+      "Es de mala educación",
+      "Protege tu salud mental y tu energía",
+      "No es importante",
+      "Solo para personas difíciles"
+    ],
+    "correct": 1,
+    "explanation": "Poner límites protege tu salud mental y previene el agotamiento."
+  },
+  {
+    "question": "¿Qué son los recursos de afrontamiento?",
+    "options": [
+      "Solo dinero",
+      "Recursos internos y externos que te ayudan a manejar el estrés",
+      "Solo ayuda profesional",
+      "Cosas materiales"
+    ],
+    "correct": 1,
+    "explanation": "Los recursos de afrontamiento incluyen fortalezas internas, apoyo social, habilidades y recursos externos."
+  },
+  {
+    "question": "¿Cómo influye la alimentación en el afrontamiento?",
+    "options": [
+      "No hay relación",
+      "Una buena alimentación apoya la salud mental y la tolerancia al estrés",
+      "Solo para la salud física",
+      "La alimentación es irrelevante"
+    ],
+    "correct": 1,
+    "explanation": "Una buena alimentación le brinda al cuerpo y al cerebro los recursos que necesitan para manejar el estrés."
+  },
+  {
+    "question": "¿Cuál es la importancia de las rutinas en el afrontamiento?",
+    "options": [
+      "Las rutinas son aburridas",
+      "Aportan previsibilidad y reducen el estrés",
+      "No son importantes",
+      "Solo para niños"
+    ],
+    "correct": 1,
+    "explanation": "Las rutinas aportan estructura y previsibilidad, lo que puede reducir el estrés y la ansiedad."
+  },
+  {
+    "question": "¿Cómo pueden ayudar las actividades creativas con el afrontamiento?",
+    "options": [
+      "No ayudan",
+      "Permiten expresar emociones y favorecen el estado de flujo",
+      "Solo para artistas",
+      "Son una pérdida de tiempo"
+    ],
+    "correct": 1,
+    "explanation": "Las actividades creativas pueden dar salida a las emociones y favorecer un estado de flujo y bienestar."
+  },
+  {
+    "question": "¿Cuál es la importancia del humor en el afrontamiento?",
+    "options": [
+      "No es algo serio",
+      "El humor puede aliviar el estrés y aportar perspectiva",
+      "Es inapropiado",
+      "Solo para comediantes"
+    ],
+    "correct": 1,
+    "explanation": "El humor puede reducir el estrés, aportar perspectiva y fortalecer los vínculos sociales."
+  },
+  {
+    "question": "¿Por qué es importante identificar los desencadenantes del estrés?",
+    "options": [
+      "No es importante",
+      "Te ayuda a prepararte y planificar el afrontamiento",
+      "Aumenta el estrés",
+      "Solo para terapeutas"
+    ],
+    "correct": 1,
+    "explanation": "Conocer tus desencadenantes del estrés te ayuda a prepararte y a elegir estrategias de afrontamiento adecuadas."
+  },
+  {
+    "question": "¿Qué es la relajación muscular progresiva?",
+    "options": [
+      "Ejercicio intenso",
+      "Una técnica que tensa y relaja grupos musculares de forma sistemática",
+      "Solo masajes",
+      "Dormir"
+    ],
+    "correct": 1,
+    "explanation": "La relajación muscular progresiva es una técnica en la que tensas y relajas grupos musculares de forma sistemática para reducir la tensión física."
+  },
+  {
+    "question": "¿Cómo puede ayudar la naturaleza con el afrontamiento?",
+    "options": [
+      "La naturaleza no ayuda",
+      "Pasar tiempo en la naturaleza reduce el estrés y mejora el estado de ánimo",
+      "Solo para personas muy de aire libre",
+      "Es peligroso"
+    ],
+    "correct": 1,
+    "explanation": "Las investigaciones muestran que pasar tiempo en la naturaleza reduce las hormonas del estrés y mejora la salud mental."
+  },
+  {
+    "question": "¿Qué es el afrontamiento basado en la aceptación?",
+    "options": [
+      "Rendirse",
+      "Aceptar lo que no puedes cambiar y centrarte en lo que sí puedes",
+      "Que te guste todo",
+      "Que no te importe"
+    ],
+    "correct": 1,
+    "explanation": "El afrontamiento basado en la aceptación implica aceptar emociones y situaciones difíciles que no puedes cambiar."
+  },
+  {
+    "question": "¿Por qué son importantes los descansos para el afrontamiento?",
+    "options": [
+      "No son importantes",
+      "Previenen el agotamiento y recuperan la energía",
+      "Son señal de debilidad",
+      "Solo para gente perezosa"
+    ],
+    "correct": 1,
+    "explanation": "Los descansos regulares previenen el agotamiento y te ayudan a mantener la claridad mental."
+  },
+  {
+    "question": "¿Qué es el autocuidado en situaciones de crisis?",
+    "options": [
+      "Ignorar la crisis",
+      "Acciones básicas para cuidarte durante el estrés",
+      "Ser egoísta",
+      "Un lujo"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado en crisis implica acciones básicas como dormir, alimentarte y contar con apoyo social."
+  },
+  {
+    "question": "¿Cómo puede ayudar la visualización con el afrontamiento?",
+    "options": [
+      "No ayuda",
+      "Puede reducir la ansiedad y prepararte mentalmente",
+      "Solo para atletas",
+      "Es poco realista"
+    ],
+    "correct": 1,
+    "explanation": "La visualización puede ayudarte a sentirte más preparado y a reducir la ansiedad antes de situaciones desafiantes."
+  },
+  {
+    "question": "¿Cuál es la diferencia entre estrés y desafío?",
+    "options": [
+      "No hay diferencia",
+      "Los desafíos pueden ser motivadores, mientras que el estrés abruma",
+      "El desafío es peor",
+      "El estrés siempre es malo"
+    ],
+    "correct": 1,
+    "explanation": "Los desafíos pueden ser motivadores y favorecer el crecimiento, mientras que el estrés suele sentirse abrumador."
+  },
+  {
+    "question": "¿Por qué es importante celebrar el progreso?",
+    "options": [
+      "No es importante",
+      "Motiva y fortalece la confianza en uno mismo",
+      "Es presumir",
+      "Solo para niños"
+    ],
+    "correct": 1,
+    "explanation": "Reconocer el progreso refuerza la motivación y fortalece la creencia en la propia capacidad de afrontamiento."
+  },
+  {
+    "question": "¿Cuál es la importancia de tomar perspectiva en el afrontamiento?",
+    "options": [
+      "No es importante",
+      "Puede ayudarte a ver la situación de nuevas maneras",
+      "Es ignorar las emociones",
+      "Solo para filósofos"
+    ],
+    "correct": 1,
+    "explanation": "Tomar perspectiva puede ayudarte a encontrar nuevas soluciones y reducir la intensidad emocional."
+  },
+  {
+    "question": "¿Cómo puede ayudar la gratitud con el afrontamiento?",
+    "options": [
+      "No ayuda",
+      "Cambia el foco hacia aspectos positivos",
+      "Es ingenuo",
+      "Solo para optimistas"
+    ],
+    "correct": 1,
+    "explanation": "La gratitud puede cambiar el foco de los problemas hacia los recursos y los aspectos positivos de la vida."
+  },
+  {
+    "question": "¿Qué es la resolución planificada de problemas?",
+    "options": [
+      "Preocuparse",
+      "Un enfoque sistemático para resolver problemas",
+      "Esperar la solución",
+      "Evitar el problema"
+    ],
+    "correct": 1,
+    "explanation": "La resolución planificada de problemas es un enfoque sistemático en el que identificas el problema, evalúas alternativas y eliges una solución."
+  },
+  {
+    "question": "¿Por qué es importante la flexibilidad en el afrontamiento?",
+    "options": [
+      "No es importante",
+      "Distintas situaciones requieren distintas estrategias",
+      "Siempre hay que hacer lo mismo",
+      "La flexibilidad es debilidad"
+    ],
+    "correct": 1,
+    "explanation": "La flexibilidad te permite adaptar las estrategias de afrontamiento a distintas situaciones y necesidades."
+  },
+  {
+    "question": "¿Qué es la comparación social en el afrontamiento?",
+    "options": [
+      "Siempre es útil",
+      "Puede ser perjudicial cuando conduce a una autoevaluación negativa",
+      "Es la mejor estrategia",
+      "Es irrelevante"
+    ],
+    "correct": 1,
+    "explanation": "La comparación social puede ser perjudicial cuando lleva a sentirse insuficiente."
+  },
+  {
+    "question": "¿Cómo pueden ayudar las técnicas de anclaje?",
+    "options": [
+      "No ayudan",
+      "Te devuelven al presente y reducen la ansiedad",
+      "Solo para casos graves",
+      "Son complicadas"
+    ],
+    "correct": 1,
+    "explanation": "Las técnicas de anclaje utilizan los sentidos para devolverte al presente y reducir la ansiedad."
+  },
+  {
+    "question": "¿Qué es la autoeficacia de afrontamiento?",
+    "options": [
+      "Optimismo ciego",
+      "La creencia en tu capacidad para afrontar los desafíos",
+      "Creer que todo saldrá bien",
+      "Expectativas poco realistas"
+    ],
+    "correct": 1,
+    "explanation": "La autoeficacia de afrontamiento es la creencia de que tienes la capacidad de afrontar los desafíos e influir en los resultados."
+  },
+  {
+    "question": "¿Por qué es importante conocer tus propios límites?",
+    "options": [
+      "No es importante",
+      "Previene el agotamiento y la sensación de verse desbordado",
+      "Los límites son para los débiles",
+      "Siempre hay que exigirse"
+    ],
+    "correct": 1,
+    "explanation": "Conocer tus propios límites te ayuda a saber cuándo necesitas tomarte una pausa o buscar ayuda."
+  },
+  {
+    "question": "¿Cuál es el papel de la esperanza en el afrontamiento?",
+    "options": [
+      "La esperanza es ingenua",
+      "La esperanza aporta motivación y perseverancia",
+      "La esperanza es poco realista",
+      "Solo para optimistas"
+    ],
+    "correct": 1,
+    "explanation": "La esperanza da motivación para seguir adelante y creer que las cosas pueden mejorar."
+  },
+  {
+    "question": "¿Cómo influye el diálogo interno en el afrontamiento?",
+    "options": [
+      "No influye",
+      "El diálogo interno negativo puede aumentar el estrés, mientras que el positivo favorece el afrontamiento",
+      "El diálogo interno es raro",
+      "Solo para niños"
+    ],
+    "correct": 1,
+    "explanation": "La forma en que te hablas a ti mismo influye en cómo manejas el estrés y los desafíos."
+  },
+  {
+    "question": "¿Cuál es la importancia del sentido en el afrontamiento?",
+    "options": [
+      "El sentido es irrelevante",
+      "Encontrar un sentido puede ayudarte a atravesar momentos difíciles",
+      "El sentido es solo filosofía",
+      "No es práctico"
+    ],
+    "correct": 1,
+    "explanation": "Encontrar un sentido en experiencias difíciles puede fortalecer la resiliencia y promover el crecimiento."
+  },
+  {
+    "question": "¿Por qué es importante expresar las emociones?",
+    "options": [
+      "Es una debilidad",
+      "Favorece el procesamiento emocional y la salud",
+      "Las emociones deben reprimirse",
+      "Solo para personas sensibles"
+    ],
+    "correct": 1,
+    "explanation": "Expresar las emociones de manera saludable favorece el procesamiento emocional y la salud mental."
+  },
+  {
+    "question": "¿Cuáles son los roles de los amigos en el afrontamiento?",
+    "options": [
+      "Los amigos no son importantes",
+      "Aportan apoyo, perspectiva y ayuda práctica",
+      "Los amigos aumentan el estrés",
+      "Hay que arreglárselas solo"
+    ],
+    "correct": 1,
+    "explanation": "Los amigos pueden ofrecer apoyo emocional, nuevas perspectivas y ayuda práctica en momentos difíciles."
+  },
+  {
+    "question": "¿Cómo puede ayudar la estructura con el afrontamiento?",
+    "options": [
+      "La estructura limita",
+      "Aporta previsibilidad y control",
+      "La estructura aumenta el estrés",
+      "Solo para maniáticos del control"
+    ],
+    "correct": 1,
+    "explanation": "La estructura y las rutinas aportan una sensación de control y previsibilidad que puede reducir el estrés."
+  },
+  {
+    "question": "¿Qué es el crecimiento postraumático?",
+    "options": [
+      "Un problema",
+      "Un cambio psicológico positivo tras afrontar experiencias difíciles",
+      "Imposible",
+      "Solo para algunos"
+    ],
+    "correct": 1,
+    "explanation": "El crecimiento postraumático es un desarrollo personal positivo que puede surgir tras afrontar desafíos graves."
+  },
+  {
+    "question": "¿Por qué el descanso es parte del afrontamiento?",
+    "options": [
+      "Descansar es pereza",
+      "El cuerpo y la mente necesitan descansar para funcionar de manera óptima",
+      "El descanso no es importante",
+      "Siempre hay que estar activo"
+    ],
+    "correct": 1,
+    "explanation": "El descanso es esencial para que el cuerpo y la mente puedan regenerarse y manejar el estrés de forma eficaz."
+  },
+  {
+    "question": "¿Qué es la flexibilidad de afrontamiento?",
+    "options": [
+      "Usar siempre la misma estrategia",
+      "La capacidad de adaptar las estrategias según la situación",
+      "Rendirse rápidamente",
+      "No tiene ningún significado especial"
+    ],
+    "correct": 1,
+    "explanation": "La flexibilidad de afrontamiento es la capacidad de elegir y adaptar estrategias en función de lo que requiera la situación."
+  }
+]

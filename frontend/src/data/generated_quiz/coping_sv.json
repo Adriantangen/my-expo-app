@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Vad är coping?",
+    "options": [
+      "Att undvika problem",
+      "Strategier för att hantera utmaningar",
+      "Att alltid vara positiv",
+      "Att inte känna stress"
+    ],
+    "correct": 1,
+    "explanation": "Coping är strategier och metoder vi använder för att hantera utmaningar och stress."
+  },
+  {
+    "question": "Vad är en hälsosam copingstrategi?",
+    "options": [
+      "Att trycka undan känslor",
+      "Att prata med någon du litar på",
+      "Att ignorera problemet",
+      "Att isolera sig"
+    ],
+    "correct": 1,
+    "explanation": "Att prata med någon du litar på är ett hälsosamt sätt att hantera svåra situationer."
+  },
+  {
+    "question": "Vad är en ohälsosam copingstrategi?",
+    "options": [
+      "Fysisk aktivitet",
+      "Överdriven alkoholkonsumtion",
+      "Meditation",
+      "Sömn"
+    ],
+    "correct": 1,
+    "explanation": "Överdriven alkoholkonsumtion är en ohälsosam copingstrategi som kan förvärra problem."
+  },
+  {
+    "question": "Varför är andningen viktig i coping?",
+    "options": [
+      "Den är inte viktig",
+      "Den lugnar nervsystemet",
+      "Den ökar stressen",
+      "Bara för yoga"
+    ],
+    "correct": 1,
+    "explanation": "Djupandning aktiverar kroppens avslappningsrespons och lugnar nervsystemet."
+  },
+  {
+    "question": "Vad innebär problemfokuserad coping?",
+    "options": [
+      "Att fokusera på problemet utan att lösa det",
+      "Att aktivt försöka lösa eller förändra situationen",
+      "Att ignorera problemet",
+      "Att klaga för andra"
+    ],
+    "correct": 1,
+    "explanation": "Problemfokuserad coping handlar om att aktivt arbeta med att lösa eller förändra situationen."
+  },
+  {
+    "question": "Vad är emotionsfokuserad coping?",
+    "options": [
+      "Att trycka undan känslor",
+      "Att hantera de känslomässiga reaktionerna på stress",
+      "Att bli arg",
+      "Att gråta hela tiden"
+    ],
+    "correct": 1,
+    "explanation": "Emotionsfokuserad coping handlar om att reglera och hantera de känslor som uppstår."
+  },
+  {
+    "question": "Kan fysisk aktivitet hjälpa vid coping?",
+    "options": [
+      "Nej",
+      "Ja, det frigör endorfiner",
+      "Bara vid fysiska problem",
+      "Det gör det värre"
+    ],
+    "correct": 1,
+    "explanation": "Fysisk aktivitet frigör endorfiner som förbättrar humöret och minskar stress."
+  },
+  {
+    "question": "Vad är socialt stöd i coping?",
+    "options": [
+      "Att vara ensam",
+      "Att söka hjälp och stöd från andra",
+      "Sociala medier",
+      "Att hjälpa andra först"
+    ],
+    "correct": 1,
+    "explanation": "Socialt stöd innebär att söka hjälp, råd eller emotionellt stöd från andra."
+  },
+  {
+    "question": "Vad är mindfulness i coping?",
+    "options": [
+      "Att inte tänka",
+      "Att vara närvarande i stunden utan att döma",
+      "Endast meditation",
+      "Religiös praktik"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness handlar om att vara medvetet närvarande i stunden utan att döma."
+  },
+  {
+    "question": "Varför är sömn viktig för coping?",
+    "options": [
+      "Den är inte viktig",
+      "Kropp och sinne återhämtar sig",
+      "Man slipper tänka",
+      "För att undvika problem"
+    ],
+    "correct": 1,
+    "explanation": "God sömn är avgörande för att kropp och sinne ska återhämta sig och hantera stress bättre."
+  },
+  {
+    "question": "Vad är undvikandecoping?",
+    "options": [
+      "En hälsosam strategi",
+      "Att undvika att konfrontera problemet",
+      "Den bästa lösningen",
+      "Att ta pauser"
+    ],
+    "correct": 1,
+    "explanation": "Undvikandecoping innebär att undvika att konfrontera problemet, vilket ofta förvärrar situationen."
+  },
+  {
+    "question": "Hur kan dagboksskrivande hjälpa vid coping?",
+    "options": [
+      "Det hjälper inte",
+      "Det låter dig bearbeta tankar och känslor",
+      "Det ökar stress",
+      "Bara för författare"
+    ],
+    "correct": 1,
+    "explanation": "Dagboksskrivande hjälper dig att bearbeta tankar och känslor och kan ge klarhet i svåra situationer."
+  },
+  {
+    "question": "Vad är adaptiv coping?",
+    "options": [
+      "Att ge upp",
+      "Strategier som effektivt minskar stress",
+      "Att ignorera känslor",
+      "Att undvika alla problem"
+    ],
+    "correct": 1,
+    "explanation": "Adaptiv coping är strategier som effektivt minskar stress och främjar välbefinnande."
+  },
+  {
+    "question": "Vad är maladaptiv coping?",
+    "options": [
+      "Hälsosamma strategier",
+      "Strategier som ger kortvarig lindring men långsiktiga problem",
+      "Effektiv problemlösning",
+      "Att söka hjälp"
+    ],
+    "correct": 1,
+    "explanation": "Maladaptiv coping ger kortvarig lindring men kan leda till långsiktiga problem."
+  },
+  {
+    "question": "Varför är egenomsorg viktig i coping?",
+    "options": [
+      "Det är egoistiskt",
+      "Det bygger motståndskraft och resurser",
+      "Det är inte viktigt",
+      "Bara för de svaga"
+    ],
+    "correct": 1,
+    "explanation": "Egenomsorg bygger motståndskraft och ger dig resurser att hantera utmaningar."
+  },
+  {
+    "question": "Vad är kognitiv omstrukturering?",
+    "options": [
+      "Att ignorera tankar",
+      "Att förändra negativa tankemönster till mer realistiska",
+      "Att tänka positivt hela tiden",
+      "Att undvika att tänka"
+    ],
+    "correct": 1,
+    "explanation": "Kognitiv omstrukturering handlar om att identifiera och förändra olämpliga tankemönster."
+  },
+  {
+    "question": "Hur kan musik hjälpa vid coping?",
+    "options": [
+      "Det hjälper inte",
+      "Det kan reglera känslor och minska stress",
+      "Bara för musiker",
+      "Det distraherar bara"
+    ],
+    "correct": 1,
+    "explanation": "Musik kan påverka humöret, reglera känslor och vara en effektiv stressreducerande aktivitet."
+  },
+  {
+    "question": "Vad är aktiv coping?",
+    "options": [
+      "Att vänta på att problemet löser sig",
+      "Att ta konkreta steg för att hantera situationen",
+      "Att ignorera situationen",
+      "Att klaga"
+    ],
+    "correct": 1,
+    "explanation": "Aktiv coping innebär att vidta konkreta, målinriktade handlingar för att hantera situationen."
+  },
+  {
+    "question": "Varför är gränssättning viktig för coping?",
+    "options": [
+      "Det är oartigt",
+      "Det skyddar din psykiska hälsa och energi",
+      "Det är inte viktigt",
+      "Bara för besvärliga människor"
+    ],
+    "correct": 1,
+    "explanation": "Att sätta gränser skyddar din psykiska hälsa och förebygger utbrändhet."
+  },
+  {
+    "question": "Vad är copingresurser?",
+    "options": [
+      "Bara pengar",
+      "Inre och yttre resurser som hjälper dig att hantera stress",
+      "Endast professionell hjälp",
+      "Materiella saker"
+    ],
+    "correct": 1,
+    "explanation": "Copingresurser inkluderar inre styrkor, socialt stöd, färdigheter och yttre resurser."
+  },
+  {
+    "question": "Hur påverkar kosthållningen coping?",
+    "options": [
+      "Ingen koppling",
+      "Bra näring stödjer psykisk hälsa och stresstålighet",
+      "Bara för fysisk hälsa",
+      "Kosthållning är irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Bra näring ger kroppen och hjärnan de resurser de behöver för att hantera stress."
+  },
+  {
+    "question": "Vad är betydelsen av rutiner i coping?",
+    "options": [
+      "Rutiner är tråkiga",
+      "De ger förutsägbarhet och minskar stress",
+      "De är inte viktiga",
+      "Bara för barn"
+    ],
+    "correct": 1,
+    "explanation": "Rutiner ger struktur och förutsägbarhet som kan minska stress och ångest."
+  },
+  {
+    "question": "Hur kan kreativa aktiviteter hjälpa vid coping?",
+    "options": [
+      "De hjälper inte",
+      "De ger utlopp för känslor och främjar flow",
+      "Bara för konstnärer",
+      "De är slöseri med tid"
+    ],
+    "correct": 1,
+    "explanation": "Kreativa aktiviteter kan ge känslomässigt utlopp och främja ett tillstånd av flow och välbefinnande."
+  },
+  {
+    "question": "Vad är betydelsen av humor i coping?",
+    "options": [
+      "Det är oseriöst",
+      "Humor kan lätta på stress och ge perspektiv",
+      "Det är olämpligt",
+      "Bara för komiker"
+    ],
+    "correct": 1,
+    "explanation": "Humor kan minska stress, ge perspektiv och stärka sociala band."
+  },
+  {
+    "question": "Varför är det viktigt att identifiera stressutlösare?",
+    "options": [
+      "Det är inte viktigt",
+      "Det hjälper dig att förbereda och planera coping",
+      "Det ökar stress",
+      "Bara för terapeuter"
+    ],
+    "correct": 1,
+    "explanation": "Att känna till dina stressutlösare hjälper dig att förbereda dig och välja lämpliga copingstrategier."
+  },
+  {
+    "question": "Vad är progressiv muskelavslappning?",
+    "options": [
+      "Intensiv träning",
+      "En teknik där man systematiskt spänner och slappnar av muskelgrupper",
+      "Endast massage",
+      "Att sova"
+    ],
+    "correct": 1,
+    "explanation": "Progressiv muskelavslappning är en teknik där du systematiskt spänner och slappnar av muskelgrupper för att minska fysisk spänning."
+  },
+  {
+    "question": "Hur kan naturen hjälpa vid coping?",
+    "options": [
+      "Naturen hjälper inte",
+      "Tid i naturen minskar stress och förbättrar humöret",
+      "Bara för friluftsmänniskor",
+      "Det är farligt"
+    ],
+    "correct": 1,
+    "explanation": "Forskning visar att tid i naturen sänker stresshormoner och förbättrar den psykiska hälsan."
+  },
+  {
+    "question": "Vad är acceptansbaserad coping?",
+    "options": [
+      "Att ge upp",
+      "Att acceptera det du inte kan förändra och fokusera på det du kan",
+      "Att gilla allt",
+      "Att inte bry sig"
+    ],
+    "correct": 1,
+    "explanation": "Acceptansbaserad coping innebär att acceptera svåra känslor och situationer som du inte kan förändra."
+  },
+  {
+    "question": "Varför är pauser viktiga för coping?",
+    "options": [
+      "De är inte viktiga",
+      "De förebygger utbrändhet och återställer energi",
+      "De är tecken på svaghet",
+      "Bara för lata människor"
+    ],
+    "correct": 1,
+    "explanation": "Regelbundna pauser förebygger utbrändhet och hjälper dig att behålla mental klarhet."
+  },
+  {
+    "question": "Vad är egenomsorg i krissituationer?",
+    "options": [
+      "Att ignorera krisen",
+      "Grundläggande handlingar för att ta hand om sig själv under stress",
+      "Att vara egoistisk",
+      "Lyx"
+    ],
+    "correct": 1,
+    "explanation": "Egenomsorg i kriser innebär grundläggande saker som sömn, mat och socialt stöd."
+  },
+  {
+    "question": "Hur kan visualisering hjälpa vid coping?",
+    "options": [
+      "Det hjälper inte",
+      "Det kan minska ångest och förbereda dig mentalt",
+      "Bara för idrottare",
+      "Det är orealistiskt"
+    ],
+    "correct": 1,
+    "explanation": "Visualisering kan hjälpa dig att känna dig mer förberedd och minska ångest inför utmanande situationer."
+  },
+  {
+    "question": "Vad är skillnaden mellan stress och utmaning?",
+    "options": [
+      "Ingen skillnad",
+      "Utmaningar kan vara motiverande medan stress överväldigar",
+      "Utmaning är värre",
+      "Stress är alltid dåligt"
+    ],
+    "correct": 1,
+    "explanation": "Utmaningar kan vara motiverande och utvecklande, medan stress ofta upplevs som överväldigande."
+  },
+  {
+    "question": "Varför är det viktigt att fira framsteg?",
+    "options": [
+      "Det är inte viktigt",
+      "Det motiverar och bygger självkänsla",
+      "Det är skryt",
+      "Bara för barn"
+    ],
+    "correct": 1,
+    "explanation": "Att uppmärksamma framsteg stärker motivationen och bygger tilltron till den egna copingförmågan."
+  },
+  {
+    "question": "Vad är betydelsen av perspektivtagande i coping?",
+    "options": [
+      "Det är inte viktigt",
+      "Det kan hjälpa dig att se situationen på nya sätt",
+      "Det är att ignorera känslor",
+      "Bara för filosofer"
+    ],
+    "correct": 1,
+    "explanation": "Perspektivtagande kan hjälpa dig att hitta nya lösningar och minska den känslomässiga intensiteten."
+  },
+  {
+    "question": "Hur kan tacksamhet hjälpa vid coping?",
+    "options": [
+      "Det hjälper inte",
+      "Det skiftar fokus till positiva aspekter",
+      "Det är naivt",
+      "Bara för optimister"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet kan skifta fokus från problem till resurser och positiva aspekter i livet."
+  },
+  {
+    "question": "Vad är planerad problemlösning?",
+    "options": [
+      "Att oroa sig",
+      "Ett systematiskt sätt att lösa problem",
+      "Att vänta på lösningen",
+      "Att undvika problemet"
+    ],
+    "correct": 1,
+    "explanation": "Planerad problemlösning är ett systematiskt arbetssätt där du identifierar problemet, överväger alternativ och väljer en lösning."
+  },
+  {
+    "question": "Varför är flexibilitet viktigt i coping?",
+    "options": [
+      "Det är inte viktigt",
+      "Olika situationer kräver olika strategier",
+      "Man bör alltid göra samma sak",
+      "Flexibilitet är svaghet"
+    ],
+    "correct": 1,
+    "explanation": "Flexibilitet gör att du kan anpassa copingstrategier efter olika situationer och behov."
+  },
+  {
+    "question": "Vad är social jämförelse i coping?",
+    "options": [
+      "Alltid hjälpsamt",
+      "Kan vara skadligt när det leder till negativ självbedömning",
+      "Den bästa strategin",
+      "Irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Social jämförelse kan vara skadlig när den leder till att man känner sig otillräcklig."
+  },
+  {
+    "question": "Hur kan förankringstekniker hjälpa?",
+    "options": [
+      "De hjälper inte",
+      "De hjälper dig tillbaka till nuet och minskar ångest",
+      "Bara för allvarliga fall",
+      "De är komplicerade"
+    ],
+    "correct": 1,
+    "explanation": "Förankringstekniker använder sinnena för att hjälpa dig tillbaka till nuet och minska ångest."
+  },
+  {
+    "question": "Vad är copingtron?",
+    "options": [
+      "Blind optimism",
+      "Tilltro till den egna förmågan att hantera utmaningar",
+      "Att tro att allt går bra",
+      "Orealistiska förväntningar"
+    ],
+    "correct": 1,
+    "explanation": "Copingtron är tilltron till att du har förmågan att hantera utmaningar och påverka utfallet."
+  },
+  {
+    "question": "Varför är det viktigt att känna sina egna gränser?",
+    "options": [
+      "Det är inte viktigt",
+      "Det förebygger utbrändhet och överväldigande känslor",
+      "Gränser är för svaga",
+      "Man bör alltid pressa sig"
+    ],
+    "correct": 1,
+    "explanation": "Att känna sina egna gränser hjälper dig att veta när du behöver ta en paus eller söka hjälp."
+  },
+  {
+    "question": "Vilken roll spelar hopp i coping?",
+    "options": [
+      "Hopp är naivt",
+      "Hopp ger motivation och uthållighet",
+      "Hopp är orealistiskt",
+      "Bara för optimister"
+    ],
+    "correct": 1,
+    "explanation": "Hopp ger motivation att fortsätta och tro på att saker kan bli bättre."
+  },
+  {
+    "question": "Hur påverkar självsnack coping?",
+    "options": [
+      "Ingen påverkan",
+      "Negativt självsnack kan öka stress medan positivt stödjer coping",
+      "Självsnack är konstigt",
+      "Bara för barn"
+    ],
+    "correct": 1,
+    "explanation": "Hur du pratar med dig själv påverkar hur du hanterar stress och utmaningar."
+  },
+  {
+    "question": "Vad är betydelsen av mening i coping?",
+    "options": [
+      "Mening är irrelevant",
+      "Att hitta mening kan hjälpa dig genom svåra tider",
+      "Mening är bara filosofi",
+      "Inte praktiskt"
+    ],
+    "correct": 1,
+    "explanation": "Att hitta mening i svåra upplevelser kan stärka motståndskraft och främja utveckling."
+  },
+  {
+    "question": "Varför är det viktigt att uttrycka känslor?",
+    "options": [
+      "Det är svaghet",
+      "Det främjar emotionell bearbetning och hälsa",
+      "Känslor bör tryckas undan",
+      "Bara för känsliga människor"
+    ],
+    "correct": 1,
+    "explanation": "Att uttrycka känslor på hälsosamma sätt främjar emotionell bearbetning och psykisk hälsa."
+  },
+  {
+    "question": "Vilka roller har vänner i coping?",
+    "options": [
+      "Vänner är inte viktiga",
+      "De ger stöd, perspektiv och praktisk hjälp",
+      "Vänner ökar stress",
+      "Man bör klara sig själv"
+    ],
+    "correct": 1,
+    "explanation": "Vänner kan ge emotionellt stöd, nya perspektiv och praktisk hjälp i svåra tider."
+  },
+  {
+    "question": "Hur kan struktur hjälpa vid coping?",
+    "options": [
+      "Struktur är begränsande",
+      "Det ger förutsägbarhet och kontroll",
+      "Struktur ökar stress",
+      "Bara för kontrollfreak"
+    ],
+    "correct": 1,
+    "explanation": "Struktur och rutiner ger en känsla av kontroll och förutsägbarhet som kan minska stress."
+  },
+  {
+    "question": "Vad är posttraumatisk tillväxt?",
+    "options": [
+      "Ett problem",
+      "Positiv psykologisk förändring efter att ha hanterat svåra upplevelser",
+      "Omöjligt",
+      "Bara för vissa"
+    ],
+    "correct": 1,
+    "explanation": "Posttraumatisk tillväxt är en positiv personlig utveckling som kan komma av att hantera allvarliga utmaningar."
+  },
+  {
+    "question": "Varför är vila en del av coping?",
+    "options": [
+      "Vila är lathet",
+      "Kropp och sinne behöver vila för att fungera optimalt",
+      "Vila är inte viktigt",
+      "Man bör alltid vara aktiv"
+    ],
+    "correct": 1,
+    "explanation": "Vila är avgörande för att kropp och sinne ska kunna återhämta sig och hantera stress effektivt."
+  },
+  {
+    "question": "Vad är copingflexibilitet?",
+    "options": [
+      "Att alltid använda samma strategi",
+      "Förmågan att anpassa strategier utifrån situationen",
+      "Att ge upp snabbt",
+      "Ingen särskild betydelse"
+    ],
+    "correct": 1,
+    "explanation": "Copingflexibilitet är förmågan att välja och anpassa strategier utifrån vad situationen kräver."
+  }
+]

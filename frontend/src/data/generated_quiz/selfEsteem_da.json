@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Hvad handler selvværd om?",
+    "options": [
+      "Hvor dygtig du er på jobbet",
+      "Den grundlæggende følelse, du har om dig selv",
+      "Hvordan andre ser på dig",
+      "Dine fysiske egenskaber"
+    ],
+    "correct": 1,
+    "explanation": "Selvværd handler om den grundlæggende følelse, du har om dig selv."
+  },
+  {
+    "question": "Er selvværd og selvtillid det samme?",
+    "options": [
+      "Ja, de er helt ens",
+      "Nej, de er forskellige ting",
+      "Selvtillid er en del af selvværd",
+      "De bruges i flæng"
+    ],
+    "correct": 1,
+    "explanation": "Selvværd handler om, hvem du ER, selvtillid handler om, hvad du GØR."
+  },
+  {
+    "question": "Hvad handler selvværd IKKE om?",
+    "options": [
+      "Din værdi som menneske",
+      "Dine præstationer",
+      "At føle sig god nok",
+      "Indre værdi"
+    ],
+    "correct": 1,
+    "explanation": "Selvværd handler om din iboende værdi, ikke om præstationer."
+  },
+  {
+    "question": "Kan selvværd være godt, selv om du ikke er perfekt?",
+    "options": [
+      "Nej, man skal være perfekt",
+      "Ja, selvværd handler ikke om perfektion",
+      "Kun delvist",
+      "Det afhænger af situationen"
+    ],
+    "correct": 1,
+    "explanation": "Godt selvværd handler om at acceptere sig selv med styrker OG svagheder."
+  },
+  {
+    "question": "Hvad er et tegn på sundt selvværd?",
+    "options": [
+      "Aldrig at begå fejl",
+      "At acceptere sig selv med styrker og svagheder",
+      "At være bedre end alle andre",
+      "Aldrig at have brug for hjælp"
+    ],
+    "correct": 1,
+    "explanation": "Sundt selvværd betyder at acceptere sig selv, som man er."
+  },
+  {
+    "question": "Handler selvværd om, hvem du er, eller hvad du gør?",
+    "options": [
+      "Hvad du gør",
+      "Hvem du ER",
+      "Begge dele lige meget",
+      "Ingen af delene"
+    ],
+    "correct": 1,
+    "explanation": "Selvværd handler om, hvem du ER som person."
+  },
+  {
+    "question": "Hvad er grundlaget for godt selvværd?",
+    "options": [
+      "Succes i karrieren",
+      "At føle sig værdifuld uafhængigt af præstationer",
+      "At have mange venner",
+      "At se godt ud"
+    ],
+    "correct": 1,
+    "explanation": "Grundlaget er at føle sig værdifuld uafhængigt af ydre faktorer."
+  },
+  {
+    "question": "Er selvværd medfødt, eller kan det udvikles?",
+    "options": [
+      "100% medfødt",
+      "Kan udvikles og ændres",
+      "Fastlægges i barndommen",
+      "Kun genetisk"
+    ],
+    "correct": 1,
+    "explanation": "Selvværd kan udvikles og styrkes gennem livet."
+  },
+  {
+    "question": "Hvad er forskellen på selvværd og selvtillid?",
+    "options": [
+      "Der er ingen forskel",
+      "Selvværd = hvem du er, selvtillid = hvad du gør",
+      "Selvtillid er vigtigere",
+      "Selvværd er det samme som selvbillede"
+    ],
+    "correct": 1,
+    "explanation": "Selvværd handler om din værdi som menneske, selvtillid om dine færdigheder."
+  },
+  {
+    "question": "Hvad kan styrke selvværdet?",
+    "options": [
+      "At sammenligne sig med andre",
+      "Selvmedfølelse og accept",
+      "At være perfekt",
+      "At undgå udfordringer"
+    ],
+    "correct": 1,
+    "explanation": "Selvmedfølelse og accept er nøglen til godt selvværd."
+  },
+  {
+    "question": "Hvordan påvirker indre kritik selvværdet?",
+    "options": [
+      "Den har ingen effekt",
+      "Den kan svække selvværdet",
+      "Den styrker altid selvværdet",
+      "Den er nødvendig for vækst"
+    ],
+    "correct": 1,
+    "explanation": "Indre kritik kan svække selvværdet, når den bliver for streng."
+  },
+  {
+    "question": "Hvad er selvbillede?",
+    "options": [
+      "Hvordan du ser ud",
+      "Den opfattelse, du har af dig selv",
+      "Hvad andre tænker om dig",
+      "Din rolle i samfundet"
+    ],
+    "correct": 1,
+    "explanation": "Selvbillede er den opfattelse, du har af dig selv som person."
+  },
+  {
+    "question": "Kan lavt selvværd ændres?",
+    "options": [
+      "Nej, det er permanent",
+      "Ja, med indsats og tid",
+      "Kun med professionel hjælp",
+      "Kun i ung alder"
+    ],
+    "correct": 1,
+    "explanation": "Lavt selvværd kan forbedres med bevidst indsats og arbejde med sig selv."
+  },
+  {
+    "question": "Hvad er en almindelig årsag til lavt selvværd?",
+    "options": [
+      "For meget søvn",
+      "Negative barndomsoplevelser",
+      "For godt helbred",
+      "For mange venner"
+    ],
+    "correct": 1,
+    "explanation": "Negative barndomsoplevelser kan bidrage til udviklingen af lavt selvværd."
+  },
+  {
+    "question": "Hvordan kan du tale mere positivt til dig selv?",
+    "options": [
+      "Ignorere alle følelser",
+      "Erstatte negative tanker med realistiske",
+      "Aldrig kritisere dig selv",
+      "Sammenligne dig med andre"
+    ],
+    "correct": 1,
+    "explanation": "At erstatte negative tanker med mere realistiske og venlige tanker hjælper."
+  },
+  {
+    "question": "Hvad betyder det at sætte sunde grænser?",
+    "options": [
+      "Aldrig at sige nej",
+      "At beskytte dine behov og værdier",
+      "At isolere sig fra andre",
+      "Altid at prioritere andre"
+    ],
+    "correct": 1,
+    "explanation": "Sunde grænser handler om at beskytte dine egne behov og værdier."
+  },
+  {
+    "question": "Hvorfor er selvaccept vigtig?",
+    "options": [
+      "Det gør dig perfekt",
+      "Det er grundlaget for godt selvværd",
+      "Det stopper al vækst",
+      "Det er egoistisk"
+    ],
+    "correct": 1,
+    "explanation": "Selvaccept er fundamentet for at opbygge et sundt selvværd."
+  },
+  {
+    "question": "Hvad er tegn på lavt selvværd?",
+    "options": [
+      "Høj selvtillid",
+      "Konstant sammenligning med andre",
+      "At tage imod komplimenter",
+      "At sætte sunde grænser"
+    ],
+    "correct": 1,
+    "explanation": "Konstant sammenligning med andre kan være et tegn på lavt selvværd."
+  },
+  {
+    "question": "Hvordan påvirker sociale medier selvværdet?",
+    "options": [
+      "Altid positivt",
+      "Kan føre til sammenligning og usikkerhed",
+      "Har ingen effekt",
+      "Styrker altid selvbilledet"
+    ],
+    "correct": 1,
+    "explanation": "Sociale medier kan føre til sammenligning, som svækker selvværdet."
+  },
+  {
+    "question": "Hvad er en styrke ved godt selvværd?",
+    "options": [
+      "Aldrig at føle tvivl",
+      "Bedre evne til at håndtere modgang",
+      "At være bedre end alle andre",
+      "Aldrig at have brug for andre"
+    ],
+    "correct": 1,
+    "explanation": "Godt selvværd giver bedre modstandskraft i mødet med udfordringer."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at fejre små sejre?",
+    "options": [
+      "Det er spild af tid",
+      "Det opbygger et positivt selvværd",
+      "Det gør dig arrogant",
+      "Det har ingen værdi"
+    ],
+    "correct": 1,
+    "explanation": "At fejre små sejre styrker selvværdet og motivationen."
+  },
+  {
+    "question": "Hvad er selvmedfølelse?",
+    "options": [
+      "At have ondt af sig selv",
+      "At behandle dig selv med venlighed",
+      "At ignorere egne fejl",
+      "At være egoistisk"
+    ],
+    "correct": 1,
+    "explanation": "Selvmedfølelse handler om at være venlig mod dig selv, især i svære tider."
+  },
+  {
+    "question": "Hvordan kan negative oplevelser påvirke selvværdet?",
+    "options": [
+      "De har ingen effekt",
+      "De kan svække selvværdet midlertidigt eller på længere sigt",
+      "De styrker altid selvværdet",
+      "De er altid positive"
+    ],
+    "correct": 1,
+    "explanation": "Negative oplevelser kan påvirke selvværdet, men effekten kan bearbejdes."
+  },
+  {
+    "question": "Hvad er et sundt forhold til fejl?",
+    "options": [
+      "Aldrig at begå fejl",
+      "At se fejl som muligheder for læring",
+      "At straffe sig selv for fejl",
+      "At ignorere alle fejl"
+    ],
+    "correct": 1,
+    "explanation": "Et sundt forhold til fejl indebærer at se dem som læringsmuligheder."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at kende sine styrker?",
+    "options": [
+      "For at prale",
+      "For at opbygge selvtillid og selvværd",
+      "Det er ikke vigtigt",
+      "For at sammenligne sig med andre"
+    ],
+    "correct": 1,
+    "explanation": "At kende sine styrker hjælper med at opbygge et positivt selvværd."
+  },
+  {
+    "question": "Hvad er perfektionisme?",
+    "options": [
+      "En positiv egenskab",
+      "Urealistisk høje standarder, som kan skade selvværdet",
+      "Nøglen til succes",
+      "Sund selvkritik"
+    ],
+    "correct": 1,
+    "explanation": "Perfektionisme indebærer urealistisk høje standarder, som ofte skader selvværdet."
+  },
+  {
+    "question": "Hvordan kan du styrke din indre stemme?",
+    "options": [
+      "Ved at ignorere den",
+      "Ved at øve dig i positiv selvsnak",
+      "Ved at kritisere dig selv mere",
+      "Ved at undgå refleksion"
+    ],
+    "correct": 1,
+    "explanation": "Positiv selvsnak styrker den indre stemme og selvværdet."
+  },
+  {
+    "question": "Hvad er en vigtig del af selvaccept?",
+    "options": [
+      "At være perfekt",
+      "At anerkende både styrker og svagheder",
+      "At ignorere svagheder",
+      "At sammenligne sig med andre"
+    ],
+    "correct": 1,
+    "explanation": "Selvaccept indebærer at anerkende hele dig selv, med alle sider."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at tage vare på sig selv?",
+    "options": [
+      "Det er egoistisk",
+      "Det styrker selvværd og trivsel",
+      "Det har ingen værdi",
+      "Andre bør altid komme først"
+    ],
+    "correct": 1,
+    "explanation": "At tage vare på sig selv er grundlæggende for godt selvværd og mental sundhed."
+  },
+  {
+    "question": "Hvad er en konsekvens af konstant selvkritik?",
+    "options": [
+      "Bedre præstationer",
+      "Svækket selvværd og øget stress",
+      "Ingen effekt",
+      "Bedre relationer"
+    ],
+    "correct": 1,
+    "explanation": "Konstant selvkritik svækker selvværdet og øger stressniveauet."
+  },
+  {
+    "question": "Hvordan påvirker tidlige relationer selvværdet?",
+    "options": [
+      "De har ingen effekt",
+      "De lægger grundlaget for selvværd",
+      "De er irrelevante som voksen",
+      "Kun negative oplevelser tæller"
+    ],
+    "correct": 1,
+    "explanation": "Tidlige relationer, især med omsorgspersoner, former grundlaget for selvværd."
+  },
+  {
+    "question": "Hvad kan hjælpe med at opbygge selvværd?",
+    "options": [
+      "At sammenligne sig med andre",
+      "At sætte realistiske mål og nå dem",
+      "At undgå alle udfordringer",
+      "Aldrig at prøve nye ting"
+    ],
+    "correct": 1,
+    "explanation": "At sætte og nå realistiske mål styrker selvværdet gradvist."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at være autentisk?",
+    "options": [
+      "Det er ikke vigtigt",
+      "Autenticitet understøtter et sundt selvværd",
+      "Det er for risikabelt",
+      "Andre kan ikke lide det"
+    ],
+    "correct": 1,
+    "explanation": "At være autentisk styrker selvværdet, fordi du lever i tråd med dine værdier."
+  },
+  {
+    "question": "Hvad er et tegn på, at du har accepteret dig selv?",
+    "options": [
+      "Du føler dig perfekt",
+      "Du kan anerkende fejl uden selvforagt",
+      "Du er ligeglad med alting",
+      "Du begår aldrig fejl"
+    ],
+    "correct": 1,
+    "explanation": "Selvaccept betyder at kunne se egne fejl uden at dømme dig selv hårdt."
+  },
+  {
+    "question": "Hvordan påvirker præstationspres selvværdet?",
+    "options": [
+      "Det styrker altid selvværdet",
+      "Det kan skabe usikkerhed og tvivl",
+      "Det har ingen effekt",
+      "Det er altid positivt"
+    ],
+    "correct": 1,
+    "explanation": "Højt præstationspres kan føre til, at selvværdet bliver knyttet til resultater."
+  },
+  {
+    "question": "Hvad er vigtigt at huske om selvværd?",
+    "options": [
+      "Det er konstant",
+      "Det kan variere og påvirkes",
+      "Det bestemmes af andre",
+      "Det kan ikke ændres"
+    ],
+    "correct": 1,
+    "explanation": "Selvværd kan variere over tid og påvirkes af mange faktorer."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at have medfølelse med sig selv?",
+    "options": [
+      "Det er egoistisk",
+      "Det hjælper dig med at komme dig efter modgang",
+      "Det stopper udvikling",
+      "Det er unødvendigt"
+    ],
+    "correct": 1,
+    "explanation": "Selvmedfølelse hjælper dig med at bearbejde svære følelser og komme videre."
+  },
+  {
+    "question": "Hvad kan der ske, når selvværdet er meget lavt?",
+    "options": [
+      "Bedre relationer",
+      "Øget risiko for depression og angst",
+      "Højere produktivitet",
+      "Bedre fysisk sundhed"
+    ],
+    "correct": 1,
+    "explanation": "Meget lavt selvværd kan øge risikoen for psykiske udfordringer."
+  },
+  {
+    "question": "Hvordan kan du begynde at arbejde med dit selvværd?",
+    "options": [
+      "Ignorere problemet",
+      "Blive bevidst om negative tankemønstre",
+      "Sammenligne dig endnu mere med andre",
+      "Vente på, at det går over"
+    ],
+    "correct": 1,
+    "explanation": "Første skridt er at blive bevidst om negative tankemønstre og hvordan de påvirker dig."
+  },
+  {
+    "question": "Hvad er en myte om selvværd?",
+    "options": [
+      "Selvværd kan opbygges",
+      "Selvværd skal fortjenes gennem præstationer",
+      "Selvværd handler om, hvem du er",
+      "Selvværd kan ændres"
+    ],
+    "correct": 1,
+    "explanation": "En almindelig myte er, at selvværd skal fortjenes - det handler om din iboende værdi."
+  },
+  {
+    "question": "Hvordan påvirker negative tanker selvværdet?",
+    "options": [
+      "De har ingen effekt",
+      "De kan svække selvværdet over tid",
+      "De styrker selvværdet",
+      "De er altid sande"
+    ],
+    "correct": 1,
+    "explanation": "Gentagne negative tanker kan gradvist svække selvværdet."
+  },
+  {
+    "question": "Hvad betyder det at have et realistisk selvbillede?",
+    "options": [
+      "Kun at se det negative",
+      "At se både styrker og områder, der kan udvikles",
+      "Kun at se det positive",
+      "At ignorere alt ved sig selv"
+    ],
+    "correct": 1,
+    "explanation": "Et realistisk selvbillede indebærer at se hele billedet, både styrker og udviklingsområder."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at undgå sammenligning?",
+    "options": [
+      "Sammenligning er altid godt",
+      "Det kan svække selvværdet",
+      "Det motiverer altid",
+      "Det har ingen effekt"
+    ],
+    "correct": 1,
+    "explanation": "At sammenligne sig med andre kan føre til negative følelser om sig selv."
+  },
+  {
+    "question": "Hvad er en positiv selvbekræftelse?",
+    "options": [
+      "At prale af sig selv",
+      "En positiv udtalelse om dig selv, som du gentager",
+      "At ignorere problemer",
+      "At lyve for dig selv"
+    ],
+    "correct": 1,
+    "explanation": "Positive selvbekræftelser er støttende udsagn, der styrker selvværdet."
+  },
+  {
+    "question": "Hvordan påvirker relationer selvværdet?",
+    "options": [
+      "De har ingen effekt",
+      "Støttende relationer styrker selvværdet",
+      "Alle relationer er negative",
+      "Relationer er irrelevante"
+    ],
+    "correct": 1,
+    "explanation": "Støttende og sunde relationer kan styrke selvværdet betydeligt."
+  },
+  {
+    "question": "Hvad er vigtigt at huske, når du føler dig usikker?",
+    "options": [
+      "Følelser er fakta",
+      "Følelser er midlertidige og ikke fakta",
+      "Du bør altid ignorere følelser",
+      "Usikkerhed er permanent"
+    ],
+    "correct": 1,
+    "explanation": "Følelser, herunder usikkerhed, er midlertidige og afspejler ikke altid virkeligheden."
+  },
+  {
+    "question": "Hvordan kan du vise dig selv mere respekt?",
+    "options": [
+      "Ved at stille urealistiske krav",
+      "Ved at sætte sunde grænser og tage vare på dig selv",
+      "Ved at ignorere egne behov",
+      "Ved aldrig at sige nej"
+    ],
+    "correct": 1,
+    "explanation": "Selvrespekt viser sig gennem sunde grænser og egenomsorg."
+  },
+  {
+    "question": "Hvad er en vigtig indsigt om selvværd?",
+    "options": [
+      "Det afhænger helt af andre",
+      "Du har indflydelse på dit eget selvværd",
+      "Det kan ikke ændres",
+      "Det er genetisk bestemt"
+    ],
+    "correct": 1,
+    "explanation": "Du har mulighed for at påvirke og styrke dit eget selvværd."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at anerkende egne følelser?",
+    "options": [
+      "Det er spild af tid",
+      "Det er en del af selvaccept og selvværd",
+      "Følelser bør ignoreres",
+      "Det gør dig svag"
+    ],
+    "correct": 1,
+    "explanation": "At anerkende følelser er vigtigt for selvaccept og et sundt selvværd."
+  },
+  {
+    "question": "Hvad kan du gøre, når indre kritik bliver for stærk?",
+    "options": [
+      "Lytte til den",
+      "Udfordre den med mere balancerede tanker",
+      "Ignorere alle tanker",
+      "Give op"
+    ],
+    "correct": 1,
+    "explanation": "At udfordre indre kritik med mere balancerede perspektiver hjælper."
+  }
+]

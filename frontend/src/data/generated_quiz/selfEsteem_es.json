@@ -1,0 +1,552 @@
+[
+  {
+    "question": "¿De qué trata la autoestima?",
+    "options": [
+      "De lo competente que eres en el trabajo",
+      "De la sensación básica que tienes sobre ti mismo/a",
+      "De cómo te ven los demás",
+      "De tus características físicas"
+    ],
+    "correct": 1,
+    "explanation": "La autoestima trata de la sensación básica que tienes sobre ti mismo/a."
+  },
+  {
+    "question": "¿La autoestima y la autoconfianza son lo mismo?",
+    "options": [
+      "Sí, son exactamente iguales",
+      "No, son cosas diferentes",
+      "La autoconfianza es una parte de la autoestima",
+      "Se usan indistintamente"
+    ],
+    "correct": 1,
+    "explanation": "La autoestima trata de quién ERES; la autoconfianza trata de lo que HACES."
+  },
+  {
+    "question": "¿De qué NO trata la autoestima?",
+    "options": [
+      "De tu valor como ser humano",
+      "De tus logros",
+      "De sentirse suficientemente bueno/a",
+      "Del valor interior"
+    ],
+    "correct": 1,
+    "explanation": "La autoestima trata de tu valor inherente, no de los logros."
+  },
+  {
+    "question": "¿Puede ser buena la autoestima aunque no seas perfecto/a?",
+    "options": [
+      "No, hay que ser perfecto/a",
+      "Sí, la autoestima no trata de la perfección",
+      "Solo parcialmente",
+      "Depende de la situación"
+    ],
+    "correct": 1,
+    "explanation": "Una buena autoestima consiste en aceptarse con fortalezas Y debilidades."
+  },
+  {
+    "question": "¿Cuál es una señal de autoestima saludable?",
+    "options": [
+      "No cometer nunca errores",
+      "Aceptarse con fortalezas y debilidades",
+      "Ser mejor que todos los demás",
+      "No necesitar nunca ayuda"
+    ],
+    "correct": 1,
+    "explanation": "La autoestima saludable significa aceptarse tal como uno/a es."
+  },
+  {
+    "question": "¿La autoestima se trata de quién eres o de lo que haces?",
+    "options": [
+      "De lo que haces",
+      "De quién ERES",
+      "De ambas cosas por igual",
+      "De ninguna de las dos"
+    ],
+    "correct": 1,
+    "explanation": "La autoestima trata de quién ERES como persona."
+  },
+  {
+    "question": "¿Cuál es la base de una buena autoestima?",
+    "options": [
+      "El éxito profesional",
+      "Sentirse valioso/a independientemente de los logros",
+      "Tener muchos amigos",
+      "Verse bien"
+    ],
+    "correct": 1,
+    "explanation": "La base es sentirse valioso/a independientemente de factores externos."
+  },
+  {
+    "question": "¿La autoestima es innata o se puede desarrollar?",
+    "options": [
+      "100% innata",
+      "Se puede desarrollar y cambiar",
+      "Se determina en la infancia",
+      "Solo es genética"
+    ],
+    "correct": 1,
+    "explanation": "La autoestima puede desarrollarse y fortalecerse a lo largo de la vida."
+  },
+  {
+    "question": "¿Cuál es la diferencia entre autoestima y autoconfianza?",
+    "options": [
+      "No hay diferencia",
+      "Autoestima = quién eres, autoconfianza = lo que haces",
+      "La autoconfianza es más importante",
+      "La autoestima es lo mismo que la autoimagen"
+    ],
+    "correct": 1,
+    "explanation": "La autoestima trata de tu valor como ser humano; la autoconfianza, de tus habilidades."
+  },
+  {
+    "question": "¿Qué puede fortalecer la autoestima?",
+    "options": [
+      "Compararse con los demás",
+      "Autocompasión y aceptación",
+      "Ser perfecto/a",
+      "Evitar los desafíos"
+    ],
+    "correct": 1,
+    "explanation": "La autocompasión y la aceptación son la clave de una buena autoestima."
+  },
+  {
+    "question": "¿Cómo afecta la autocrítica interna a la autoestima?",
+    "options": [
+      "No tiene ningún efecto",
+      "Puede debilitar la autoestima",
+      "Siempre fortalece la autoestima",
+      "Es necesaria para el crecimiento"
+    ],
+    "correct": 1,
+    "explanation": "La autocrítica interna puede debilitar la autoestima cuando se vuelve demasiado dura."
+  },
+  {
+    "question": "¿Qué es la autoimagen?",
+    "options": [
+      "Cómo te ves",
+      "La percepción que tienes de ti mismo/a",
+      "Lo que los demás piensan de ti",
+      "Tu rol en la sociedad"
+    ],
+    "correct": 1,
+    "explanation": "La autoimagen es la percepción que tienes de ti mismo/a como persona."
+  },
+  {
+    "question": "¿Puede cambiar la baja autoestima?",
+    "options": [
+      "No, es permanente",
+      "Sí, con esfuerzo y tiempo",
+      "Solo con ayuda profesional",
+      "Solo a una edad temprana"
+    ],
+    "correct": 1,
+    "explanation": "La baja autoestima puede mejorar con un esfuerzo consciente y trabajo personal."
+  },
+  {
+    "question": "¿Cuál es una causa común de baja autoestima?",
+    "options": [
+      "Dormir demasiado",
+      "Experiencias negativas en la infancia",
+      "Tener una salud demasiado buena",
+      "Tener demasiados amigos"
+    ],
+    "correct": 1,
+    "explanation": "Las experiencias negativas en la infancia pueden contribuir al desarrollo de una baja autoestima."
+  },
+  {
+    "question": "¿Cómo puedes hablarte de forma más positiva?",
+    "options": [
+      "Ignorar todas las emociones",
+      "Reemplazar los pensamientos negativos por otros realistas",
+      "No criticarse nunca",
+      "Compararte con los demás"
+    ],
+    "correct": 1,
+    "explanation": "Reemplazar los pensamientos negativos por otros más realistas y amables ayuda."
+  },
+  {
+    "question": "¿Qué significa establecer límites saludables?",
+    "options": [
+      "No decir nunca que no",
+      "Proteger tus necesidades y valores",
+      "Aislarse de los demás",
+      "Priorizar siempre a los demás"
+    ],
+    "correct": 1,
+    "explanation": "Los límites saludables consisten en proteger tus propias necesidades y valores."
+  },
+  {
+    "question": "¿Por qué es importante la autoaceptación?",
+    "options": [
+      "Te hace perfecto/a",
+      "Es la base de una buena autoestima",
+      "Detiene todo crecimiento",
+      "Es egoísta"
+    ],
+    "correct": 1,
+    "explanation": "La autoaceptación es el fundamento para construir una autoestima saludable."
+  },
+  {
+    "question": "¿Cuáles son señales de baja autoestima?",
+    "options": [
+      "Alta autoconfianza",
+      "Compararse constantemente con los demás",
+      "Aceptar cumplidos",
+      "Establecer límites saludables"
+    ],
+    "correct": 1,
+    "explanation": "Compararse constantemente con los demás puede ser señal de baja autoestima."
+  },
+  {
+    "question": "¿Cómo afectan las redes sociales a la autoestima?",
+    "options": [
+      "Siempre de forma positiva",
+      "Pueden llevar a la comparación y la inseguridad",
+      "No tienen ningún efecto",
+      "Siempre fortalecen la autoimagen"
+    ],
+    "correct": 1,
+    "explanation": "Las redes sociales pueden llevar a comparaciones que debilitan la autoestima."
+  },
+  {
+    "question": "¿Cuál es una fortaleza de una buena autoestima?",
+    "options": [
+      "No sentir nunca dudas",
+      "Mayor capacidad para afrontar la adversidad",
+      "Ser mejor que todos los demás",
+      "No necesitar nunca a los demás"
+    ],
+    "correct": 1,
+    "explanation": "Una buena autoestima aporta mayor resiliencia ante los desafíos."
+  },
+  {
+    "question": "¿Por qué es importante celebrar las pequeñas victorias?",
+    "options": [
+      "Es una pérdida de tiempo",
+      "Construye una autoestima positiva",
+      "Te vuelve arrogante",
+      "No tiene ningún valor"
+    ],
+    "correct": 1,
+    "explanation": "Celebrar las pequeñas victorias fortalece la autoestima y la motivación."
+  },
+  {
+    "question": "¿Qué es la autocompasión?",
+    "options": [
+      "Darse lástima a uno/a mismo/a",
+      "Tratarte con amabilidad",
+      "Ignorar los propios errores",
+      "Ser egoísta"
+    ],
+    "correct": 1,
+    "explanation": "La autocompasión consiste en ser amable contigo mismo/a, especialmente en momentos difíciles."
+  },
+  {
+    "question": "¿Cómo pueden afectar las experiencias negativas a la autoestima?",
+    "options": [
+      "No tienen ningún efecto",
+      "Pueden debilitar la autoestima de forma temporal o duradera",
+      "Siempre fortalecen la autoestima",
+      "Siempre son positivas"
+    ],
+    "correct": 1,
+    "explanation": "Las experiencias negativas pueden afectar a la autoestima, pero ese efecto se puede trabajar."
+  },
+  {
+    "question": "¿Qué es una relación sana con los errores?",
+    "options": [
+      "No cometer nunca errores",
+      "Ver los errores como oportunidades de aprendizaje",
+      "Castigarse por cometer errores",
+      "Ignorar todos los errores"
+    ],
+    "correct": 1,
+    "explanation": "Una relación sana con los errores implica verlos como oportunidades de aprendizaje."
+  },
+  {
+    "question": "¿Por qué es importante conocer tus fortalezas?",
+    "options": [
+      "Para presumir",
+      "Para construir la autoconfianza y la autoestima",
+      "No es importante",
+      "Para compararte con los demás"
+    ],
+    "correct": 1,
+    "explanation": "Conocer tus fortalezas ayuda a construir una autoestima positiva."
+  },
+  {
+    "question": "¿Qué es el perfeccionismo?",
+    "options": [
+      "Una cualidad positiva",
+      "Estándares irrealmente altos que pueden dañar la autoestima",
+      "La clave del éxito",
+      "Autocrítica saludable"
+    ],
+    "correct": 1,
+    "explanation": "El perfeccionismo implica estándares irrealmente altos que a menudo dañan la autoestima."
+  },
+  {
+    "question": "¿Cómo puedes fortalecer tu voz interior?",
+    "options": [
+      "Ignorándola",
+      "Practicando el diálogo interno positivo",
+      "Criticándote más",
+      "Evitando la reflexión"
+    ],
+    "correct": 1,
+    "explanation": "El diálogo interno positivo fortalece la voz interior y la autoestima."
+  },
+  {
+    "question": "¿Cuál es una parte importante de la autoaceptación?",
+    "options": [
+      "Ser perfecto/a",
+      "Reconocer tanto las fortalezas como las debilidades",
+      "Ignorar las debilidades",
+      "Compararse con los demás"
+    ],
+    "correct": 1,
+    "explanation": "La autoaceptación implica reconocer todo lo que eres, con todas tus facetas."
+  },
+  {
+    "question": "¿Por qué es importante cuidarte?",
+    "options": [
+      "Es egoísta",
+      "Fortalece la autoestima y el bienestar",
+      "No tiene ningún valor",
+      "Los demás siempre deben ir primero"
+    ],
+    "correct": 1,
+    "explanation": "Cuidarte es fundamental para una buena autoestima y la salud mental."
+  },
+  {
+    "question": "¿Cuál es una consecuencia de la autocrítica constante?",
+    "options": [
+      "Mejor rendimiento",
+      "Autoestima debilitada y aumento del estrés",
+      "Ningún efecto",
+      "Mejores relaciones"
+    ],
+    "correct": 1,
+    "explanation": "La autocrítica constante debilita la autoestima y aumenta el nivel de estrés."
+  },
+  {
+    "question": "¿Cómo influyen las relaciones tempranas en la autoestima?",
+    "options": [
+      "No tienen ningún efecto",
+      "Sientan las bases de la autoestima",
+      "Son irrelevantes en la adultez",
+      "Solo cuentan las experiencias negativas"
+    ],
+    "correct": 1,
+    "explanation": "Las relaciones tempranas, especialmente con las figuras de cuidado, dan forma a las bases de la autoestima."
+  },
+  {
+    "question": "¿Qué puede ayudar a construir la autoestima?",
+    "options": [
+      "Compararse con los demás",
+      "Establecer metas realistas y lograrlas",
+      "Evitar todos los desafíos",
+      "No probar nunca cosas nuevas"
+    ],
+    "correct": 1,
+    "explanation": "Establecer y alcanzar metas realistas fortalece la autoestima de forma gradual."
+  },
+  {
+    "question": "¿Por qué es importante ser auténtico/a?",
+    "options": [
+      "No es importante",
+      "La autenticidad sostiene una autoestima saludable",
+      "Es demasiado arriesgado",
+      "A los demás no les gusta"
+    ],
+    "correct": 1,
+    "explanation": "Ser auténtico/a fortalece la autoestima porque vives en coherencia con tus valores."
+  },
+  {
+    "question": "¿Cuál es una señal de que te has aceptado a ti mismo/a?",
+    "options": [
+      "Te sientes perfecto/a",
+      "Puedes reconocer errores sin despreciarte",
+      "No te importa nada",
+      "Nunca cometes errores"
+    ],
+    "correct": 1,
+    "explanation": "La autoaceptación significa poder ver tus propios errores sin juzgarte con dureza."
+  },
+  {
+    "question": "¿Cómo afecta la presión por rendir a la autoestima?",
+    "options": [
+      "Siempre fortalece la autoestima",
+      "Puede generar inseguridad y dudas",
+      "No tiene ningún efecto",
+      "Siempre es positiva"
+    ],
+    "correct": 1,
+    "explanation": "Una alta presión por rendir puede hacer que la autoestima quede vinculada a los resultados."
+  },
+  {
+    "question": "¿Qué es importante recordar sobre la autoestima?",
+    "options": [
+      "Es constante",
+      "Puede variar y verse influida",
+      "La determinan los demás",
+      "Es inmutable"
+    ],
+    "correct": 1,
+    "explanation": "La autoestima puede variar con el tiempo y verse influida por muchos factores."
+  },
+  {
+    "question": "¿Por qué es importante tener compasión hacia uno/a mismo/a?",
+    "options": [
+      "Es egoísta",
+      "Te ayuda a recuperarte de la adversidad",
+      "Detiene el crecimiento",
+      "Es innecesaria"
+    ],
+    "correct": 1,
+    "explanation": "La autocompasión te ayuda a procesar emociones difíciles y seguir adelante."
+  },
+  {
+    "question": "¿Qué puede ocurrir cuando la autoestima es muy baja?",
+    "options": [
+      "Mejores relaciones",
+      "Mayor riesgo de depresión y ansiedad",
+      "Mayor productividad",
+      "Mejor salud física"
+    ],
+    "correct": 1,
+    "explanation": "Una autoestima muy baja puede aumentar el riesgo de dificultades de salud mental."
+  },
+  {
+    "question": "¿Cómo puedes empezar a trabajar tu autoestima?",
+    "options": [
+      "Ignorar el problema",
+      "Tomar conciencia de los patrones de pensamiento negativos",
+      "Compararte más con los demás",
+      "Esperar a que se pase"
+    ],
+    "correct": 1,
+    "explanation": "El primer paso es tomar conciencia de los patrones de pensamiento negativos y de cómo te afectan."
+  },
+  {
+    "question": "¿Cuál es un mito sobre la autoestima?",
+    "options": [
+      "La autoestima se puede construir",
+      "La autoestima hay que ganársela a través de los logros",
+      "La autoestima tiene que ver con quién eres",
+      "La autoestima puede cambiar"
+    ],
+    "correct": 1,
+    "explanation": "Un mito común es que la autoestima hay que ganársela; en realidad tiene que ver con tu valor inherente."
+  },
+  {
+    "question": "¿Cómo afectan los pensamientos negativos a la autoestima?",
+    "options": [
+      "No tienen ningún efecto",
+      "Pueden debilitar la autoestima con el tiempo",
+      "Fortalecen la autoestima",
+      "Siempre son verdaderos"
+    ],
+    "correct": 1,
+    "explanation": "Los pensamientos negativos repetitivos pueden debilitar gradualmente la autoestima."
+  },
+  {
+    "question": "¿Qué significa tener una autoimagen realista?",
+    "options": [
+      "Ver solo lo negativo",
+      "Ver tanto las fortalezas como las áreas de mejora",
+      "Ver solo lo positivo",
+      "Ignorar todo sobre uno/a mismo/a"
+    ],
+    "correct": 1,
+    "explanation": "Una autoimagen realista implica ver el panorama completo: tanto las fortalezas como las áreas de desarrollo."
+  },
+  {
+    "question": "¿Por qué es importante evitar compararse?",
+    "options": [
+      "Compararse siempre es bueno",
+      "Puede debilitar la autoestima",
+      "Siempre motiva",
+      "No tiene ningún efecto"
+    ],
+    "correct": 1,
+    "explanation": "Compararse con los demás puede generar sentimientos negativos sobre uno/a mismo/a."
+  },
+  {
+    "question": "¿Qué es una afirmación positiva?",
+    "options": [
+      "Presumir de uno/a mismo/a",
+      "Una frase positiva sobre ti que repites",
+      "Ignorar los problemas",
+      "Mentirte a ti mismo/a"
+    ],
+    "correct": 1,
+    "explanation": "Las afirmaciones positivas son frases de apoyo que fortalecen la autoestima."
+  },
+  {
+    "question": "¿Cómo influyen las relaciones en la autoestima?",
+    "options": [
+      "No tienen ningún efecto",
+      "Las relaciones de apoyo fortalecen la autoestima",
+      "Todas las relaciones son negativas",
+      "Las relaciones son irrelevantes"
+    ],
+    "correct": 1,
+    "explanation": "Las relaciones de apoyo y saludables pueden fortalecer significativamente la autoestima."
+  },
+  {
+    "question": "¿Qué es importante recordar cuando te sientes inseguro/a?",
+    "options": [
+      "Los sentimientos son hechos",
+      "Los sentimientos son temporales y no son hechos",
+      "Siempre deberías ignorar los sentimientos",
+      "La inseguridad es permanente"
+    ],
+    "correct": 1,
+    "explanation": "Los sentimientos, incluida la inseguridad, son temporales y no siempre reflejan la realidad."
+  },
+  {
+    "question": "¿Cómo puedes mostrarte más respeto a ti mismo/a?",
+    "options": [
+      "Imponiéndote exigencias poco realistas",
+      "Estableciendo límites saludables y cuidándote",
+      "Ignorando tus propias necesidades",
+      "No diciendo nunca que no"
+    ],
+    "correct": 1,
+    "explanation": "El autorespeto se demuestra mediante límites saludables y autocuidado."
+  },
+  {
+    "question": "¿Cuál es una idea clave sobre la autoestima?",
+    "options": [
+      "Depende por completo de los demás",
+      "Tienes influencia sobre tu propia autoestima",
+      "No puede cambiar",
+      "Está determinada genéticamente"
+    ],
+    "correct": 1,
+    "explanation": "Tienes la capacidad de influir y fortalecer tu propia autoestima."
+  },
+  {
+    "question": "¿Por qué es importante reconocer tus propias emociones?",
+    "options": [
+      "Es una pérdida de tiempo",
+      "Es parte de la autoaceptación y la autoestima",
+      "Las emociones deben ignorarse",
+      "Te hace débil"
+    ],
+    "correct": 1,
+    "explanation": "Reconocer las emociones es importante para la autoaceptación y una autoestima saludable."
+  },
+  {
+    "question": "¿Qué puedes hacer cuando la autocrítica interna se vuelve demasiado fuerte?",
+    "options": [
+      "Escucharla",
+      "Cuestionarla con pensamientos más equilibrados",
+      "Ignorar todos los pensamientos",
+      "Rendirse"
+    ],
+    "correct": 1,
+    "explanation": "Cuestionar la autocrítica interna con perspectivas más equilibradas ayuda."
+  }
+]

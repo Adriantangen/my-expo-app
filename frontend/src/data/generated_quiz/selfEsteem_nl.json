@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Waar gaat zelfwaardering over?",
+    "options": [
+      "Hoe goed je bent in je werk",
+      "Het fundamentele gevoel dat je over jezelf hebt",
+      "Hoe anderen naar je kijken",
+      "Je fysieke eigenschappen"
+    ],
+    "correct": 1,
+    "explanation": "Zelfwaardering gaat over het fundamentele gevoel dat je over jezelf hebt."
+  },
+  {
+    "question": "Zijn zelfwaardering en zelfvertrouwen hetzelfde?",
+    "options": [
+      "Ja, ze zijn precies hetzelfde",
+      "Nee, het zijn verschillende dingen",
+      "Zelfvertrouwen is een onderdeel van zelfwaardering",
+      "Ze worden door elkaar gebruikt"
+    ],
+    "correct": 1,
+    "explanation": "Zelfwaardering gaat over wie je BENT, zelfvertrouwen over wat je DOET."
+  },
+  {
+    "question": "Waar gaat zelfwaardering NIET over?",
+    "options": [
+      "Je waarde als mens",
+      "Je prestaties",
+      "Je goed genoeg voelen",
+      "Innerlijke waarde"
+    ],
+    "correct": 1,
+    "explanation": "Zelfwaardering gaat over je inherente waarde, niet over prestaties."
+  },
+  {
+    "question": "Kan je zelfwaardering goed zijn, ook als je niet perfect bent?",
+    "options": [
+      "Nee, je moet perfect zijn",
+      "Ja, zelfwaardering gaat niet over perfectie",
+      "Slechts gedeeltelijk",
+      "Dat hangt van de situatie af"
+    ],
+    "correct": 1,
+    "explanation": "Goede zelfwaardering gaat over jezelf accepteren met zowel sterke als zwakke kanten."
+  },
+  {
+    "question": "Wat is een teken van een gezonde zelfwaardering?",
+    "options": [
+      "Nooit fouten maken",
+      "Jezelf accepteren met sterke en zwakke kanten",
+      "Beter zijn dan iedereen",
+      "Nooit hulp nodig hebben"
+    ],
+    "correct": 1,
+    "explanation": "Gezonde zelfwaardering betekent jezelf accepteren zoals je bent."
+  },
+  {
+    "question": "Gaat zelfwaardering over wie je bent of wat je doet?",
+    "options": [
+      "Wat je doet",
+      "Wie je BENT",
+      "Allebei evenveel",
+      "Geen van beide"
+    ],
+    "correct": 1,
+    "explanation": "Zelfwaardering gaat over wie je BENT als persoon."
+  },
+  {
+    "question": "Wat is de basis van een goede zelfwaardering?",
+    "options": [
+      "Succes in je carrière",
+      "Je waardevol voelen, los van prestaties",
+      "Veel vrienden hebben",
+      "Er goed uitzien"
+    ],
+    "correct": 1,
+    "explanation": "De basis is je waardevol voelen, onafhankelijk van externe factoren."
+  },
+  {
+    "question": "Is zelfwaardering aangeboren of kun je die ontwikkelen?",
+    "options": [
+      "100% aangeboren",
+      "Kan zich ontwikkelen en veranderen",
+      "Wordt in de kindertijd bepaald",
+      "Alleen genetisch"
+    ],
+    "correct": 1,
+    "explanation": "Zelfwaardering kan zich ontwikkelen en gedurende het leven sterker worden."
+  },
+  {
+    "question": "Wat is het verschil tussen zelfwaardering en zelfvertrouwen?",
+    "options": [
+      "Er is geen verschil",
+      "Zelfwaardering = wie je bent, zelfvertrouwen = wat je doet",
+      "Zelfvertrouwen is belangrijker",
+      "Zelfwaardering is hetzelfde als zelfbeeld"
+    ],
+    "correct": 1,
+    "explanation": "Zelfwaardering gaat over je waarde als mens, zelfvertrouwen over je vaardigheden."
+  },
+  {
+    "question": "Wat kan je zelfwaardering versterken?",
+    "options": [
+      "Jezelf met anderen vergelijken",
+      "Zelfcompassie en acceptatie",
+      "Perfect zijn",
+      "Uitdagingen vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Zelfcompassie en acceptatie zijn de sleutel tot een goede zelfwaardering."
+  },
+  {
+    "question": "Hoe beïnvloedt innerlijke kritiek je zelfwaardering?",
+    "options": [
+      "Het heeft geen effect",
+      "Het kan je zelfwaardering ondermijnen",
+      "Het versterkt altijd je zelfwaardering",
+      "Het is nodig om te groeien"
+    ],
+    "correct": 1,
+    "explanation": "Innerlijke kritiek kan je zelfwaardering ondermijnen wanneer die te streng wordt."
+  },
+  {
+    "question": "Wat is zelfbeeld?",
+    "options": [
+      "Hoe je eruitziet",
+      "Het beeld dat je van jezelf hebt",
+      "Wat anderen over je denken",
+      "Je rol in de samenleving"
+    ],
+    "correct": 1,
+    "explanation": "Zelfbeeld is het beeld dat je van jezelf hebt als persoon."
+  },
+  {
+    "question": "Kan een lage zelfwaardering veranderen?",
+    "options": [
+      "Nee, die is permanent",
+      "Ja, met inzet en tijd",
+      "Alleen met professionele hulp",
+      "Alleen op jonge leeftijd"
+    ],
+    "correct": 1,
+    "explanation": "Een lage zelfwaardering kan verbeteren met bewuste inzet en zelfontwikkeling."
+  },
+  {
+    "question": "Wat is een veelvoorkomende oorzaak van een lage zelfwaardering?",
+    "options": [
+      "Te veel slaap",
+      "Negatieve ervaringen in de kindertijd",
+      "Te goede gezondheid",
+      "Te veel vrienden"
+    ],
+    "correct": 1,
+    "explanation": "Negatieve ervaringen in de kindertijd kunnen bijdragen aan het ontstaan van een lage zelfwaardering."
+  },
+  {
+    "question": "Hoe kun je positiever tegen jezelf praten?",
+    "options": [
+      "Alle gevoelens negeren",
+      "Negatieve gedachten vervangen door realistische",
+      "Jezelf nooit bekritiseren",
+      "Jezelf met anderen vergelijken"
+    ],
+    "correct": 1,
+    "explanation": "Negatieve gedachten vervangen door meer realistische en vriendelijke gedachten helpt."
+  },
+  {
+    "question": "Wat betekent het om gezonde grenzen te stellen?",
+    "options": [
+      "Nooit nee zeggen",
+      "Je behoeften en waarden beschermen",
+      "Je isoleren van anderen",
+      "Altijd anderen voorrang geven"
+    ],
+    "correct": 1,
+    "explanation": "Gezonde grenzen gaan over het beschermen van je eigen behoeften en waarden."
+  },
+  {
+    "question": "Waarom is zelfacceptatie belangrijk?",
+    "options": [
+      "Het maakt je perfect",
+      "Het is de basis voor een goede zelfwaardering",
+      "Het stopt alle groei",
+      "Het is egoïstisch"
+    ],
+    "correct": 1,
+    "explanation": "Zelfacceptatie is het fundament om een gezonde zelfwaardering op te bouwen."
+  },
+  {
+    "question": "Wat zijn tekenen van een lage zelfwaardering?",
+    "options": [
+      "Hoog zelfvertrouwen",
+      "Voortdurend jezelf met anderen vergelijken",
+      "Complimenten accepteren",
+      "Gezonde grenzen stellen"
+    ],
+    "correct": 1,
+    "explanation": "Voortdurend jezelf met anderen vergelijken kan een teken zijn van een lage zelfwaardering."
+  },
+  {
+    "question": "Hoe beïnvloeden sociale media je zelfwaardering?",
+    "options": [
+      "Altijd positief",
+      "Het kan leiden tot vergelijken en onzekerheid",
+      "Het heeft geen effect",
+      "Het versterkt altijd je zelfbeeld"
+    ],
+    "correct": 1,
+    "explanation": "Sociale media kunnen leiden tot vergelijkingen die je zelfwaardering ondermijnen."
+  },
+  {
+    "question": "Wat is een kracht van een goede zelfwaardering?",
+    "options": [
+      "Nooit twijfel voelen",
+      "Beter kunnen omgaan met tegenslag",
+      "Beter zijn dan iedereen",
+      "Nooit anderen nodig hebben"
+    ],
+    "correct": 1,
+    "explanation": "Een goede zelfwaardering zorgt voor meer veerkracht bij uitdagingen."
+  },
+  {
+    "question": "Waarom is het belangrijk om kleine overwinningen te vieren?",
+    "options": [
+      "Het is tijdverspilling",
+      "Het bouwt een positieve zelfwaardering op",
+      "Het maakt je arrogant",
+      "Het heeft geen waarde"
+    ],
+    "correct": 1,
+    "explanation": "Het vieren van kleine overwinningen versterkt je zelfwaardering en motivatie."
+  },
+  {
+    "question": "Wat is zelfcompassie?",
+    "options": [
+      "Jezelf zielig vinden",
+      "Jezelf met vriendelijkheid behandelen",
+      "Je eigen fouten negeren",
+      "Egoïstisch zijn"
+    ],
+    "correct": 1,
+    "explanation": "Zelfcompassie gaat over vriendelijk zijn voor jezelf, vooral in moeilijke tijden."
+  },
+  {
+    "question": "Hoe kunnen negatieve ervaringen je zelfwaardering beïnvloeden?",
+    "options": [
+      "Ze hebben geen effect",
+      "Ze kunnen je zelfwaardering tijdelijk of langdurig ondermijnen",
+      "Ze versterken altijd je zelfwaardering",
+      "Ze zijn altijd positief"
+    ],
+    "correct": 1,
+    "explanation": "Negatieve ervaringen kunnen je zelfwaardering beïnvloeden, maar het effect kan worden verwerkt."
+  },
+  {
+    "question": "Wat is een gezonde omgang met fouten?",
+    "options": [
+      "Nooit fouten maken",
+      "Fouten zien als kansen om te leren",
+      "Jezelf straffen voor fouten",
+      "Alle fouten negeren"
+    ],
+    "correct": 1,
+    "explanation": "Een gezonde omgang met fouten houdt in dat je ze ziet als leerkansen."
+  },
+  {
+    "question": "Waarom is het belangrijk om je sterke kanten te kennen?",
+    "options": [
+      "Om op te scheppen",
+      "Om zelfvertrouwen en zelfwaardering op te bouwen",
+      "Het is niet belangrijk",
+      "Om jezelf met anderen te vergelijken"
+    ],
+    "correct": 1,
+    "explanation": "Je sterke kanten kennen helpt om een positieve zelfwaardering op te bouwen."
+  },
+  {
+    "question": "Wat is perfectionisme?",
+    "options": [
+      "Een positieve eigenschap",
+      "Onrealistisch hoge standaarden die je zelfwaardering kunnen schaden",
+      "De sleutel tot succes",
+      "Gezonde zelfkritiek"
+    ],
+    "correct": 1,
+    "explanation": "Perfectionisme houdt onrealistisch hoge standaarden in die je zelfwaardering vaak schaden."
+  },
+  {
+    "question": "Hoe kun je je innerlijke stem versterken?",
+    "options": [
+      "Door die te negeren",
+      "Door positief tegen jezelf te leren praten",
+      "Door jezelf meer te bekritiseren",
+      "Door reflectie te vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Positieve zelfspraak versterkt de innerlijke stem en je zelfwaardering."
+  },
+  {
+    "question": "Wat is een belangrijk onderdeel van zelfacceptatie?",
+    "options": [
+      "Perfect zijn",
+      "Zowel sterke als zwakke kanten erkennen",
+      "Zwakke kanten negeren",
+      "Jezelf met anderen vergelijken"
+    ],
+    "correct": 1,
+    "explanation": "Zelfacceptatie houdt in dat je jezelf in je geheel erkent, met alle kanten."
+  },
+  {
+    "question": "Waarom is het belangrijk om goed voor jezelf te zorgen?",
+    "options": [
+      "Dat is egoïstisch",
+      "Het versterkt zelfwaardering en welzijn",
+      "Het heeft geen waarde",
+      "Anderen moeten altijd op de eerste plaats komen"
+    ],
+    "correct": 1,
+    "explanation": "Goed voor jezelf zorgen is essentieel voor een goede zelfwaardering en mentale gezondheid."
+  },
+  {
+    "question": "Wat is een gevolg van voortdurende zelfkritiek?",
+    "options": [
+      "Betere prestaties",
+      "Verminderde zelfwaardering en meer stress",
+      "Geen effect",
+      "Betere relaties"
+    ],
+    "correct": 1,
+    "explanation": "Voortdurende zelfkritiek ondermijnt je zelfwaardering en verhoogt je stressniveau."
+  },
+  {
+    "question": "Hoe beïnvloeden vroege relaties je zelfwaardering?",
+    "options": [
+      "Ze hebben geen effect",
+      "Ze leggen de basis voor je zelfwaardering",
+      "Ze zijn als volwassene niet relevant",
+      "Alleen negatieve ervaringen tellen"
+    ],
+    "correct": 1,
+    "explanation": "Vroege relaties, vooral met verzorgers, vormen de basis voor zelfwaardering."
+  },
+  {
+    "question": "Wat kan helpen om zelfwaardering op te bouwen?",
+    "options": [
+      "Jezelf met anderen vergelijken",
+      "Realistische doelen stellen en die behalen",
+      "Alle uitdagingen vermijden",
+      "Nooit nieuwe dingen proberen"
+    ],
+    "correct": 1,
+    "explanation": "Realistische doelen stellen en bereiken versterkt je zelfwaardering geleidelijk."
+  },
+  {
+    "question": "Waarom is het belangrijk om authentiek te zijn?",
+    "options": [
+      "Het is niet belangrijk",
+      "Authenticiteit ondersteunt een gezonde zelfwaardering",
+      "Het is te riskant",
+      "Anderen vinden het niet leuk"
+    ],
+    "correct": 1,
+    "explanation": "Authentiek zijn versterkt je zelfwaardering omdat je leeft in lijn met je waarden."
+  },
+  {
+    "question": "Wat is een teken dat je jezelf hebt geaccepteerd?",
+    "options": [
+      "Je voelt je perfect",
+      "Je kunt fouten erkennen zonder zelfhaat",
+      "Het kan je niets schelen",
+      "Je maakt nooit fouten"
+    ],
+    "correct": 1,
+    "explanation": "Zelfacceptatie betekent dat je je eigen fouten kunt zien zonder jezelf hard te veroordelen."
+  },
+  {
+    "question": "Hoe beïnvloedt prestatiedruk je zelfwaardering?",
+    "options": [
+      "Het versterkt altijd je zelfwaardering",
+      "Het kan onzekerheid en twijfel veroorzaken",
+      "Het heeft geen effect",
+      "Het is altijd positief"
+    ],
+    "correct": 1,
+    "explanation": "Hoge prestatiedruk kan ertoe leiden dat zelfwaardering gekoppeld raakt aan resultaten."
+  },
+  {
+    "question": "Wat is belangrijk om te onthouden over zelfwaardering?",
+    "options": [
+      "Die is constant",
+      "Die kan variëren en beïnvloed worden",
+      "Die wordt door anderen bepaald",
+      "Die is onveranderlijk"
+    ],
+    "correct": 1,
+    "explanation": "Zelfwaardering kan in de loop van de tijd variëren en door veel factoren beïnvloed worden."
+  },
+  {
+    "question": "Waarom is het belangrijk om compassie voor jezelf te hebben?",
+    "options": [
+      "Dat is egoïstisch",
+      "Het helpt je herstellen na tegenslag",
+      "Het stopt groei",
+      "Het is onnodig"
+    ],
+    "correct": 1,
+    "explanation": "Zelfcompassie helpt je moeilijke gevoelens te verwerken en weer verder te gaan."
+  },
+  {
+    "question": "Wat kan er gebeuren wanneer je zelfwaardering erg laag is?",
+    "options": [
+      "Betere relaties",
+      "Meer risico op depressie en angst",
+      "Hogere productiviteit",
+      "Betere lichamelijke gezondheid"
+    ],
+    "correct": 1,
+    "explanation": "Een zeer lage zelfwaardering kan het risico op psychische problemen vergroten."
+  },
+  {
+    "question": "Hoe kun je beginnen te werken aan je zelfwaardering?",
+    "options": [
+      "Het probleem negeren",
+      "Je bewust worden van negatieve denkpatronen",
+      "Jezelf nog meer met anderen vergelijken",
+      "Wachten tot het overgaat"
+    ],
+    "correct": 1,
+    "explanation": "De eerste stap is je bewust worden van negatieve denkpatronen en hoe die je beïnvloeden."
+  },
+  {
+    "question": "Wat is een mythe over zelfwaardering?",
+    "options": [
+      "Zelfwaardering kan worden opgebouwd",
+      "Zelfwaardering moet verdiend worden door prestaties",
+      "Zelfwaardering gaat over wie je bent",
+      "Zelfwaardering kan veranderen"
+    ],
+    "correct": 1,
+    "explanation": "Een veelvoorkomende mythe is dat je zelfwaardering moet verdienen – het gaat om je inherente waarde."
+  },
+  {
+    "question": "Hoe beïnvloeden negatieve gedachten je zelfwaardering?",
+    "options": [
+      "Ze hebben geen effect",
+      "Ze kunnen je zelfwaardering na verloop van tijd ondermijnen",
+      "Ze versterken je zelfwaardering",
+      "Ze zijn altijd waar"
+    ],
+    "correct": 1,
+    "explanation": "Terugkerende negatieve gedachten kunnen je zelfwaardering geleidelijk ondermijnen."
+  },
+  {
+    "question": "Wat betekent het om een realistisch zelfbeeld te hebben?",
+    "options": [
+      "Alleen het negatieve zien",
+      "Zowel sterke kanten als groeipunten zien",
+      "Alleen het positieve zien",
+      "Alles aan jezelf negeren"
+    ],
+    "correct": 1,
+    "explanation": "Een realistisch zelfbeeld houdt in dat je het volledige plaatje ziet: zowel sterke kanten als ontwikkelpunten."
+  },
+  {
+    "question": "Waarom is het belangrijk om vergelijken te vermijden?",
+    "options": [
+      "Vergelijken is altijd goed",
+      "Het kan je zelfwaardering ondermijnen",
+      "Het motiveert altijd",
+      "Het heeft geen effect"
+    ],
+    "correct": 1,
+    "explanation": "Jezelf met anderen vergelijken kan leiden tot negatieve gevoelens over jezelf."
+  },
+  {
+    "question": "Wat is een positieve zelfbevestiging?",
+    "options": [
+      "Over jezelf opscheppen",
+      "Een positieve uitspraak over jezelf die je herhaalt",
+      "Problemen negeren",
+      "Tegen jezelf liegen"
+    ],
+    "correct": 1,
+    "explanation": "Positieve zelfbevestigingen zijn ondersteunende uitspraken die je zelfwaardering versterken."
+  },
+  {
+    "question": "Hoe beïnvloeden relaties je zelfwaardering?",
+    "options": [
+      "Ze hebben geen effect",
+      "Steunende relaties versterken je zelfwaardering",
+      "Alle relaties zijn negatief",
+      "Relaties zijn niet relevant"
+    ],
+    "correct": 1,
+    "explanation": "Steunende en gezonde relaties kunnen je zelfwaardering aanzienlijk versterken."
+  },
+  {
+    "question": "Wat is belangrijk om te onthouden wanneer je je onzeker voelt?",
+    "options": [
+      "Gevoelens zijn feiten",
+      "Gevoelens zijn tijdelijk en geen feiten",
+      "Je moet gevoelens altijd negeren",
+      "Onzekerheid is permanent"
+    ],
+    "correct": 1,
+    "explanation": "Gevoelens, waaronder onzekerheid, zijn tijdelijk en weerspiegelen niet altijd de werkelijkheid."
+  },
+  {
+    "question": "Hoe kun je jezelf meer respect tonen?",
+    "options": [
+      "Door onrealistische eisen te stellen",
+      "Door gezonde grenzen te stellen en goed voor jezelf te zorgen",
+      "Door je eigen behoeften te negeren",
+      "Door nooit nee te zeggen"
+    ],
+    "correct": 1,
+    "explanation": "Zelfrespect blijkt uit gezonde grenzen en zelfzorg."
+  },
+  {
+    "question": "Wat is een belangrijk inzicht over zelfwaardering?",
+    "options": [
+      "Die hangt volledig van anderen af",
+      "Je hebt invloed op je eigen zelfwaardering",
+      "Die kan niet veranderen",
+      "Die is genetisch bepaald"
+    ],
+    "correct": 1,
+    "explanation": "Je hebt de mogelijkheid om je eigen zelfwaardering te beïnvloeden en te versterken."
+  },
+  {
+    "question": "Waarom is het belangrijk om je eigen gevoelens te erkennen?",
+    "options": [
+      "Het is tijdverspilling",
+      "Het is onderdeel van zelfacceptatie en zelfwaardering",
+      "Gevoelens moeten genegeerd worden",
+      "Het maakt je zwak"
+    ],
+    "correct": 1,
+    "explanation": "Gevoelens erkennen is belangrijk voor zelfacceptatie en een gezonde zelfwaardering."
+  },
+  {
+    "question": "Wat kun je doen wanneer innerlijke kritiek te sterk wordt?",
+    "options": [
+      "Ernaar luisteren",
+      "Die uitdagen met meer gebalanceerde gedachten",
+      "Alle gedachten negeren",
+      "Opgeven"
+    ],
+    "correct": 1,
+    "explanation": "Innerlijke kritiek uitdagen met meer gebalanceerde perspectieven helpt."
+  }
+]

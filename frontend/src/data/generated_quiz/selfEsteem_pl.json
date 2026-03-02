@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Czego dotyczy poczucie własnej wartości?",
+    "options": [
+      "Jak dobrze radzisz sobie w pracy",
+      "Podstawowego odczucia, jakie masz wobec siebie",
+      "Jak widzą cię inni",
+      "Twoich cech fizycznych"
+    ],
+    "correct": 1,
+    "explanation": "Poczucie własnej wartości dotyczy podstawowego odczucia, jakie masz wobec siebie."
+  },
+  {
+    "question": "Czy poczucie własnej wartości i pewność siebie to to samo?",
+    "options": [
+      "Tak, to dokładnie to samo",
+      "Nie, to dwie różne rzeczy",
+      "Pewność siebie jest częścią poczucia własnej wartości",
+      "Używa się tych pojęć zamiennie"
+    ],
+    "correct": 1,
+    "explanation": "Poczucie własnej wartości dotyczy tego, kim JESTEŚ, a pewność siebie tego, co ROBISZ."
+  },
+  {
+    "question": "Czego NIE dotyczy poczucie własnej wartości?",
+    "options": [
+      "Twojej wartości jako człowieka",
+      "Twoich osiągnięć",
+      "Poczucia, że jesteś wystarczający/a",
+      "Wewnętrznej wartości"
+    ],
+    "correct": 1,
+    "explanation": "Poczucie własnej wartości dotyczy wrodzonej wartości, a nie osiągnięć."
+  },
+  {
+    "question": "Czy poczucie własnej wartości może być dobre, nawet jeśli nie jesteś perfekcyjny/a?",
+    "options": [
+      "Nie, trzeba być perfekcyjnym/ą",
+      "Tak, poczucie własnej wartości nie dotyczy perfekcji",
+      "Tylko częściowo",
+      "To zależy od sytuacji"
+    ],
+    "correct": 1,
+    "explanation": "Dobre poczucie własnej wartości polega na akceptowaniu siebie z mocnymi I słabymi stronami."
+  },
+  {
+    "question": "Co jest oznaką zdrowego poczucia własnej wartości?",
+    "options": [
+      "Nigdy nie popełniać błędów",
+      "Akceptować siebie z mocnymi i słabymi stronami",
+      "Być lepszym/ą od wszystkich innych",
+      "Nigdy nie potrzebować pomocy"
+    ],
+    "correct": 1,
+    "explanation": "Zdrowe poczucie własnej wartości oznacza akceptowanie siebie takim/taką, jakim/jaką się jest."
+  },
+  {
+    "question": "Czy poczucie własnej wartości dotyczy tego, kim jesteś, czy tego, co robisz?",
+    "options": [
+      "Tego, co robisz",
+      "Tego, kim JESTEŚ",
+      "Obu w równym stopniu",
+      "Żadnego z nich"
+    ],
+    "correct": 1,
+    "explanation": "Poczucie własnej wartości dotyczy tego, kim JESTEŚ jako osoba."
+  },
+  {
+    "question": "Co stanowi podstawę dobrego poczucia własnej wartości?",
+    "options": [
+      "Sukces zawodowy",
+      "Poczucie, że jest się wartościowym niezależnie od osiągnięć",
+      "Posiadanie wielu przyjaciół",
+      "Dobrze wyglądać"
+    ],
+    "correct": 1,
+    "explanation": "Podstawą jest poczucie, że jest się wartościowym niezależnie od czynników zewnętrznych."
+  },
+  {
+    "question": "Czy poczucie własnej wartości jest wrodzone, czy można je rozwijać?",
+    "options": [
+      "W 100% wrodzone",
+      "Można je rozwijać i zmieniać",
+      "Jest ustalane w dzieciństwie",
+      "Zależy wyłącznie od genów"
+    ],
+    "correct": 1,
+    "explanation": "Poczucie własnej wartości można rozwijać i wzmacniać przez całe życie."
+  },
+  {
+    "question": "Jaka jest różnica między poczuciem własnej wartości a pewnością siebie?",
+    "options": [
+      "Nie ma żadnej różnicy",
+      "Poczucie własnej wartości = kim jesteś, pewność siebie = co robisz",
+      "Pewność siebie jest ważniejsza",
+      "Poczucie własnej wartości to to samo co obraz siebie"
+    ],
+    "correct": 1,
+    "explanation": "Poczucie własnej wartości dotyczy twojej wartości jako człowieka, a pewność siebie twoich umiejętności."
+  },
+  {
+    "question": "Co może wzmocnić poczucie własnej wartości?",
+    "options": [
+      "Porównywanie się z innymi",
+      "Samowspółczucie i akceptacja",
+      "Bycie perfekcyjnym/ą",
+      "Unikanie wyzwań"
+    ],
+    "correct": 1,
+    "explanation": "Samowspółczucie i akceptacja są kluczem do dobrego poczucia własnej wartości."
+  },
+  {
+    "question": "Jak wewnętrzna krytyka wpływa na poczucie własnej wartości?",
+    "options": [
+      "Nie ma żadnego wpływu",
+      "Może osłabiać poczucie własnej wartości",
+      "Zawsze wzmacnia poczucie własnej wartości",
+      "Jest niezbędna do rozwoju"
+    ],
+    "correct": 1,
+    "explanation": "Wewnętrzna krytyka może osłabiać poczucie własnej wartości, gdy staje się zbyt surowa."
+  },
+  {
+    "question": "Czym jest obraz siebie?",
+    "options": [
+      "Jak wyglądasz",
+      "To, jak postrzegasz siebie",
+      "Co inni o tobie myślą",
+      "Twoja rola w społeczeństwie"
+    ],
+    "correct": 1,
+    "explanation": "Obraz siebie to sposób, w jaki postrzegasz siebie jako osobę."
+  },
+  {
+    "question": "Czy niskie poczucie własnej wartości można zmienić?",
+    "options": [
+      "Nie, jest trwałe",
+      "Tak, dzięki wysiłkowi i czasu",
+      "Tylko z profesjonalną pomocą",
+      "Tylko w młodym wieku"
+    ],
+    "correct": 1,
+    "explanation": "Niskie poczucie własnej wartości można poprawić dzięki świadomemu wysiłkowi i pracy nad sobą."
+  },
+  {
+    "question": "Jaka jest częsta przyczyna niskiego poczucia własnej wartości?",
+    "options": [
+      "Zbyt dużo snu",
+      "Negatywne doświadczenia z dzieciństwa",
+      "Bardzo dobre zdrowie",
+      "Zbyt wielu przyjaciół"
+    ],
+    "correct": 1,
+    "explanation": "Negatywne doświadczenia z dzieciństwa mogą przyczyniać się do rozwoju niskiego poczucia własnej wartości."
+  },
+  {
+    "question": "Jak możesz mówić do siebie bardziej pozytywnie?",
+    "options": [
+      "Ignorować wszystkie emocje",
+      "Zastępować negatywne myśli realistycznymi",
+      "Nigdy siebie nie krytykować",
+      "Porównywać się z innymi"
+    ],
+    "correct": 1,
+    "explanation": "Pomaga zastępowanie negatywnych myśli bardziej realistycznymi i życzliwymi."
+  },
+  {
+    "question": "Co oznacza stawianie zdrowych granic?",
+    "options": [
+      "Nigdy nie mówić \"nie\"",
+      "Chronić swoje potrzeby i wartości",
+      "Izolować się od innych",
+      "Zawsze stawiać innych na pierwszym miejscu"
+    ],
+    "correct": 1,
+    "explanation": "Zdrowe granice polegają na ochronie własnych potrzeb i wartości."
+  },
+  {
+    "question": "Dlaczego samoakceptacja jest ważna?",
+    "options": [
+      "Sprawia, że jesteś perfekcyjny/a",
+      "Jest podstawą dobrego poczucia własnej wartości",
+      "Zatrzymuje wszelki rozwój",
+      "Jest egoistyczna"
+    ],
+    "correct": 1,
+    "explanation": "Samoakceptacja jest fundamentem budowania zdrowego poczucia własnej wartości."
+  },
+  {
+    "question": "Jakie są oznaki niskiego poczucia własnej wartości?",
+    "options": [
+      "Wysoka pewność siebie",
+      "Ciągłe porównywanie się z innymi",
+      "Przyjmowanie komplementów",
+      "Stawianie zdrowych granic"
+    ],
+    "correct": 1,
+    "explanation": "Ciągłe porównywanie się z innymi może być oznaką niskiego poczucia własnej wartości."
+  },
+  {
+    "question": "Jak media społecznościowe wpływają na poczucie własnej wartości?",
+    "options": [
+      "Zawsze pozytywnie",
+      "Mogą prowadzić do porównywania się i niepewności",
+      "Nie mają żadnego wpływu",
+      "Zawsze wzmacniają obraz siebie"
+    ],
+    "correct": 1,
+    "explanation": "Media społecznościowe mogą prowadzić do porównań, które osłabiają poczucie własnej wartości."
+  },
+  {
+    "question": "Jaka jest zaleta dobrego poczucia własnej wartości?",
+    "options": [
+      "Nigdy nie odczuwać wątpliwości",
+      "Lepsza zdolność radzenia sobie z przeciwnościami",
+      "Być lepszym/ą od wszystkich innych",
+      "Nigdy nie potrzebować innych"
+    ],
+    "correct": 1,
+    "explanation": "Dobre poczucie własnej wartości daje większą odporność w obliczu wyzwań."
+  },
+  {
+    "question": "Dlaczego ważne jest świętowanie małych zwycięstw?",
+    "options": [
+      "To strata czasu",
+      "Buduje pozytywne poczucie własnej wartości",
+      "Sprawia, że stajesz się arogancki/a",
+      "Nie ma żadnej wartości"
+    ],
+    "correct": 1,
+    "explanation": "Świętowanie małych zwycięstw wzmacnia poczucie własnej wartości i motywację."
+  },
+  {
+    "question": "Czym jest samowspółczucie?",
+    "options": [
+      "Użalaniem się nad sobą",
+      "Traktowaniem siebie z życzliwością",
+      "Ignorowaniem własnych błędów",
+      "Byciem egoistycznym/ą"
+    ],
+    "correct": 1,
+    "explanation": "Samowspółczucie polega na byciu życzliwym/ą wobec siebie, szczególnie w trudnych chwilach."
+  },
+  {
+    "question": "Jak negatywne doświadczenia mogą wpływać na poczucie własnej wartości?",
+    "options": [
+      "Nie mają żadnego wpływu",
+      "Mogą osłabić poczucie własnej wartości na krótko lub na długo",
+      "Zawsze wzmacniają poczucie własnej wartości",
+      "Zawsze są pozytywne"
+    ],
+    "correct": 1,
+    "explanation": "Negatywne doświadczenia mogą wpływać na poczucie własnej wartości, ale ich skutki można przepracować."
+  },
+  {
+    "question": "Co oznacza zdrowe podejście do błędów?",
+    "options": [
+      "Nigdy nie popełniać błędów",
+      "Traktować błędy jako okazje do nauki",
+      "Karać siebie za błędy",
+      "Ignorować wszystkie błędy"
+    ],
+    "correct": 1,
+    "explanation": "Zdrowe podejście do błędów polega na traktowaniu ich jako okazji do nauki."
+  },
+  {
+    "question": "Dlaczego ważne jest, aby znać swoje mocne strony?",
+    "options": [
+      "Żeby się chwalić",
+      "Żeby budować pewność siebie i poczucie własnej wartości",
+      "To nie jest ważne",
+      "Żeby porównywać się z innymi"
+    ],
+    "correct": 1,
+    "explanation": "Znajomość swoich mocnych stron pomaga budować pozytywne poczucie własnej wartości."
+  },
+  {
+    "question": "Czym jest perfekcjonizm?",
+    "options": [
+      "Pozytywną cechą",
+      "Nierealistycznie wysokimi standardami, które mogą szkodzić poczuciu własnej wartości",
+      "Kluczem do sukcesu",
+      "Zdrową samokrytyką"
+    ],
+    "correct": 1,
+    "explanation": "Perfekcjonizm oznacza nierealistycznie wysokie standardy, które często szkodzą poczuciu własnej wartości."
+  },
+  {
+    "question": "Jak możesz wzmocnić swój wewnętrzny głos?",
+    "options": [
+      "Ignorując go",
+      "Ćwicząc pozytywny dialog wewnętrzny",
+      "Krytykując siebie bardziej",
+      "Unikając refleksji"
+    ],
+    "correct": 1,
+    "explanation": "Pozytywny dialog wewnętrzny wzmacnia wewnętrzny głos i poczucie własnej wartości."
+  },
+  {
+    "question": "Co jest ważną częścią samoakceptacji?",
+    "options": [
+      "Bycie perfekcyjnym/ą",
+      "Uznawanie zarówno mocnych, jak i słabych stron",
+      "Ignorowanie słabości",
+      "Porównywanie się z innymi"
+    ],
+    "correct": 1,
+    "explanation": "Samoakceptacja polega na uznaniu całego siebie, ze wszystkimi stronami."
+  },
+  {
+    "question": "Dlaczego ważne jest dbanie o siebie?",
+    "options": [
+      "To egoistyczne",
+      "Wzmacnia poczucie własnej wartości i dobrostan",
+      "Nie ma żadnej wartości",
+      "Inni zawsze powinni być na pierwszym miejscu"
+    ],
+    "correct": 1,
+    "explanation": "Dbanie o siebie jest podstawą dobrego poczucia własnej wartości i zdrowia psychicznego."
+  },
+  {
+    "question": "Jaka jest konsekwencja stałej samokrytyki?",
+    "options": [
+      "Lepsze wyniki",
+      "Osłabione poczucie własnej wartości i większy stres",
+      "Brak wpływu",
+      "Lepsze relacje"
+    ],
+    "correct": 1,
+    "explanation": "Stała samokrytyka osłabia poczucie własnej wartości i podnosi poziom stresu."
+  },
+  {
+    "question": "Jak wczesne relacje wpływają na poczucie własnej wartości?",
+    "options": [
+      "Nie mają żadnego wpływu",
+      "Kładą fundament pod poczucie własnej wartości",
+      "W dorosłości nie mają znaczenia",
+      "Liczą się tylko negatywne doświadczenia"
+    ],
+    "correct": 1,
+    "explanation": "Wczesne relacje, zwłaszcza z opiekunami, kształtują fundament poczucia własnej wartości."
+  },
+  {
+    "question": "Co może pomóc w budowaniu poczucia własnej wartości?",
+    "options": [
+      "Porównywanie się z innymi",
+      "Wyznaczanie realistycznych celów i ich osiąganie",
+      "Unikanie wszelkich wyzwań",
+      "Nigdy nie próbować nowych rzeczy"
+    ],
+    "correct": 1,
+    "explanation": "Wyznaczanie i osiąganie realistycznych celów stopniowo wzmacnia poczucie własnej wartości."
+  },
+  {
+    "question": "Dlaczego ważne jest, aby być autentycznym/ą?",
+    "options": [
+      "To nie jest ważne",
+      "Autentyczność wspiera zdrowe poczucie własnej wartości",
+      "To zbyt ryzykowne",
+      "Inni tego nie lubią"
+    ],
+    "correct": 1,
+    "explanation": "Bycie autentycznym/ą wzmacnia poczucie własnej wartości, ponieważ żyjesz w zgodzie ze swoimi wartościami."
+  },
+  {
+    "question": "Jaki jest znak, że zaakceptowałeś/aś siebie?",
+    "options": [
+      "Czujesz się perfekcyjny/a",
+      "Potrafisz uznać błędy bez pogardy wobec siebie",
+      "Niczym się nie przejmujesz",
+      "Nigdy nie popełniasz błędów"
+    ],
+    "correct": 1,
+    "explanation": "Samoakceptacja oznacza umiejętność dostrzegania własnych błędów bez surowego osądzania siebie."
+  },
+  {
+    "question": "Jak presja osiągnięć wpływa na poczucie własnej wartości?",
+    "options": [
+      "Zawsze wzmacnia poczucie własnej wartości",
+      "Może wywoływać niepewność i zwątpienie",
+      "Nie ma żadnego wpływu",
+      "Zawsze działa pozytywnie"
+    ],
+    "correct": 1,
+    "explanation": "Wysoka presja osiągnięć może sprawić, że poczucie własnej wartości zacznie zależeć od wyników."
+  },
+  {
+    "question": "Co warto pamiętać o poczuciu własnej wartości?",
+    "options": [
+      "Jest stałe",
+      "Może się zmieniać i podlegać wpływom",
+      "Jest określane przez innych",
+      "Jest niezmienne"
+    ],
+    "correct": 1,
+    "explanation": "Poczucie własnej wartości może się zmieniać w czasie i zależy od wielu czynników."
+  },
+  {
+    "question": "Dlaczego ważne jest mieć współczucie dla siebie?",
+    "options": [
+      "To egoistyczne",
+      "Pomaga dojść do siebie po przeciwnościach",
+      "Hamuje rozwój",
+      "To niepotrzebne"
+    ],
+    "correct": 1,
+    "explanation": "Samowspółczucie pomaga przepracować trudne emocje i iść dalej."
+  },
+  {
+    "question": "Co może się stać, gdy poczucie własnej wartości jest bardzo niskie?",
+    "options": [
+      "Lepsze relacje",
+      "Większe ryzyko depresji i lęku",
+      "Wyższa produktywność",
+      "Lepsze zdrowie fizyczne"
+    ],
+    "correct": 1,
+    "explanation": "Bardzo niskie poczucie własnej wartości może zwiększać ryzyko trudności psychicznych."
+  },
+  {
+    "question": "Jak możesz zacząć pracować nad swoim poczuciem własnej wartości?",
+    "options": [
+      "Ignorować problem",
+      "Uświadomić sobie negatywne wzorce myślenia",
+      "Porównywać się jeszcze bardziej z innymi",
+      "Poczekać, aż samo przejdzie"
+    ],
+    "correct": 1,
+    "explanation": "Pierwszym krokiem jest uświadomienie sobie negatywnych wzorców myślenia i tego, jak na ciebie wpływają."
+  },
+  {
+    "question": "Jaki jest mit na temat poczucia własnej wartości?",
+    "options": [
+      "Poczucie własnej wartości można budować",
+      "Poczucie własnej wartości trzeba sobie zasłużyć osiągnięciami",
+      "Poczucie własnej wartości dotyczy tego, kim jesteś",
+      "Poczucie własnej wartości może się zmieniać"
+    ],
+    "correct": 1,
+    "explanation": "Powszechnym mitem jest to, że na poczucie własnej wartości trzeba zasłużyć – tymczasem dotyczy ono twojej wrodzonej wartości."
+  },
+  {
+    "question": "Jak negatywne myśli wpływają na poczucie własnej wartości?",
+    "options": [
+      "Nie mają żadnego wpływu",
+      "Z czasem mogą osłabiać poczucie własnej wartości",
+      "Wzmacniają poczucie własnej wartości",
+      "Zawsze są prawdziwe"
+    ],
+    "correct": 1,
+    "explanation": "Powtarzające się negatywne myśli mogą stopniowo osłabiać poczucie własnej wartości."
+  },
+  {
+    "question": "Co oznacza posiadanie realistycznego obrazu siebie?",
+    "options": [
+      "Dostrzegać wyłącznie to, co negatywne",
+      "Dostrzegać zarówno mocne strony, jak i obszary do rozwoju",
+      "Dostrzegać wyłącznie to, co pozytywne",
+      "Ignorować wszystko na swój temat"
+    ],
+    "correct": 1,
+    "explanation": "Realistyczny obraz siebie oznacza widzenie pełnego obrazu: zarówno mocnych stron, jak i obszarów do rozwoju."
+  },
+  {
+    "question": "Dlaczego ważne jest unikanie porównywania się?",
+    "options": [
+      "Porównywanie się jest zawsze dobre",
+      "Może osłabiać poczucie własnej wartości",
+      "Zawsze motywuje",
+      "Nie ma żadnego wpływu"
+    ],
+    "correct": 1,
+    "explanation": "Porównywanie się z innymi może prowadzić do negatywnych uczuć wobec siebie."
+  },
+  {
+    "question": "Czym jest pozytywna afirmacja?",
+    "options": [
+      "Chwaleniem się",
+      "Pozytywnym stwierdzeniem o sobie, które powtarzasz",
+      "Ignorowaniem problemów",
+      "Okłamywaniem samego/samej siebie"
+    ],
+    "correct": 1,
+    "explanation": "Pozytywne afirmacje to wspierające stwierdzenia, które wzmacniają poczucie własnej wartości."
+  },
+  {
+    "question": "Jak relacje wpływają na poczucie własnej wartości?",
+    "options": [
+      "Nie mają żadnego wpływu",
+      "Wspierające relacje wzmacniają poczucie własnej wartości",
+      "Wszystkie relacje są negatywne",
+      "Relacje są bez znaczenia"
+    ],
+    "correct": 1,
+    "explanation": "Wspierające i zdrowe relacje mogą znacząco wzmacniać poczucie własnej wartości."
+  },
+  {
+    "question": "O czym warto pamiętać, gdy czujesz się niepewnie?",
+    "options": [
+      "Emocje są faktami",
+      "Emocje są chwilowe i nie są faktami",
+      "Zawsze należy ignorować emocje",
+      "Niepewność jest trwała"
+    ],
+    "correct": 1,
+    "explanation": "Emocje, w tym niepewność, są chwilowe i nie zawsze odzwierciedlają rzeczywistość."
+  },
+  {
+    "question": "Jak możesz okazywać sobie więcej szacunku?",
+    "options": [
+      "Stawiając nierealistyczne wymagania",
+      "Stawiając zdrowe granice i dbając o siebie",
+      "Ignorując własne potrzeby",
+      "Nigdy nie mówiąc \"nie\""
+    ],
+    "correct": 1,
+    "explanation": "Szacunek do siebie okazuje się poprzez zdrowe granice i troskę o siebie."
+  },
+  {
+    "question": "Jaka jest ważna refleksja na temat poczucia własnej wartości?",
+    "options": [
+      "Zależy całkowicie od innych",
+      "Masz wpływ na swoje poczucie własnej wartości",
+      "Nie da się go zmienić",
+      "Jest uwarunkowane genetycznie"
+    ],
+    "correct": 1,
+    "explanation": "Masz wpływ na swoje poczucie własnej wartości i możesz je wzmacniać."
+  },
+  {
+    "question": "Dlaczego ważne jest uznawanie własnych emocji?",
+    "options": [
+      "To strata czasu",
+      "To część samoakceptacji i poczucia własnej wartości",
+      "Emocje należy ignorować",
+      "To czyni cię słabym/ą"
+    ],
+    "correct": 1,
+    "explanation": "Uznawanie emocji jest ważne dla samoakceptacji i zdrowego poczucia własnej wartości."
+  },
+  {
+    "question": "Co możesz zrobić, gdy wewnętrzna krytyka staje się zbyt silna?",
+    "options": [
+      "Słuchać jej",
+      "Podważać ją bardziej zrównoważonymi myślami",
+      "Ignorować wszystkie myśli",
+      "Poddać się"
+    ],
+    "correct": 1,
+    "explanation": "Pomaga kwestionowanie wewnętrznej krytyki i patrzenie na sprawę w bardziej zrównoważony sposób."
+  }
+]

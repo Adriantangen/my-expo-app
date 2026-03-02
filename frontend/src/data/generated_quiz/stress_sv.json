@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Vad är stress?",
+    "options": [
+      "Bara negativt",
+      "Kroppens respons på utmaningar",
+      "En sjukdom",
+      "Lathet"
+    ],
+    "correct": 1,
+    "explanation": "Stress är kroppens naturliga respons på utmaningar och krav."
+  },
+  {
+    "question": "Finns det positiv stress?",
+    "options": [
+      "Nej, stress är alltid negativt",
+      "Ja, eustress kan vara motiverande",
+      "Bara för idrottare",
+      "Stress är aldrig bra"
+    ],
+    "correct": 1,
+    "explanation": "Eustress är positiv stress som kan motivera och förbättra prestationer."
+  },
+  {
+    "question": "Vad är kronisk stress?",
+    "options": [
+      "Kortvarig stress",
+      "Långvarig, ihållande stress",
+      "Stress bara på jobbet",
+      "Ingen stress"
+    ],
+    "correct": 1,
+    "explanation": "Kronisk stress är långvarig stress som pågår under en längre tid."
+  },
+  {
+    "question": "Hur påverkar stress kroppen?",
+    "options": [
+      "Inte alls",
+      "Kan påverka hälsa, sömn och immunförsvar",
+      "Bara positivt",
+      "Bara mentalt"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan påverka hela kroppen, inklusive sömn, immunförsvar och allmän hälsa."
+  },
+  {
+    "question": "Vad är kamp-eller-flykt-responsen?",
+    "options": [
+      "En träningsmetod",
+      "Kroppens akuta stressrespons",
+      "En mental övning",
+      "En sjukdom"
+    ],
+    "correct": 1,
+    "explanation": "Kamp-eller-flykt är kroppens automatiska respons på upplevd fara."
+  },
+  {
+    "question": "Kan stress påverka minnet?",
+    "options": [
+      "Nej",
+      "Ja, långvarig stress kan försämra minnet",
+      "Bara positivt",
+      "Stress förbättrar alltid minnet"
+    ],
+    "correct": 1,
+    "explanation": "Långvarig stress kan påverka minne och koncentration negativt."
+  },
+  {
+    "question": "Vad är stresshormoner?",
+    "options": [
+      "Vitaminer",
+      "Hormoner som kortisol och adrenalin som frisätts vid stress",
+      "Kosttillskott",
+      "Läkemedel"
+    ],
+    "correct": 1,
+    "explanation": "Stresshormoner som kortisol och adrenalin frisätts som en del av stressresponsen."
+  },
+  {
+    "question": "Hur kan du minska stress?",
+    "options": [
+      "Ignorera det",
+      "Avslappningsövningar, fysisk aktivitet, god sömn",
+      "Arbeta mer",
+      "Isolera sig"
+    ],
+    "correct": 1,
+    "explanation": "Avslappningsövningar, fysisk aktivitet och god sömn kan alla hjälpa till att minska stress."
+  },
+  {
+    "question": "Är det viktigt med pauser för att hantera stress?",
+    "options": [
+      "Nej, det är slöseri med tid",
+      "Ja, pauser är avgörande för att förebygga utbrändhet",
+      "Bara på helger",
+      "Pauser ökar stress"
+    ],
+    "correct": 1,
+    "explanation": "Regelbundna pauser är viktiga för att förebygga utbrändhet och hantera stress."
+  },
+  {
+    "question": "Vad är utbrändhet?",
+    "options": [
+      "Vanlig trötthet",
+      "Ett tillstånd av kronisk stress och utmattning",
+      "Bara fysisk trötthet",
+      "En myt"
+    ],
+    "correct": 1,
+    "explanation": "Utbrändhet är ett tillstånd av kronisk stress som leder till fysisk och mental utmattning."
+  },
+  {
+    "question": "Hur påverkar stress sömnen?",
+    "options": [
+      "Förbättrar sömnen",
+      "Kan störa sömnkvaliteten och insomnandet",
+      "Ingen effekt",
+      "Endast positivt"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan göra det svårare att somna och försämra sömnkvaliteten."
+  },
+  {
+    "question": "Vad är mindfulness vid stresshantering?",
+    "options": [
+      "Att inte tänka",
+      "Att vara närvarande i stunden utan att döma",
+      "Hypnos",
+      "Att ignorera stress"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness är medveten närvaro i stunden som kan minska stress."
+  },
+  {
+    "question": "Kan fysisk aktivitet minska stress?",
+    "options": [
+      "Nej",
+      "Ja, träning frisätter endorfiner som förbättrar humöret",
+      "Bara för atleter",
+      "Det ökar stress"
+    ],
+    "correct": 1,
+    "explanation": "Fysisk aktivitet frisätter endorfiner och kan vara mycket effektivt för att minska stress."
+  },
+  {
+    "question": "Vad är akut stress?",
+    "options": [
+      "Långvarig stress",
+      "Kortvarig stressrespons på omedelbara utmaningar",
+      "En sjukdom",
+      "Ett kroniskt tillstånd"
+    ],
+    "correct": 1,
+    "explanation": "Akut stress är kroppens omedelbara, kortvariga respons på en utmaning."
+  },
+  {
+    "question": "Hur påverkar stress immunförsvaret?",
+    "options": [
+      "Stärker det alltid",
+      "Långvarig stress kan försvaga immunförsvaret",
+      "Ingen effekt",
+      "Bara positivt"
+    ],
+    "correct": 1,
+    "explanation": "Kronisk stress kan försvaga immunförsvaret och göra dig mer mottaglig för sjukdom."
+  },
+  {
+    "question": "Vad är stressrelaterad huvudvärk?",
+    "options": [
+      "Alltid migrän",
+      "Huvudvärk som orsakas eller förvärras av stress",
+      "En myt",
+      "Sällsynt"
+    ],
+    "correct": 1,
+    "explanation": "Spänningshuvudvärk är ofta kopplad till stress och muskelspänningar."
+  },
+  {
+    "question": "Varför är sömn viktig för stresshantering?",
+    "options": [
+      "Det är inte viktigt",
+      "God sömn hjälper kroppen och hjärnan att återhämta sig",
+      "Bara för barn",
+      "Sömn ökar stress"
+    ],
+    "correct": 1,
+    "explanation": "Tillräcklig sömn är avgörande för att kroppen ska kunna hantera stress."
+  },
+  {
+    "question": "Vad är avslappningstekniker?",
+    "options": [
+      "Att sova mer",
+      "Metoder som andningsövningar och meditation för att varva ner",
+      "Bara yoga",
+      "Att ignorera problem"
+    ],
+    "correct": 1,
+    "explanation": "Avslappningstekniker som djupandning och meditation aktiverar kroppens avslappningsrespons."
+  },
+  {
+    "question": "Hur påverkar kosthållningen stress?",
+    "options": [
+      "Inget samband",
+      "Hälsosam mat kan stödja kroppen vid stress",
+      "Bara för viktnedgång",
+      "Kosthållning är irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "En hälsosam kost ger kroppen de näringsämnen den behöver för att hantera stress."
+  },
+  {
+    "question": "Vad är betydelsen av socialt stöd vid stress?",
+    "options": [
+      "Inte viktigt",
+      "Vänner och familj kan ge emotionellt stöd",
+      "Man bör klara sig själv",
+      "Social kontakt ökar stress"
+    ],
+    "correct": 1,
+    "explanation": "Socialt stöd kan hjälpa till att buffra stressens negativa effekter."
+  },
+  {
+    "question": "Kan stress leda till muskelspänningar?",
+    "options": [
+      "Nej",
+      "Ja, stress kan orsaka spända muskler",
+      "Bara vid träning",
+      "Sällan"
+    ],
+    "correct": 1,
+    "explanation": "Stress leder ofta till ökad muskelspänning, särskilt i nacke och axlar."
+  },
+  {
+    "question": "Vad är arbetsrelaterad stress?",
+    "options": [
+      "En myt",
+      "Stress som orsakas av arbetspress och arbetsmiljö",
+      "Bara för chefer",
+      "Inte riktig stress"
+    ],
+    "correct": 1,
+    "explanation": "Arbetsrelaterad stress kommer från faktorer som arbetsbelastning, deadlines och konflikter."
+  },
+  {
+    "question": "Hur kan gränssättning hjälpa mot stress?",
+    "options": [
+      "Det hjälper inte",
+      "Tydliga gränser skyddar tid och energi",
+      "Gränser är oartigt",
+      "Bara för svåra människor"
+    ],
+    "correct": 1,
+    "explanation": "Att sätta sunda gränser hjälper till att förebygga överbelastning och stress."
+  },
+  {
+    "question": "Vad är tidsplanering i relation till stress?",
+    "options": [
+      "Att jobba konstant",
+      "Effektiv planering för att minska tidspress",
+      "Inte viktigt",
+      "Bara för stressade människor"
+    ],
+    "correct": 1,
+    "explanation": "God tidsplanering kan minska stressen som kommer av tidsbrist och deadlines."
+  },
+  {
+    "question": "Kan stress påverka matsmältningen?",
+    "options": [
+      "Nej",
+      "Ja, stress kan ge magbesvär",
+      "Bara vid matallergi",
+      "Sällan"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan påverka matsmältningssystemet och leda till magproblem."
+  },
+  {
+    "question": "Vad är en stressdagbok?",
+    "options": [
+      "En roman om stress",
+      "Att skriva ner stressutlösare och reaktioner",
+      "Bara för terapeuter",
+      "En myt"
+    ],
+    "correct": 1,
+    "explanation": "En stressdagbok kan hjälpa dig att identifiera mönster och utlösare."
+  },
+  {
+    "question": "Varför är andningsövningar effektiva mot stress?",
+    "options": [
+      "De är inte effektiva",
+      "De aktiverar avslappningsresponsen",
+      "Bara placebo",
+      "För enkelt för att fungera"
+    ],
+    "correct": 1,
+    "explanation": "Djupa andningsövningar aktiverar det parasympatiska nervsystemet och minskar stress."
+  },
+  {
+    "question": "Vad är skillnaden mellan stress och ångest?",
+    "options": [
+      "Ingen skillnad",
+      "Stress utlöses ofta av yttre faktorer, ångest kan vara inre",
+      "De är samma sak",
+      "Ångest är alltid värre"
+    ],
+    "correct": 1,
+    "explanation": "Stress är ofta en respons på yttre faktorer, medan ångest kan finnas kvar utan tydlig orsak."
+  },
+  {
+    "question": "Kan kreativa aktiviteter minska stress?",
+    "options": [
+      "Nej",
+      "Ja, konst och musik kan vara avslappnande",
+      "Bara för konstnärer",
+      "De ökar stress"
+    ],
+    "correct": 1,
+    "explanation": "Kreativa aktiviteter kan ge en mental paus och minska stressnivåerna."
+  },
+  {
+    "question": "Vad är egenvård vid stresshantering?",
+    "options": [
+      "Egoism",
+      "Att ta hand om sina egna behov för att bygga motståndskraft",
+      "Inte viktigt",
+      "Slöseri med tid"
+    ],
+    "correct": 1,
+    "explanation": "Egenvård innebär att prioritera sin egen hälsa och sitt välbefinnande för att hantera stress bättre."
+  },
+  {
+    "question": "Hur påverkar stress hjärthälsan?",
+    "options": [
+      "Ingen effekt",
+      "Kronisk stress kan öka risken för hjärtproblem",
+      "Bara positivt",
+      "Bara vid befintlig hjärtsjukdom"
+    ],
+    "correct": 1,
+    "explanation": "Långvarig stress kan bidra till högt blodtryck och andra hjärt- och kärlproblem."
+  },
+  {
+    "question": "Vad är progressiv muskelavslappning?",
+    "options": [
+      "Intensiv träning",
+      "Att medvetet spänna och slappna av muskelgrupper",
+      "Massage",
+      "Yoga"
+    ],
+    "correct": 1,
+    "explanation": "Progressiv muskelavslappning innebär att systematiskt spänna och slappna av muskler för att minska spänning."
+  },
+  {
+    "question": "Kan naturen minska stress?",
+    "options": [
+      "Nej",
+      "Ja, tid i naturen kan sänka stressnivåerna",
+      "Bara för friluftsmänniskor",
+      "Naturen är stressande"
+    ],
+    "correct": 1,
+    "explanation": "Forskning visar att tid i naturen kan sänka kortisol och förbättra humöret."
+  },
+  {
+    "question": "Vad är kognitiv omstrukturering av stress?",
+    "options": [
+      "Ignorera stress",
+      "Att förändra hur man tänker om stressande situationer",
+      "Hjärnkirurgi",
+      "Medicinering"
+    ],
+    "correct": 1,
+    "explanation": "Kognitiv omstrukturering handlar om att identifiera och förändra negativa tankemönster kring stress."
+  },
+  {
+    "question": "Hur påverkar koffein stress?",
+    "options": [
+      "Minskar alltid stress",
+      "För mycket koffein kan öka ångest och stress",
+      "Ingen effekt",
+      "Bara positivt"
+    ],
+    "correct": 1,
+    "explanation": "Ett överdrivet koffeinintag kan förvärra stressymtom och sömnproblem."
+  },
+  {
+    "question": "Vilken roll har humor i stresshantering?",
+    "options": [
+      "Inte seriöst nog",
+      "Skratt kan minska stresshormoner",
+      "Olämpligt vid stress",
+      "Ingen effekt"
+    ],
+    "correct": 1,
+    "explanation": "Humor och skratt kan faktiskt minska stresshormoner och förbättra humöret."
+  },
+  {
+    "question": "Kan meditation hjälpa mot stress?",
+    "options": [
+      "Nej",
+      "Ja, regelbunden meditation kan minska stress",
+      "Bara för religiösa",
+      "Det är för svårt"
+    ],
+    "correct": 1,
+    "explanation": "Forskning visar att regelbunden meditation kan minska stress och förbättra den mentala hälsan."
+  },
+  {
+    "question": "Vad är stressresiliens?",
+    "options": [
+      "Att inte känna stress",
+      "Förmågan att anpassa sig och återhämta sig efter stress",
+      "Att ignorera problem",
+      "En medfödd egenskap"
+    ],
+    "correct": 1,
+    "explanation": "Stressresiliens är förmågan att hantera stress och återhämta sig efter svåra situationer."
+  },
+  {
+    "question": "Hur påverkar skärmtid stress?",
+    "options": [
+      "Minskar alltid stress",
+      "För mycket kan öka stress och påverka sömnen",
+      "Ingen effekt",
+      "Bara bra"
+    ],
+    "correct": 1,
+    "explanation": "Överdriven skärmtid, särskilt före läggdags, kan öka stress och störa sömnen."
+  },
+  {
+    "question": "Vilken betydelse har fritidsaktiviteter för stress?",
+    "options": [
+      "Slöseri med tid",
+      "Hobbyer ger mental paus och glädje",
+      "Bara för barn",
+      "Ökar stress"
+    ],
+    "correct": 1,
+    "explanation": "Fritidsaktiviteter och hobbyer ger en viktig paus från vardagsstressen."
+  },
+  {
+    "question": "Kan journaling hjälpa mot stress?",
+    "options": [
+      "Nej",
+      "Ja, att skriva kan hjälpa till att bearbeta känslor",
+      "Bara för författare",
+      "Det ökar stress"
+    ],
+    "correct": 1,
+    "explanation": "Journaling kan hjälpa till att bearbeta stressande upplevelser och känslor."
+  },
+  {
+    "question": "Vilka är fysiologiska tecken på stress?",
+    "options": [
+      "Inga",
+      "Ökad puls, svettningar, spänd kropp",
+      "Bara trötthet",
+      "Endast positiva tecken"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan visa sig fysiskt genom ökad puls, svettningar och muskelspänningar."
+  },
+  {
+    "question": "Hur kan positivt tänkande påverka stress?",
+    "options": [
+      "Ingen effekt",
+      "Kan hjälpa till att se situationer i ett bättre perspektiv",
+      "Är naivt",
+      "Ökar stress"
+    ],
+    "correct": 1,
+    "explanation": "Positivt tänkande kan hjälpa dig att möta utmaningar med mer optimism och minska stress."
+  },
+  {
+    "question": "Vad är rollkonflikter som stressfaktor?",
+    "options": [
+      "Inte stressande",
+      "Motstridiga förväntningar från olika roller kan skapa stress",
+      "Bara för chefer",
+      "En myt"
+    ],
+    "correct": 1,
+    "explanation": "När krav från olika roller (jobb, familj osv.) krockar kan det leda till stress."
+  },
+  {
+    "question": "Kan alkohol hjälpa mot stress?",
+    "options": [
+      "Ja, alltid",
+      "Nej, det ger bara kortvarig lindring och kan förvärra problem",
+      "Ja, i måttliga mängder",
+      "Ingen effekt"
+    ],
+    "correct": 1,
+    "explanation": "Alkohol kan ge tillfällig lindring, men förvärrar ofta stress på lång sikt."
+  },
+  {
+    "question": "Vad är stressinokulering?",
+    "options": [
+      "Ett vaccin",
+      "Träning i att hantera stress genom kontrollerad exponering",
+      "Medicinering",
+      "Att undvika stress"
+    ],
+    "correct": 1,
+    "explanation": "Stressinokulering är en psykologisk teknik där man tränar på att hantera stress i trygga sammanhang."
+  },
+  {
+    "question": "Hur påverkar stress beslutsförmågan?",
+    "options": [
+      "Förbättrar den alltid",
+      "Hög stress kan försämra förmågan att fatta bra beslut",
+      "Ingen effekt",
+      "Bara positivt"
+    ],
+    "correct": 1,
+    "explanation": "Vid hög stress kan det vara svårare att tänka klart och fatta bra beslut."
+  },
+  {
+    "question": "Vad är sambandet mellan stress och vikt?",
+    "options": [
+      "Inget",
+      "Stress kan påverka aptit och vikt",
+      "Stress leder alltid till viktnedgång",
+      "Stress leder alltid till viktuppgång"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan leda till både över- och undersätande och påverkar ämnesomsättningen."
+  },
+  {
+    "question": "Kan yoga minska stress?",
+    "options": [
+      "Nej",
+      "Ja, yoga kombinerar rörelse, andning och mindfulness",
+      "Bara för smidiga",
+      "Det ökar stress"
+    ],
+    "correct": 1,
+    "explanation": "Yoga kombinerar fysisk aktivitet med andningstekniker och mindfulness för att minska stress."
+  },
+  {
+    "question": "Vad är livshändelser som stressfaktorer?",
+    "options": [
+      "Inte stressande",
+      "Stora förändringar i livet kan utlösa stress",
+      "Bara negativa händelser",
+      "Bara positiva händelser"
+    ],
+    "correct": 1,
+    "explanation": "Både positiva och negativa livshändelser (bröllop, jobb, flytt) kan vara stressande."
+  }
+]

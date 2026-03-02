@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Qu’est-ce que l’estime de soi ?",
+    "options": [
+      "Ton niveau de performance au travail",
+      "Le ressenti fondamental que tu as envers toi-même",
+      "La façon dont les autres te voient",
+      "Tes caractéristiques physiques"
+    ],
+    "correct": 1,
+    "explanation": "L’estime de soi concerne le ressenti fondamental que tu as envers toi-même."
+  },
+  {
+    "question": "L’estime de soi et la confiance en soi, est-ce la même chose ?",
+    "options": [
+      "Oui, c’est exactement pareil",
+      "Non, ce sont deux choses différentes",
+      "La confiance en soi fait partie de l’estime de soi",
+      "On utilise ces termes de façon interchangeable"
+    ],
+    "correct": 1,
+    "explanation": "L’estime de soi concerne qui tu ES, la confiance en soi concerne ce que tu FAIS."
+  },
+  {
+    "question": "Qu’est-ce que l’estime de soi ne concerne PAS ?",
+    "options": [
+      "Ta valeur en tant qu’être humain",
+      "Tes performances",
+      "Le fait de se sentir à la hauteur",
+      "La valeur intérieure"
+    ],
+    "correct": 1,
+    "explanation": "L’estime de soi concerne ta valeur intrinsèque, pas tes performances."
+  },
+  {
+    "question": "Peut-on avoir une bonne estime de soi même si l’on n’est pas parfait ?",
+    "options": [
+      "Non, il faut être parfait",
+      "Oui, l’estime de soi ne dépend pas de la perfection",
+      "Seulement en partie",
+      "Cela dépend de la situation"
+    ],
+    "correct": 1,
+    "explanation": "Une bonne estime de soi consiste à s’accepter avec ses forces ET ses faiblesses."
+  },
+  {
+    "question": "Quel est un signe d’une estime de soi saine ?",
+    "options": [
+      "Ne jamais faire d’erreurs",
+      "S’accepter avec ses forces et ses faiblesses",
+      "Être meilleur que tout le monde",
+      "Ne jamais avoir besoin d’aide"
+    ],
+    "correct": 1,
+    "explanation": "Une estime de soi saine signifie s’accepter tel que l’on est."
+  },
+  {
+    "question": "L’estime de soi concerne-t-elle qui tu es ou ce que tu fais ?",
+    "options": [
+      "Ce que tu fais",
+      "Qui tu ES",
+      "Les deux autant",
+      "Aucun des deux"
+    ],
+    "correct": 1,
+    "explanation": "L’estime de soi concerne qui tu ES en tant que personne."
+  },
+  {
+    "question": "Quel est le fondement d’une bonne estime de soi ?",
+    "options": [
+      "La réussite professionnelle",
+      "Se sentir valable indépendamment de ses performances",
+      "Avoir beaucoup d’amis",
+      "Avoir une belle apparence"
+    ],
+    "correct": 1,
+    "explanation": "Le fondement est de se sentir valable indépendamment des facteurs extérieurs."
+  },
+  {
+    "question": "L’estime de soi est-elle innée ou peut-elle se développer ?",
+    "options": [
+      "100 % innée",
+      "Elle peut se développer et changer",
+      "Elle se détermine dans l’enfance",
+      "Uniquement génétique"
+    ],
+    "correct": 1,
+    "explanation": "L’estime de soi peut se développer et se renforcer tout au long de la vie."
+  },
+  {
+    "question": "Quelle est la différence entre l’estime de soi et la confiance en soi ?",
+    "options": [
+      "Il n’y a pas de différence",
+      "Estime de soi = qui tu es, confiance en soi = ce que tu fais",
+      "La confiance en soi est plus importante",
+      "L’estime de soi, c’est la même chose que l’image de soi"
+    ],
+    "correct": 1,
+    "explanation": "L’estime de soi concerne ta valeur en tant qu’être humain, la confiance en soi concerne tes compétences."
+  },
+  {
+    "question": "Qu’est-ce qui peut renforcer l’estime de soi ?",
+    "options": [
+      "Se comparer aux autres",
+      "L’autocompassion et l’acceptation",
+      "Être parfait",
+      "Éviter les défis"
+    ],
+    "correct": 1,
+    "explanation": "L’autocompassion et l’acceptation sont la clé d’une bonne estime de soi."
+  },
+  {
+    "question": "Comment la critique intérieure influence-t-elle l’estime de soi ?",
+    "options": [
+      "Elle n’a aucun effet",
+      "Elle peut affaiblir l’estime de soi",
+      "Elle renforce toujours l’estime de soi",
+      "Elle est nécessaire à la croissance"
+    ],
+    "correct": 1,
+    "explanation": "La critique intérieure peut affaiblir l’estime de soi lorsqu’elle devient trop sévère."
+  },
+  {
+    "question": "Qu’est-ce que l’image de soi ?",
+    "options": [
+      "Ton apparence",
+      "La perception que tu as de toi-même",
+      "Ce que les autres pensent de toi",
+      "Ton rôle dans la société"
+    ],
+    "correct": 1,
+    "explanation": "L’image de soi est la perception que tu as de toi-même en tant que personne."
+  },
+  {
+    "question": "Une faible estime de soi peut-elle changer ?",
+    "options": [
+      "Non, elle est permanente",
+      "Oui, avec des efforts et du temps",
+      "Seulement avec une aide professionnelle",
+      "Seulement à un jeune âge"
+    ],
+    "correct": 1,
+    "explanation": "Une faible estime de soi peut s’améliorer avec des efforts conscients et un travail sur soi."
+  },
+  {
+    "question": "Quelle est une cause fréquente de faible estime de soi ?",
+    "options": [
+      "Trop de sommeil",
+      "Des expériences négatives durant l’enfance",
+      "Une trop bonne santé",
+      "Trop d’amis"
+    ],
+    "correct": 1,
+    "explanation": "Des expériences négatives durant l’enfance peuvent contribuer au développement d’une faible estime de soi."
+  },
+  {
+    "question": "Comment peux-tu te parler de manière plus positive ?",
+    "options": [
+      "Ignorer toutes les émotions",
+      "Remplacer les pensées négatives par des pensées réalistes",
+      "Ne jamais te critiquer",
+      "Te comparer aux autres"
+    ],
+    "correct": 1,
+    "explanation": "Remplacer les pensées négatives par des pensées plus réalistes et bienveillantes aide."
+  },
+  {
+    "question": "Que signifie poser des limites saines ?",
+    "options": [
+      "Ne jamais dire non",
+      "Protéger tes besoins et tes valeurs",
+      "S’isoler des autres",
+      "Toujours faire passer les autres en premier"
+    ],
+    "correct": 1,
+    "explanation": "Des limites saines consistent à protéger tes propres besoins et valeurs."
+  },
+  {
+    "question": "Pourquoi l’acceptation de soi est-elle importante ?",
+    "options": [
+      "Elle te rend parfait",
+      "C’est le fondement d’une bonne estime de soi",
+      "Elle stoppe toute progression",
+      "C’est égoïste"
+    ],
+    "correct": 1,
+    "explanation": "L’acceptation de soi est la base pour construire une estime de soi saine."
+  },
+  {
+    "question": "Quels sont des signes d’une faible estime de soi ?",
+    "options": [
+      "Une grande confiance en soi",
+      "Se comparer constamment aux autres",
+      "Accepter les compliments",
+      "Poser des limites saines"
+    ],
+    "correct": 1,
+    "explanation": "Se comparer constamment aux autres peut être un signe de faible estime de soi."
+  },
+  {
+    "question": "Comment les réseaux sociaux influencent-ils l’estime de soi ?",
+    "options": [
+      "Toujours positivement",
+      "Ils peuvent mener à la comparaison et à l’insécurité",
+      "Ils n’ont aucun effet",
+      "Ils renforcent toujours l’image de soi"
+    ],
+    "correct": 1,
+    "explanation": "Les réseaux sociaux peuvent entraîner des comparaisons qui affaiblissent l’estime de soi."
+  },
+  {
+    "question": "Quel est un avantage d’une bonne estime de soi ?",
+    "options": [
+      "Ne jamais douter",
+      "Une meilleure capacité à faire face à l’adversité",
+      "Être meilleur que tout le monde",
+      "Ne jamais avoir besoin des autres"
+    ],
+    "correct": 1,
+    "explanation": "Une bonne estime de soi donne une meilleure résilience face aux défis."
+  },
+  {
+    "question": "Pourquoi est-il important de célébrer les petites victoires ?",
+    "options": [
+      "C’est une perte de temps",
+      "Cela développe une estime de soi positive",
+      "Cela te rend arrogant",
+      "Cela n’a aucune valeur"
+    ],
+    "correct": 1,
+    "explanation": "Célébrer les petites victoires renforce l’estime de soi et la motivation."
+  },
+  {
+    "question": "Qu’est-ce que l’autocompassion ?",
+    "options": [
+      "S’apitoier sur soi-même",
+      "Se traiter avec bienveillance",
+      "Ignorer ses propres erreurs",
+      "Être égoïste"
+    ],
+    "correct": 1,
+    "explanation": "L’autocompassion consiste à être bienveillant envers soi-même, surtout dans les moments difficiles."
+  },
+  {
+    "question": "Comment les expériences négatives peuvent-elles influencer l’estime de soi ?",
+    "options": [
+      "Elles n’ont aucun effet",
+      "Elles peuvent affaiblir l’estime de soi temporairement ou durablement",
+      "Elles renforcent toujours l’estime de soi",
+      "Elles sont toujours positives"
+    ],
+    "correct": 1,
+    "explanation": "Les expériences négatives peuvent influencer l’estime de soi, mais leur impact peut être travaillé."
+  },
+  {
+    "question": "Qu’est-ce qu’un rapport sain aux erreurs ?",
+    "options": [
+      "Ne jamais faire d’erreurs",
+      "Voir les erreurs comme des occasions d’apprendre",
+      "Se punir pour ses erreurs",
+      "Ignorer toutes les erreurs"
+    ],
+    "correct": 1,
+    "explanation": "Un rapport sain aux erreurs consiste à les voir comme des occasions d’apprentissage."
+  },
+  {
+    "question": "Pourquoi est-il important de connaître ses points forts ?",
+    "options": [
+      "Pour se vanter",
+      "Pour renforcer la confiance en soi et l’estime de soi",
+      "Ce n’est pas important",
+      "Pour se comparer aux autres"
+    ],
+    "correct": 1,
+    "explanation": "Connaître ses points forts aide à développer une estime de soi positive."
+  },
+  {
+    "question": "Qu’est-ce que le perfectionnisme ?",
+    "options": [
+      "Une qualité positive",
+      "Des exigences irréalistes qui peuvent nuire à l’estime de soi",
+      "La clé du succès",
+      "Une autocritique saine"
+    ],
+    "correct": 1,
+    "explanation": "Le perfectionnisme implique des exigences irréalistes qui nuisent souvent à l’estime de soi."
+  },
+  {
+    "question": "Comment peux-tu renforcer ta voix intérieure ?",
+    "options": [
+      "En l’ignorant",
+      "En pratiquant un discours intérieur positif",
+      "En te critiquant davantage",
+      "En évitant la réflexion"
+    ],
+    "correct": 1,
+    "explanation": "Un discours intérieur positif renforce la voix intérieure et l’estime de soi."
+  },
+  {
+    "question": "Quel est un élément important de l’acceptation de soi ?",
+    "options": [
+      "Être parfait",
+      "Reconnaître à la fois ses forces et ses faiblesses",
+      "Ignorer ses faiblesses",
+      "Se comparer aux autres"
+    ],
+    "correct": 1,
+    "explanation": "L’acceptation de soi implique de se reconnaître pleinement, avec toutes ses facettes."
+  },
+  {
+    "question": "Pourquoi est-il important de prendre soin de soi ?",
+    "options": [
+      "C’est égoïste",
+      "Cela renforce l’estime de soi et le bien-être",
+      "Cela n’a aucune valeur",
+      "Les autres devraient toujours passer en premier"
+    ],
+    "correct": 1,
+    "explanation": "Prendre soin de soi est fondamental pour une bonne estime de soi et une bonne santé mentale."
+  },
+  {
+    "question": "Quelle est une conséquence d’une autocritique constante ?",
+    "options": [
+      "De meilleures performances",
+      "Une estime de soi affaiblie et un stress accru",
+      "Aucun effet",
+      "De meilleures relations"
+    ],
+    "correct": 1,
+    "explanation": "Une autocritique constante affaiblit l’estime de soi et augmente le niveau de stress."
+  },
+  {
+    "question": "Comment les relations précoces influencent-elles l’estime de soi ?",
+    "options": [
+      "Elles n’ont aucun effet",
+      "Elles posent les bases de l’estime de soi",
+      "Elles sont sans importance à l’âge adulte",
+      "Seules les expériences négatives comptent"
+    ],
+    "correct": 1,
+    "explanation": "Les relations précoces, notamment avec les figures d’attachement, façonnent les bases de l’estime de soi."
+  },
+  {
+    "question": "Qu’est-ce qui peut aider à construire l’estime de soi ?",
+    "options": [
+      "Se comparer aux autres",
+      "Se fixer des objectifs réalistes et les atteindre",
+      "Éviter tous les défis",
+      "Ne jamais essayer de nouvelles choses"
+    ],
+    "correct": 1,
+    "explanation": "Se fixer des objectifs réalistes et les atteindre renforce progressivement l’estime de soi."
+  },
+  {
+    "question": "Pourquoi est-il important d’être authentique ?",
+    "options": [
+      "Ce n’est pas important",
+      "L’authenticité soutient une estime de soi saine",
+      "C’est trop risqué",
+      "Les autres n’aiment pas ça"
+    ],
+    "correct": 1,
+    "explanation": "Être authentique renforce l’estime de soi, car tu vis en accord avec tes valeurs."
+  },
+  {
+    "question": "Quel est un signe que tu t’es accepté(e) ?",
+    "options": [
+      "Tu te sens parfait(e)",
+      "Tu peux reconnaître tes erreurs sans te mépriser",
+      "Tu ne te soucies de rien",
+      "Tu ne fais jamais d’erreurs"
+    ],
+    "correct": 1,
+    "explanation": "L’acceptation de soi, c’est pouvoir voir ses propres erreurs sans se juger durement."
+  },
+  {
+    "question": "Comment la pression de performance influence-t-elle l’estime de soi ?",
+    "options": [
+      "Elle renforce toujours l’estime de soi",
+      "Elle peut créer de l’insécurité et du doute",
+      "Elle n’a aucun effet",
+      "Elle est toujours positive"
+    ],
+    "correct": 1,
+    "explanation": "Une forte pression de performance peut amener à lier l’estime de soi aux résultats."
+  },
+  {
+    "question": "Que faut-il retenir à propos de l’estime de soi ?",
+    "options": [
+      "Elle est constante",
+      "Elle peut varier et être influencée",
+      "Elle est déterminée par les autres",
+      "Elle est immuable"
+    ],
+    "correct": 1,
+    "explanation": "L’estime de soi peut varier au fil du temps et être influencée par de nombreux facteurs."
+  },
+  {
+    "question": "Pourquoi est-il important d’avoir de la compassion pour soi-même ?",
+    "options": [
+      "C’est égoïste",
+      "Cela t’aide à te remettre des épreuves",
+      "Cela empêche toute progression",
+      "C’est inutile"
+    ],
+    "correct": 1,
+    "explanation": "L’autocompassion t’aide à traverser les émotions difficiles et à avancer."
+  },
+  {
+    "question": "Que peut-il se passer lorsque l’estime de soi est très faible ?",
+    "options": [
+      "De meilleures relations",
+      "Un risque accru de dépression et d’anxiété",
+      "Une productivité plus élevée",
+      "Une meilleure santé physique"
+    ],
+    "correct": 1,
+    "explanation": "Une estime de soi très faible peut augmenter le risque de difficultés psychologiques."
+  },
+  {
+    "question": "Comment peux-tu commencer à travailler sur ton estime de soi ?",
+    "options": [
+      "Ignorer le problème",
+      "Prendre conscience des schémas de pensée négatifs",
+      "Te comparer davantage aux autres",
+      "Attendre que ça passe"
+    ],
+    "correct": 1,
+    "explanation": "La première étape consiste à prendre conscience des schémas de pensée négatifs et de leur influence sur toi."
+  },
+  {
+    "question": "Quel est un mythe concernant l’estime de soi ?",
+    "options": [
+      "L’estime de soi peut se construire",
+      "L’estime de soi doit se mériter par des performances",
+      "L’estime de soi concerne qui tu es",
+      "L’estime de soi peut changer"
+    ],
+    "correct": 1,
+    "explanation": "Un mythe courant est que l’estime de soi doit se mériter — elle concerne ta valeur intrinsèque."
+  },
+  {
+    "question": "Comment les pensées négatives influencent-elles l’estime de soi ?",
+    "options": [
+      "Elles n’ont aucun effet",
+      "Elles peuvent affaiblir l’estime de soi avec le temps",
+      "Elles renforcent l’estime de soi",
+      "Elles sont toujours vraies"
+    ],
+    "correct": 1,
+    "explanation": "Des pensées négatives répétées peuvent affaiblir progressivement l’estime de soi."
+  },
+  {
+    "question": "Que signifie avoir une image de soi réaliste ?",
+    "options": [
+      "Ne voir que le négatif",
+      "Voir à la fois ses forces et ses axes de progression",
+      "Ne voir que le positif",
+      "Ignorer tout ce qui te concerne"
+    ],
+    "correct": 1,
+    "explanation": "Une image de soi réaliste consiste à voir l’ensemble du tableau : ses forces et ses axes de développement."
+  },
+  {
+    "question": "Pourquoi est-il important d’éviter de se comparer ?",
+    "options": [
+      "La comparaison est toujours positive",
+      "Cela peut affaiblir l’estime de soi",
+      "Cela motive toujours",
+      "Cela n’a aucun effet"
+    ],
+    "correct": 1,
+    "explanation": "Se comparer aux autres peut entraîner des sentiments négatifs à propos de soi-même."
+  },
+  {
+    "question": "Qu’est-ce qu’une affirmation positive ?",
+    "options": [
+      "Se vanter",
+      "Une phrase positive à propos de toi que tu répètes",
+      "Ignorer les problèmes",
+      "Se mentir à soi-même"
+    ],
+    "correct": 1,
+    "explanation": "Les affirmations positives sont des phrases soutenantes qui renforcent l’estime de soi."
+  },
+  {
+    "question": "Comment les relations influencent-elles l’estime de soi ?",
+    "options": [
+      "Elles n’ont aucun effet",
+      "Des relations soutenantes renforcent l’estime de soi",
+      "Toutes les relations sont négatives",
+      "Les relations sont sans importance"
+    ],
+    "correct": 1,
+    "explanation": "Des relations saines et soutenantes peuvent renforcer considérablement l’estime de soi."
+  },
+  {
+    "question": "Que faut-il garder à l’esprit quand tu te sens en insécurité ?",
+    "options": [
+      "Les émotions sont des faits",
+      "Les émotions sont temporaires et ne sont pas des faits",
+      "Tu devrais toujours ignorer tes émotions",
+      "L’insécurité est permanente"
+    ],
+    "correct": 1,
+    "explanation": "Les émotions, y compris l’insécurité, sont temporaires et ne reflètent pas toujours la réalité."
+  },
+  {
+    "question": "Comment peux-tu te montrer plus de respect ?",
+    "options": [
+      "En te fixant des exigences irréalistes",
+      "En posant des limites saines et en prenant soin de toi",
+      "En ignorant tes propres besoins",
+      "En ne disant jamais non"
+    ],
+    "correct": 1,
+    "explanation": "Le respect de soi se manifeste par des limites saines et le fait de prendre soin de soi."
+  },
+  {
+    "question": "Quelle est une prise de conscience importante concernant l’estime de soi ?",
+    "options": [
+      "Elle dépend entièrement des autres",
+      "Tu as une influence sur ta propre estime de soi",
+      "Elle ne peut pas changer",
+      "Elle est déterminée par la génétique"
+    ],
+    "correct": 1,
+    "explanation": "Tu as le pouvoir d’influencer et de renforcer ta propre estime de soi."
+  },
+  {
+    "question": "Pourquoi est-il important de reconnaître ses propres émotions ?",
+    "options": [
+      "C’est une perte de temps",
+      "Cela fait partie de l’acceptation de soi et de l’estime de soi",
+      "Les émotions doivent être ignorées",
+      "Ça te rend faible"
+    ],
+    "correct": 1,
+    "explanation": "Reconnaître ses émotions est important pour l’acceptation de soi et une estime de soi saine."
+  },
+  {
+    "question": "Que peux-tu faire lorsque la critique intérieure devient trop forte ?",
+    "options": [
+      "L’écouter",
+      "La remettre en question avec des pensées plus équilibrées",
+      "Ignorer toutes les pensées",
+      "Abandonner"
+    ],
+    "correct": 1,
+    "explanation": "Remettre en question la critique intérieure avec des perspectives plus équilibrées aide."
+  }
+]

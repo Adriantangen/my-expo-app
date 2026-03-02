@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Hvad er stress?",
+    "options": [
+      "Kun negativt",
+      "Kroppens reaktion på udfordringer",
+      "En sygdom",
+      "Dovenskab"
+    ],
+    "correct": 1,
+    "explanation": "Stress er kroppens naturlige reaktion på udfordringer og krav."
+  },
+  {
+    "question": "Findes der positiv stress?",
+    "options": [
+      "Nej, stress er altid negativt",
+      "Ja, eustress kan være motiverende",
+      "Kun for eliteidrætsudøvere",
+      "Stress er aldrig godt"
+    ],
+    "correct": 1,
+    "explanation": "Eustress er positiv stress, som kan motivere og forbedre præstationer."
+  },
+  {
+    "question": "Hvad er kronisk stress?",
+    "options": [
+      "Kortvarig stress",
+      "Langvarig, vedvarende stress",
+      "Stress kun på arbejde",
+      "Ingen stress"
+    ],
+    "correct": 1,
+    "explanation": "Kronisk stress er langvarig stress, som varer over længere tid."
+  },
+  {
+    "question": "Hvordan påvirker stress kroppen?",
+    "options": [
+      "Slet ikke",
+      "Kan påvirke helbred, søvn og immunforsvar",
+      "Kun positivt",
+      "Kun mentalt"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan påvirke hele kroppen, herunder søvn, immunforsvar og generelt helbred."
+  },
+  {
+    "question": "Hvad er kamp-eller-flugt-responsen?",
+    "options": [
+      "En træningsmetode",
+      "Kroppens akutte stressrespons",
+      "En mental øvelse",
+      "En sygdom"
+    ],
+    "correct": 1,
+    "explanation": "Kamp-eller-flugt er kroppens automatiske reaktion på en oplevet fare."
+  },
+  {
+    "question": "Kan stress påvirke hukommelsen?",
+    "options": [
+      "Nej",
+      "Ja, langvarig stress kan svække hukommelsen",
+      "Kun positivt",
+      "Stress forbedrer altid hukommelsen"
+    ],
+    "correct": 1,
+    "explanation": "Langvarig stress kan påvirke hukommelse og koncentration negativt."
+  },
+  {
+    "question": "Hvad er stresshormoner?",
+    "options": [
+      "Vitaminer",
+      "Hormoner som kortisol og adrenalin, der frigives under stress",
+      "Kosttilskud",
+      "Medicin"
+    ],
+    "correct": 1,
+    "explanation": "Stresshormoner som kortisol og adrenalin frigives som en del af stressresponsen."
+  },
+  {
+    "question": "Hvordan kan du reducere stress?",
+    "options": [
+      "Ignorere det",
+      "Afspændingsøvelser, fysisk aktivitet, god søvn",
+      "Arbejde mere",
+      "Isolere sig"
+    ],
+    "correct": 1,
+    "explanation": "Afspændingsøvelser, fysisk aktivitet og god søvn kan alle hjælpe med at reducere stress."
+  },
+  {
+    "question": "Er pauser vigtige for stresshåndtering?",
+    "options": [
+      "Nej, det er spild af tid",
+      "Ja, pauser er essentielle for at forebygge udbrændthed",
+      "Kun i weekender",
+      "Pauser øger stress"
+    ],
+    "correct": 1,
+    "explanation": "Regelmæssige pauser er vigtige for at forebygge udbrændthed og håndtere stress."
+  },
+  {
+    "question": "Hvad er udbrændthed?",
+    "options": [
+      "Almindelig træthed",
+      "En tilstand af kronisk stress og udmattelse",
+      "Kun fysisk træthed",
+      "En myte"
+    ],
+    "correct": 1,
+    "explanation": "Udbrændthed er en tilstand af kronisk stress, som fører til fysisk og mental udmattelse."
+  },
+  {
+    "question": "Hvordan påvirker stress søvnen?",
+    "options": [
+      "Forbedrer søvnen",
+      "Kan forstyrre søvnkvalitet og indsovning",
+      "Ingen effekt",
+      "Kun positivt"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan gøre det sværere at falde i søvn og reducere søvnkvaliteten."
+  },
+  {
+    "question": "Hvad er mindfulness i stresshåndtering?",
+    "options": [
+      "At lade være med at tænke",
+      "At være til stede i øjeblikket uden at dømme",
+      "Hypnose",
+      "At ignorere stress"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness er bevidst tilstedeværelse i øjeblikket, som kan reducere stress."
+  },
+  {
+    "question": "Kan fysisk aktivitet reducere stress?",
+    "options": [
+      "Nej",
+      "Ja, træning frigiver endorfiner, som forbedrer humøret",
+      "Kun for atleter",
+      "Det øger stress"
+    ],
+    "correct": 1,
+    "explanation": "Fysisk aktivitet frigiver endorfiner og kan være meget effektivt til at reducere stress."
+  },
+  {
+    "question": "Hvad er akut stress?",
+    "options": [
+      "Langvarig stress",
+      "Kortvarig stressrespons på umiddelbare udfordringer",
+      "En sygdom",
+      "En kronisk tilstand"
+    ],
+    "correct": 1,
+    "explanation": "Akut stress er kroppens umiddelbare, kortvarige respons på en udfordring."
+  },
+  {
+    "question": "Hvordan påvirker stress immunforsvaret?",
+    "options": [
+      "Styrker det altid",
+      "Langvarig stress kan svække immunforsvaret",
+      "Ingen effekt",
+      "Kun positivt"
+    ],
+    "correct": 1,
+    "explanation": "Kronisk stress kan svække immunforsvaret og gøre dig mere modtagelig for sygdom."
+  },
+  {
+    "question": "Hvad er stressrelateret hovedpine?",
+    "options": [
+      "Altid migræne",
+      "Hovedpine forårsaget eller forværret af stress",
+      "En myte",
+      "Sjældent"
+    ],
+    "correct": 1,
+    "explanation": "Spændingshovedpine er ofte forbundet med stress og muskelspændinger."
+  },
+  {
+    "question": "Hvorfor er søvn vigtig for stresshåndtering?",
+    "options": [
+      "Det er ikke vigtigt",
+      "God søvn hjælper krop og sind med at restituere",
+      "Kun for børn",
+      "Søvn øger stress"
+    ],
+    "correct": 1,
+    "explanation": "Tilstrækkelig søvn er essentiel for, at kroppen kan håndtere stress."
+  },
+  {
+    "question": "Hvad er afspændingsteknikker?",
+    "options": [
+      "At sove mere",
+      "Metoder som vejrtrækningsøvelser og meditation til at falde til ro",
+      "Kun yoga",
+      "At ignorere problemer"
+    ],
+    "correct": 1,
+    "explanation": "Afspændingsteknikker som dyb vejrtrækning og meditation aktiverer kroppens afspændingsrespons."
+  },
+  {
+    "question": "Hvordan påvirker kost stress?",
+    "options": [
+      "Ingen sammenhæng",
+      "Sund mad kan støtte kroppen under stress",
+      "Kun for vægttab",
+      "Kost er irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "En sund kost giver kroppen de næringsstoffer, den har brug for til at håndtere stress."
+  },
+  {
+    "question": "Hvad er betydningen af social støtte under stress?",
+    "options": [
+      "Ikke vigtigt",
+      "Venner og familie kan give følelsesmæssig støtte",
+      "Man bør klare sig selv",
+      "Social kontakt øger stress"
+    ],
+    "correct": 1,
+    "explanation": "Social støtte kan hjælpe med at buffere stressens negative effekter."
+  },
+  {
+    "question": "Kan stress føre til muskelspændinger?",
+    "options": [
+      "Nej",
+      "Ja, stress kan forårsage spændte muskler",
+      "Kun ved træning",
+      "Sjældent"
+    ],
+    "correct": 1,
+    "explanation": "Stress fører ofte til øget muskelspænding, især i nakke og skuldre."
+  },
+  {
+    "question": "Hvad er arbejdsrelateret stress?",
+    "options": [
+      "En myte",
+      "Stress forårsaget af arbejdspres og arbejdsmiljø",
+      "Kun for ledere",
+      "Ikke rigtig stress"
+    ],
+    "correct": 1,
+    "explanation": "Arbejdsrelateret stress kommer fra faktorer som arbejdsbelastning, deadlines og konflikter."
+  },
+  {
+    "question": "Hvordan kan grænsesætning hjælpe mod stress?",
+    "options": [
+      "Det hjælper ikke",
+      "Tydelige grænser beskytter tid og energi",
+      "Grænser er uhøfligt",
+      "Kun for besværlige mennesker"
+    ],
+    "correct": 1,
+    "explanation": "At sætte sunde grænser hjælper med at forebygge overbelastning og stress."
+  },
+  {
+    "question": "Hvad er tidsstyring i forhold til stress?",
+    "options": [
+      "At arbejde konstant",
+      "Effektiv planlægning for at reducere tidspres",
+      "Ikke vigtigt",
+      "Kun for travle mennesker"
+    ],
+    "correct": 1,
+    "explanation": "God tidsstyring kan reducere stress, der kommer af tidspres og deadlines."
+  },
+  {
+    "question": "Kan stress påvirke fordøjelsen?",
+    "options": [
+      "Nej",
+      "Ja, stress kan give maveproblemer",
+      "Kun ved fødevareallergi",
+      "Sjældent"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan påvirke fordøjelsessystemet og føre til mavegener."
+  },
+  {
+    "question": "Hvad er en stressdagbog?",
+    "options": [
+      "En roman om stress",
+      "At notere stressudløsere og reaktioner",
+      "Kun for terapeuter",
+      "En myte"
+    ],
+    "correct": 1,
+    "explanation": "En stressdagbog kan hjælpe dig med at identificere mønstre og udløsere."
+  },
+  {
+    "question": "Hvorfor er vejrtrækningsøvelser effektive mod stress?",
+    "options": [
+      "De er ikke effektive",
+      "De aktiverer afspændingsresponsen",
+      "Kun placebo",
+      "For enkelt til at virke"
+    ],
+    "correct": 1,
+    "explanation": "Dybe vejrtrækningsøvelser aktiverer det parasympatiske nervesystem og reducerer stress."
+  },
+  {
+    "question": "Hvad er forskellen mellem stress og angst?",
+    "options": [
+      "Ingen forskel",
+      "Stress udløses ofte af ydre faktorer, angst kan være indre",
+      "Det er det samme",
+      "Angst er altid værre"
+    ],
+    "correct": 1,
+    "explanation": "Stress er ofte en reaktion på ydre faktorer, mens angst kan vare ved uden en tydelig årsag."
+  },
+  {
+    "question": "Kan kreative aktiviteter reducere stress?",
+    "options": [
+      "Nej",
+      "Ja, kunst og musik kan virke afslappende",
+      "Kun for kunstnere",
+      "De øger stress"
+    ],
+    "correct": 1,
+    "explanation": "Kreative aktiviteter kan give en mental pause og sænke stressniveauet."
+  },
+  {
+    "question": "Hvad er egenomsorg i stresshåndtering?",
+    "options": [
+      "Egoisme",
+      "At tage vare på egne behov for at opbygge modstandskraft",
+      "Ikke vigtigt",
+      "Spild af tid"
+    ],
+    "correct": 1,
+    "explanation": "Egenomsorg indebærer at prioritere egen sundhed og trivsel for bedre at kunne håndtere stress."
+  },
+  {
+    "question": "Hvordan påvirker stress hjertesundheden?",
+    "options": [
+      "Ingen effekt",
+      "Kronisk stress kan øge risikoen for hjerteproblemer",
+      "Kun positivt",
+      "Kun ved eksisterende hjertesygdom"
+    ],
+    "correct": 1,
+    "explanation": "Langvarig stress kan bidrage til forhøjet blodtryk og andre hjerte- og karproblemer."
+  },
+  {
+    "question": "Hvad er progressiv muskelafspænding?",
+    "options": [
+      "Intens træning",
+      "Bevidst at spænde og afspænde muskelgrupper",
+      "Massage",
+      "Yoga"
+    ],
+    "correct": 1,
+    "explanation": "Progressiv muskelafspænding indebærer systematisk at spænde og afspænde muskler for at reducere spændinger."
+  },
+  {
+    "question": "Kan naturen reducere stress?",
+    "options": [
+      "Nej",
+      "Ja, tid i naturen kan sænke stressniveauet",
+      "Kun for friluftsmennesker",
+      "Naturen er stressende"
+    ],
+    "correct": 1,
+    "explanation": "Forskning viser, at tid i naturen kan sænke kortisol og forbedre humøret."
+  },
+  {
+    "question": "Hvad er kognitiv omstrukturering af stress?",
+    "options": [
+      "At ignorere stress",
+      "At ændre, hvordan man tænker om stressende situationer",
+      "Hjernekirurgi",
+      "Medicinering"
+    ],
+    "correct": 1,
+    "explanation": "Kognitiv omstrukturering handler om at identificere og ændre negative tankemønstre om stress."
+  },
+  {
+    "question": "Hvordan påvirker koffein stress?",
+    "options": [
+      "Reducerer altid stress",
+      "For meget koffein kan øge angst og stress",
+      "Ingen effekt",
+      "Kun positivt"
+    ],
+    "correct": 1,
+    "explanation": "Et for højt koffeinindtag kan forværre stresssymptomer og søvnproblemer."
+  },
+  {
+    "question": "Hvilken rolle spiller humor i stresshåndtering?",
+    "options": [
+      "Ikke seriøst nok",
+      "Latter kan reducere stresshormoner",
+      "Upassende ved stress",
+      "Ingen effekt"
+    ],
+    "correct": 1,
+    "explanation": "Humor og latter kan faktisk reducere stresshormoner og forbedre humøret."
+  },
+  {
+    "question": "Kan meditation hjælpe mod stress?",
+    "options": [
+      "Nej",
+      "Ja, regelmæssig meditation kan reducere stress",
+      "Kun for religiøse",
+      "Det er for svært"
+    ],
+    "correct": 1,
+    "explanation": "Forskning viser, at regelmæssig meditation kan reducere stress og forbedre mental sundhed."
+  },
+  {
+    "question": "Hvad er stressresiliens?",
+    "options": [
+      "Ikke at føle stress",
+      "Evnen til at tilpasse sig og komme tilbage efter stress",
+      "At ignorere problemer",
+      "En medfødt egenskab"
+    ],
+    "correct": 1,
+    "explanation": "Stressresiliens er evnen til at håndtere stress og komme sig efter svære situationer."
+  },
+  {
+    "question": "Hvordan påvirker skærmtid stress?",
+    "options": [
+      "Reducerer altid stress",
+      "For meget kan øge stress og påvirke søvnen",
+      "Ingen effekt",
+      "Kun godt"
+    ],
+    "correct": 1,
+    "explanation": "For meget skærmtid, især før sengetid, kan øge stress og forstyrre søvnen."
+  },
+  {
+    "question": "Hvad er betydningen af fritidsaktiviteter for stress?",
+    "options": [
+      "Spild af tid",
+      "Hobbyer giver en mental pause og glæde",
+      "Kun for børn",
+      "Øger stress"
+    ],
+    "correct": 1,
+    "explanation": "Fritidsaktiviteter og hobbyer giver en vigtig pause fra hverdagens stress."
+  },
+  {
+    "question": "Kan journaling hjælpe mod stress?",
+    "options": [
+      "Nej",
+      "Ja, at skrive kan hjælpe med at bearbejde følelser",
+      "Kun for forfattere",
+      "Det øger stress"
+    ],
+    "correct": 1,
+    "explanation": "Journaling kan hjælpe med at bearbejde stressende oplevelser og følelser."
+  },
+  {
+    "question": "Hvad er fysiologiske tegn på stress?",
+    "options": [
+      "Ingen",
+      "Øget puls, sved, anspændt krop",
+      "Kun træthed",
+      "Kun positive tegn"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan vise sig fysisk gennem øget puls, sved og muskelspændinger."
+  },
+  {
+    "question": "Hvordan kan positiv tænkning påvirke stress?",
+    "options": [
+      "Ingen effekt",
+      "Kan hjælpe med at se situationer i et bedre perspektiv",
+      "Det er naivt",
+      "Øger stress"
+    ],
+    "correct": 1,
+    "explanation": "Positiv tænkning kan hjælpe med at møde udfordringer med mere optimisme og reducere stress."
+  },
+  {
+    "question": "Hvad er rollekonflikter som stressfaktor?",
+    "options": [
+      "Ikke stressende",
+      "Modstridende forventninger fra forskellige roller kan skabe stress",
+      "Kun for ledere",
+      "En myte"
+    ],
+    "correct": 1,
+    "explanation": "Når krav fra forskellige roller (arbejde, familie osv.) kolliderer, kan det føre til stress."
+  },
+  {
+    "question": "Kan alkohol hjælpe mod stress?",
+    "options": [
+      "Ja, altid",
+      "Nej, det giver kun kortvarig lindring og kan forværre problemer",
+      "Ja, i moderate mængder",
+      "Ingen effekt"
+    ],
+    "correct": 1,
+    "explanation": "Alkohol kan give midlertidig lindring, men forværrer ofte stress på lang sigt."
+  },
+  {
+    "question": "Hvad er stressinokulering?",
+    "options": [
+      "En vaccine",
+      "Træning i at håndtere stress gennem kontrolleret eksponering",
+      "Medicinering",
+      "At undgå stress"
+    ],
+    "correct": 1,
+    "explanation": "Stressinokulering er en psykologisk teknik, hvor man træner i at håndtere stress i trygge rammer."
+  },
+  {
+    "question": "Hvordan påvirker stress beslutningsevnen?",
+    "options": [
+      "Forbedrer den altid",
+      "Højt stress kan svække evnen til at træffe gode beslutninger",
+      "Ingen effekt",
+      "Kun positivt"
+    ],
+    "correct": 1,
+    "explanation": "Ved højt stress kan det være sværere at tænke klart og træffe gode beslutninger."
+  },
+  {
+    "question": "Hvad er sammenhængen mellem stress og vægt?",
+    "options": [
+      "Ingen",
+      "Stress kan påvirke appetit og vægt",
+      "Stress fører altid til vægttab",
+      "Stress fører altid til vægtøgning"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan føre til både overspisning og underspisning og påvirker stofskiftet."
+  },
+  {
+    "question": "Kan yoga reducere stress?",
+    "options": [
+      "Nej",
+      "Ja, yoga kombinerer bevægelse, vejrtrækning og mindfulness",
+      "Kun for smidige",
+      "Det øger stress"
+    ],
+    "correct": 1,
+    "explanation": "Yoga kombinerer fysisk aktivitet med vejrtrækningsteknikker og mindfulness til stressreduktion."
+  },
+  {
+    "question": "Hvad er livsbegivenheder som stressfaktorer?",
+    "options": [
+      "Ikke stressende",
+      "Store ændringer i livet kan udløse stress",
+      "Kun negative begivenheder",
+      "Kun positive begivenheder"
+    ],
+    "correct": 1,
+    "explanation": "Både positive og negative livsbegivenheder (bryllup, arbejde, flytning) kan være stressende."
+  }
+]

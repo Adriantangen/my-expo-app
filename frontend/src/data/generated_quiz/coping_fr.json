@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Qu’est-ce que l’adaptation (coping) ?",
+    "options": [
+      "Éviter les problèmes",
+      "Des stratégies pour faire face aux défis",
+      "Toujours être positif",
+      "Ne jamais ressentir de stress"
+    ],
+    "correct": 1,
+    "explanation": "L’adaptation (coping) correspond aux stratégies et aux méthodes que nous utilisons pour faire face aux difficultés et au stress."
+  },
+  {
+    "question": "Qu’est-ce qu’une stratégie d’adaptation saine ?",
+    "options": [
+      "Refouler ses émotions",
+      "Parler à quelqu’un en qui vous avez confiance",
+      "Ignorer le problème",
+      "S’isoler"
+    ],
+    "correct": 1,
+    "explanation": "Parler à quelqu’un en qui vous avez confiance est une façon saine de gérer des situations difficiles."
+  },
+  {
+    "question": "Qu’est-ce qu’une stratégie d’adaptation malsaine ?",
+    "options": [
+      "Activité physique",
+      "Consommation excessive d’alcool",
+      "Méditation",
+      "Sommeil"
+    ],
+    "correct": 1,
+    "explanation": "La consommation excessive d’alcool est une stratégie d’adaptation malsaine qui peut aggraver les problèmes."
+  },
+  {
+    "question": "Pourquoi la respiration est-elle importante dans l’adaptation ?",
+    "options": [
+      "Ce n’est pas important",
+      "Elle apaise le système nerveux",
+      "Elle augmente le stress",
+      "Uniquement pour le yoga"
+    ],
+    "correct": 1,
+    "explanation": "La respiration profonde active la réponse de relaxation du corps et apaise le système nerveux."
+  },
+  {
+    "question": "Que signifie l’adaptation centrée sur le problème ?",
+    "options": [
+      "Se concentrer sur le problème sans le résoudre",
+      "Chercher activement à résoudre ou à modifier la situation",
+      "Ignorer le problème",
+      "Se plaindre aux autres"
+    ],
+    "correct": 1,
+    "explanation": "L’adaptation centrée sur le problème consiste à travailler activement à résoudre ou à modifier la situation."
+  },
+  {
+    "question": "Qu’est-ce que l’adaptation centrée sur les émotions ?",
+    "options": [
+      "Refouler ses émotions",
+      "Gérer les réactions émotionnelles au stress",
+      "Se mettre en colère",
+      "Pleurer tout le temps"
+    ],
+    "correct": 1,
+    "explanation": "L’adaptation centrée sur les émotions consiste à réguler et à gérer les émotions qui apparaissent."
+  },
+  {
+    "question": "L’activité physique peut-elle aider à faire face au stress ?",
+    "options": [
+      "Non",
+      "Oui, elle libère des endorphines",
+      "Uniquement pour les problèmes physiques",
+      "Cela aggrave les choses"
+    ],
+    "correct": 1,
+    "explanation": "L’activité physique libère des endorphines qui améliorent l’humeur et réduisent le stress."
+  },
+  {
+    "question": "Qu’est-ce que le soutien social dans l’adaptation ?",
+    "options": [
+      "Être seul",
+      "Chercher de l’aide et du soutien auprès des autres",
+      "Les réseaux sociaux",
+      "Aider les autres en premier"
+    ],
+    "correct": 1,
+    "explanation": "Le soutien social consiste à rechercher de l’aide, des conseils ou un soutien émotionnel auprès des autres."
+  },
+  {
+    "question": "Qu’est-ce que la pleine conscience dans l’adaptation ?",
+    "options": [
+      "Ne pas penser",
+      "Être présent à l’instant sans juger",
+      "La méditation uniquement",
+      "Une pratique religieuse"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience consiste à être consciemment présent à l’instant, sans jugement."
+  },
+  {
+    "question": "Pourquoi le sommeil est-il important pour l’adaptation ?",
+    "options": [
+      "Ce n’est pas important",
+      "Le corps et l’esprit se régénèrent",
+      "Cela évite de penser",
+      "Pour éviter les problèmes"
+    ],
+    "correct": 1,
+    "explanation": "Un bon sommeil est essentiel pour que le corps et l’esprit se régénèrent et puissent mieux gérer le stress."
+  },
+  {
+    "question": "Qu’est-ce que l’adaptation par évitement ?",
+    "options": [
+      "Une stratégie saine",
+      "Éviter d’affronter le problème",
+      "La meilleure solution",
+      "Faire des pauses"
+    ],
+    "correct": 1,
+    "explanation": "L’adaptation par évitement consiste à éviter d’affronter le problème, ce qui aggrave souvent la situation."
+  },
+  {
+    "question": "Comment l’écriture d’un journal peut-elle aider à faire face ?",
+    "options": [
+      "Ça n’aide pas",
+      "Cela vous permet de traiter vos pensées et vos émotions",
+      "Cela augmente le stress",
+      "Uniquement pour les écrivains"
+    ],
+    "correct": 1,
+    "explanation": "Écrire dans un journal aide à traiter les pensées et les émotions et apporte de la clarté dans des situations difficiles."
+  },
+  {
+    "question": "Qu’est-ce que l’adaptation adaptative ?",
+    "options": [
+      "Abandonner",
+      "Des stratégies qui réduisent efficacement le stress",
+      "Ignorer ses émotions",
+      "Éviter tous les problèmes"
+    ],
+    "correct": 1,
+    "explanation": "L’adaptation adaptative correspond à des stratégies qui réduisent efficacement le stress et favorisent le bien-être."
+  },
+  {
+    "question": "Qu’est-ce que l’adaptation inadaptée ?",
+    "options": [
+      "Des stratégies saines",
+      "Des stratégies qui soulagent à court terme mais posent des problèmes à long terme",
+      "Une résolution efficace des problèmes",
+      "Chercher de l’aide"
+    ],
+    "correct": 1,
+    "explanation": "L’adaptation inadaptée procure un soulagement à court terme, mais peut entraîner des problèmes à long terme."
+  },
+  {
+    "question": "Pourquoi prendre soin de soi est-il important pour faire face ?",
+    "options": [
+      "C’est égoïste",
+      "Cela renforce la résilience et les ressources",
+      "Ce n’est pas important",
+      "Uniquement pour les faibles"
+    ],
+    "correct": 1,
+    "explanation": "Prendre soin de soi renforce la résilience et vous donne des ressources pour faire face aux défis."
+  },
+  {
+    "question": "Qu’est-ce que la restructuration cognitive ?",
+    "options": [
+      "Ignorer ses pensées",
+      "Transformer des schémas de pensée négatifs en schémas plus réalistes",
+      "Penser positif tout le temps",
+      "Éviter de penser"
+    ],
+    "correct": 1,
+    "explanation": "La restructuration cognitive consiste à identifier et à modifier des schémas de pensée inadaptés."
+  },
+  {
+    "question": "Comment la musique peut-elle aider à faire face ?",
+    "options": [
+      "Ça n’aide pas",
+      "Elle peut réguler les émotions et réduire le stress",
+      "Uniquement pour les musiciens",
+      "Cela ne fait que distraire"
+    ],
+    "correct": 1,
+    "explanation": "La musique peut influencer l’humeur, réguler les émotions et être une activité efficace pour réduire le stress."
+  },
+  {
+    "question": "Qu’est-ce que l’adaptation active ?",
+    "options": [
+      "Attendre que le problème se résolve de lui-même",
+      "Prendre des mesures concrètes pour gérer la situation",
+      "Ignorer la situation",
+      "Se plaindre"
+    ],
+    "correct": 1,
+    "explanation": "L’adaptation active implique d’entreprendre des actions concrètes et ciblées pour gérer la situation."
+  },
+  {
+    "question": "Pourquoi le fait de poser des limites est-il important pour faire face ?",
+    "options": [
+      "C’est impoli",
+      "Cela protège votre santé mentale et votre énergie",
+      "Ce n’est pas important",
+      "Uniquement pour les personnes difficiles"
+    ],
+    "correct": 1,
+    "explanation": "Poser des limites protège votre santé mentale et prévient l’épuisement."
+  },
+  {
+    "question": "Que sont les ressources d’adaptation ?",
+    "options": [
+      "Uniquement de l’argent",
+      "Des ressources internes et externes qui vous aident à gérer le stress",
+      "Uniquement une aide professionnelle",
+      "Des biens matériels"
+    ],
+    "correct": 1,
+    "explanation": "Les ressources d’adaptation incluent les forces internes, le soutien social, les compétences et les ressources externes."
+  },
+  {
+    "question": "Comment l’alimentation influence-t-elle l’adaptation (coping) ?",
+    "options": [
+      "Aucun lien",
+      "Une bonne alimentation soutient la santé mentale et la tolérance au stress",
+      "Uniquement pour la santé physique",
+      "L’alimentation n’a aucune importance"
+    ],
+    "correct": 1,
+    "explanation": "Une bonne alimentation apporte au corps et au cerveau les ressources dont ils ont besoin pour faire face au stress."
+  },
+  {
+    "question": "Quelle est l’importance des routines dans l’adaptation (coping) ?",
+    "options": [
+      "Les routines sont ennuyeuses",
+      "Elles apportent de la prévisibilité et réduisent le stress",
+      "Elles ne sont pas importantes",
+      "Uniquement pour les enfants"
+    ],
+    "correct": 1,
+    "explanation": "Les routines apportent une structure et une prévisibilité qui peuvent réduire le stress et l’anxiété."
+  },
+  {
+    "question": "Comment les activités créatives peuvent-elles aider à faire face ?",
+    "options": [
+      "Elles n’aident pas",
+      "Elles offrent un exutoire aux émotions et favorisent l’état de flow",
+      "Uniquement pour les artistes",
+      "C’est une perte de temps"
+    ],
+    "correct": 1,
+    "explanation": "Les activités créatives peuvent offrir un exutoire émotionnel et favoriser un état de flow et de bien-être."
+  },
+  {
+    "question": "Quelle est l’importance de l’humour dans l’adaptation (coping) ?",
+    "options": [
+      "Ce n’est pas sérieux",
+      "L’humour peut atténuer le stress et offrir une perspective",
+      "C’est inapproprié",
+      "Uniquement pour les humoristes"
+    ],
+    "correct": 1,
+    "explanation": "L’humour peut réduire le stress, offrir une perspective et renforcer les liens sociaux."
+  },
+  {
+    "question": "Pourquoi est-il important d’identifier les déclencheurs de stress ?",
+    "options": [
+      "Ce n’est pas important",
+      "Cela vous aide à vous préparer et à planifier des stratégies d’adaptation",
+      "Cela augmente le stress",
+      "Uniquement pour les thérapeutes"
+    ],
+    "correct": 1,
+    "explanation": "Connaître vos déclencheurs de stress vous aide à vous préparer et à choisir des stratégies d’adaptation appropriées."
+  },
+  {
+    "question": "Qu’est-ce que la relaxation musculaire progressive ?",
+    "options": [
+      "Un entraînement intensif",
+      "Une technique qui consiste à contracter puis relâcher systématiquement des groupes musculaires",
+      "Uniquement des massages",
+      "Dormir"
+    ],
+    "correct": 1,
+    "explanation": "La relaxation musculaire progressive est une technique où l’on contracte puis relâche systématiquement des groupes musculaires afin de réduire les tensions physiques."
+  },
+  {
+    "question": "Comment la nature peut-elle aider à faire face ?",
+    "options": [
+      "La nature n’aide pas",
+      "Passer du temps dans la nature réduit le stress et améliore l’humeur",
+      "Uniquement pour les amateurs de plein air",
+      "C’est dangereux"
+    ],
+    "correct": 1,
+    "explanation": "Les recherches montrent que passer du temps dans la nature réduit les hormones du stress et améliore la santé mentale."
+  },
+  {
+    "question": "Qu’est-ce que l’adaptation fondée sur l’acceptation ?",
+    "options": [
+      "Abandonner",
+      "Accepter ce que vous ne pouvez pas changer et vous concentrer sur ce que vous pouvez",
+      "Tout aimer",
+      "Ne pas s’en soucier"
+    ],
+    "correct": 1,
+    "explanation": "L’adaptation fondée sur l’acceptation consiste à accepter des émotions et des situations difficiles que vous ne pouvez pas changer."
+  },
+  {
+    "question": "Pourquoi les pauses sont-elles importantes pour faire face ?",
+    "options": [
+      "Elles ne sont pas importantes",
+      "Elles préviennent l’épuisement et restaurent l’énergie",
+      "Elles sont un signe de faiblesse",
+      "Uniquement pour les paresseux"
+    ],
+    "correct": 1,
+    "explanation": "Des pauses régulières préviennent l’épuisement et vous aident à maintenir une clarté mentale."
+  },
+  {
+    "question": "Qu’est-ce que l’autosoins en situation de crise ?",
+    "options": [
+      "Ignorer la crise",
+      "Des gestes de base pour prendre soin de soi sous stress",
+      "Être égoïste",
+      "Du luxe"
+    ],
+    "correct": 1,
+    "explanation": "L’autosoins en situation de crise comprend des actions de base comme dormir, manger et s’appuyer sur un soutien social."
+  },
+  {
+    "question": "Comment la visualisation peut-elle aider à faire face ?",
+    "options": [
+      "Ça n’aide pas",
+      "Elle peut réduire l’anxiété et vous préparer mentalement",
+      "Uniquement pour les athlètes",
+      "Ce n’est pas réaliste"
+    ],
+    "correct": 1,
+    "explanation": "La visualisation peut vous aider à vous sentir mieux préparé et à réduire l’anxiété avant des situations difficiles."
+  },
+  {
+    "question": "Quelle est la différence entre le stress et un défi ?",
+    "options": [
+      "Aucune différence",
+      "Les défis peuvent être motivants, tandis que le stress submerge",
+      "Le défi est pire",
+      "Le stress est toujours mauvais"
+    ],
+    "correct": 1,
+    "explanation": "Les défis peuvent être motivants et favoriser la croissance, tandis que le stress est souvent ressenti comme accablant."
+  },
+  {
+    "question": "Pourquoi est-il important de célébrer ses progrès ?",
+    "options": [
+      "Ce n’est pas important",
+      "Cela motive et renforce la confiance en soi",
+      "C’est se vanter",
+      "Uniquement pour les enfants"
+    ],
+    "correct": 1,
+    "explanation": "Reconnaître ses progrès renforce la motivation et la confiance dans sa capacité à faire face."
+  },
+  {
+    "question": "Quelle est l’importance de la prise de perspective dans l’adaptation (coping) ?",
+    "options": [
+      "Ce n’est pas important",
+      "Cela peut vous aider à voir la situation sous un angle nouveau",
+      "C’est ignorer ses émotions",
+      "Uniquement pour les philosophes"
+    ],
+    "correct": 1,
+    "explanation": "La prise de perspective peut vous aider à trouver de nouvelles solutions et à réduire l’intensité émotionnelle."
+  },
+  {
+    "question": "Comment la gratitude peut-elle aider à faire face ?",
+    "options": [
+      "Ça n’aide pas",
+      "Elle déplace l’attention vers les aspects positifs",
+      "C’est naïf",
+      "Uniquement pour les optimistes"
+    ],
+    "correct": 1,
+    "explanation": "La gratitude peut déplacer l’attention des problèmes vers les ressources et les aspects positifs de la vie."
+  },
+  {
+    "question": "Qu’est-ce que la résolution de problèmes planifiée ?",
+    "options": [
+      "S’inquiéter",
+      "Une approche systématique pour résoudre des problèmes",
+      "Attendre la solution",
+      "Éviter le problème"
+    ],
+    "correct": 1,
+    "explanation": "La résolution de problèmes planifiée est une approche systématique où vous identifiez le problème, évaluez les options et choisissez une solution."
+  },
+  {
+    "question": "Pourquoi la flexibilité est-elle importante dans l’adaptation (coping) ?",
+    "options": [
+      "Ce n’est pas important",
+      "Des situations différentes exigent des stratégies différentes",
+      "Il faut toujours faire la même chose",
+      "La flexibilité est une faiblesse"
+    ],
+    "correct": 1,
+    "explanation": "La flexibilité vous permet d’adapter vos stratégies d’adaptation à des situations et à des besoins différents."
+  },
+  {
+    "question": "Qu’est-ce que la comparaison sociale dans l’adaptation (coping) ?",
+    "options": [
+      "Toujours utile",
+      "Elle peut être nuisible lorsqu’elle conduit à une autoévaluation négative",
+      "La meilleure stratégie",
+      "Sans importance"
+    ],
+    "correct": 1,
+    "explanation": "La comparaison sociale peut être nuisible lorsqu’elle conduit à se sentir insuffisant."
+  },
+  {
+    "question": "Comment les techniques d’ancrage peuvent-elles aider ?",
+    "options": [
+      "Elles n’aident pas",
+      "Elles vous ramènent au présent et réduisent l’anxiété",
+      "Uniquement pour les cas graves",
+      "Elles sont compliquées"
+    ],
+    "correct": 1,
+    "explanation": "Les techniques d’ancrage mobilisent les sens pour vous ramener au moment présent et réduire l’anxiété."
+  },
+  {
+    "question": "Qu’est-ce que le sentiment d’efficacité face aux difficultés ?",
+    "options": [
+      "Un optimisme aveugle",
+      "La croyance en sa capacité à faire face aux défis",
+      "Croire que tout ira bien",
+      "Des attentes irréalistes"
+    ],
+    "correct": 1,
+    "explanation": "Le sentiment d’efficacité face aux difficultés est la conviction d’avoir la capacité de faire face aux défis et d’influencer l’issue des choses."
+  },
+  {
+    "question": "Pourquoi est-il important de connaître ses propres limites ?",
+    "options": [
+      "Ce n’est pas important",
+      "Cela prévient l’épuisement et le sentiment d’être débordé",
+      "Les limites, c’est pour les faibles",
+      "Il faut toujours se pousser"
+    ],
+    "correct": 1,
+    "explanation": "Connaître ses propres limites vous aide à savoir quand vous devez faire une pause ou demander de l’aide."
+  },
+  {
+    "question": "Quel est le rôle de l’espoir dans l’adaptation (coping) ?",
+    "options": [
+      "L’espoir est naïf",
+      "L’espoir donne de la motivation et de la persévérance",
+      "L’espoir n’est pas réaliste",
+      "Uniquement pour les optimistes"
+    ],
+    "correct": 1,
+    "explanation": "L’espoir donne la motivation de continuer et de croire que les choses peuvent s’améliorer."
+  },
+  {
+    "question": "Comment le discours intérieur influence-t-il l’adaptation (coping) ?",
+    "options": [
+      "Aucune influence",
+      "Un discours intérieur négatif peut augmenter le stress, tandis qu’un discours positif favorise l’adaptation",
+      "Le discours intérieur est bizarre",
+      "Uniquement pour les enfants"
+    ],
+    "correct": 1,
+    "explanation": "La façon dont vous vous parlez influence la manière dont vous gérez le stress et les défis."
+  },
+  {
+    "question": "Quelle est l’importance du sens dans l’adaptation (coping) ?",
+    "options": [
+      "Le sens n’a aucune importance",
+      "Trouver du sens peut vous aider à traverser des périodes difficiles",
+      "Le sens, c’est seulement de la philosophie",
+      "Ce n’est pas pratique"
+    ],
+    "correct": 1,
+    "explanation": "Trouver du sens dans des expériences difficiles peut renforcer la résilience et favoriser la croissance."
+  },
+  {
+    "question": "Pourquoi est-il important d’exprimer ses émotions ?",
+    "options": [
+      "C’est une faiblesse",
+      "Cela favorise le traitement émotionnel et la santé",
+      "Les émotions doivent être refoulées",
+      "Uniquement pour les personnes sensibles"
+    ],
+    "correct": 1,
+    "explanation": "Exprimer ses émotions de manière saine favorise le traitement émotionnel et la santé mentale."
+  },
+  {
+    "question": "Quels sont les rôles des amis dans l’adaptation (coping) ?",
+    "options": [
+      "Les amis ne sont pas importants",
+      "Ils apportent du soutien, une perspective et une aide concrète",
+      "Les amis augmentent le stress",
+      "Il faut se débrouiller seul"
+    ],
+    "correct": 1,
+    "explanation": "Les amis peuvent apporter un soutien émotionnel, de nouvelles perspectives et une aide concrète dans les périodes difficiles."
+  },
+  {
+    "question": "Comment la structure peut-elle aider à faire face ?",
+    "options": [
+      "La structure est contraignante",
+      "Elle apporte de la prévisibilité et un sentiment de contrôle",
+      "La structure augmente le stress",
+      "Uniquement pour les maniaques du contrôle"
+    ],
+    "correct": 1,
+    "explanation": "La structure et les routines donnent un sentiment de contrôle et de prévisibilité, ce qui peut réduire le stress."
+  },
+  {
+    "question": "Qu’est-ce que la croissance post-traumatique ?",
+    "options": [
+      "Un problème",
+      "Un changement psychologique positif après avoir surmonté des expériences difficiles",
+      "Impossible",
+      "Uniquement pour certains"
+    ],
+    "correct": 1,
+    "explanation": "La croissance post-traumatique est un développement personnel positif qui peut résulter du fait d’avoir surmonté de graves difficultés."
+  },
+  {
+    "question": "Pourquoi le repos fait-il partie de l’adaptation (coping) ?",
+    "options": [
+      "Se reposer, c’est de la paresse",
+      "Le corps et l’esprit ont besoin de repos pour fonctionner de manière optimale",
+      "Le repos n’est pas important",
+      "Il faut toujours être actif"
+    ],
+    "correct": 1,
+    "explanation": "Le repos est essentiel pour permettre au corps et à l’esprit de se régénérer et de gérer le stress efficacement."
+  },
+  {
+    "question": "Qu’est-ce que la flexibilité d’adaptation (coping) ?",
+    "options": [
+      "Toujours utiliser la même stratégie",
+      "La capacité d’adapter ses stratégies en fonction de la situation",
+      "Abandonner vite",
+      "Aucune signification particulière"
+    ],
+    "correct": 1,
+    "explanation": "La flexibilité d’adaptation est la capacité de choisir et d’ajuster ses stratégies en fonction des exigences de la situation."
+  }
+]

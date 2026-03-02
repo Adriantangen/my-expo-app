@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Czym jest radzenie sobie?",
+    "options": [
+      "Unikaniem problemów",
+      "Strategiami radzenia sobie z wyzwaniami",
+      "Zawsze pozytywnym nastawieniem",
+      "Nienodczuwaniem stresu"
+    ],
+    "correct": 1,
+    "explanation": "Radzenie sobie to strategie i metody, których używamy, aby stawiać czoła wyzwaniom i stresowi."
+  },
+  {
+    "question": "Co jest zdrową strategią radzenia sobie?",
+    "options": [
+      "Tłumienie emocji",
+      "Rozmowa z kimś, komu ufasz",
+      "Ignorowanie problemu",
+      "Izolowanie się"
+    ],
+    "correct": 1,
+    "explanation": "Rozmowa z kimś, komu ufasz, to zdrowy sposób radzenia sobie z trudnymi sytuacjami."
+  },
+  {
+    "question": "Co jest niezdrową strategią radzenia sobie?",
+    "options": [
+      "Aktywność fizyczna",
+      "Nadmierne spożywanie alkoholu",
+      "Medytacja",
+      "Sen"
+    ],
+    "correct": 1,
+    "explanation": "Nadmierne spożywanie alkoholu to niezdrowa strategia radzenia sobie, która może pogłębiać problemy."
+  },
+  {
+    "question": "Dlaczego oddychanie jest ważne w radzeniu sobie?",
+    "options": [
+      "Nie jest ważne",
+      "Uspokaja układ nerwowy",
+      "Zwiększa stres",
+      "Tylko do jogi"
+    ],
+    "correct": 1,
+    "explanation": "Głębokie oddychanie uruchamia reakcję relaksacyjną organizmu i uspokaja układ nerwowy."
+  },
+  {
+    "question": "Co oznacza radzenie sobie skoncentrowane na problemie?",
+    "options": [
+      "Skupianie się na problemie bez jego rozwiązywania",
+      "Aktywne próbowanie rozwiązania lub zmiany sytuacji",
+      "Ignorowanie problemu",
+      "Narzekanie innym"
+    ],
+    "correct": 1,
+    "explanation": "Radzenie sobie skoncentrowane na problemie polega na aktywnym działaniu, by rozwiązać problem lub zmienić sytuację."
+  },
+  {
+    "question": "Czym jest radzenie sobie skoncentrowane na emocjach?",
+    "options": [
+      "Tłumienie emocji",
+      "Radzenie sobie z emocjonalnymi reakcjami na stres",
+      "Wpadanie w złość",
+      "Ciągłe płakanie"
+    ],
+    "correct": 1,
+    "explanation": "Radzenie sobie skoncentrowane na emocjach polega na regulowaniu i zarządzaniu pojawiającymi się emocjami."
+  },
+  {
+    "question": "Czy aktywność fizyczna może pomóc w radzeniu sobie?",
+    "options": [
+      "Nie",
+      "Tak, uwalnia endorfiny",
+      "Tylko przy problemach fizycznych",
+      "Pogarsza sprawę"
+    ],
+    "correct": 1,
+    "explanation": "Aktywność fizyczna uwalnia endorfiny, które poprawiają nastrój i zmniejszają stres."
+  },
+  {
+    "question": "Czym jest wsparcie społeczne w radzeniu sobie?",
+    "options": [
+      "Byciem samemu",
+      "Szukanie pomocy i wsparcia u innych",
+      "Mediami społecznościowymi",
+      "Najpierw pomaganiem innym"
+    ],
+    "correct": 1,
+    "explanation": "Wsparcie społeczne polega na szukaniu pomocy, rady lub wsparcia emocjonalnego u innych."
+  },
+  {
+    "question": "Czym jest uważność (mindfulness) w radzeniu sobie?",
+    "options": [
+      "Niemysleniem",
+      "Byciem obecnym w chwili bez oceniania",
+      "Wyłącznie medytacją",
+      "Praktyką religijną"
+    ],
+    "correct": 1,
+    "explanation": "Uważność polega na świadomym byciu obecnym w danej chwili bez oceniania."
+  },
+  {
+    "question": "Dlaczego sen jest ważny dla radzenia sobie?",
+    "options": [
+      "Nie jest ważny",
+      "Ciało i umysł się regenerują",
+      "Żeby nie trzeba było myśleć",
+      "Aby unikać problemów"
+    ],
+    "correct": 1,
+    "explanation": "Dobry sen jest niezbędny, aby ciało i umysł mogły się regenerować i lepiej radzić sobie ze stresem."
+  },
+  {
+    "question": "Czym jest unikanie jako strategia radzenia sobie?",
+    "options": [
+      "Zdrową strategią",
+      "Unikaniem konfrontacji z problemem",
+      "Najlepszym rozwiązaniem",
+      "Robieniem przerw"
+    ],
+    "correct": 1,
+    "explanation": "Unikanie jako strategia radzenia sobie polega na unikaniu konfrontacji z problemem, co często pogarsza sytuację."
+  },
+  {
+    "question": "Jak prowadzenie dziennika może pomóc w radzeniu sobie?",
+    "options": [
+      "Nie pomaga",
+      "Pozwala przepracować myśli i emocje",
+      "Zwiększa stres",
+      "Tylko dla pisarzy"
+    ],
+    "correct": 1,
+    "explanation": "Prowadzenie dziennika pomaga przepracować myśli i emocje oraz daje większą jasność w trudnych sytuacjach."
+  },
+  {
+    "question": "Czym jest adaptacyjne radzenie sobie?",
+    "options": [
+      "Poddaniem się",
+      "Strategiami, które skutecznie zmniejszają stres",
+      "Ignorowaniem emocji",
+      "Unikaniem wszystkich problemów"
+    ],
+    "correct": 1,
+    "explanation": "Adaptacyjne radzenie sobie to strategie, które skutecznie zmniejszają stres i wspierają dobrostan."
+  },
+  {
+    "question": "Czym jest nieadaptacyjne radzenie sobie?",
+    "options": [
+      "Zdrowymi strategiami",
+      "Strategiami dającymi krótkotrwałą ulgę, ale powodującymi długoterminowe problemy",
+      "Skutecznym rozwiązywaniem problemów",
+      "Szukanie pomocy"
+    ],
+    "correct": 1,
+    "explanation": "Niezdrowe, nieadaptacyjne strategie radzenia sobie mogą dawać krótkotrwałą ulgę, ale prowadzić do długoterminowych problemów."
+  },
+  {
+    "question": "Dlaczego samoopieka jest ważna w radzeniu sobie?",
+    "options": [
+      "To egoistyczne",
+      "Buduje odporność i zasoby",
+      "To nie jest ważne",
+      "Tylko dla słabych"
+    ],
+    "correct": 1,
+    "explanation": "Samoopieka buduje odporność i daje zasoby potrzebne do radzenia sobie z wyzwaniami."
+  },
+  {
+    "question": "Czym jest restrukturyzacja poznawcza?",
+    "options": [
+      "Ignorowaniem myśli",
+      "Zmienianiem negatywnych schematów myślenia na bardziej realistyczne",
+      "Myśleniem pozytywnie przez cały czas",
+      "Unikaniem myślenia"
+    ],
+    "correct": 1,
+    "explanation": "Restrukturyzacja poznawcza polega na rozpoznawaniu i zmienianiu niekorzystnych schematów myślenia."
+  },
+  {
+    "question": "Jak muzyka może pomóc w radzeniu sobie?",
+    "options": [
+      "Nie pomaga",
+      "Może regulować emocje i zmniejszać stres",
+      "Tylko dla muzyków",
+      "Tylko rozprasza"
+    ],
+    "correct": 1,
+    "explanation": "Muzyka może wpływać na nastrój, regulować emocje i być skutecznym sposobem redukcji stresu."
+  },
+  {
+    "question": "Czym jest aktywne radzenie sobie?",
+    "options": [
+      "Czekaniem, aż problem sam się rozwiąże",
+      "Podejmowaniem konkretnych kroków, aby poradzić sobie z sytuacją",
+      "Ignorowaniem sytuacji",
+      "Narzekaniem"
+    ],
+    "correct": 1,
+    "explanation": "Aktywne radzenie sobie polega na podejmowaniu konkretnych, ukierunkowanych działań, aby poradzić sobie z sytuacją."
+  },
+  {
+    "question": "Dlaczego wyznaczanie granic jest ważne w radzeniu sobie?",
+    "options": [
+      "To niegrzeczne",
+      "Chroni Twoje zdrowie psychiczne i energię",
+      "To nie jest ważne",
+      "Tylko dla trudnych ludzi"
+    ],
+    "correct": 1,
+    "explanation": "Wyznaczanie granic chroni Twoje zdrowie psychiczne i pomaga zapobiegać wypaleniu."
+  },
+  {
+    "question": "Czym są zasoby radzenia sobie?",
+    "options": [
+      "Tylko pieniądze",
+      "Wewnętrzne i zewnętrzne zasoby, które pomagają radzić sobie ze stresem",
+      "Wyłącznie profesjonalna pomoc",
+      "Rzeczy materialne"
+    ],
+    "correct": 1,
+    "explanation": "Zasoby radzenia sobie obejmują wewnętrzne siły, wsparcie społeczne, umiejętności oraz zasoby zewnętrzne."
+  },
+  {
+    "question": "Jak dieta wpływa na radzenie sobie?",
+    "options": [
+      "Brak związku",
+      "Dobre odżywianie wspiera zdrowie psychiczne i tolerancję na stres",
+      "Tylko dla zdrowia fizycznego",
+      "Dieta jest nieistotna"
+    ],
+    "correct": 1,
+    "explanation": "Dobre odżywianie dostarcza ciału i mózgowi zasobów potrzebnych do radzenia sobie ze stresem."
+  },
+  {
+    "question": "Jakie znaczenie mają rutyny w radzeniu sobie?",
+    "options": [
+      "Rutyny są nudne",
+      "Dają przewidywalność i zmniejszają stres",
+      "Nie są ważne",
+      "Tylko dla dzieci"
+    ],
+    "correct": 1,
+    "explanation": "Rutyny dają strukturę i przewidywalność, co może zmniejszać stres i lęk."
+  },
+  {
+    "question": "Jak kreatywne aktywności mogą pomóc w radzeniu sobie?",
+    "options": [
+      "Nie pomagają",
+      "Dają ujście emocjom i sprzyjają stanowi flow",
+      "Tylko dla artystów",
+      "To strata czasu"
+    ],
+    "correct": 1,
+    "explanation": "Kreatywne aktywności mogą dawać emocjonalne ujście oraz sprzyjać stanowi flow i dobrostanowi."
+  },
+  {
+    "question": "Jakie znaczenie ma humor w radzeniu sobie?",
+    "options": [
+      "To niepoważne",
+      "Humor może zmniejszać stres i dawać perspektywę",
+      "To nieodpowiednie",
+      "Tylko dla komików"
+    ],
+    "correct": 1,
+    "explanation": "Humor może redukować stres, dawać perspektywę i wzmacniać więzi społeczne."
+  },
+  {
+    "question": "Dlaczego ważne jest identyfikowanie wyzwalaczy stresu?",
+    "options": [
+      "To nie jest ważne",
+      "Pomaga przygotować się i zaplanować radzenie sobie",
+      "Zwiększa stres",
+      "Tylko dla terapeutów"
+    ],
+    "correct": 1,
+    "explanation": "Znajomość własnych wyzwalaczy stresu pomaga się przygotować i dobrać odpowiednie strategie radzenia sobie."
+  },
+  {
+    "question": "Czym jest progresywna relaksacja mięśni?",
+    "options": [
+      "Intensywnym treningiem",
+      "Techniką polegającą na systematycznym napinaniu i rozluźnianiu grup mięśni",
+      "Wyłącznie masażem",
+      "Spaniem"
+    ],
+    "correct": 1,
+    "explanation": "Progresywna relaksacja mięśni to technika, w której systematycznie napinasz i rozluźniasz grupy mięśni, aby zmniejszyć napięcie fizyczne."
+  },
+  {
+    "question": "Jak natura może pomóc w radzeniu sobie?",
+    "options": [
+      "Natura nie pomaga",
+      "Czas spędzony w naturze zmniejsza stres i poprawia nastrój",
+      "Tylko dla miłośników outdooru",
+      "To niebezpieczne"
+    ],
+    "correct": 1,
+    "explanation": "Badania pokazują, że czas spędzony w naturze obniża poziom hormonów stresu i poprawia zdrowie psychiczne."
+  },
+  {
+    "question": "Czym jest radzenie sobie oparte na akceptacji?",
+    "options": [
+      "Poddaniem się",
+      "Akceptowaniem tego, czego nie możesz zmienić, i skupianiem się na tym, co możesz",
+      "Lubieniem wszystkiego",
+      "Nieprzejmowaniem się"
+    ],
+    "correct": 1,
+    "explanation": "Radzenie sobie oparte na akceptacji polega na przyjmowaniu trudnych emocji i sytuacji, których nie da się zmienić."
+  },
+  {
+    "question": "Dlaczego przerwy są ważne w radzeniu sobie?",
+    "options": [
+      "Nie są ważne",
+      "Zapobiegają wypaleniu i przywracają energię",
+      "Są oznaką słabości",
+      "Tylko dla leniwych"
+    ],
+    "correct": 1,
+    "explanation": "Regularne przerwy zapobiegają wypaleniu i pomagają utrzymać jasność myślenia."
+  },
+  {
+    "question": "Czym jest dbanie o siebie w sytuacjach kryzysowych?",
+    "options": [
+      "Ignorowaniem kryzysu",
+      "Podstawowymi działaniami, by zadbać o siebie w stresie",
+      "Byciem egoistycznym",
+      "Luksusem"
+    ],
+    "correct": 1,
+    "explanation": "Dbanie o siebie w kryzysie obejmuje podstawowe działania, takie jak sen, jedzenie i wsparcie społeczne."
+  },
+  {
+    "question": "Jak wizualizacja może pomóc w radzeniu sobie?",
+    "options": [
+      "Nie pomaga",
+      "Może zmniejszać lęk i przygotować Cię mentalnie",
+      "Tylko dla sportowców",
+      "Jest nierealistyczna"
+    ],
+    "correct": 1,
+    "explanation": "Wizualizacja może pomóc poczuć się lepiej przygotowanym i zmniejszyć lęk przed trudnymi sytuacjami."
+  },
+  {
+    "question": "Jaka jest różnica między stresem a wyzwaniem?",
+    "options": [
+      "Nie ma różnicy",
+      "Wyzwania mogą motywować, a stres przytłacza",
+      "Wyzwanie jest gorsze",
+      "Stres zawsze jest zły"
+    ],
+    "correct": 1,
+    "explanation": "Wyzwania mogą motywować i sprzyjać rozwojowi, natomiast stres często bywa odczuwany jako przytłaczający."
+  },
+  {
+    "question": "Dlaczego ważne jest świętowanie postępów?",
+    "options": [
+      "To nie jest ważne",
+      "Motywuje i buduje pewność siebie",
+      "To przechwałki",
+      "Tylko dla dzieci"
+    ],
+    "correct": 1,
+    "explanation": "Dostrzeganie postępów wzmacnia motywację i buduje wiarę we własną skuteczność w radzeniu sobie."
+  },
+  {
+    "question": "Jakie znaczenie ma zmiana perspektywy w radzeniu sobie?",
+    "options": [
+      "To nie jest ważne",
+      "Może pomóc zobaczyć sytuację w nowy sposób",
+      "To ignorowanie emocji",
+      "Tylko dla filozofów"
+    ],
+    "correct": 1,
+    "explanation": "Zmiana perspektywy może pomóc znaleźć nowe rozwiązania i zmniejszyć intensywność emocji."
+  },
+  {
+    "question": "Jak wdzięczność może pomóc w radzeniu sobie?",
+    "options": [
+      "Nie pomaga",
+      "Przenosi uwagę na pozytywne aspekty",
+      "To naiwne",
+      "Tylko dla optymistów"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność może przenieść uwagę z problemów na zasoby i pozytywne aspekty życia."
+  },
+  {
+    "question": "Czym jest planowe rozwiązywanie problemów?",
+    "options": [
+      "Zamartwianiem się",
+      "Systematycznym podejściem do rozwiązywania problemów",
+      "Czekaniem na rozwiązanie",
+      "Unikaniem problemu"
+    ],
+    "correct": 1,
+    "explanation": "Planowe rozwiązywanie problemów to systematyczne podejście: identyfikujesz problem, rozważasz opcje i wybierasz rozwiązanie."
+  },
+  {
+    "question": "Dlaczego elastyczność jest ważna w radzeniu sobie?",
+    "options": [
+      "To nie jest ważne",
+      "Różne sytuacje wymagają różnych strategii",
+      "Zawsze należy robić to samo",
+      "Elastyczność to słabość"
+    ],
+    "correct": 1,
+    "explanation": "Elastyczność pozwala dopasowywać strategie radzenia sobie do różnych sytuacji i potrzeb."
+  },
+  {
+    "question": "Czym są porównania społeczne w radzeniu sobie?",
+    "options": [
+      "Zawsze są pomocne",
+      "Mogą być szkodliwe, gdy prowadzą do negatywnej oceny siebie",
+      "To najlepsza strategia",
+      "Są nieistotne"
+    ],
+    "correct": 1,
+    "explanation": "Porównania społeczne mogą być szkodliwe, gdy prowadzą do poczucia, że jest się niewystarczającym."
+  },
+  {
+    "question": "Jak techniki ugruntowania mogą pomóc?",
+    "options": [
+      "Nie pomagają",
+      "Sprowadzają Cię do teraźniejszości i zmniejszają lęk",
+      "Tylko dla ciężkich przypadków",
+      "Są skomplikowane"
+    ],
+    "correct": 1,
+    "explanation": "Techniki ugruntowania wykorzystują zmysły, aby sprowadzić Cię do teraźniejszości i zmniejszyć lęk."
+  },
+  {
+    "question": "Czym jest wiara we własną skuteczność w radzeniu sobie?",
+    "options": [
+      "Ślepym optymizmem",
+      "Wiarą we własną zdolność do radzenia sobie z wyzwaniami",
+      "Przekonaniem, że wszystko będzie dobrze",
+      "Nierealistycznymi oczekiwaniami"
+    ],
+    "correct": 1,
+    "explanation": "Wiara we własną skuteczność w radzeniu sobie to przekonanie, że masz zdolność radzić sobie z wyzwaniami i wpływać na rezultaty."
+  },
+  {
+    "question": "Dlaczego ważne jest, aby znać swoje granice?",
+    "options": [
+      "To nie jest ważne",
+      "Zapobiega wypaleniu i poczuciu przytłoczenia",
+      "Granice są dla słabych",
+      "Zawsze trzeba się zmuszać"
+    ],
+    "correct": 1,
+    "explanation": "Znajomość własnych granic pomaga rozpoznać, kiedy potrzebujesz przerwy lub wsparcia."
+  },
+  {
+    "question": "Jaka jest rola nadziei w radzeniu sobie?",
+    "options": [
+      "Nadzieja jest naiwna",
+      "Nadzieja daje motywację i wytrwałość",
+      "Nadzieja jest nierealistyczna",
+      "Tylko dla optymistów"
+    ],
+    "correct": 1,
+    "explanation": "Nadzieja daje motywację, by iść dalej, i wiarę, że może być lepiej."
+  },
+  {
+    "question": "Jak wewnętrzny dialog wpływa na radzenie sobie?",
+    "options": [
+      "Nie ma wpływu",
+      "Negatywny wewnętrzny dialog może nasilać stres, a pozytywny wspiera radzenie sobie",
+      "Wewnętrzny dialog jest dziwny",
+      "Tylko dla dzieci"
+    ],
+    "correct": 1,
+    "explanation": "To, w jaki sposób mówisz do siebie, wpływa na to, jak radzisz sobie ze stresem i wyzwaniami."
+  },
+  {
+    "question": "Jakie znaczenie ma poczucie sensu w radzeniu sobie?",
+    "options": [
+      "Poczucie sensu jest nieistotne",
+      "Odnalezienie sensu może pomóc przetrwać trudne chwile",
+      "Poczucie sensu to tylko filozofia",
+      "To niepraktyczne"
+    ],
+    "correct": 1,
+    "explanation": "Odnalezienie sensu w trudnych doświadczeniach może wzmacniać odporność psychiczną i sprzyjać rozwojowi."
+  },
+  {
+    "question": "Dlaczego ważne jest wyrażanie emocji?",
+    "options": [
+      "To oznaka słabości",
+      "Wspiera przepracowanie emocji i zdrowie",
+      "Emocje należy tłumić",
+      "Tylko dla wrażliwych osób"
+    ],
+    "correct": 1,
+    "explanation": "Wyrażanie emocji w zdrowy sposób wspiera ich przepracowanie i zdrowie psychiczne."
+  },
+  {
+    "question": "Jaką rolę pełnią przyjaciele w radzeniu sobie?",
+    "options": [
+      "Przyjaciele nie są ważni",
+      "Dają wsparcie, perspektywę i praktyczną pomoc",
+      "Przyjaciele zwiększają stres",
+      "Trzeba radzić sobie samemu"
+    ],
+    "correct": 1,
+    "explanation": "Przyjaciele mogą dawać wsparcie emocjonalne, nowe perspektywy oraz praktyczną pomoc w trudnych momentach."
+  },
+  {
+    "question": "Jak struktura może pomóc w radzeniu sobie?",
+    "options": [
+      "Struktura ogranicza",
+      "Daje przewidywalność i poczucie kontroli",
+      "Struktura zwiększa stres",
+      "Tylko dla osób chorobliwie kontrolujących"
+    ],
+    "correct": 1,
+    "explanation": "Struktura i rutyny dają poczucie kontroli i przewidywalności, co może zmniejszać stres."
+  },
+  {
+    "question": "Czym jest wzrost potraumatyczny?",
+    "options": [
+      "Problemem",
+      "Pozytywną zmianą psychologiczną po poradzeniu sobie z trudnymi doświadczeniami",
+      "Czymś niemożliwym",
+      "Tylko dla niektórych"
+    ],
+    "correct": 1,
+    "explanation": "Wzrost potraumatyczny to pozytywny rozwój osobisty, który może pojawić się po poradzeniu sobie z poważnymi wyzwaniami."
+  },
+  {
+    "question": "Dlaczego odpoczynek jest częścią radzenia sobie?",
+    "options": [
+      "Odpoczynek to lenistwo",
+      "Ciało i umysł potrzebują odpoczynku, aby działać optymalnie",
+      "Odpoczynek nie jest ważny",
+      "Zawsze trzeba być aktywnym"
+    ],
+    "correct": 1,
+    "explanation": "Odpoczynek jest niezbędny, by ciało i umysł mogły się regenerować i skutecznie radzić sobie ze stresem."
+  },
+  {
+    "question": "Czym jest elastyczność w radzeniu sobie?",
+    "options": [
+      "Zawsze stosowaniem tej samej strategii",
+      "Zdolnością do dostosowywania strategii do sytuacji",
+      "Szybkim poddawaniem się",
+      "Nie ma szczególnego znaczenia"
+    ],
+    "correct": 1,
+    "explanation": "Elastyczność w radzeniu sobie to zdolność dobierania i modyfikowania strategii w zależności od tego, czego wymaga sytuacja."
+  }
+]

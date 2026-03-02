@@ -1,0 +1,552 @@
+[
+  {
+    "question": "In cosa consiste l'autostima?",
+    "options": [
+      "Quanto sei bravo nel lavoro",
+      "La sensazione di base che hai di te stesso",
+      "Come gli altri ti vedono",
+      "Le tue caratteristiche fisiche"
+    ],
+    "correct": 1,
+    "explanation": "L'autostima riguarda la sensazione di base che hai di te stesso."
+  },
+  {
+    "question": "Autostima e fiducia in sé stessi sono la stessa cosa?",
+    "options": [
+      "Sì, sono esattamente uguali",
+      "No, sono due cose diverse",
+      "La fiducia in sé stessi è una parte dell'autostima",
+      "Si usano come sinonimi"
+    ],
+    "correct": 1,
+    "explanation": "L'autostima riguarda chi SEI, la fiducia in sé stessi riguarda ciò che FAI."
+  },
+  {
+    "question": "Di cosa NON riguarda l'autostima?",
+    "options": [
+      "Il tuo valore come essere umano",
+      "Le tue prestazioni",
+      "Sentirsi abbastanza",
+      "Valore interiore"
+    ],
+    "correct": 1,
+    "explanation": "L'autostima riguarda il tuo valore intrinseco, non le prestazioni."
+  },
+  {
+    "question": "L'autostima può essere buona anche se non sei perfetto?",
+    "options": [
+      "No, bisogna essere perfetti",
+      "Sì, l'autostima non riguarda la perfezione",
+      "Solo in parte",
+      "Dipende dalla situazione"
+    ],
+    "correct": 1,
+    "explanation": "Una buona autostima significa accettarsi con punti di forza E debolezze."
+  },
+  {
+    "question": "Qual è un segno di un'autostima sana?",
+    "options": [
+      "Non sbagliare mai",
+      "Accettarsi con punti di forza e debolezze",
+      "Essere migliore di tutti gli altri",
+      "Non aver mai bisogno di aiuto"
+    ],
+    "correct": 1,
+    "explanation": "Un'autostima sana significa accettarsi per come si è."
+  },
+  {
+    "question": "L'autostima riguarda chi sei o ciò che fai?",
+    "options": [
+      "Ciò che fai",
+      "Chi SEI",
+      "Entrambe le cose allo stesso modo",
+      "Nessuna delle due"
+    ],
+    "correct": 1,
+    "explanation": "L'autostima riguarda chi SEI come persona."
+  },
+  {
+    "question": "Qual è la base di una buona autostima?",
+    "options": [
+      "Il successo nella carriera",
+      "Sentirsi di valore indipendentemente dalle prestazioni",
+      "Avere molti amici",
+      "Avere un bell'aspetto"
+    ],
+    "correct": 1,
+    "explanation": "La base è sentirsi di valore indipendentemente dai fattori esterni."
+  },
+  {
+    "question": "L'autostima è innata o può svilupparsi?",
+    "options": [
+      "È innata al 100%",
+      "Può svilupparsi e cambiare",
+      "Si determina nell'infanzia",
+      "È solo genetica"
+    ],
+    "correct": 1,
+    "explanation": "L'autostima può svilupparsi e rafforzarsi nel corso della vita."
+  },
+  {
+    "question": "Qual è la differenza tra autostima e fiducia in sé stessi?",
+    "options": [
+      "Non c'è alcuna differenza",
+      "Autostima = chi sei, fiducia in sé stessi = ciò che fai",
+      "La fiducia in sé stessi è più importante",
+      "L'autostima è la stessa cosa dell'immagine di sé"
+    ],
+    "correct": 1,
+    "explanation": "L'autostima riguarda il tuo valore come essere umano, la fiducia in sé stessi le tue capacità."
+  },
+  {
+    "question": "Cosa può rafforzare l'autostima?",
+    "options": [
+      "Confrontarsi con gli altri",
+      "Autocompassione e accettazione",
+      "Essere perfetti",
+      "Evitare le sfide"
+    ],
+    "correct": 1,
+    "explanation": "Autocompassione e accettazione sono la chiave per una buona autostima."
+  },
+  {
+    "question": "In che modo la critica interiore influisce sull'autostima?",
+    "options": [
+      "Non ha alcun effetto",
+      "Può indebolire l'autostima",
+      "Rafforza sempre l'autostima",
+      "È necessaria per crescere"
+    ],
+    "correct": 1,
+    "explanation": "La critica interiore può indebolire l'autostima quando diventa troppo severa."
+  },
+  {
+    "question": "Che cos'è l'immagine di sé?",
+    "options": [
+      "Come appari",
+      "La percezione che hai di te stesso",
+      "Cosa pensano gli altri di te",
+      "Il tuo ruolo nella società"
+    ],
+    "correct": 1,
+    "explanation": "L'immagine di sé è la percezione che hai di te stesso come persona."
+  },
+  {
+    "question": "La bassa autostima può cambiare?",
+    "options": [
+      "No, è permanente",
+      "Sì, con impegno e tempo",
+      "Solo con un aiuto professionale",
+      "Solo in giovane età"
+    ],
+    "correct": 1,
+    "explanation": "La bassa autostima può migliorare con un impegno consapevole e un lavoro su di sé."
+  },
+  {
+    "question": "Qual è una causa comune della bassa autostima?",
+    "options": [
+      "Dormire troppo",
+      "Esperienze negative dell'infanzia",
+      "Una salute troppo buona",
+      "Troppi amici"
+    ],
+    "correct": 1,
+    "explanation": "Le esperienze negative dell'infanzia possono contribuire allo sviluppo di una bassa autostima."
+  },
+  {
+    "question": "Come puoi parlare con te stesso in modo più positivo?",
+    "options": [
+      "Ignorare tutte le emozioni",
+      "Sostituire i pensieri negativi con pensieri realistici",
+      "Non criticarti mai",
+      "Confrontarti con gli altri"
+    ],
+    "correct": 1,
+    "explanation": "Sostituire i pensieri negativi con pensieri più realistici e gentili aiuta."
+  },
+  {
+    "question": "Cosa significa stabilire confini sani?",
+    "options": [
+      "Non dire mai di no",
+      "Proteggere i tuoi bisogni e i tuoi valori",
+      "Isolarsi dagli altri",
+      "Dare sempre priorità agli altri"
+    ],
+    "correct": 1,
+    "explanation": "I confini sani riguardano la tutela dei tuoi bisogni e valori."
+  },
+  {
+    "question": "Perché l'autoaccettazione è importante?",
+    "options": [
+      "Ti rende perfetto",
+      "È la base di una buona autostima",
+      "Blocca ogni crescita",
+      "È egoista"
+    ],
+    "correct": 1,
+    "explanation": "L'autoaccettazione è il fondamento per costruire un'autostima sana."
+  },
+  {
+    "question": "Quali sono segnali di bassa autostima?",
+    "options": [
+      "Alta fiducia in sé stessi",
+      "Confrontarsi costantemente con gli altri",
+      "Accettare i complimenti",
+      "Stabilire confini sani"
+    ],
+    "correct": 1,
+    "explanation": "Confrontarsi costantemente con gli altri può essere un segnale di bassa autostima."
+  },
+  {
+    "question": "In che modo i social media influenzano l'autostima?",
+    "options": [
+      "Sempre in modo positivo",
+      "Possono portare a confronto e insicurezza",
+      "Non hanno alcun effetto",
+      "Rafforzano sempre l'immagine di sé"
+    ],
+    "correct": 1,
+    "explanation": "I social media possono portare al confronto, indebolendo l'autostima."
+  },
+  {
+    "question": "Qual è un punto di forza di una buona autostima?",
+    "options": [
+      "Non provare mai dubbi",
+      "Maggiore capacità di affrontare le difficoltà",
+      "Essere migliore di tutti gli altri",
+      "Non aver mai bisogno degli altri"
+    ],
+    "correct": 1,
+    "explanation": "Una buona autostima offre una maggiore resilienza di fronte alle sfide."
+  },
+  {
+    "question": "Perché è importante celebrare le piccole vittorie?",
+    "options": [
+      "È una perdita di tempo",
+      "Costruisce un'autostima positiva",
+      "Ti rende arrogante",
+      "Non ha alcun valore"
+    ],
+    "correct": 1,
+    "explanation": "Celebrare le piccole vittorie rafforza l'autostima e la motivazione."
+  },
+  {
+    "question": "Che cos'è l'autocompassione?",
+    "options": [
+      "Compatirsi",
+      "Trattarsi con gentilezza",
+      "Ignorare i propri errori",
+      "Essere egoisti"
+    ],
+    "correct": 1,
+    "explanation": "L'autocompassione significa essere gentili con se stessi, soprattutto nei momenti difficili."
+  },
+  {
+    "question": "In che modo le esperienze negative possono influire sull'autostima?",
+    "options": [
+      "Non hanno alcun effetto",
+      "Possono indebolire l'autostima in modo temporaneo o duraturo",
+      "Rafforzano sempre l'autostima",
+      "Sono sempre positive"
+    ],
+    "correct": 1,
+    "explanation": "Le esperienze negative possono influire sull'autostima, ma l'effetto può essere elaborato."
+  },
+  {
+    "question": "Che cos'è un rapporto sano con gli errori?",
+    "options": [
+      "Non sbagliare mai",
+      "Vedere gli errori come opportunità di apprendimento",
+      "Punirsi per gli errori",
+      "Ignorare tutti gli errori"
+    ],
+    "correct": 1,
+    "explanation": "Un rapporto sano con gli errori implica vederli come opportunità di apprendimento."
+  },
+  {
+    "question": "Perché è importante conoscere i propri punti di forza?",
+    "options": [
+      "Per vantarsi",
+      "Per costruire fiducia in sé stessi e autostima",
+      "Non è importante",
+      "Per confrontarsi con gli altri"
+    ],
+    "correct": 1,
+    "explanation": "Conoscere i propri punti di forza aiuta a costruire un'autostima positiva."
+  },
+  {
+    "question": "Che cos'è il perfezionismo?",
+    "options": [
+      "Una qualità positiva",
+      "Standard irrealisticamente elevati che possono danneggiare l'autostima",
+      "La chiave del successo",
+      "Autocritica sana"
+    ],
+    "correct": 1,
+    "explanation": "Il perfezionismo comporta standard irrealisticamente elevati che spesso danneggiano l'autostima."
+  },
+  {
+    "question": "Come puoi rafforzare la tua voce interiore?",
+    "options": [
+      "Ignorandola",
+      "Esercitandoti nel dialogo interiore positivo",
+      "Criticandoti di più",
+      "Evitando la riflessione"
+    ],
+    "correct": 1,
+    "explanation": "Il dialogo interiore positivo rafforza la voce interiore e l'autostima."
+  },
+  {
+    "question": "Qual è una parte importante dell'autoaccettazione?",
+    "options": [
+      "Essere perfetti",
+      "Riconoscere sia i punti di forza sia le debolezze",
+      "Ignorare le debolezze",
+      "Confrontarsi con gli altri"
+    ],
+    "correct": 1,
+    "explanation": "L'autoaccettazione implica riconoscere te stesso nella tua interezza, con tutti i lati."
+  },
+  {
+    "question": "Perché è importante prendersi cura di sé?",
+    "options": [
+      "È egoista",
+      "Rafforza l'autostima e il benessere",
+      "Non ha alcun valore",
+      "Gli altri dovrebbero sempre venire prima"
+    ],
+    "correct": 1,
+    "explanation": "Prendersi cura di sé è fondamentale per una buona autostima e la salute mentale."
+  },
+  {
+    "question": "Qual è una conseguenza dell'autocritica costante?",
+    "options": [
+      "Prestazioni migliori",
+      "Autostima indebolita e aumento dello stress",
+      "Nessun effetto",
+      "Relazioni migliori"
+    ],
+    "correct": 1,
+    "explanation": "L'autocritica costante indebolisce l'autostima e aumenta il livello di stress."
+  },
+  {
+    "question": "In che modo le relazioni precoci influenzano l'autostima?",
+    "options": [
+      "Non hanno alcun effetto",
+      "Gettano le basi dell'autostima",
+      "Da adulti sono irrilevanti",
+      "Contano solo le esperienze negative"
+    ],
+    "correct": 1,
+    "explanation": "Le relazioni precoci, soprattutto con le figure di accudimento, plasmano le basi dell'autostima."
+  },
+  {
+    "question": "Cosa può aiutare a costruire l'autostima?",
+    "options": [
+      "Confrontarsi con gli altri",
+      "Fissare obiettivi realistici e raggiungerli",
+      "Evitare tutte le sfide",
+      "Non provare mai cose nuove"
+    ],
+    "correct": 1,
+    "explanation": "Fissare e raggiungere obiettivi realistici rafforza gradualmente l'autostima."
+  },
+  {
+    "question": "Perché è importante essere autentici?",
+    "options": [
+      "Non è importante",
+      "L'autenticità sostiene un'autostima sana",
+      "È troppo rischioso",
+      "Agli altri non piace"
+    ],
+    "correct": 1,
+    "explanation": "Essere autentici rafforza l'autostima perché vivi in linea con i tuoi valori."
+  },
+  {
+    "question": "Qual è un segno che ti sei accettato?",
+    "options": [
+      "Ti senti perfetto",
+      "Riesci a riconoscere gli errori senza disprezzarti",
+      "Non ti importa di nulla",
+      "Non sbagli mai"
+    ],
+    "correct": 1,
+    "explanation": "Autoaccettazione significa riuscire a vedere i propri errori senza giudicarsi duramente."
+  },
+  {
+    "question": "In che modo la pressione legata alle prestazioni influisce sull'autostima?",
+    "options": [
+      "Rafforza sempre l'autostima",
+      "Può generare insicurezza e dubbi",
+      "Non ha alcun effetto",
+      "È sempre positiva"
+    ],
+    "correct": 1,
+    "explanation": "Un'elevata pressione prestazionale può portare a legare l'autostima ai risultati."
+  },
+  {
+    "question": "Cosa è importante ricordare riguardo all'autostima?",
+    "options": [
+      "È costante",
+      "Può variare ed essere influenzata",
+      "È determinata dagli altri",
+      "È immutabile"
+    ],
+    "correct": 1,
+    "explanation": "L'autostima può variare nel tempo ed essere influenzata da molti fattori."
+  },
+  {
+    "question": "Perché è importante avere compassione per se stessi?",
+    "options": [
+      "È egoista",
+      "Ti aiuta a riprenderti dopo le difficoltà",
+      "Blocca la crescita",
+      "È inutile"
+    ],
+    "correct": 1,
+    "explanation": "L'autocompassione ti aiuta a elaborare emozioni difficili e ad andare avanti."
+  },
+  {
+    "question": "Cosa può accadere quando l'autostima è molto bassa?",
+    "options": [
+      "Relazioni migliori",
+      "Aumento del rischio di depressione e ansia",
+      "Maggiore produttività",
+      "Migliore salute fisica"
+    ],
+    "correct": 1,
+    "explanation": "Un'autostima molto bassa può aumentare il rischio di difficoltà psicologiche."
+  },
+  {
+    "question": "Come puoi iniziare a lavorare sulla tua autostima?",
+    "options": [
+      "Ignorare il problema",
+      "Diventare consapevole dei modelli di pensiero negativi",
+      "Confrontarti ancora di più con gli altri",
+      "Aspettare che passi"
+    ],
+    "correct": 1,
+    "explanation": "Il primo passo è diventare consapevole dei modelli di pensiero negativi e di come ti influenzano."
+  },
+  {
+    "question": "Qual è un mito sull'autostima?",
+    "options": [
+      "L'autostima si può costruire",
+      "L'autostima va guadagnata attraverso le prestazioni",
+      "L'autostima riguarda chi sei",
+      "L'autostima può cambiare"
+    ],
+    "correct": 1,
+    "explanation": "Un mito comune è che l'autostima vada guadagnata: riguarda il tuo valore intrinseco."
+  },
+  {
+    "question": "In che modo i pensieri negativi influenzano l'autostima?",
+    "options": [
+      "Non hanno alcun effetto",
+      "Possono indebolire l'autostima nel tempo",
+      "Rafforzano l'autostima",
+      "Sono sempre veri"
+    ],
+    "correct": 1,
+    "explanation": "Pensieri negativi ripetuti possono indebolire gradualmente l'autostima."
+  },
+  {
+    "question": "Cosa significa avere un'immagine di sé realistica?",
+    "options": [
+      "Vedere solo il negativo",
+      "Vedere sia i punti di forza sia le aree di crescita",
+      "Vedere solo il positivo",
+      "Ignorare tutto di se stessi"
+    ],
+    "correct": 1,
+    "explanation": "Un'immagine di sé realistica significa avere una visione completa: sia dei punti di forza sia delle aree di sviluppo."
+  },
+  {
+    "question": "Perché è importante evitare il confronto?",
+    "options": [
+      "Il confronto è sempre positivo",
+      "Può indebolire l'autostima",
+      "Motiva sempre",
+      "Non ha alcun effetto"
+    ],
+    "correct": 1,
+    "explanation": "Confrontarsi con gli altri può portare a sentimenti negativi verso se stessi."
+  },
+  {
+    "question": "Che cos'è un'affermazione positiva su di sé?",
+    "options": [
+      "Vantarsi di se stessi",
+      "Una frase positiva su di te che ripeti",
+      "Ignorare i problemi",
+      "Mentire a se stessi"
+    ],
+    "correct": 1,
+    "explanation": "Le affermazioni positive su di sé sono frasi di supporto che rafforzano l'autostima."
+  },
+  {
+    "question": "In che modo le relazioni influenzano l'autostima?",
+    "options": [
+      "Non hanno alcun effetto",
+      "Le relazioni di supporto rafforzano l'autostima",
+      "Tutte le relazioni sono negative",
+      "Le relazioni sono irrilevanti"
+    ],
+    "correct": 1,
+    "explanation": "Relazioni sane e di supporto possono rafforzare in modo significativo l'autostima."
+  },
+  {
+    "question": "Cosa è importante ricordare quando ti senti insicuro?",
+    "options": [
+      "Le emozioni sono fatti",
+      "Le emozioni sono temporanee e non sono fatti",
+      "Dovresti sempre ignorare le emozioni",
+      "L'insicurezza è permanente"
+    ],
+    "correct": 1,
+    "explanation": "Le emozioni, compresa l'insicurezza, sono temporanee e non riflettono sempre la realtà."
+  },
+  {
+    "question": "Come puoi mostrarti più rispetto?",
+    "options": [
+      "Ponendoti richieste irrealistiche",
+      "Stabilendo confini sani e prendendoti cura di te",
+      "Ignorando i tuoi bisogni",
+      "Non dicendo mai di no"
+    ],
+    "correct": 1,
+    "explanation": "Il rispetto di sé si dimostra attraverso confini sani e cura di sé."
+  },
+  {
+    "question": "Qual è un'importante consapevolezza sull'autostima?",
+    "options": [
+      "Dipende completamente dagli altri",
+      "Hai influenza sulla tua autostima",
+      "Non può cambiare",
+      "È determinata geneticamente"
+    ],
+    "correct": 1,
+    "explanation": "Hai il potere di influenzare e rafforzare la tua autostima."
+  },
+  {
+    "question": "Perché è importante riconoscere le proprie emozioni?",
+    "options": [
+      "È una perdita di tempo",
+      "Fa parte dell'autoaccettazione e dell'autostima",
+      "Le emozioni andrebbero ignorate",
+      "Ti rende debole"
+    ],
+    "correct": 1,
+    "explanation": "Riconoscere le emozioni è importante per l'autoaccettazione e un'autostima sana."
+  },
+  {
+    "question": "Cosa puoi fare quando la critica interiore diventa troppo forte?",
+    "options": [
+      "Ascoltarla",
+      "Metterla in discussione con pensieri più equilibrati",
+      "Ignorare tutti i pensieri",
+      "Arrenderti"
+    ],
+    "correct": 1,
+    "explanation": "Mettere in discussione la critica interiore con prospettive più equilibrate aiuta."
+  }
+]

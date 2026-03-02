@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Worum geht es beim Selbstwertgefühl?",
+    "options": [
+      "Wie gut du in deinem Job bist",
+      "Das grundlegende Gefühl, das du über dich selbst hast",
+      "Wie andere dich sehen",
+      "Deine körperlichen Eigenschaften"
+    ],
+    "correct": 1,
+    "explanation": "Beim Selbstwertgefühl geht es um das grundlegende Gefühl, das du über dich selbst hast."
+  },
+  {
+    "question": "Sind Selbstwertgefühl und Selbstvertrauen dasselbe?",
+    "options": [
+      "Ja, sie sind genau gleich",
+      "Nein, das sind unterschiedliche Dinge",
+      "Selbstvertrauen ist ein Teil des Selbstwertgefühls",
+      "Die Begriffe werden synonym verwendet"
+    ],
+    "correct": 1,
+    "explanation": "Beim Selbstwertgefühl geht es darum, wer du BIST, beim Selbstvertrauen darum, was du TUST."
+  },
+  {
+    "question": "Worum geht es beim Selbstwertgefühl NICHT?",
+    "options": [
+      "Dein Wert als Mensch",
+      "Deine Leistungen",
+      "Sich gut genug zu fühlen",
+      "Innerer Wert"
+    ],
+    "correct": 1,
+    "explanation": "Beim Selbstwertgefühl geht es um deinen innewohnenden Wert, nicht um Leistungen."
+  },
+  {
+    "question": "Kann das Selbstwertgefühl gut sein, auch wenn du nicht perfekt bist?",
+    "options": [
+      "Nein, man muss perfekt sein",
+      "Ja, beim Selbstwertgefühl geht es nicht um Perfektion",
+      "Nur teilweise",
+      "Das hängt von der Situation ab"
+    ],
+    "correct": 1,
+    "explanation": "Ein gutes Selbstwertgefühl bedeutet, sich selbst mit Stärken UND Schwächen anzunehmen."
+  },
+  {
+    "question": "Was ist ein Zeichen für ein gesundes Selbstwertgefühl?",
+    "options": [
+      "Nie Fehler zu machen",
+      "Sich selbst mit Stärken und Schwächen anzunehmen",
+      "Besser zu sein als alle anderen",
+      "Nie Hilfe zu brauchen"
+    ],
+    "correct": 1,
+    "explanation": "Ein gesundes Selbstwertgefühl bedeutet, sich so anzunehmen, wie man ist."
+  },
+  {
+    "question": "Geht es beim Selbstwertgefühl darum, wer du bist oder was du tust?",
+    "options": [
+      "Was du tust",
+      "Wer du BIST",
+      "Beides gleichermaßen",
+      "Weder noch"
+    ],
+    "correct": 1,
+    "explanation": "Beim Selbstwertgefühl geht es darum, wer du als Person BIST."
+  },
+  {
+    "question": "Was ist die Grundlage für ein gutes Selbstwertgefühl?",
+    "options": [
+      "Erfolg im Beruf",
+      "Sich wertvoll zu fühlen – unabhängig von Leistungen",
+      "Viele Freunde zu haben",
+      "Gut auszusehen"
+    ],
+    "correct": 1,
+    "explanation": "Die Grundlage ist, sich unabhängig von äußeren Faktoren wertvoll zu fühlen."
+  },
+  {
+    "question": "Ist Selbstwertgefühl angeboren oder kann es entwickelt werden?",
+    "options": [
+      "Zu 100% angeboren",
+      "Kann entwickelt und verändert werden",
+      "Wird in der Kindheit festgelegt",
+      "Nur genetisch bedingt"
+    ],
+    "correct": 1,
+    "explanation": "Selbstwertgefühl kann sich entwickeln und im Laufe des Lebens gestärkt werden."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen Selbstwertgefühl und Selbstvertrauen?",
+    "options": [
+      "Es gibt keinen Unterschied",
+      "Selbstwertgefühl = wer du bist, Selbstvertrauen = was du tust",
+      "Selbstvertrauen ist wichtiger",
+      "Selbstwertgefühl ist dasselbe wie Selbstbild"
+    ],
+    "correct": 1,
+    "explanation": "Beim Selbstwertgefühl geht es um deinen Wert als Mensch, beim Selbstvertrauen um deine Fähigkeiten."
+  },
+  {
+    "question": "Was kann das Selbstwertgefühl stärken?",
+    "options": [
+      "Sich mit anderen zu vergleichen",
+      "Selbstmitgefühl und Akzeptanz",
+      "Perfekt zu sein",
+      "Herausforderungen zu vermeiden"
+    ],
+    "correct": 1,
+    "explanation": "Selbstmitgefühl und Akzeptanz sind der Schlüssel zu einem guten Selbstwertgefühl."
+  },
+  {
+    "question": "Wie beeinflusst innere Kritik das Selbstwertgefühl?",
+    "options": [
+      "Sie hat keinen Einfluss",
+      "Sie kann das Selbstwertgefühl schwächen",
+      "Sie stärkt das Selbstwertgefühl immer",
+      "Sie ist für Wachstum notwendig"
+    ],
+    "correct": 1,
+    "explanation": "Innere Kritik kann das Selbstwertgefühl schwächen, wenn sie zu streng wird."
+  },
+  {
+    "question": "Was ist das Selbstbild?",
+    "options": [
+      "Wie du aussiehst",
+      "Das Bild, das du von dir selbst hast",
+      "Was andere über dich denken",
+      "Deine Rolle in der Gesellschaft"
+    ],
+    "correct": 1,
+    "explanation": "Das Selbstbild ist das Bild, das du von dir selbst als Person hast."
+  },
+  {
+    "question": "Kann ein niedriges Selbstwertgefühl verändert werden?",
+    "options": [
+      "Nein, es ist dauerhaft",
+      "Ja, mit Einsatz und Zeit",
+      "Nur mit professioneller Hilfe",
+      "Nur in jungen Jahren"
+    ],
+    "correct": 1,
+    "explanation": "Ein niedriges Selbstwertgefühl kann sich durch bewusste Anstrengung und Selbstarbeit verbessern."
+  },
+  {
+    "question": "Was ist eine häufige Ursache für ein niedriges Selbstwertgefühl?",
+    "options": [
+      "Zu viel Schlaf",
+      "Negative Kindheitserfahrungen",
+      "Zu gute Gesundheit",
+      "Zu viele Freunde"
+    ],
+    "correct": 1,
+    "explanation": "Negative Kindheitserfahrungen können zur Entwicklung eines niedrigen Selbstwertgefühls beitragen."
+  },
+  {
+    "question": "Wie kannst du positiver mit dir selbst sprechen?",
+    "options": [
+      "Alle Gefühle ignorieren",
+      "Negative Gedanken durch realistische ersetzen",
+      "Dich niemals selbst kritisieren",
+      "Dich mit anderen vergleichen"
+    ],
+    "correct": 1,
+    "explanation": "Es hilft, negative Gedanken durch realistischere und freundlichere Gedanken zu ersetzen."
+  },
+  {
+    "question": "Was bedeutet es, gesunde Grenzen zu setzen?",
+    "options": [
+      "Niemals Nein zu sagen",
+      "Deine Bedürfnisse und Werte zu schützen",
+      "Sich von anderen zu isolieren",
+      "Andere immer zu priorisieren"
+    ],
+    "correct": 1,
+    "explanation": "Gesunde Grenzen bedeuten, die eigenen Bedürfnisse und Werte zu schützen."
+  },
+  {
+    "question": "Warum ist Selbstakzeptanz wichtig?",
+    "options": [
+      "Sie macht dich perfekt",
+      "Sie ist die Grundlage für ein gutes Selbstwertgefühl",
+      "Sie stoppt jedes Wachstum",
+      "Sie ist egoistisch"
+    ],
+    "correct": 1,
+    "explanation": "Selbstakzeptanz ist das Fundament für den Aufbau eines gesunden Selbstwertgefühls."
+  },
+  {
+    "question": "Was sind Anzeichen für ein niedriges Selbstwertgefühl?",
+    "options": [
+      "Hohes Selbstvertrauen",
+      "Ständiger Vergleich mit anderen",
+      "Komplimente anzunehmen",
+      "Gesunde Grenzen zu setzen"
+    ],
+    "correct": 1,
+    "explanation": "Ständiger Vergleich mit anderen kann ein Anzeichen für ein niedriges Selbstwertgefühl sein."
+  },
+  {
+    "question": "Wie beeinflussen soziale Medien das Selbstwertgefühl?",
+    "options": [
+      "Immer positiv",
+      "Kann zu Vergleichen und Unsicherheit führen",
+      "Hat keinen Einfluss",
+      "Stärkt immer das Selbstbild"
+    ],
+    "correct": 1,
+    "explanation": "Soziale Medien können zu Vergleichen führen, die das Selbstwertgefühl schwächen."
+  },
+  {
+    "question": "Was ist eine Stärke eines guten Selbstwertgefühls?",
+    "options": [
+      "Niemals Zweifel zu haben",
+      "Besser mit Rückschlägen umgehen zu können",
+      "Besser zu sein als alle anderen",
+      "Andere nie zu brauchen"
+    ],
+    "correct": 1,
+    "explanation": "Ein gutes Selbstwertgefühl sorgt für mehr Widerstandskraft im Umgang mit Herausforderungen."
+  },
+  {
+    "question": "Warum ist es wichtig, kleine Erfolge zu feiern?",
+    "options": [
+      "Das ist Zeitverschwendung",
+      "Das stärkt ein positives Selbstwertgefühl",
+      "Das macht dich arrogant",
+      "Das hat keinen Wert"
+    ],
+    "correct": 1,
+    "explanation": "Kleine Erfolge zu feiern stärkt das Selbstwertgefühl und die Motivation."
+  },
+  {
+    "question": "Was ist Selbstmitgefühl?",
+    "options": [
+      "Sich selbst zu bemitleiden",
+      "Sich selbst mit Freundlichkeit zu begegnen",
+      "Eigene Fehler zu ignorieren",
+      "Egoistisch zu sein"
+    ],
+    "correct": 1,
+    "explanation": "Selbstmitgefühl bedeutet, freundlich zu sich selbst zu sein – besonders in schwierigen Zeiten."
+  },
+  {
+    "question": "Wie können negative Erfahrungen das Selbstwertgefühl beeinflussen?",
+    "options": [
+      "Sie haben keinen Einfluss",
+      "Sie können das Selbstwertgefühl vorübergehend oder langfristig schwächen",
+      "Sie stärken das Selbstwertgefühl immer",
+      "Sie sind immer positiv"
+    ],
+    "correct": 1,
+    "explanation": "Negative Erfahrungen können das Selbstwertgefühl beeinflussen, aber die Wirkung kann aufgearbeitet werden."
+  },
+  {
+    "question": "Was ist ein gesunder Umgang mit Fehlern?",
+    "options": [
+      "Nie Fehler zu machen",
+      "Fehler als Chancen zum Lernen zu sehen",
+      "Sich selbst für Fehler zu bestrafen",
+      "Alle Fehler zu ignorieren"
+    ],
+    "correct": 1,
+    "explanation": "Ein gesunder Umgang mit Fehlern bedeutet, sie als Lernchancen zu sehen."
+  },
+  {
+    "question": "Warum ist es wichtig, seine Stärken zu kennen?",
+    "options": [
+      "Um anzugeben",
+      "Um Selbstvertrauen und Selbstwertgefühl aufzubauen",
+      "Das ist nicht wichtig",
+      "Um sich mit anderen zu vergleichen"
+    ],
+    "correct": 1,
+    "explanation": "Die eigenen Stärken zu kennen hilft dabei, ein positives Selbstwertgefühl aufzubauen."
+  },
+  {
+    "question": "Was ist Perfektionismus?",
+    "options": [
+      "Eine positive Eigenschaft",
+      "Unrealistisch hohe Standards, die dem Selbstwertgefühl schaden können",
+      "Der Schlüssel zum Erfolg",
+      "Gesunde Selbstkritik"
+    ],
+    "correct": 1,
+    "explanation": "Perfektionismus bedeutet unrealistisch hohe Standards, die dem Selbstwertgefühl oft schaden."
+  },
+  {
+    "question": "Wie kannst du deine innere Stimme stärken?",
+    "options": [
+      "Indem du sie ignorierst",
+      "Indem du positives Selbstgespräch übst",
+      "Indem du dich stärker selbst kritisierst",
+      "Indem du Reflexion vermeidest"
+    ],
+    "correct": 1,
+    "explanation": "Positives Selbstgespräch stärkt die innere Stimme und das Selbstwertgefühl."
+  },
+  {
+    "question": "Was ist ein wichtiger Teil der Selbstakzeptanz?",
+    "options": [
+      "Perfekt zu sein",
+      "Sowohl Stärken als auch Schwächen anzuerkennen",
+      "Schwächen zu ignorieren",
+      "Sich mit anderen zu vergleichen"
+    ],
+    "correct": 1,
+    "explanation": "Selbstakzeptanz bedeutet, dich als Ganzes anzuerkennen – mit allen Seiten."
+  },
+  {
+    "question": "Warum ist es wichtig, für sich selbst zu sorgen?",
+    "options": [
+      "Das ist egoistisch",
+      "Das stärkt Selbstwertgefühl und Wohlbefinden",
+      "Das hat keinen Wert",
+      "Andere sollten immer an erster Stelle stehen"
+    ],
+    "correct": 1,
+    "explanation": "Für sich selbst zu sorgen ist grundlegend für ein gutes Selbstwertgefühl und die psychische Gesundheit."
+  },
+  {
+    "question": "Was ist eine Folge von ständiger Selbstkritik?",
+    "options": [
+      "Bessere Leistungen",
+      "Geschwächtes Selbstwertgefühl und erhöhter Stress",
+      "Keine Wirkung",
+      "Bessere Beziehungen"
+    ],
+    "correct": 1,
+    "explanation": "Ständige Selbstkritik schwächt das Selbstwertgefühl und erhöht das Stressniveau."
+  },
+  {
+    "question": "Wie beeinflussen frühe Beziehungen das Selbstwertgefühl?",
+    "options": [
+      "Sie haben keinen Einfluss",
+      "Sie legen das Fundament für das Selbstwertgefühl",
+      "Sie sind als Erwachsene irrelevant",
+      "Nur negative Erfahrungen zählen"
+    ],
+    "correct": 1,
+    "explanation": "Frühe Beziehungen, besonders zu Bezugspersonen, prägen die Grundlage des Selbstwertgefühls."
+  },
+  {
+    "question": "Was kann helfen, das Selbstwertgefühl aufzubauen?",
+    "options": [
+      "Sich mit anderen zu vergleichen",
+      "Realistische Ziele zu setzen und sie zu erreichen",
+      "Alle Herausforderungen zu vermeiden",
+      "Niemals neue Dinge auszuprobieren"
+    ],
+    "correct": 1,
+    "explanation": "Realistische Ziele zu setzen und zu erreichen stärkt das Selbstwertgefühl schrittweise."
+  },
+  {
+    "question": "Warum ist es wichtig, authentisch zu sein?",
+    "options": [
+      "Das ist nicht wichtig",
+      "Authentizität unterstützt ein gesundes Selbstwertgefühl",
+      "Das ist zu riskant",
+      "Andere mögen das nicht"
+    ],
+    "correct": 1,
+    "explanation": "Authentisch zu sein stärkt das Selbstwertgefühl, weil du im Einklang mit deinen Werten lebst."
+  },
+  {
+    "question": "Was ist ein Zeichen dafür, dass du dich selbst akzeptiert hast?",
+    "options": [
+      "Du fühlst dich perfekt",
+      "Du kannst Fehler anerkennen, ohne dich selbst zu verachten",
+      "Dir ist alles egal",
+      "Du machst nie Fehler"
+    ],
+    "correct": 1,
+    "explanation": "Selbstakzeptanz bedeutet, eigene Fehler sehen zu können, ohne sich selbst hart zu verurteilen."
+  },
+  {
+    "question": "Wie beeinflusst Leistungsdruck das Selbstwertgefühl?",
+    "options": [
+      "Er stärkt das Selbstwertgefühl immer",
+      "Er kann Unsicherheit und Zweifel auslösen",
+      "Er hat keinen Einfluss",
+      "Er ist immer positiv"
+    ],
+    "correct": 1,
+    "explanation": "Hoher Leistungsdruck kann dazu führen, dass das Selbstwertgefühl an Ergebnisse geknüpft wird."
+  },
+  {
+    "question": "Was ist wichtig, über das Selbstwertgefühl zu wissen?",
+    "options": [
+      "Es ist konstant",
+      "Es kann variieren und beeinflusst werden",
+      "Es wird von anderen bestimmt",
+      "Es ist unveränderlich"
+    ],
+    "correct": 1,
+    "explanation": "Das Selbstwertgefühl kann im Laufe der Zeit schwanken und von vielen Faktoren beeinflusst werden."
+  },
+  {
+    "question": "Warum ist es wichtig, Mitgefühl mit sich selbst zu haben?",
+    "options": [
+      "Das ist egoistisch",
+      "Es hilft dir, dich von Rückschlägen zu erholen",
+      "Es stoppt Wachstum",
+      "Es ist unnötig"
+    ],
+    "correct": 1,
+    "explanation": "Selbstmitgefühl hilft dir, schwierige Gefühle zu verarbeiten und weiterzugehen."
+  },
+  {
+    "question": "Was kann passieren, wenn das Selbstwertgefühl sehr niedrig ist?",
+    "options": [
+      "Bessere Beziehungen",
+      "Erhöhtes Risiko für Depressionen und Angst",
+      "Höhere Produktivität",
+      "Bessere körperliche Gesundheit"
+    ],
+    "correct": 1,
+    "explanation": "Ein sehr niedriges Selbstwertgefühl kann das Risiko für psychische Probleme erhöhen."
+  },
+  {
+    "question": "Wie kannst du anfangen, an deinem Selbstwertgefühl zu arbeiten?",
+    "options": [
+      "Das Problem ignorieren",
+      "Dir negative Denkmuster bewusst machen",
+      "Dich noch mehr mit anderen vergleichen",
+      "Warten, bis es vorübergeht"
+    ],
+    "correct": 1,
+    "explanation": "Der erste Schritt ist, dir negativer Denkmuster bewusst zu werden und zu erkennen, wie sie dich beeinflussen."
+  },
+  {
+    "question": "Was ist ein Mythos über das Selbstwertgefühl?",
+    "options": [
+      "Selbstwertgefühl kann aufgebaut werden",
+      "Selbstwertgefühl muss durch Leistungen verdient werden",
+      "Beim Selbstwertgefühl geht es darum, wer du bist",
+      "Selbstwertgefühl kann sich verändern"
+    ],
+    "correct": 1,
+    "explanation": "Ein verbreiteter Mythos ist, dass man sich Selbstwertgefühl verdienen muss – es geht um deinen innewohnenden Wert."
+  },
+  {
+    "question": "Wie beeinflussen negative Gedanken das Selbstwertgefühl?",
+    "options": [
+      "Sie haben keinen Einfluss",
+      "Sie können das Selbstwertgefühl im Laufe der Zeit schwächen",
+      "Sie stärken das Selbstwertgefühl",
+      "Sie sind immer wahr"
+    ],
+    "correct": 1,
+    "explanation": "Wiederkehrende negative Gedanken können das Selbstwertgefühl allmählich schwächen."
+  },
+  {
+    "question": "Was bedeutet es, ein realistisches Selbstbild zu haben?",
+    "options": [
+      "Nur das Negative zu sehen",
+      "Sowohl Stärken als auch Entwicklungsfelder zu sehen",
+      "Nur das Positive zu sehen",
+      "Alles an sich selbst zu ignorieren"
+    ],
+    "correct": 1,
+    "explanation": "Ein realistisches Selbstbild bedeutet, das ganze Bild zu sehen – sowohl Stärken als auch Bereiche, in denen man sich entwickeln kann."
+  },
+  {
+    "question": "Warum ist es wichtig, Vergleiche zu vermeiden?",
+    "options": [
+      "Vergleiche sind immer gut",
+      "Das kann das Selbstwertgefühl schwächen",
+      "Das motiviert immer",
+      "Das hat keinen Einfluss"
+    ],
+    "correct": 1,
+    "explanation": "Sich mit anderen zu vergleichen kann zu negativen Gefühlen sich selbst gegenüber führen."
+  },
+  {
+    "question": "Was ist eine positive Selbstbekräftigung?",
+    "options": [
+      "Mit sich selbst anzugeben",
+      "Eine positive Aussage über dich selbst, die du wiederholst",
+      "Probleme zu ignorieren",
+      "Sich selbst anzulügen"
+    ],
+    "correct": 1,
+    "explanation": "Positive Selbstbekräftigungen sind unterstützende Aussagen, die das Selbstwertgefühl stärken."
+  },
+  {
+    "question": "Wie beeinflussen Beziehungen das Selbstwertgefühl?",
+    "options": [
+      "Sie haben keinen Einfluss",
+      "Unterstützende Beziehungen stärken das Selbstwertgefühl",
+      "Alle Beziehungen sind negativ",
+      "Beziehungen sind irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Unterstützende und gesunde Beziehungen können das Selbstwertgefühl deutlich stärken."
+  },
+  {
+    "question": "Was ist wichtig, wenn du dich unsicher fühlst?",
+    "options": [
+      "Gefühle sind Fakten",
+      "Gefühle sind vorübergehend und keine Fakten",
+      "Du solltest Gefühle immer ignorieren",
+      "Unsicherheit ist dauerhaft"
+    ],
+    "correct": 1,
+    "explanation": "Gefühle, einschließlich Unsicherheit, sind vorübergehend und spiegeln nicht immer die Realität wider."
+  },
+  {
+    "question": "Wie kannst du dir selbst mehr Respekt entgegenbringen?",
+    "options": [
+      "Indem du unrealistische Anforderungen stellst",
+      "Indem du gesunde Grenzen setzt und für dich sorgst",
+      "Indem du deine eigenen Bedürfnisse ignorierst",
+      "Indem du nie Nein sagst"
+    ],
+    "correct": 1,
+    "explanation": "Selbstrespekt zeigt sich durch gesunde Grenzen und Selbstfürsorge."
+  },
+  {
+    "question": "Welche wichtige Erkenntnis gibt es zum Selbstwertgefühl?",
+    "options": [
+      "Es hängt vollständig von anderen ab",
+      "Du hast Einfluss auf dein eigenes Selbstwertgefühl",
+      "Es kann nicht verändert werden",
+      "Es ist genetisch festgelegt"
+    ],
+    "correct": 1,
+    "explanation": "Du hast die Möglichkeit, dein eigenes Selbstwertgefühl zu beeinflussen und zu stärken."
+  },
+  {
+    "question": "Warum ist es wichtig, die eigenen Gefühle anzuerkennen?",
+    "options": [
+      "Das ist Zeitverschwendung",
+      "Das ist ein Teil von Selbstakzeptanz und Selbstwertgefühl",
+      "Gefühle sollten ignoriert werden",
+      "Das macht dich schwach"
+    ],
+    "correct": 1,
+    "explanation": "Gefühle anzuerkennen ist wichtig für Selbstakzeptanz und ein gesundes Selbstwertgefühl."
+  },
+  {
+    "question": "Was kannst du tun, wenn innere Kritik zu stark wird?",
+    "options": [
+      "Auf sie hören",
+      "Sie mit ausgewogeneren Gedanken hinterfragen",
+      "Alle Gedanken ignorieren",
+      "Aufgeben"
+    ],
+    "correct": 1,
+    "explanation": "Innere Kritik mit ausgewogeneren Perspektiven zu hinterfragen, hilft."
+  }
+]
