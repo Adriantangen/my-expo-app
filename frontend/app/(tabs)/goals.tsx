@@ -1142,6 +1142,8 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.1,
     shadowRadius: 8,
     elevation: 4,
+    borderWidth: 2,
+    borderColor: '#4A7C59',
   },
   addNewGoalContent: {
     flexDirection: 'row',
