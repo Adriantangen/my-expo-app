@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Mitä stressi on?",
+    "options": [
+      "Aina vain negatiivista",
+      "Kehon reaktio haasteisiin",
+      "Sairaus",
+      "Laiskuutta"
+    ],
+    "correct": 1,
+    "explanation": "Stressi on kehon luonnollinen reaktio haasteisiin ja vaatimuksiin."
+  },
+  {
+    "question": "Onko olemassa positiivista stressiä?",
+    "options": [
+      "Ei, stressi on aina negatiivista",
+      "Kyllä, eustressi voi olla motivoivaa",
+      "Vain urheilijoille",
+      "Stressi ei ole koskaan hyväksi"
+    ],
+    "correct": 1,
+    "explanation": "Eustressi on positiivista stressiä, joka voi motivoida ja parantaa suoritusta."
+  },
+  {
+    "question": "Mitä on krooninen stressi?",
+    "options": [
+      "Lyhytaikaista stressiä",
+      "Pitkäkestoista, jatkuvaa stressiä",
+      "Stressiä vain työssä",
+      "Ei stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Krooninen stressi on pitkäkestoista stressiä, joka jatkuu pitkän aikaa."
+  },
+  {
+    "question": "Miten stressi vaikuttaa kehoon?",
+    "options": [
+      "Ei mitenkään",
+      "Voi vaikuttaa terveyteen, uneen ja immuunijärjestelmään",
+      "Vain positiivisesti",
+      "Vain henkisesti"
+    ],
+    "correct": 1,
+    "explanation": "Stressi voi vaikuttaa koko kehoon, mukaan lukien uneen, immuunijärjestelmään ja yleiseen terveyteen."
+  },
+  {
+    "question": "Mikä on taistele-tai-pakene -reaktio?",
+    "options": [
+      "Harjoittelumenetelmä",
+      "Kehon akuutti stressireaktio",
+      "Mielikuvaharjoitus",
+      "Sairaus"
+    ],
+    "correct": 1,
+    "explanation": "Taistele-tai-pakene on kehon automaattinen reaktio koettuun vaaraan."
+  },
+  {
+    "question": "Voiko stressi vaikuttaa muistiin?",
+    "options": [
+      "Ei",
+      "Kyllä, pitkäkestoinen stressi voi heikentää muistia",
+      "Vain positiivisesti",
+      "Stressi parantaa aina muistia"
+    ],
+    "correct": 1,
+    "explanation": "Pitkäkestoinen stressi voi vaikuttaa negatiivisesti muistiin ja keskittymiskykyyn."
+  },
+  {
+    "question": "Mitä ovat stressihormonit?",
+    "options": [
+      "Vitamiineja",
+      "Hormoneja, kuten kortisoli ja adrenaliini, joita vapautuu stressissä",
+      "Ravintolisiä",
+      "Lääkkeitä"
+    ],
+    "correct": 1,
+    "explanation": "Stressihormoneja, kuten kortisolia ja adrenaliinia, vapautuu osana stressireaktiota."
+  },
+  {
+    "question": "Miten voit vähentää stressiä?",
+    "options": [
+      "Sivuuttaa sen",
+      "Rentoutusharjoituksilla, liikunnalla ja hyvällä unella",
+      "Tehdä enemmän töitä",
+      "Eristäytyä"
+    ],
+    "correct": 1,
+    "explanation": "Rentoutusharjoitukset, liikunta ja hyvä uni voivat kaikki auttaa vähentämään stressiä."
+  },
+  {
+    "question": "Ovatko tauot tärkeitä stressinhallinnassa?",
+    "options": [
+      "Ei, se on ajanhukkaa",
+      "Kyllä, tauot ovat olennaisia uupumuksen ehkäisemiseksi",
+      "Vain viikonloppuisin",
+      "Tauot lisäävät stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Säännölliset tauot ovat tärkeitä uupumuksen ehkäisemiseksi ja stressin hallitsemiseksi."
+  },
+  {
+    "question": "Mitä on työuupumus?",
+    "options": [
+      "Tavallista väsymystä",
+      "Kroonisen stressin ja uupumuksen tila",
+      "Vain fyysistä väsymystä",
+      "Myytti"
+    ],
+    "correct": 1,
+    "explanation": "Työuupumus on kroonisen stressin tila, joka johtaa fyysiseen ja henkiseen uupumukseen."
+  },
+  {
+    "question": "Miten stressi vaikuttaa uneen?",
+    "options": [
+      "Parantaa unta",
+      "Voi heikentää unen laatua ja vaikeuttaa nukahtamista",
+      "Ei vaikutusta",
+      "Vain positiivisesti"
+    ],
+    "correct": 1,
+    "explanation": "Stressi voi vaikeuttaa nukahtamista ja heikentää unen laatua."
+  },
+  {
+    "question": "Mitä mindfulness on stressinhallinnassa?",
+    "options": [
+      "Ajattelemattomuutta",
+      "Läsnäoloa tässä hetkessä ilman arvostelua",
+      "Hypnoosia",
+      "Stressin sivuuttamista"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness on tietoista läsnäoloa tässä hetkessä, mikä voi vähentää stressiä."
+  },
+  {
+    "question": "Voiko fyysinen aktiivisuus vähentää stressiä?",
+    "options": [
+      "Ei",
+      "Kyllä, liikunta vapauttaa endorfiineja, jotka parantavat mielialaa",
+      "Vain urheilijoille",
+      "Se lisää stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Fyysinen aktiivisuus vapauttaa endorfiineja ja voi olla erittäin tehokasta stressin vähentämisessä."
+  },
+  {
+    "question": "Mitä on akuutti stressi?",
+    "options": [
+      "Pitkäkestoista stressiä",
+      "Lyhytaikainen stressireaktio välittömiin haasteisiin",
+      "Sairaus",
+      "Krooninen tila"
+    ],
+    "correct": 1,
+    "explanation": "Akuutti stressi on kehon välitön, lyhytaikainen reaktio haasteeseen."
+  },
+  {
+    "question": "Miten stressi vaikuttaa immuunijärjestelmään?",
+    "options": [
+      "Vahvistaa sitä aina",
+      "Pitkäkestoinen stressi voi heikentää immuunijärjestelmää",
+      "Ei vaikutusta",
+      "Vain positiivisesti"
+    ],
+    "correct": 1,
+    "explanation": "Krooninen stressi voi heikentää immuunijärjestelmää ja tehdä sinusta alttiimman sairastumaan."
+  },
+  {
+    "question": "Mikä on stressiperäinen päänsärky?",
+    "options": [
+      "Aina migreeniä",
+      "Päänsärkyä, jonka stressi aiheuttaa tai pahentaa",
+      "Myytti",
+      "Harvinaista"
+    ],
+    "correct": 1,
+    "explanation": "Jännityspäänsärky liittyy usein stressiin ja lihasjännitykseen."
+  },
+  {
+    "question": "Miksi uni on tärkeää stressinhallinnassa?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Hyvä uni auttaa kehoa ja mieltä palautumaan",
+      "Vain lapsille",
+      "Uni lisää stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Riittävä uni on olennaista, jotta keho pystyy käsittelemään stressiä."
+  },
+  {
+    "question": "Mitä ovat rentoutumistekniikat?",
+    "options": [
+      "Enemmän nukkumista",
+      "Menetelmiä, kuten hengitysharjoituksia ja meditaatiota, rauhoittumiseen",
+      "Vain joogaa",
+      "Ongelmien sivuuttamista"
+    ],
+    "correct": 1,
+    "explanation": "Rentoutumistekniikat, kuten syvähengitys ja meditaatio, aktivoivat kehon rentoutumisreaktion."
+  },
+  {
+    "question": "Miten ruokavalio vaikuttaa stressiin?",
+    "options": [
+      "Ei mitään yhteyttä",
+      "Terveellinen ruoka voi tukea kehoa stressin aikana",
+      "Vain painonpudotukseen",
+      "Ruokavaliolla ei ole merkitystä"
+    ],
+    "correct": 1,
+    "explanation": "Terveellinen ruokavalio antaa keholle ravintoaineet, joita se tarvitsee stressin käsittelemiseen."
+  },
+  {
+    "question": "Mikä on sosiaalisen tuen merkitys stressin aikana?",
+    "options": [
+      "Ei tärkeää",
+      "Ystävät ja perhe voivat tarjota emotionaalista tukea",
+      "Pärjätä pitää yksin",
+      "Sosiaalinen kontakti lisää stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Sosiaalinen tuki voi auttaa vaimentamaan stressin kielteisiä vaikutuksia."
+  },
+  {
+    "question": "Voiko stressi aiheuttaa lihasjännitystä?",
+    "options": [
+      "Ei",
+      "Kyllä, stressi voi aiheuttaa kireitä lihaksia",
+      "Vain liikunnan yhteydessä",
+      "Harvoin"
+    ],
+    "correct": 1,
+    "explanation": "Stressi lisää usein lihasjännitystä, erityisesti niskassa ja hartioissa."
+  },
+  {
+    "question": "Mitä on työhön liittyvä stressi?",
+    "options": [
+      "Myytti",
+      "Stressiä, joka johtuu työpaineesta ja työympäristöstä",
+      "Vain esimiehille",
+      "Ei oikeaa stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Työhön liittyvä stressi voi johtua esimerkiksi työmäärästä, määräajoista ja ristiriidoista."
+  },
+  {
+    "question": "Miten rajojen asettaminen voi auttaa stressin kanssa?",
+    "options": [
+      "Siitä ei ole apua",
+      "Selkeät rajat suojaavat aikaa ja energiaa",
+      "Rajojen asettaminen on epäkohteliasta",
+      "Vain hankalille ihmisille"
+    ],
+    "correct": 1,
+    "explanation": "Terveiden rajojen asettaminen auttaa ehkäisemään ylikuormitusta ja stressiä."
+  },
+  {
+    "question": "Mitä ajanhallinta on stressin kannalta?",
+    "options": [
+      "Jatkuvaa työntekoa",
+      "Tehokasta suunnittelua aikapaineen vähentämiseksi",
+      "Ei tärkeää",
+      "Vain kiireisille ihmisille"
+    ],
+    "correct": 1,
+    "explanation": "Hyvä ajanhallinta voi vähentää stressiä, joka johtuu ajanpuutteesta ja määräajoista."
+  },
+  {
+    "question": "Voiko stressi vaikuttaa ruoansulatukseen?",
+    "options": [
+      "Ei",
+      "Kyllä, stressi voi aiheuttaa vatsavaivoja",
+      "Vain ruoka-allergian yhteydessä",
+      "Harvoin"
+    ],
+    "correct": 1,
+    "explanation": "Stressi voi vaikuttaa ruoansulatusjärjestelmään ja aiheuttaa vatsaoireita."
+  },
+  {
+    "question": "Mikä on stressipäiväkirja?",
+    "options": [
+      "Stressistä kertova romaani",
+      "Stressin laukaisevien tekijöiden ja reaktioiden kirjaamista",
+      "Vain terapeuteille",
+      "Myytti"
+    ],
+    "correct": 1,
+    "explanation": "Stressipäiväkirja voi auttaa tunnistamaan toistuvia kuvioita ja laukaisevia tekijöitä."
+  },
+  {
+    "question": "Miksi hengitysharjoitukset ovat tehokkaita stressiä vastaan?",
+    "options": [
+      "Ne eivät ole tehokkaita",
+      "Ne aktivoivat rentoutumisreaktion",
+      "Vain plaseboa",
+      "Liian yksinkertaista toimiakseen"
+    ],
+    "correct": 1,
+    "explanation": "Syvähengitys aktivoi parasympaattista hermostoa ja vähentää stressiä."
+  },
+  {
+    "question": "Mikä on stressin ja ahdistuksen ero?",
+    "options": [
+      "Ei mitään eroa",
+      "Stressi laukeaa usein ulkoisista tekijöistä, ahdistus voi olla sisäsyntyistä",
+      "Ne ovat sama asia",
+      "Ahdistus on aina pahempaa"
+    ],
+    "correct": 1,
+    "explanation": "Stressi on usein reaktio ulkoisiin tekijöihin, kun taas ahdistus voi jatkua ilman selvää syytä."
+  },
+  {
+    "question": "Voivatko luovat aktiviteetit vähentää stressiä?",
+    "options": [
+      "Ei",
+      "Kyllä, taide ja musiikki voivat rentouttaa",
+      "Vain taiteilijoille",
+      "Ne lisäävät stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Luovat aktiviteetit voivat tarjota henkisen tauon ja vähentää stressitasoja."
+  },
+  {
+    "question": "Mitä itsehoito on stressinhallinnassa?",
+    "options": [
+      "Itsekkyyttä",
+      "Omista tarpeista huolehtimista, jotta resilienssi vahvistuu",
+      "Ei tärkeää",
+      "Ajanhukkaa"
+    ],
+    "correct": 1,
+    "explanation": "Itsehoito tarkoittaa oman terveyden ja hyvinvoinnin priorisointia, jotta stressiä on helpompi hallita."
+  },
+  {
+    "question": "Miten stressi vaikuttaa sydänterveyteen?",
+    "options": [
+      "Ei vaikutusta",
+      "Krooninen stressi voi lisätä sydänongelmien riskiä",
+      "Vain positiivisesti",
+      "Vain jos on jo sydänsairaus"
+    ],
+    "correct": 1,
+    "explanation": "Pitkäkestoinen stressi voi edistää korkeaa verenpainetta ja muita sydän- ja verisuoniongelmia."
+  },
+  {
+    "question": "Mitä on progressiivinen lihasrentoutus?",
+    "options": [
+      "Intensiivistä harjoittelua",
+      "Lihasryhmien tietoista jännittämistä ja rentouttamista",
+      "Hierontaa",
+      "Joogaa"
+    ],
+    "correct": 1,
+    "explanation": "Progressiivinen lihasrentoutus tarkoittaa lihasten järjestelmällistä jännittämistä ja rentouttamista jännityksen vähentämiseksi."
+  },
+  {
+    "question": "Voiko luonto vähentää stressiä?",
+    "options": [
+      "Ei",
+      "Kyllä, luonnossa vietetty aika voi laskea stressitasoja",
+      "Vain ulkoilmaihmisille",
+      "Luonto on stressaavaa"
+    ],
+    "correct": 1,
+    "explanation": "Tutkimusten mukaan luonnossa vietetty aika voi laskea kortisolitasoja ja parantaa mielialaa."
+  },
+  {
+    "question": "Mitä on stressin kognitiivinen uudelleenmuotoilu?",
+    "options": [
+      "Stressin sivuuttamista",
+      "Tavan muuttamista ajatella stressaavista tilanteista",
+      "Aivokirurgiaa",
+      "Lääkitystä"
+    ],
+    "correct": 1,
+    "explanation": "Kognitiivinen uudelleenmuotoilu tarkoittaa stressiin liittyvien kielteisten ajatusmallien tunnistamista ja muuttamista."
+  },
+  {
+    "question": "Miten kofeiini vaikuttaa stressiin?",
+    "options": [
+      "Vähentää aina stressiä",
+      "Liiallinen kofeiini voi lisätä ahdistusta ja stressiä",
+      "Ei vaikutusta",
+      "Vain positiivisesti"
+    ],
+    "correct": 1,
+    "explanation": "Liiallinen kofeiinin käyttö voi pahentaa stressioireita ja univaikeuksia."
+  },
+  {
+    "question": "Mikä on huumorin rooli stressinhallinnassa?",
+    "options": [
+      "Ei tarpeeksi vakavaa",
+      "Nauru voi vähentää stressihormoneja",
+      "Sopimatonta stressin yhteydessä",
+      "Ei vaikutusta"
+    ],
+    "correct": 1,
+    "explanation": "Huumori ja nauru voivat vähentää stressihormoneja ja parantaa mielialaa."
+  },
+  {
+    "question": "Voiko meditaatio auttaa stressiin?",
+    "options": [
+      "Ei",
+      "Kyllä, säännöllinen meditaatio voi vähentää stressiä",
+      "Vain uskonnollisille",
+      "Se on liian vaikeaa"
+    ],
+    "correct": 1,
+    "explanation": "Tutkimusten mukaan säännöllinen meditaatio voi vähentää stressiä ja tukea mielenterveyttä."
+  },
+  {
+    "question": "Mitä on stressiresilienssi?",
+    "options": [
+      "Että ei tunne stressiä",
+      "Kyky sopeutua ja palautua stressistä",
+      "Ongelmien sivuuttamista",
+      "Synnynnäinen ominaisuus"
+    ],
+    "correct": 1,
+    "explanation": "Stressiresilienssi on kyky selviytyä stressistä ja toipua vaikeista tilanteista."
+  },
+  {
+    "question": "Miten ruutuaika vaikuttaa stressiin?",
+    "options": [
+      "Vähentää aina stressiä",
+      "Liiallinen ruutuaika voi lisätä stressiä ja heikentää unta",
+      "Ei vaikutusta",
+      "Vain hyväksi"
+    ],
+    "correct": 1,
+    "explanation": "Liiallinen ruutuaika, erityisesti ennen nukkumaanmenoa, voi lisätä stressiä ja häiritä unta."
+  },
+  {
+    "question": "Mikä on vapaa-ajan toimintojen merkitys stressin kannalta?",
+    "options": [
+      "Ajanhukkaa",
+      "Harrastukset tarjoavat henkisen tauon ja iloa",
+      "Vain lapsille",
+      "Lisää stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Vapaa-ajan toiminta ja harrastukset tarjoavat tärkeän tauon arjen stressistä."
+  },
+  {
+    "question": "Voiko päiväkirjan kirjoittaminen auttaa stressissä?",
+    "options": [
+      "Ei",
+      "Kyllä, kirjoittaminen voi auttaa käsittelemään tunteita",
+      "Vain kirjailijoille",
+      "Se lisää stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Päiväkirjan kirjoittaminen voi auttaa käsittelemään stressaavia kokemuksia ja tunteita."
+  },
+  {
+    "question": "Mitkä ovat stressin fysiologiset merkit?",
+    "options": [
+      "Ei mitään",
+      "Kohonnut syke, hikoilu, jännittynyt keho",
+      "Vain väsymys",
+      "Vain positiivisia merkkejä"
+    ],
+    "correct": 1,
+    "explanation": "Stressi voi näkyä kehossa esimerkiksi kohonneena sykkeenä, hikoiluna ja lihasjännityksenä."
+  },
+  {
+    "question": "Miten positiivinen ajattelu voi vaikuttaa stressiin?",
+    "options": [
+      "Ei vaikutusta",
+      "Se voi auttaa näkemään tilanteet paremmassa perspektiivissä",
+      "Se on naiivia",
+      "Se lisää stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Positiivinen ajattelu voi auttaa kohtaamaan haasteita optimistisemmin ja vähentää stressiä."
+  },
+  {
+    "question": "Mitä ovat rooliristiriidat stressitekijänä?",
+    "options": [
+      "Eivät ole stressaavia",
+      "Eri rooleihin liittyvät ristiriitaiset odotukset voivat aiheuttaa stressiä",
+      "Vain esimiehille",
+      "Myytti"
+    ],
+    "correct": 1,
+    "explanation": "Kun eri rooleista (työ, perhe jne.) tulevat vaatimukset törmäävät, se voi aiheuttaa stressiä."
+  },
+  {
+    "question": "Voiko alkoholi auttaa stressissä?",
+    "options": [
+      "Kyllä, aina",
+      "Ei, se tuo vain lyhytaikaista helpotusta ja voi pahentaa ongelmia",
+      "Kyllä, kohtuudella",
+      "Ei vaikutusta"
+    ],
+    "correct": 1,
+    "explanation": "Alkoholi voi tuoda hetkellistä helpotusta, mutta usein pahentaa stressiä pitkällä aikavälillä."
+  },
+  {
+    "question": "Mitä on stressirokotus?",
+    "options": [
+      "Rokote",
+      "Harjoittelua stressin hallintaan hallitun altistuksen avulla",
+      "Lääkitystä",
+      "Stressin välttelyä"
+    ],
+    "correct": 1,
+    "explanation": "Stressirokotus on psykologinen menetelmä, jossa harjoitellaan stressin hallintaa turvallisissa olosuhteissa."
+  },
+  {
+    "question": "Miten stressi vaikuttaa päätöksentekokykyyn?",
+    "options": [
+      "Se parantaa sitä aina",
+      "Kova stressi voi heikentää kykyä tehdä hyviä päätöksiä",
+      "Ei vaikutusta",
+      "Vain positiivisesti"
+    ],
+    "correct": 1,
+    "explanation": "Kovan stressin aikana voi olla vaikeampaa ajatella selkeästi ja tehdä hyviä päätöksiä."
+  },
+  {
+    "question": "Mikä on stressin ja painon välinen yhteys?",
+    "options": [
+      "Ei mitään",
+      "Stressi voi vaikuttaa ruokahaluun ja painoon",
+      "Stressi johtaa aina painon laskuun",
+      "Stressi johtaa aina painon nousuun"
+    ],
+    "correct": 1,
+    "explanation": "Stressi voi johtaa sekä yli- että alisyömiseen ja vaikuttaa aineenvaihduntaan."
+  },
+  {
+    "question": "Voiko jooga vähentää stressiä?",
+    "options": [
+      "Ei",
+      "Kyllä, jooga yhdistää liikkeen, hengityksen ja mindfulnessin",
+      "Vain notkeille",
+      "Se lisää stressiä"
+    ],
+    "correct": 1,
+    "explanation": "Jooga yhdistää fyysisen harjoittelun hengitystekniikoihin ja mindfulnessiin stressin vähentämiseksi."
+  },
+  {
+    "question": "Mitä elämän tapahtumat ovat stressitekijöinä?",
+    "options": [
+      "Eivät ole stressaavia",
+      "Suuret elämänmuutokset voivat laukaista stressiä",
+      "Vain negatiiviset tapahtumat",
+      "Vain positiiviset tapahtumat"
+    ],
+    "correct": 1,
+    "explanation": "Sekä myönteiset että kielteiset elämän tapahtumat (häät, työ, muutto) voivat olla stressaavia."
+  }
+]

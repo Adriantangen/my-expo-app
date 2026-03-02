@@ -1,0 +1,552 @@
+[
+  {
+    "question": "¿Qué es el estrés?",
+    "options": [
+      "Solo algo negativo",
+      "La respuesta del cuerpo ante los desafíos",
+      "Una enfermedad",
+      "Pereza"
+    ],
+    "correct": 1,
+    "explanation": "El estrés es la respuesta natural del cuerpo ante los desafíos y las demandas."
+  },
+  {
+    "question": "¿Existe el estrés positivo?",
+    "options": [
+      "No, el estrés siempre es negativo",
+      "Sí, el eustrés puede ser motivador",
+      "Solo para deportistas",
+      "El estrés nunca es bueno"
+    ],
+    "correct": 1,
+    "explanation": "El eustrés es el estrés positivo que puede motivar y mejorar el rendimiento."
+  },
+  {
+    "question": "¿Qué es el estrés crónico?",
+    "options": [
+      "Estrés de corta duración",
+      "Estrés prolongado y persistente",
+      "Estrés solo en el trabajo",
+      "Nada de estrés"
+    ],
+    "correct": 1,
+    "explanation": "El estrés crónico es un estrés de larga duración que se mantiene durante un periodo prolongado."
+  },
+  {
+    "question": "¿Cómo afecta el estrés al cuerpo?",
+    "options": [
+      "No afecta en absoluto",
+      "Puede afectar la salud, el sueño y el sistema inmunitario",
+      "Solo de forma positiva",
+      "Solo a nivel mental"
+    ],
+    "correct": 1,
+    "explanation": "El estrés puede afectar a todo el cuerpo, incluido el sueño, el sistema inmunitario y la salud general."
+  },
+  {
+    "question": "¿Qué es la respuesta de lucha o huida?",
+    "options": [
+      "Un método de entrenamiento",
+      "La respuesta aguda del cuerpo ante el estrés",
+      "Un ejercicio mental",
+      "Una enfermedad"
+    ],
+    "correct": 1,
+    "explanation": "La respuesta de lucha o huida es la reacción automática del cuerpo ante un peligro percibido."
+  },
+  {
+    "question": "¿Puede el estrés afectar la memoria?",
+    "options": [
+      "No",
+      "Sí, el estrés prolongado puede debilitar la memoria",
+      "Solo de forma positiva",
+      "El estrés siempre mejora la memoria"
+    ],
+    "correct": 1,
+    "explanation": "El estrés prolongado puede afectar negativamente la memoria y la concentración."
+  },
+  {
+    "question": "¿Qué son las hormonas del estrés?",
+    "options": [
+      "Vitaminas",
+      "Hormonas como el cortisol y la adrenalina liberadas durante el estrés",
+      "Suplementos alimenticios",
+      "Medicamentos"
+    ],
+    "correct": 1,
+    "explanation": "Las hormonas del estrés, como el cortisol y la adrenalina, se liberan como parte de la respuesta al estrés."
+  },
+  {
+    "question": "¿Cómo puedes reducir el estrés?",
+    "options": [
+      "Ignorarlo",
+      "Ejercicios de relajación, actividad física, buen descanso",
+      "Trabajar más",
+      "Aislarse"
+    ],
+    "correct": 1,
+    "explanation": "Los ejercicios de relajación, la actividad física y un buen descanso pueden ayudar a reducir el estrés."
+  },
+  {
+    "question": "¿Son importantes las pausas para manejar el estrés?",
+    "options": [
+      "No, es una pérdida de tiempo",
+      "Sí, las pausas son esenciales para prevenir el agotamiento",
+      "Solo los fines de semana",
+      "Las pausas aumentan el estrés"
+    ],
+    "correct": 1,
+    "explanation": "Las pausas regulares son importantes para prevenir el agotamiento y gestionar el estrés."
+  },
+  {
+    "question": "¿Qué es el agotamiento?",
+    "options": [
+      "Cansancio habitual",
+      "Un estado de estrés crónico y agotamiento",
+      "Solo cansancio físico",
+      "Un mito"
+    ],
+    "correct": 1,
+    "explanation": "El agotamiento es un estado de estrés crónico que conduce al cansancio físico y mental."
+  },
+  {
+    "question": "¿Cómo afecta el estrés al sueño?",
+    "options": [
+      "Mejora el sueño",
+      "Puede alterar la calidad del sueño y dificultar conciliarlo",
+      "No tiene efecto",
+      "Solo de forma positiva"
+    ],
+    "correct": 1,
+    "explanation": "El estrés puede dificultar conciliar el sueño y reducir su calidad."
+  },
+  {
+    "question": "¿Qué es el mindfulness en el manejo del estrés?",
+    "options": [
+      "No pensar",
+      "Estar presente en el momento sin juzgar",
+      "Hipnosis",
+      "Ignorar el estrés"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness es la presencia consciente en el momento, lo que puede reducir el estrés."
+  },
+  {
+    "question": "¿Puede la actividad física reducir el estrés?",
+    "options": [
+      "No",
+      "Sí, el ejercicio libera endorfinas que mejoran el estado de ánimo",
+      "Solo para atletas",
+      "Aumenta el estrés"
+    ],
+    "correct": 1,
+    "explanation": "La actividad física libera endorfinas y puede ser muy eficaz para reducir el estrés."
+  },
+  {
+    "question": "¿Qué es el estrés agudo?",
+    "options": [
+      "Estrés prolongado",
+      "Respuesta de estrés de corta duración ante desafíos inmediatos",
+      "Una enfermedad",
+      "Una condición crónica"
+    ],
+    "correct": 1,
+    "explanation": "El estrés agudo es la respuesta inmediata y breve del cuerpo ante un desafío."
+  },
+  {
+    "question": "¿Cómo afecta el estrés al sistema inmunitario?",
+    "options": [
+      "Siempre lo fortalece",
+      "El estrés prolongado puede debilitar el sistema inmunitario",
+      "No tiene efecto",
+      "Solo de forma positiva"
+    ],
+    "correct": 1,
+    "explanation": "El estrés crónico puede debilitar el sistema inmunitario y hacerte más susceptible a enfermar."
+  },
+  {
+    "question": "¿Qué es el dolor de cabeza relacionado con el estrés?",
+    "options": [
+      "Siempre es migraña",
+      "Dolor de cabeza causado o empeorado por el estrés",
+      "Un mito",
+      "Raro"
+    ],
+    "correct": 1,
+    "explanation": "La cefalea tensional suele estar asociada con el estrés y la tensión muscular."
+  },
+  {
+    "question": "¿Por qué es importante el sueño para manejar el estrés?",
+    "options": [
+      "No es importante",
+      "Dormir bien ayuda al cuerpo y a la mente a recuperarse",
+      "Solo para niños",
+      "El sueño aumenta el estrés"
+    ],
+    "correct": 1,
+    "explanation": "Dormir lo suficiente es esencial para que el cuerpo pueda gestionar el estrés."
+  },
+  {
+    "question": "¿Qué son las técnicas de relajación?",
+    "options": [
+      "Dormir más",
+      "Métodos como ejercicios de respiración y meditación para calmarse",
+      "Solo yoga",
+      "Ignorar los problemas"
+    ],
+    "correct": 1,
+    "explanation": "Las técnicas de relajación, como la respiración profunda y la meditación, activan la respuesta de relajación del cuerpo."
+  },
+  {
+    "question": "¿Cómo influye la alimentación en el estrés?",
+    "options": [
+      "No hay relación",
+      "Una alimentación saludable puede apoyar al cuerpo durante el estrés",
+      "Solo para bajar de peso",
+      "La alimentación es irrelevante"
+    ],
+    "correct": 1,
+    "explanation": "Una alimentación saludable aporta al cuerpo los nutrientes que necesita para manejar el estrés."
+  },
+  {
+    "question": "¿Cuál es la importancia del apoyo social durante el estrés?",
+    "options": [
+      "No es importante",
+      "Los amigos y la familia pueden brindar apoyo emocional",
+      "Uno debería arreglárselas solo",
+      "El contacto social aumenta el estrés"
+    ],
+    "correct": 1,
+    "explanation": "El apoyo social puede ayudar a amortiguar los efectos negativos del estrés."
+  },
+  {
+    "question": "¿Puede el estrés provocar tensión muscular?",
+    "options": [
+      "No",
+      "Sí, el estrés puede causar músculos tensos",
+      "Solo al hacer ejercicio",
+      "Rara vez"
+    ],
+    "correct": 1,
+    "explanation": "El estrés suele provocar un aumento de la tensión muscular, especialmente en el cuello y los hombros."
+  },
+  {
+    "question": "¿Qué es el estrés laboral?",
+    "options": [
+      "Un mito",
+      "Estrés causado por la presión en el trabajo y el entorno laboral",
+      "Solo para directivos",
+      "No es estrés real"
+    ],
+    "correct": 1,
+    "explanation": "El estrés laboral proviene de factores como la carga de trabajo, los plazos y los conflictos."
+  },
+  {
+    "question": "¿Cómo puede ayudar poner límites con el estrés?",
+    "options": [
+      "No ayuda",
+      "Los límites claros protegen el tiempo y la energía",
+      "Poner límites es de mala educación",
+      "Solo para personas difíciles"
+    ],
+    "correct": 1,
+    "explanation": "Establecer límites saludables ayuda a prevenir la sobrecarga y el estrés."
+  },
+  {
+    "question": "¿Qué es la gestión del tiempo en relación con el estrés?",
+    "options": [
+      "Trabajar constantemente",
+      "Planificación eficaz para reducir el estrés por falta de tiempo",
+      "No es importante",
+      "Solo para personas ocupadas"
+    ],
+    "correct": 1,
+    "explanation": "Una buena gestión del tiempo puede reducir el estrés que proviene de la falta de tiempo y los plazos."
+  },
+  {
+    "question": "¿Puede el estrés afectar la digestión?",
+    "options": [
+      "No",
+      "Sí, el estrés puede causar problemas estomacales",
+      "Solo con alergia alimentaria",
+      "Rara vez"
+    ],
+    "correct": 1,
+    "explanation": "El estrés puede afectar el sistema digestivo y provocar malestar estomacal."
+  },
+  {
+    "question": "¿Qué es un diario de estrés?",
+    "options": [
+      "Una novela sobre el estrés",
+      "Anotar los desencadenantes del estrés y las reacciones",
+      "Solo para terapeutas",
+      "Un mito"
+    ],
+    "correct": 1,
+    "explanation": "Un diario de estrés puede ayudarte a identificar patrones y desencadenantes."
+  },
+  {
+    "question": "¿Por qué los ejercicios de respiración son eficaces contra el estrés?",
+    "options": [
+      "No son eficaces",
+      "Activan la respuesta de relajación",
+      "Es solo placebo",
+      "Son demasiado simples para funcionar"
+    ],
+    "correct": 1,
+    "explanation": "Los ejercicios de respiración profunda activan el sistema nervioso parasimpático y reducen el estrés."
+  },
+  {
+    "question": "¿Cuál es la diferencia entre el estrés y la ansiedad?",
+    "options": [
+      "No hay diferencia",
+      "El estrés suele desencadenarse por factores externos; la ansiedad puede ser interna",
+      "Son lo mismo",
+      "La ansiedad siempre es peor"
+    ],
+    "correct": 1,
+    "explanation": "El estrés suele ser una respuesta a factores externos, mientras que la ansiedad puede persistir sin una causa clara."
+  },
+  {
+    "question": "¿Pueden las actividades creativas reducir el estrés?",
+    "options": [
+      "No",
+      "Sí, el arte y la música pueden ser relajantes",
+      "Solo para artistas",
+      "Aumentan el estrés"
+    ],
+    "correct": 1,
+    "explanation": "Las actividades creativas pueden ofrecer una pausa mental y reducir los niveles de estrés."
+  },
+  {
+    "question": "¿Qué es el autocuidado en el manejo del estrés?",
+    "options": [
+      "Egoísmo",
+      "Cuidar tus propias necesidades para fortalecer la resiliencia",
+      "No es importante",
+      "Una pérdida de tiempo"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado implica priorizar la propia salud y bienestar para manejar mejor el estrés."
+  },
+  {
+    "question": "¿Cómo afecta el estrés a la salud del corazón?",
+    "options": [
+      "No tiene ningún efecto",
+      "El estrés crónico puede aumentar el riesgo de problemas cardíacos",
+      "Solo de forma positiva",
+      "Solo si ya existe una enfermedad cardíaca"
+    ],
+    "correct": 1,
+    "explanation": "El estrés prolongado puede contribuir a la hipertensión y a otros problemas cardiovasculares."
+  },
+  {
+    "question": "¿Qué es la relajación muscular progresiva?",
+    "options": [
+      "Ejercicio intenso",
+      "Tensar y relajar conscientemente grupos musculares",
+      "Masaje",
+      "Yoga"
+    ],
+    "correct": 1,
+    "explanation": "La relajación muscular progresiva consiste en tensar y relajar los músculos de forma sistemática para reducir la tensión."
+  },
+  {
+    "question": "¿Puede la naturaleza reducir el estrés?",
+    "options": [
+      "No",
+      "Sí, pasar tiempo en la naturaleza puede disminuir los niveles de estrés",
+      "Solo para quienes disfrutan de actividades al aire libre",
+      "La naturaleza es estresante"
+    ],
+    "correct": 1,
+    "explanation": "Las investigaciones muestran que pasar tiempo en la naturaleza puede reducir el cortisol y mejorar el estado de ánimo."
+  },
+  {
+    "question": "¿Qué es la reestructuración cognitiva del estrés?",
+    "options": [
+      "Ignorar el estrés",
+      "Cambiar la forma de pensar sobre situaciones estresantes",
+      "Neurocirugía",
+      "Medicación"
+    ],
+    "correct": 1,
+    "explanation": "La reestructuración cognitiva consiste en identificar y cambiar patrones de pensamiento negativos sobre el estrés."
+  },
+  {
+    "question": "¿Cómo influye la cafeína en el estrés?",
+    "options": [
+      "Siempre reduce el estrés",
+      "Demasiada cafeína puede aumentar la ansiedad y el estrés",
+      "No tiene efecto",
+      "Solo es positiva"
+    ],
+    "correct": 1,
+    "explanation": "Un consumo excesivo de cafeína puede empeorar los síntomas de estrés y los problemas de sueño."
+  },
+  {
+    "question": "¿Cuál es el papel del humor en el manejo del estrés?",
+    "options": [
+      "No es lo bastante serio",
+      "La risa puede reducir las hormonas del estrés",
+      "Es inapropiado cuando hay estrés",
+      "No tiene efecto"
+    ],
+    "correct": 1,
+    "explanation": "El humor y la risa pueden reducir las hormonas del estrés y mejorar el estado de ánimo."
+  },
+  {
+    "question": "¿Puede la meditación ayudar contra el estrés?",
+    "options": [
+      "No",
+      "Sí, la meditación regular puede reducir el estrés",
+      "Solo para personas religiosas",
+      "Es demasiado difícil"
+    ],
+    "correct": 1,
+    "explanation": "Las investigaciones muestran que la meditación regular puede reducir el estrés y mejorar la salud mental."
+  },
+  {
+    "question": "¿Qué es la resiliencia al estrés?",
+    "options": [
+      "No sentir estrés",
+      "La capacidad de adaptarse y recuperarse después del estrés",
+      "Ignorar los problemas",
+      "Una cualidad innata"
+    ],
+    "correct": 1,
+    "explanation": "La resiliencia al estrés es la capacidad de manejar el estrés y recuperarse de situaciones difíciles."
+  },
+  {
+    "question": "¿Cómo afecta el tiempo de pantalla al estrés?",
+    "options": [
+      "Siempre reduce el estrés",
+      "En exceso puede aumentar el estrés y afectar el sueño",
+      "No tiene efecto",
+      "Solo es bueno"
+    ],
+    "correct": 1,
+    "explanation": "El exceso de tiempo de pantalla, especialmente antes de dormir, puede aumentar el estrés y alterar el sueño."
+  },
+  {
+    "question": "¿Cuál es la importancia de las actividades de ocio para el estrés?",
+    "options": [
+      "Una pérdida de tiempo",
+      "Los pasatiempos aportan una pausa mental y disfrute",
+      "Solo para niños",
+      "Aumentan el estrés"
+    ],
+    "correct": 1,
+    "explanation": "Las actividades de ocio y los pasatiempos ofrecen una pausa importante del estrés cotidiano."
+  },
+  {
+    "question": "¿Puede llevar un diario ayudar con el estrés?",
+    "options": [
+      "No",
+      "Sí, escribir puede ayudar a procesar las emociones",
+      "Solo para escritores",
+      "Aumenta el estrés"
+    ],
+    "correct": 1,
+    "explanation": "Llevar un diario puede ayudar a procesar experiencias y emociones estresantes."
+  },
+  {
+    "question": "¿Cuáles son los signos fisiológicos del estrés?",
+    "options": [
+      "Ninguno",
+      "Aumento del pulso, sudoración, tensión corporal",
+      "Solo cansancio",
+      "Solo signos positivos"
+    ],
+    "correct": 1,
+    "explanation": "El estrés puede manifestarse físicamente a través del aumento del pulso, la sudoración y la tensión muscular."
+  },
+  {
+    "question": "¿Cómo puede influir el pensamiento positivo en el estrés?",
+    "options": [
+      "No tiene efecto",
+      "Puede ayudar a ver las situaciones con mejor perspectiva",
+      "Es ingenuo",
+      "Aumenta el estrés"
+    ],
+    "correct": 1,
+    "explanation": "El pensamiento positivo puede ayudar a afrontar los desafíos con más optimismo y reducir el estrés."
+  },
+  {
+    "question": "¿Qué son los conflictos de rol como factor estresante?",
+    "options": [
+      "No son estresantes",
+      "Las expectativas contradictorias de distintos roles pueden generar estrés",
+      "Solo para directivos",
+      "Un mito"
+    ],
+    "correct": 1,
+    "explanation": "Cuando las exigencias de distintos roles (trabajo, familia, etc.) chocan, puede producirse estrés."
+  },
+  {
+    "question": "¿Puede el alcohol ayudar con el estrés?",
+    "options": [
+      "Sí, siempre",
+      "No, solo brinda alivio a corto plazo y puede empeorar los problemas",
+      "Sí, en cantidades moderadas",
+      "No tiene efecto"
+    ],
+    "correct": 1,
+    "explanation": "El alcohol puede brindar un alivio temporal, pero a menudo empeora el estrés a largo plazo."
+  },
+  {
+    "question": "¿Qué es la inoculación del estrés?",
+    "options": [
+      "Una vacuna",
+      "Entrenamiento para manejar el estrés mediante exposición controlada",
+      "Medicación",
+      "Evitar el estrés"
+    ],
+    "correct": 1,
+    "explanation": "La inoculación del estrés es una técnica psicológica en la que se entrena el manejo del estrés en un entorno seguro."
+  },
+  {
+    "question": "¿Cómo afecta el estrés a la capacidad de tomar decisiones?",
+    "options": [
+      "Siempre la mejora",
+      "Un nivel alto de estrés puede debilitar la capacidad de tomar buenas decisiones",
+      "No tiene efecto",
+      "Solo de forma positiva"
+    ],
+    "correct": 1,
+    "explanation": "Bajo un estrés elevado, puede ser más difícil pensar con claridad y tomar buenas decisiones."
+  },
+  {
+    "question": "¿Cuál es la relación entre el estrés y el peso?",
+    "options": [
+      "Ninguna",
+      "El estrés puede afectar el apetito y el peso",
+      "El estrés siempre conduce a perder peso",
+      "El estrés siempre conduce a ganar peso"
+    ],
+    "correct": 1,
+    "explanation": "El estrés puede llevar tanto a comer en exceso como a comer menos, y también afecta el metabolismo."
+  },
+  {
+    "question": "¿Puede el yoga reducir el estrés?",
+    "options": [
+      "No",
+      "Sí, el yoga combina movimiento, respiración y mindfulness",
+      "Solo para personas flexibles",
+      "Aumenta el estrés"
+    ],
+    "correct": 1,
+    "explanation": "El yoga combina actividad física con técnicas de respiración y mindfulness para reducir el estrés."
+  },
+  {
+    "question": "¿Qué son los acontecimientos vitales como factores estresantes?",
+    "options": [
+      "No son estresantes",
+      "Los grandes cambios en la vida pueden desencadenar estrés",
+      "Solo los acontecimientos negativos",
+      "Solo los acontecimientos positivos"
+    ],
+    "correct": 1,
+    "explanation": "Tanto los acontecimientos positivos como los negativos (boda, trabajo, mudanza) pueden resultar estresantes."
+  }
+]

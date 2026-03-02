@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Czym jest stres?",
+    "options": [
+      "Tylko czymś negatywnym",
+      "Reakcją organizmu na wyzwania",
+      "Chorobą",
+      "Lenistwem"
+    ],
+    "correct": 1,
+    "explanation": "Stres jest naturalną reakcją organizmu na wyzwania i wymagania."
+  },
+  {
+    "question": "Czy istnieje pozytywny stres?",
+    "options": [
+      "Nie, stres zawsze jest negatywny",
+      "Tak, eustres może działać motywująco",
+      "Tylko u sportowców",
+      "Stres nigdy nie jest dobry"
+    ],
+    "correct": 1,
+    "explanation": "Eustres to pozytywny stres, który może motywować i poprawiać wyniki."
+  },
+  {
+    "question": "Czym jest przewlekły stres?",
+    "options": [
+      "Stresem krótkotrwałym",
+      "Długotrwałym, utrzymującym się stresem",
+      "Stresem tylko w pracy",
+      "Brakiem stresu"
+    ],
+    "correct": 1,
+    "explanation": "Przewlekły stres to długotrwały stres, który utrzymuje się przez dłuższy czas."
+  },
+  {
+    "question": "Jak stres wpływa na organizm?",
+    "options": [
+      "Wcale",
+      "Może wpływać na zdrowie, sen i odporność",
+      "Tylko pozytywnie",
+      "Tylko psychicznie"
+    ],
+    "correct": 1,
+    "explanation": "Stres może wpływać na cały organizm, w tym na sen, odporność i ogólny stan zdrowia."
+  },
+  {
+    "question": "Czym jest reakcja „walcz albo uciekaj”?",
+    "options": [
+      "Metodą treningową",
+      "Ostrą reakcją stresową organizmu",
+      "Ćwiczeniem mentalnym",
+      "Chorobą"
+    ],
+    "correct": 1,
+    "explanation": "Reakcja „walcz albo uciekaj” to automatyczna reakcja organizmu na postrzegane zagrożenie."
+  },
+  {
+    "question": "Czy stres może wpływać na pamięć?",
+    "options": [
+      "Nie",
+      "Tak, długotrwały stres może osłabiać pamięć",
+      "Tylko pozytywnie",
+      "Stres zawsze poprawia pamięć"
+    ],
+    "correct": 1,
+    "explanation": "Długotrwały stres może negatywnie wpływać na pamięć i koncentrację."
+  },
+  {
+    "question": "Czym są hormony stresu?",
+    "options": [
+      "Witaminami",
+      "Hormonami takimi jak kortyzol i adrenalina, uwalnianymi podczas stresu",
+      "Suplementami diety",
+      "Lekami"
+    ],
+    "correct": 1,
+    "explanation": "Hormony stresu, takie jak kortyzol i adrenalina, są uwalniane jako część reakcji stresowej."
+  },
+  {
+    "question": "Jak możesz zmniejszyć stres?",
+    "options": [
+      "Ignorując go",
+      "Ćwiczeniami relaksacyjnymi, aktywnością fizyczną i dobrym snem",
+      "Pracując więcej",
+      "Izolując się"
+    ],
+    "correct": 1,
+    "explanation": "Ćwiczenia relaksacyjne, aktywność fizyczna i dobry sen mogą pomóc w zmniejszeniu stresu."
+  },
+  {
+    "question": "Czy przerwy są ważne w radzeniu sobie ze stresem?",
+    "options": [
+      "Nie, to strata czasu",
+      "Tak, przerwy są niezbędne, aby zapobiegać wypaleniu",
+      "Tylko w weekendy",
+      "Przerwy zwiększają stres"
+    ],
+    "correct": 1,
+    "explanation": "Regularne przerwy są ważne, aby zapobiegać wypaleniu i radzić sobie ze stresem."
+  },
+  {
+    "question": "Czym jest wypalenie?",
+    "options": [
+      "Zwykłym zmęczeniem",
+      "Stanem przewlekłego stresu i wyczerpania",
+      "Tylko fizycznym zmęczeniem",
+      "Mitem"
+    ],
+    "correct": 1,
+    "explanation": "Wypalenie to stan przewlekłego stresu, który prowadzi do wyczerpania fizycznego i psychicznego."
+  },
+  {
+    "question": "Jak stres wpływa na sen?",
+    "options": [
+      "Poprawia sen",
+      "Może zaburzać jakość snu i utrudniać zasypianie",
+      "Nie ma żadnego wpływu",
+      "Tylko pozytywnie"
+    ],
+    "correct": 1,
+    "explanation": "Stres może utrudniać zasypianie i obniżać jakość snu."
+  },
+  {
+    "question": "Czym jest mindfulness w radzeniu sobie ze stresem?",
+    "options": [
+      "Niemysleniem",
+      "Byciem obecnym w chwili bez oceniania",
+      "Hipnozą",
+      "Ignorowaniem stresu"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness to uważna obecność w chwili, która może zmniejszać stres."
+  },
+  {
+    "question": "Czy aktywność fizyczna może zmniejszać stres?",
+    "options": [
+      "Nie",
+      "Tak, trening uwalnia endorfiny, które poprawiają nastrój",
+      "Tylko dla sportowców",
+      "To zwiększa stres"
+    ],
+    "correct": 1,
+    "explanation": "Aktywność fizyczna uwalnia endorfiny i może być bardzo skuteczna w redukcji stresu."
+  },
+  {
+    "question": "Czym jest ostry stres?",
+    "options": [
+      "Stresem długotrwałym",
+      "Krótkotrwałą reakcją stresową na natychmiastowe wyzwania",
+      "Chorobą",
+      "Stanem przewlekłym"
+    ],
+    "correct": 1,
+    "explanation": "Ostry stres to natychmiastowa, krótkotrwała reakcja organizmu na wyzwanie."
+  },
+  {
+    "question": "Jak stres wpływa na układ odpornościowy?",
+    "options": [
+      "Zawsze go wzmacnia",
+      "Długotrwały stres może osłabiać układ odpornościowy",
+      "Nie ma żadnego wpływu",
+      "Tylko pozytywnie"
+    ],
+    "correct": 1,
+    "explanation": "Przewlekły stres może osłabiać odporność i zwiększać podatność na choroby."
+  },
+  {
+    "question": "Czym jest ból głowy związany ze stresem?",
+    "options": [
+      "Zawsze migreną",
+      "Bólem głowy wywołanym lub nasilanym przez stres",
+      "Mitem",
+      "Rzadkością"
+    ],
+    "correct": 1,
+    "explanation": "Ból napięciowy często wiąże się ze stresem i napięciem mięśni."
+  },
+  {
+    "question": "Dlaczego sen jest ważny w radzeniu sobie ze stresem?",
+    "options": [
+      "Nie jest ważny",
+      "Dobry sen pomaga ciału i umysłowi się zregenerować",
+      "Tylko dla dzieci",
+      "Sen zwiększa stres"
+    ],
+    "correct": 1,
+    "explanation": "Wystarczająca ilość snu jest niezbędna, aby organizm mógł radzić sobie ze stresem."
+  },
+  {
+    "question": "Czym są techniki relaksacyjne?",
+    "options": [
+      "Spaniem więcej",
+      "Metodami, takimi jak ćwiczenia oddechowe i medytacja, które pomagają się wyciszyć",
+      "Tylko jogą",
+      "Ignorowaniem problemów"
+    ],
+    "correct": 1,
+    "explanation": "Techniki relaksacyjne, takie jak głębokie oddychanie i medytacja, aktywują reakcję relaksacyjną organizmu."
+  },
+  {
+    "question": "Jak dieta wpływa na stres?",
+    "options": [
+      "Nie ma żadnego związku",
+      "Zdrowe jedzenie może wspierać organizm w stresie",
+      "Tylko w kontekście redukcji wagi",
+      "Dieta nie ma znaczenia"
+    ],
+    "correct": 1,
+    "explanation": "Zdrowa dieta dostarcza organizmowi składników odżywczych potrzebnych do radzenia sobie ze stresem."
+  },
+  {
+    "question": "Jakie znaczenie ma wsparcie społeczne w sytuacjach stresu?",
+    "options": [
+      "Nie jest ważne",
+      "Przyjaciele i rodzina mogą zapewniać wsparcie emocjonalne",
+      "Trzeba radzić sobie samemu",
+      "Kontakt społeczny zwiększa stres"
+    ],
+    "correct": 1,
+    "explanation": "Wsparcie społeczne może pomagać amortyzować negatywne skutki stresu."
+  },
+  {
+    "question": "Czy stres może prowadzić do napięcia mięśni?",
+    "options": [
+      "Nie",
+      "Tak, stres może powodować spięte mięśnie",
+      "Tylko podczas treningu",
+      "Rzadko"
+    ],
+    "correct": 1,
+    "explanation": "Stres często prowadzi do zwiększonego napięcia mięśni, zwłaszcza w okolicy karku i ramion."
+  },
+  {
+    "question": "Czym jest stres związany z pracą?",
+    "options": [
+      "Mitem",
+      "Stresem spowodowanym presją w pracy i środowiskiem pracy",
+      "Tylko dla menedżerów",
+      "Nie jest prawdziwym stresem"
+    ],
+    "correct": 1,
+    "explanation": "Stres związany z pracą wynika z takich czynników jak obciążenie pracą, terminy i konflikty."
+  },
+  {
+    "question": "Jak wyznaczanie granic może pomóc w radzeniu sobie ze stresem?",
+    "options": [
+      "Nie pomaga",
+      "Jasne granice chronią czas i energię",
+      "Granice są niegrzeczne",
+      "Tylko dla trudnych ludzi"
+    ],
+    "correct": 1,
+    "explanation": "Stawianie zdrowych granic pomaga zapobiegać przeciążeniu i stresowi."
+  },
+  {
+    "question": "Czym jest zarządzanie czasem w kontekście stresu?",
+    "options": [
+      "Ciągłą pracą",
+      "Skutecznym planowaniem, aby zmniejszyć presję czasu",
+      "Nie jest ważne",
+      "Tylko dla bardzo zajętych osób"
+    ],
+    "correct": 1,
+    "explanation": "Dobre zarządzanie czasem może zmniejszyć stres wynikający z braku czasu i terminów."
+  },
+  {
+    "question": "Czy stres może wpływać na trawienie?",
+    "options": [
+      "Nie",
+      "Tak, stres może powodować problemy żołądkowe",
+      "Tylko przy alergii pokarmowej",
+      "Rzadko"
+    ],
+    "correct": 1,
+    "explanation": "Stres może wpływać na układ trawienny i prowadzić do dolegliwości żołądkowych."
+  },
+  {
+    "question": "Czym jest dziennik stresu?",
+    "options": [
+      "Powieścią o stresie",
+      "Zapisywaniem wyzwalaczy stresu i reakcji",
+      "Tylko dla terapeutów",
+      "Mitem"
+    ],
+    "correct": 1,
+    "explanation": "Dziennik stresu może pomóc zidentyfikować wzorce i wyzwalacze."
+  },
+  {
+    "question": "Dlaczego ćwiczenia oddechowe są skuteczne w redukcji stresu?",
+    "options": [
+      "Nie są skuteczne",
+      "Aktywują reakcję relaksacyjną",
+      "To tylko placebo",
+      "Są zbyt proste, by działały"
+    ],
+    "correct": 1,
+    "explanation": "Głębokie ćwiczenia oddechowe aktywują przywspółczulny układ nerwowy i zmniejszają stres."
+  },
+  {
+    "question": "Jaka jest różnica między stresem a lękiem?",
+    "options": [
+      "Nie ma różnicy",
+      "Stres często jest wywołany czynnikami zewnętrznymi, a lęk może mieć źródło wewnętrzne",
+      "To to samo",
+      "Lęk zawsze jest gorszy"
+    ],
+    "correct": 1,
+    "explanation": "Stres często jest reakcją na czynniki zewnętrzne, natomiast lęk może utrzymywać się bez wyraźnej przyczyny."
+  },
+  {
+    "question": "Czy aktywności twórcze mogą zmniejszać stres?",
+    "options": [
+      "Nie",
+      "Tak, sztuka i muzyka mogą działać relaksująco",
+      "Tylko dla artystów",
+      "Zwiększają stres"
+    ],
+    "correct": 1,
+    "explanation": "Aktywności twórcze mogą dać umysłowi wytchnienie i obniżać poziom stresu."
+  },
+  {
+    "question": "Czym jest dbanie o siebie w radzeniu sobie ze stresem?",
+    "options": [
+      "Egoizmem",
+      "Troską o własne potrzeby, aby budować odporność psychiczną",
+      "Nie jest ważne",
+      "Stratą czasu"
+    ],
+    "correct": 1,
+    "explanation": "Dbanie o siebie polega na priorytetowym traktowaniu własnego zdrowia i dobrostanu, aby lepiej radzić sobie ze stresem."
+  },
+  {
+    "question": "Jak stres wpływa na zdrowie serca?",
+    "options": [
+      "Nie ma żadnego wpływu",
+      "Przewlekły stres może zwiększać ryzyko problemów z sercem",
+      "Tylko pozytywnie",
+      "Tylko przy istniejącej chorobie serca"
+    ],
+    "correct": 1,
+    "explanation": "Długotrwały stres może przyczyniać się do nadciśnienia i innych problemów sercowo-naczyniowych."
+  },
+  {
+    "question": "Czym jest progresywna relaksacja mięśni?",
+    "options": [
+      "Intensywnym treningiem",
+      "Świadomym napinaniem i rozluźnianiem grup mięśni",
+      "Masażem",
+      "Jogą"
+    ],
+    "correct": 1,
+    "explanation": "Progresywna relaksacja mięśni polega na systematycznym napinaniu i rozluźnianiu mięśni w celu zmniejszenia napięcia."
+  },
+  {
+    "question": "Czy natura może redukować stres?",
+    "options": [
+      "Nie",
+      "Tak, czas spędzany w naturze może obniżać poziom stresu",
+      "Tylko dla miłośników outdooru",
+      "Natura jest stresująca"
+    ],
+    "correct": 1,
+    "explanation": "Badania pokazują, że czas spędzany w naturze może obniżać poziom kortyzolu i poprawiać nastrój."
+  },
+  {
+    "question": "Czym jest poznawcza restrukturyzacja stresu?",
+    "options": [
+      "Ignorowaniem stresu",
+      "Zmianą sposobu myślenia o stresujących sytuacjach",
+      "Chirurgią mózgu",
+      "Leczeniem farmakologicznym"
+    ],
+    "correct": 1,
+    "explanation": "Poznawcza restrukturyzacja polega na identyfikowaniu i zmienianiu negatywnych wzorców myślenia o stresie."
+  },
+  {
+    "question": "Jak kofeina wpływa na stres?",
+    "options": [
+      "Zawsze zmniejsza stres",
+      "Zbyt dużo kofeiny może nasilać lęk i stres",
+      "Nie ma żadnego wpływu",
+      "Tylko pozytywnie"
+    ],
+    "correct": 1,
+    "explanation": "Nadmierne spożycie kofeiny może nasilać objawy stresu i problemy ze snem."
+  },
+  {
+    "question": "Jaka jest rola humoru w radzeniu sobie ze stresem?",
+    "options": [
+      "To zbyt mało poważne",
+      "Śmiech może obniżać poziom hormonów stresu",
+      "Jest nieodpowiedni przy stresie",
+      "Nie ma żadnego wpływu"
+    ],
+    "correct": 1,
+    "explanation": "Humor i śmiech mogą realnie obniżać poziom hormonów stresu i poprawiać nastrój."
+  },
+  {
+    "question": "Czy medytacja może pomóc na stres?",
+    "options": [
+      "Nie",
+      "Tak, regularna medytacja może redukować stres",
+      "Tylko dla osób religijnych",
+      "To zbyt trudne"
+    ],
+    "correct": 1,
+    "explanation": "Badania pokazują, że regularna medytacja może zmniejszać stres i poprawiać zdrowie psychiczne."
+  },
+  {
+    "question": "Czym jest odporność na stres?",
+    "options": [
+      "Niefiltrowaniem stresu",
+      "Zdolnością do adaptacji i powrotu do równowagi po stresie",
+      "Ignorowaniem problemów",
+      "Wrodzoną cechą"
+    ],
+    "correct": 1,
+    "explanation": "Odporność na stres to zdolność radzenia sobie ze stresem i regenerowania się po trudnych sytuacjach."
+  },
+  {
+    "question": "Jak czas spędzany przed ekranem wpływa na stres?",
+    "options": [
+      "Zawsze zmniejsza stres",
+      "Nadmierna ilość może zwiększać stres i wpływać na sen",
+      "Nie ma żadnego wpływu",
+      "Jest tylko korzystny"
+    ],
+    "correct": 1,
+    "explanation": "Nadmierny czas przed ekranem, szczególnie przed snem, może zwiększać stres i zaburzać sen."
+  },
+  {
+    "question": "Jakie znaczenie dla stresu mają aktywności w czasie wolnym?",
+    "options": [
+      "To strata czasu",
+      "Hobby dają umysłowi wytchnienie i radość",
+      "Tylko dla dzieci",
+      "Zwiększają stres"
+    ],
+    "correct": 1,
+    "explanation": "Aktywności w czasie wolnym i hobby dają ważną przerwę od codziennego stresu."
+  },
+  {
+    "question": "Czy prowadzenie dziennika może pomóc w stresie?",
+    "options": [
+      "Nie",
+      "Tak, pisanie może pomóc przepracować emocje",
+      "Tylko dla pisarzy",
+      "Zwiększa stres"
+    ],
+    "correct": 1,
+    "explanation": "Prowadzenie dziennika może pomóc przepracować stresujące doświadczenia i emocje."
+  },
+  {
+    "question": "Jakie są fizjologiczne oznaki stresu?",
+    "options": [
+      "Brak",
+      "Przyspieszone tętno, potliwość, napięcie ciała",
+      "Tylko zmęczenie",
+      "Wyłącznie pozytywne oznaki"
+    ],
+    "correct": 1,
+    "explanation": "Stres może objawiać się fizycznie m.in. przyspieszonym tętnem, poceniem się i napięciem mięśni."
+  },
+  {
+    "question": "Jak pozytywne myślenie może wpływać na stres?",
+    "options": [
+      "Nie ma żadnego wpływu",
+      "Może pomóc spojrzeć na sytuacje z lepszej perspektywy",
+      "Jest naiwne",
+      "Zwiększa stres"
+    ],
+    "correct": 1,
+    "explanation": "Pozytywne myślenie może pomóc stawiać czoła wyzwaniom z większym optymizmem i zmniejszać stres."
+  },
+  {
+    "question": "Czym są konflikty ról jako stresor?",
+    "options": [
+      "Nie są stresujące",
+      "Sprzeczne oczekiwania wynikające z różnych ról mogą powodować stres",
+      "Tylko dla menedżerów",
+      "To mit"
+    ],
+    "correct": 1,
+    "explanation": "Gdy wymagania wynikające z różnych ról (praca, rodzina itd.) wchodzą ze sobą w konflikt, może to prowadzić do stresu."
+  },
+  {
+    "question": "Czy alkohol pomaga na stres?",
+    "options": [
+      "Tak, zawsze",
+      "Nie, daje tylko krótkotrwałą ulgę i może nasilać problemy",
+      "Tak, w umiarkowanych ilościach",
+      "Nie ma żadnego wpływu"
+    ],
+    "correct": 1,
+    "explanation": "Alkohol może przynosić chwilową ulgę, ale na dłuższą metę często nasila stres."
+  },
+  {
+    "question": "Czym jest inokulacja stresu?",
+    "options": [
+      "Szczepionką",
+      "Treningiem radzenia sobie ze stresem poprzez kontrolowaną ekspozycję",
+      "Leczeniem farmakologicznym",
+      "Unikaniem stresu"
+    ],
+    "correct": 1,
+    "explanation": "Inokulacja stresu to technika psychologiczna polegająca na ćwiczeniu radzenia sobie ze stresem w bezpiecznych warunkach."
+  },
+  {
+    "question": "Jak stres wpływa na zdolność podejmowania decyzji?",
+    "options": [
+      "Zawsze ją poprawia",
+      "Wysoki poziom stresu może osłabiać zdolność podejmowania dobrych decyzji",
+      "Nie ma żadnego wpływu",
+      "Tylko pozytywnie"
+    ],
+    "correct": 1,
+    "explanation": "Przy wysokim poziomie stresu może być trudniej jasno myśleć i podejmować dobre decyzje."
+  },
+  {
+    "question": "Jaki jest związek między stresem a masą ciała?",
+    "options": [
+      "Nie ma żadnego",
+      "Stres może wpływać na apetyt i masę ciała",
+      "Stres zawsze prowadzi do utraty wagi",
+      "Stres zawsze prowadzi do przyrostu masy ciała"
+    ],
+    "correct": 1,
+    "explanation": "Stres może prowadzić zarówno do przejadania się, jak i niedojadania, oraz wpływać na metabolizm."
+  },
+  {
+    "question": "Czy joga może redukować stres?",
+    "options": [
+      "Nie",
+      "Tak, joga łączy ruch, oddech i mindfulness",
+      "Tylko dla osób elastycznych",
+      "Zwiększa stres"
+    ],
+    "correct": 1,
+    "explanation": "Joga łączy aktywność fizyczną z technikami oddechowymi i mindfulness w celu redukcji stresu."
+  },
+  {
+    "question": "Czym są wydarzenia życiowe jako stresory?",
+    "options": [
+      "Nie są stresujące",
+      "Duże zmiany w życiu mogą wywoływać stres",
+      "Tylko negatywne wydarzenia",
+      "Tylko pozytywne wydarzenia"
+    ],
+    "correct": 1,
+    "explanation": "Zarówno pozytywne, jak i negatywne wydarzenia życiowe (ślub, praca, przeprowadzka) mogą być stresujące."
+  }
+]

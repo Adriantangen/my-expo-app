@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Vad är mindfulness?",
+    "options": [
+      "Att tänka på framtiden",
+      "Att vara fullt närvarande i stunden",
+      "Att meditera i timmar",
+      "Att tömma huvudet helt"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness handlar om att vara fullt närvarande i nuvarande stund."
+  },
+  {
+    "question": "Vad är fokus i mindfulness?",
+    "options": [
+      "Det förflutna",
+      "Nuet",
+      "Framtiden",
+      "Andra människor"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness fokuserar på nuet – det som händer just nu."
+  },
+  {
+    "question": "Måste man sitta stilla för att utöva mindfulness?",
+    "options": [
+      "Ja, alltid",
+      "Nej, det kan göras i alla aktiviteter",
+      "Bara på morgonen",
+      "Bara på kvällen"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan utövas i alla aktiviteter – att äta, gå, samtala osv."
+  },
+  {
+    "question": "Vad är en enkel mindfulnessövning?",
+    "options": [
+      "Planera dagen",
+      "Fokusera på andningen",
+      "Titta på TV",
+      "Kolla mobilen"
+    ],
+    "correct": 1,
+    "explanation": "Att fokusera på andningen är en grundläggande och effektiv mindfulnessövning."
+  },
+  {
+    "question": "Hur kan mindfulness hjälpa vid stress?",
+    "options": [
+      "Genom att undvika problem",
+      "Genom att lugna nervsystemet",
+      "Genom att ignorera känslor",
+      "Genom att jobba mer"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness aktiverar det parasympatiska nervsystemet som lugnar kroppen."
+  },
+  {
+    "question": "Vad innebär det att observera tankar utan att döma?",
+    "options": [
+      "Att stoppa alla tankar",
+      "Att lägga märke till tankar utan att värdera dem",
+      "Att bara tänka positiva tankar",
+      "Att ignorera negativa tankar"
+    ],
+    "correct": 1,
+    "explanation": "Icke-dömande observation innebär att lägga märke till tankar utan att kategorisera dem som bra eller dåliga."
+  },
+  {
+    "question": "Hur lång tid tar en mindfulnessövning?",
+    "options": [
+      "Minst 1 timme",
+      "Från några sekunder till timmar",
+      "Exakt 20 minuter",
+      "Hela dagen"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan utövas i allt från några sekunder till längre pass."
+  },
+  {
+    "question": "Vad är kroppsskanning?",
+    "options": [
+      "Ett medicinskt test",
+      "Att rikta uppmärksamheten genom kroppen",
+      "En träningsövning",
+      "Att räkna kalorier"
+    ],
+    "correct": 1,
+    "explanation": "Kroppsskanning är en mindfulnessövning där du systematiskt riktar uppmärksamheten genom kroppen."
+  },
+  {
+    "question": "Kan mindfulness hjälpa med sömnen?",
+    "options": [
+      "Nej",
+      "Ja, det kan lugna sinnet innan läggdags",
+      "Bara på natten",
+      "Det håller dig vaken"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan hjälpa till att lugna sinnet och göra det lättare att somna."
+  },
+  {
+    "question": "Vad är medvetet ätande?",
+    "options": [
+      "Att äta snabbt",
+      "Att äta långsamt och med full uppmärksamhet",
+      "Att räkna kalorier",
+      "Att äta medan man tittar på TV"
+    ],
+    "correct": 1,
+    "explanation": "Medvetet ätande handlar om att vara fullt närvarande medan man äter."
+  },
+  {
+    "question": "Varför vandrar tankarna under meditation?",
+    "options": [
+      "För att du gör det fel",
+      "Det är helt naturligt för hjärnan",
+      "Du är inte tillräckligt koncentrerad",
+      "Du borde sluta"
+    ],
+    "correct": 1,
+    "explanation": "Det är helt naturligt att tankarna vandrar – övningen är att lägga märke till det och komma tillbaka."
+  },
+  {
+    "question": "Vad är syftet med att fokusera på andningen?",
+    "options": [
+      "Att andas snabbare",
+      "Att förankra uppmärksamheten i nuet",
+      "Att hålla andan",
+      "Att hyperventilera"
+    ],
+    "correct": 1,
+    "explanation": "Andningen fungerar som ett ankare som håller uppmärksamheten i nuet."
+  },
+  {
+    "question": "Är mindfulness samma sak som att slappna av?",
+    "options": [
+      "Ja, exakt samma",
+      "Nej, men avslappning kan vara en bieffekt",
+      "Mindfulness är mer ansträngande",
+      "Avslappning är bättre"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness handlar om medvetenhet, inte avslappning, även om avslappning ofta är en bonus."
+  },
+  {
+    "question": "Hur kan mindfulness påverka känslor?",
+    "options": [
+      "Det tar bort alla känslor",
+      "Det hjälper dig att observera känslor utan att reagera impulsivt",
+      "Det förstärker negativa känslor",
+      "Det har ingen effekt"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness ger dig utrymme att observera känslor innan du väljer hur du vill svara."
+  },
+  {
+    "question": "Vad är ett omedvetet läge?",
+    "options": [
+      "En meditationsteknik",
+      "Att göra saker utan att vara medveten om det",
+      "En form av mindfulness",
+      "En sömnteknik"
+    ],
+    "correct": 1,
+    "explanation": "Omedvetet läge är när vi gör saker automatiskt utan att vara medvetet närvarande."
+  },
+  {
+    "question": "Varför är regelbunden träning viktig?",
+    "options": [
+      "Det är inte viktigt",
+      "Det bygger nya nervbanor i hjärnan",
+      "Du behöver bara göra det en gång",
+      "Det är slöseri med tid"
+    ],
+    "correct": 1,
+    "explanation": "Regelbunden träning stärker hjärnans förmåga till uppmärksamhet och närvaro."
+  },
+  {
+    "question": "Kan barn lära sig mindfulness?",
+    "options": [
+      "Nej, de är för unga",
+      "Ja, det kan anpassas för alla åldrar",
+      "Bara tonåringar",
+      "Bara vuxna"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan anpassas och läras av människor i alla åldrar."
+  },
+  {
+    "question": "Vad innebär det att vara icke-reaktiv?",
+    "options": [
+      "Att inte bry sig",
+      "Att välja respons i stället för en automatisk reaktion",
+      "Att ignorera allt",
+      "Att aldrig reagera"
+    ],
+    "correct": 1,
+    "explanation": "Icke-reaktivitet innebär att ha ett ögonblick för att välja respons i stället för att reagera automatiskt."
+  },
+  {
+    "question": "Hur kan mindfulness hjälpa vid oro?",
+    "options": [
+      "Genom att oroa sig mer",
+      "Genom att föra tillbaka fokus till nuet",
+      "Genom att ignorera problem",
+      "Det hjälper inte"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness hjälper genom att föra tillbaka uppmärksamheten från oro till nuet."
+  },
+  {
+    "question": "Vad är en bra start på en mindfulnesspraktik?",
+    "options": [
+      "1 timme dagligen",
+      "Några minuter dagligen",
+      "Bara på söndagar",
+      "Bara när du är stressad"
+    ],
+    "correct": 1,
+    "explanation": "Att börja med några minuter dagligen är ett hållbart sätt att bygga en praktik."
+  },
+  {
+    "question": "Vad är nybörjarsinne i mindfulness?",
+    "options": [
+      "Att vara dum",
+      "Att möta upplevelser med öppenhet som en nybörjare",
+      "Att glömma allt du vet",
+      "Att börja om"
+    ],
+    "correct": 1,
+    "explanation": "Nybörjarsinne handlar om att möta varje upplevelse med nyfikenhet och öppenhet."
+  },
+  {
+    "question": "Hur kan mindfulness hjälpa vid smärta?",
+    "options": [
+      "Det tar bort smärtan",
+      "Det förändrar relationen till smärtan",
+      "Det har ingen effekt",
+      "Det ökar smärtan"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan hjälpa dig att förhålla dig annorlunda till smärta, vilket kan minska lidandet."
+  },
+  {
+    "question": "Vad är medveten gång?",
+    "options": [
+      "Att gå snabbt",
+      "Att vara medveten om varje steg",
+      "Att räkna steg",
+      "Att gå med ögonen stängda"
+    ],
+    "correct": 1,
+    "explanation": "Medveten gång handlar om att vara fullt närvarande i rörelsen och omgivningen."
+  },
+  {
+    "question": "Vad är skillnaden mellan meditation och mindfulness?",
+    "options": [
+      "De är helt lika",
+      "Mindfulness är ett sätt att vara uppmärksam, meditation är en praktik",
+      "Meditation är bättre",
+      "Det finns ingen skillnad"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness är ett tillstånd av uppmärksamhet, medan meditation är en praktik för att odla det."
+  },
+  {
+    "question": "Kan mindfulness hjälpa med koncentration?",
+    "options": [
+      "Nej",
+      "Ja, det tränar uppmärksamhetsmuskeln",
+      "Bara hos barn",
+      "Det försämrar koncentrationen"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness stärker förmågan till fokuserad uppmärksamhet över tid."
+  },
+  {
+    "question": "Vad menas med att låta tankar passera som moln?",
+    "options": [
+      "Att ignorera tankar",
+      "Att observera tankar utan att hålla fast vid dem",
+      "Att tänka på moln",
+      "Att stoppa tankarna"
+    ],
+    "correct": 1,
+    "explanation": "Metaforen illustrerar hur vi kan observera tankar utan att fastna i dem."
+  },
+  {
+    "question": "Varför är andningen viktig i mindfulness?",
+    "options": [
+      "Den är inte viktig",
+      "Andningen finns alltid tillgänglig som en förankringspunkt",
+      "Man måste andas rätt",
+      "Det handlar om syre"
+    ],
+    "correct": 1,
+    "explanation": "Andningen är en pålitlig förankringspunkt eftersom den alltid finns där i nuet."
+  },
+  {
+    "question": "Vad är STOPP-tekniken?",
+    "options": [
+      "Att sluta helt",
+      "Stanna, Ta ett andetag, Observera, Fortsätt",
+      "En teknik för nödsituationer",
+      "Att stoppa negativa tankar"
+    ],
+    "correct": 1,
+    "explanation": "STOPP är en enkel mindfulness-teknik: Stanna, Ta ett andetag, Observera och Fortsätt med medvetenhet."
+  },
+  {
+    "question": "Kan mindfulness utövas i samtal?",
+    "options": [
+      "Nej, bara ensam",
+      "Ja, genom medvetet lyssnande",
+      "Bara i terapi",
+      "Det är ohövligt"
+    ],
+    "correct": 1,
+    "explanation": "Medvetet lyssnande är mindfulness i praktiken – att vara fullt närvarande med den andra."
+  },
+  {
+    "question": "Vad händer i hjärnan under mindfulness?",
+    "options": [
+      "Ingenting",
+      "Aktiviteten i prefrontala cortex ökar",
+      "Hjärnan stänger av",
+      "Stress ökar"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness stärker områden i hjärnan som är kopplade till uppmärksamhet och känsloreglering."
+  },
+  {
+    "question": "Är mindfulness religiöst?",
+    "options": [
+      "Ja, det är buddhism",
+      "Nej, det är en sekulär praktik",
+      "Bara för troende",
+      "Det är emot religion"
+    ],
+    "correct": 1,
+    "explanation": "Modern mindfulness är en sekulär praktik som är tillgänglig för alla, oavsett tro."
+  },
+  {
+    "question": "Vad är lovingkindness-meditation?",
+    "options": [
+      "Romantisk meditation",
+      "Att sända varma önskningar till sig själv och andra",
+      "Att tänka på kärlek",
+      "En bön"
+    ],
+    "correct": 1,
+    "explanation": "Lovingkindness handlar om att odla vänlighet och omtanke om sig själv och andra."
+  },
+  {
+    "question": "Hur hanterar man obehag i mindfulness?",
+    "options": [
+      "Undvik det",
+      "Observera det med nyfikenhet",
+      "Avsluta omedelbart",
+      "Pressa igenom"
+    ],
+    "correct": 1,
+    "explanation": "I mindfulness möter vi obehag med acceptans och nyfikenhet i stället för motstånd."
+  },
+  {
+    "question": "Vad är 3-minuters andningspaus?",
+    "options": [
+      "Att hålla andan",
+      "En kort mindfulnessövning mitt på dagen",
+      "Att andas i 3 minuter",
+      "En sömnteknik"
+    ],
+    "correct": 1,
+    "explanation": "3-minuters andningspaus är en kort övning för att komma tillbaka till nuet mitt i vardagen."
+  },
+  {
+    "question": "Kan mindfulness göras med öppna ögon?",
+    "options": [
+      "Nej, alltid stängda",
+      "Ja, med en mjuk blick",
+      "Bara utomhus",
+      "Det är svårare"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan utövas med både öppna och stängda ögon – välj det som fungerar bäst."
+  },
+  {
+    "question": "Vad är medveten teknikanvändning?",
+    "options": [
+      "Att använda mer teknik",
+      "Att vara medveten om hur och när du använder teknik",
+      "Att undvika all teknik",
+      "Att vara snabb på mobilen"
+    ],
+    "correct": 1,
+    "explanation": "Medveten teknikanvändning handlar om medvetna val kring skärmtid och digitala vanor."
+  },
+  {
+    "question": "Varför kan mindfulness vara utmanande?",
+    "options": [
+      "Det är tråkigt",
+      "Sinnet är vant vid att vandra",
+      "Det är för lätt",
+      "Det tar för lång tid"
+    ],
+    "correct": 1,
+    "explanation": "Det kan vara utmanande eftersom sinnet naturligt vandrar, och det kräver tålamod att träna."
+  },
+  {
+    "question": "Vad är ett mindfulnessretreat?",
+    "options": [
+      "En semester",
+      "En längre period med intensiv praktik",
+      "Att fly från problem",
+      "En spabehandling"
+    ],
+    "correct": 1,
+    "explanation": "Ett retreat är en möjlighet till fördjupning i mindfulnesspraktik under flera dagar."
+  },
+  {
+    "question": "Kan mindfulness ersätta terapi?",
+    "options": [
+      "Ja, helt och hållet",
+      "Nej, men det kan vara ett komplement",
+      "Det är bättre än terapi",
+      "Terapi är onödigt"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness är ett värdefullt komplement, men ersätter inte professionell behandling vid behov."
+  },
+  {
+    "question": "Vad är kroppsmedvetenhet?",
+    "options": [
+      "Att tänka på kroppen",
+      "Att känna och lägga märke till kroppens signaler",
+      "Att träna",
+      "Att titta på kroppen"
+    ],
+    "correct": 1,
+    "explanation": "Kroppsmedvetenhet handlar om att vara uppmärksam på fysiska förnimmelser och signaler."
+  },
+  {
+    "question": "Hur kan mindfulness hjälpa vid ilska?",
+    "options": [
+      "Genom att undertrycka den",
+      "Genom att lägga märke till ilskan innan du reagerar",
+      "Genom att uttrycka den",
+      "Det hjälper inte vid ilska"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness ger dig utrymme att lägga märke till ilska och välja respons i stället för att reagera impulsivt."
+  },
+  {
+    "question": "Vad är medvetet arbete?",
+    "options": [
+      "Att jobba hårdare",
+      "Att vara närvarande i arbetsuppgifterna",
+      "Att multitaska",
+      "Att jobba snabbare"
+    ],
+    "correct": 1,
+    "explanation": "Medvetet arbete handlar om att ge full uppmärksamhet åt en uppgift i taget."
+  },
+  {
+    "question": "Varför är acceptans viktigt i mindfulness?",
+    "options": [
+      "För att ge upp",
+      "För att möta verkligheten som den är",
+      "Det är inte viktigt",
+      "För att undvika förändring"
+    ],
+    "correct": 1,
+    "explanation": "Acceptans handlar om att bekräfta verkligheten innan vi eventuellt väljer att förändra den."
+  },
+  {
+    "question": "Vad är en mindful paus?",
+    "options": [
+      "En lång paus",
+      "Ett kort ögonblick av medvetenhet i vardagen",
+      "Att ta semester",
+      "Att sova"
+    ],
+    "correct": 1,
+    "explanation": "En mindful paus är ett kort ögonblick där du stannar upp och är medvetet närvarande."
+  },
+  {
+    "question": "Kan mindfulness hjälpa vid ätstörningar?",
+    "options": [
+      "Nej",
+      "Ja, som en del av behandling",
+      "Det förvärrar det",
+      "Bara vid hetsätning"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness används ofta som en komponent i behandling av ätstörningar."
+  },
+  {
+    "question": "Vad är förankring?",
+    "options": [
+      "Att ligga på marken",
+      "Tekniker för att känna sig förankrad i nuet",
+      "Att plantera träd",
+      "Att vara utomhus"
+    ],
+    "correct": 1,
+    "explanation": "Förankring är tekniker som hjälper dig att känna dig förankrad och närvarande här och nu."
+  },
+  {
+    "question": "Hur påverkar mindfulness empati?",
+    "options": [
+      "Ingen effekt",
+      "Det kan öka empati och medkänsla",
+      "Det minskar empatin",
+      "Bara för terapeuter"
+    ],
+    "correct": 1,
+    "explanation": "Regelbunden mindfulnesspraktik kan stärka förmågan till empati och medkänsla."
+  },
+  {
+    "question": "Vad är 5-4-3-2-1-tekniken?",
+    "options": [
+      "En räkneövning",
+      "Att engagera alla sinnen för att vara närvarande",
+      "En matematikövning",
+      "Att räkna baklänges"
+    ],
+    "correct": 1,
+    "explanation": "5-4-3-2-1 använder alla fem sinnen för att förankra dig i nuet."
+  },
+  {
+    "question": "Kan mindfulness utövas i naturen?",
+    "options": [
+      "Nej, bara inomhus",
+      "Ja, naturen kan förstärka upplevelsen",
+      "Bara i skogen",
+      "Det är farligt"
+    ],
+    "correct": 1,
+    "explanation": "Natur och mindfulness passar fint ihop – naturen erbjuder många sensoriska förankringspunkter."
+  },
+  {
+    "question": "Vad är syftet med att märka tankar?",
+    "options": [
+      "Att kategorisera dem",
+      "Att skapa distans mellan dig och tankarna",
+      "Att döma dem",
+      "Att minnas dem"
+    ],
+    "correct": 1,
+    "explanation": "Att märka tankar (t.ex. \"det här är en oro\") skapar distans och perspektiv."
+  }
+]

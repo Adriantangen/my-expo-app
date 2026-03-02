@@ -1,0 +1,552 @@
+[
+  {
+    "question": "¿Qué es el mindfulness?",
+    "options": [
+      "Pensar en el futuro",
+      "Estar plenamente presente en el momento",
+      "Meditar durante horas",
+      "Vaciar completamente la mente"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness consiste en estar plenamente presente en el momento actual."
+  },
+  {
+    "question": "¿En qué se centra el mindfulness?",
+    "options": [
+      "El pasado",
+      "El presente",
+      "El futuro",
+      "Otras personas"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness se centra en el presente: lo que está ocurriendo justo ahora."
+  },
+  {
+    "question": "¿Es necesario quedarse sentado y quieto para practicar mindfulness?",
+    "options": [
+      "Sí, siempre",
+      "No, se puede practicar en cualquier actividad",
+      "Solo por la mañana",
+      "Solo por la noche"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness puede practicarse en cualquier actividad: comer, caminar, conversar, etc."
+  },
+  {
+    "question": "¿Cuál es un ejercicio sencillo de mindfulness?",
+    "options": [
+      "Planificar el día",
+      "Centrarse en la respiración",
+      "Ver la televisión",
+      "Mirar el móvil"
+    ],
+    "correct": 1,
+    "explanation": "Centrarse en la respiración es un ejercicio de mindfulness básico y eficaz."
+  },
+  {
+    "question": "¿Cómo puede ayudar el mindfulness con el estrés?",
+    "options": [
+      "Evitando los problemas",
+      "Calmando el sistema nervioso",
+      "Ignorando las emociones",
+      "Trabajando más"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness activa el sistema nervioso parasimpático, que calma el cuerpo."
+  },
+  {
+    "question": "¿Qué significa observar los pensamientos sin juzgarlos?",
+    "options": [
+      "Detener todos los pensamientos",
+      "Darse cuenta de los pensamientos sin evaluarlos",
+      "Pensar solo pensamientos positivos",
+      "Ignorar los pensamientos negativos"
+    ],
+    "correct": 1,
+    "explanation": "La observación sin juicio significa notar los pensamientos sin clasificarlos como buenos o malos."
+  },
+  {
+    "question": "¿Cuánto tiempo dura un ejercicio de mindfulness?",
+    "options": [
+      "Al menos 1 hora",
+      "Desde unos segundos hasta horas",
+      "Exactamente 20 minutos",
+      "Todo el día"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness puede practicarse desde unos segundos hasta sesiones más largas."
+  },
+  {
+    "question": "¿Qué es el escaneo corporal?",
+    "options": [
+      "Una prueba médica",
+      "Recorrer el cuerpo con la atención",
+      "Un ejercicio físico",
+      "Contar calorías"
+    ],
+    "correct": 1,
+    "explanation": "El escaneo corporal es un ejercicio de mindfulness en el que diriges la atención de forma sistemática por el cuerpo."
+  },
+  {
+    "question": "¿Puede el mindfulness ayudar con el sueño?",
+    "options": [
+      "No",
+      "Sí, puede calmar la mente antes de acostarse",
+      "Solo por la noche",
+      "Te mantiene despierto"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness puede ayudar a calmar la mente y facilitar conciliar el sueño."
+  },
+  {
+    "question": "¿Qué es la alimentación consciente?",
+    "options": [
+      "Comer rápido",
+      "Comer despacio y con plena atención",
+      "Contar calorías",
+      "Comer mientras se ve la televisión"
+    ],
+    "correct": 1,
+    "explanation": "La alimentación consciente consiste en estar plenamente presente mientras se come."
+  },
+  {
+    "question": "¿Por qué se dispersan los pensamientos durante la meditación?",
+    "options": [
+      "Porque lo estás haciendo mal",
+      "Es completamente natural para el cerebro",
+      "No estás lo suficientemente concentrado",
+      "Deberías dejarlo"
+    ],
+    "correct": 1,
+    "explanation": "Es totalmente natural que la mente se disperse; el ejercicio consiste en notarlo y volver."
+  },
+  {
+    "question": "¿Cuál es el propósito de centrarse en la respiración?",
+    "options": [
+      "Respirar más rápido",
+      "Anclar la atención en el presente",
+      "Contener la respiración",
+      "Hiperventilar"
+    ],
+    "correct": 1,
+    "explanation": "La respiración funciona como un ancla que mantiene la atención en el presente."
+  },
+  {
+    "question": "¿El mindfulness es lo mismo que relajarse?",
+    "options": [
+      "Sí, es exactamente lo mismo",
+      "No, pero la relajación puede ser un efecto secundario",
+      "El mindfulness es más exigente",
+      "Relajarse es mejor"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness trata de la conciencia, no de la relajación, aunque relajarse suele ser un beneficio añadido."
+  },
+  {
+    "question": "¿Cómo puede influir el mindfulness en las emociones?",
+    "options": [
+      "Elimina todas las emociones",
+      "Te ayuda a observar las emociones sin reaccionar de forma impulsiva",
+      "Intensifica las emociones negativas",
+      "No tiene ningún efecto"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness te da espacio para observar las emociones antes de elegir cómo responder."
+  },
+  {
+    "question": "¿Qué es el modo automático?",
+    "options": [
+      "Una técnica de meditación",
+      "Hacer cosas sin ser consciente de ello",
+      "Una forma de mindfulness",
+      "Una técnica de sueño"
+    ],
+    "correct": 1,
+    "explanation": "El modo automático es cuando hacemos cosas de manera automática sin estar conscientemente presentes."
+  },
+  {
+    "question": "¿Por qué es importante la práctica regular?",
+    "options": [
+      "No es importante",
+      "Construye nuevas conexiones neuronales en el cerebro",
+      "Solo necesitas hacerlo una vez",
+      "Es una pérdida de tiempo"
+    ],
+    "correct": 1,
+    "explanation": "La práctica regular fortalece la capacidad del cerebro para la atención y la presencia."
+  },
+  {
+    "question": "¿Pueden los niños aprender mindfulness?",
+    "options": [
+      "No, son demasiado pequeños",
+      "Sí, se puede adaptar a todas las edades",
+      "Solo los adolescentes",
+      "Solo los adultos"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness puede adaptarse y aprenderse a cualquier edad."
+  },
+  {
+    "question": "¿Qué significa ser no reactivo?",
+    "options": [
+      "No importarte",
+      "Elegir la respuesta en lugar de reaccionar automáticamente",
+      "Ignorarlo todo",
+      "No reaccionar nunca"
+    ],
+    "correct": 1,
+    "explanation": "La no reactividad significa tener un instante para elegir la respuesta en lugar de reaccionar automáticamente."
+  },
+  {
+    "question": "¿Cómo puede ayudar el mindfulness con la preocupación?",
+    "options": [
+      "Preocupándote más",
+      "Volviendo a llevar el foco al presente",
+      "Ignorando los problemas",
+      "No ayuda"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness ayuda al devolver la atención desde las preocupaciones al momento presente."
+  },
+  {
+    "question": "¿Cuál es un buen comienzo para una práctica de mindfulness?",
+    "options": [
+      "1 hora al día",
+      "Unos minutos al día",
+      "Solo los domingos",
+      "Solo cuando estás estresado"
+    ],
+    "correct": 1,
+    "explanation": "Empezar con unos minutos al día es una forma sostenible de construir una práctica."
+  },
+  {
+    "question": "¿Qué es la mente de principiante en mindfulness?",
+    "options": [
+      "Ser tonto",
+      "Abordar las experiencias con apertura, como un principiante",
+      "Olvidar todo lo que sabes",
+      "Empezar de nuevo"
+    ],
+    "correct": 1,
+    "explanation": "La mente de principiante consiste en afrontar cada experiencia con curiosidad y apertura."
+  },
+  {
+    "question": "¿Cómo puede ayudar el mindfulness con el dolor?",
+    "options": [
+      "Elimina el dolor",
+      "Cambia la relación con el dolor",
+      "No tiene ningún efecto",
+      "Aumenta el dolor"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness puede ayudarte a relacionarte de otra manera con el dolor, lo que puede reducir el sufrimiento."
+  },
+  {
+    "question": "¿Qué es caminar con atención plena?",
+    "options": [
+      "Caminar rápido",
+      "Ser consciente de cada paso",
+      "Contar pasos",
+      "Caminar con los ojos cerrados"
+    ],
+    "correct": 1,
+    "explanation": "Caminar con atención plena consiste en estar plenamente presente en el movimiento y en el entorno."
+  },
+  {
+    "question": "¿Cuál es la diferencia entre meditación y mindfulness?",
+    "options": [
+      "Son exactamente lo mismo",
+      "El mindfulness es un tipo de atención; la meditación es una práctica",
+      "La meditación es mejor",
+      "No hay diferencia"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness es un estado de atención, mientras que la meditación es una práctica para cultivarlo."
+  },
+  {
+    "question": "¿Puede el mindfulness ayudar con la concentración?",
+    "options": [
+      "No",
+      "Sí, entrena el músculo de la atención",
+      "Solo en niños",
+      "Debilita la concentración"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness fortalece con el tiempo la capacidad de mantener una atención focalizada."
+  },
+  {
+    "question": "¿Qué significa dejar pasar los pensamientos como nubes?",
+    "options": [
+      "Ignorar los pensamientos",
+      "Observar los pensamientos sin aferrarse a ellos",
+      "Pensar en nubes",
+      "Detener los pensamientos"
+    ],
+    "correct": 1,
+    "explanation": "La metáfora ilustra cómo podemos observar los pensamientos sin quedar atrapados por ellos."
+  },
+  {
+    "question": "¿Por qué es importante la respiración en mindfulness?",
+    "options": [
+      "No es importante",
+      "La respiración siempre está disponible como punto de anclaje",
+      "Hay que respirar correctamente",
+      "Se trata de oxígeno"
+    ],
+    "correct": 1,
+    "explanation": "La respiración es un punto de anclaje fiable porque siempre está presente en el momento actual."
+  },
+  {
+    "question": "¿Qué es la técnica STOP?",
+    "options": [
+      "Dejarlo por completo",
+      "Detente, Toma una respiración, Observa, Prosigue",
+      "Una técnica de emergencia",
+      "Detener los pensamientos negativos"
+    ],
+    "correct": 1,
+    "explanation": "STOP es una técnica sencilla de mindfulness: Detente, Toma una respiración, Observa y Prosigue con conciencia."
+  },
+  {
+    "question": "¿Se puede practicar mindfulness en una conversación?",
+    "options": [
+      "No, solo a solas",
+      "Sí, mediante la escucha atenta",
+      "Solo en terapia",
+      "Es de mala educación"
+    ],
+    "correct": 1,
+    "explanation": "La escucha atenta es mindfulness en práctica: estar plenamente presente con la otra persona."
+  },
+  {
+    "question": "¿Qué ocurre en el cerebro durante el mindfulness?",
+    "options": [
+      "Nada",
+      "Aumenta la actividad en la corteza prefrontal",
+      "El cerebro se apaga",
+      "Aumenta el estrés"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness fortalece áreas del cerebro relacionadas con la atención y la regulación emocional."
+  },
+  {
+    "question": "¿El mindfulness es religioso?",
+    "options": [
+      "Sí, es budismo",
+      "No, es una práctica secular",
+      "Solo para creyentes",
+      "Está en contra de la religión"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness moderno es una práctica secular accesible para todas las personas, independientemente de sus creencias."
+  },
+  {
+    "question": "¿Qué es la meditación de amor bondadoso (lovingkindness)?",
+    "options": [
+      "Meditación romántica",
+      "Enviar deseos cálidos a uno mismo y a los demás",
+      "Pensar en el amor",
+      "Una oración"
+    ],
+    "correct": 1,
+    "explanation": "La práctica de amor bondadoso consiste en cultivar la amabilidad y el cuidado hacia uno mismo y hacia los demás."
+  },
+  {
+    "question": "¿Cómo se maneja el malestar en mindfulness?",
+    "options": [
+      "Evitarlo",
+      "Observarlo con curiosidad",
+      "Parar de inmediato",
+      "Aguantar a la fuerza"
+    ],
+    "correct": 1,
+    "explanation": "En mindfulness, nos acercamos al malestar con aceptación y curiosidad, en lugar de resistencia."
+  },
+  {
+    "question": "¿Qué es la pausa de respiración de 3 minutos?",
+    "options": [
+      "Aguantar la respiración",
+      "Un ejercicio breve de mindfulness a mitad del día",
+      "Respirar durante 3 minutos",
+      "Una técnica para dormir"
+    ],
+    "correct": 1,
+    "explanation": "La pausa de respiración de 3 minutos es un ejercicio breve para volver al presente en medio de la vida cotidiana."
+  },
+  {
+    "question": "¿Se puede practicar mindfulness con los ojos abiertos?",
+    "options": [
+      "No, siempre cerrados",
+      "Sí, con una mirada suave",
+      "Solo al aire libre",
+      "Es más difícil"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness puede practicarse con los ojos abiertos o cerrados; elige lo que te funcione mejor."
+  },
+  {
+    "question": "¿Qué es el uso consciente de la tecnología?",
+    "options": [
+      "Usar más tecnología",
+      "Ser consciente de cómo y cuándo usas la tecnología",
+      "Evitar toda la tecnología",
+      "Ser rápido con el móvil"
+    ],
+    "correct": 1,
+    "explanation": "El uso consciente de la tecnología consiste en tomar decisiones conscientes sobre el tiempo de pantalla y los hábitos digitales."
+  },
+  {
+    "question": "¿Por qué el mindfulness puede ser un desafío?",
+    "options": [
+      "Es aburrido",
+      "La mente está acostumbrada a dispersarse",
+      "Es demasiado fácil",
+      "Toma demasiado tiempo"
+    ],
+    "correct": 1,
+    "explanation": "Puede ser un desafío porque la mente tiende de forma natural a dispersarse, y entrenarla requiere paciencia."
+  },
+  {
+    "question": "¿Qué es un retiro de mindfulness?",
+    "options": [
+      "Unas vacaciones",
+      "Un periodo más largo de práctica intensiva",
+      "Huir de los problemas",
+      "Un tratamiento de spa"
+    ],
+    "correct": 1,
+    "explanation": "Un retiro es una oportunidad para profundizar en la práctica de mindfulness durante varios días."
+  },
+  {
+    "question": "¿Puede el mindfulness sustituir a la terapia?",
+    "options": [
+      "Sí, por completo",
+      "No, pero puede ser un complemento",
+      "Es mejor que la terapia",
+      "La terapia es innecesaria"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness es un complemento valioso, pero no sustituye el tratamiento profesional cuando se necesita."
+  },
+  {
+    "question": "¿Qué es la conciencia corporal?",
+    "options": [
+      "Pensar en el cuerpo",
+      "Sentir y notar las señales del cuerpo",
+      "Hacer ejercicio",
+      "Mirar el cuerpo"
+    ],
+    "correct": 1,
+    "explanation": "La conciencia corporal consiste en prestar atención a las sensaciones físicas y a las señales del cuerpo."
+  },
+  {
+    "question": "¿Cómo puede ayudar el mindfulness con la ira?",
+    "options": [
+      "Reprimiéndola",
+      "Dándote cuenta de la ira antes de reaccionar",
+      "Expresándola",
+      "No ayuda con la ira"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness te da espacio para notar la ira y elegir una respuesta, en lugar de reaccionar de forma impulsiva."
+  },
+  {
+    "question": "¿Qué es el trabajo consciente?",
+    "options": [
+      "Trabajar más duro",
+      "Estar presente en las tareas laborales",
+      "Hacer varias cosas a la vez",
+      "Trabajar más rápido"
+    ],
+    "correct": 1,
+    "explanation": "El trabajo consciente consiste en dedicar plena atención a una sola tarea a la vez."
+  },
+  {
+    "question": "¿Por qué es importante la aceptación en mindfulness?",
+    "options": [
+      "Para rendirse",
+      "Para afrontar la realidad tal como es",
+      "No es importante",
+      "Para evitar el cambio"
+    ],
+    "correct": 1,
+    "explanation": "La aceptación consiste en reconocer la realidad antes de decidir, si procede, cambiarla."
+  },
+  {
+    "question": "¿Qué es una pausa consciente?",
+    "options": [
+      "Una pausa larga",
+      "Un breve momento de conciencia en la vida cotidiana",
+      "Tomarse vacaciones",
+      "Dormir"
+    ],
+    "correct": 1,
+    "explanation": "Una pausa consciente es un breve momento en el que te detienes y estás conscientemente presente."
+  },
+  {
+    "question": "¿Puede el mindfulness ayudar con los trastornos de la conducta alimentaria?",
+    "options": [
+      "No",
+      "Sí, como parte del tratamiento",
+      "Lo empeora",
+      "Solo con el atracón"
+    ],
+    "correct": 1,
+    "explanation": "El mindfulness se utiliza a menudo como un componente en el tratamiento de los trastornos de la conducta alimentaria."
+  },
+  {
+    "question": "¿Qué es el enraizamiento?",
+    "options": [
+      "Tumbarse en el suelo",
+      "Técnicas para sentirte anclado en el presente",
+      "Plantar árboles",
+      "Estar al aire libre"
+    ],
+    "correct": 1,
+    "explanation": "El enraizamiento son técnicas que te ayudan a sentirte anclado y presente aquí y ahora."
+  },
+  {
+    "question": "¿Cómo influye el mindfulness en la empatía?",
+    "options": [
+      "No tiene ningún efecto",
+      "Puede aumentar la empatía y la compasión",
+      "Reduce la empatía",
+      "Solo para terapeutas"
+    ],
+    "correct": 1,
+    "explanation": "La práctica regular de mindfulness puede fortalecer la capacidad de empatía y compasión."
+  },
+  {
+    "question": "¿Qué es la técnica 5-4-3-2-1?",
+    "options": [
+      "Un ejercicio de contar",
+      "Involucrar todos los sentidos para estar presente",
+      "Un ejercicio de matemáticas",
+      "Contar hacia atrás"
+    ],
+    "correct": 1,
+    "explanation": "La técnica 5-4-3-2-1 utiliza los cinco sentidos para anclarte al momento presente."
+  },
+  {
+    "question": "¿Se puede practicar mindfulness en la naturaleza?",
+    "options": [
+      "No, solo en interiores",
+      "Sí, la naturaleza puede intensificar la experiencia",
+      "Solo en el bosque",
+      "Es peligroso"
+    ],
+    "correct": 1,
+    "explanation": "La naturaleza y el mindfulness combinan muy bien: la naturaleza ofrece muchos anclajes sensoriales."
+  },
+  {
+    "question": "¿Cuál es el propósito de etiquetar los pensamientos?",
+    "options": [
+      "Clasificarlos",
+      "Crear distancia entre tú y los pensamientos",
+      "Juzgarlos",
+      "Recordarlos"
+    ],
+    "correct": 1,
+    "explanation": "Etiquetar los pensamientos (p. ej., \"esto es una preocupación\") crea distancia y perspectiva."
+  }
+]

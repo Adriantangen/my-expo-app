@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Wat is stress?",
+    "options": [
+      "Alleen negatief",
+      "De reactie van het lichaam op uitdagingen",
+      "Een ziekte",
+      "Luiheid"
+    ],
+    "correct": 1,
+    "explanation": "Stress is de natuurlijke reactie van het lichaam op uitdagingen en eisen."
+  },
+  {
+    "question": "Bestaat er positieve stress?",
+    "options": [
+      "Nee, stress is altijd negatief",
+      "Ja, eustress kan motiverend zijn",
+      "Alleen voor topsporters",
+      "Stress is nooit goed"
+    ],
+    "correct": 1,
+    "explanation": "Eustress is positieve stress die kan motiveren en prestaties kan verbeteren."
+  },
+  {
+    "question": "Wat is chronische stress?",
+    "options": [
+      "Kortdurende stress",
+      "Langdurige, aanhoudende stress",
+      "Stress alleen op het werk",
+      "Geen stress"
+    ],
+    "correct": 1,
+    "explanation": "Chronische stress is langdurige stress die langere tijd aanhoudt."
+  },
+  {
+    "question": "Hoe beïnvloedt stress het lichaam?",
+    "options": [
+      "Helemaal niet",
+      "Kan invloed hebben op gezondheid, slaap en het immuunsysteem",
+      "Alleen positief",
+      "Alleen mentaal"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan het hele lichaam beïnvloeden, waaronder slaap, het immuunsysteem en de algemene gezondheid."
+  },
+  {
+    "question": "Wat is de vecht-of-vluchtreactie?",
+    "options": [
+      "Een trainingsmethode",
+      "De acute stressreactie van het lichaam",
+      "Een mentale oefening",
+      "Een ziekte"
+    ],
+    "correct": 1,
+    "explanation": "De vecht-of-vluchtreactie is de automatische reactie van het lichaam op een waargenomen gevaar."
+  },
+  {
+    "question": "Kan stress het geheugen beïnvloeden?",
+    "options": [
+      "Nee",
+      "Ja, langdurige stress kan het geheugen verzwakken",
+      "Alleen positief",
+      "Stress verbetert altijd het geheugen"
+    ],
+    "correct": 1,
+    "explanation": "Langdurige stress kan het geheugen en de concentratie negatief beïnvloeden."
+  },
+  {
+    "question": "Wat zijn stresshormonen?",
+    "options": [
+      "Vitamines",
+      "Hormonen zoals cortisol en adrenaline die vrijkomen bij stress",
+      "Voedingssupplementen",
+      "Medicijnen"
+    ],
+    "correct": 1,
+    "explanation": "Stresshormonen zoals cortisol en adrenaline komen vrij als onderdeel van de stressreactie."
+  },
+  {
+    "question": "Hoe kun je stress verminderen?",
+    "options": [
+      "Het negeren",
+      "Ontspanningsoefeningen, lichaamsbeweging, goede slaap",
+      "Meer werken",
+      "Je isoleren"
+    ],
+    "correct": 1,
+    "explanation": "Ontspanningsoefeningen, lichaamsbeweging en goede slaap kunnen allemaal helpen om stress te verminderen."
+  },
+  {
+    "question": "Zijn pauzes belangrijk voor stressmanagement?",
+    "options": [
+      "Nee, dat is tijdverspilling",
+      "Ja, pauzes zijn essentieel om een burn-out te voorkomen",
+      "Alleen in het weekend",
+      "Pauzes verhogen stress"
+    ],
+    "correct": 1,
+    "explanation": "Regelmatige pauzes zijn belangrijk om een burn-out te voorkomen en stress te hanteren."
+  },
+  {
+    "question": "Wat is een burn-out?",
+    "options": [
+      "Gewone vermoeidheid",
+      "Een toestand van chronische stress en uitputting",
+      "Alleen lichamelijke vermoeidheid",
+      "Een mythe"
+    ],
+    "correct": 1,
+    "explanation": "Een burn-out is een toestand van chronische stress die leidt tot lichamelijke en mentale uitputting."
+  },
+  {
+    "question": "Hoe beïnvloedt stress de slaap?",
+    "options": [
+      "Verbetert de slaap",
+      "Kan de slaapkwaliteit en het inslapen verstoren",
+      "Geen effect",
+      "Alleen positief"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan het moeilijker maken om in slaap te vallen en de slaapkwaliteit verminderen."
+  },
+  {
+    "question": "Wat is mindfulness bij stressmanagement?",
+    "options": [
+      "Niet denken",
+      "Aanwezig zijn in het moment zonder te oordelen",
+      "Hypnose",
+      "Stress negeren"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness is bewust aanwezig zijn in het moment, wat stress kan verminderen."
+  },
+  {
+    "question": "Kan lichamelijke activiteit stress verminderen?",
+    "options": [
+      "Nee",
+      "Ja, beweging maakt endorfines vrij die de stemming verbeteren",
+      "Alleen voor atleten",
+      "Het verhoogt stress"
+    ],
+    "correct": 1,
+    "explanation": "Lichamelijke activiteit maakt endorfines vrij en kan zeer effectief zijn om stress te verminderen."
+  },
+  {
+    "question": "Wat is acute stress?",
+    "options": [
+      "Langdurige stress",
+      "Een kortdurende stressreactie op onmiddellijke uitdagingen",
+      "Een ziekte",
+      "Een chronische aandoening"
+    ],
+    "correct": 1,
+    "explanation": "Acute stress is de onmiddellijke, kortdurende reactie van het lichaam op een uitdaging."
+  },
+  {
+    "question": "Hoe beïnvloedt stress het immuunsysteem?",
+    "options": [
+      "Versterkt het altijd",
+      "Langdurige stress kan het immuunsysteem verzwakken",
+      "Geen effect",
+      "Alleen positief"
+    ],
+    "correct": 1,
+    "explanation": "Chronische stress kan het immuunsysteem verzwakken en je vatbaarder maken voor ziekte."
+  },
+  {
+    "question": "Wat is stressgerelateerde hoofdpijn?",
+    "options": [
+      "Altijd migraine",
+      "Hoofdpijn die door stress wordt veroorzaakt of verergerd",
+      "Een mythe",
+      "Zeldzaam"
+    ],
+    "correct": 1,
+    "explanation": "Spanningshoofdpijn wordt vaak in verband gebracht met stress en spierspanning."
+  },
+  {
+    "question": "Waarom is slaap belangrijk voor stressmanagement?",
+    "options": [
+      "Het is niet belangrijk",
+      "Goede slaap helpt lichaam en geest te herstellen",
+      "Alleen voor kinderen",
+      "Slaap verhoogt stress"
+    ],
+    "correct": 1,
+    "explanation": "Voldoende slaap is essentieel zodat het lichaam stress kan hanteren."
+  },
+  {
+    "question": "Wat zijn ontspanningstechnieken?",
+    "options": [
+      "Meer slapen",
+      "Methoden zoals ademhalingsoefeningen en meditatie om tot rust te komen",
+      "Alleen yoga",
+      "Problemen negeren"
+    ],
+    "correct": 1,
+    "explanation": "Ontspanningstechnieken zoals diep ademhalen en meditatie activeren de ontspanningsreactie van het lichaam."
+  },
+  {
+    "question": "Hoe beïnvloedt voeding stress?",
+    "options": [
+      "Geen verband",
+      "Gezonde voeding kan het lichaam ondersteunen bij stress",
+      "Alleen voor gewichtsverlies",
+      "Voeding is irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Een gezond voedingspatroon geeft het lichaam de voedingsstoffen die het nodig heeft om met stress om te gaan."
+  },
+  {
+    "question": "Wat is het belang van sociale steun bij stress?",
+    "options": [
+      "Niet belangrijk",
+      "Vrienden en familie kunnen emotionele steun bieden",
+      "Je moet het zelf kunnen",
+      "Sociaal contact verhoogt stress"
+    ],
+    "correct": 1,
+    "explanation": "Sociale steun kan helpen om de negatieve effecten van stress te dempen."
+  },
+  {
+    "question": "Kan stress leiden tot spierspanning?",
+    "options": [
+      "Nee",
+      "Ja, stress kan gespannen spieren veroorzaken",
+      "Alleen tijdens het sporten",
+      "Zelden"
+    ],
+    "correct": 1,
+    "explanation": "Stress leidt vaak tot meer spierspanning, vooral in nek en schouders."
+  },
+  {
+    "question": "Wat is werkgerelateerde stress?",
+    "options": [
+      "Een mythe",
+      "Stress veroorzaakt door werkdruk en de werkomgeving",
+      "Alleen voor leidinggevenden",
+      "Geen echte stress"
+    ],
+    "correct": 1,
+    "explanation": "Werkgerelateerde stress komt voort uit factoren zoals werklast, deadlines en conflicten."
+  },
+  {
+    "question": "Hoe kan grenzen stellen helpen bij stress?",
+    "options": [
+      "Het helpt niet",
+      "Duidelijke grenzen beschermen je tijd en energie",
+      "Grenzen zijn onbeleefd",
+      "Alleen voor moeilijke mensen"
+    ],
+    "correct": 1,
+    "explanation": "Gezonde grenzen stellen helpt overbelasting en stress te voorkomen."
+  },
+  {
+    "question": "Wat is timemanagement in relatie tot stress?",
+    "options": [
+      "Voortdurend werken",
+      "Effectief plannen om tijdsdruk te verminderen",
+      "Niet belangrijk",
+      "Alleen voor drukke mensen"
+    ],
+    "correct": 1,
+    "explanation": "Goed timemanagement kan stress verminderen die voortkomt uit tijdgebrek en deadlines."
+  },
+  {
+    "question": "Kan stress de spijsvertering beïnvloeden?",
+    "options": [
+      "Nee",
+      "Ja, stress kan maag- en darmklachten geven",
+      "Alleen bij voedselallergie",
+      "Zelden"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan het spijsverteringsstelsel beïnvloeden en tot maag- en darmklachten leiden."
+  },
+  {
+    "question": "Wat is een stressdagboek?",
+    "options": [
+      "Een roman over stress",
+      "Stressprikkels en reacties noteren",
+      "Alleen voor therapeuten",
+      "Een mythe"
+    ],
+    "correct": 1,
+    "explanation": "Een stressdagboek kan je helpen patronen en triggers te herkennen."
+  },
+  {
+    "question": "Waarom zijn ademhalingsoefeningen effectief tegen stress?",
+    "options": [
+      "Ze zijn niet effectief",
+      "Ze activeren de ontspanningsrespons",
+      "Alleen placebo",
+      "Te eenvoudig om te werken"
+    ],
+    "correct": 1,
+    "explanation": "Diepe ademhalingsoefeningen activeren het parasympathische zenuwstelsel en verminderen stress."
+  },
+  {
+    "question": "Wat is het verschil tussen stress en angst?",
+    "options": [
+      "Geen verschil",
+      "Stress wordt vaak uitgelokt door externe factoren, angst kan van binnenuit komen",
+      "Het is hetzelfde",
+      "Angst is altijd erger"
+    ],
+    "correct": 1,
+    "explanation": "Stress is vaak een reactie op externe factoren, terwijl angst kan aanhouden zonder duidelijke oorzaak."
+  },
+  {
+    "question": "Kunnen creatieve activiteiten stress verminderen?",
+    "options": [
+      "Nee",
+      "Ja, kunst en muziek kunnen ontspannend zijn",
+      "Alleen voor kunstenaars",
+      "Ze verhogen stress"
+    ],
+    "correct": 1,
+    "explanation": "Creatieve activiteiten kunnen een mentale pauze geven en stressniveaus verlagen."
+  },
+  {
+    "question": "Wat is zelfzorg bij stressmanagement?",
+    "options": [
+      "Egoïsme",
+      "Voor je eigen behoeften zorgen om veerkracht op te bouwen",
+      "Niet belangrijk",
+      "Tijdverspilling"
+    ],
+    "correct": 1,
+    "explanation": "Zelfzorg houdt in dat je je eigen gezondheid en welzijn prioriteit geeft om beter met stress om te gaan."
+  },
+  {
+    "question": "Hoe beïnvloedt stress de hartgezondheid?",
+    "options": [
+      "Geen effect",
+      "Chronische stress kan het risico op hartproblemen verhogen",
+      "Alleen positief",
+      "Alleen bij bestaande hartziekte"
+    ],
+    "correct": 1,
+    "explanation": "Langdurige stress kan bijdragen aan hoge bloeddruk en andere hart- en vaatproblemen."
+  },
+  {
+    "question": "Wat is progressieve spierontspanning?",
+    "options": [
+      "Intensieve training",
+      "Bewust spiergroepen aanspannen en ontspannen",
+      "Massage",
+      "Yoga"
+    ],
+    "correct": 1,
+    "explanation": "Progressieve spierontspanning houdt in dat je systematisch spieren aanspant en ontspant om spanning te verminderen."
+  },
+  {
+    "question": "Kan de natuur stress verminderen?",
+    "options": [
+      "Nee",
+      "Ja, tijd in de natuur kan stressniveaus verlagen",
+      "Alleen voor buitenmensen",
+      "De natuur is stressvol"
+    ],
+    "correct": 1,
+    "explanation": "Onderzoek laat zien dat tijd in de natuur cortisol kan verlagen en de stemming kan verbeteren."
+  },
+  {
+    "question": "Wat is cognitieve herstructurering bij stress?",
+    "options": [
+      "Stress negeren",
+      "Veranderen hoe je denkt over stressvolle situaties",
+      "Hersenoperatie",
+      "Medicatie"
+    ],
+    "correct": 1,
+    "explanation": "Cognitieve herstructurering gaat over het herkennen en veranderen van negatieve denkpatronen over stress."
+  },
+  {
+    "question": "Hoe beïnvloedt cafeïne stress?",
+    "options": [
+      "Vermindert stress altijd",
+      "Te veel cafeïne kan angst en stress verhogen",
+      "Geen effect",
+      "Alleen positief"
+    ],
+    "correct": 1,
+    "explanation": "Overmatige cafeïne-inname kan stressklachten en slaapproblemen verergeren."
+  },
+  {
+    "question": "Wat is de rol van humor bij stressmanagement?",
+    "options": [
+      "Niet serieus genoeg",
+      "Lachen kan stresshormonen verminderen",
+      "Ongepast bij stress",
+      "Geen effect"
+    ],
+    "correct": 1,
+    "explanation": "Humor en lachen kunnen daadwerkelijk stresshormonen verlagen en de stemming verbeteren."
+  },
+  {
+    "question": "Kan meditatie helpen tegen stress?",
+    "options": [
+      "Nee",
+      "Ja, regelmatig mediteren kan stress verminderen",
+      "Alleen voor religieuzen",
+      "Het is te moeilijk"
+    ],
+    "correct": 1,
+    "explanation": "Onderzoek laat zien dat regelmatig mediteren stress kan verminderen en de mentale gezondheid kan verbeteren."
+  },
+  {
+    "question": "Wat is stressveerkracht?",
+    "options": [
+      "Geen stress voelen",
+      "Het vermogen om je aan te passen en te herstellen na stress",
+      "Problemen negeren",
+      "Een aangeboren eigenschap"
+    ],
+    "correct": 1,
+    "explanation": "Stressveerkracht is het vermogen om met stress om te gaan en te herstellen na moeilijke situaties."
+  },
+  {
+    "question": "Hoe beïnvloedt schermtijd stress?",
+    "options": [
+      "Vermindert stress altijd",
+      "Te veel kan stress verhogen en de slaap beïnvloeden",
+      "Geen effect",
+      "Alleen maar goed"
+    ],
+    "correct": 1,
+    "explanation": "Overmatige schermtijd, vooral voor het slapengaan, kan stress verhogen en de slaap verstoren."
+  },
+  {
+    "question": "Wat is het belang van vrijetijdsactiviteiten voor stress?",
+    "options": [
+      "Tijdverspilling",
+      "Hobby's geven een mentale pauze en plezier",
+      "Alleen voor kinderen",
+      "Verhoogt stress"
+    ],
+    "correct": 1,
+    "explanation": "Vrijetijdsactiviteiten en hobby's bieden een belangrijke pauze van de dagelijkse stress."
+  },
+  {
+    "question": "Kan journaling helpen bij stress?",
+    "options": [
+      "Nee",
+      "Ja, schrijven kan helpen om gevoelens te verwerken",
+      "Alleen voor schrijvers",
+      "Het verhoogt stress"
+    ],
+    "correct": 1,
+    "explanation": "Journaling kan helpen om stressvolle ervaringen en gevoelens te verwerken."
+  },
+  {
+    "question": "Wat zijn fysiologische tekenen van stress?",
+    "options": [
+      "Geen",
+      "Verhoogde hartslag, zweten, een gespannen lichaam",
+      "Alleen vermoeidheid",
+      "Alleen positieve tekenen"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan zich lichamelijk uiten via een verhoogde hartslag, zweten en spierspanning."
+  },
+  {
+    "question": "Hoe kan positief denken stress beïnvloeden?",
+    "options": [
+      "Geen effect",
+      "Kan helpen om situaties in een beter perspectief te zien",
+      "Is naïef",
+      "Verhoogt stress"
+    ],
+    "correct": 1,
+    "explanation": "Positief denken kan helpen om uitdagingen met meer optimisme te benaderen en stress te verminderen."
+  },
+  {
+    "question": "Wat zijn rolconflicten als stressor?",
+    "options": [
+      "Niet stressvol",
+      "Tegenstrijdige verwachtingen vanuit verschillende rollen kunnen stress veroorzaken",
+      "Alleen voor leidinggevenden",
+      "Een mythe"
+    ],
+    "correct": 1,
+    "explanation": "Wanneer eisen uit verschillende rollen (werk, gezin, enz.) met elkaar botsen, kan dat tot stress leiden."
+  },
+  {
+    "question": "Kan alcohol helpen bij stress?",
+    "options": [
+      "Ja, altijd",
+      "Nee, het geeft alleen kortdurende verlichting en kan problemen verergeren",
+      "Ja, in matige hoeveelheden",
+      "Geen effect"
+    ],
+    "correct": 1,
+    "explanation": "Alcohol kan tijdelijk verlichting geven, maar verergert stress vaak op de lange termijn."
+  },
+  {
+    "question": "Wat is stressinoculatie?",
+    "options": [
+      "Een vaccin",
+      "Training in het omgaan met stress via gecontroleerde blootstelling",
+      "Medicatie",
+      "Stress vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Stressinoculatie is een psychologische techniek waarbij je oefent met het hanteren van stress in een veilige omgeving."
+  },
+  {
+    "question": "Hoe beïnvloedt stress het besluitvormingsvermogen?",
+    "options": [
+      "Verbetert het altijd",
+      "Hoge stress kan het vermogen om goede beslissingen te nemen verminderen",
+      "Geen effect",
+      "Alleen positief"
+    ],
+    "correct": 1,
+    "explanation": "Bij hoge stress kan het moeilijker zijn om helder te denken en goede beslissingen te nemen."
+  },
+  {
+    "question": "Wat is het verband tussen stress en gewicht?",
+    "options": [
+      "Geen",
+      "Stress kan eetlust en gewicht beïnvloeden",
+      "Stress leidt altijd tot gewichtsverlies",
+      "Stress leidt altijd tot gewichtstoename"
+    ],
+    "correct": 1,
+    "explanation": "Stress kan leiden tot zowel te veel als te weinig eten en beïnvloedt de stofwisseling."
+  },
+  {
+    "question": "Kan yoga stress verminderen?",
+    "options": [
+      "Nee",
+      "Ja, yoga combineert beweging, ademhaling en mindfulness",
+      "Alleen voor lenige mensen",
+      "Het verhoogt stress"
+    ],
+    "correct": 1,
+    "explanation": "Yoga combineert lichamelijke activiteit met ademhalingstechnieken en mindfulness om stress te verminderen."
+  },
+  {
+    "question": "Wat zijn levensgebeurtenissen als stressoren?",
+    "options": [
+      "Niet stressvol",
+      "Grote veranderingen in het leven kunnen stress uitlokken",
+      "Alleen negatieve gebeurtenissen",
+      "Alleen positieve gebeurtenissen"
+    ],
+    "correct": 1,
+    "explanation": "Zowel positieve als negatieve levensgebeurtenissen (bruiloft, baan, verhuizing) kunnen stressvol zijn."
+  }
+]

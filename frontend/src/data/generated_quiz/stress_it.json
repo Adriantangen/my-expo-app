@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Che cos’è lo stress?",
+    "options": [
+      "Solo negativo",
+      "La risposta del corpo alle sfide",
+      "Una malattia",
+      "Pigrizia"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress è la risposta naturale del corpo alle sfide e alle richieste."
+  },
+  {
+    "question": "Esiste lo stress positivo?",
+    "options": [
+      "No, lo stress è sempre negativo",
+      "Sì, l’eustress può essere motivante",
+      "Solo per gli atleti",
+      "Lo stress non fa mai bene"
+    ],
+    "correct": 1,
+    "explanation": "L’eustress è uno stress positivo che può motivare e migliorare le prestazioni."
+  },
+  {
+    "question": "Che cos’è lo stress cronico?",
+    "options": [
+      "Stress di breve durata",
+      "Stress prolungato e persistente",
+      "Stress solo sul lavoro",
+      "Nessuno stress"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress cronico è uno stress prolungato che dura per un periodo di tempo esteso."
+  },
+  {
+    "question": "In che modo lo stress influisce sul corpo?",
+    "options": [
+      "Per niente",
+      "Può influire su salute, sonno e sistema immunitario",
+      "Solo in modo positivo",
+      "Solo a livello mentale"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress può influire su tutto il corpo, inclusi sonno, sistema immunitario e salute generale."
+  },
+  {
+    "question": "Che cos’è la risposta di lotta o fuga?",
+    "options": [
+      "Un metodo di allenamento",
+      "La risposta acuta del corpo allo stress",
+      "Un esercizio mentale",
+      "Una malattia"
+    ],
+    "correct": 1,
+    "explanation": "La risposta di lotta o fuga è la reazione automatica del corpo a un pericolo percepito."
+  },
+  {
+    "question": "Lo stress può influire sulla memoria?",
+    "options": [
+      "No",
+      "Sì, lo stress prolungato può indebolire la memoria",
+      "Solo in modo positivo",
+      "Lo stress migliora sempre la memoria"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress prolungato può influire negativamente su memoria e concentrazione."
+  },
+  {
+    "question": "Che cosa sono gli ormoni dello stress?",
+    "options": [
+      "Vitamine",
+      "Ormoni come il cortisolo e l’adrenalina, rilasciati durante lo stress",
+      "Integratori alimentari",
+      "Medicinali"
+    ],
+    "correct": 1,
+    "explanation": "Gli ormoni dello stress, come cortisolo e adrenalina, vengono rilasciati come parte della risposta allo stress."
+  },
+  {
+    "question": "Come puoi ridurre lo stress?",
+    "options": [
+      "Ignorarlo",
+      "Esercizi di rilassamento, attività fisica, buon sonno",
+      "Lavorare di più",
+      "Isolarsi"
+    ],
+    "correct": 1,
+    "explanation": "Esercizi di rilassamento, attività fisica e un buon sonno possono tutti aiutare a ridurre lo stress."
+  },
+  {
+    "question": "Le pause sono importanti per gestire lo stress?",
+    "options": [
+      "No, è tempo sprecato",
+      "Sì, le pause sono essenziali per prevenire il burnout",
+      "Solo nei fine settimana",
+      "Le pause aumentano lo stress"
+    ],
+    "correct": 1,
+    "explanation": "Pause regolari sono importanti per prevenire il burnout e gestire lo stress."
+  },
+  {
+    "question": "Che cos’è il burnout?",
+    "options": [
+      "Stanchezza normale",
+      "Una condizione di stress cronico e sfinimento",
+      "Solo stanchezza fisica",
+      "Un mito"
+    ],
+    "correct": 1,
+    "explanation": "Il burnout è una condizione di stress cronico che porta a sfinimento fisico e mentale."
+  },
+  {
+    "question": "In che modo lo stress influisce sul sonno?",
+    "options": [
+      "Migliora il sonno",
+      "Può disturbare la qualità del sonno e l’addormentamento",
+      "Nessun effetto",
+      "Solo positivamente"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress può rendere più difficile addormentarsi e ridurre la qualità del sonno."
+  },
+  {
+    "question": "Che cos’è la mindfulness nella gestione dello stress?",
+    "options": [
+      "Non pensare",
+      "Essere presenti nel momento senza giudicare",
+      "Ipnosi",
+      "Ignorare lo stress"
+    ],
+    "correct": 1,
+    "explanation": "La mindfulness è una presenza consapevole nel momento che può ridurre lo stress."
+  },
+  {
+    "question": "L’attività fisica può ridurre lo stress?",
+    "options": [
+      "No",
+      "Sì, l’allenamento rilascia endorfine che migliorano l’umore",
+      "Solo per gli atleti",
+      "Aumenta lo stress"
+    ],
+    "correct": 1,
+    "explanation": "L’attività fisica rilascia endorfine e può essere molto efficace nel ridurre lo stress."
+  },
+  {
+    "question": "Che cos’è lo stress acuto?",
+    "options": [
+      "Stress di lunga durata",
+      "Risposta di stress a breve termine a sfide immediate",
+      "Una malattia",
+      "Una condizione cronica"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress acuto è la risposta immediata e di breve durata del corpo a una sfida."
+  },
+  {
+    "question": "In che modo lo stress influisce sul sistema immunitario?",
+    "options": [
+      "Lo rafforza sempre",
+      "Lo stress prolungato può indebolire il sistema immunitario",
+      "Nessun effetto",
+      "Solo positivamente"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress cronico può indebolire il sistema immunitario e renderti più suscettibile alle malattie."
+  },
+  {
+    "question": "Che cos’è la cefalea legata allo stress?",
+    "options": [
+      "È sempre emicrania",
+      "Un mal di testa causato o peggiorato dallo stress",
+      "È un mito",
+      "È raro"
+    ],
+    "correct": 1,
+    "explanation": "La cefalea tensiva è spesso associata a stress e tensione muscolare."
+  },
+  {
+    "question": "Perché il sonno è importante per gestire lo stress?",
+    "options": [
+      "Non è importante",
+      "Un buon sonno aiuta corpo e mente a rigenerarsi",
+      "Solo per i bambini",
+      "Il sonno aumenta lo stress"
+    ],
+    "correct": 1,
+    "explanation": "Un sonno sufficiente è essenziale perché il corpo possa gestire lo stress."
+  },
+  {
+    "question": "Che cosa sono le tecniche di rilassamento?",
+    "options": [
+      "Dormire di più",
+      "Metodi come esercizi di respirazione e meditazione per calmarsi",
+      "Solo yoga",
+      "Ignorare i problemi"
+    ],
+    "correct": 1,
+    "explanation": "Tecniche di rilassamento come la respirazione profonda e la meditazione attivano la risposta di rilassamento del corpo."
+  },
+  {
+    "question": "In che modo l’alimentazione influisce sullo stress?",
+    "options": [
+      "Non c’è alcun legame",
+      "Un’alimentazione sana può sostenere il corpo durante lo stress",
+      "Solo per perdere peso",
+      "L’alimentazione è irrilevante"
+    ],
+    "correct": 1,
+    "explanation": "Un’alimentazione sana fornisce al corpo i nutrienti di cui ha bisogno per gestire lo stress."
+  },
+  {
+    "question": "Qual è l’importanza del supporto sociale durante lo stress?",
+    "options": [
+      "Non è importante",
+      "Amici e familiari possono offrire supporto emotivo",
+      "Bisogna cavarsela da soli",
+      "Il contatto sociale aumenta lo stress"
+    ],
+    "correct": 1,
+    "explanation": "Il supporto sociale può aiutare ad attenuare gli effetti negativi dello stress."
+  },
+  {
+    "question": "Lo stress può causare tensioni muscolari?",
+    "options": [
+      "No",
+      "Sì, lo stress può provocare muscoli contratti",
+      "Solo durante l’allenamento",
+      "Raramente"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress porta spesso a un aumento della tensione muscolare, soprattutto a livello di collo e spalle."
+  },
+  {
+    "question": "Che cos’è lo stress legato al lavoro?",
+    "options": [
+      "Un mito",
+      "Stress causato dalla pressione lavorativa e dall’ambiente di lavoro",
+      "Solo per i dirigenti",
+      "Non è vero stress"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress legato al lavoro deriva da fattori come carico di lavoro, scadenze e conflitti."
+  },
+  {
+    "question": "In che modo definire dei limiti può aiutare con lo stress?",
+    "options": [
+      "Non aiuta",
+      "Limiti chiari proteggono tempo ed energie",
+      "Mettere limiti è scortese",
+      "Solo per persone difficili"
+    ],
+    "correct": 1,
+    "explanation": "Stabilire limiti sani aiuta a prevenire il sovraccarico e lo stress."
+  },
+  {
+    "question": "Che cos’è la gestione del tempo in relazione allo stress?",
+    "options": [
+      "Lavorare ininterrottamente",
+      "Pianificazione efficace per ridurre lo stress legato al tempo",
+      "Non è importante",
+      "Solo per chi è molto impegnato"
+    ],
+    "correct": 1,
+    "explanation": "Una buona gestione del tempo può ridurre lo stress dovuto alla mancanza di tempo e alle scadenze."
+  },
+  {
+    "question": "Lo stress può influire sulla digestione?",
+    "options": [
+      "No",
+      "Sì, lo stress può causare disturbi allo stomaco",
+      "Solo in caso di allergia alimentare",
+      "Raramente"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress può influire sull’apparato digerente e provocare disturbi gastrointestinali."
+  },
+  {
+    "question": "Che cos’è un diario dello stress?",
+    "options": [
+      "Un romanzo sullo stress",
+      "Annotare i fattori scatenanti dello stress e le reazioni",
+      "Solo per i terapeuti",
+      "Un mito"
+    ],
+    "correct": 1,
+    "explanation": "Un diario dello stress può aiutarti a identificare schemi ricorrenti e fattori scatenanti."
+  },
+  {
+    "question": "Perché gli esercizi di respirazione sono efficaci contro lo stress?",
+    "options": [
+      "Non sono efficaci",
+      "Attivano la risposta di rilassamento",
+      "Sono solo un placebo",
+      "Sono troppo semplici per funzionare"
+    ],
+    "correct": 1,
+    "explanation": "Gli esercizi di respirazione profonda attivano il sistema nervoso parasimpatico e riducono lo stress."
+  },
+  {
+    "question": "Qual è la differenza tra stress e ansia?",
+    "options": [
+      "Non c’è alcuna differenza",
+      "Lo stress è spesso innescato da fattori esterni, l’ansia può essere interna",
+      "Sono la stessa cosa",
+      "L’ansia è sempre peggiore"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress è spesso una risposta a fattori esterni, mentre l’ansia può persistere senza una causa evidente."
+  },
+  {
+    "question": "Le attività creative possono ridurre lo stress?",
+    "options": [
+      "No",
+      "Sì, arte e musica possono essere rilassanti",
+      "Solo per gli artisti",
+      "Aumentano lo stress"
+    ],
+    "correct": 1,
+    "explanation": "Le attività creative possono offrire una pausa mentale e ridurre i livelli di stress."
+  },
+  {
+    "question": "Che cos’﻿è la cura di sé nella gestione dello stress?",
+    "options": [
+      "Egoismo",
+      "Prendersi cura dei propri bisogni per costruire resilienza",
+      "Non è importante",
+      "Tempo sprecato"
+    ],
+    "correct": 1,
+    "explanation": "La cura di sé implica dare priorità alla propria salute e al proprio benessere per gestire meglio lo stress."
+  },
+  {
+    "question": "In che modo lo stress influisce sulla salute del cuore?",
+    "options": [
+      "Nessun effetto",
+      "Lo stress cronico può aumentare il rischio di problemi cardiaci",
+      "Solo positivamente",
+      "Solo in caso di cardiopatia preesistente"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress prolungato può contribuire all’ipertensione e ad altri problemi cardiovascolari."
+  },
+  {
+    "question": "Che cos’è il rilassamento muscolare progressivo?",
+    "options": [
+      "Allenamento intenso",
+      "Contrarre e rilassare consapevolmente gruppi muscolari",
+      "Massaggio",
+      "Yoga"
+    ],
+    "correct": 1,
+    "explanation": "Il rilassamento muscolare progressivo consiste nel contrarre e rilassare in modo sistematico i muscoli per ridurre la tensione."
+  },
+  {
+    "question": "La natura può ridurre lo stress?",
+    "options": [
+      "No",
+      "Sì, trascorrere tempo nella natura può abbassare i livelli di stress",
+      "Solo per chi ama le attività all’aria aperta",
+      "La natura è stressante"
+    ],
+    "correct": 1,
+    "explanation": "La ricerca mostra che trascorrere tempo nella natura può abbassare il cortisolo e migliorare l’umore."
+  },
+  {
+    "question": "Che cos’è la ristrutturazione cognitiva dello stress?",
+    "options": [
+      "Ignorare lo stress",
+      "Cambiare il modo in cui si pensa alle situazioni stressanti",
+      "Chirurgia cerebrale",
+      "Terapia farmacologica"
+    ],
+    "correct": 1,
+    "explanation": "La ristrutturazione cognitiva riguarda l’identificazione e la modifica di schemi di pensiero negativi legati allo stress."
+  },
+  {
+    "question": "In che modo la caffeina influisce sullo stress?",
+    "options": [
+      "Riduce sempre lo stress",
+      "Troppa caffeina può aumentare ansia e stress",
+      "Nessun effetto",
+      "Solo positivamente"
+    ],
+    "correct": 1,
+    "explanation": "Un consumo eccessivo di caffeina può peggiorare i sintomi dello stress e i problemi di sonno."
+  },
+  {
+    "question": "Qual è il ruolo dell’umorismo nella gestione dello stress?",
+    "options": [
+      "Non è abbastanza serio",
+      "La risata può ridurre gli ormoni dello stress",
+      "Non è adatto in situazioni di stress",
+      "Nessun effetto"
+    ],
+    "correct": 1,
+    "explanation": "Umorismo e risate possono effettivamente ridurre gli ormoni dello stress e migliorare l’umore."
+  },
+  {
+    "question": "La meditazione può aiutare contro lo stress?",
+    "options": [
+      "No",
+      "Sì, la meditazione regolare può ridurre lo stress",
+      "Solo per i religiosi",
+      "È troppo difficile"
+    ],
+    "correct": 1,
+    "explanation": "La ricerca mostra che la meditazione regolare può ridurre lo stress e migliorare la salute mentale."
+  },
+  {
+    "question": "Che cos’è la resilienza allo stress?",
+    "options": [
+      "Non provare stress",
+      "La capacità di adattarsi e riprendersi dopo lo stress",
+      "Ignorare i problemi",
+      "Una caratteristica innata"
+    ],
+    "correct": 1,
+    "explanation": "La resilienza allo stress è la capacità di gestire lo stress e riprendersi da situazioni difficili."
+  },
+  {
+    "question": "In che modo il tempo davanti agli schermi influisce sullo stress?",
+    "options": [
+      "Riduce sempre lo stress",
+      "Un eccesso può aumentare lo stress e influire sul sonno",
+      "Nessun effetto",
+      "Fa solo bene"
+    ],
+    "correct": 1,
+    "explanation": "Un tempo eccessivo davanti agli schermi, soprattutto prima di andare a letto, può aumentare lo stress e disturbare il sonno."
+  },
+  {
+    "question": "Qual è l’importanza delle attività nel tempo libero per lo stress?",
+    "options": [
+      "Tempo sprecato",
+      "Gli hobby offrono una pausa mentale e piacere",
+      "Solo per i bambini",
+      "Aumentano lo stress"
+    ],
+    "correct": 1,
+    "explanation": "Le attività nel tempo libero e gli hobby offrono una pausa importante dallo stress quotidiano."
+  },
+  {
+    "question": "Tenere un diario può aiutare a gestire lo stress?",
+    "options": [
+      "No",
+      "Sì, scrivere può aiutare a elaborare le emozioni",
+      "Solo per gli scrittori",
+      "Aumenta lo stress"
+    ],
+    "correct": 1,
+    "explanation": "Tenere un diario può aiutare a elaborare esperienze ed emozioni stressanti."
+  },
+  {
+    "question": "Quali sono i segni fisiologici dello stress?",
+    "options": [
+      "Nessuno",
+      "Aumento del battito, sudorazione, corpo teso",
+      "Solo stanchezza",
+      "Solo segni positivi"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress può manifestarsi fisicamente con aumento del battito cardiaco, sudorazione e tensioni muscolari."
+  },
+  {
+    "question": "In che modo il pensiero positivo può influire sullo stress?",
+    "options": [
+      "Nessun effetto",
+      "Può aiutare a vedere le situazioni con una prospettiva migliore",
+      "È ingenuo",
+      "Aumenta lo stress"
+    ],
+    "correct": 1,
+    "explanation": "Il pensiero positivo può aiutare ad affrontare le sfide con più ottimismo e ridurre lo stress."
+  },
+  {
+    "question": "Che cosa sono i conflitti di ruolo come fattore di stress?",
+    "options": [
+      "Non sono stressanti",
+      "Aspettative contrastanti tra ruoli diversi possono creare stress",
+      "Solo per i dirigenti",
+      "Un mito"
+    ],
+    "correct": 1,
+    "explanation": "Quando le richieste di ruoli diversi (lavoro, famiglia, ecc.) entrano in conflitto, possono causare stress."
+  },
+  {
+    "question": "L’alcol può aiutare a gestire lo stress?",
+    "options": [
+      "Sì, sempre",
+      "No, offre solo un sollievo temporaneo e può peggiorare i problemi",
+      "Sì, in quantità moderate",
+      "Nessun effetto"
+    ],
+    "correct": 1,
+    "explanation": "L’alcol può dare un sollievo momentaneo, ma spesso peggiora lo stress nel lungo periodo."
+  },
+  {
+    "question": "Che cos’è l’inoculazione allo stress?",
+    "options": [
+      "Un vaccino",
+      "Addestramento a gestire lo stress tramite esposizione controllata",
+      "Terapia farmacologica",
+      "Evitare lo stress"
+    ],
+    "correct": 1,
+    "explanation": "L’inoculazione allo stress è una tecnica psicologica in cui ci si allena a gestire lo stress in un contesto sicuro."
+  },
+  {
+    "question": "In che modo lo stress influisce sulla capacità decisionale?",
+    "options": [
+      "La migliora sempre",
+      "Uno stress elevato può compromettere la capacità di prendere buone decisioni",
+      "Nessun effetto",
+      "Solo positivamente"
+    ],
+    "correct": 1,
+    "explanation": "Sotto forte stress può essere più difficile pensare con chiarezza e prendere buone decisioni."
+  },
+  {
+    "question": "Qual è il legame tra stress e peso?",
+    "options": [
+      "Nessuno",
+      "Lo stress può influire su appetito e peso",
+      "Lo stress porta sempre a dimagrire",
+      "Lo stress porta sempre ad aumentare di peso"
+    ],
+    "correct": 1,
+    "explanation": "Lo stress può portare sia a mangiare troppo sia a mangiare troppo poco e influisce sul metabolismo."
+  },
+  {
+    "question": "Lo yoga può ridurre lo stress?",
+    "options": [
+      "No",
+      "Sì, lo yoga combina movimento, respirazione e mindfulness",
+      "Solo per chi è flessibile",
+      "Aumenta lo stress"
+    ],
+    "correct": 1,
+    "explanation": "Lo yoga combina attività fisica con tecniche di respirazione e mindfulness per ridurre lo stress."
+  },
+  {
+    "question": "Che cosa sono gli eventi di vita come fattori di stress?",
+    "options": [
+      "Non sono stressanti",
+      "Grandi cambiamenti nella vita possono innescare stress",
+      "Solo eventi negativi",
+      "Solo eventi positivi"
+    ],
+    "correct": 1,
+    "explanation": "Sia gli eventi di vita positivi sia quelli negativi (matrimonio, lavoro, trasloco) possono essere stressanti."
+  }
+]

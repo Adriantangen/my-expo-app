@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Hvad er mindfulness?",
+    "options": [
+      "At tænke på fremtiden",
+      "At være fuldt til stede i øjeblikket",
+      "At meditere i timevis",
+      "At tømme hovedet helt"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness handler om at være fuldt til stede i nuet."
+  },
+  {
+    "question": "Hvad er fokus i mindfulness?",
+    "options": [
+      "Fortiden",
+      "Nutiden",
+      "Fremtiden",
+      "Andre mennesker"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness fokuserer på nutiden – det, der sker lige nu."
+  },
+  {
+    "question": "Skal man sidde stille for at praktisere mindfulness?",
+    "options": [
+      "Ja, altid",
+      "Nej, det kan gøres i alle aktiviteter",
+      "Kun om morgenen",
+      "Kun om aftenen"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan praktiseres i alle aktiviteter – at spise, gå, samtale osv."
+  },
+  {
+    "question": "Hvad er en enkel mindfulness-øvelse?",
+    "options": [
+      "At planlægge dagen",
+      "At fokusere på åndedrættet",
+      "At se fjernsyn",
+      "At tjekke mobilen"
+    ],
+    "correct": 1,
+    "explanation": "At fokusere på åndedrættet er en grundlæggende og effektiv mindfulness-øvelse."
+  },
+  {
+    "question": "Hvordan kan mindfulness hjælpe mod stress?",
+    "options": [
+      "Ved at undgå problemer",
+      "Ved at berolige nervesystemet",
+      "Ved at ignorere følelser",
+      "Ved at arbejde mere"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness aktiverer det parasympatiske nervesystem, som beroliger kroppen."
+  },
+  {
+    "question": "Hvad betyder det at observere tanker uden at dømme?",
+    "options": [
+      "At stoppe alle tanker",
+      "At lægge mærke til tanker uden at vurdere dem",
+      "Kun at tænke positive tanker",
+      "At ignorere negative tanker"
+    ],
+    "correct": 1,
+    "explanation": "Ikke-dømmende observation betyder at lægge mærke til tanker uden at kategorisere dem som gode eller dårlige."
+  },
+  {
+    "question": "Hvor lang tid tager en mindfulness-øvelse?",
+    "options": [
+      "Mindst 1 time",
+      "Fra få sekunder til flere timer",
+      "Præcis 20 minutter",
+      "Hele dagen"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan praktiseres i alt fra få sekunder til længere sessioner."
+  },
+  {
+    "question": "Hvad er en kropsscanning?",
+    "options": [
+      "En medicinsk test",
+      "At rette opmærksomheden gennem kroppen",
+      "En træningsøvelse",
+      "At tælle kalorier"
+    ],
+    "correct": 1,
+    "explanation": "En kropsscanning er en mindfulness-øvelse, hvor du systematisk retter opmærksomheden gennem kroppen."
+  },
+  {
+    "question": "Kan mindfulness hjælpe med søvn?",
+    "options": [
+      "Nej",
+      "Ja, det kan berolige sindet før sengetid",
+      "Kun om natten",
+      "Det holder dig vågen"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan hjælpe med at berolige sindet og gøre det lettere at falde i søvn."
+  },
+  {
+    "question": "Hvad er opmærksom spisning?",
+    "options": [
+      "At spise hurtigt",
+      "At spise langsomt og med fuld opmærksomhed",
+      "At tælle kalorier",
+      "At spise, mens man ser fjernsyn"
+    ],
+    "correct": 1,
+    "explanation": "Opmærksom spisning handler om at være fuldt til stede, mens man spiser."
+  },
+  {
+    "question": "Hvorfor vandrer tankerne under meditation?",
+    "options": [
+      "Fordi du gør det forkert",
+      "Det er helt naturligt for hjernen",
+      "Du er ikke koncentreret nok",
+      "Du bør stoppe"
+    ],
+    "correct": 1,
+    "explanation": "Det er helt naturligt, at tankerne vandrer – øvelsen er at lægge mærke til det og vende tilbage."
+  },
+  {
+    "question": "Hvad er formålet med at fokusere på åndedrættet?",
+    "options": [
+      "At trække vejret hurtigere",
+      "At forankre opmærksomheden i nutiden",
+      "At holde vejret",
+      "At hyperventilere"
+    ],
+    "correct": 1,
+    "explanation": "Åndedrættet fungerer som et anker, der holder opmærksomheden i nutiden."
+  },
+  {
+    "question": "Er mindfulness det samme som at slappe af?",
+    "options": [
+      "Ja, helt det samme",
+      "Nej, men afslapning kan være en bivirkning",
+      "Mindfulness er mere anstrengende",
+      "Afslapning er bedre"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness handler om bevidsthed, ikke afslapning, selv om afslapning ofte er en bonus."
+  },
+  {
+    "question": "Hvordan kan mindfulness påvirke følelser?",
+    "options": [
+      "Det fjerner alle følelser",
+      "Det hjælper dig med at observere følelser uden at reagere impulsivt",
+      "Det forstærker negative følelser",
+      "Det har ingen effekt"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness giver dig plads til at observere følelser, før du vælger, hvordan du vil respondere."
+  },
+  {
+    "question": "Hvad er en ubevidst tilstand?",
+    "options": [
+      "En meditationsteknik",
+      "At gøre ting uden at være bevidst om det",
+      "En form for mindfulness",
+      "En søvnteknik"
+    ],
+    "correct": 1,
+    "explanation": "En ubevidst tilstand er, når vi gør ting automatisk uden at være bevidst til stede."
+  },
+  {
+    "question": "Hvorfor er regelmæssig praksis vigtig?",
+    "options": [
+      "Det er ikke vigtigt",
+      "Det opbygger nye nervebaner i hjernen",
+      "Du behøver kun at gøre det én gang",
+      "Det er spild af tid"
+    ],
+    "correct": 1,
+    "explanation": "Regelmæssig praksis styrker hjernens evne til opmærksomhed og nærvær."
+  },
+  {
+    "question": "Kan børn lære mindfulness?",
+    "options": [
+      "Nej, de er for unge",
+      "Ja, det kan tilpasses alle aldre",
+      "Kun teenagere",
+      "Kun voksne"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan tilpasses og læres af mennesker i alle aldre."
+  },
+  {
+    "question": "Hvad betyder det at være ikke-reaktiv?",
+    "options": [
+      "Ikke at være ligeglad",
+      "At vælge en respons i stedet for en automatisk reaktion",
+      "At ignorere alt",
+      "Aldrig at reagere"
+    ],
+    "correct": 1,
+    "explanation": "Ikke-reaktivitet betyder at have et øjeblik til at vælge en respons i stedet for at reagere automatisk."
+  },
+  {
+    "question": "Hvordan kan mindfulness hjælpe med bekymringer?",
+    "options": [
+      "Ved at bekymre sig mere",
+      "Ved at bringe fokus tilbage til nutiden",
+      "Ved at ignorere problemer",
+      "Det hjælper ikke"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness hjælper ved at bringe opmærksomheden tilbage fra bekymringer til nutiden."
+  },
+  {
+    "question": "Hvad er en god start på en mindfulness-praksis?",
+    "options": [
+      "1 time dagligt",
+      "Nogle minutter dagligt",
+      "Kun om søndagen",
+      "Kun når du er stresset"
+    ],
+    "correct": 1,
+    "explanation": "At starte med nogle minutter dagligt er en bæredygtig måde at opbygge en praksis på."
+  },
+  {
+    "question": "Hvad er begynder-sind i mindfulness?",
+    "options": [
+      "At være dum",
+      "At møde oplevelser med åbenhed som en begynder",
+      "At glemme alt, du ved",
+      "At starte forfra"
+    ],
+    "correct": 1,
+    "explanation": "Begynder-sind handler om at møde hver oplevelse med nysgerrighed og åbenhed."
+  },
+  {
+    "question": "Hvordan kan mindfulness hjælpe med smerte?",
+    "options": [
+      "Det fjerner smerten",
+      "Det ændrer forholdet til smerten",
+      "Det har ingen effekt",
+      "Det øger smerten"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan hjælpe dig med at forholde dig anderledes til smerte, hvilket kan reducere lidelsen."
+  },
+  {
+    "question": "Hvad er opmærksom gang?",
+    "options": [
+      "At gå hurtigt",
+      "At være bevidst om hvert skridt",
+      "At tælle skridt",
+      "At gå med lukkede øjne"
+    ],
+    "correct": 1,
+    "explanation": "Opmærksom gang handler om at være fuldt til stede i bevægelsen og omgivelserne."
+  },
+  {
+    "question": "Hvad er forskellen på meditation og mindfulness?",
+    "options": [
+      "De er helt ens",
+      "Mindfulness er en form for opmærksomhed, meditation er en praksis",
+      "Meditation er bedre",
+      "Der er ingen forskel"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness er en tilstand af opmærksomhed, mens meditation er en praksis til at udvikle den."
+  },
+  {
+    "question": "Kan mindfulness hjælpe med koncentration?",
+    "options": [
+      "Nej",
+      "Ja, det træner opmærksomhedsmusklen",
+      "Kun hos børn",
+      "Det svækker koncentrationen"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness styrker evnen til fokuseret opmærksomhed over tid."
+  },
+  {
+    "question": "Hvad menes der med at lade tanker passere som skyer?",
+    "options": [
+      "At ignorere tanker",
+      "At observere tanker uden at holde fast i dem",
+      "At tænke på skyer",
+      "At stoppe tankerne"
+    ],
+    "correct": 1,
+    "explanation": "Metaforen illustrerer, hvordan vi kan observere tanker uden at blive fanget af dem."
+  },
+  {
+    "question": "Hvorfor er åndedrættet vigtigt i mindfulness?",
+    "options": [
+      "Det er ikke vigtigt",
+      "Åndedrættet er altid tilgængeligt som ankerpunkt",
+      "Man skal trække vejret rigtigt",
+      "Det handler om ilt"
+    ],
+    "correct": 1,
+    "explanation": "Åndedrættet er et pålideligt ankerpunkt, fordi det altid er der i nutiden."
+  },
+  {
+    "question": "Hvad er STOP-teknikken?",
+    "options": [
+      "At stoppe helt",
+      "Stop, Tag et åndedrag, Observer, Fortsæt",
+      "En krisesituationsteknik",
+      "At stoppe negative tanker"
+    ],
+    "correct": 1,
+    "explanation": "STOP er en enkel mindfulness-teknik: Stop, Tag et åndedrag, Observer, og Fortsæt med bevidsthed."
+  },
+  {
+    "question": "Kan mindfulness praktiseres i en samtale?",
+    "options": [
+      "Nej, kun alene",
+      "Ja, gennem opmærksom lytning",
+      "Kun i terapi",
+      "Det er uhøfligt"
+    ],
+    "correct": 1,
+    "explanation": "Opmærksom lytning er mindfulness i praksis – at være fuldt til stede med den anden."
+  },
+  {
+    "question": "Hvad sker der i hjernen under mindfulness?",
+    "options": [
+      "Ingenting",
+      "Aktiviteten i den præfrontale cortex øges",
+      "Hjernen slukker",
+      "Stress øges"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness styrker områder i hjernen, der er knyttet til opmærksomhed og følelsesregulering."
+  },
+  {
+    "question": "Er mindfulness religiøst?",
+    "options": [
+      "Ja, det er buddhisme",
+      "Nej, det er en sekulær praksis",
+      "Kun for troende",
+      "Det er imod religion"
+    ],
+    "correct": 1,
+    "explanation": "Moderne mindfulness er en sekulær praksis, der er tilgængelig for alle, uanset tro."
+  },
+  {
+    "question": "Hvad er lovingkindness-meditation?",
+    "options": [
+      "Romantisk meditation",
+      "At sende varme ønsker til sig selv og andre",
+      "At tænke på kærlighed",
+      "En bøn"
+    ],
+    "correct": 1,
+    "explanation": "Lovingkindness handler om at kultivere venlighed og omsorg for sig selv og andre."
+  },
+  {
+    "question": "Hvordan håndterer man ubehag i mindfulness?",
+    "options": [
+      "Undgå det",
+      "Observer det med nysgerrighed",
+      "Stop med det samme",
+      "Pres igennem"
+    ],
+    "correct": 1,
+    "explanation": "I mindfulness møder vi ubehag med accept og nysgerrighed i stedet for modstand."
+  },
+  {
+    "question": "Hvad er en 3-minutters åndedrætspause?",
+    "options": [
+      "At holde vejret",
+      "En kort mindfulness-øvelse midt på dagen",
+      "At trække vejret i 3 minutter",
+      "En søvnteknik"
+    ],
+    "correct": 1,
+    "explanation": "En 3-minutters åndedrætspause er en kort øvelse til at vende tilbage til nutiden midt i hverdagen."
+  },
+  {
+    "question": "Kan mindfulness laves med åbne øjne?",
+    "options": [
+      "Nej, altid lukkede",
+      "Ja, med et blødt blik",
+      "Kun udendørs",
+      "Det er sværere"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan praktiseres med både åbne og lukkede øjne – vælg det, der fungerer bedst."
+  },
+  {
+    "question": "Hvad er opmærksom brug af teknologi?",
+    "options": [
+      "At bruge mere teknologi",
+      "At være bevidst om hvordan og hvornår du bruger teknologi",
+      "At undgå al teknologi",
+      "At være hurtig på mobilen"
+    ],
+    "correct": 1,
+    "explanation": "Opmærksom brug af teknologi handler om bevidste valg omkring skærmtid og digitale vaner."
+  },
+  {
+    "question": "Hvorfor kan mindfulness være udfordrende?",
+    "options": [
+      "Det er kedeligt",
+      "Sindet er vant til at vandre",
+      "Det er for let",
+      "Det tager for lang tid"
+    ],
+    "correct": 1,
+    "explanation": "Det kan være udfordrende, fordi sindet naturligt vandrer, og det kræver tålmodighed at træne."
+  },
+  {
+    "question": "Hvad er et mindfulness-retreat?",
+    "options": [
+      "En ferie",
+      "En længere periode med intensiv praksis",
+      "At flygte fra problemer",
+      "En spa-behandling"
+    ],
+    "correct": 1,
+    "explanation": "Et retreat er en mulighed for fordybelse i mindfulness-praksis over flere dage."
+  },
+  {
+    "question": "Kan mindfulness erstatte terapi?",
+    "options": [
+      "Ja, helt",
+      "Nej, men det kan være et supplement",
+      "Det er bedre end terapi",
+      "Terapi er unødvendigt"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness er et værdifuldt supplement, men erstatter ikke professionel behandling, når der er behov."
+  },
+  {
+    "question": "Hvad er kropsbevidsthed?",
+    "options": [
+      "At tænke på kroppen",
+      "At mærke og lægge mærke til kroppens signaler",
+      "At træne",
+      "At se på kroppen"
+    ],
+    "correct": 1,
+    "explanation": "Kropsbevidsthed handler om at være opmærksom på fysiske fornemmelser og signaler."
+  },
+  {
+    "question": "Hvordan kan mindfulness hjælpe med vrede?",
+    "options": [
+      "Ved at undertrykke den",
+      "Ved at lægge mærke til vreden, før du reagerer",
+      "Ved at udtrykke den",
+      "Det hjælper ikke med vrede"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness giver dig plads til at lægge mærke til vrede og vælge en respons i stedet for at reagere impulsivt."
+  },
+  {
+    "question": "Hvad er opmærksomt arbejde?",
+    "options": [
+      "At arbejde hårdere",
+      "At være til stede i arbejdsopgaverne",
+      "At multitaske",
+      "At arbejde hurtigere"
+    ],
+    "correct": 1,
+    "explanation": "Opmærksomt arbejde handler om at give fuld opmærksomhed til én opgave ad gangen."
+  },
+  {
+    "question": "Hvorfor er accept vigtig i mindfulness?",
+    "options": [
+      "For at give op",
+      "For at møde virkeligheden, som den er",
+      "Det er ikke vigtigt",
+      "For at undgå forandring"
+    ],
+    "correct": 1,
+    "explanation": "Accept handler om at anerkende virkeligheden, før vi eventuelt vælger at ændre den."
+  },
+  {
+    "question": "Hvad er en mindful pause?",
+    "options": [
+      "En lang pause",
+      "Et kort øjeblik med bevidst nærvær i hverdagen",
+      "At tage på ferie",
+      "At sove"
+    ],
+    "correct": 1,
+    "explanation": "En mindful pause er et kort øjeblik, hvor du stopper op og er bevidst til stede."
+  },
+  {
+    "question": "Kan mindfulness hjælpe ved spiseforstyrrelser?",
+    "options": [
+      "Nej",
+      "Ja, som en del af behandlingen",
+      "Det forværrer det",
+      "Kun ved overspisning"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness bruges ofte som en komponent i behandling af spiseforstyrrelser."
+  },
+  {
+    "question": "Hvad er grounding?",
+    "options": [
+      "At ligge på jorden",
+      "Teknikker til at føle sig forankret i nutiden",
+      "At plante træer",
+      "At være udendørs"
+    ],
+    "correct": 1,
+    "explanation": "Grounding er teknikker, der hjælper dig med at føle dig forankret og til stede her og nu."
+  },
+  {
+    "question": "Hvordan påvirker mindfulness empati?",
+    "options": [
+      "Ingen effekt",
+      "Det kan øge empati og medfølelse",
+      "Det reducerer empati",
+      "Kun for terapeuter"
+    ],
+    "correct": 1,
+    "explanation": "Regelmæssig mindfulness-praksis kan styrke evnen til empati og medfølelse."
+  },
+  {
+    "question": "Hvad er 5-4-3-2-1-teknikken?",
+    "options": [
+      "En tælleøvelse",
+      "At engagere alle sanser for at være til stede",
+      "En matematisk øvelse",
+      "At tælle baglæns"
+    ],
+    "correct": 1,
+    "explanation": "5-4-3-2-1 bruger alle fem sanser til at forankre dig i nutiden."
+  },
+  {
+    "question": "Kan mindfulness praktiseres i naturen?",
+    "options": [
+      "Nej, kun indendørs",
+      "Ja, naturen kan forstærke oplevelsen",
+      "Kun i skoven",
+      "Det er farligt"
+    ],
+    "correct": 1,
+    "explanation": "Natur og mindfulness passer godt sammen – naturen tilbyder mange sensoriske ankerpunkter."
+  },
+  {
+    "question": "Hvad er formålet med at sætte ord på tanker?",
+    "options": [
+      "At kategorisere dem",
+      "At skabe afstand mellem dig og tankerne",
+      "At dømme dem",
+      "At huske dem"
+    ],
+    "correct": 1,
+    "explanation": "At sætte ord på tanker (fx \"det her er en bekymring\") skaber afstand og perspektiv."
+  }
+]
