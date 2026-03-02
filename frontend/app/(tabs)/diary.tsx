@@ -1273,7 +1273,108 @@ export default function DiaryScreen() {
                     </TouchableOpacity>
                   ))}
                 </View>
+
+                {/* NULLSTILL-KNAPP */}
+                <View style={{ marginTop: 32, paddingTop: 20, borderTopWidth: 1, borderTopColor: '#E0E0E0' }}>
+                  <TouchableOpacity
+                    style={{
+                      backgroundColor: '#FFEBEE',
+                      padding: 16,
+                      borderRadius: 12,
+                      borderWidth: 2,
+                      borderColor: '#EF5350',
+                      alignItems: 'center',
+                    }}
+                    onPress={() => setShowResetConfirm(true)}
+                  >
+                    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                      <Ionicons name="trash-outline" size={20} color="#D32F2F" />
+                      <Text style={{ color: '#D32F2F', fontWeight: '600', fontSize: 16 }}>
+                        {t('resetDiary') || 'Nullstill dagbok'}
+                      </Text>
+                    </View>
+                  </TouchableOpacity>
+                </View>
               </ScrollView>
+            </View>
+          </View>
+        </Modal>
+
+        {/* First Reset Confirmation Modal */}
+        <Modal
+          visible={showResetConfirm}
+          transparent
+          animationType="fade"
+          onRequestClose={() => setShowResetConfirm(false)}
+        >
+          <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'center', alignItems: 'center', padding: 20 }}>
+            <View style={{ backgroundColor: '#fff', borderRadius: 20, padding: 24, width: '100%', maxWidth: 340 }}>
+              <View style={{ alignItems: 'center', marginBottom: 16 }}>
+                <View style={{ backgroundColor: '#FFF3E0', padding: 16, borderRadius: 50, marginBottom: 12 }}>
+                  <Ionicons name="warning" size={40} color="#FF9800" />
+                </View>
+                <Text style={{ fontSize: 20, fontWeight: '700', color: '#333', textAlign: 'center' }}>
+                  {t('resetConfirmTitle') || 'Er du sikker?'}
+                </Text>
+              </View>
+              <Text style={{ fontSize: 15, color: '#666', textAlign: 'center', lineHeight: 22, marginBottom: 24 }}>
+                {t('resetConfirmMessage') || 'Dette vil slette alle dagbokinnstillinger og dagbokinnlegg. Denne handlingen kan ikke angres.'}
+              </Text>
+              <View style={{ flexDirection: 'row', gap: 12 }}>
+                <TouchableOpacity
+                  style={{ flex: 1, backgroundColor: '#F5F5F5', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                  onPress={() => setShowResetConfirm(false)}
+                >
+                  <Text style={{ color: '#666', fontWeight: '600', fontSize: 16 }}>{t('cancel') || 'Avbryt'}</Text>
+                </TouchableOpacity>
+                <TouchableOpacity
+                  style={{ flex: 1, backgroundColor: '#FF9800', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                  onPress={() => {
+                    setShowResetConfirm(false);
+                    setShowFinalResetConfirm(true);
+                  }}
+                >
+                  <Text style={{ color: '#fff', fontWeight: '600', fontSize: 16 }}>{t('continue') || 'Fortsett'}</Text>
+                </TouchableOpacity>
+              </View>
+            </View>
+          </View>
+        </Modal>
+
+        {/* Final Reset Confirmation Modal */}
+        <Modal
+          visible={showFinalResetConfirm}
+          transparent
+          animationType="fade"
+          onRequestClose={() => setShowFinalResetConfirm(false)}
+        >
+          <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'center', alignItems: 'center', padding: 20 }}>
+            <View style={{ backgroundColor: '#fff', borderRadius: 20, padding: 24, width: '100%', maxWidth: 340 }}>
+              <View style={{ alignItems: 'center', marginBottom: 16 }}>
+                <View style={{ backgroundColor: '#FFEBEE', padding: 16, borderRadius: 50, marginBottom: 12 }}>
+                  <Ionicons name="alert-circle" size={40} color="#D32F2F" />
+                </View>
+                <Text style={{ fontSize: 20, fontWeight: '700', color: '#D32F2F', textAlign: 'center' }}>
+                  {t('finalResetTitle') || 'Siste advarsel!'}
+                </Text>
+              </View>
+              <Text style={{ fontSize: 15, color: '#666', textAlign: 'center', lineHeight: 22, marginBottom: 24 }}>
+                {t('finalResetMessage') || 'All data vil bli slettet permanent. Er du helt sikker på at du vil fortsette?'}
+              </Text>
+              <View style={{ flexDirection: 'row', gap: 12 }}>
+                <TouchableOpacity
+                  style={{ flex: 1, backgroundColor: '#F5F5F5', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                  onPress={() => setShowFinalResetConfirm(false)}
+                >
+                  <Text style={{ color: '#666', fontWeight: '600', fontSize: 16 }}>{t('cancel') || 'Avbryt'}</Text>
+                </TouchableOpacity>
+                <TouchableOpacity
+                  style={{ flex: 1, backgroundColor: '#D32F2F', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                  onPress={resetAllDiarySettings}
+                >
+                  <Text style={{ color: '#fff', fontWeight: '600', fontSize: 16 }}>{t('deleteAll') || 'Slett alt'}</Text>
+                </TouchableOpacity>
+              </View>
             </View>
           </View>
         </Modal>
