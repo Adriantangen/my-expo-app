@@ -476,8 +476,8 @@ export default function DiaryScreen() {
       await AsyncStorage.removeItem('selectedSeason');
       await AsyncStorage.removeItem('diary_entries');
       
-      // Reset to defaults
-      setCoverColor(COVER_COLORS[2].color); // Brown
+      // Reset to defaults - Brown color
+      setCoverColor('#5D4037'); // Brown
       setCoverDesign(COVER_DESIGNS[0].id);
       setCoverDecoration(COVER_DECORATIONS[0].id);
       setCoverFont(FONT_OPTIONS[0].id);
