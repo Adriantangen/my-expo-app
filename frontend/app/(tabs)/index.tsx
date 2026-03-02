@@ -464,69 +464,6 @@ export default function HomeScreen() {
           </View>
         </View>
 
-        <View style={{ height: spacing.xl }} />
-
-        {/* Daily Reflections Log */}
-        {dailyReflections.length > 0 ? (
-          <View style={styles.reflectionsLogSection}>
-            <Text style={styles.reflectionsLogTitle}>
-              {t('recentReflections') || 'Siste refleksjoner'}
-            </Text>
-            {dailyReflections.slice(0, 5).map((reflection, index) => {
-              const date = new Date(reflection.date);
-              const formattedDate = date.toLocaleDateString(language === 'no' ? 'nb-NO' : 'en-US', {
-                weekday: 'short',
-                day: 'numeric',
-                month: 'short'
-              });
-              const feelings = reflection.feelings?.slice(0, 3).map((f: string) => t(f) || f).join(', ') || '';
-              
-              return (
-                <TouchableOpacity 
-                  key={reflection.id || index}
-                  style={styles.reflectionLogItem}
-                  onPress={() => router.push('/reflections')}
-                >
-                  <View style={styles.reflectionLogMood}>
-                    <Text style={styles.reflectionLogMoodText}>
-                      {reflection.moodRating <= 3 ? '😔' : 
-                       reflection.moodRating <= 5 ? '😐' : 
-                       reflection.moodRating <= 7 ? '🙂' : '😊'}
-                    </Text>
-                    <Text style={styles.reflectionLogMoodNumber}>{reflection.moodRating}/10</Text>
-                  </View>
-                  <View style={styles.reflectionLogContent}>
-                    <Text style={styles.reflectionLogDate}>{formattedDate}</Text>
-                    {feelings && (
-                      <Text style={styles.reflectionLogFeelings} numberOfLines={1}>
-                        {feelings}
-                      </Text>
-                    )}
-                  </View>
-                  <Ionicons name="chevron-forward" size={18} color={colors.text.tertiary} />
-                </TouchableOpacity>
-              );
-            })}
-            {dailyReflections.length > 5 && (
-              <TouchableOpacity 
-                style={styles.seeAllButton}
-                onPress={() => router.push('/reflections')}
-              >
-                <Text style={styles.seeAllButtonText}>
-                  {t('seeAll') || 'Se alle'} ({dailyReflections.length})
-                </Text>
-              </TouchableOpacity>
-            )}
-          </View>
-        ) : (
-          <View style={styles.emptyState}>
-            <View style={styles.emptyIcon}>
-              <Ionicons name="journal-outline" size={48} color={colors.text.tertiary} />
-            </View>
-            <Text style={styles.emptyTitle}>{t('noReflectionsYet')}</Text>
-            <Text style={styles.emptySubtitle}>{t('startFirstReflection')}</Text>
-          </View>
-        )}
             </ScrollView>
           </SafeAreaView>
         </LinearGradient>
