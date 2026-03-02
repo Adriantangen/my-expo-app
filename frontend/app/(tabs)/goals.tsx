@@ -891,17 +891,19 @@ const styles = StyleSheet.create({
   },
   goalTitle: {
     fontSize: typography.sizes.base,
-    fontWeight: typography.weights.medium as any,
+    fontWeight: typography.weights.semibold as any,
     color: colors.text.primary,
+    lineHeight: 22,
   },
   goalTitleCompleted: {
     textDecorationLine: 'line-through',
-    color: colors.text.secondary,
+    color: colors.text.tertiary,
   },
   goalDescription: {
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
     marginTop: spacing.xs,
+    lineHeight: 20,
   },
   completedDate: {
     fontSize: typography.sizes.xs,
