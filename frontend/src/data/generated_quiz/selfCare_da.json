@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Hvad er egenomsorg?",
+    "options": [
+      "Egoisme",
+      "At tage vare på egne behov for bedre sundhed",
+      "At ignorere andre",
+      "Spa-behandling"
+    ],
+    "correct": 1,
+    "explanation": "Egenomsorg handler om at tage vare på dine egne fysiske, mentale og følelsesmæssige behov."
+  },
+  {
+    "question": "Er egenomsorg egoistisk?",
+    "options": [
+      "Ja, altid",
+      "Nej, det er nødvendigt for at fungere godt",
+      "Kun nogle gange",
+      "Det afhænger af situationen"
+    ],
+    "correct": 1,
+    "explanation": "Egenomsorg er nødvendigt for at have energi og kapacitet til at tage vare på andre."
+  },
+  {
+    "question": "Hvad er et eksempel på fysisk egenomsorg?",
+    "options": [
+      "At arbejde overtid",
+      "At få nok søvn",
+      "At tjekke e-mails",
+      "At se nyhederne"
+    ],
+    "correct": 1,
+    "explanation": "Søvn er grundlæggende fysisk egenomsorg, som påvirker hele kroppen."
+  },
+  {
+    "question": "Hvad er følelsesmæssig egenomsorg?",
+    "options": [
+      "At undertrykke følelser",
+      "At anerkende og bearbejde følelser",
+      "At ignorere følelser",
+      "At altid være glad"
+    ],
+    "correct": 1,
+    "explanation": "Følelsesmæssig egenomsorg handler om at give plads til og bearbejde dine følelser."
+  },
+  {
+    "question": "Hvorfor er grænser vigtige for egenomsorg?",
+    "options": [
+      "De er ikke vigtige",
+      "De beskytter tid og energi",
+      "De gør dig upopulær",
+      "De er egoistiske"
+    ],
+    "correct": 1,
+    "explanation": "Sunde grænser beskytter din tid og energi, så du kan tage vare på dig selv."
+  },
+  {
+    "question": "Hvad er mental egenomsorg?",
+    "options": [
+      "Aldrig at tænke",
+      "Aktiviteter der stimulerer og hviler hjernen",
+      "At arbejde konstant",
+      "At undgå udfordringer"
+    ],
+    "correct": 1,
+    "explanation": "Mental egenomsorg inkluderer aktiviteter, der både stimulerer og giver hjernen hvile."
+  },
+  {
+    "question": "Hvordan kan natur være egenomsorg?",
+    "options": [
+      "Det kan det ikke",
+      "Tid i naturen reducerer stress",
+      "Kun for nogle",
+      "Naturen er farlig"
+    ],
+    "correct": 1,
+    "explanation": "Forskning viser, at tid i naturen reducerer stress og forbedrer humøret."
+  },
+  {
+    "question": "Er det egenomsorg at sige nej?",
+    "options": [
+      "Nej, det er uhøfligt",
+      "Ja, det beskytter dine grænser",
+      "Kun til fremmede",
+      "Aldrig"
+    ],
+    "correct": 1,
+    "explanation": "At sige nej, når det er nødvendigt, er en vigtig del af egenomsorg."
+  },
+  {
+    "question": "Hvad er social egenomsorg?",
+    "options": [
+      "Altid at være alene",
+      "At pleje relationer der giver energi",
+      "At have flest mulige venner",
+      "At være sammen med alle"
+    ],
+    "correct": 1,
+    "explanation": "Social egenomsorg handler om at have meningsfulde relationer, der støtter dig."
+  },
+  {
+    "question": "Hvorfor er rutiner vigtige for egenomsorg?",
+    "options": [
+      "De er kedelige",
+      "De skaber struktur og forudsigelighed",
+      "De begrænser frihed",
+      "De er unødvendige"
+    ],
+    "correct": 1,
+    "explanation": "Rutiner giver struktur, der gør det lettere at inkludere egenomsorg i hverdagen."
+  },
+  {
+    "question": "Hvad er åndelig egenomsorg?",
+    "options": [
+      "Kun religion",
+      "Aktiviteter der giver mening og formål",
+      "Kun meditation",
+      "Ikke en ting"
+    ],
+    "correct": 1,
+    "explanation": "Åndelig egenomsorg handler om at forbinde sig med det, der giver dig mening og formål."
+  },
+  {
+    "question": "Hvordan påvirker kost egenomsorg?",
+    "options": [
+      "Det gør det ikke",
+      "Næringsrig mad støtter krop og sind",
+      "Kun vægten",
+      "Mad er ikke vigtigt"
+    ],
+    "correct": 1,
+    "explanation": "Det du spiser påvirker energiniveau, humør og generelle sundhed."
+  },
+  {
+    "question": "Er hvile en form for egenomsorg?",
+    "options": [
+      "Nej, det er dovenskab",
+      "Ja, krop og sind har brug for hvile",
+      "Kun når du er syg",
+      "Hvile er overvurderet"
+    ],
+    "correct": 1,
+    "explanation": "Hvile er essentielt for at krop og sind kan fungere optimalt."
+  },
+  {
+    "question": "Hvad betyder det at lytte til kroppen?",
+    "options": [
+      "Ignorere signaler",
+      "Være opmærksom på kroppens behov",
+      "Kun når du er syg",
+      "Det er ikke muligt"
+    ],
+    "correct": 1,
+    "explanation": "At lytte til kroppen betyder at være opmærksom på signaler som sult, træthed osv."
+  },
+  {
+    "question": "Hvorfor er hobbyer vigtige for egenomsorg?",
+    "options": [
+      "De er tidsforbrug",
+      "De giver glæde og afkobling",
+      "Kun for børn",
+      "De er produktive"
+    ],
+    "correct": 1,
+    "explanation": "Hobbyer giver glæde, kreativ udfoldelse og mental afkobling."
+  },
+  {
+    "question": "Kan egenomsorg være gratis?",
+    "options": [
+      "Nej, det koster altid",
+      "Ja, mange aktiviteter er gratis",
+      "Kun de dårlige ting",
+      "Det meste koster"
+    ],
+    "correct": 1,
+    "explanation": "Mange former for egenomsorg er gratis: gåture, vejrtrækning, søvn, tid med venner."
+  },
+  {
+    "question": "Hvad er et tegn på, at du har brug for mere egenomsorg?",
+    "options": [
+      "Masser af energi",
+      "Konstant udmattelse eller irritabilitet",
+      "Godt humør",
+      "Produktivitet"
+    ],
+    "correct": 1,
+    "explanation": "Udmattelse og irritabilitet kan være tegn på, at du forsømmer egen omsorg."
+  },
+  {
+    "question": "Hvordan kan journalføring være egenomsorg?",
+    "options": [
+      "Det kan det ikke",
+      "Det hjælper med at bearbejde tanker og følelser",
+      "Kun for forfattere",
+      "Det er kedeligt"
+    ],
+    "correct": 1,
+    "explanation": "Journalføring giver rum for refleksion og bearbejdning af oplevelser."
+  },
+  {
+    "question": "Er det vigtigt at planlægge egenomsorg?",
+    "options": [
+      "Nej, det sker naturligt",
+      "Ja, ellers bliver det nedprioriteret",
+      "Kun for travle",
+      "Planlægning er stressende"
+    ],
+    "correct": 1,
+    "explanation": "At planlægge egenomsorg sikrer, at det faktisk bliver prioriteret."
+  },
+  {
+    "question": "Hvad er professionel egenomsorg?",
+    "options": [
+      "Arbejde mere",
+      "Sætte grænser på arbejdet og undgå udbrændthed",
+      "Altid være tilgængelig",
+      "Ignorere stress"
+    ],
+    "correct": 1,
+    "explanation": "Professionel egenomsorg handler om sunde arbejdsgrænser og forebyggelse af udbrændthed."
+  },
+  {
+    "question": "Hvad er kreativ egenomsorg?",
+    "options": [
+      "At være kunstner",
+      "Aktiviteter der lader dig udtrykke dig kreativt",
+      "Kun for børn",
+      "At dekorere hjemmet"
+    ],
+    "correct": 1,
+    "explanation": "Kreativ egenomsorg handler om at engagere sig i aktiviteter, der giver kreativ udfoldelse."
+  },
+  {
+    "question": "Hvordan kan musik være egenomsorg?",
+    "options": [
+      "Det kan det ikke",
+      "At lytte eller spille kan regulere humøret",
+      "Kun klassisk musik",
+      "Kun høj musik"
+    ],
+    "correct": 1,
+    "explanation": "Musik kan regulere følelser, reducere stress og øge velvære."
+  },
+  {
+    "question": "Hvad er finansiel egenomsorg?",
+    "options": [
+      "At bruge mange penge",
+      "At tage kontrol over økonomien for mindre stress",
+      "Aldrig at bruge penge",
+      "Kun for rige"
+    ],
+    "correct": 1,
+    "explanation": "Finansiel egenomsorg handler om at have overblik og kontrol for at reducere økonomisk stress."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at bede om hjælp?",
+    "options": [
+      "Det er svaghed",
+      "At bede om hjælp er en form for egenomsorg",
+      "Kun i kriser",
+      "Det er pinligt"
+    ],
+    "correct": 1,
+    "explanation": "At bede om hjælp, når du har brug for det, er en vigtig del af at tage vare på dig selv."
+  },
+  {
+    "question": "Hvad er digital detox?",
+    "options": [
+      "At reparere telefonen",
+      "At tage en pause fra skærme og teknologi",
+      "At slette apps",
+      "At opgradere enheder"
+    ],
+    "correct": 1,
+    "explanation": "Digital detox er en bevidst pause fra teknologi for mental hvile."
+  },
+  {
+    "question": "Hvordan påvirker venskaber egenomsorg?",
+    "options": [
+      "Ingen effekt",
+      "Gode venskaber støtter mental sundhed",
+      "Venskaber er kun sociale",
+      "Det tager for meget tid"
+    ],
+    "correct": 1,
+    "explanation": "Meningsfulde venskaber er vigtige for følelsesmæssig støtte og velvære."
+  },
+  {
+    "question": "Hvad er forskellen på hvile og søvn?",
+    "options": [
+      "De er det samme",
+      "Hvile er bevidst afslapning, søvn er ubevidst",
+      "Søvn er bedre",
+      "Hvile er doven"
+    ],
+    "correct": 1,
+    "explanation": "Hvile er bevidst afslapning, mens du er vågen, og er også vigtig for krop og sind."
+  },
+  {
+    "question": "Kan vejrtrækningsøvelser være egenomsorg?",
+    "options": [
+      "Nej",
+      "Ja, de kan berolige nervesystemet",
+      "Kun under meditation",
+      "De har ingen effekt"
+    ],
+    "correct": 1,
+    "explanation": "Vejrtrækningsøvelser er en enkel og effektiv form for egenomsorg tilgængelig overalt."
+  },
+  {
+    "question": "Hvad er selv-kærlighed?",
+    "options": [
+      "Narcissisme",
+      "At behandle dig selv med venlighed og accept",
+      "At være egoistisk",
+      "Altid at komme først"
+    ],
+    "correct": 1,
+    "explanation": "Selv-kærlighed handler om accept og venlighed over for dig selv, inklusiv dine fejl."
+  },
+  {
+    "question": "Hvorfor er regelmæssige pauser vigtige?",
+    "options": [
+      "De er tidsforbrug",
+      "De forhindrer udbrændthed og øger produktivitet",
+      "Kun for dovne",
+      "De bryder flowet"
+    ],
+    "correct": 1,
+    "explanation": "Regelmæssige pauser giver hjernen hvile og kan faktisk øge produktiviteten."
+  },
+  {
+    "question": "Hvad er en selvomsorgsplan?",
+    "options": [
+      "En træningsplan",
+      "En plan for hvordan du tager vare på dig selv",
+      "En diæt",
+      "En behandlingsplan"
+    ],
+    "correct": 1,
+    "explanation": "En selvomsorgsplan er en personlig plan for forskellige former for egenomsorg."
+  },
+  {
+    "question": "Kan egenomsorg se forskelligt ud for alle?",
+    "options": [
+      "Nej, det er ens for alle",
+      "Ja, det er individuelt",
+      "Kun for nogle",
+      "Der er faste regler"
+    ],
+    "correct": 1,
+    "explanation": "Egenomsorg er personlig og kan se helt forskellig ud fra person til person."
+  },
+  {
+    "question": "Hvad er selvmedfølelse?",
+    "options": [
+      "At have ondt af sig selv",
+      "At være venlig mod sig selv i svære tider",
+      "At undskylde alt",
+      "Ikke at tage ansvar"
+    ],
+    "correct": 1,
+    "explanation": "Selvmedfølelse handler om at møde dig selv med venlighed, især når tingene er svære."
+  },
+  {
+    "question": "Hvordan kan bevægelse være egenomsorg?",
+    "options": [
+      "Kun hård træning tæller",
+      "Al bevægelse der føles godt er egenomsorg",
+      "Træning er en pligt",
+      "Kun for atletiske"
+    ],
+    "correct": 1,
+    "explanation": "Bevægelse der føles godt for din krop er værdifuld egenomsorg."
+  },
+  {
+    "question": "Hvad er en morgenrutine?",
+    "options": [
+      "At stå sent op",
+      "Bevidste morgenrutiner der sætter tonen for dagen",
+      "Kun for morgenmennesker",
+      "At tjekke mobilen først"
+    ],
+    "correct": 1,
+    "explanation": "En god morgenrutine kan give dig en positiv start på dagen."
+  },
+  {
+    "question": "Kan terapi være egenomsorg?",
+    "options": [
+      "Nej, det er behandling",
+      "Ja, at søge hjælp er egenomsorg",
+      "Kun for syge",
+      "Det er for dyrt"
+    ],
+    "correct": 1,
+    "explanation": "At opsøge professionel hjælp når du har brug for det er en vigtig form for egenomsorg."
+  },
+  {
+    "question": "Hvad er mindful bevægelse?",
+    "options": [
+      "Hurtig bevægelse",
+      "Bevægelse med bevidst opmærksomhed",
+      "Kun yoga",
+      "Stilhed"
+    ],
+    "correct": 1,
+    "explanation": "Mindful bevægelse er at bevæge sig med fuld opmærksomhed på kroppen og åndedrættet."
+  },
+  {
+    "question": "Hvorfor er taknemmelighed en del af egenomsorg?",
+    "options": [
+      "Det er det ikke",
+      "Det forbedrer humør og perspektiv",
+      "Kun for positive",
+      "Det er naivt"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighedspraksis støtter mental sundhed og er en form for følelsesmæssig egenomsorg."
+  },
+  {
+    "question": "Hvad er en aftenrutine?",
+    "options": [
+      "At arbejde sent",
+      "Bevidste aftenrutiner for bedre søvn",
+      "At se TV til midnat",
+      "At tjekke e-mail"
+    ],
+    "correct": 1,
+    "explanation": "Gode aftenrutiner forbereder krop og sind til hvile og god søvn."
+  },
+  {
+    "question": "Kan læsning være egenomsorg?",
+    "options": [
+      "Kun selvhjælpsbøger",
+      "Ja, læsning giver mental stimulering og hvile",
+      "Læsning er kedeligt",
+      "Kun for studerende"
+    ],
+    "correct": 1,
+    "explanation": "Læsning kan være både stimulerende og afslappende, og er værdifuld egenomsorg."
+  },
+  {
+    "question": "Hvad er bade- eller bruseritualer?",
+    "options": [
+      "Kun hygiejne",
+      "Bevidste ritualer for afslapning og omsorg",
+      "Tidsforbrug",
+      "Kun for luksus"
+    ],
+    "correct": 1,
+    "explanation": "At gøre badning/brusning til et bevidst ritual kan være afslappende og nærende."
+  },
+  {
+    "question": "Hvordan kan aromaterapi være egenomsorg?",
+    "options": [
+      "Det kan det ikke",
+      "Dufte kan påvirke humør og velvære",
+      "Kun placebo",
+      "Kun for nogle"
+    ],
+    "correct": 1,
+    "explanation": "Aromaterapi kan påvirke humør og stress gennem lugtesansen."
+  },
+  {
+    "question": "Hvad er grænsesætning som egenomsorg?",
+    "options": [
+      "At være besværlig",
+      "At beskytte egen tid og energi",
+      "At undgå alle",
+      "At være egoistisk"
+    ],
+    "correct": 1,
+    "explanation": "At sætte grænser beskytter dine ressourcer og er vigtig egenomsorg."
+  },
+  {
+    "question": "Kan stilhed være egenomsorg?",
+    "options": [
+      "Nej, det er kedeligt",
+      "Ja, stilhed giver hjernen hvile",
+      "Kun for introverte",
+      "Det er svært"
+    ],
+    "correct": 1,
+    "explanation": "Perioder med stilhed giver hjernen mulighed for at hvile og bearbejde."
+  },
+  {
+    "question": "Hvad er en check-in med dig selv?",
+    "options": [
+      "At veje sig",
+      "Regelmæssigt at tjekke ind med egne følelser og behov",
+      "At gå til læge",
+      "At spørge andre"
+    ],
+    "correct": 1,
+    "explanation": "En check-in er at stoppe op og spørge dig selv, hvordan du egentlig har det."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at fejre små sejre?",
+    "options": [
+      "Det er barnligt",
+      "Det bygger positiv selvfølelse",
+      "Kun store sejre tæller",
+      "Det er pral"
+    ],
+    "correct": 1,
+    "explanation": "At anerkende små sejre styrker motivation og selvfølelse."
+  },
+  {
+    "question": "Kan oprydning være egenomsorg?",
+    "options": [
+      "Nej, det er kun oprydning",
+      "Ja, ryddelige omgivelser kan give mental ro",
+      "Kun for ordensmennesker",
+      "Det tager for lang tid"
+    ],
+    "correct": 1,
+    "explanation": "Et ryddeligt miljø kan reducere stress og give en følelse af kontrol."
+  },
+  {
+    "question": "Hvad er compassionate self-talk?",
+    "options": [
+      "At tale højt",
+      "At tale til dig selv på en venlig måde",
+      "Positiv tænkning",
+      "At rose sig selv konstant"
+    ],
+    "correct": 1,
+    "explanation": "Compassionate self-talk er at tale til dig selv, som du ville tale til en god ven."
+  },
+  {
+    "question": "Kan latter være egenomsorg?",
+    "options": [
+      "Nej, det er kun sjov",
+      "Ja, latter frigiver endorfiner og reducerer stress",
+      "Kun når du er glad",
+      "Det er useriøst"
+    ],
+    "correct": 1,
+    "explanation": "Latter har faktiske sundhedsmæssige fordele og er en form for egenomsorg."
+  }
+]

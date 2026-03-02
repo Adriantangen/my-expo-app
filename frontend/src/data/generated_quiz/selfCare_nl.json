@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Wat is zelfzorg?",
+    "options": [
+      "Egoïsme",
+      "Zorgen voor je eigen behoeften voor een betere gezondheid",
+      "Anderen negeren",
+      "Wellnessbehandeling"
+    ],
+    "correct": 1,
+    "explanation": "Zelfzorg gaat over het zorgen voor je eigen fysieke, mentale en emotionele behoeften."
+  },
+  {
+    "question": "Is zelfzorg egoïstisch?",
+    "options": [
+      "Ja, altijd",
+      "Nee, het is noodzakelijk om goed te functioneren",
+      "Soms",
+      "Het hangt van de situatie af"
+    ],
+    "correct": 1,
+    "explanation": "Zelfzorg is noodzakelijk om de energie en capaciteit te hebben om voor anderen te zorgen."
+  },
+  {
+    "question": "Wat is een voorbeeld van fysieke zelfzorg?",
+    "options": [
+      "Overwerken",
+      "Genoeg slaap krijgen",
+      "E-mails checken",
+      "Het nieuws kijken"
+    ],
+    "correct": 1,
+    "explanation": "Slaap is een fundamentele fysieke zelfzorg die het hele lichaam beïnvloedt."
+  },
+  {
+    "question": "Wat is emotionele zelfzorg?",
+    "options": [
+      "Gevoelens onderdrukken",
+      "Gevoelens erkennen en verwerken",
+      "Gevoelens negeren",
+      "Altijd blij zijn"
+    ],
+    "correct": 1,
+    "explanation": "Emotionele zelfzorg gaat over ruimte geven aan en omgaan met je emoties."
+  },
+  {
+    "question": "Waarom zijn grenzen belangrijk voor zelfzorg?",
+    "options": [
+      "Ze zijn niet belangrijk",
+      "Ze beschermen tijd en energie",
+      "Ze maken je impopulair",
+      "Ze zijn egoïstisch"
+    ],
+    "correct": 1,
+    "explanation": "Gezonde grenzen beschermen je tijd en energie zodat je voor jezelf kunt zorgen."
+  },
+  {
+    "question": "Wat is mentale zelfzorg?",
+    "options": [
+      "Nooit denken",
+      "Activiteiten die de geest stimuleren en tot rust brengen",
+      "Constant werken",
+      "Uitdagingen vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Mentale zelfzorg omvat activiteiten die zowel de geest stimuleren als rust bieden."
+  },
+  {
+    "question": "Hoe kan natuur zelfzorg zijn?",
+    "options": [
+      "Dat kan het niet",
+      "Tijd in de natuur vermindert stress",
+      "Alleen voor sommigen",
+      "De natuur is gevaarlijk"
+    ],
+    "correct": 1,
+    "explanation": "Onderzoek toont aan dat tijd in de natuur stress vermindert en de stemming verbetert."
+  },
+  {
+    "question": "Is het zelfzorg om nee te zeggen?",
+    "options": [
+      "Nee, dat is onbeleefd",
+      "Ja, het beschermt je grenzen",
+      "Alleen tegen vreemden",
+      "Nooit"
+    ],
+    "correct": 1,
+    "explanation": "Nee zeggen wanneer nodig is een belangrijk aspect van zelfzorg."
+  },
+  {
+    "question": "Wat is sociale zelfzorg?",
+    "options": [
+      "Altijd alleen zijn",
+      "Energiegevende relaties onderhouden",
+      "Zoveel mogelijk vrienden hebben",
+      "Met iedereen omgaan"
+    ],
+    "correct": 1,
+    "explanation": "Sociale zelfzorg gaat over het hebben van betekenisvolle relaties die je ondersteunen."
+  },
+  {
+    "question": "Waarom zijn routines belangrijk voor zelfzorg?",
+    "options": [
+      "Ze zijn saai",
+      "Ze creëren structuur en voorspelbaarheid",
+      "Ze beperken vrijheid",
+      "Ze zijn overbodig"
+    ],
+    "correct": 1,
+    "explanation": "Routines bieden structuur waardoor het makkelijker wordt om zelfzorg in je dagelijkse leven op te nemen."
+  },
+  {
+    "question": "Wat is spirituele zelfzorg?",
+    "options": [
+      "Alleen religie",
+      "Activiteiten die betekenis en doel geven",
+      "Alleen meditatie",
+      "Bestaat niet"
+    ],
+    "correct": 1,
+    "explanation": "Spirituele zelfzorg gaat over verbinding maken met wat jou betekenis en doel geeft."
+  },
+  {
+    "question": "Hoe beïnvloedt voeding zelfzorg?",
+    "options": [
+      "Dat doet het niet",
+      "Voedzame voeding ondersteunt lichaam en geest",
+      "Alleen het gewicht",
+      "Voeding is niet belangrijk"
+    ],
+    "correct": 1,
+    "explanation": "Wat je eet beïnvloedt je energieniveau, humeur en algemene gezondheid."
+  },
+  {
+    "question": "Is rust een vorm van zelfzorg?",
+    "options": [
+      "Nee, dat is luiheid",
+      "Ja, lichaam en geest hebben rust nodig",
+      "Alleen als je ziek bent",
+      "Rust is overschat"
+    ],
+    "correct": 1,
+    "explanation": "Rust is essentieel voor het optimaal functioneren van lichaam en geest."
+  },
+  {
+    "question": "Wat betekent het om naar je lichaam te luisteren?",
+    "options": [
+      "Signaleren negeren",
+      "Aandacht besteden aan de behoeften van je lichaam",
+      "Alleen als je ziek bent",
+      "Het is niet mogelijk"
+    ],
+    "correct": 1,
+    "explanation": "Naar je lichaam luisteren betekent dat je aandacht schenkt aan signalen van honger, vermoeidheid, enz."
+  },
+  {
+    "question": "Waarom zijn hobby's belangrijk voor zelfzorg?",
+    "options": [
+      "Ze zijn tijdsverspilling",
+      "Ze bieden plezier en ontspanning",
+      "Alleen voor kinderen",
+      "Ze zijn productief"
+    ],
+    "correct": 1,
+    "explanation": "Hobby's bieden plezier, creatieve expressie en mentale ontspanning."
+  },
+  {
+    "question": "Kan zelfzorg gratis zijn?",
+    "options": [
+      "Nee, het kost altijd geld",
+      "Ja, veel activiteiten zijn gratis",
+      "Alleen de slechte dingen",
+      "Het meeste kost geld"
+    ],
+    "correct": 1,
+    "explanation": "Veel vormen van zelfzorg zijn gratis: wandelen, ademhalen, slapen, tijd met vrienden."
+  },
+  {
+    "question": "Wat is een teken dat je meer zelfzorg nodig hebt?",
+    "options": [
+      "Veel energie",
+      "Constant vermoeid of prikkelbaar",
+      "Goed humeur",
+      "Productiviteit"
+    ],
+    "correct": 1,
+    "explanation": "Vermoeidheid en prikkelbaarheid kunnen tekenen zijn dat je zelfzorg verwaarloost."
+  },
+  {
+    "question": "Hoe kan journaling zelfzorg zijn?",
+    "options": [
+      "Dat kan het niet",
+      "Het helpt bij het verwerken van gedachten en gevoelens",
+      "Alleen voor schrijvers",
+      "Het is vervelend"
+    ],
+    "correct": 1,
+    "explanation": "Journaling biedt ruimte voor reflectie en verwerking van ervaringen."
+  },
+  {
+    "question": "Is het belangrijk om zelfzorg te plannen?",
+    "options": [
+      "Nee, het gebeurt vanzelf",
+      "Ja, anders wordt het niet gedaan",
+      "Alleen voor drukke mensen",
+      "Plannen is stressvol"
+    ],
+    "correct": 1,
+    "explanation": "Zelfzorg plannen zorgt ervoor dat het daadwerkelijk wordt opgevolgd."
+  },
+  {
+    "question": "Wat is professionele zelfzorg?",
+    "options": [
+      "Meer werken",
+      "Grenzen stellen op het werk en burn-out vermijden",
+      "Altijd beschikbaar zijn",
+      "Stress negeren"
+    ],
+    "correct": 1,
+    "explanation": "Professionele zelfzorg gaat over gezonde werkgrenzen en het voorkomen van burn-out."
+  },
+  {
+    "question": "Wat is creatieve zelfzorg?",
+    "options": [
+      "Een kunstenaar zijn",
+      "Activiteiten die je creatief laten uiten",
+      "Alleen voor kinderen",
+      "Je huis decoreren"
+    ],
+    "correct": 1,
+    "explanation": "Creatieve zelfzorg gaat om betrokken zijn bij activiteiten die creatieve expressie bieden."
+  },
+  {
+    "question": "Hoe kan muziek zelfzorg zijn?",
+    "options": [
+      "Dat kan het niet",
+      "Luisteren of spelen kan het humeur reguleren",
+      "Alleen klassieke muziek",
+      "Alleen luide muziek"
+    ],
+    "correct": 1,
+    "explanation": "Muziek kan emoties reguleren, stress verminderen en welzijn verhogen."
+  },
+  {
+    "question": "Wat is financiële zelfzorg?",
+    "options": [
+      "Veel geld uitgeven",
+      "Controle over financiën voor minder stress",
+      "Nooit geld uitgeven",
+      "Alleen voor rijken"
+    ],
+    "correct": 1,
+    "explanation": "Financiële zelfzorg betekent overzicht en controle hebben om financiële stress te verminderen."
+  },
+  {
+    "question": "Waarom is het belangrijk om hulp te vragen?",
+    "options": [
+      "Het is zwak",
+      "Hulp vragen is een vorm van zelfzorg",
+      "Alleen in crisissituaties",
+      "Het is beschamend"
+    ],
+    "correct": 1,
+    "explanation": "Om hulp vragen wanneer je het nodig hebt, is een belangrijk onderdeel van zelfzorg."
+  },
+  {
+    "question": "Wat is digitale detox?",
+    "options": [
+      "Telefoon repareren",
+      "Pauze van schermen en technologie",
+      "Apps verwijderen",
+      "Apparaten upgraden"
+    ],
+    "correct": 1,
+    "explanation": "Digitale detox is een bewuste pauze van technologie voor mentale rust."
+  },
+  {
+    "question": "Hoe beïnvloeden vriendschappen zelfzorg?",
+    "options": [
+      "Geen effect",
+      "Goede vriendschappen ondersteunen mentale gezondheid",
+      "Vriendschap is alleen sociaal",
+      "Het kost te veel tijd"
+    ],
+    "correct": 1,
+    "explanation": "Betekenisvolle vriendschappen zijn belangrijk voor emotionele steun en welzijn."
+  },
+  {
+    "question": "Wat is het verschil tussen rust en slaap?",
+    "options": [
+      "Ze zijn hetzelfde",
+      "Rust is bewuste ontspanning, slaap is onbewust",
+      "Slaap is beter",
+      "Rust is lui"
+    ],
+    "correct": 1,
+    "explanation": "Rust is bewuste ontspanning terwijl je wakker bent en is ook belangrijk voor lichaam en geest."
+  },
+  {
+    "question": "Kunnen ademhalingsoefeningen zelfzorg zijn?",
+    "options": [
+      "Nee",
+      "Ja, ze kunnen het zenuwstelsel kalmeren",
+      "Alleen tijdens meditatie",
+      "Ze hebben geen effect"
+    ],
+    "correct": 1,
+    "explanation": "Ademhalingsoefeningen zijn een eenvoudige en effectieve vorm van zelfzorg die overal beschikbaar is."
+  },
+  {
+    "question": "Wat is zelfliefde?",
+    "options": [
+      "Narcisme",
+      "Jezelf met vriendelijkheid en acceptatie behandelen",
+      "Egoïstisch zijn",
+      "Altijd als eerste komen"
+    ],
+    "correct": 1,
+    "explanation": "Zelfliefde gaat over acceptatie en vriendelijkheid jegens jezelf, inclusief je tekortkomingen."
+  },
+  {
+    "question": "Waarom zijn regelmatige pauzes belangrijk?",
+    "options": [
+      "Ze zijn tijdverspilling",
+      "Ze voorkomen burn-out en verhogen productiviteit",
+      "Alleen voor luie mensen",
+      "Ze verstoren de flow"
+    ],
+    "correct": 1,
+    "explanation": "Regelmatige pauzes geven de hersenen rust en kunnen de productiviteit daadwerkelijk verhogen."
+  },
+  {
+    "question": "Wat is een zelfzorgplan?",
+    "options": [
+      "Een trainingsplan",
+      "Een plan voor hoe je voor jezelf zorgt",
+      "Een dieet",
+      "Een behandelplan"
+    ],
+    "correct": 1,
+    "explanation": "Een zelfzorgplan is een persoonlijk plan voor verschillende vormen van zelfzorg."
+  },
+  {
+    "question": "Kan zelfzorg er voor iedereen anders uitzien?",
+    "options": [
+      "Nee, het is hetzelfde voor iedereen",
+      "Ja, het is individueel",
+      "Alleen voor sommigen",
+      "Er zijn vaste regels"
+    ],
+    "correct": 1,
+    "explanation": "Zelfzorg is persoonlijk en kan er heel verschillend uitzien van persoon tot persoon."
+  },
+  {
+    "question": "Wat is zelfmedeleven?",
+    "options": [
+      "Medelijden met jezelf",
+      "Vriendelijk voor jezelf zijn in moeilijke tijden",
+      "Alles verontschuldigen",
+      "Geen verantwoordelijkheid nemen"
+    ],
+    "correct": 1,
+    "explanation": "Zelfmedeleven gaat over jezelf met vriendelijkheid behandelen, vooral als het moeilijk is."
+  },
+  {
+    "question": "Hoe kan beweging zelfzorg zijn?",
+    "options": [
+      "Alleen intensieve training telt",
+      "Elke beweging die goed voelt is zelfzorg",
+      "Beweging is een plicht",
+      "Alleen voor de atletischen"
+    ],
+    "correct": 1,
+    "explanation": "Beweging die goed voelt voor je lichaam is waardevolle zelfzorg."
+  },
+  {
+    "question": "Wat is een ochtendroutine?",
+    "options": [
+      "Laat opstaan",
+      "Bewuste ochtendroutines die de toon zetten voor de dag",
+      "Alleen voor ochtendmensen",
+      "Eerst je telefoon checken"
+    ],
+    "correct": 1,
+    "explanation": "Een goede ochtendroutine kan je een positieve start van de dag geven."
+  },
+  {
+    "question": "Kan therapie zelfzorg zijn?",
+    "options": [
+      "Nee, het is behandeling",
+      "Ja, hulp zoeken is zelfzorg",
+      "Alleen voor zieken",
+      "Het is te duur"
+    ],
+    "correct": 1,
+    "explanation": "Professionele hulp zoeken wanneer je het nodig hebt is een belangrijke vorm van zelfzorg."
+  },
+  {
+    "question": "Wat is mindfulnessbeweging?",
+    "options": [
+      "Snelle beweging",
+      "Beweging met bewuste aandacht",
+      "Alleen yoga",
+      "Stilstand"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulnessbeweging is bewegen met volledige aandacht voor lichaam en ademhaling."
+  },
+  {
+    "question": "Waarom is dankbaarheid een deel van zelfzorg?",
+    "options": [
+      "Dat is het niet",
+      "Het verbetert je humeur en perspectief",
+      "Alleen voor positieven",
+      "Het is naiëf"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheidsoefeningen ondersteunen mentale gezondheid en zijn een vorm van emotionele zelfzorg."
+  },
+  {
+    "question": "Wat is een avondroutine?",
+    "options": [
+      "Laat werken",
+      "Bewuste avondroutines voor betere slaap",
+      "Tot middernacht TV-kijken",
+      "E-mails checken"
+    ],
+    "correct": 1,
+    "explanation": "Goede avondroutines bereiden lichaam en geest voor op rust en goede slaap."
+  },
+  {
+    "question": "Kan lezen zelfzorg zijn?",
+    "options": [
+      "Alleen zelfhulpboeken",
+      "Ja, lezen geeft mentale stimulatie en rust",
+      "Lezen is saai",
+      "Alleen voor studenten"
+    ],
+    "correct": 1,
+    "explanation": "Lezen kan zowel stimulerend als ontspannend zijn, en is waardevolle zelfzorg."
+  },
+  {
+    "question": "Wat zijn bad- of douchetijdrituelen?",
+    "options": [
+      "Alleen hygiëne",
+      "Bewuste rituelen voor ontspanning en verzorging",
+      "Tijdverspilling",
+      "Alleen voor luxe"
+    ],
+    "correct": 1,
+    "explanation": "Van baden of douchen een bewust ritueel maken kan ontspannend en voedend zijn."
+  },
+  {
+    "question": "Hoe kan aromatherapie zelfzorg zijn?",
+    "options": [
+      "Dat kan het niet",
+      "Geuren kunnen het humeur en welzijn beïnvloeden",
+      "Alleen placebo",
+      "Alleen voor sommigen"
+    ],
+    "correct": 1,
+    "explanation": "Aromatherapie kan door de reukzin invloed uitoefenen op het humeur en stress."
+  },
+  {
+    "question": "Wat is grenzen stellen als zelfzorg?",
+    "options": [
+      "Moeilijk doen",
+      "Je eigen tijd en energie beschermen",
+      "Iedereen vermijden",
+      "Egoïstisch zijn"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen stellen beschermt je middelen en is belangrijke zelfzorg."
+  },
+  {
+    "question": "Kan stilte zelfzorg zijn?",
+    "options": [
+      "Nee, het is saai",
+      "Ja, stilte geeft de hersenen rust",
+      "Alleen voor introverten",
+      "Het is moeilijk"
+    ],
+    "correct": 1,
+    "explanation": "Perioden van stilte geven de hersenen de kans om te rusten en te verwerken."
+  },
+  {
+    "question": "Wat is een check-in met jezelf?",
+    "options": [
+      "Het gewicht controleren",
+      "Regelmatig je eigen gevoelens en behoeften controleren",
+      "Naar de dokter gaan",
+      "Anderen vragen"
+    ],
+    "correct": 1,
+    "explanation": "Een check-in is even stilstaan en jezelf vragen hoe het echt met je gaat."
+  },
+  {
+    "question": "Waarom is het belangrijk om kleine overwinningen te vieren?",
+    "options": [
+      "Het is kinderachtig",
+      "Het bouwt positief zelfbeeld op",
+      "Alleen grote overwinningen tellen",
+      "Het is opscheppen"
+    ],
+    "correct": 1,
+    "explanation": "Het erkennen van kleine overwinningen versterkt motivatie en zelfvertrouwen."
+  },
+  {
+    "question": "Kan opruimen zelfzorg zijn?",
+    "options": [
+      "Nee, het is alleen maar opruimen",
+      "Ja, opgeruimde omgevingen kunnen mentale rust bieden",
+      "Alleen voor nette mensen",
+      "Het kost te veel tijd"
+    ],
+    "correct": 1,
+    "explanation": "Een opgeruimde omgeving kan stress verminderen en een gevoel van controle geven."
+  },
+  {
+    "question": "Wat is compassievolle zelfpraat?",
+    "options": [
+      "Hardop praten",
+      "Op een vriendelijke manier tegen jezelf praten",
+      "Positief denken",
+      "Jezelf constant prijzen"
+    ],
+    "correct": 1,
+    "explanation": "Compassievolle zelfpraat is tegen jezelf praten zoals je tegen een goede vriend zou doen."
+  },
+  {
+    "question": "Kan lachen zelfzorg zijn?",
+    "options": [
+      "Nee, het is alleen maar plezier",
+      "Ja, lachen laat endorfines vrijkomen en vermindert stress",
+      "Alleen als je gelukkig bent",
+      "Het is niet serieus"
+    ],
+    "correct": 1,
+    "explanation": "Lachen heeft daadwerkelijke gezondheidsvoordelen en is een vorm van zelfzorg."
+  }
+]

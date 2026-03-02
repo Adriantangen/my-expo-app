@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Vad är tacksamhet?",
+    "options": [
+      "Att låtsas att allt är bra",
+      "Att uppskatta det goda i livet",
+      "Att ignorera problem",
+      "Att vara artig"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet handlar om att aktivt lägga märke till och uppskatta det positiva."
+  },
+  {
+    "question": "Hur påverkar tacksamhet hjärnan?",
+    "options": [
+      "Ingen effekt",
+      "Frigör välmåendehormoner",
+      "Gör dig trött",
+      "Minskar hjärnaktiviteten"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet aktiverar belöningscentret och frigör välmåendehormoner."
+  },
+  {
+    "question": "Vad är en tacksamhetsdagbok?",
+    "options": [
+      "En vanlig dagbok",
+      "En logg över saker du är tacksam för",
+      "En önskelista",
+      "En klagobok"
+    ],
+    "correct": 1,
+    "explanation": "En tacksamhetsdagbok är en daglig praktik med att skriva ner saker du är tacksam för."
+  },
+  {
+    "question": "Hur ofta bör man praktisera tacksamhet?",
+    "options": [
+      "Bara på födelsedagen",
+      "Regelbundet, gärna dagligen",
+      "En gång om året",
+      "Bara när allt är bra"
+    ],
+    "correct": 1,
+    "explanation": "Regelbunden praktik ger bäst effekt på välbefinnande och livskvalitet."
+  },
+  {
+    "question": "Kan tacksamhet förbättra sömnen?",
+    "options": [
+      "Nej",
+      "Ja, det kan lugna sinnet före sängdags",
+      "Bara ibland",
+      "Det håller dig vaken"
+    ],
+    "correct": 1,
+    "explanation": "Forskning visar att tacksamhet före sänggåendet kan förbättra sömnkvaliteten."
+  },
+  {
+    "question": "Är det möjligt att vara tacksam i svåra tider?",
+    "options": [
+      "Nej",
+      "Ja, för de små sakerna",
+      "Bara för positiva saker",
+      "Det är falskt"
+    ],
+    "correct": 1,
+    "explanation": "Även i svåra tider kan man hitta små saker att vara tacksam för."
+  },
+  {
+    "question": "Hur påverkar tacksamhet relationer?",
+    "options": [
+      "Ingen effekt",
+      "Det stärker band och ökar tillfredsställelse",
+      "Det gör dig beroende",
+      "Det försvagar relationer"
+    ],
+    "correct": 1,
+    "explanation": "Att uttrycka tacksamhet stärker relationer och ökar ömsesidig tillfredsställelse."
+  },
+  {
+    "question": "Vad är en enkel tacksamhetsövning?",
+    "options": [
+      "Att klaga mindre",
+      "Att lista tre saker du är tacksam för",
+      "Att tänka på vad du saknar",
+      "Att jämföra med andra"
+    ],
+    "correct": 1,
+    "explanation": "En enkel övning är att dagligen notera tre saker du är tacksam för."
+  },
+  {
+    "question": "Kan tacksamhet minska stress?",
+    "options": [
+      "Nej",
+      "Ja, genom att skifta fokus till det positiva",
+      "Det ökar stress",
+      "Bara temporärt"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet hjälper till att skifta fokus från det negativa till det positiva."
+  },
+  {
+    "question": "Varför är det bra att uttrycka tacksamhet till andra?",
+    "options": [
+      "Det är inte bra",
+      "Det stärker både givaren och mottagaren",
+      "Bara för mottagaren",
+      "Det är pinsamt"
+    ],
+    "correct": 1,
+    "explanation": "Att uttrycka tacksamhet ökar välmåendet för både den som ger och mottar."
+  },
+  {
+    "question": "Kan barn lära sig tacksamhet?",
+    "options": [
+      "Nej, de är för unga",
+      "Ja, det kan läras i alla åldrar",
+      "Bara tonåringar",
+      "Bara vuxna"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet kan läras och praktiseras från ung ålder."
+  },
+  {
+    "question": "Hur påverkar tacksamhet mental hälsa?",
+    "options": [
+      "Ingen effekt",
+      "Minskar ångest och depression",
+      "Försämrar mental hälsa",
+      "Bara kortsiktig effekt"
+    ],
+    "correct": 1,
+    "explanation": "Forskning visar att tacksamhet kan minska symptom på ångest och depression."
+  },
+  {
+    "question": "Vad betyder det att ta saker för givet?",
+    "options": [
+      "Att vara tacksam",
+      "Att inte uppskatta det du har",
+      "Att vara nöjd",
+      "Att vara realistisk"
+    ],
+    "correct": 1,
+    "explanation": "Att ta saker för givet innebär att inte lägga märke till eller uppskatta det goda."
+  },
+  {
+    "question": "Är tacksamhet detsamma som att ignorera problem?",
+    "options": [
+      "Ja",
+      "Nej, det handlar om att också se det positiva",
+      "De är relaterade",
+      "Bara ibland"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet betyder inte att ignorera problem, utan att också bekräfta det goda."
+  },
+  {
+    "question": "Kan tacksamhet förbättra fysisk hälsa?",
+    "options": [
+      "Nej",
+      "Ja, forskning visar positiva hälsoeffekter",
+      "Bara mental hälsa",
+      "Det är en myt"
+    ],
+    "correct": 1,
+    "explanation": "Forskning visar att tacksamhet är kopplat till bättre sömn och starkare immunförsvar."
+  },
+  {
+    "question": "Vad är bäst: att tänka eller skriva tacksamhet?",
+    "options": [
+      "Bara tänka",
+      "Att skriva har starkare effekt",
+      "De är lika",
+      "Ingen fungerar"
+    ],
+    "correct": 1,
+    "explanation": "Forskning visar att att skriva ned tacksamhet har starkare positiv effekt."
+  },
+  {
+    "question": "Varför är det viktigt att vara specifik med tacksamhet?",
+    "options": [
+      "Det är inte viktigt",
+      "Specifika saker ger starkare känsla",
+      "Generellt är bättre",
+      "Det tar för lång tid"
+    ],
+    "correct": 1,
+    "explanation": "Att vara specifik hjälper hjärnan att verkligen känna och uppskatta det goda."
+  },
+  {
+    "question": "Kan tacksamhet hjälpa mot ensamhet?",
+    "options": [
+      "Nej",
+      "Ja, det kan framhäva positiva relationer",
+      "Bara i grupp",
+      "Det gör det värre"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet kan hjälpa med att lägga märke till och uppskatta de relationer du har."
+  },
+  {
+    "question": "Hur kan tacksamhet hjälpa mot jämförelse?",
+    "options": [
+      "Det hjälper inte",
+      "Genom att fokusera på ditt eget liv",
+      "Genom att jämföra mer",
+      "Genom att undvika andra"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet flyttar fokus från vad andra har till vad du själv har och uppskattar."
+  },
+  {
+    "question": "Är det möjligt att känna tacksamhet och sorg samtidigt?",
+    "options": [
+      "Nej",
+      "Ja, känslor kan existera tillsammans",
+      "Du måste välja",
+      "Bara om du är förvirrad"
+    ],
+    "correct": 1,
+    "explanation": "Det är helt naturligt att känna flera känslor samtidigt - tacksamhet utesluter inte sorg."
+  },
+  {
+    "question": "Vad är ett tacksamhetsbrev?",
+    "options": [
+      "Ett klagomål",
+      "Ett brev där du uttrycker tacksamhet",
+      "En räkning",
+      "En inbjudan"
+    ],
+    "correct": 1,
+    "explanation": "Ett tacksamhetsbrev är ett brev där du uttrycker din tacksamhet till någon."
+  },
+  {
+    "question": "Kan tacksamhet stärka immunförsvaret?",
+    "options": [
+      "Nej",
+      "Ja, via stressreduktion",
+      "Bara med mediciner",
+      "Det är en myt"
+    ],
+    "correct": 1,
+    "explanation": "Forskning antyder att tacksamhet kan ha positiva effekter på immunförsvaret."
+  },
+  {
+    "question": "Vad är en tacksamhetsburk?",
+    "options": [
+      "En blomstervas",
+      "En burk där du samlar tacksamhetsanteckningar",
+      "En spargris",
+      "En dekoration"
+    ],
+    "correct": 1,
+    "explanation": "En tacksamhetsburk är ett roligt sätt att samla tacksamhetsanteckningar över tid."
+  },
+  {
+    "question": "Varför är morgontacksamhet effektivt?",
+    "options": [
+      "Det är inte effektivt",
+      "Det ger en positiv start på dagen",
+      "Morgonen är inte viktig",
+      "Kvällen är bättre"
+    ],
+    "correct": 1,
+    "explanation": "Att börja dagen med tacksamhet kan ge ett positivt perspektiv för resten av dagen."
+  },
+  {
+    "question": "Kan tacksamhet påverka beslutsfattande?",
+    "options": [
+      "Nej",
+      "Ja, det kan ge bättre perspektiv",
+      "Det förvirrar",
+      "Bara i stora beslut"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet kan hjälpa till att se situationer från ett mer balanserat perspektiv."
+  },
+  {
+    "question": "Vad är reflekterande tacksamhet?",
+    "options": [
+      "Att se i spegeln",
+      "Att tänka tillbaka på goda upplevelser",
+      "En speciell teknik",
+      "Meditation"
+    ],
+    "correct": 1,
+    "explanation": "Reflekterande tacksamhet handlar om att se tillbaka och uppskatta upplevelser över tid."
+  },
+  {
+    "question": "Kan tacksamhet hjälpa med arbetsbelastning?",
+    "options": [
+      "Nej",
+      "Ja, det kan ge perspektiv",
+      "Bara hemma",
+      "Det är oprofessionellt"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet på jobbet kan öka tillfredsställelsen och minska stresskänslan."
+  },
+  {
+    "question": "Vad är en tacksamhetsmeditation?",
+    "options": [
+      "Vanlig meditation",
+      "Meditation fokuserad på det goda",
+      "En böneform",
+      "Inte en sak"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhetsmeditation kombinerar meditation med reflektion över det goda."
+  },
+  {
+    "question": "Varför är tacksamhet viktig i familjer?",
+    "options": [
+      "Det är inte viktigt",
+      "Det stärker familjeband",
+      "Bara för vuxna",
+      "Det är för högtidligt"
+    ],
+    "correct": 1,
+    "explanation": "Att uttrycka tacksamhet i familjen stärker relationer och skapar en positiv miljö."
+  },
+  {
+    "question": "Kan man vara tacksam för utmaningar?",
+    "options": [
+      "Nej, det är konstigt",
+      "Ja, för lärande och tillväxt",
+      "Bara efteråt",
+      "Aldrig"
+    ],
+    "correct": 1,
+    "explanation": "Utmaningar kan ge värdefulla lärdomar som man kan vara tacksam för."
+  },
+  {
+    "question": "Vad är tacksamhet före måltider?",
+    "options": [
+      "En tradition",
+      "Att uppskatta maten du har",
+      "Bara religiöst",
+      "Slöseri med tid"
+    ],
+    "correct": 1,
+    "explanation": "Att vara tacksam före måltider är ett fint sätt att praktisera daglig tacksamhet."
+  },
+  {
+    "question": "Hur kan tacksamhet hjälpa med ilska?",
+    "options": [
+      "Det hjälper inte",
+      "Det kan ge ett annat perspektiv",
+      "Det undertrycker ilska",
+      "Bara tillfälligt"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet kan hjälpa med att se situationen från ett bredare perspektiv."
+  },
+  {
+    "question": "Vad är en tacksamhetspartner?",
+    "options": [
+      "En romantisk partner",
+      "Någon du delar tacksamhet med",
+      "En terapeut",
+      "En kollega"
+    ],
+    "correct": 1,
+    "explanation": "En tacksamhetspartner är någon du regelbundet delar tacksamhetsstunder med."
+  },
+  {
+    "question": "Kan tacksamhet hjälpa med självkritik?",
+    "options": [
+      "Nej",
+      "Ja, genom att fokusera på styrkor",
+      "Det förstärker kritik",
+      "Bara för vissa"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet för egna styrkor kan motverka överdriven självkritik."
+  },
+  {
+    "question": "Vad är kvällstacksamhet?",
+    "options": [
+      "Att vara tacksam på kvällen",
+      "Att reflektera över dagens goda saker",
+      "En fest",
+      "En tradition"
+    ],
+    "correct": 1,
+    "explanation": "Kvällstacksamhet är att avsluta dagen med att tänka på det du är tacksam för."
+  },
+  {
+    "question": "Varför är små saker viktiga i tacksamhet?",
+    "options": [
+      "De är inte viktiga",
+      "Små saker utgör det mesta av livet",
+      "Bara stora saker räknas",
+      "Det är ytligt"
+    ],
+    "correct": 1,
+    "explanation": "De små vardagliga sakerna utgör mestadelen av livet och förtjänar uppskattning."
+  },
+  {
+    "question": "Kan tacksamhet stärka optimism?",
+    "options": [
+      "Nej",
+      "Ja, det ger en mer positiv syn",
+      "Det är naivt",
+      "Bara för optimister"
+    ],
+    "correct": 1,
+    "explanation": "Regelbunden tacksamhetspraktik kan stärka en mer optimistisk livsinställning."
+  },
+  {
+    "question": "Vad är tacksamhet för kroppen?",
+    "options": [
+      "Att vara nöjd med utseendet",
+      "Att uppskatta kroppens funktioner",
+      "Träning",
+      "Diet"
+    ],
+    "correct": 1,
+    "explanation": "Att vara tacksam för vad kroppen kan göra kan förbättra kroppsbilden."
+  },
+  {
+    "question": "Hur kan tacksamhet hjälpa i konflikter?",
+    "options": [
+      "Det hjälper inte",
+      "Det kan ge perspektiv på det positiva i relationen",
+      "Det undviker konflikten",
+      "Bara efteråt"
+    ],
+    "correct": 1,
+    "explanation": "Att komma ihåg det positiva kan hjälpa med att navigera konflikter mer konstruktivt."
+  },
+  {
+    "question": "Kan tacksamhet vara en vana?",
+    "options": [
+      "Nej",
+      "Ja, med regelbunden praktik",
+      "Det är för svårt",
+      "Bara för vissa"
+    ],
+    "correct": 1,
+    "explanation": "Som alla vanor kan tacksamhet stärkas genom regelbunden praktik."
+  },
+  {
+    "question": "Vad är tacksamhetsritualer?",
+    "options": [
+      "Religiösa ritualer",
+      "Regelbundna praktiker för tacksamhet",
+      "Särskilda tillfällen",
+      "Familjefester"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhetsritualer är vanor du utför regelbundet för att odla tacksamhet."
+  },
+  {
+    "question": "Hur påverkar tacksamhet kreativitet?",
+    "options": [
+      "Ingen effekt",
+      "Positivt sinne kan främja kreativitet",
+      "Det hämmar kreativitet",
+      "Bara för konstnärer"
+    ],
+    "correct": 1,
+    "explanation": "Ett positivt sinne från tacksamhet kan öppna för mer kreativt tänkande."
+  },
+  {
+    "question": "Kan tacksamhet delas i grupper?",
+    "options": [
+      "Nej",
+      "Ja, det förstärker upplevelsen",
+      "Det är pinsamt",
+      "Bara i terapi"
+    ],
+    "correct": 1,
+    "explanation": "Att dela tacksamhet i grupp kan skapa gemenskap och förstärka positiva känslor."
+  },
+  {
+    "question": "Vad är tacksamhet för naturen?",
+    "options": [
+      "Miljöaktivism",
+      "Att uppskatta naturens skönhet",
+      "Bara för friluftsmänniskor",
+      "Det är för romantiskt"
+    ],
+    "correct": 1,
+    "explanation": "Att vara tacksam för naturen kan öka välbefinnande och miljömedvetenhet."
+  },
+  {
+    "question": "Varför kan tacksamhet kännas svårt?",
+    "options": [
+      "Det är inte svårt",
+      "Negativa tankar kan dominera",
+      "Det är falskt",
+      "Bara för negativa"
+    ],
+    "correct": 1,
+    "explanation": "Hjärnan har en tendens att fokusera på det negativa, så tacksamhet kräver övning."
+  },
+  {
+    "question": "Kan tacksamhet hjälpa med sorg?",
+    "options": [
+      "Nej",
+      "Ja, genom att värdera minnen",
+      "Det är respektlöst",
+      "Bara efteråt"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet för minnen och tid tillsammans kan vara en del av sorgprocessen."
+  },
+  {
+    "question": "Vad är tacksamhet för ögonblicket?",
+    "options": [
+      "Att vara otålig",
+      "Att uppskatta nuet",
+      "Att glömma det förflutna",
+      "Bara meditation"
+    ],
+    "correct": 1,
+    "explanation": "Att vara tacksam för ögonblicket handlar om att uppskatta det som händer just nu."
+  },
+  {
+    "question": "Hur kan tacksamhet hjälpa med oro?",
+    "options": [
+      "Det hjälper inte",
+      "Det kan flytta fokus till nuet",
+      "Det ignorerar bekymmer",
+      "Bara för lugna"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet kan hjälpa med att rikta uppmärksamheten tillbaka till det positiva i nuet."
+  },
+  {
+    "question": "Kan tacksamhet läras?",
+    "options": [
+      "Nej, det är medfött",
+      "Ja, det är en färdighet",
+      "Bara som barn",
+      "Det är för sent"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhet är en färdighet som kan utvecklas och stärkas genom praktik."
+  },
+  {
+    "question": "Vilken är den bästa tiden för tacksamhet?",
+    "options": [
+      "Bara på morgonen",
+      "När som helst som passar dig",
+      "Bara på kvällen",
+      "Det är inte viktigt"
+    ],
+    "correct": 1,
+    "explanation": "Den bästa tiden är den som fungerar för dig och din rutin."
+  }
+]

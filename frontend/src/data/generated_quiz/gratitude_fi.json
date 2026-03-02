@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Mitä kiitollisuus tarkoittaa?",
+    "options": [
+      "Teeskentelyä, että kaikki on hyvin",
+      "Hyvien asioiden arvostamista elämässä",
+      "Ongelmiin keskittymättä jättämistä",
+      "Kohteliaisuutta"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus tarkoittaa positiivisten asioiden huomaamista ja arvostamista."
+  },
+  {
+    "question": "Miten kiitollisuus vaikuttaa aivoihin?",
+    "options": [
+      "Ei vaikutusta",
+      "Vapauttaa hyvänolon hormoneja",
+      "Tekee sinut väsyneeksi",
+      "Vähentää aivojen toimintaa"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus aktivoi aivojen palkkiokeskuksen ja vapauttaa hyvänolon hormoneja."
+  },
+  {
+    "question": "Mikä on kiitollisuuspäiväkirja?",
+    "options": [
+      "Tavallinen päiväkirja",
+      "Kirjanpito asioista, joista olet kiitollinen",
+      "Toivelista",
+      "Valituskirja"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuuspäiväkirja on päivittäinen tapa kirjoittaa asioita, joista on kiitollinen."
+  },
+  {
+    "question": "Kuinka usein kiitollisuutta tulisi harjoittaa?",
+    "options": [
+      "Vain syntymäpäivänä",
+      "Säännöllisesti, mielellään päivittäin",
+      "Kerran vuodessa",
+      "Vain kun kaikki on hyvin"
+    ],
+    "correct": 1,
+    "explanation": "Säännöllinen harjoittelu tarjoaa parhaat vaikutukset hyvinvointiin ja elämänlaatuun."
+  },
+  {
+    "question": "Voiko kiitollisuus parantaa unta?",
+    "options": [
+      "Ei",
+      "Kyllä, se voi rauhoittaa mieltä ennen nukkumaanmenoa",
+      "Vain joskus",
+      "Se pitää sinut hereillä"
+    ],
+    "correct": 1,
+    "explanation": "Tutkimukset osoittavat, että kiitollisuus ennen nukkumaanmenoa voi parantaa unen laatua."
+  },
+  {
+    "question": "Voiko olla kiitollinen vaikeina aikoina?",
+    "options": [
+      "Ei",
+      "Kyllä, pienistä asioista",
+      "Vain positiivisista asioista",
+      "Se on vääristeltyä"
+    ],
+    "correct": 1,
+    "explanation": "Vaikeinakin aikoina voi löytää pieniä asioita, joista olla kiitollinen."
+  },
+  {
+    "question": "Miten kiitollisuus vaikuttaa ihmissuhteisiin?",
+    "options": [
+      "Ei vaikutusta",
+      "Vahvistaa siteitä ja lisää tyytyväisyyttä",
+      "Tekee sinut riippuvaiseksi",
+      "Heikentää suhteita"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuuden ilmaiseminen vahvistaa suhteita ja lisää molemminpuolista tyytyväisyyttä."
+  },
+  {
+    "question": "Mikä on yksinkertainen kiitollisuusharjoitus?",
+    "options": [
+      "Valittamista vähemmän",
+      "Kolmen kiitollisuuden aiheen listaaminen",
+      "Ajattelu siitä, mitä puuttuu",
+      "Vertailu muihin"
+    ],
+    "correct": 1,
+    "explanation": "Yksinkertainen harjoitus on kirjata päivittäin kolme asiaa, joista on kiitollinen."
+  },
+  {
+    "question": "Voiko kiitollisuus vähentää stressiä?",
+    "options": [
+      "Ei",
+      "Kyllä, keskittymällä positiiviseen",
+      "Se lisää stressiä",
+      "Vain tilapäisesti"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus auttaa siirtämään fokuksen negatiivisesta positiiviseen."
+  },
+  {
+    "question": "Miksi on hyvä ilmaista kiitollisuutta muille?",
+    "options": [
+      "Se ei ole hyvä asia",
+      "Se vahvistaa sekä antajaa että vastaanottajaa",
+      "Vain vastaanottajalle",
+      "Se on kiusallista"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuuden ilmaiseminen lisää hyvinvointia sekä antajalle että vastaanottajalle."
+  },
+  {
+    "question": "Voivatko lapset oppia kiitollisuutta?",
+    "options": [
+      "Ei, he ovat liian nuoria",
+      "Kyllä, sitä voi oppia missä iässä tahansa",
+      "Vain teini-ikäiset",
+      "Vain aikuiset"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus voidaan oppia ja harjoitella jo nuoresta iästä alkaen."
+  },
+  {
+    "question": "Miten kiitollisuus vaikuttaa mielenterveyteen?",
+    "options": [
+      "Ei vaikutusta",
+      "Vähentää ahdistusta ja masennusta",
+      "Heikentää mielenterveyttä",
+      "Vain lyhytaikainen vaikutus"
+    ],
+    "correct": 1,
+    "explanation": "Tutkimukset osoittavat, että kiitollisuus voi vähentää ahdistuksen ja masennuksen oireita."
+  },
+  {
+    "question": "Mitä tarkoittaa pitää asioita itsestäänselvyytenä?",
+    "options": [
+      "Olla kiitollinen",
+      "Ei arvostaa sitä, mitä sinulla on",
+      "Olla tyytyväinen",
+      "Olla realistinen"
+    ],
+    "correct": 1,
+    "explanation": "Pitää asioita itsestäänselvyytenä tarkoittaa, ettei huomaa tai arvosta hyviä asioita."
+  },
+  {
+    "question": "Onko kiitollisuus sama asia kuin ongelmien sivuuttaminen?",
+    "options": [
+      "Kyllä",
+      "Ei, se tarkoittaa myös positiivisten asioiden näkemistä",
+      "Ne liittyvät toisiinsa",
+      "Vain joskus"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus ei tarkoita ongelmien sivuuttamista, vaan myös hyvien asioiden tunnistamista."
+  },
+  {
+    "question": "Voiko kiitollisuus parantaa fyysistä terveyttä?",
+    "options": [
+      "Ei",
+      "Kyllä, tutkimukset osoittavat positiivisia terveysvaikutuksia",
+      "Vain mielenterveyttä",
+      "Se on myytti"
+    ],
+    "correct": 1,
+    "explanation": "Tutkimukset osoittavat, että kiitollisuus liittyy parempaan uneen ja vahvempaan immuunijärjestelmään."
+  },
+  {
+    "question": "Mikä on parempi: ajatella vai kirjoittaa kiitollisuuden aiheita?",
+    "options": [
+      "Vain ajatella",
+      "Kirjoittaminen on tehokkaampaa",
+      "Ne ovat yhtä hyviä",
+      "Mikään ei toimi"
+    ],
+    "correct": 1,
+    "explanation": "Tutkimukset osoittavat, että kiitollisuuden aiheiden kirjoittaminen on vaikuttavampaa."
+  },
+  {
+    "question": "Miksi on tärkeää olla tarkka kiitollisuudessa?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Tarkat asiat synnyttävät voimakkaamman tunteen",
+      "Yleisyys on parempi",
+      "Se vie liikaa aikaa"
+    ],
+    "correct": 1,
+    "explanation": "Olla tarkka auttaa aivoja todella tuntemaan ja arvostamaan hyviä asioita."
+  },
+  {
+    "question": "Voiko kiitollisuus auttaa yksinäisyyteen?",
+    "options": [
+      "Ei",
+      "Kyllä, se voi korostaa positiivisia yhteyksiä",
+      "Vain ryhmissä",
+      "Se pahentaa asiaa"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus voi auttaa huomaamaan ja arvostamaan niitä yhteyksiä, joita sinulla on."
+  },
+  {
+    "question": "Miten kiitollisuus voi auttaa vertailun suhteen?",
+    "options": [
+      "Ei auta",
+      "Keskittymällä omaan elämään",
+      "Vertailun lisäämisellä",
+      "Välttämällä muita"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus siirtää huomion siitä, mitä muilla on, siihen, mitä itsellä on ja arvostaa."
+  },
+  {
+    "question": "Onko mahdollista tuntea kiitollisuutta ja surua yhtä aikaa?",
+    "options": [
+      "Ei",
+      "Kyllä, tunteet voivat esiintyä yhdessä",
+      "Sinun täytyy valita",
+      "Vain jos olet hämmentynyt"
+    ],
+    "correct": 1,
+    "explanation": "On täysin luonnollista tuntea useita tunteita yhtä aikaa – kiitollisuus ei sulje pois surua."
+  },
+  {
+    "question": "Mikä on kiitollisuuskirje?",
+    "options": [
+      "Valitus",
+      "Kirje, jossa ilmaistaan kiitollisuutta",
+      "Lasku",
+      "Kutsu"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuuskirje on kirje, jossa ilmaistaan kiitollisuutta jollekin."
+  },
+  {
+    "question": "Voiko kiitollisuus vahvistaa immuunijärjestelmää?",
+    "options": [
+      "Ei",
+      "Kyllä, stressin vähentämisen kautta",
+      "Vain lääkkeillä",
+      "Se on myytti"
+    ],
+    "correct": 1,
+    "explanation": "Tutkimukset viittaavat siihen, että kiitollisuus voi vaikuttaa positiivisesti immuunijärjestelmään."
+  },
+  {
+    "question": "Mikä on kiitollisuuspurkki?",
+    "options": [
+      "Kukkavaasi",
+      "Purkkki, johon kerätään kiitollisuusmuistiinpanoja",
+      "Säästöpossu",
+      "Koriste"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuuspurkki on hauska tapa kerätä kiitollisuusmuistiinpanoja ajan mittaan."
+  },
+  {
+    "question": "Miksi aamukiitollisuus on tehokasta?",
+    "options": [
+      "Se ei ole tehokasta",
+      "Se asettaa päivän positiiviseen suuntaan",
+      "Aamu ei ole tärkeä",
+      "Ilta on parempi"
+    ],
+    "correct": 1,
+    "explanation": "Päivän aloittaminen kiitollisuudella voi antaa positiivisen näkökulman koko päiväksi."
+  },
+  {
+    "question": "Voiko kiitollisuus vaikuttaa päätöksentekoon?",
+    "options": [
+      "Ei",
+      "Kyllä, se voi antaa paremman näkökulman",
+      "Se hämmentää",
+      "Vain suurissa päätöksissä"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus voi auttaa näkemään tilanteet tasapainoisemmin."
+  },
+  {
+    "question": "Mitä on reflektoiva kiitollisuus?",
+    "options": [
+      "Peiliin katsomista",
+      "Hyvien kokemusten muistelemista",
+      "Erityinen tekniikka",
+      "Meditaatio"
+    ],
+    "correct": 1,
+    "explanation": "Reflektoiva kiitollisuus tarkoittaa menneiden kokemusten arvostamista ajan myötä."
+  },
+  {
+    "question": "Voiko kiitollisuus auttaa työpaineessa?",
+    "options": [
+      "Ei",
+      "Kyllä, se voi antaa perspektiiviä",
+      "Vain kotona",
+      "Se on epäammattimaista"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus työssä voi lisätä tyytyväisyyttä ja vähentää stressin tunnetta."
+  },
+  {
+    "question": "Mikä on kiitollisuusmeditaatio?",
+    "options": [
+      "Tavallinen meditaatio",
+      "Meditaatio, joka keskittyy hyviin asioihin",
+      "Rukouksen muoto",
+      "Ei ole olemassa"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuusmeditaatio yhdistää meditaation ja hyvien asioiden pohdinnan."
+  },
+  {
+    "question": "Miksi kiitollisuus on tärkeää perheissä?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Se vahvistaa perhesiteitä",
+      "Vain aikuisille",
+      "Se on liian juhlavaa"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuuden ilmaiseminen perheessä vahvistaa suhteita ja luo positiivisen ilmapiirin."
+  },
+  {
+    "question": "Voiko haasteista olla kiitollinen?",
+    "options": [
+      "Ei, se on outoa",
+      "Kyllä, oppimisen ja kasvun vuoksi",
+      "Vain jälkeenpäin",
+      "Ei koskaan"
+    ],
+    "correct": 1,
+    "explanation": "Haasteet voivat antaa arvokkaita oppitunteja, joista voi olla kiitollinen."
+  },
+  {
+    "question": "Mitä on kiitollisuus ennen aterioita?",
+    "options": [
+      "Perinne",
+      "Ruokasi arvostamista",
+      "Vain uskonnollista",
+      "Ajanhukkaa"
+    ],
+    "correct": 1,
+    "explanation": "Olla kiitollinen ennen aterioita on hieno tapa harjoittaa päivittäistä kiitollisuutta."
+  },
+  {
+    "question": "Miten kiitollisuus voi auttaa vihassa?",
+    "options": [
+      "Se ei auta",
+      "Se voi antaa toisen näkökulman",
+      "Se tukahduttaa vihan",
+      "Vain väliaikaisesti"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus voi auttaa näkemään tilanteen laajemmasta näkökulmasta."
+  },
+  {
+    "question": "Mikä on kiitollisuuskumppani?",
+    "options": [
+      "Romanttinen kumppani",
+      "Henkilö, jonka kanssa jaat kiitollisuutta",
+      "Terapeutti",
+      "Työkaveri"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuuskumppani on henkilö, jonka kanssa säännöllisesti jaat kiitollisuuden hetkiä."
+  },
+  {
+    "question": "Voiko kiitollisuus auttaa itsekritiikissä?",
+    "options": [
+      "Ei",
+      "Kyllä, keskittymällä vahvuuksiin",
+      "Se lisää kritiikkiä",
+      "Vain joillekin"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus omista vahvuuksista voi vähentää liiallista itsekritiikkiä."
+  },
+  {
+    "question": "Mitä tarkoittaa iltakiitollisuus?",
+    "options": [
+      "Olla kiitollinen illalla",
+      "Päivän hyvien asioiden pohtiminen",
+      "Juhla",
+      "Perinne"
+    ],
+    "correct": 1,
+    "explanation": "Iltakiitollisuus tarkoittaa päivän päättämistä ajattelemalla, mistä olet kiitollinen."
+  },
+  {
+    "question": "Miksi pienet asiat ovat tärkeitä kiitollisuudessa?",
+    "options": [
+      "Ne eivät ole tärkeitä",
+      "Pienet asiat muodostavat suurimman osan elämästä",
+      "Vain suuret asiat lasketaan",
+      "Se on pinnallista"
+    ],
+    "correct": 1,
+    "explanation": "Pienet arkiaskareet muodostavat suurimman osan elämästä ja ansaitsevat arvostusta."
+  },
+  {
+    "question": "Voiko kiitollisuus vahvistaa optimismia?",
+    "options": [
+      "Ei",
+      "Kyllä, se antaa positiivisemman näkymän",
+      "Se on naiivia",
+      "Vain optimisteille"
+    ],
+    "correct": 1,
+    "explanation": "Säännöllinen kiitollisuuden harjoitus voi vahvistaa optimistisempaa elämänasennetta."
+  },
+  {
+    "question": "Mitä on kiitollisuus kehosta?",
+    "options": [
+      "Puolityytyväisyys ulkonäköön",
+      "Arvostus kehon toimintoja kohtaan",
+      "Liikunta",
+      "Ruokavalio"
+    ],
+    "correct": 1,
+    "explanation": "Olla kiitollinen siitä, mitä kehosi voi tehdä, voi parantaa kehonkuvaa."
+  },
+  {
+    "question": "Miten kiitollisuus voi auttaa konflikteissa?",
+    "options": [
+      "Se ei auta",
+      "Se voi antaa näkökulman suhteen positiivisiin puoliin",
+      "Se välttää konfliktin",
+      "Vain jälkikäteen"
+    ],
+    "correct": 1,
+    "explanation": "Positiivisen muistaminen voi auttaa navigoimaan konflikteja rakentavammin."
+  },
+  {
+    "question": "Voiko kiitollisuudesta tulla tapa?",
+    "options": [
+      "Ei",
+      "Kyllä, säännöllisellä harjoittelulla",
+      "Se on liian vaikeaa",
+      "Vain joillekin"
+    ],
+    "correct": 1,
+    "explanation": "Kuten kaikki tavat, kiitollisuutta voidaan vahvistaa säännöllisellä harjoittelulla."
+  },
+  {
+    "question": "Mitä ovat kiitollisuusrituaalit?",
+    "options": [
+      "Uskonnollisia rituaaleja",
+      "Säännöllisiä kiitollisuuden harjoituksia",
+      "Erityisiä tilaisuuksia",
+      "Perhejuhlia"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuusrituaalit ovat tapoja, joita teet säännöllisesti kiitollisuuden viljelemiseksi."
+  },
+  {
+    "question": "Miten kiitollisuus vaikuttaa luovuuteen?",
+    "options": [
+      "Ei vaikutusta",
+      "Positiivinen mieli voi edistää luovuutta",
+      "Se estää luovuutta",
+      "Vain taiteilijoille"
+    ],
+    "correct": 1,
+    "explanation": "Positiivinen mieli kiitollisuudesta voi avata ovia luovempaan ajatteluun."
+  },
+  {
+    "question": "Voiko kiitollisuutta jakaa ryhmissä?",
+    "options": [
+      "Ei",
+      "Kyllä, se vahvistaa kokemusta",
+      "Se on noloa",
+      "Vain terapiassa"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuuden jakaminen ryhmässä voi luoda yhteisöllisyyttä ja vahvistaa positiivisia tunteita."
+  },
+  {
+    "question": "Mitä on kiitollisuus luonnosta?",
+    "options": [
+      "Ympäristöaktivismia",
+      "Luonnon kauneuden arvostamista",
+      "Vain ulkoilmaihmisille",
+      "Se on liian romanttista"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus luonnosta voi lisätä hyvinvointia ja ympäristötietoisuutta."
+  },
+  {
+    "question": "Miksi kiitollisuus voi tuntua vaikealta?",
+    "options": [
+      "Se ei ole vaikeaa",
+      "Negatiiviset ajatukset voivat hallita",
+      "Se on teennäistä",
+      "Vain negatiivisille"
+    ],
+    "correct": 1,
+    "explanation": "Aivoilla on taipumus keskittyä negatiiviseen, joten kiitollisuus vaatii harjoittelua."
+  },
+  {
+    "question": "Voiko kiitollisuus auttaa surussa?",
+    "options": [
+      "Ei",
+      "Kyllä, arvostamalla muistoja",
+      "Se on epäkunnioittavaa",
+      "Vain jälkeenpäin"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus muistoista ja yhdessä vietetystä ajasta voi olla osa suruprosessia."
+  },
+  {
+    "question": "Mitä on hetken kiitollisuus?",
+    "options": [
+      "Olla kärsimätön",
+      "Nykyhetken arvostaminen",
+      "Menneisyyden unohtaminen",
+      "Vain meditaatio"
+    ],
+    "correct": 1,
+    "explanation": "Hetken kiitollisuus tarkoittaa sen arvostamista, mitä juuri nyt tapahtuu."
+  },
+  {
+    "question": "Miten kiitollisuus voi auttaa huolissa?",
+    "options": [
+      "Se ei auta",
+      "Se voi siirtää tarkkaavaisuuden nykyhetkeen",
+      "Se ohittaa huolenaiheet",
+      "Vain rauhallisille"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus voi auttaa tuomaan huomion takaisin nykyhetken positiivisiin asioihin."
+  },
+  {
+    "question": "Voiko kiitollisuutta oppia?",
+    "options": [
+      "Ei, se on synnynnäistä",
+      "Kyllä, se on taito",
+      "Vain lapsena",
+      "On liian myöhäistä"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuus on taito, jota voi kehittää ja vahvistaa harjoittelun avulla."
+  },
+  {
+    "question": "Mikä on paras aika kiitollisuudelle?",
+    "options": [
+      "Vain aamulla",
+      "Milloin tahansa, kun se sinulle sopii",
+      "Vain illalla",
+      "Se ei ole tärkeää"
+    ],
+    "correct": 1,
+    "explanation": "Paras aika on se, joka toimii sinulle ja sinun aikataulullesi."
+  }
+]

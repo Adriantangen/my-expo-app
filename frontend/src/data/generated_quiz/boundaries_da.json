@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Hvad er personlige grænser?",
+    "options": [
+      "Fysiske vægge",
+      "Regler du sætter for, hvordan andre må behandle dig",
+      "At være uhøflig",
+      "At undgå alle"
+    ],
+    "correct": 1,
+    "explanation": "Personlige grænser er de retningslinjer, du sætter for acceptabel adfærd fra andre."
+  },
+  {
+    "question": "Hvorfor er grænser vigtige?",
+    "options": [
+      "De er ikke vigtige",
+      "De beskytter din mentale sundhed og forhold",
+      "De gør dig upopulær",
+      "De skaber konflikter"
+    ],
+    "correct": 1,
+    "explanation": "Sunde grænser beskytter dig og skaber sundere relationer."
+  },
+  {
+    "question": "Er det egoistisk at sætte grænser?",
+    "options": [
+      "Ja, altid",
+      "Nej, det er sundt selvomsorg",
+      "Kun nogle gange",
+      "Det afhænger af grænsen"
+    ],
+    "correct": 1,
+    "explanation": "At sætte grænser er en form for selvrespekt og selvomsorg, ikke egoisme."
+  },
+  {
+    "question": "Hvad er et eksempel på en fysisk grænse?",
+    "options": [
+      "At dele alle følelser",
+      "At bede om ikke at blive berørt uden samtykke",
+      "At altid sige ja",
+      "At aldrig være alene"
+    ],
+    "correct": 1,
+    "explanation": "Fysiske grænser handler om din krop og dit personlige rum."
+  },
+  {
+    "question": "Hvad er en følelsesmæssig grænse?",
+    "options": [
+      "At aldrig føle noget",
+      "At beskytte dig mod andres negative energi",
+      "At dele alt med alle",
+      "At være kold"
+    ],
+    "correct": 1,
+    "explanation": "Følelsesmæssige grænser beskytter dig mod at tage andres følelser på dig."
+  },
+  {
+    "question": "Hvordan kommunikerer man grænser?",
+    "options": [
+      "Ved at ignorere andre",
+      "Tydeligt og respektfuldt",
+      "Ved at blive vred",
+      "Ved at undgå konfrontation"
+    ],
+    "correct": 1,
+    "explanation": "Grænser kommunikeres bedst på en klar, rolig og respektfuld måde."
+  },
+  {
+    "question": "Er det okay at sige nej?",
+    "options": [
+      "Nej, det er uhøfligt",
+      "Ja, det er en grundlæggende ret",
+      "Kun til fremmede",
+      "Kun i nødsituationer"
+    ],
+    "correct": 1,
+    "explanation": "At sige nej er en grundlæggende ret og vigtigt for sunde grænser."
+  },
+  {
+    "question": "Hvad kan ske uden sunde grænser?",
+    "options": [
+      "Bedre relationer",
+      "Udbrændthed og udnyttelse",
+      "Mere popularitet",
+      "Ingen konsekvenser"
+    ],
+    "correct": 1,
+    "explanation": "Uden grænser risikerer man udbrændthed, stress og at blive udnyttet."
+  },
+  {
+    "question": "Hvordan ved man, at en grænse er overskredet?",
+    "options": [
+      "Du føler dig utilpas, vred eller udnyttet",
+      "Du føler dig lykkelig",
+      "Du bemærker ingenting",
+      "Andre fortæller dig det"
+    ],
+    "correct": 0,
+    "explanation": "Følelser som ubehag, vrede eller at føle sig udnyttet signalerer, at en grænse er overskredet."
+  },
+  {
+    "question": "Kan grænser ændres over tid?",
+    "options": [
+      "Nej, de er faste",
+      "Ja, de kan justeres efter behov",
+      "Kun én gang",
+      "Kun i kriser"
+    ],
+    "correct": 1,
+    "explanation": "Grænser kan og bør justeres, efterhånden som du og situationer ændrer sig."
+  },
+  {
+    "question": "Hvad er en tidsgrænse?",
+    "options": [
+      "At aldrig have tid",
+      "At sætte grænser for, hvor meget tid du giver til forskellige ting",
+      "At altid have travlt",
+      "At arbejde konstant"
+    ],
+    "correct": 1,
+    "explanation": "Tidsgrænser handler om at beskytte din tid og prioritere det vigtige."
+  },
+  {
+    "question": "Hvordan reagerer nogle på nye grænser?",
+    "options": [
+      "Alle accepterer med det samme",
+      "Nogle kan reagere negativt i starten",
+      "Ingen bemærker det",
+      "Alle bliver glade"
+    ],
+    "correct": 1,
+    "explanation": "Folk, der er vant til at overskride dine grænser, kan reagere negativt, når du sætter dem."
+  },
+  {
+    "question": "Hvad er en digital grænse?",
+    "options": [
+      "Aldrig at bruge teknologi",
+      "Regler for teknologibrug og tilgængelighed",
+      "At være online altid",
+      "At blokere alle"
+    ],
+    "correct": 1,
+    "explanation": "Digitale grænser handler om, hvornår og hvordan du er tilgængelig digitalt."
+  },
+  {
+    "question": "Er det vigtigt at respektere andres grænser?",
+    "options": [
+      "Nej",
+      "Ja, det er essentielt for sunde relationer",
+      "Kun nogle gange",
+      "Kun for nogle mennesker"
+    ],
+    "correct": 1,
+    "explanation": "At respektere andres grænser er lige så vigtigt som at sætte egne."
+  },
+  {
+    "question": "Hvordan bygger man selvtillid til at sætte grænser?",
+    "options": [
+      "Det kommer af sig selv",
+      "Gennem praksis og erfaring",
+      "Ved at undgå alle",
+      "Det er umuligt"
+    ],
+    "correct": 1,
+    "explanation": "Selvtillid til at sætte grænser bygges gradvist gennem praksis."
+  },
+  {
+    "question": "Hvad er konsekvenser?",
+    "options": [
+      "Straf",
+      "Det som sker, hvis grænser ikke respekteres",
+      "Tom trusler",
+      "Unødvendige"
+    ],
+    "correct": 1,
+    "explanation": "Konsekvenser er, hvad du vil gøre, hvis nogen ikke respekterer dine grænser."
+  },
+  {
+    "question": "Kan man sætte grænser på arbejde?",
+    "options": [
+      "Nej, det er uprofessionelt",
+      "Ja, det er vigtigt for at undgå udbrændthed",
+      "Kun for chefer",
+      "Kun i alvorlige sager"
+    ],
+    "correct": 1,
+    "explanation": "Arbejdsgrænser er vigtige for at opretholde balance og undgå udbrændthed."
+  },
+  {
+    "question": "Hvad er skyld i forhold til grænser?",
+    "options": [
+      "Tegn på at grænsen er forkert",
+      "En almindelig følelse, der kan arbejdes med",
+      "Bevis på egoisme",
+      "Noget som altid bør følges"
+    ],
+    "correct": 1,
+    "explanation": "Skyld er almindelig, når man sætter nye grænser, men betyder ikke, at grænsen er forkert."
+  },
+  {
+    "question": "Hvorfor er selvkendskab vigtigt for grænser?",
+    "options": [
+      "Det er ikke vigtigt",
+      "Du skal kende dine behov for at sætte grænser",
+      "Kun for terapi",
+      "Det tager for lang tid"
+    ],
+    "correct": 1,
+    "explanation": "At kende dine egne behov og værdier hjælper dig med at vide, hvilke grænser du har brug for."
+  },
+  {
+    "question": "Hvad betyder det at holde en grænse?",
+    "options": [
+      "Aldrig at ændre den",
+      "At følge op med konsekvenser, når den brydes",
+      "At råbe ad folk",
+      "At give op"
+    ],
+    "correct": 1,
+    "explanation": "At holde en grænse betyder at konsekvent følge op, når den ikke respekteres."
+  },
+  {
+    "question": "Hvad er forskellen på grænser og vægge?",
+    "options": [
+      "Ingen forskel",
+      "Grænser er fleksible, vægge blokerer al kontakt",
+      "Vægge er bedre",
+      "Grænser er stærkere"
+    ],
+    "correct": 1,
+    "explanation": "Grænser tillader sund interaktion, mens vægge isolerer helt."
+  },
+  {
+    "question": "Hvordan sætter man grænser med familiemedlemmer?",
+    "options": [
+      "Ikke muligt",
+      "Med kærlighed og klarhed",
+      "Ved at undgå dem",
+      "Ved at skændes"
+    ],
+    "correct": 1,
+    "explanation": "Grænser med familie kræver tydelighed kombineret med respekt og kærlighed."
+  },
+  {
+    "question": "Hvad er sammenblanding af identiteter?",
+    "options": [
+      "En sygdom",
+      "Usunde grænser hvor identiteter blandes",
+      "En type relation",
+      "En teknik"
+    ],
+    "correct": 1,
+    "explanation": "Sammenblanding sker, når grænser er så utydelige, at individer mister deres egen identitet."
+  },
+  {
+    "question": "Hvordan påvirker barndommen vores evne til at sætte grænser?",
+    "options": [
+      "Ingen effekt",
+      "Vi lærer grænser fra familien i barndommen",
+      "Kun genetisk",
+      "Kun negativt"
+    ],
+    "correct": 1,
+    "explanation": "Mange af vores mønstre omkring grænser læres i barndommen gennem familien."
+  },
+  {
+    "question": "Hvad er assertiv kommunikation?",
+    "options": [
+      "Aggressiv kommunikation",
+      "At udtrykke behov klart og respektfuldt",
+      "Passiv kommunikation",
+      "At være stille"
+    ],
+    "correct": 1,
+    "explanation": "Assertiv kommunikation er at udtrykke egne behov uden at krænke andres."
+  },
+  {
+    "question": "Kan man have for rigide grænser?",
+    "options": [
+      "Nej, jo strengere jo bedre",
+      "Ja, det kan hindre nære relationer",
+      "Rigide grænser er bedst",
+      "Det findes ikke"
+    ],
+    "correct": 1,
+    "explanation": "For rigide grænser kan hindre intimitet og sunde forbindelser."
+  },
+  {
+    "question": "Hvad er energigrænser?",
+    "options": [
+      "Fysiske grænser",
+      "At beskytte din mentale og følelsesmæssige energi",
+      "Elektricitetsgrænser",
+      "Træningsgrænser"
+    ],
+    "correct": 1,
+    "explanation": "Energigrænser handler om at beskytte din følelsesmæssige og mentale energi."
+  },
+  {
+    "question": "Hvordan siger man nej uden at forklare sig?",
+    "options": [
+      "Det kan man ikke",
+      "Nej er et fuldstændigt svar i sig selv",
+      "Man skal altid forklare",
+      "Kun til fremmede"
+    ],
+    "correct": 1,
+    "explanation": "Du har ret til at sige nej uden at give en lang forklaring."
+  },
+  {
+    "question": "Hvad er overdreven tilpasning til andre?",
+    "options": [
+      "At være venlig",
+      "At sætte andres behov over ens egne på bekostning af sig selv",
+      "En god egenskab",
+      "Høflighed"
+    ],
+    "correct": 1,
+    "explanation": "Overdreven tilpasning er, når du konsekvent prioriterer andre over dine egne grænser og behov."
+  },
+  {
+    "question": "Kan grænser styrke relationer?",
+    "options": [
+      "Nej, de ødelægger",
+      "Ja, klare grænser skaber tryghed",
+      "Kun nogle gange",
+      "Kun i nye relationer"
+    ],
+    "correct": 1,
+    "explanation": "Sunde grænser skaber klarhed og tryghed, som styrker relationer."
+  },
+  {
+    "question": "Hvad er selvtillidens rolle i grænsesætning?",
+    "options": [
+      "Ingen rolle",
+      "Selvtillid gør det lettere at sætte grænser",
+      "Selvtillid hindrer grænser",
+      "Kun for egoister"
+    ],
+    "correct": 1,
+    "explanation": "Selvtillid og selvrespekt gør det lettere at sætte og holde grænser."
+  },
+  {
+    "question": "Hvordan håndterer man, når nogen bliver vred over din grænse?",
+    "options": [
+      "Ændre grænsen",
+      "Holde grænsen rolig og fast",
+      "Blive vred tilbage",
+      "Undskylde"
+    ],
+    "correct": 1,
+    "explanation": "Andres reaktion er deres ansvar - du kan holde grænsen roligt og respektfuldt."
+  },
+  {
+    "question": "Hvad er en materiel grænse?",
+    "options": [
+      "Aldrig at dele",
+      "Grænser omkring dine ejendele og penge",
+      "At give alt væk",
+      "Ikke vigtigt"
+    ],
+    "correct": 1,
+    "explanation": "Materielle grænser handler om, hvem der har adgang til dine ejendele."
+  },
+  {
+    "question": "Kan grænser være midlertidige?",
+    "options": [
+      "Nej, altid permanente",
+      "Ja, grænser kan justeres efter behov",
+      "Kun i kriser",
+      "Kun på arbejdet"
+    ],
+    "correct": 1,
+    "explanation": "Grænser er ikke faste - de kan ændres efter situation og behov."
+  },
+  {
+    "question": "Hvad er en intellektuel grænse?",
+    "options": [
+      "At være smart",
+      "At respektere egne og andres meninger",
+      "En IQ-grænse",
+      "En læringsgrænse"
+    ],
+    "correct": 1,
+    "explanation": "Intellektuelle grænser handler om at respektere retten til egne tanker og meninger."
+  },
+  {
+    "question": "Hvorfor føles det ubehageligt at sætte grænser i starten?",
+    "options": [
+      "Fordi det er forkert",
+      "Fordi det er uvant og udfordrende",
+      "Det skal ikke føles ubehageligt",
+      "Du gør det forkert"
+    ],
+    "correct": 1,
+    "explanation": "Ubehag er normalt, når du ændrer gamle mønstre - det betyder ikke, at det er forkert."
+  },
+  {
+    "question": "Hvad er en seksuel grænse?",
+    "options": [
+      "Kun fysisk",
+      "Grænser omkring intimitet, berøring og seksualitet",
+      "Ikke relevant",
+      "Kun for voksne"
+    ],
+    "correct": 1,
+    "explanation": "Seksuelle grænser handler om samtykke og hvad du er komfortabel med omkring intimitet."
+  },
+  {
+    "question": "Hvordan kommunikerer man grænser skriftligt?",
+    "options": [
+      "Ikke muligt",
+      "Tydeligt, kort og respektfuldt",
+      "Kun mundtligt",
+      "Lang og detaljeret"
+    ],
+    "correct": 1,
+    "explanation": "Skriftlige grænser kan være effektive, når de er klare og respektfulde."
+  },
+  {
+    "question": "Hvad er medafhængighed?",
+    "options": [
+      "Afhængighed af kode",
+      "Usunde relationsmønstre med uklare grænser",
+      "Et dataproblem",
+      "Normal afhængighed"
+    ],
+    "correct": 1,
+    "explanation": "Medafhængighed involverer ofte svage grænser og overdreven fokus på andres behov."
+  },
+  {
+    "question": "Kan grænser hjælpe med stress?",
+    "options": [
+      "Nej",
+      "Ja, ved at beskytte tid og energi",
+      "De øger stress",
+      "Kun nogle gange"
+    ],
+    "correct": 1,
+    "explanation": "Grænser beskytter dig mod overbelastning og hjælper med at håndtere stress."
+  },
+  {
+    "question": "Hvad er en personlig værdi?",
+    "options": [
+      "Din økonomiske værdi",
+      "Principper, der er vigtige for dig",
+      "Hvad andre mener om dig",
+      "Din vægt"
+    ],
+    "correct": 1,
+    "explanation": "Personlige værdier er de principper, der styrer dine valg og grænser."
+  },
+  {
+    "question": "Hvordan ved man, hvilke grænser man har brug for?",
+    "options": [
+      "Andre fortæller dig",
+      "Ved at lytte til egne følelser og behov",
+      "Det er forudbestemt",
+      "Kun gennem terapi"
+    ],
+    "correct": 1,
+    "explanation": "Dine følelser og behov er gode vejvisere for hvilke grænser du har brug for."
+  },
+  {
+    "question": "Hvad er en social grænse?",
+    "options": [
+      "At undgå alle",
+      "Grænser omkring social interaktion og engagement",
+      "Antal venner",
+      "Sociale medier"
+    ],
+    "correct": 1,
+    "explanation": "Sociale grænser handler om, hvor meget og hvordan du deltager socialt."
+  },
+  {
+    "question": "Hvordan sætter man grænser med en chef?",
+    "options": [
+      "Ikke muligt",
+      "Professionelt og respektfuldt",
+      "Ved at sige op",
+      "Ved at være uhøflig"
+    ],
+    "correct": 1,
+    "explanation": "Arbejdsgrænser kan sættes respektfuldt og professionelt."
+  },
+  {
+    "question": "Hvad betyder det, at grænser er lært?",
+    "options": [
+      "De er medfødte",
+      "Vi lærer grænseadfærd fra miljøet omkring os",
+      "De kan ikke ændres",
+      "Kun nogle lærer dem"
+    ],
+    "correct": 1,
+    "explanation": "Grænsemønstre læres, og kan derfor også aflæres og ændres."
+  },
+  {
+    "question": "Kan kulturelle forskelle påvirke grænser?",
+    "options": [
+      "Nej",
+      "Ja, kulturer har forskellige normer for grænser",
+      "Kun i nogle kulturer",
+      "Det er irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Kulturer varierer i, hvad der anses som normale grænser."
+  },
+  {
+    "question": "Hvad er grænseværn?",
+    "options": [
+      "En form for forsvar",
+      "At beskytte dine grænser fra at blive overskredet",
+      "En militær term",
+      "Ikke relevant"
+    ],
+    "correct": 1,
+    "explanation": "Grænseværn handler om aktivt at beskytte dine grænser."
+  },
+  {
+    "question": "Hvordan påvirker teknologi behovet for grænser?",
+    "options": [
+      "Ingen effekt",
+      "Digital tilgængelighed kræver bevidste grænser",
+      "Teknologi gør grænser unødvendige",
+      "Kun for børn"
+    ],
+    "correct": 1,
+    "explanation": "Konstant digital tilgængelighed gør bevidste grænser omkring teknologi vigtige."
+  },
+  {
+    "question": "Hvad er et grænsebrud?",
+    "options": [
+      "At sætte en grænse",
+      "Når nogen ikke respekterer din grænse",
+      "At flytte",
+      "En aftale"
+    ],
+    "correct": 1,
+    "explanation": "Et grænsebrud er, når nogen handler på tværs af en grænse, du har sat."
+  }
+]

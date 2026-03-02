@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Wat is dankbaarheid?",
+    "options": [
+      "Doen alsof alles goed is",
+      "Het goede in het leven waarderen",
+      "Problemen negeren",
+      "Beleefd zijn"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid gaat over het actief opmerken en waarderen van het positieve."
+  },
+  {
+    "question": "Hoe beïnvloedt dankbaarheid de hersenen?",
+    "options": [
+      "Geen effect",
+      "Het laat welzijnshormonen vrijkomen",
+      "Maakt je moe",
+      "Vermindert hersenactiviteit"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid activeert het beloningscentrum en laat welzijnshormonen vrijkomen."
+  },
+  {
+    "question": "Wat is een dankbaarheidsdagboek?",
+    "options": [
+      "Een gewoon dagboek",
+      "Een logboek van dingen waar je dankbaar voor bent",
+      "Een wensenlijst",
+      "Een klachtenboek"
+    ],
+    "correct": 1,
+    "explanation": "Een dankbaarheidsdagboek is een dagelijkse oefening om dingen op te schrijven waarvoor je dankbaar bent."
+  },
+  {
+    "question": "Hoe vaak moet je dankbaarheid beoefenen?",
+    "options": [
+      "Alleen op je verjaardag",
+      "Regelmatig, bij voorkeur dagelijks",
+      "Eén keer per jaar",
+      "Alleen als alles goed gaat"
+    ],
+    "correct": 1,
+    "explanation": "Regelmatige oefening geeft het beste effect op welzijn en levenskwaliteit."
+  },
+  {
+    "question": "Kan dankbaarheid de slaap verbeteren?",
+    "options": [
+      "Nee",
+      "Ja, het kan de geest kalmeren voor het slapengaan",
+      "Alleen soms",
+      "Het houdt je wakker"
+    ],
+    "correct": 1,
+    "explanation": "Onderzoek toont aan dat dankbaarheid voor het slapengaan de slaapkwaliteit kan verbeteren."
+  },
+  {
+    "question": "Is het mogelijk om dankbaar te zijn in moeilijke tijden?",
+    "options": [
+      "Nee",
+      "Ja, voor de kleine dingen",
+      "Alleen voor positieve dingen",
+      "Het is nep"
+    ],
+    "correct": 1,
+    "explanation": "Zelfs in moeilijke tijden kun je kleine dingen vinden om dankbaar voor te zijn."
+  },
+  {
+    "question": "Hoe beïnvloedt dankbaarheid relaties?",
+    "options": [
+      "Geen effect",
+      "Het versterkt banden en verhoogt tevredenheid",
+      "Het maakt je afhankelijk",
+      "Het verzwakt relaties"
+    ],
+    "correct": 1,
+    "explanation": "Het uiten van dankbaarheid versterkt relaties en verhoogt wederzijdse tevredenheid."
+  },
+  {
+    "question": "Wat is een eenvoudige dankbaarheidsoefening?",
+    "options": [
+      "Minder klagen",
+      "Drie dingen opsommen waar je dankbaar voor bent",
+      "Denken aan wat je mist",
+      "Vergelijken met anderen"
+    ],
+    "correct": 1,
+    "explanation": "Een eenvoudige oefening is om dagelijks drie dingen op te schrijven waarvoor je dankbaar bent."
+  },
+  {
+    "question": "Kan dankbaarheid stress verminderen?",
+    "options": [
+      "Nee",
+      "Ja, door de focus te verleggen naar het positieve",
+      "Het verhoogt stress",
+      "Alleen tijdelijk"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid helpt om de focus te verleggen van het negatieve naar het positieve."
+  },
+  {
+    "question": "Waarom is het goed om dankbaarheid aan anderen te uiten?",
+    "options": [
+      "Het is niet goed",
+      "Het versterkt zowel de gever als de ontvanger",
+      "Alleen voor de ontvanger",
+      "Het is gênant"
+    ],
+    "correct": 1,
+    "explanation": "Het uiten van dankbaarheid verhoogt het welzijn van zowel de gever als de ontvanger."
+  },
+  {
+    "question": "Kunnen kinderen dankbaarheid leren?",
+    "options": [
+      "Nee, ze zijn te jong",
+      "Ja, het kan op elke leeftijd worden geleerd",
+      "Alleen tieners",
+      "Alleen volwassenen"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid kan vanaf jonge leeftijd worden geleerd en beoefend."
+  },
+  {
+    "question": "Hoe beïnvloedt dankbaarheid de mentale gezondheid?",
+    "options": [
+      "Geen effect",
+      "Vermindert angst en depressie",
+      "Verslechtert de mentale gezondheid",
+      "Alleen kortdurend effect"
+    ],
+    "correct": 1,
+    "explanation": "Onderzoek toont aan dat dankbaarheid symptomen van angst en depressie kan verminderen."
+  },
+  {
+    "question": "Wat betekent het om dingen als vanzelfsprekend te beschouwen?",
+    "options": [
+      "Dankbaar zijn",
+      "Niet waarderen wat je hebt",
+      "Tevreden zijn",
+      "Realistisch zijn"
+    ],
+    "correct": 1,
+    "explanation": "Dingen als vanzelfsprekend beschouwen betekent het goede niet opmerken of waarderen."
+  },
+  {
+    "question": "Is dankbaarheid hetzelfde als problemen negeren?",
+    "options": [
+      "Ja",
+      "Nee, het gaat ook om het zien van het positieve",
+      "Ze zijn gerelateerd",
+      "Alleen soms"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid betekent niet problemen negeren, maar ook het goede erkennen."
+  },
+  {
+    "question": "Kan dankbaarheid de fysieke gezondheid verbeteren?",
+    "options": [
+      "Nee",
+      "Ja, onderzoek toont positieve gezondheidseffecten aan",
+      "Alleen mentale gezondheid",
+      "Het is een mythe"
+    ],
+    "correct": 1,
+    "explanation": "Onderzoek toont aan dat dankbaarheid gerelateerd is aan betere slaap en een sterker immuunsysteem."
+  },
+  {
+    "question": "Wat is beter: dankbaarheid denken of opschrijven?",
+    "options": [
+      "Alleen denken",
+      "Opschrijven heeft een sterkere effect",
+      "Ze zijn gelijk",
+      "Geen van beide werkt"
+    ],
+    "correct": 1,
+    "explanation": "Onderzoek toont aan dat het opschrijven van dankbaarheid een sterker positief effect heeft."
+  },
+  {
+    "question": "Waarom is het belangrijk om specifiek te zijn met dankbaarheid?",
+    "options": [
+      "Het is niet belangrijk",
+      "Specifieke dingen geven een sterkere emotie",
+      "Algemeen is beter",
+      "Het kost te veel tijd"
+    ],
+    "correct": 1,
+    "explanation": "Specifiek zijn helpt de hersenen om echt te voelen en het goede te waarderen."
+  },
+  {
+    "question": "Kan dankbaarheid helpen bij eenzaamheid?",
+    "options": [
+      "Nee",
+      "Ja, het kan positieve verbindingen benadrukken",
+      "Alleen in groepen",
+      "Het maakt het erger"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid kan helpen om de verbindingen die je hebt te opmerken en te waarderen."
+  },
+  {
+    "question": "Hoe kan dankbaarheid helpen tegen vergelijken?",
+    "options": [
+      "Het helpt niet",
+      "Door je te richten op je eigen leven",
+      "Door meer te vergelijken",
+      "Door anderen te vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid verschuift de focus van wat anderen hebben naar wat je zelf hebt en waardeert."
+  },
+  {
+    "question": "Is het mogelijk om tegelijkertijd dankbaarheid en verdriet te voelen?",
+    "options": [
+      "Nee",
+      "Ja, emoties kunnen naast elkaar bestaan",
+      "Je moet kiezen",
+      "Alleen als je in de war bent"
+    ],
+    "correct": 1,
+    "explanation": "Het is heel normaal om meerdere emoties tegelijk te voelen - dankbaarheid sluit verdriet niet uit."
+  },
+  {
+    "question": "Wat is een dankbaarheidsbrief?",
+    "options": [
+      "Een klacht",
+      "Een brief waarin je dankbaarheid uitdrukt",
+      "Een rekening",
+      "Een uitnodiging"
+    ],
+    "correct": 1,
+    "explanation": "Een dankbaarheidsbrief is een brief waarin je je dankbaarheid aan iemand uitdrukt."
+  },
+  {
+    "question": "Kan dankbaarheid het immuunsysteem versterken?",
+    "options": [
+      "Nee",
+      "Ja, via stressreductie",
+      "Alleen met medicijnen",
+      "Het is een mythe"
+    ],
+    "correct": 1,
+    "explanation": "Onderzoek suggereert dat dankbaarheid positieve effecten kan hebben op het immuunsysteem."
+  },
+  {
+    "question": "Wat is een dankbaarheidsvaas?",
+    "options": [
+      "Een bloemenvaas",
+      "Een vaas waarin je dankbaarheidsnotities verzamelt",
+      "Een spaarvarken",
+      "Een decoratie"
+    ],
+    "correct": 1,
+    "explanation": "Een dankbaarheidsvaas is een leuke manier om dankbaarheidsnotities over tijd te verzamelen."
+  },
+  {
+    "question": "Waarom is ochtenddankbaarheid effectief?",
+    "options": [
+      "Het is niet effectief",
+      "Het zet een positieve toon voor de dag",
+      "De ochtend is niet belangrijk",
+      "De avond is beter"
+    ],
+    "correct": 1,
+    "explanation": "De dag beginnen met dankbaarheid kan een positief perspectief geven voor de rest van de dag."
+  },
+  {
+    "question": "Kan dankbaarheid de besluitvorming beïnvloeden?",
+    "options": [
+      "Nee",
+      "Ja, het kan een beter perspectief geven",
+      "Het verwart",
+      "Alleen bij grote beslissingen"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid kan helpen situaties vanuit een meer gebalanceerd perspectief te bekijken."
+  },
+  {
+    "question": "Wat is reflecterende dankbaarheid?",
+    "options": [
+      "In de spiegel kijken",
+      "Terugdenken aan goede ervaringen",
+      "Een speciale techniek",
+      "Meditatie"
+    ],
+    "correct": 1,
+    "explanation": "Reflecterende dankbaarheid gaat over terugkijken en het waarderen van ervaringen over tijd."
+  },
+  {
+    "question": "Kan dankbaarheid helpen met werkdruk?",
+    "options": [
+      "Nee",
+      "Ja, het kan perspectief geven",
+      "Alleen thuis",
+      "Het is onprofessioneel"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid op het werk kan tevredenheid verhogen en het gevoel van stress verminderen."
+  },
+  {
+    "question": "Wat is een dankbaarheidsmeditatie?",
+    "options": [
+      "Normale meditatie",
+      "Meditatie gericht op het goede",
+      "Een vorm van bidden",
+      "Geen ding"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheidsmeditatie combineert meditatie met reflectie op het goede."
+  },
+  {
+    "question": "Waarom is dankbaarheid belangrijk in gezinnen?",
+    "options": [
+      "Het is niet belangrijk",
+      "Het versterkt gezinsbanden",
+      "Alleen voor volwassenen",
+      "Het is te formeel"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid uiten in het gezin versterkt relaties en creëert een positieve omgeving."
+  },
+  {
+    "question": "Kan men dankbaar zijn voor uitdagingen?",
+    "options": [
+      "Nee, dat is vreemd",
+      "Ja, voor leren en groei",
+      "Alleen achteraf",
+      "Nooit"
+    ],
+    "correct": 1,
+    "explanation": "Uitdagingen kunnen waardevolle lessen bieden waarvoor je dankbaar kunt zijn."
+  },
+  {
+    "question": "Wat is dankbaarheid voor maaltijden?",
+    "options": [
+      "Een traditie",
+      "Het waarderen van het eten dat je hebt",
+      "Alleen religieus",
+      "Tijdverspilling"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaar zijn voor maaltijden is een mooie manier om dagelijkse dankbaarheid te beoefenen."
+  },
+  {
+    "question": "Hoe kan dankbaarheid helpen met boosheid?",
+    "options": [
+      "Het helpt niet",
+      "Het kan een ander perspectief bieden",
+      "Het onderdrukt boosheid",
+      "Alleen tijdelijk"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid kan helpen om de situatie vanuit een breder perspectief te bekijken."
+  },
+  {
+    "question": "Wat is een dankbaarheidspartner?",
+    "options": [
+      "Een romantische partner",
+      "Iemand met wie je dankbaarheid deelt",
+      "Een therapeut",
+      "Een collega"
+    ],
+    "correct": 1,
+    "explanation": "Een dankbaarheidspartner is iemand met wie je regelmatig dankbaarheidsmomenten deelt."
+  },
+  {
+    "question": "Kan dankbaarheid helpen bij zelfkritiek?",
+    "options": [
+      "Nee",
+      "Ja, door te focussen op sterktes",
+      "Het versterkt kritiek",
+      "Alleen voor sommigen"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid voor je eigen sterktes kan overmatige zelfkritiek tegenwerken."
+  },
+  {
+    "question": "Wat is avondlijke dankbaarheid?",
+    "options": [
+      "Dankbaar zijn in de avond",
+      "Reflecteren over de goede dingen van de dag",
+      "Een feest",
+      "Een traditie"
+    ],
+    "correct": 1,
+    "explanation": "Avondlijke dankbaarheid is de dag eindigen door na te denken over waar je dankbaar voor bent."
+  },
+  {
+    "question": "Waarom zijn kleine dingen belangrijk in dankbaarheid?",
+    "options": [
+      "Ze zijn niet belangrijk",
+      "Kleine dingen vormen het grootste deel van het leven",
+      "Alleen grote dingen tellen",
+      "Het is oppervlakkig"
+    ],
+    "correct": 1,
+    "explanation": "De kleine alledaagse dingen vormen het grootste deel van het leven en verdienen waardering."
+  },
+  {
+    "question": "Kan dankbaarheid optimisme versterken?",
+    "options": [
+      "Nee",
+      "Ja, het geeft een positiever perspectief",
+      "Het is naïef",
+      "Alleen voor optimisten"
+    ],
+    "correct": 1,
+    "explanation": "Regelmatige dankbaarheidsoefening kan een meer optimistische levenshouding versterken."
+  },
+  {
+    "question": "Wat is dankbaarheid voor het lichaam?",
+    "options": [
+      "Tevreden zijn met uiterlijk",
+      "Het waarderen van de functies van het lichaam",
+      "Training",
+      "Dieet"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaar zijn voor wat het lichaam kan doen kan het lichaamsbeeld verbeteren."
+  },
+  {
+    "question": "Hoe kan dankbaarheid helpen in conflicten?",
+    "options": [
+      "Het helpt niet",
+      "Het kan perspectief bieden op het positieve in de relatie",
+      "Het vermijdt het conflict",
+      "Alleen achteraf"
+    ],
+    "correct": 1,
+    "explanation": "Het herinneren van het positieve kan helpen conflicten constructiever te navigeren."
+  },
+  {
+    "question": "Kan dankbaarheid een gewoonte zijn?",
+    "options": [
+      "Nee",
+      "Ja, met regelmatige oefening",
+      "Het is te moeilijk",
+      "Alleen voor sommigen"
+    ],
+    "correct": 1,
+    "explanation": "Net als alle gewoonten kan dankbaarheid worden versterkt door regelmatige oefening."
+  },
+  {
+    "question": "Wat zijn dankbaarheidsrituelen?",
+    "options": [
+      "Religieuze rituelen",
+      "Regelmatige praktijken voor dankbaarheid",
+      "Bijzondere gelegenheden",
+      "Familiefeesten"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheidsrituelen zijn gewoonten die je regelmatig doet om dankbaarheid te cultiveren."
+  },
+  {
+    "question": "Hoe beïnvloedt dankbaarheid creativiteit?",
+    "options": [
+      "Geen effect",
+      "Een positieve mindset kan creativiteit bevorderen",
+      "Het remt creativiteit",
+      "Alleen voor kunstenaars"
+    ],
+    "correct": 1,
+    "explanation": "Een positieve mindset door dankbaarheid kan leiden tot meer creatieve denkpatronen."
+  },
+  {
+    "question": "Kan dankbaarheid in groepen worden gedeeld?",
+    "options": [
+      "Nee",
+      "Ja, het versterkt de ervaring",
+      "Het is genant",
+      "Alleen in therapie"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid delen in een groep kan saamhorigheid creëren en positieve gevoelens versterken."
+  },
+  {
+    "question": "Wat is dankbaarheid voor de natuur?",
+    "options": [
+      "Milieuactivisme",
+      "Het waarderen van de schoonheid van de natuur",
+      "Alleen voor buitenmensen",
+      "Het is te romantisch"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaar zijn voor de natuur kan het welzijn en milieubewustzijn verhogen."
+  },
+  {
+    "question": "Waarom kan dankbaarheid moeilijk aanvoelen?",
+    "options": [
+      "Het is niet moeilijk",
+      "Negatieve gedachten kunnen overheersen",
+      "Het is nep",
+      "Alleen voor negatief ingestelden"
+    ],
+    "correct": 1,
+    "explanation": "De hersenen zijn geneigd zich op het negatieve te richten, dus dankbaarheid vereist oefening."
+  },
+  {
+    "question": "Kan dankbaarheid helpen bij rouw?",
+    "options": [
+      "Nee",
+      "Ja, door herinneringen te waarderen",
+      "Het is respectloos",
+      "Alleen achteraf"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid voor herinneringen en samen doorgebrachte tijd kan deel uitmaken van het rouwproces."
+  },
+  {
+    "question": "Wat is dankbaarheid voor het moment?",
+    "options": [
+      "Ongeduldig zijn",
+      "Het waarderen van het heden",
+      "Het verleden vergeten",
+      "Alleen meditatie"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaar zijn voor het moment gaat over het waarderen van wat er nu gebeurt."
+  },
+  {
+    "question": "Hoe kan dankbaarheid helpen met zorgen?",
+    "options": [
+      "Het helpt niet",
+      "Het kan de focus verleggen naar het heden",
+      "Het negeert zorgen",
+      "Alleen voor kalmen"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid kan helpen de aandacht terug te brengen naar het positieve in het heden."
+  },
+  {
+    "question": "Kan dankbaarheid worden geleerd?",
+    "options": [
+      "Nee, het is aangeboren",
+      "Ja, het is een vaardigheid",
+      "Alleen als kind",
+      "Het is te laat"
+    ],
+    "correct": 1,
+    "explanation": "Dankbaarheid is een vaardigheid die kan worden ontwikkeld en versterkt door oefening."
+  },
+  {
+    "question": "Wat is de beste tijd voor dankbaarheid?",
+    "options": [
+      "Alleen in de ochtend",
+      "Wanneer het jou uitkomt",
+      "Alleen in de avond",
+      "Het is niet belangrijk"
+    ],
+    "correct": 1,
+    "explanation": "De beste tijd is diegene die voor jou en je routine werkt."
+  }
+]

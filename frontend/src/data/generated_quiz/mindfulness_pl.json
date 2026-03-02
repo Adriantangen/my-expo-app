@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Czym jest uważność (mindfulness)?",
+    "options": [
+      "Myślenie o przyszłości",
+      "Bycie całkowicie obecnym w chwili obecnej",
+      "Medytowanie przez wiele godzin",
+      "Całkowite opróżnienie umysłu"
+    ],
+    "correct": 1,
+    "explanation": "Uważność polega na byciu całkowicie obecnym w danej chwili."
+  },
+  {
+    "question": "Na czym skupia się uważność?",
+    "options": [
+      "Przeszłość",
+      "Teraźniejszość",
+      "Przyszłość",
+      "Inni ludzie"
+    ],
+    "correct": 1,
+    "explanation": "Uważność koncentruje się na teraźniejszości - na tym, co dzieje się teraz."
+  },
+  {
+    "question": "Czy trzeba siedzieć nieruchomo, aby praktykować uważność?",
+    "options": [
+      "Tak, zawsze",
+      "Nie, można to robić przy każdej czynności",
+      "Tylko rano",
+      "Tylko wieczorem"
+    ],
+    "correct": 1,
+    "explanation": "Uważność można praktykować podczas każdej czynności - jedzenia, chodzenia, rozmowy itp."
+  },
+  {
+    "question": "Jaka jest prosta ćwiczenie uważności?",
+    "options": [
+      "Planowanie dnia",
+      "Skupienie na oddechu",
+      "Oglądanie telewizji",
+      "Sprawdzanie telefonu"
+    ],
+    "correct": 1,
+    "explanation": "Skupienie na oddechu jest podstawowym i skutecznym ćwiczeniem uważności."
+  },
+  {
+    "question": "Jak uważność może pomóc w radzeniu sobie ze stresem?",
+    "options": [
+      "Unikanie problemów",
+      "Uspokajanie układu nerwowego",
+      "Ignorowanie emocji",
+      "Więcej pracy"
+    ],
+    "correct": 1,
+    "explanation": "Uważność aktywuje układ nerwowy przywspółczulny, który uspokaja ciało."
+  },
+  {
+    "question": "Co oznacza obserwowanie myśli bez oceniania?",
+    "options": [
+      "Zatrzymanie wszystkich myśli",
+      "Zauważanie myśli bez ich oceniania",
+      "Myślenie tylko pozytywnych myśli",
+      "Ignorowanie negatywnych myśli"
+    ],
+    "correct": 1,
+    "explanation": "Nieoceniająca obserwacja oznacza zauważanie myśli bez ich kwalifikowania jako dobre czy złe."
+  },
+  {
+    "question": "Ile czasu zajmuje ćwiczenie uważności?",
+    "options": [
+      "Co najmniej 1 godzinę",
+      "Od kilku sekund do godzin",
+      "Dokładnie 20 minut",
+      "Cały dzień"
+    ],
+    "correct": 1,
+    "explanation": "Uważność można praktykować od kilku sekund do dłuższych sesji."
+  },
+  {
+    "question": "Co to jest skanowanie ciała?",
+    "options": [
+      "Badanie medyczne",
+      "Skierowanie uwagi przez całe ciało",
+      "Ćwiczenie fizyczne",
+      "Liczenie kalorii"
+    ],
+    "correct": 1,
+    "explanation": "Skanowanie ciała to ćwiczenie uważności, w którym skierowujesz uwagę systematycznie przez całe ciało."
+  },
+  {
+    "question": "Czy uważność może pomóc w zasypianiu?",
+    "options": [
+      "Nie",
+      "Tak, może uspokoić umysł przed snem",
+      "Tylko w nocy",
+      "Utrzymuje cię w stanie czuwania"
+    ],
+    "correct": 1,
+    "explanation": "Uważność może pomóc w uspokojeniu umysłu i ułatwić zasypianie."
+  },
+  {
+    "question": "Czym jest uważne jedzenie?",
+    "options": [
+      "Szybkie jedzenie",
+      "Jedzenie powoli i z pełną uwagą",
+      "Liczenie kalorii",
+      "Jedzenie podczas oglądania telewizji"
+    ],
+    "correct": 1,
+    "explanation": "Uważne jedzenie polega na byciu całkowicie obecnym podczas jedzenia."
+  },
+  {
+    "question": "Dlaczego myśli wędrują podczas medytacji?",
+    "options": [
+      "Ponieważ robisz to źle",
+      "To jest całkowicie naturalne dla mózgu",
+      "Nie jesteś wystarczająco skoncentrowany",
+      "Powinieneś przestać"
+    ],
+    "correct": 1,
+    "explanation": "To jest całkowicie naturalne, że myśli wędrują - ćwiczenie polega na zauważeniu tego i powrocie."
+  },
+  {
+    "question": "Jaki jest cel skupiania się na oddechu?",
+    "options": [
+      "Oddychać szybciej",
+      "Zakotwiczyć uwagę w teraźniejszości",
+      "Wstrzymywać oddech",
+      "Hiperwentylować"
+    ],
+    "correct": 1,
+    "explanation": "Oddech działa jak kotwica, która utrzymuje uwagę w teraźniejszości."
+  },
+  {
+    "question": "Czy uważność to to samo co relaksacja?",
+    "options": [
+      "Tak, są identyczne",
+      "Nie, ale relaksacja może być skutkiem ubocznym",
+      "Uważność jest bardziej męcząca",
+      "Relaksacja jest lepsza"
+    ],
+    "correct": 1,
+    "explanation": "Uważność dotyczy świadomości, a nie relaksacji, choć relaksacja często jest bonusem."
+  },
+  {
+    "question": "Jak uważność może wpływać na emocje?",
+    "options": [
+      "Usuwa wszystkie emocje",
+      "Pomaga obserwować emocje bez reagowania impulsywnie",
+      "Wzmacnia negatywne emocje",
+      "Nie ma wpływu"
+    ],
+    "correct": 1,
+    "explanation": "Uważność daje przestrzeń na obserwowanie emocji, zanim zdecydujemy, jak zareagować."
+  },
+  {
+    "question": "Co to jest nieświadomy tryb?",
+    "options": [
+      "Technika medytacyjna",
+      "Robienie rzeczy bez świadomości",
+      "Forma uważności",
+      "Technika snu"
+    ],
+    "correct": 1,
+    "explanation": "Nieświadomy tryb to stan, w którym robimy rzeczy automatycznie, bez bycia świadomie obecnym."
+  },
+  {
+    "question": "Dlaczego regularna praktyka jest ważna?",
+    "options": [
+      "Nie jest ważna",
+      "Buduje nowe ścieżki nerwowe w mózgu",
+      "Trzeba to zrobić tylko raz",
+      "To strata czasu"
+    ],
+    "correct": 1,
+    "explanation": "Regularna praktyka wzmacnia zdolność mózgu do skupienia uwagi i obecności."
+  },
+  {
+    "question": "Czy dzieci mogą się nauczyć uważności?",
+    "options": [
+      "Nie, są za młode",
+      "Tak, można ją dostosować do każdego wieku",
+      "Tylko nastolatki",
+      "Tylko dorośli"
+    ],
+    "correct": 1,
+    "explanation": "Uważność można dostosować i nauczyć ludzi w każdym wieku."
+  },
+  {
+    "question": "Co oznacza bycie nie-reaktywnym?",
+    "options": [
+      "Nie przejmować się",
+      "Wybierać reakcję zamiast automatycznej reakcji",
+      "Ignorować wszystko",
+      "Nigdy nie reagować"
+    ],
+    "correct": 1,
+    "explanation": "Nie-reaktywność oznacza posiadanie chwili, aby wybrać reakcję zamiast reagować automatycznie."
+  },
+  {
+    "question": "Jak uważność może pomóc w zamartwianiu się?",
+    "options": [
+      "Martwiąc się bardziej",
+      "Przywracając skupienie do teraźniejszości",
+      "Ignorując problemy",
+      "Nie pomaga"
+    ],
+    "correct": 1,
+    "explanation": "Uważność pomaga, przywracając uwagę z zamartwiania się do teraźniejszości."
+  },
+  {
+    "question": "Jaki jest dobry początek w praktyce uważności?",
+    "options": [
+      "1 godzina dziennie",
+      "Kilka minut dziennie",
+      "Tylko w niedziele",
+      "Tylko kiedy jesteś zestresowany"
+    ],
+    "correct": 1,
+    "explanation": "Rozpoczęcie od kilku minut dziennie jest zrównoważonym sposobem na zbudowanie praktyki."
+  },
+  {
+    "question": "Czym jest umysł początkującego w mindfulness?",
+    "options": [
+      "Bycie głupim",
+      "Podejście do doświadczeń z otwartością jak początkujący",
+      "Zapomnienie wszystkiego, co wiesz",
+      "Rozpoczynanie od nowa"
+    ],
+    "correct": 1,
+    "explanation": "Umysł początkującego polega na podchodzeniu do każdego doświadczenia z ciekawością i otwartością."
+  },
+  {
+    "question": "Jak mindfulness może pomóc w bólu?",
+    "options": [
+      "Usuwa ból",
+      "Zmienia stosunek do bólu",
+      "Nie ma wpływu",
+      "Zwiększa ból"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness może pomóc w zmianie relacji z bólem, co może zmniejszyć cierpienie."
+  },
+  {
+    "question": "Czym jest uważne chodzenie?",
+    "options": [
+      "Szybkie chodzenie",
+      "Świadome stawianie każdego kroku",
+      "Liczenie kroków",
+      "Chodzenie z zamkniętymi oczami"
+    ],
+    "correct": 1,
+    "explanation": "Uważne chodzenie polega na pełnej obecności w ruchu i otoczeniu."
+  },
+  {
+    "question": "Jaka jest różnica między medytacją a mindfulness?",
+    "options": [
+      "Są całkowicie identyczne",
+      "Mindfulness to rodzaj uwagi, medytacja to praktyka",
+      "Medytacja jest lepsza",
+      "Nie ma różnicy"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness to stan uwagi, podczas gdy medytacja jest praktyką jej rozwijania."
+  },
+  {
+    "question": "Czy mindfulness może pomóc w koncentracji?",
+    "options": [
+      "Nie",
+      "Tak, trenuje 'mięsień' uwagi",
+      "Tylko u dzieci",
+      "Słabi koncentrację"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness wzmacnia zdolność do skupionej uwagi w czasie."
+  },
+  {
+    "question": "Co oznacza pozwalanie myślom przemijać jak chmury?",
+    "options": [
+      "Ignorowanie myśli",
+      "Obserwowanie myśli bez zatrzymywania się na nich",
+      "Myślenie o chmurach",
+      "Zatrzymywanie myśli"
+    ],
+    "correct": 1,
+    "explanation": "Metafora ilustruje, jak możemy obserwować myśli, nie dając się im pochłonąć."
+  },
+  {
+    "question": "Dlaczego oddech jest ważny w mindfulness?",
+    "options": [
+      "Nie jest ważny",
+      "Oddech jest zawsze dostępny jako punkt zakotwiczenia",
+      "Trzeba oddychać poprawnie",
+      "Chodzi o tlen"
+    ],
+    "correct": 1,
+    "explanation": "Oddech jest niezawodnym punktem zakotwiczenia, ponieważ zawsze jest obecny w teraźniejszości."
+  },
+  {
+    "question": "Czym jest technika STOPP?",
+    "options": [
+      "Całkowitym zatrzymaniem",
+      "Zatrzymaj się, weź oddech, obserwuj, kontynuuj",
+      "Techniką awaryjną",
+      "Zatrzymywaniem negatywnych myśli"
+    ],
+    "correct": 1,
+    "explanation": "STOPP to prosta technika mindfulness: Zatrzymaj się, Weź oddech, Obserwuj, i Kontynuuj z świadomością."
+  },
+  {
+    "question": "Czy mindfulness można praktykować w rozmowie?",
+    "options": [
+      "Nie, tylko w samotności",
+      "Tak, poprzez uważne słuchanie",
+      "Tylko w terapii",
+      "To jest niegrzeczne"
+    ],
+    "correct": 1,
+    "explanation": "Uważne słuchanie jest praktyką mindfulness - bycie w pełni obecnym z drugą osobą."
+  },
+  {
+    "question": "Co dzieje się w mózgu podczas mindfulness?",
+    "options": [
+      "Nic",
+      "Zwiększa się aktywność w korze przedczołowej",
+      "Mózg się wyłącza",
+      "Wzrasta stres"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness wzmacnia obszary mózgu związane z uwagą i regulacją emocji."
+  },
+  {
+    "question": "Czy uważność jest religijna?",
+    "options": [
+      "Tak, to buddyzm",
+      "Nie, to praktyka świecka",
+      "Tylko dla wierzących",
+      "Jest przeciwna religii"
+    ],
+    "correct": 1,
+    "explanation": "Współczesna uważność jest świecką praktyką dostępną dla wszystkich, niezależnie od wiary."
+  },
+  {
+    "question": "Czym jest medytacja miłującej dobroci?",
+    "options": [
+      "Medytacja romantyczna",
+      "Wysyłanie ciepłych życzeń sobie i innym",
+      "Myślenie o miłości",
+      "Modlitwa"
+    ],
+    "correct": 1,
+    "explanation": "Miłująca dobroć polega na pielęgnowaniu życzliwości i troski wobec siebie i innych."
+  },
+  {
+    "question": "Jak radzić sobie z dyskomfortem w uważności?",
+    "options": [
+      "Unikać go",
+      "Obserować z ciekawością",
+      "Natychmiast przestać",
+      "Pokonywać go na siłę"
+    ],
+    "correct": 1,
+    "explanation": "W uważności spotykamy się z dyskomfortem z akceptacją i ciekawością zamiast oporu."
+  },
+  {
+    "question": "Co to jest 3-minutowa przerwa na oddech?",
+    "options": [
+      "Wstrzymywanie oddechu",
+      "Krótka praktyka uważności w ciągu dnia",
+      "Oddychanie przez 3 minuty",
+      "Technika snu"
+    ],
+    "correct": 1,
+    "explanation": "3-minutowa przerwa na oddech to krótka praktyka, aby wrócić do teraźniejszości w ciągu dnia."
+  },
+  {
+    "question": "Czy uważność można praktykować z otwartymi oczami?",
+    "options": [
+      "Nie, zawsze zamknięte",
+      "Tak, z miękkim spojrzeniem",
+      "Tylko na zewnątrz",
+      "Jest trudniejsze"
+    ],
+    "correct": 1,
+    "explanation": "Uważność można praktykować zarówno z otwartymi, jak i zamkniętymi oczami - wybierz to, co działa najlepiej."
+  },
+  {
+    "question": "Co to jest uważne korzystanie z technologii?",
+    "options": [
+      "Używanie więcej technologii",
+      "Świadome korzystanie i czas użytkowania technologii",
+      "Unikanie wszelkiej technologii",
+      "Szybkie korzystanie z telefonu"
+    ],
+    "correct": 1,
+    "explanation": "Uważne korzystanie z technologii oznacza świadome decyzje dotyczące czasu spędzanego przed ekranem i nawyków cyfrowych."
+  },
+  {
+    "question": "Dlaczego uważność może być wyzwaniem?",
+    "options": [
+      "Jest nudna",
+      "Umysł jest przyzwyczajony do wędrowania",
+      "Jest zbyt łatwa",
+      "Zajmuje zbyt dużo czasu"
+    ],
+    "correct": 1,
+    "explanation": "Może być wyzwaniem, ponieważ umysł naturalnie wędruje, a jej trening wymaga cierpliwości."
+  },
+  {
+    "question": "Czym jest odosobnienie mindfulness?",
+    "options": [
+      "Wakacje",
+      "Dłuższy okres intensywnej praktyki",
+      "Ucieczka od problemów",
+      "Zabieg spa"
+    ],
+    "correct": 1,
+    "explanation": "Odosobnienie to możliwość zagłębienia się w praktykę uważności przez kilka dni."
+  },
+  {
+    "question": "Czy uważność może zastąpić terapię?",
+    "options": [
+      "Tak, całkowicie",
+      "Nie, ale może być uzupełnieniem",
+      "Jest lepsza niż terapia",
+      "Terapia jest niepotrzebna"
+    ],
+    "correct": 1,
+    "explanation": "Uważność jest cennym uzupełnieniem, lecz nie zastępuje profesjonalnej terapii, gdy jest potrzebna."
+  },
+  {
+    "question": "Co to jest świadomość ciała?",
+    "options": [
+      "Myślenie o ciele",
+      "Czucie i zauważanie sygnałów ciała",
+      "Trenowanie",
+      "Obserwacja ciała"
+    ],
+    "correct": 1,
+    "explanation": "Świadomość ciała polega na zwracaniu uwagi na fizyczne odczucia i sygnały."
+  },
+  {
+    "question": "Jak mindfulness może pomóc w radzeniu sobie z gniewem?",
+    "options": [
+      "Tłumiąc go",
+      "Zauważając gniew przed reakcją",
+      "Wyrażając go",
+      "Nie pomaga w przypadku gniewu"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness daje przestrzeń do zauważania gniewu i wyboru reakcji, zamiast reagowania impulsywnie."
+  },
+  {
+    "question": "Czym jest uważna praca?",
+    "options": [
+      "Pracując ciężej",
+      "Obecność w wykonywanych zadaniach",
+      "Wielozadaniowość",
+      "Pracując szybciej"
+    ],
+    "correct": 1,
+    "explanation": "Uważna praca polega na pełnym skupieniu się na jednym zadaniu naraz."
+  },
+  {
+    "question": "Dlaczego akceptacja jest ważna w mindfulness?",
+    "options": [
+      "Aby się poddać",
+      "Aby przyjąć rzeczywistość taką, jaka jest",
+      "Nie jest ważna",
+      "Aby uniknąć zmian"
+    ],
+    "correct": 1,
+    "explanation": "Akceptacja polega na uznaniu rzeczywistości przed ewentualną decyzją o jej zmianie."
+  },
+  {
+    "question": "Co to jest uważna pauza?",
+    "options": [
+      "Długa przerwa",
+      "Krótki moment świadomej obecności w codziennym życiu",
+      "Wzięcie urlopu",
+      "Spanie"
+    ],
+    "correct": 1,
+    "explanation": "Uważna pauza to krótki moment, w którym zatrzymujesz się i świadomie jesteś obecny."
+  },
+  {
+    "question": "Czy mindfulness może pomóc w zaburzeniach odżywiania?",
+    "options": [
+      "Nie",
+      "Tak, jako część leczenia",
+      "Pogarsza to",
+      "Tylko w przypadku objadania się"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness jest często stosowane jako element leczenia zaburzeń odżywiania."
+  },
+  {
+    "question": "Co to jest kotwiczenie?",
+    "options": [
+      "Leżenie na ziemi",
+      "Techniki pozwalające poczuć się zakotwiczonym w teraźniejszości",
+      "Sadzenie drzew",
+      "Przebywanie na zewnątrz"
+    ],
+    "correct": 1,
+    "explanation": "Kotwiczenie to techniki pomagające poczuć się zakotwiczonym i obecnym tu i teraz."
+  },
+  {
+    "question": "Jak mindfulness wpływa na empatię?",
+    "options": [
+      "Bez wpływu",
+      "Może zwiększyć empatię i współczucie",
+      "Zmniejsza empatię",
+      "Tylko dla terapeutów"
+    ],
+    "correct": 1,
+    "explanation": "Regularna praktyka mindfulness może wzmocnić zdolność do empatii i współczucia."
+  },
+  {
+    "question": "Co to jest technika 5-4-3-2-1?",
+    "options": [
+      "Ćwiczenie z liczeniem",
+      "Zaangażowanie wszystkich zmysłów, aby być obecnym",
+      "Ćwiczenie matematyczne",
+      "Liczenie wstecz"
+    ],
+    "correct": 1,
+    "explanation": "Technika 5-4-3-2-1 angażuje wszystkie pięć zmysłów, aby zakotwiczyć się w teraźniejszości."
+  },
+  {
+    "question": "Czy mindfulness można praktykować na łonie natury?",
+    "options": [
+      "Nie, tylko w pomieszczeniach",
+      "Tak, natura może wzmocnić doświadczenie",
+      "Tylko w lesie",
+      "To niebezpieczne"
+    ],
+    "correct": 1,
+    "explanation": "Natura i mindfulness świetnie się łączą - natura oferuje wiele sensorycznych punktów kotwiczenia."
+  },
+  {
+    "question": "Jaki jest cel oznaczania myśli?",
+    "options": [
+      "Kategoryzowanie ich",
+      "Stworzenie dystansu między sobą a myślami",
+      "Ocenianie ich",
+      "Zapamiętywanie ich"
+    ],
+    "correct": 1,
+    "explanation": "Oznaczanie myśli (np. 'martwienie się', 'planowanie') pomaga stworzyć przestrzeń między sobą a myślami."
+  }
+]

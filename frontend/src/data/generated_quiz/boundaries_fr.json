@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Que sont les limites personnelles ?",
+    "options": [
+      "Des murs physiques",
+      "Des règles que vous établissez sur la façon dont les autres peuvent vous traiter",
+      "Être impoli",
+      "Éviter tout le monde"
+    ],
+    "correct": 1,
+    "explanation": "Les limites personnelles sont les directives que vous définissez pour un comportement acceptable de la part des autres."
+  },
+  {
+    "question": "Pourquoi les limites sont-elles importantes ?",
+    "options": [
+      "Elles ne sont pas importantes",
+      "Elles protègent votre santé mentale et vos relations",
+      "Elles vous rendent impopulaire",
+      "Elles créent des conflits"
+    ],
+    "correct": 1,
+    "explanation": "Des limites saines vous protègent et favorisent des relations plus saines."
+  },
+  {
+    "question": "Est-ce égoïste de fixer des limites ?",
+    "options": [
+      "Oui, toujours",
+      "Non, c'est prendre soin de soi de manière saine",
+      "Seulement parfois",
+      "Cela dépend de la limite"
+    ],
+    "correct": 1,
+    "explanation": "Fixer des limites est une forme de respect de soi et de soin de soi, pas de l'égoïsme."
+  },
+  {
+    "question": "Quel est un exemple de limite physique ?",
+    "options": [
+      "Partager tous ses sentiments",
+      "Demander à ne pas être touché sans consentement",
+      "Dire toujours oui",
+      "Ne jamais être seul"
+    ],
+    "correct": 1,
+    "explanation": "Les limites physiques concernent votre corps et votre espace personnel."
+  },
+  {
+    "question": "Quelle est une limite émotionnelle ?",
+    "options": [
+      "Ne jamais rien ressentir",
+      "Vous protéger des énergies négatives des autres",
+      "Tout partager avec tout le monde",
+      "Être froid"
+    ],
+    "correct": 1,
+    "explanation": "Les limites émotionnelles vous protègent de prendre les émotions des autres sur vous."
+  },
+  {
+    "question": "Comment communique-t-on des limites ?",
+    "options": [
+      "En ignorant les autres",
+      "De manière claire et respectueuse",
+      "En se fâchant",
+      "En évitant la confrontation"
+    ],
+    "correct": 1,
+    "explanation": "Les limites sont mieux communiquées de manière claire, calme et respectueuse."
+  },
+  {
+    "question": "Est-il acceptable de dire non ?",
+    "options": [
+      "Non, c'est impoli",
+      "Oui, c'est un droit fondamental",
+      "Seulement aux étrangers",
+      "Seulement en cas d'urgence"
+    ],
+    "correct": 1,
+    "explanation": "Dire non est un droit fondamental et important pour des limites saines."
+  },
+  {
+    "question": "Que peut-il se passer sans des limites saines ?",
+    "options": [
+      "De meilleures relations",
+      "Épuisement et exploitation",
+      "Plus de popularité",
+      "Aucune conséquence"
+    ],
+    "correct": 1,
+    "explanation": "Sans limites, vous risquez l'épuisement, le stress et l'exploitation."
+  },
+  {
+    "question": "Comment sait-on qu'une limite est franchie ?",
+    "options": [
+      "Vous vous sentez mal à l'aise, en colère ou exploité",
+      "Vous vous sentez heureux",
+      "Vous ne remarquez rien",
+      "Les autres vous le disent"
+    ],
+    "correct": 0,
+    "explanation": "Des sentiments de malaise, de colère ou de se sentir exploité signalent qu'une limite est franchie."
+  },
+  {
+    "question": "Les limites peuvent-elles changer avec le temps ?",
+    "options": [
+      "Non, elles sont fixes",
+      "Oui, elles peuvent être ajustées selon les besoins",
+      "Une seule fois",
+      "Seulement en cas de crises"
+    ],
+    "correct": 1,
+    "explanation": "Les limites peuvent et doivent être ajustées à mesure que vous et les situations évoluez."
+  },
+  {
+    "question": "Qu'est-ce qu'une limite de temps ?",
+    "options": [
+      "Ne jamais avoir de temps",
+      "Définir des limites sur le temps que tu consacres à différentes choses",
+      "Être toujours pressé",
+      "Travailler constamment"
+    ],
+    "correct": 1,
+    "explanation": "Les limites de temps servent à protéger ton temps et à prioriser ce qui est important."
+  },
+  {
+    "question": "Comment réagissent certaines personnes à de nouvelles limites ?",
+    "options": [
+      "Tout le monde accepte immédiatement",
+      "Certaines peuvent réagir négativement au début",
+      "Personne ne le remarque",
+      "Tout le monde est content"
+    ],
+    "correct": 1,
+    "explanation": "Les personnes habituées à franchir tes limites peuvent réagir négativement lorsque tu les imposes."
+  },
+  {
+    "question": "Qu'est-ce qu'une limite numérique ?",
+    "options": [
+      "Ne jamais utiliser la technologie",
+      "Règles sur l'utilisation de la technologie et la disponibilité",
+      "Être toujours en ligne",
+      "Bloquer tout le monde"
+    ],
+    "correct": 1,
+    "explanation": "Les limites numériques concernent la façon dont et quand tu es disponible numériquement."
+  },
+  {
+    "question": "Est-il important de respecter les limites des autres ?",
+    "options": [
+      "Non",
+      "Oui, c'est essentiel pour des relations saines",
+      "Seulement parfois",
+      "Seulement pour certaines personnes"
+    ],
+    "correct": 1,
+    "explanation": "Respecter les limites des autres est aussi important que d'établir les tiennes."
+  },
+  {
+    "question": "Comment développe-t-on la confiance en soi pour établir des limites ?",
+    "options": [
+      "Ça vient tout seul",
+      "Grâce à la pratique et à l'expérience",
+      "En évitant tout le monde",
+      "C'est impossible"
+    ],
+    "correct": 1,
+    "explanation": "La confiance en soi pour établir des limites se développe progressivement par la pratique."
+  },
+  {
+    "question": "Quelles sont les conséquences ?",
+    "options": [
+      "Punition",
+      "Ce qui se passe si les limites ne sont pas respectées",
+      "Des menaces vaines",
+      "Inutiles"
+    ],
+    "correct": 1,
+    "explanation": "Les conséquences sont ce que tu feras si quelqu'un ne respecte pas tes limites."
+  },
+  {
+    "question": "Peut-on établir des limites au travail ?",
+    "options": [
+      "Non, c'est non professionnel",
+      "Oui, c'est important pour éviter l'épuisement professionnel",
+      "Seulement pour les patrons",
+      "Seulement dans les affaires graves"
+    ],
+    "correct": 1,
+    "explanation": "Les limites au travail sont importantes pour maintenir l'équilibre et éviter l'épuisement."
+  },
+  {
+    "question": "Quel est le rôle de la culpabilité par rapport aux limites ?",
+    "options": [
+      "Un signe que la limite est incorrecte",
+      "Un sentiment courant qui peut être travaillé",
+      "Une preuve d'égoïsme",
+      "Quelque chose à suivre toujours"
+    ],
+    "correct": 1,
+    "explanation": "La culpabilité est courante lorsque l'on établit de nouvelles limites, mais cela ne signifie pas que la limite est incorrecte."
+  },
+  {
+    "question": "Pourquoi l'auto-connaissance est-elle importante pour les limites ?",
+    "options": [
+      "Ce n'est pas important",
+      "Tu dois connaître tes besoins pour établir des limites",
+      "Seulement pour une thérapie",
+      "Ça prend trop de temps"
+    ],
+    "correct": 1,
+    "explanation": "Connaître tes propres besoins et valeurs t'aide à savoir quelles limites tu dois poser."
+  },
+  {
+    "question": "Que signifie maintenir une limite ?",
+    "options": [
+      "Ne jamais la changer",
+      "Appliquer des conséquences lorsqu'elle est franchie",
+      "Crier sur les gens",
+      "Abandonner"
+    ],
+    "correct": 1,
+    "explanation": "Maintenir une limite signifie appliquer de façon constante les conséquences lorsque celle-ci n'est pas respectée."
+  },
+  {
+    "question": "Quelle est la différence entre les limites et les murs ?",
+    "options": [
+      "Aucune différence",
+      "Les limites sont flexibles, les murs bloquent tout contact",
+      "Les murs sont meilleurs",
+      "Les limites sont plus fortes"
+    ],
+    "correct": 1,
+    "explanation": "Les limites permettent une interaction saine, tandis que les murs isolent complètement."
+  },
+  {
+    "question": "Comment établit-on des limites avec les membres de la famille ?",
+    "options": [
+      "Impossible",
+      "Avec amour et clarté",
+      "En les évitant",
+      "En se disputant"
+    ],
+    "correct": 1,
+    "explanation": "Les limites avec la famille nécessitent clarté combinée avec respect et amour."
+  },
+  {
+    "question": "Qu'est-ce qu'une confusion des identités ?",
+    "options": [
+      "Une maladie",
+      "Des limites malsaines où les identités se mélangent",
+      "Un type de relation",
+      "Une technique"
+    ],
+    "correct": 1,
+    "explanation": "La confusion survient lorsque les limites sont si floues que les individus perdent leur propre identité."
+  },
+  {
+    "question": "Comment l'enfance affecte-t-elle notre capacité à établir des limites ?",
+    "options": [
+      "Aucun effet",
+      "Nous apprenons les limites de notre famille durant l'enfance",
+      "Seulement génétique",
+      "Seulement négativement"
+    ],
+    "correct": 1,
+    "explanation": "Beaucoup de nos modèles de limites sont appris durant l'enfance à travers la famille."
+  },
+  {
+    "question": "Qu'est-ce que la communication assertive ?",
+    "options": [
+      "Communication agressive",
+      "Exprimer ses besoins clairement et respectueusement",
+      "Communication passive",
+      "Être silencieux"
+    ],
+    "correct": 1,
+    "explanation": "La communication assertive, c'est exprimer ses besoins sans enfreindre ceux des autres."
+  },
+  {
+    "question": "Peut-on avoir des limites trop rigides ?",
+    "options": [
+      "Non, plus c'est strict, mieux c'est",
+      "Oui, cela peut empêcher des relations proches",
+      "Les limites rigides sont les meilleures",
+      "Ça n'existe pas"
+    ],
+    "correct": 1,
+    "explanation": "Des limites trop rigides peuvent empêcher l'intimité et des connexions saines."
+  },
+  {
+    "question": "Quelles sont les limites énergétiques ?",
+    "options": [
+      "Limites physiques",
+      "Protéger ton énergie mentale et émotionnelle",
+      "Limites d'électricité",
+      "Limites d'exercice"
+    ],
+    "correct": 1,
+    "explanation": "Les limites énergétiques concernent la protection de ton énergie émotionnelle et mentale."
+  },
+  {
+    "question": "Comment dit-on non sans s'expliquer ?",
+    "options": [
+      "C'est impossible",
+      "Non est une réponse complète en soi",
+      "On doit toujours expliquer",
+      "Seulement aux étrangers"
+    ],
+    "correct": 1,
+    "explanation": "Tu as le droit de dire non sans donner de longues explications."
+  },
+  {
+    "question": "Qu'est-ce que l'adaptation excessive aux autres ?",
+    "options": [
+      "Être gentil",
+      "Mettre les besoins des autres au-dessus des tiens à tes dépens",
+      "Une bonne qualité",
+      "Courtoisie"
+    ],
+    "correct": 1,
+    "explanation": "L'adaptation excessive, c'est quand tu prioritises constamment les autres par-dessus tes propres limites et besoins."
+  },
+  {
+    "question": "Les limites peuvent-elles renforcer les relations ?",
+    "options": [
+      "Non, elles détruisent",
+      "Oui, des limites claires créent de la sécurité",
+      "Seulement parfois",
+      "Seulement dans les nouvelles relations"
+    ],
+    "correct": 1,
+    "explanation": "Des limites saines apportent clarté et sécurité, ce qui renforce les relations."
+  },
+  {
+    "question": "Quel est le rôle de la confiance en soi dans l'établissement des limites ?",
+    "options": [
+      "Aucun rôle",
+      "La confiance en soi facilite la mise en place de limites",
+      "La confiance en soi empêche les limites",
+      "Seulement pour les égoïstes"
+    ],
+    "correct": 1,
+    "explanation": "La confiance en soi et le respect de soi facilitent la mise en place et le maintien des limites."
+  },
+  {
+    "question": "Comment gérer le fait que quelqu'un soit en colère contre ta limite ?",
+    "options": [
+      "Changer la limite",
+      "Maintenir la limite calmement et fermement",
+      "Se mettre en colère en retour",
+      "S'excuser"
+    ],
+    "correct": 1,
+    "explanation": "La réaction des autres est leur responsabilité - tu peux maintenir la limite calmement et respectueusement."
+  },
+  {
+    "question": "Qu'est-ce qu'une limite matérielle ?",
+    "options": [
+      "Ne jamais partager",
+      "Limites autour de tes biens et finances",
+      "Tout donner",
+      "Pas important"
+    ],
+    "correct": 1,
+    "explanation": "Les limites matérielles concernent l'accès à tes possessions."
+  },
+  {
+    "question": "Les limites peuvent-elles être temporaires ?",
+    "options": [
+      "Non, toujours permanentes",
+      "Oui, elles peuvent être ajustées selon les besoins",
+      "Seulement en cas de crise",
+      "Seulement au travail"
+    ],
+    "correct": 1,
+    "explanation": "Les limites ne sont pas gravées dans la pierre - elles peuvent être modifiées selon la situation et les besoins."
+  },
+  {
+    "question": "Qu'est-ce qu'une limite intellectuelle ?",
+    "options": [
+      "Être intelligent",
+      "Respecter ses opinions et celles des autres",
+      "Une limite de QI",
+      "Une limite d'apprentissage"
+    ],
+    "correct": 1,
+    "explanation": "Les limites intellectuelles concernent le respect du droit à ses propres pensées et opinions."
+  },
+  {
+    "question": "Pourquoi est-il inconfortable de fixer des limites au début ?",
+    "options": [
+      "Parce que c'est incorrect",
+      "Parce que c'est inhabituel et difficile",
+      "Ça ne devrait pas être inconfortable",
+      "Tu le fais mal"
+    ],
+    "correct": 1,
+    "explanation": "L'inconfort est normal lorsque tu modifies de vieux schémas - cela ne signifie pas que c'est incorrect."
+  },
+  {
+    "question": "Qu'est-ce qu'une limite sexuelle ?",
+    "options": [
+      "Seulement physique",
+      "Limites autour de l'intimité, du contact physique et de la sexualité",
+      "Pas pertinent",
+      "Seulement pour les adultes"
+    ],
+    "correct": 1,
+    "explanation": "Les limites sexuelles concernent le consentement et ce avec quoi tu es à l'aise concernant l'intimité."
+  },
+  {
+    "question": "Comment communiquer des limites par écrit ?",
+    "options": [
+      "Impossible",
+      "Clair, court et respectueux",
+      "Seulement oralement",
+      "Long et détaillé"
+    ],
+    "correct": 1,
+    "explanation": "Les limites écrites peuvent être efficaces lorsqu'elles sont claires et respectueuses."
+  },
+  {
+    "question": "Qu'est-ce que la codépendance ?",
+    "options": [
+      "Dépendance au code",
+      "Des schémas relationnels malsains avec des limites floues",
+      "Un problème informatique",
+      "Dépendance normale"
+    ],
+    "correct": 1,
+    "explanation": "La codépendance implique souvent des limites faibles et une attention excessive aux besoins des autres."
+  },
+  {
+    "question": "Les limites peuvent-elles aider à gérer le stress ?",
+    "options": [
+      "Non",
+      "Oui, en protégeant le temps et l'énergie",
+      "Elles augmentent le stress",
+      "Seulement parfois"
+    ],
+    "correct": 1,
+    "explanation": "Les limites te protègent contre la surcharge et aident à gérer le stress."
+  },
+  {
+    "question": "Qu'est-ce qu'une valeur personnelle ?",
+    "options": [
+      "Ta valeur économique",
+      "Des principes importants pour toi",
+      "Ce que les autres pensent de toi",
+      "Ton poids"
+    ],
+    "correct": 1,
+    "explanation": "Les valeurs personnelles sont les principes qui guident tes choix et tes limites."
+  },
+  {
+    "question": "Comment savoir quelles limites on a besoin ?",
+    "options": [
+      "Les autres te le disent",
+      "En écoutant tes propres sentiments et besoins",
+      "C'est prédéterminé",
+      "Seulement par la thérapie"
+    ],
+    "correct": 1,
+    "explanation": "Tes sentiments et besoins sont de bons guides pour savoir quelles limites tu as besoin."
+  },
+  {
+    "question": "Qu'est-ce qu'une limite sociale ?",
+    "options": [
+      "Éviter tout le monde",
+      "Des limites autour de l'interaction et de l'engagement sociaux",
+      "Le nombre d'amis",
+      "Les réseaux sociaux"
+    ],
+    "correct": 1,
+    "explanation": "Les limites sociales concernent la quantité et la façon dont tu participes socialement."
+  },
+  {
+    "question": "Comment établir des limites avec un patron ?",
+    "options": [
+      "Pas possible",
+      "De manière professionnelle et respectueuse",
+      "En démissionnant",
+      "En étant impoli"
+    ],
+    "correct": 1,
+    "explanation": "Les limites au travail peuvent être établies respectueusement et professionnellement."
+  },
+  {
+    "question": "Que signifie que les limites sont apprises ?",
+    "options": [
+      "Elles sont innées",
+      "Nous apprenons le comportement de limite de notre environnement",
+      "Elles ne peuvent pas être changées",
+      "Seuls quelques-uns les apprennent"
+    ],
+    "correct": 1,
+    "explanation": "Les modèles de limites sont appris, et peuvent donc être désappris et changés."
+  },
+  {
+    "question": "Les différences culturelles peuvent-elles influencer les limites ?",
+    "options": [
+      "Non",
+      "Oui, les cultures ont des normes différentes pour les limites",
+      "Seulement dans certaines cultures",
+      "C'est sans importance"
+    ],
+    "correct": 1,
+    "explanation": "Les cultures varient sur ce qui est considéré comme des limites normales."
+  },
+  {
+    "question": "Qu'est-ce que la protection des limites ?",
+    "options": [
+      "Une forme de défense",
+      "Protéger tes limites de manière à ne pas être franchies",
+      "Un terme militaire",
+      "Pas pertinent"
+    ],
+    "correct": 1,
+    "explanation": "La protection des limites consiste à protéger activement tes limites."
+  },
+  {
+    "question": "Comment la technologie influence-t-elle le besoin de limites ?",
+    "options": [
+      "Aucun effet",
+      "La disponibilité numérique nécessite des limites conscientes",
+      "La technologie rend les limites inutiles",
+      "Seulement pour les enfants"
+    ],
+    "correct": 1,
+    "explanation": "La disponibilité numérique constante rend important d'avoir des limites conscientes autour de la technologie."
+  },
+  {
+    "question": "Qu'est-ce qu'une violation de limite ?",
+    "options": [
+      "Établir une limite",
+      "Quand quelqu'un ne respecte pas ta limite",
+      "Déménager",
+      "Un accord"
+    ],
+    "correct": 1,
+    "explanation": "Une violation de limite se produit lorsque quelqu'un agit contre une limite que tu as établie."
+  }
+]

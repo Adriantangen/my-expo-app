@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Was sind persönliche Grenzen?",
+    "options": [
+      "Physische Mauern",
+      "Regeln, die du festlegst, wie andere dich behandeln dürfen",
+      "Unhöflich sein",
+      "Alle meiden"
+    ],
+    "correct": 1,
+    "explanation": "Persönliche Grenzen sind die Richtlinien, die du für akzeptables Verhalten anderer festlegst."
+  },
+  {
+    "question": "Warum sind Grenzen wichtig?",
+    "options": [
+      "Sie sind nicht wichtig",
+      "Sie schützen deine mentale Gesundheit und Beziehungen",
+      "Sie machen dich unbeliebt",
+      "Sie führen zu Konflikten"
+    ],
+    "correct": 1,
+    "explanation": "Gesunde Grenzen schützen dich und schaffen gesündere Beziehungen."
+  },
+  {
+    "question": "Ist es egoistisch, Grenzen zu setzen?",
+    "options": [
+      "Ja, immer",
+      "Nein, es ist gesunde Selbstfürsorge",
+      "Nur manchmal",
+      "Es hängt von der Grenze ab"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen zu setzen ist eine Form von Selbstrespekt und Selbstfürsorge, nicht Egoismus."
+  },
+  {
+    "question": "Was ist ein Beispiel für eine physische Grenze?",
+    "options": [
+      "Alle Gefühle teilen",
+      "Darum bitten, nicht ohne Zustimmung berührt zu werden",
+      "Immer ja sagen",
+      "Nie allein sein"
+    ],
+    "correct": 1,
+    "explanation": "Physische Grenzen beziehen sich auf deinen Körper und deinen persönlichen Raum."
+  },
+  {
+    "question": "Was ist eine emotionale Grenze?",
+    "options": [
+      "Niemals etwas fühlen",
+      "Dich vor der negativen Energie anderer schützen",
+      "Alles mit allen teilen",
+      "Kalt sein"
+    ],
+    "correct": 1,
+    "explanation": "Emotionale Grenzen schützen dich davor, die Gefühle anderer zu übernehmen."
+  },
+  {
+    "question": "Wie kommuniziert man Grenzen?",
+    "options": [
+      "Indem man andere ignoriert",
+      "Klar und respektvoll",
+      "Indem man wütend wird",
+      "Indem man Konfrontationen vermeidet"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen werden am besten auf klare, ruhige und respektvolle Weise kommuniziert."
+  },
+  {
+    "question": "Ist es in Ordnung, nein zu sagen?",
+    "options": [
+      "Nein, es ist unhöflich",
+      "Ja, es ist ein grundlegendes Recht",
+      "Nur zu Fremden",
+      "Nur in Notfällen"
+    ],
+    "correct": 1,
+    "explanation": "Nein zu sagen ist ein grundlegendes Recht und wichtig für gesunde Grenzen."
+  },
+  {
+    "question": "Was kann passieren ohne gesunde Grenzen?",
+    "options": [
+      "Bessere Beziehungen",
+      "Burnout und Ausnutzung",
+      "Mehr Beliebtheit",
+      "Keine Konsequenzen"
+    ],
+    "correct": 1,
+    "explanation": "Ohne Grenzen riskiert man Burnout, Stress und Ausnutzung."
+  },
+  {
+    "question": "Wie merkt man, dass eine Grenze überschritten wurde?",
+    "options": [
+      "Du fühlst dich unbehaglich, wütend oder ausgenutzt",
+      "Du fühlst dich glücklich",
+      "Du merkst nichts",
+      "Andere sagen es dir"
+    ],
+    "correct": 0,
+    "explanation": "Gefühle wie Unbehagen, Wut oder das Gefühl, ausgenutzt zu werden, signalisieren, dass eine Grenze überschritten wurde."
+  },
+  {
+    "question": "Können Grenzen sich im Laufe der Zeit ändern?",
+    "options": [
+      "Nein, sie sind fest",
+      "Ja, sie können bei Bedarf angepasst werden",
+      "Nur einmal",
+      "Nur in Krisen"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen können und sollten angepasst werden, wenn du und Situationen sich verändern."
+  },
+  {
+    "question": "Was ist eine Zeitgrenze?",
+    "options": [
+      "Nie Zeit haben",
+      "Grenzen setzen, wie viel Zeit du verschiedenen Dingen widmest",
+      "Immer beschäftigt sein",
+      "Ständig arbeiten"
+    ],
+    "correct": 1,
+    "explanation": "Zeitgrenzen schützen deine Zeit und helfen dir, Wichtiges zu priorisieren."
+  },
+  {
+    "question": "Wie reagieren manche auf neue Grenzen?",
+    "options": [
+      "Alle akzeptieren es sofort",
+      "Manche können anfangs negativ reagieren",
+      "Niemand bemerkt es",
+      "Alle sind erfreut"
+    ],
+    "correct": 1,
+    "explanation": "Menschen, die es gewohnt sind, deine Grenzen zu überschreiten, können negativ reagieren, wenn du diese setzt."
+  },
+  {
+    "question": "Was ist eine digitale Grenze?",
+    "options": [
+      "Nie Technologie nutzen",
+      "Regeln für die Nutzung von Technologie und Erreichbarkeit",
+      "Immer online sein",
+      "Alle blockieren"
+    ],
+    "correct": 1,
+    "explanation": "Digitale Grenzen betreffen, wann und wie du digital erreichbar bist."
+  },
+  {
+    "question": "Ist es wichtig, die Grenzen anderer zu respektieren?",
+    "options": [
+      "Nein",
+      "Ja, es ist essenziell für gesunde Beziehungen",
+      "Nur manchmal",
+      "Nur für einige Menschen"
+    ],
+    "correct": 1,
+    "explanation": "Die Grenzen anderer zu respektieren ist genauso wichtig wie das Setzen eigener Grenzen."
+  },
+  {
+    "question": "Wie baut man Selbstvertrauen auf, um Grenzen zu setzen?",
+    "options": [
+      "Es kommt von selbst",
+      "Durch Übung und Erfahrung",
+      "Indem man alle meidet",
+      "Es ist unmöglich"
+    ],
+    "correct": 1,
+    "explanation": "Selbstvertrauen, um Grenzen zu setzen, wird schrittweise durch Praxis aufgebaut."
+  },
+  {
+    "question": "Was sind Konsequenzen?",
+    "options": [
+      "Strafe",
+      "Was passiert, wenn Grenzen nicht respektiert werden",
+      "Leere Drohungen",
+      "Unnötig"
+    ],
+    "correct": 1,
+    "explanation": "Konsequenzen sind das, was du tust, wenn jemand deine Grenzen nicht respektiert."
+  },
+  {
+    "question": "Kann man Grenzen am Arbeitsplatz setzen?",
+    "options": [
+      "Nein, es ist unprofessionell",
+      "Ja, es ist wichtig, um Burnout zu vermeiden",
+      "Nur für Vorgesetzte",
+      "Nur in ernsten Angelegenheiten"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen am Arbeitsplatz sind wichtig, um das Gleichgewicht zu wahren und Burnout zu vermeiden."
+  },
+  {
+    "question": "Was ist Schuld in Bezug auf Grenzen?",
+    "options": [
+      "Ein Zeichen dafür, dass die Grenze falsch ist",
+      "Ein gewöhnliches Gefühl, das bearbeitet werden kann",
+      "Beweis für Egoismus",
+      "Etwas, dem immer gefolgt werden sollte"
+    ],
+    "correct": 1,
+    "explanation": "Schuld ist häufig, wenn man neue Grenzen setzt, bedeutet aber nicht, dass die Grenze falsch ist."
+  },
+  {
+    "question": "Warum ist Selbstkenntnis wichtig für Grenzen?",
+    "options": [
+      "Es ist nicht wichtig",
+      "Du musst deine Bedürfnisse kennen, um Grenzen zu setzen",
+      "Nur für die Therapie",
+      "Es dauert zu lange"
+    ],
+    "correct": 1,
+    "explanation": "Seine eigenen Bedürfnisse und Werte zu kennen hilft, festzulegen, welche Grenzen notwendig sind."
+  },
+  {
+    "question": "Was bedeutet es, eine Grenze einzuhalten?",
+    "options": [
+      "Sie nie ändern",
+      "Konsequenzen anwenden, wenn sie überschritten wird",
+      "Leute anschreien",
+      "Aufgeben"
+    ],
+    "correct": 1,
+    "explanation": "Eine Grenze einzuhalten bedeutet, konsequent darauf zu reagieren, wenn sie nicht respektiert wird."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen Grenzen und Mauern?",
+    "options": [
+      "Kein Unterschied",
+      "Grenzen sind flexibel, Mauern blockieren jeden Kontakt",
+      "Mauern sind besser",
+      "Grenzen sind stärker"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen erlauben gesunde Interaktionen, während Mauern vollständig isolieren."
+  },
+  {
+    "question": "Wie setzt man Grenzen mit Familienmitgliedern?",
+    "options": [
+      "Nicht möglich",
+      "Mit Liebe und Klarheit",
+      "Indem man sie meidet",
+      "Indem man streitet"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen mit der Familie erfordern Klarheit gepaart mit Respekt und Liebe."
+  },
+  {
+    "question": "Was ist Vermischung von Identitäten?",
+    "options": [
+      "Eine Krankheit",
+      "Ungesunde Grenzen, bei denen Identitäten vermischt werden",
+      "Eine Art von Beziehung",
+      "Eine Technik"
+    ],
+    "correct": 1,
+    "explanation": "Vermischung tritt auf, wenn Grenzen so unscharf sind, dass Individuen ihre eigene Identität verlieren."
+  },
+  {
+    "question": "Wie beeinflusst unsere Kindheit die Fähigkeit, Grenzen zu setzen?",
+    "options": [
+      "Kein Effekt",
+      "Wir lernen Grenzen von der Familie in der Kindheit",
+      "Nur genetisch",
+      "Nur negativ"
+    ],
+    "correct": 1,
+    "explanation": "Viele unserer Muster bezüglich Grenzen werden in der Kindheit durch die Familie erlernt."
+  },
+  {
+    "question": "Was ist assertive Kommunikation?",
+    "options": [
+      "Aggressive Kommunikation",
+      "Bedürfnisse klar und respektvoll ausdrücken",
+      "Passive Kommunikation",
+      "Still sein"
+    ],
+    "correct": 1,
+    "explanation": "Assertive Kommunikation bedeutet, eigene Bedürfnisse auszudrücken, ohne andere zu verletzen."
+  },
+  {
+    "question": "Kann man zu rigide Grenzen haben?",
+    "options": [
+      "Nein, je strenger, desto besser",
+      "Ja, es kann enge Beziehungen verhindern",
+      "Rigide Grenzen sind am besten",
+      "Das gibt es nicht"
+    ],
+    "correct": 1,
+    "explanation": "Zu rigide Grenzen können Intimität und gesunde Verbindungen verhindern."
+  },
+  {
+    "question": "Was sind Energiegrenzen?",
+    "options": [
+      "Physische Grenzen",
+      "Schutz deiner mentalen und emotionalen Energie",
+      "Stromnetzgrenzen",
+      "Trainingsgrenzen"
+    ],
+    "correct": 1,
+    "explanation": "Energiegrenzen beziehen sich darauf, deine emotionale und mentale Energie zu schützen."
+  },
+  {
+    "question": "Wie sagt man nein ohne sich zu erklären?",
+    "options": [
+      "Das kann man nicht",
+      "Nein ist eine vollständige Antwort für sich",
+      "Man muss immer erklären",
+      "Nur zu Fremden"
+    ],
+    "correct": 1,
+    "explanation": "Du hast das Recht, nein zu sagen, ohne eine lange Erklärung abzugeben."
+  },
+  {
+    "question": "Was ist übermäßige Anpassung an andere?",
+    "options": [
+      "Freundlich sein",
+      "Die Bedürfnisse anderer über die eigenen zu stellen, auf eigene Kosten",
+      "Eine gute Eigenschaft",
+      "Höflichkeit"
+    ],
+    "correct": 1,
+    "explanation": "Übermäßige Anpassung bedeutet, dass du konsequent andere über deine eigenen Grenzen und Bedürfnisse stellst."
+  },
+  {
+    "question": "Können Grenzen Beziehungen stärken?",
+    "options": [
+      "Nein, sie zerstören sie",
+      "Ja, klare Grenzen schaffen Sicherheit",
+      "Nur manchmal",
+      "Nur in neuen Beziehungen"
+    ],
+    "correct": 1,
+    "explanation": "Gesunde Grenzen schaffen Klarheit und Sicherheit, die Beziehungen stärken."
+  },
+  {
+    "question": "Welche Rolle spielt Selbstvertrauen bei der Grenzsetzung?",
+    "options": [
+      "Keine Rolle",
+      "Selbstvertrauen erleichtert das Setzen von Grenzen",
+      "Selbstvertrauen verhindert Grenzen",
+      "Nur für Egoisten"
+    ],
+    "correct": 1,
+    "explanation": "Selbstvertrauen und Selbstrespekt erleichtern es, Grenzen zu setzen und zu halten."
+  },
+  {
+    "question": "Wie geht man damit um, wenn jemand auf deine Grenze wütend wird?",
+    "options": [
+      "Die Grenze ändern",
+      "Die Grenze ruhig und fest halten",
+      "Zurück wütend werden",
+      "Sich entschuldigen"
+    ],
+    "correct": 1,
+    "explanation": "Die Reaktion anderer ist deren Verantwortung - du kannst die Grenze ruhig und respektvoll halten."
+  },
+  {
+    "question": "Was ist eine materielle Grenze?",
+    "options": [
+      "Nie teilen",
+      "Grenzen um deine Besitztümer und dein Geld",
+      "Alles verschenken",
+      "Nicht wichtig"
+    ],
+    "correct": 1,
+    "explanation": "Materielle Grenzen betreffen, wer Zugang zu deinen Besitztümern hat."
+  },
+  {
+    "question": "Können Grenzen vorübergehend sein?",
+    "options": [
+      "Nein, immer permanent",
+      "Ja, Grenzen können nach Bedarf angepasst werden",
+      "Nur in Krisen",
+      "Nur bei der Arbeit"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen sind nicht in Stein gemeißelt - sie können je nach Situation und Bedürfnis geändert werden."
+  },
+  {
+    "question": "Was ist eine intellektuelle Grenze?",
+    "options": [
+      "Intelligent sein",
+      "Eigene und andere Meinungen respektieren",
+      "Eine IQ-Grenze",
+      "Eine Lernbegrenzung"
+    ],
+    "correct": 1,
+    "explanation": "Intellektuelle Grenzen beziehen sich darauf, das Recht auf eigene Gedanken und Meinungen zu respektieren."
+  },
+  {
+    "question": "Warum fühlt es sich am Anfang unangenehm an, Grenzen zu setzen?",
+    "options": [
+      "Weil es falsch ist",
+      "Weil es ungewohnt und herausfordernd ist",
+      "Es sollte sich nicht unangenehm anfühlen",
+      "Du machst es falsch"
+    ],
+    "correct": 1,
+    "explanation": "Unbehagen ist normal, wenn du alte Muster änderst - das bedeutet nicht, dass es falsch ist."
+  },
+  {
+    "question": "Was ist eine sexuelle Grenze?",
+    "options": [
+      "Nur physisch",
+      "Grenzen um Intimität, Berührung und Sexualität",
+      "Nicht relevant",
+      "Nur für Erwachsene"
+    ],
+    "correct": 1,
+    "explanation": "Sexuelle Grenzen betreffen Zustimmung und was dir in Bezug auf Intimität angenehm ist."
+  },
+  {
+    "question": "Wie kommuniziert man Grenzen schriftlich?",
+    "options": [
+      "Nicht möglich",
+      "Klar, kurz und respektvoll",
+      "Nur mündlich",
+      "Lang und detailliert"
+    ],
+    "correct": 1,
+    "explanation": "Schriftliche Grenzen können effektiv sein, wenn sie klar und respektvoll sind."
+  },
+  {
+    "question": "Was ist Co-Abhängigkeit?",
+    "options": [
+      "Abhängigkeit von Code",
+      "Ungesunde Beziehungsmuster mit unscharfen Grenzen",
+      "Ein Computerproblem",
+      "Normale Abhängigkeit"
+    ],
+    "correct": 1,
+    "explanation": "Co-Abhängigkeit beinhaltet oft schwache Grenzen und übermäßigen Fokus auf die Bedürfnisse anderer."
+  },
+  {
+    "question": "Können Grenzen bei Stress helfen?",
+    "options": [
+      "Nein",
+      "Ja, indem sie Zeit und Energie schützen",
+      "Sie erhöhen Stress",
+      "Nur manchmal"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen schützen dich vor Überbelastung und helfen, mit Stress umzugehen."
+  },
+  {
+    "question": "Was ist ein persönlicher Wert?",
+    "options": [
+      "Dein finanzieller Wert",
+      "Prinzipien, die dir wichtig sind",
+      "Was andere über dich denken",
+      "Dein Gewicht"
+    ],
+    "correct": 1,
+    "explanation": "Persönliche Werte sind die Prinzipien, die deine Entscheidungen und Grenzen leiten."
+  },
+  {
+    "question": "Wie weiß man, welche Grenzen man braucht?",
+    "options": [
+      "Andere sagen es dir",
+      "Indem man auf eigene Gefühle und Bedürfnisse hört",
+      "Es ist vorbestimmt",
+      "Nur durch Therapie"
+    ],
+    "correct": 1,
+    "explanation": "Deine Gefühle und Bedürfnisse sind gute Indikatoren dafür, welche Grenzen du brauchst."
+  },
+  {
+    "question": "Was ist eine soziale Grenze?",
+    "options": [
+      "Alle meiden",
+      "Grenzen rund um soziale Interaktion und Engagement",
+      "Anzahl der Freunde",
+      "Soziale Medien"
+    ],
+    "correct": 1,
+    "explanation": "Soziale Grenzen betreffen, wie viel und auf welche Weise du sozial interagierst."
+  },
+  {
+    "question": "Wie setzt man Grenzen mit einem Chef?",
+    "options": [
+      "Nicht möglich",
+      "Professionell und respektvoll",
+      "Durch Kündigung",
+      "Indem man unhöflich ist"
+    ],
+    "correct": 1,
+    "explanation": "Arbeitsbezogene Grenzen können respektvoll und professionell gesetzt werden."
+  },
+  {
+    "question": "Was bedeutet es, dass Grenzen erlernt sind?",
+    "options": [
+      "Sie sind angeboren",
+      "Wir lernen Grenzverhalten aus unserer Umgebung",
+      "Sie können nicht geändert werden",
+      "Nur einige lernen sie"
+    ],
+    "correct": 1,
+    "explanation": "Grenzmuster sind erlernt und können daher auch verlernt und geändert werden."
+  },
+  {
+    "question": "Können kulturelle Unterschiede Grenzen beeinflussen?",
+    "options": [
+      "Nein",
+      "Ja, Kulturen haben unterschiedliche Normen für Grenzen",
+      "Nur in einigen Kulturen",
+      "Das ist irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Kulturen unterscheiden sich darin, was als normale Grenzen gilt."
+  },
+  {
+    "question": "Was ist Grenzschutz?",
+    "options": [
+      "Eine Form der Verteidigung",
+      "Zu verhindern, dass deine Grenzen überschritten werden",
+      "Ein militärischer Begriff",
+      "Nicht relevant"
+    ],
+    "correct": 1,
+    "explanation": "Grenzschutz bedeutet, aktiv deine Grenzen zu schützen."
+  },
+  {
+    "question": "Wie beeinflusst Technologie das Bedürfnis nach Grenzen?",
+    "options": [
+      "Kein Effekt",
+      "Digitale Erreichbarkeit erfordert bewusste Grenzen",
+      "Technologie macht Grenzen unnötig",
+      "Nur für Kinder"
+    ],
+    "correct": 1,
+    "explanation": "Ständige digitale Erreichbarkeit macht bewusste Grenzen im Umgang mit Technologie wichtig."
+  },
+  {
+    "question": "Was ist ein Grenzübertritt?",
+    "options": [
+      "Eine Grenze setzen",
+      "Wenn jemand deine Grenze nicht respektiert",
+      "Umzug",
+      "Eine Vereinbarung"
+    ],
+    "correct": 1,
+    "explanation": "Ein Grenzübertritt ist, wenn jemand gegen eine von dir gesetzte Grenze verstößt."
+  }
+]

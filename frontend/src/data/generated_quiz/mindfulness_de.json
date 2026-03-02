@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Was ist Achtsamkeit?",
+    "options": [
+      "An die Zukunft denken",
+      "Voll und ganz im Moment sein",
+      "Stundenlang meditieren",
+      "Den Kopf völlig leeren"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit bedeutet, voll und ganz im gegenwärtigen Moment zu sein."
+  },
+  {
+    "question": "Worauf liegt der Fokus in der Achtsamkeit?",
+    "options": [
+      "Vergangenheit",
+      "Gegenwart",
+      "Zukunft",
+      "Andere Menschen"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit konzentriert sich auf die Gegenwart - das, was gerade jetzt passiert."
+  },
+  {
+    "question": "Muss man stillsitzen, um Achtsamkeit zu praktizieren?",
+    "options": [
+      "Ja, immer",
+      "Nein, es kann in allen Aktivitäten gemacht werden",
+      "Nur am Morgen",
+      "Nur am Abend"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit kann in allen Aktivitäten praktiziert werden - beim Essen, Spazieren, Reden usw."
+  },
+  {
+    "question": "Was ist eine einfache Achtsamkeitsübung?",
+    "options": [
+      "Den Tag planen",
+      "Sich auf den Atem konzentrieren",
+      "Fernsehen",
+      "Aufs Handy schauen"
+    ],
+    "correct": 1,
+    "explanation": "Sich auf den Atem zu konzentrieren ist eine grundlegende und effektive Achtsamkeitsübung."
+  },
+  {
+    "question": "Wie kann Achtsamkeit bei Stress helfen?",
+    "options": [
+      "Indem man Probleme vermeidet",
+      "Indem man das Nervensystem beruhigt",
+      "Indem man Gefühle ignoriert",
+      "Indem man mehr arbeitet"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit aktiviert das parasympathische Nervensystem, welches den Körper beruhigt."
+  },
+  {
+    "question": "Was bedeutet es, Gedanken ohne zu urteilen zu beobachten?",
+    "options": [
+      "Alle Gedanken stoppen",
+      "Gedanken bemerken, ohne sie zu bewerten",
+      "Nur positive Gedanken haben",
+      "Negative Gedanken ignorieren"
+    ],
+    "correct": 1,
+    "explanation": "Nicht-urteilen bedeutet, Gedanken zu bemerken, ohne sie als gut oder schlecht einzuordnen."
+  },
+  {
+    "question": "Wie lange dauert eine Achtsamkeitsübung?",
+    "options": [
+      "Mindestens 1 Stunde",
+      "Von ein paar Sekunden bis Stunden",
+      "Genau 20 Minuten",
+      "Den ganzen Tag"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit kann von wenigen Sekunden bis zu längeren Sitzungen praktiziert werden."
+  },
+  {
+    "question": "Was ist ein Bodyscan?",
+    "options": [
+      "Ein medizinischer Test",
+      "Aufmerksamkeit durch den Körper lenken",
+      "Eine Trainingsübung",
+      "Kalorien zählen"
+    ],
+    "correct": 1,
+    "explanation": "Der Bodyscan ist eine Achtsamkeitsübung, bei der man systematisch Aufmerksamkeit durch den Körper lenkt."
+  },
+  {
+    "question": "Kann Achtsamkeit beim Schlaf helfen?",
+    "options": [
+      "Nein",
+      "Ja, es kann den Geist vor dem Schlafengehen beruhigen",
+      "Nur nachts",
+      "Es hält einen wach"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit kann helfen, den Geist zu beruhigen und das Einschlafen zu erleichtern."
+  },
+  {
+    "question": "Was ist achtsames Essen?",
+    "options": [
+      "Schnell essen",
+      "Langsam und mit voller Aufmerksamkeit essen",
+      "Kalorien zählen",
+      "Beim Fernsehen essen"
+    ],
+    "correct": 1,
+    "explanation": "Achtsames Essen bedeutet, voll und ganz beim Essen präsent zu sein."
+  },
+  {
+    "question": "Warum wandern die Gedanken während der Meditation?",
+    "options": [
+      "Weil du es falsch machst",
+      "Es ist völlig natürlich für das Gehirn",
+      "Du bist nicht konzentriert genug",
+      "Du solltest aufhören"
+    ],
+    "correct": 1,
+    "explanation": "Es ist völlig natürlich, dass die Gedanken wandern - die Übung besteht darin, es zu bemerken und zurückzukehren."
+  },
+  {
+    "question": "Was ist der Zweck, sich auf den Atem zu konzentrieren?",
+    "options": [
+      "Schneller atmen",
+      "Die Aufmerksamkeit im Hier und Jetzt verankern",
+      "Den Atem anhalten",
+      "Hyperventilieren"
+    ],
+    "correct": 1,
+    "explanation": "Der Atem dient als Anker, der die Aufmerksamkeit im gegenwärtigen Moment hält."
+  },
+  {
+    "question": "Ist Achtsamkeit dasselbe wie Entspannung?",
+    "options": [
+      "Ja, genau gleich",
+      "Nein, aber Entspannung kann eine Nebenwirkung sein",
+      "Achtsamkeit ist anstrengender",
+      "Entspannung ist besser"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit geht um Bewusstsein, nicht um Entspannung, auch wenn Entspannung oft ein Bonus ist."
+  },
+  {
+    "question": "Wie kann Achtsamkeit die Emotionen beeinflussen?",
+    "options": [
+      "Es entfernt alle Emotionen",
+      "Es hilft dir, Emotionen zu beobachten, ohne impulsiv zu reagieren",
+      "Es verstärkt negative Emotionen",
+      "Es hat keinen Effekt"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit gibt dir Raum, Emotionen zu beobachten, bevor du wählst, wie du reagieren möchtest."
+  },
+  {
+    "question": "Was ist ein unbewusster Modus?",
+    "options": [
+      "Eine Meditationstechnik",
+      "Dinge tun, ohne sich dessen bewusst zu sein",
+      "Eine Form der Achtsamkeit",
+      "Eine Schlaftechnik"
+    ],
+    "correct": 1,
+    "explanation": "Der unbewusste Modus ist, wenn wir Dinge automatisch tun, ohne bewusst anwesend zu sein."
+  },
+  {
+    "question": "Warum ist regelmäßige Praxis wichtig?",
+    "options": [
+      "Es ist nicht wichtig",
+      "Es baut neue Nervenbahnen im Gehirn auf",
+      "Man muss es nur einmal machen",
+      "Es ist Zeitverschwendung"
+    ],
+    "correct": 1,
+    "explanation": "Regelmäßige Praxis stärkt die Fähigkeit des Gehirns zur Aufmerksamkeit und Präsenz."
+  },
+  {
+    "question": "Können Kinder Achtsamkeit lernen?",
+    "options": [
+      "Nein, sie sind zu jung",
+      "Ja, es kann in jedem Alter angepasst werden",
+      "Nur Teenager",
+      "Nur Erwachsene"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit kann angepasst und von Menschen jeden Alters gelernt werden."
+  },
+  {
+    "question": "Was bedeutet es, nicht-reaktiv zu sein?",
+    "options": [
+      "Sich nicht kümmern",
+      "Eine Reaktion wählen, anstatt automatisch zu reagieren",
+      "Alles ignorieren",
+      "Niemals reagieren"
+    ],
+    "correct": 1,
+    "explanation": "Nicht-Reaktivität bedeutet, einen Moment zu haben, um eine Reaktion zu wählen, anstatt automatisch zu reagieren."
+  },
+  {
+    "question": "Wie kann Achtsamkeit bei Sorgen helfen?",
+    "options": [
+      "Indem man sich mehr Sorgen macht",
+      "Indem man den Fokus zurück auf die Gegenwart bringt",
+      "Indem man Probleme ignoriert",
+      "Es hilft nicht"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit hilft, indem sie die Aufmerksamkeit von Sorgen zurück in die Gegenwart bringt."
+  },
+  {
+    "question": "Was ist ein guter Start für eine Achtsamkeitspraxis?",
+    "options": [
+      "1 Stunde täglich",
+      "Einige Minuten täglich",
+      "Nur sonntags",
+      "Nur wenn du gestresst bist"
+    ],
+    "correct": 1,
+    "explanation": "Mit einigen Minuten täglich zu beginnen, ist ein nachhaltiger Weg, eine Praxis aufzubauen."
+  },
+  {
+    "question": "Was ist Anfängergeist in der Achtsamkeit?",
+    "options": [
+      "Dumm sein",
+      "Erlebnisse mit der Offenheit eines Anfängers angehen",
+      "Alles vergessen, was man weiß",
+      "Von vorne anfangen"
+    ],
+    "correct": 1,
+    "explanation": "Anfängergeist bedeutet, jeder Erfahrung mit Neugier und Offenheit zu begegnen."
+  },
+  {
+    "question": "Wie kann Achtsamkeit bei Schmerzen helfen?",
+    "options": [
+      "Es beseitigt den Schmerz",
+      "Es verändert das Verhältnis zum Schmerz",
+      "Es hat keinen Effekt",
+      "Es verstärkt den Schmerz"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit kann helfen, den Umgang mit Schmerz zu verändern und so das Leiden zu verringern."
+  },
+  {
+    "question": "Was ist achtsames Gehen?",
+    "options": [
+      "Schnell gehen",
+      "Sich jedes Schrittes bewusst sein",
+      "Schritte zählen",
+      "Mit geschlossenen Augen gehen"
+    ],
+    "correct": 1,
+    "explanation": "Achtsames Gehen bedeutet, voll und ganz in der Bewegung und der Umgebung präsent zu sein."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen Meditation und Achtsamkeit?",
+    "options": [
+      "Sie sind genau gleich",
+      "Achtsamkeit ist eine Art der Aufmerksamkeit, Meditation ist eine Praxis",
+      "Meditation ist besser",
+      "Es gibt keinen Unterschied"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit ist ein Zustand der Aufmerksamkeit, während Meditation eine Praxis ist, um diesen zu kultivieren."
+  },
+  {
+    "question": "Kann Achtsamkeit bei der Konzentration helfen?",
+    "options": [
+      "Nein",
+      "Ja, es trainiert den Aufmerksamkeitsmuskel",
+      "Nur bei Kindern",
+      "Es schwächt die Konzentration"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit stärkt über die Zeit die Fähigkeit zur fokussierten Aufmerksamkeit."
+  },
+  {
+    "question": "Was bedeutet es, Gedanken wie Wolken vorbeiziehen zu lassen?",
+    "options": [
+      "Gedanken ignorieren",
+      "Gedanken beobachten, ohne an ihnen festzuhalten",
+      "An Wolken denken",
+      "Gedanken stoppen"
+    ],
+    "correct": 1,
+    "explanation": "Die Metapher zeigt, wie wir Gedanken beobachten können, ohne von ihnen gefangen zu werden."
+  },
+  {
+    "question": "Warum ist der Atem in der Achtsamkeit wichtig?",
+    "options": [
+      "Er ist nicht wichtig",
+      "Der Atem ist immer als Ankerpunkt verfügbar",
+      "Man muss richtig atmen",
+      "Es geht um Sauerstoff"
+    ],
+    "correct": 1,
+    "explanation": "Der Atem ist ein zuverlässiger Ankerpunkt, weil er immer im gegenwärtigen Moment vorhanden ist."
+  },
+  {
+    "question": "Was ist die STOPP-Technik?",
+    "options": [
+      "Komplett aufhören",
+      "Stopp, Tief durchatmen, Beobachten, Fortfahren",
+      "Eine Notfalltechnik",
+      "Negative Gedanken stoppen"
+    ],
+    "correct": 1,
+    "explanation": "STOPP ist eine einfache Achtsamkeitstechnik: Stopp, Tief durchatmen, Beobachten und mit Bewusstsein fortfahren."
+  },
+  {
+    "question": "Kann Achtsamkeit in Gesprächen praktiziert werden?",
+    "options": [
+      "Nein, nur allein",
+      "Ja, durch achtsames Zuhören",
+      "Nur in der Therapie",
+      "Es ist unhöflich"
+    ],
+    "correct": 1,
+    "explanation": "Achtsames Zuhören ist gelebte Achtsamkeit - voll und ganz mit dem Gegenüber präsent zu sein."
+  },
+  {
+    "question": "Was passiert im Gehirn während der Achtsamkeit?",
+    "options": [
+      "Gar nichts",
+      "Die Aktivität im präfrontalen Cortex nimmt zu",
+      "Das Gehirn schaltet ab",
+      "Stress nimmt zu"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit stärkt Bereiche im Gehirn, die mit Aufmerksamkeit und Emotionsregulation verbunden sind."
+  },
+  {
+    "question": "Ist Achtsamkeit religiös?",
+    "options": [
+      "Ja, es ist Buddhismus",
+      "Nein, es ist eine weltliche Praxis",
+      "Nur für Gläubige",
+      "Es ist gegen Religion"
+    ],
+    "correct": 1,
+    "explanation": "Moderne Achtsamkeit ist eine weltliche Praxis, die allen unabhängig vom Glauben zugänglich ist."
+  },
+  {
+    "question": "Was ist Loving-Kindness-Meditation?",
+    "options": [
+      "Romantische Meditation",
+      "Wärme und gute Wünsche an sich selbst und andere senden",
+      "An Liebe denken",
+      "Ein Gebet"
+    ],
+    "correct": 1,
+    "explanation": "Loving-Kindness geht darum, Freundlichkeit und Fürsorge für sich selbst und andere zu kultivieren."
+  },
+  {
+    "question": "Wie geht man in der Achtsamkeit mit Unbehagen um?",
+    "options": [
+      "Vermeide es",
+      "Beobachte es mit Neugier",
+      "Sofort aufhören",
+      "Durchdringen"
+    ],
+    "correct": 1,
+    "explanation": "In der Achtsamkeit begegnen wir Unbehagen mit Akzeptanz und Neugier statt mit Widerstand."
+  },
+  {
+    "question": "Was ist die 3-Minuten-Atempause?",
+    "options": [
+      "Den Atem anhalten",
+      "Eine kurze Achtsamkeitsübung mitten am Tag",
+      "3 Minuten lang atmen",
+      "Eine Schlaftechnik"
+    ],
+    "correct": 1,
+    "explanation": "Die 3-Minuten-Atempause ist eine kurze Übung, um mitten im Alltag ins Hier und Jetzt zurückzukehren."
+  },
+  {
+    "question": "Kann Achtsamkeit mit offenen Augen durchgeführt werden?",
+    "options": [
+      "Nein, immer geschlossen",
+      "Ja, mit einem weichen Blick",
+      "Nur draußen",
+      "Es ist schwieriger"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit kann sowohl mit offenen als auch mit geschlossenen Augen praktiziert werden - wähle, was am besten funktioniert."
+  },
+  {
+    "question": "Was ist achtsamer Technologiekonsum?",
+    "options": [
+      "Mehr Technologie nutzen",
+      "Sich bewusst sein, wie und wann man Technologie nutzt",
+      "Alle Technologie vermeiden",
+      "Schnell am Handy sein"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamer Technologiekonsum bedeutet, bewusste Entscheidungen über Bildschirmzeit und digitale Gewohnheiten zu treffen."
+  },
+  {
+    "question": "Warum kann Achtsamkeit herausfordernd sein?",
+    "options": [
+      "Es ist langweilig",
+      "Der Geist ist ans Wandern gewöhnt",
+      "Es ist zu leicht",
+      "Es dauert zu lange"
+    ],
+    "correct": 1,
+    "explanation": "Es kann herausfordernd sein, weil der Geist natürlich wandert und Geduld erfordert, um ihn zu trainieren."
+  },
+  {
+    "question": "Was ist ein Achtsamkeits-Retreat?",
+    "options": [
+      "Ein Urlaub",
+      "Eine längere Zeit intensiver Praxis",
+      "Vor Problemen fliehen",
+      "Eine Spa-Behandlung"
+    ],
+    "correct": 1,
+    "explanation": "Ein Retreat ist eine Gelegenheit, sich über mehrere Tage hinweg intensiv mit der Achtsamkeitspraxis zu beschäftigen."
+  },
+  {
+    "question": "Kann Achtsamkeit Therapie ersetzen?",
+    "options": [
+      "Ja, völlig",
+      "Nein, aber es kann eine Ergänzung sein",
+      "Es ist besser als Therapie",
+      "Therapie ist unnötig"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit ist eine wertvolle Ergänzung, ersetzt jedoch nicht die professionelle Behandlung, wenn nötig."
+  },
+  {
+    "question": "Was ist Körperbewusstsein?",
+    "options": [
+      "Über den Körper nachdenken",
+      "Die Signale und Empfindungen des Körpers wahrnehmen",
+      "Training",
+      "Auf den Körper schauen"
+    ],
+    "correct": 1,
+    "explanation": "Körperbewusstsein bedeutet, sich der physischen Empfindungen und Signale bewusst zu sein."
+  },
+  {
+    "question": "Wie kann Achtsamkeit bei Wut helfen?",
+    "options": [
+      "Indem man sie unterdrückt",
+      "Indem man die Wut bemerkt, bevor man reagiert",
+      "Indem man sie ausdrückt",
+      "Es hilft nicht bei Wut"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit gibt dir Raum, die Wut zu bemerken und eine Reaktion zu wählen, anstatt impulsiv zu handeln."
+  },
+  {
+    "question": "Was ist achtsames Arbeiten?",
+    "options": [
+      "Härter arbeiten",
+      "In den Aufgaben präsent sein",
+      "Multitasking",
+      "Schneller arbeiten"
+    ],
+    "correct": 1,
+    "explanation": "Achtsames Arbeiten bedeutet, einer Aufgabe nach der anderen volle Aufmerksamkeit zu schenken."
+  },
+  {
+    "question": "Warum ist Akzeptanz in der Achtsamkeit wichtig?",
+    "options": [
+      "Um aufzugeben",
+      "Um die Realität so anzunehmen, wie sie ist",
+      "Es ist nicht wichtig",
+      "Um Veränderung zu vermeiden"
+    ],
+    "correct": 1,
+    "explanation": "Akzeptanz bedeutet, die Realität anzuerkennen, bevor wir uns möglicherweise entscheiden, sie zu ändern."
+  },
+  {
+    "question": "Was ist eine achtsame Pause?",
+    "options": [
+      "Eine lange Pause",
+      "Ein kurzer Moment der Bewusstheit im Alltag",
+      "Urlaub machen",
+      "Schlafen"
+    ],
+    "correct": 1,
+    "explanation": "Eine achtsame Pause ist ein kurzer Moment, in dem du innehältst und bewusst präsent bist."
+  },
+  {
+    "question": "Kann Achtsamkeit bei Essstörungen helfen?",
+    "options": [
+      "Nein",
+      "Ja, als Teil der Behandlung",
+      "Es verschlimmert es",
+      "Nur bei Essattacken"
+    ],
+    "correct": 1,
+    "explanation": "Achtsamkeit wird oft als Bestandteil der Behandlung von Essstörungen eingesetzt."
+  },
+  {
+    "question": "Was ist Erdung?",
+    "options": [
+      "Auf dem Boden liegen",
+      "Techniken, um sich in der Gegenwart geerdet zu fühlen",
+      "Bäume pflanzen",
+      "Draußen sein"
+    ],
+    "correct": 1,
+    "explanation": "Erdung sind Techniken, die helfen, sich geerdet und im Hier und Jetzt präsent zu fühlen."
+  },
+  {
+    "question": "Wie beeinflusst Achtsamkeit Empathie?",
+    "options": [
+      "Keine Wirkung",
+      "Es kann Empathie und Mitgefühl erhöhen",
+      "Es reduziert Empathie",
+      "Nur für Therapeuten"
+    ],
+    "correct": 1,
+    "explanation": "Regelmäßige Achtsamkeitspraxis kann die Fähigkeit zu Empathie und Mitgefühl stärken."
+  },
+  {
+    "question": "Was ist die 5-4-3-2-1-Technik?",
+    "options": [
+      "Eine Zählübung",
+      "Alle Sinne aktivieren, um präsent zu sein",
+      "Eine mathematische Übung",
+      "Rückwärts zählen"
+    ],
+    "correct": 1,
+    "explanation": "5-4-3-2-1 nutzt alle fünf Sinne, um sich im gegenwärtigen Moment zu verankern."
+  },
+  {
+    "question": "Kann Achtsamkeit in der Natur praktiziert werden?",
+    "options": [
+      "Nein, nur drinnen",
+      "Ja, die Natur kann die Erfahrung verstärken",
+      "Nur im Wald",
+      "Es ist gefährlich"
+    ],
+    "correct": 1,
+    "explanation": "Natur und Achtsamkeit ergänzen sich gut - die Natur bietet viele sensorische Ankerpunkte."
+  },
+  {
+    "question": "Was ist das Ziel des Gedankenwahrnehmens?",
+    "options": [
+      "Sie zu kategorisieren",
+      "Distanz zwischen dir und den Gedanken zu schaffen",
+      "Sie zu bewerten",
+      "Sie sich zu merken"
+    ],
+    "correct": 1,
+    "explanation": "Das Wahrnehmen von Gedanken (z.B."
+  }
+]

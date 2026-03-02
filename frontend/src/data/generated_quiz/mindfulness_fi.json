@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Mitä on mindfulness?",
+    "options": [
+      "Ajattelua tulevaisuudesta",
+      "Täysin läsnäoloa nykyhetkessä",
+      "Tunteja kestävää meditaatiota",
+      "Mielen tyhjentämistä kokonaan"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness tarkoittaa, että olet täysin läsnä nykyhetkessä."
+  },
+  {
+    "question": "Mihin mindfulness keskittyy?",
+    "options": [
+      "Menneisyyteen",
+      "Nykyhetkeen",
+      "Tulevaisuuteen",
+      "Muille ihmisille"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness keskittyy nykyhetkeen - siihen, mitä tapahtuu juuri nyt."
+  },
+  {
+    "question": "Pitääkö olla paikallaan harjoittaakseen mindfulnessia?",
+    "options": [
+      "Kyllä, aina",
+      "Ei, sitä voi harjoittaa kaikissa toiminnoissa",
+      "Vain aamuisin",
+      "Vain iltaisin"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulnessia voidaan harjoittaa kaikissa toiminnoissa - syödessä, kävellessä, keskustellessa jne."
+  },
+  {
+    "question": "Mikä on yksinkertainen mindfulness-harjoitus?",
+    "options": [
+      "Päivän suunnittelu",
+      "Hengitykseen keskittyminen",
+      "Television katselu",
+      "Puhelimen tarkistaminen"
+    ],
+    "correct": 1,
+    "explanation": "Hengitykseen keskittyminen on perus ja tehokas mindfulness-harjoitus."
+  },
+  {
+    "question": "Miten mindfulness voi auttaa stressissä?",
+    "options": [
+      "Ongelmien välttämisellä",
+      "Hermoston rauhoittamisella",
+      "Tunteiden sivuuttamisella",
+      "Työskentelemällä enemmän"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness aktivoi parasympaattisen hermoston, joka rauhoittaa kehoa."
+  },
+  {
+    "question": "Mitä tarkoittaa ajatusten tarkkailu ilman arvostelua?",
+    "options": [
+      "Kaikkien ajatusten pysäyttämistä",
+      "Ajatusten huomaamista ilman arvottamista",
+      "Vain positiivisten ajatusten ajattelua",
+      "Negatiivisten ajatusten sivuuttamista"
+    ],
+    "correct": 1,
+    "explanation": "Arvostelematon tarkkailu tarkoittaa ajatusten huomaamista ilman, että niitä arvotetaan hyviksi tai huonoiksi."
+  },
+  {
+    "question": "Kuinka kauan mindfulness-harjoitus kestää?",
+    "options": [
+      "Vähintään tunti",
+      "Muutamasta sekunnista useisiin tunteihin",
+      "Tarkalleen 20 minuuttia",
+      "Koko päivän"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulnessia voidaan harjoittaa muutamasta sekunnista pidempiin aikoihin."
+  },
+  {
+    "question": "Mitä on kehoskannaus?",
+    "options": [
+      "Lääketieteellinen testi",
+      "Huomion kohdistaminen kehon läpi",
+      "Kuntoiluharjoitus",
+      "Kalorien laskeminen"
+    ],
+    "correct": 1,
+    "explanation": "Kehoskannaus on mindfulness-harjoitus, jossa huomio kohdistetaan järjestelmällisesti kehon eri osiin."
+  },
+  {
+    "question": "Voiko mindfulness auttaa unessa?",
+    "options": [
+      "Ei",
+      "Kyllä, se voi rauhoittaa mieltä ennen nukkumaanmenoa",
+      "Vain öisin",
+      "Se pitää sinut hereillä"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness voi auttaa rauhoittamaan mielen ja helpottaa nukahtamista."
+  },
+  {
+    "question": "Mitä on tietoinen syöminen?",
+    "options": [
+      "Syöminen nopeasti",
+      "Syöminen hitaasti ja täysin tietoisesti",
+      "Kalorien laskeminen",
+      "Syöminen samalla kun katsot televisiota"
+    ],
+    "correct": 1,
+    "explanation": "Tietoinen syöminen tarkoittaa, että olet täysin läsnä syödessäsi."
+  },
+  {
+    "question": "Miksi ajatukset harhailevat meditaation aikana?",
+    "options": [
+      "Koska teet sen väärin",
+      "Se on täysin luonnollista aivoille",
+      "Et ole tarpeeksi keskittynyt",
+      "Sinun pitäisi lopettaa"
+    ],
+    "correct": 1,
+    "explanation": "On täysin luonnollista, että ajatukset harhailevat - harjoitus on huomata se ja palata takaisin."
+  },
+  {
+    "question": "Mikä on tarkoitus keskittyä hengitykseen?",
+    "options": [
+      "Hengittää nopeammin",
+      "Kiinnittää huomio nykyhetkeen",
+      "Pidättää hengitystä",
+      "Ylähengittää"
+    ],
+    "correct": 1,
+    "explanation": "Hengitys toimii ankkurina, joka pitää huomion nykyhetkessä."
+  },
+  {
+    "question": "Onko mindfulness sama kuin rentoutuminen?",
+    "options": [
+      "Kyllä, täysin sama",
+      "Ei, mutta rentoutuminen voi olla sivuvaikutus",
+      "Mindfulness on vaativampaa",
+      "Rentoutuminen on parempaa"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness koskee tietoisuutta, ei rentoutumista, vaikka rentoutuminen on usein bonus."
+  },
+  {
+    "question": "Miten mindfulness voi vaikuttaa tunteisiin?",
+    "options": [
+      "Se poistaa kaikki tunteet",
+      "Se auttaa tarkkailemaan tunteita reagoimatta impulsiivisesti",
+      "Se vahvistaa negatiivisia tunteita",
+      "Sillä ei ole vaikutusta"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness antaa tilaa tarkkailla tunteita ennen kuin valitset, miten reagoit."
+  },
+  {
+    "question": "Mikä on tiedostamaton tila?",
+    "options": [
+      "Meditaatiotekniikka",
+      "Tekemistä ilman tietoisuutta",
+      "Eräänlainen mindfulness",
+      "Unitekniikka"
+    ],
+    "correct": 1,
+    "explanation": "Tiedostamaton tila on, kun toimimme automaattisesti ilman tietoista läsnäoloa."
+  },
+  {
+    "question": "Miksi säännöllinen harjoitus on tärkeää?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Se rakentaa uusia hermoreittejä aivoihin",
+      "Tarvitsee tehdä vain kerran",
+      "Se on ajanhukkaa"
+    ],
+    "correct": 1,
+    "explanation": "Säännöllinen harjoitus vahvistaa aivojen kykyä keskittymiseen ja läsnäoloon."
+  },
+  {
+    "question": "Voivatko lapset oppia mindfulnessia?",
+    "options": [
+      "Ei, he ovat liian nuoria",
+      "Kyllä, se voidaan mukauttaa kaikille ikäryhmille",
+      "Vain teini-ikäiset",
+      "Vain aikuiset"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness voidaan mukauttaa ja opettaa kaikille ikäryhmille."
+  },
+  {
+    "question": "Mitä tarkoittaa olla reagoimaton?",
+    "options": [
+      "Olla välittämättä",
+      "Valita reagointi automaattisen reaktion sijasta",
+      "Jättää kaikki huomiotta",
+      "Ei koskaan reagoida"
+    ],
+    "correct": 1,
+    "explanation": "Reagoimattomuus tarkoittaa hetken viivettä, jolloin voi valita reagoinnin automaattisen reaktion sijasta."
+  },
+  {
+    "question": "Miten mindfulness voi auttaa huolissa?",
+    "options": [
+      "Huolta lisäämällä",
+      "Tuomalla huomion takaisin nykyhetkeen",
+      "Ongelmien sivuuttamisella",
+      "Siitä ei ole apua"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness auttaa tuomalla huomion takaisin huolenaiheista nykyhetkeen."
+  },
+  {
+    "question": "Mikä on hyvä aloitus mindfulness-harjoitukselle?",
+    "options": [
+      "1 tunti päivässä",
+      "Muutama minuutti päivässä",
+      "Vain sunnuntaisin",
+      "Vain kun olet stressaantunut"
+    ],
+    "correct": 1,
+    "explanation": "Aloittaminen muutamalla minuutilla päivässä on kestävä tapa rakentaa harjoitusta."
+  },
+  {
+    "question": "Mitä tarkoittaa aloittelijan mieli mindfulnessissa?",
+    "options": [
+      "Olla tietämätön",
+      "Kohdata kokemukset avoimesti kuin aloittelija",
+      "Unohtaa kaikki tietämäsi",
+      "Aloittaa alusta"
+    ],
+    "correct": 1,
+    "explanation": "Aloittelijan mieli tarkoittaa, että kohtaat jokaisen kokemuksen uteliaisuudella ja avoimuudella."
+  },
+  {
+    "question": "Miten mindfulness voi auttaa kivussa?",
+    "options": [
+      "Se poistaa kivun",
+      "Se muuttaa suhtautumisen kipuun",
+      "Sillä ei ole vaikutusta",
+      "Se lisää kipua"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness voi auttaa suhtautumaan kipuun toisin, mikä voi vähentää kärsimystä."
+  },
+  {
+    "question": "Mitä on tietoinen kävely?",
+    "options": [
+      "Kävellä nopeasti",
+      "Olla tietoinen jokaisesta askeleesta",
+      "Laskea askeleita",
+      "Kävellä silmät suljettuina"
+    ],
+    "correct": 1,
+    "explanation": "Tietoinen kävely tarkoittaa, että olet täysin läsnä liikkeessä ja ympäristössä."
+  },
+  {
+    "question": "Mikä on ero meditaation ja mindfulnessin välillä?",
+    "options": [
+      "Ne ovat täysin samanlaisia",
+      "Mindfulness on eräänlainen huomio, meditaatio on harjoitus",
+      "Meditaatio on parempaa",
+      "Ei ole eroa"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness on tarkkaavaisuuden tila, kun taas meditaatio on sitä kehittävä käytäntö."
+  },
+  {
+    "question": "Voiko mindfulness auttaa keskittymiskyvyssä?",
+    "options": [
+      "Ei",
+      "Kyllä, se vahvistaa tarkkaavaisuuden 'lihasta'",
+      "Vain lapsilla",
+      "Se heikentää keskittymiskykyä"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness vahvistaa kykyä keskittyneeseen huomioimiseen ajan myötä."
+  },
+  {
+    "question": "Mitä tarkoittaa antaa ajatusten kulkea kuin pilvet?",
+    "options": [
+      "Jättää ajatukset huomiotta",
+      "Tarkkailla ajatuksia takertumatta niihin",
+      "Ajatella pilviä",
+      "Pysäyttää ajatukset"
+    ],
+    "correct": 1,
+    "explanation": "Metafora havainnollistaa, miten voimme tarkkailla ajatuksia jäämättä niiden vangiksi."
+  },
+  {
+    "question": "Miksi hengitys on tärkeää mindfulnessissa?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Hengitys on aina saatavilla oleva ankkuri",
+      "On hengitettävä oikein",
+      "Kyse on hapesta"
+    ],
+    "correct": 1,
+    "explanation": "Hengitys on luotettava ankkuri, koska se on aina tässä ja nyt."
+  },
+  {
+    "question": "Mikä on STOPP-tekniikka?",
+    "options": [
+      "Lopettaa kokonaan",
+      "Pysähdy, Ota hengitys, Tarkkaile, Jatka",
+      "Hätätilannetekniikka",
+      "Lopettaa negatiiviset ajatukset"
+    ],
+    "correct": 1,
+    "explanation": "STOPP on yksinkertainen mindfulness-tekniikka: Pysähdy, Ota hengitys, Tarkkaile, ja Jatka tietoisena."
+  },
+  {
+    "question": "Voiko mindfulnessia harjoittaa keskustelussa?",
+    "options": [
+      "Ei, vain yksin",
+      "Kyllä, tarkkaavaisella kuuntelulla",
+      "Vain terapiassa",
+      "Se on epäkohteliasta"
+    ],
+    "correct": 1,
+    "explanation": "Tarkkaavainen kuuntelu on mindfulnessin käytäntö - olla täysin läsnä toisen kanssa."
+  },
+  {
+    "question": "Mitä tapahtuu aivoissa mindfulnessin aikana?",
+    "options": [
+      "Ei mitään",
+      "Aktiviteetti otsalohkossa lisääntyy",
+      "Aivot sammuvat",
+      "Stressi lisääntyy"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness vahvistaa aivojen alueita, jotka liittyvät huomioimiseen ja tunne-elämän säätelyyn."
+  },
+  {
+    "question": "Onko mindfulness uskonnollista?",
+    "options": [
+      "Kyllä, se on buddhalaisuutta",
+      "Ei, se on sekulaari harjoitus",
+      "Vain uskovaisille",
+      "Se on uskontoa vastaan"
+    ],
+    "correct": 1,
+    "explanation": "Moderni mindfulness on kaikille avoin sekulaari harjoitus, riippumatta uskonnosta."
+  },
+  {
+    "question": "Mitä on lovingkindness-meditaatio?",
+    "options": [
+      "Romanttinen meditaatio",
+      "Lämpimien toivotusten lähettäminen itselle ja muille",
+      "Rakkauden ajattelu",
+      "Rukous"
+    ],
+    "correct": 1,
+    "explanation": "Lovingkindness tarkoittaa ystävällisyyden ja huolenpidon viljelyä itseä ja muita kohtaan."
+  },
+  {
+    "question": "Miten käsitellä epämukavuutta mindfulnessissa?",
+    "options": [
+      "Vältä sitä",
+      "Tarkkaile sitä uteliaasti",
+      "Lopeta välittömästi",
+      "Jatka pakolla läpi"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulnessissa kohtaamme epämukavuuden hyväksynnällä ja uteliaisuudella ilman vastustusta."
+  },
+  {
+    "question": "Mikä on 3 minuutin hengitystauko?",
+    "options": [
+      "Hengityksen pidättäminen",
+      "Lyhyt mindfulness-harjoitus keskellä päivää",
+      "Hengitä 3 minuuttia",
+      "Unitekniikka"
+    ],
+    "correct": 1,
+    "explanation": "3 minuutin hengitystauko on lyhyt harjoitus palatakseen nykyhetkeen arjen keskellä."
+  },
+  {
+    "question": "Voiko mindfulnessia harjoittaa silmät auki?",
+    "options": [
+      "Ei, aina suljettu",
+      "Kyllä, pehmeällä katseella",
+      "Vain ulkona",
+      "Se on vaikeampaa"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulnessia voi harjoittaa sekä avoimin että suljetuin silmin - valitse mikä sopii parhaiten."
+  },
+  {
+    "question": "Mitä on tietoinen teknologian käyttö?",
+    "options": [
+      "Käyttää enemmän teknologiaa",
+      "Olla tietoinen siitä kuinka ja milloin käyttää teknologiaa",
+      "Välttää kaikkea teknologiaa",
+      "Olla nopea puhelimella"
+    ],
+    "correct": 1,
+    "explanation": "Tietoinen teknologian käyttö tarkoittaa tietoisia valintoja näyttöajan ja digitaalisten tapojen suhteen."
+  },
+  {
+    "question": "Miksi mindfulness voi olla haastavaa?",
+    "options": [
+      "Se on tylsää",
+      "Mieli on tottunut harhailemaan",
+      "Se on liian helppoa",
+      "Se vie liikaa aikaa"
+    ],
+    "correct": 1,
+    "explanation": "Se voi olla haastavaa, koska mieli harhailee luonnostaan, ja se vaatii kärsivällisyyttä harjoitella."
+  },
+  {
+    "question": "Mikä on mindfulness-retriitti?",
+    "options": [
+      "Loma",
+      "Pidempiaikainen intensiivinen harjoitusjakso",
+      "Pakoon ongelmista",
+      "Kylpylähoito"
+    ],
+    "correct": 1,
+    "explanation": "Retriitti on mahdollisuus syventyä mindfulness-harjoitukseen useamman päivän ajan."
+  },
+  {
+    "question": "Voiko mindfulness korvata terapian?",
+    "options": [
+      "Kyllä, täysin",
+      "Ei, mutta se voi täydentää",
+      "Se on parempaa kuin terapia",
+      "Terapia on tarpeetonta"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness on arvokas lisä, mutta ei korvaa ammatillista hoitoa tarpeen vaatiessa."
+  },
+  {
+    "question": "Mitä on kehotietoisuus?",
+    "options": [
+      "Kehon ajattelu",
+      "Kehon signaalien tunteminen ja huomaaminen",
+      "Kuntoilu",
+      "Kehoa katseleminen"
+    ],
+    "correct": 1,
+    "explanation": "Kehotietoisuus tarkoittaa fyysisten tuntemusten ja signaalien tiedostamista."
+  },
+  {
+    "question": "Miten mindfulness voi auttaa vihan hallinnassa?",
+    "options": [
+      "Tukahduttamalla sen",
+      "Huomaamalla vihan ennen reagointia",
+      "Ilmaisemalla sen",
+      "Se ei auta vihassa"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness antaa tilaa huomata vihantunteen ja valita reaktio impulsiivisen reagoinnin sijaan."
+  },
+  {
+    "question": "Mitä on tietoinen työskentely?",
+    "options": [
+      "Tehdä kovemmin töitä",
+      "Olla läsnä työtehtävissä",
+      "Multitaskaaminen",
+      "Työskennellä nopeammin"
+    ],
+    "correct": 1,
+    "explanation": "Tietoinen työskentely tarkoittaa, että annat täyden huomiosi yhdelle tehtävälle kerrallaan."
+  },
+  {
+    "question": "Miksi hyväksyntä on tärkeää mindfulnessissa?",
+    "options": [
+      "Luovuttamisen vuoksi",
+      "Kohdata todellisuus sellaisena kuin se on",
+      "Se ei ole tärkeää",
+      "Välttääksesi muutosta"
+    ],
+    "correct": 1,
+    "explanation": "Hyväksyntä tarkoittaa todellisuuden tunnustamista ennen kuin päättää mahdollisesti muuttaa sitä."
+  },
+  {
+    "question": "Mitä on tietoinen tauko?",
+    "options": [
+      "Pitkä tauko",
+      "Lyhyt hetki tietoisuudesta arjessa",
+      "Lomalle lähteminen",
+      "Nukkuminen"
+    ],
+    "correct": 1,
+    "explanation": "Tietoinen tauko on lyhyt hetki pysähtyä ja olla tietoisesti läsnä."
+  },
+  {
+    "question": "Voiko mindfulness auttaa syömishäiriöissä?",
+    "options": [
+      "Ei",
+      "Kyllä, osana hoitoa",
+      "Se pahentaa sitä",
+      "Vain ahmimisessa"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulnessia käytetään usein syömishäiriöiden hoidon osatekijänä."
+  },
+  {
+    "question": "Mitä on maadoittuminen?",
+    "options": [
+      "Maaten maassa",
+      "Tekniikoita, jotka auttavat tuntemaan itsensä maadoittuneeksi nykyhetkeen",
+      "Puiden istuttaminen",
+      "Ulkona oleminen"
+    ],
+    "correct": 1,
+    "explanation": "Maadoittuminen on tekniikoita, jotka auttavat tuntemaan itsensä maadoittuneeksi ja läsnä olevaksi tässä hetkessä."
+  },
+  {
+    "question": "Miten mindfulness vaikuttaa empatiaan?",
+    "options": [
+      "Ei vaikutusta",
+      "Se voi lisätä empatiaa ja myötätuntoa",
+      "Se vähentää empatiaa",
+      "Vain terapeuteille"
+    ],
+    "correct": 1,
+    "explanation": "Säännöllinen mindfulness-harjoittelu voi vahvistaa empatia- ja myötätuntokykyä."
+  },
+  {
+    "question": "Mikä on 5-4-3-2-1-tekniikka?",
+    "options": [
+      "Laskemistehtävä",
+      "Kaikkien aistien käyttäminen ollakseen läsnä",
+      "Matemaattinen harjoitus",
+      "Laskea taaksepäin"
+    ],
+    "correct": 1,
+    "explanation": "5-4-3-2-1 käyttää kaikkia viittä aistia maadoittaakseen sinut nykyhetkeen."
+  },
+  {
+    "question": "Voiko mindfulnessia harjoittaa luonnossa?",
+    "options": [
+      "Ei, vain sisätiloissa",
+      "Kyllä, luonto voi vahvistaa kokemusta",
+      "Vain metsässä",
+      "Se on vaarallista"
+    ],
+    "correct": 1,
+    "explanation": "Luonto ja mindfulness sopivat hyvin yhteen - luonto tarjoaa monia sensorisia ankkureita."
+  },
+  {
+    "question": "Mikä on tarkoitus huomata ajatuksia?",
+    "options": [
+      "Luokitella ne",
+      "Luoda etäisyyttä itsen ja ajatusten välille",
+      "Tuomita ne",
+      "Muistaa ne"
+    ],
+    "correct": 1,
+    "explanation": "Ajatusten huomioiminen (esimerkiksi \"ajatuksina\") auttaa luomaan etäisyyttä niiden ja itsesi välille."
+  }
+]

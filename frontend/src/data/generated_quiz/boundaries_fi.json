@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Mitä ovat henkilökohtaiset rajat?",
+    "options": [
+      "Fyysisiä seiniä",
+      "Säännöt, jotka asetat sille, miten muut voivat kohdella sinua",
+      "Epäkohteliaana olemista",
+      "Kaikkien välttelyä"
+    ],
+    "correct": 1,
+    "explanation": "Henkilökohtaiset rajat ovat ohjeita, jotka asetat hyväksyttävälle käytökselle muilta."
+  },
+  {
+    "question": "Miksi rajat ovat tärkeitä?",
+    "options": [
+      "Ne eivät ole tärkeitä",
+      "Ne suojaavat mielenterveyttäsi ja ihmissuhteitasi",
+      "Ne tekevät sinusta epäsuositun",
+      "Ne aiheuttavat konflikteja"
+    ],
+    "correct": 1,
+    "explanation": "Terveet rajat suojaavat sinua ja luovat terveempiä ihmissuhteita."
+  },
+  {
+    "question": "Onko itsekästä asettaa rajoja?",
+    "options": [
+      "Kyllä, aina",
+      "Ei, se on tervettä itsestään huolehtimista",
+      "Vain joskus",
+      "Se riippuu rajasta"
+    ],
+    "correct": 1,
+    "explanation": "Rajat ovat itsearvostuksen ja huolehtimisen muoto, eivät itsekkyyttä."
+  },
+  {
+    "question": "Mikä on esimerkki fyysisestä rajasta?",
+    "options": [
+      "Kaikkien tunteiden jakaminen",
+      "Pyytää, ettei kosketeta ilman lupaa",
+      "Aina sanoa kyllä",
+      "Ei koskaan olla yksin"
+    ],
+    "correct": 1,
+    "explanation": "Fyysiset rajat koskevat kehoasi ja henkilökohtaista tilaasi."
+  },
+  {
+    "question": "Mikä on emotionaalinen raja?",
+    "options": [
+      "Ei koskaan tuntea mitään",
+      "Suojella itseäsi toisten negatiiviselta energialta",
+      "Jakaa kaikki kaikille",
+      "Olla kylmä"
+    ],
+    "correct": 1,
+    "explanation": "Emotionaaliset rajat suojelevat sinua omaksumasta toisten tunteita."
+  },
+  {
+    "question": "Miten rajat kommunikoidaan?",
+    "options": [
+      "Ignoroimalla muita",
+      "Selkeästi ja kunnioittavasti",
+      "Suuttumalla",
+      "Välttäen vastakkainasettelua"
+    ],
+    "correct": 1,
+    "explanation": "Rajojen kommunikointi tapahtuu parhaiten selkeästi, rauhallisesti ja kunnioittavasti."
+  },
+  {
+    "question": "Onko ok sanoa ei?",
+    "options": [
+      "Ei, se on epäkohteliasta",
+      "Kyllä, se on perusoikeus",
+      "Vain vieraille",
+      "Vain hätätilanteissa"
+    ],
+    "correct": 1,
+    "explanation": "Ei-sanominen on perusoikeus ja tärkeää terveiden rajojen kannalta."
+  },
+  {
+    "question": "Mitä voi tapahtua ilman terveitä rajoja?",
+    "options": [
+      "Parempia ihmissuhteita",
+      "Loppuunpalaminen ja hyväksikäyttö",
+      "Enemmän suosiota",
+      "Ei mitään seurauksia"
+    ],
+    "correct": 1,
+    "explanation": "Ilman rajoja saatat joutua loppuunpalamiseen, stressiin ja hyväksikäytetyksi."
+  },
+  {
+    "question": "Miten tunnistaa, että raja on ylitetty?",
+    "options": [
+      "Tunnet olosi epämukavaksi, vihaiseksi tai hyväksikäytetyksi",
+      "Tunnet olosi onnelliseksi",
+      "Et huomaa mitään",
+      "Muut kertovat sinulle"
+    ],
+    "correct": 0,
+    "explanation": "Tunteet kuten epämukavuus, viha tai hyväksikäytön tunne kertovat, että raja on ylitetty."
+  },
+  {
+    "question": "Voivatko rajat muuttua ajan myötä?",
+    "options": [
+      "Ei, ne ovat pysyviä",
+      "Kyllä, ne voivat muuttua tarpeen mukaan",
+      "Vain kerran",
+      "Vain kriisitilanteissa"
+    ],
+    "correct": 1,
+    "explanation": "Rajat voivat ja pitäisi mukauttaa kun sinä ja tilanteet muuttuvat."
+  },
+  {
+    "question": "Mitä tarkoittaa aikaraja?",
+    "options": [
+      "Ei koskaan ole aikaa",
+      "Asettaa rajat, kuinka paljon aikaa annat eri asioille",
+      "Olla aina kiireinen",
+      "Tehdä jatkuvasti töitä"
+    ],
+    "correct": 1,
+    "explanation": "Aikarajat tarkoittavat ajan suojaamista ja tärkeiden asioiden priorisointia."
+  },
+  {
+    "question": "Miten joku voi reagoida uusiin rajoihin?",
+    "options": [
+      "Kaikki hyväksyvät heti",
+      "Jotkut voivat reagoida aluksi negatiivisesti",
+      "Kukaan ei huomaa",
+      "Kaikki iloitsevat"
+    ],
+    "correct": 1,
+    "explanation": "Ihmiset, jotka ovat tottuneet ylittämään rajojasi, voivat reagoida negatiivisesti, kun asetat niitä."
+  },
+  {
+    "question": "Mikä on digitaalinen raja?",
+    "options": [
+      "Ei koskaan käyttää teknologiaa",
+      "Säännöt teknologian käytöstä ja saatavuudesta",
+      "Olla aina online",
+      "Kaikkien estäminen"
+    ],
+    "correct": 1,
+    "explanation": "Digitaaliset rajat käsittelevät, milloin ja miten olet saatavilla digitaalisesti."
+  },
+  {
+    "question": "Onko tärkeää kunnioittaa muiden rajoja?",
+    "options": [
+      "Ei",
+      "Kyllä, se on olennaista terveissä ihmissuhteissa",
+      "Vain joskus",
+      "Vain tietyille ihmisille"
+    ],
+    "correct": 1,
+    "explanation": "Muiden rajojen kunnioittaminen on yhtä tärkeää kuin omien rajojen asettaminen."
+  },
+  {
+    "question": "Miten rakentaa itseluottamusta rajojen asettamisessa?",
+    "options": [
+      "Se tulee itsestään",
+      "Harjoituksen ja kokemuksen kautta",
+      "Välttämällä kaikkia",
+      "Se on mahdotonta"
+    ],
+    "correct": 1,
+    "explanation": "Itsetunto rajojen asettamiseen rakentuu vähitellen harjoituksen kautta."
+  },
+  {
+    "question": "Mitä tarkoittaa seuraamukset?",
+    "options": [
+      "Rangaistus",
+      "Mitä tapahtuu, jos rajoja ei kunnioiteta",
+      "Tyhjiä uhkia",
+      "Turhia"
+    ],
+    "correct": 1,
+    "explanation": "Seuraamukset ovat toimia, joita teet, jos joku ei kunnioita rajojasi."
+  },
+  {
+    "question": "Voiko työssä asettaa rajoja?",
+    "options": [
+      "Ei, se on epäammattimaista",
+      "Kyllä, se on tärkeää välttääksesi loppuunpalamisen",
+      "Vain esimiehille",
+      "Vain vakavissa tapauksissa"
+    ],
+    "correct": 1,
+    "explanation": "Työrajat ovat tärkeitä tasapainon säilyttämiseksi ja loppuunpalamisen välttämiseksi."
+  },
+  {
+    "question": "Mitä syyllisyys tarkoittaa suhteessa rajoihin?",
+    "options": [
+      "Merkki siitä, että raja on väärä",
+      "Yleinen tunne, jota voi työstää",
+      "Todistus itsekkyydestä",
+      "Jotain, jota on aina noudatettava"
+    ],
+    "correct": 1,
+    "explanation": "Syyllisyyttä voi esiintyä, kun asetat uusia rajoja, mutta se ei tarkoita, että raja on väärä."
+  },
+  {
+    "question": "Miksi itsetuntemus on tärkeää rajojen asettamisessa?",
+    "options": [
+      "Se ei ole tärkeää",
+      "Sinun täytyy tuntea tarpeesi asettaaksesi rajat",
+      "Vain terapiaa varten",
+      "Se vie liian kauan aikaa"
+    ],
+    "correct": 1,
+    "explanation": "Omien tarpeiden ja arvojen tunteminen auttaa sinua tietämään, mitä rajoja tarvitset."
+  },
+  {
+    "question": "Mitä tarkoittaa rajojen pitäminen?",
+    "options": [
+      "Ei koskaan muuttaa niitä",
+      "Panna ne täytäntöön seuraamusten kera, kun niitä rikotaan",
+      "Huutaa ihmisille",
+      "Luovuttaa"
+    ],
+    "correct": 1,
+    "explanation": "Rajan pitäminen tarkoittaa, että johdonmukaisesti toimit, kun sitä ei kunnioiteta."
+  },
+  {
+    "question": "Mikä on ero rajojen ja muurien välillä?",
+    "options": [
+      "Ei eroa",
+      "Rajat ovat joustavia, muurit estävät kaiken yhteyden",
+      "Muurit ovat parempia",
+      "Rajat ovat vahvempia"
+    ],
+    "correct": 1,
+    "explanation": "Rajat sallivat terveellisen vuorovaikutuksen, kun taas muurit eristävät kokonaan."
+  },
+  {
+    "question": "Miten asettaa rajat perheenjäsenille?",
+    "options": [
+      "Ei mahdollista",
+      "Rakkaudella ja selkeydellä",
+      "Välttämällä heitä",
+      "Riitelemällä"
+    ],
+    "correct": 1,
+    "explanation": "Rajat perheen kanssa vaativat selkeyttä yhdistettynä kunnioitukseen ja rakkauteen."
+  },
+  {
+    "question": "Mitä on identiteettien sekoittuminen?",
+    "options": [
+      "Sairaus",
+      "Epäselvät rajat, joissa identiteetit sekoittuvat",
+      "Suhteen tyyppi",
+      "Tekniikka"
+    ],
+    "correct": 1,
+    "explanation": "Sekoittuminen tapahtuu, kun rajat ovat niin epäselviä, että yksilöt menettävät oman identiteettinsä."
+  },
+  {
+    "question": "Miten lapsuus vaikuttaa kykyymme asettaa rajoja?",
+    "options": [
+      "Ei vaikutusta",
+      "Opimme rajat lapsuudessa perheen kautta",
+      "Vain geneettisesti",
+      "Vain negatiivisesti"
+    ],
+    "correct": 1,
+    "explanation": "Monet rajojen asettamiseen liittyvät kaavat opitaan lapsuudessa perheen kautta."
+  },
+  {
+    "question": "Mitä on jämäkkä viestintä?",
+    "options": [
+      "Aggressiivinen viestintä",
+      "Tarpeiden ilmaiseminen selkeästi ja kunnioittavasti",
+      "Passiivinen viestintä",
+      "Hiljaa oleminen"
+    ],
+    "correct": 1,
+    "explanation": "Jämäkkä viestintä tarkoittaa omien tarpeiden ilmaisemista loukkaamatta muita."
+  },
+  {
+    "question": "Voiko rajat olla liian jäykät?",
+    "options": [
+      "Ei, mitä tiukemmat, sen parempi",
+      "Kyllä, se voi estää läheisiä suhteita",
+      "Jäykät rajat ovat parhaat",
+      "Ei olemassa"
+    ],
+    "correct": 1,
+    "explanation": "Liian jäykät rajat voivat estää läheisyyden ja terveet suhteet."
+  },
+  {
+    "question": "Mitä ovat energiaraudat?",
+    "options": [
+      "Fyysisiä rajoja",
+      "Henkisen ja emotionaalisen energian suojaaminen",
+      "Sähkörajoitukset",
+      "Liikuntarajoitukset"
+    ],
+    "correct": 1,
+    "explanation": "Energiarajat tarkoittavat henkisen ja emotionaalisen energiasi suojaamista."
+  },
+  {
+    "question": "Miten sanoa ei ilman selityksiä?",
+    "options": [
+      "Ei voi",
+      "Ei on itsessään täysi vastaus",
+      "Aina on selitettävä",
+      "Vain vieraille"
+    ],
+    "correct": 1,
+    "explanation": "Sinulla on oikeus sanoa ei ilman pitkää selitystä."
+  },
+  {
+    "question": "Mitä on liiallinen mukautuminen muihin?",
+    "options": [
+      "Olla mukava",
+      "Asettaa toisten tarpeet omien edelle itsen kustannuksella",
+      "Hyvä ominaisuus",
+      "Kohteliaisuus"
+    ],
+    "correct": 1,
+    "explanation": "Liiallinen mukautuminen on, kun jatkuvasti asetat muut omien rajojen ja tarpeidesi edelle."
+  },
+  {
+    "question": "Voivatko rajat vahvistaa ihmissuhteita?",
+    "options": [
+      "Ei, ne tuhoavat",
+      "Kyllä, selkeät rajat luovat turvallisuutta",
+      "Vain joskus",
+      "Vain uusissa suhteissa"
+    ],
+    "correct": 1,
+    "explanation": "Terveet rajat luovat selkeyttä ja turvallisuutta, mikä vahvistaa ihmissuhteita."
+  },
+  {
+    "question": "Mikä on itseluottamuksen rooli rajojen asettamisessa?",
+    "options": [
+      "Ei roolia",
+      "Itsetunto tekee rajojen asettamisesta helpompaa",
+      "Itsetunto estää rajat",
+      "Vain egoisteille"
+    ],
+    "correct": 1,
+    "explanation": "Itsetunto ja itsearvostus helpottavat rajojen asettamista ja ylläpitämistä."
+  },
+  {
+    "question": "Miten käsitellä tilannetta, kun joku suuttuu rajallesi?",
+    "options": [
+      "Muuta rajaa",
+      "Pidä raja rauhallisesti ja lujasti",
+      "Suutu takaisin",
+      "Pyydä anteeksi"
+    ],
+    "correct": 1,
+    "explanation": "Toisen reaktio on hänen vastuullaan - voit pitää rajasi rauhallisesti ja kunnioittavasti."
+  },
+  {
+    "question": "Mikä on materiaalinen raja?",
+    "options": [
+      "Ei koskaan jakaa",
+      "Rajojen asettaminen omaisuudelle ja rahalle",
+      "Antaa pois kaiken",
+      "Ei tärkeä"
+    ],
+    "correct": 1,
+    "explanation": "Materiaalinen raja koskee sitä, kuka saa käyttää tai lainata omaisuuttasi."
+  },
+  {
+    "question": "Voivatko rajat olla väliaikaisia?",
+    "options": [
+      "Ei, aina pysyviä",
+      "Kyllä, rajoja voidaan muokata tarpeen mukaan",
+      "Vain kriisitilanteissa",
+      "Vain työssä"
+    ],
+    "correct": 1,
+    "explanation": "Rajoi eivät ole kiveen hakattuja - niitä voi muuttaa tilanteen ja tarpeen mukaan."
+  },
+  {
+    "question": "Mikä on älyllinen raja?",
+    "options": [
+      "Olla älykäs",
+      "Kunnioittaa omia ja toisten mielipiteitä",
+      "ÄO-raja",
+      "Oppimisraja"
+    ],
+    "correct": 1,
+    "explanation": "Älylliset rajat liittyvät omien ja toisten ajatusten ja mielipiteiden kunnioittamiseen."
+  },
+  {
+    "question": "Miksi rajojen asettaminen tuntuu alussa epämukavalta?",
+    "options": [
+      "Koska se on väärin",
+      "Koska se on uutta ja haastavaa",
+      "Sen ei pitäisi tuntua epämukavalta",
+      "Teet sen väärin"
+    ],
+    "correct": 1,
+    "explanation": "Epämukavuus on normaalia, kun muutat vanhoja kaavoja - se ei tarkoita, että olisit väärässä."
+  },
+  {
+    "question": "Mikä on seksuaalinen raja?",
+    "options": [
+      "Vain fyysinen",
+      "Rajojen asettaminen läheisyydelle, kosketukselle ja seksuaalisuudelle",
+      "Ei relevantti",
+      "Vain aikuisille"
+    ],
+    "correct": 1,
+    "explanation": "Seksuaaliset rajat liittyvät suostumukseen ja siihen, mihin olet mukavuusalueellasi läheisyydessä."
+  },
+  {
+    "question": "Miten viestiä rajat kirjallisesti?",
+    "options": [
+      "Ei mahdollista",
+      "Selkeästi, lyhyesti ja kunnioittavasti",
+      "Vain suullisesti",
+      "Pitkä ja yksityiskohtainen"
+    ],
+    "correct": 1,
+    "explanation": "Kirjalliset rajat voivat olla tehokkaita, kun ne ovat selkeitä ja kunnioittavia."
+  },
+  {
+    "question": "Mitä on myötäriippuvuus?",
+    "options": [
+      "Koodin riippuvuus",
+      "Epäterveet suhteet, joissa on epäselvät rajat",
+      "Tietokoneongelma",
+      "Normaali riippuvuus"
+    ],
+    "correct": 1,
+    "explanation": "Myötäriippuvuus sisältää usein heikot rajat ja liiallisen keskittymisen toisten tarpeisiin."
+  },
+  {
+    "question": "Voivatko rajat auttaa stressin hallinnassa?",
+    "options": [
+      "Ei",
+      "Kyllä, suojaamalla aikaa ja energiaa",
+      "Ne lisäävät stressiä",
+      "Vain joskus"
+    ],
+    "correct": 1,
+    "explanation": "Rajat suojaavat sinua ylikuormitukselta ja auttavat stressin hallinnassa."
+  },
+  {
+    "question": "Mikä on henkilökohtainen arvo?",
+    "options": [
+      "Taloudellinen arvosi",
+      "Periaatteet, jotka ovat sinulle tärkeitä",
+      "Mitä muut ajattelevat sinusta",
+      "Painosi"
+    ],
+    "correct": 1,
+    "explanation": "Henkilökohtaiset arvot ovat periaatteita, jotka ohjaavat päätöksiäsi ja rajoja."
+  },
+  {
+    "question": "Miten tietää, mitä rajoja tarvitsee?",
+    "options": [
+      "Muut kertovat sinulle",
+      "Kuuntelemalla omia tunteita ja tarpeita",
+      "Se on ennalta määrätty",
+      "Vain terapian kautta"
+    ],
+    "correct": 1,
+    "explanation": "Tunteesi ja tarpeesi ovat hyviä opastajia sille, mitä rajoja tarvitset."
+  },
+  {
+    "question": "Mikä on sosiaalinen raja?",
+    "options": [
+      "Kaikkien välttely",
+      "Rajojen asettaminen sosiaaliseen kanssakäymiseen ja osallistumiseen",
+      "Ystävien määrä",
+      "Sosiaalinen media"
+    ],
+    "correct": 1,
+    "explanation": "Sosiaaliset rajat käsittelevät sitä, kuinka paljon ja miten osallistut sosiaalisesti."
+  },
+  {
+    "question": "Miten asettaa rajat pomon kanssa?",
+    "options": [
+      "Ei mahdollista",
+      "Ammattimaisesti ja kunnioittavasti",
+      "Lopettamalla",
+      "Olemalla epäkohtelias"
+    ],
+    "correct": 1,
+    "explanation": "Työskentelyrajoja voidaan asettaa kunnioittavasti ja ammattimaisesti."
+  },
+  {
+    "question": "Mitä tarkoittaa, että rajat ovat opittuja?",
+    "options": [
+      "Ne ovat synnynnäisiä",
+      "Opimme rajakäyttäytymisen ympäristöstä",
+      "Niitä ei voi muuttaa",
+      "Vain jotkut oppivat ne"
+    ],
+    "correct": 1,
+    "explanation": "Rajamallit opitaan, ja siksi niitä voidaan oppia myös pois ja muuttaa."
+  },
+  {
+    "question": "Voivatko kulttuurierot vaikuttaa rajoihin?",
+    "options": [
+      "Ei",
+      "Kyllä, kulttuureilla on erilaisia normit rajoille",
+      "Vain joissain kulttuureissa",
+      "Se on merkityksetöntä"
+    ],
+    "correct": 1,
+    "explanation": "Kulttuurit eroavat siinä, mitkä rajat katsotaan normaaleiksi."
+  },
+  {
+    "question": "Mitä on rajojen suojelu?",
+    "options": [
+      "Eräänlainen puolustus",
+      "Suojella rajoja niiden ylittämiseltä",
+      "Sotilaallinen termi",
+      "Ei relevantti"
+    ],
+    "correct": 1,
+    "explanation": "Rajojen suojelu tarkoittaa rajojesi aktiivista suojelemista."
+  },
+  {
+    "question": "Miten teknologia vaikuttaa rajojen tarpeeseen?",
+    "options": [
+      "Ei vaikutusta",
+      "Digitaalinen saatavuus vaatii tietoista rajojen asettamista",
+      "Teknologia tekee rajat tarpeettomiksi",
+      "Vain lapsille"
+    ],
+    "correct": 1,
+    "explanation": "Jatkuva digitaalinen saatavuus tekee tietoisten teknologiarajojen asettamisen tärkeäksi."
+  },
+  {
+    "question": "Mikä on rajojen rikkominen?",
+    "options": [
+      "Rajan asettaminen",
+      "Kun joku ei kunnioita rajojasi",
+      "Muutto",
+      "Sopimus"
+    ],
+    "correct": 1,
+    "explanation": "Rajojen rikkominen tapahtuu, kun joku toimii vastoin asettamaasi rajaa."
+  }
+]

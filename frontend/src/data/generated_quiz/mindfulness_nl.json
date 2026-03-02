@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Wat is mindfulness?",
+    "options": [
+      "Aan de toekomst denken",
+      "Volledig in het moment aanwezig zijn",
+      "Urenlang mediteren",
+      "Je hoofd volledig leegmaken"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness gaat over volledig aanwezig zijn in het huidige moment."
+  },
+  {
+    "question": "Waarop richt mindfulness zich?",
+    "options": [
+      "Het verleden",
+      "Het heden",
+      "De toekomst",
+      "Andere mensen"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness richt zich op het heden - wat er op dit moment gebeurt."
+  },
+  {
+    "question": "Moet je stilzitten om mindfulness te beoefenen?",
+    "options": [
+      "Ja, altijd",
+      "Nee, het kan bij alle activiteiten",
+      "Alleen 's ochtends",
+      "Alleen 's avonds"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan bij alle activiteiten beoefend worden - eten, wandelen, praten enzovoort."
+  },
+  {
+    "question": "Wat is een eenvoudige mindfulness-oefening?",
+    "options": [
+      "De dag plannen",
+      "Focussen op de ademhaling",
+      "TV kijken",
+      "Op je mobiel kijken"
+    ],
+    "correct": 1,
+    "explanation": "Focussen op de ademhaling is een fundamentele en effectieve mindfulness-oefening."
+  },
+  {
+    "question": "Hoe kan mindfulness helpen bij stress?",
+    "options": [
+      "Door problemen te vermijden",
+      "Door het zenuwstelsel te kalmeren",
+      "Door gevoelens te negeren",
+      "Door meer te werken"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness activeert het parasympathische zenuwstelsel dat het lichaam kalmeert."
+  },
+  {
+    "question": "Wat betekent het om gedachten te observeren zonder te oordelen?",
+    "options": [
+      "Alle gedachten stoppen",
+      "Gedachten opmerken zonder ze te beoordelen",
+      "Alleen positieve gedachten denken",
+      "Negatieve gedachten negeren"
+    ],
+    "correct": 1,
+    "explanation": "Niet-oordelende observatie betekent dat je gedachten opmerkt zonder ze als goed of slecht te categoriseren."
+  },
+  {
+    "question": "Hoeveel tijd vergt een mindfulness-oefening?",
+    "options": [
+      "Minstens 1 uur",
+      "Van enkele seconden tot uren",
+      "Precies 20 minuten",
+      "De hele dag"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan worden beoefend van enkele seconden tot langere sessies."
+  },
+  {
+    "question": "Wat is lichaamsgerichte meditatie?",
+    "options": [
+      "Een medische test",
+      "Aandacht door het lichaam richten",
+      "Een fitnessoefening",
+      "Calorieën tellen"
+    ],
+    "correct": 1,
+    "explanation": "Lichaamsgerichte meditatie is een mindfulness-oefening waarbij je systematisch aandacht door het lichaam richt."
+  },
+  {
+    "question": "Kan mindfulness helpen met slapen?",
+    "options": [
+      "Nee",
+      "Ja, het kan de geest kalmeren voor het slapengaan",
+      "Alleen 's nachts",
+      "Het houdt je wakker"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan helpen de geest te kalmeren en het inslapen te vergemakkelijken."
+  },
+  {
+    "question": "Wat is bewust eten?",
+    "options": [
+      "Snel eten",
+      "Langzaam en met volledige aandacht eten",
+      "Calorieën tellen",
+      "Eten terwijl je TV kijkt"
+    ],
+    "correct": 1,
+    "explanation": "Bewust eten gaat erom volledig aanwezig te zijn terwijl je eet."
+  },
+  {
+    "question": "Waarom dwalen de gedachten tijdens meditatie?",
+    "options": [
+      "Omdat je het verkeerd doet",
+      "Het is volkomen normaal voor de hersenen",
+      "Je bent niet geconcentreerd genoeg",
+      "Je moet stoppen"
+    ],
+    "correct": 1,
+    "explanation": "Het is volkomen normaal dat gedachten dwalen - de oefening is om het op te merken en terug te keren."
+  },
+  {
+    "question": "Wat is het doel van focussen op de ademhaling?",
+    "options": [
+      "Sneller ademen",
+      "De aandacht verankeren in het heden",
+      "De adem inhouden",
+      "Hyperventileren"
+    ],
+    "correct": 1,
+    "explanation": "De ademhaling functioneert als een anker dat de aandacht in het heden houdt."
+  },
+  {
+    "question": "Is mindfulness hetzelfde als ontspannen?",
+    "options": [
+      "Ja, helemaal hetzelfde",
+      "Nee, maar ontspanning kan een bijeffect zijn",
+      "Mindfulness is inspannender",
+      "Ontspanning is beter"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness draait om bewustzijn, niet om ontspanning, hoewel ontspanning vaak een bonus is."
+  },
+  {
+    "question": "Hoe kan mindfulness emoties beïnvloeden?",
+    "options": [
+      "Het verwijdert alle emoties",
+      "Het helpt je emoties te observeren zonder impulsief te reageren",
+      "Het versterkt negatieve emoties",
+      "Het heeft geen effect"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness geeft je ruimte om emoties te observeren voordat je kiest hoe je wilt reageren."
+  },
+  {
+    "question": "Wat is een onbewuste modus?",
+    "options": [
+      "Een meditatie techniek",
+      "Dingen doen zonder bewustzijn",
+      "Een vorm van mindfulness",
+      "Een slaaponthouding"
+    ],
+    "correct": 1,
+    "explanation": "Onbewuste modus is wanneer we dingen automatisch doen zonder bewust aanwezig te zijn."
+  },
+  {
+    "question": "Waarom is regelmatige oefening belangrijk?",
+    "options": [
+      "Het is niet belangrijk",
+      "Het bouwt nieuwe neurale paden in de hersenen",
+      "Je hoeft het maar één keer te doen",
+      "Het is verspilling van tijd"
+    ],
+    "correct": 1,
+    "explanation": "Regelmatige oefening versterkt de hersenen in hun vermogen tot aandacht en aanwezigheid."
+  },
+  {
+    "question": "Kunnen kinderen mindfulness leren?",
+    "options": [
+      "Nee, ze zijn te jong",
+      "Ja, het kan worden aangepast aan alle leeftijden",
+      "Alleen tieners",
+      "Alleen volwassenen"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan worden aangepast en geleerd door mensen van alle leeftijden."
+  },
+  {
+    "question": "Wat betekent niet-reactief zijn?",
+    "options": [
+      "Het kan je niet schelen",
+      "Een bewuste reactie kiezen in plaats van automatisch reageren",
+      "Alles negeren",
+      "Nooit reageren"
+    ],
+    "correct": 1,
+    "explanation": "Niet-reactief zijn betekent een moment hebben om een reactie te kiezen in plaats van automatisch te reageren."
+  },
+  {
+    "question": "Hoe kan mindfulness helpen bij zorgen?",
+    "options": [
+      "Door je meer zorgen te maken",
+      "Door de focus terug te brengen naar het heden",
+      "Door problemen te negeren",
+      "Het helpt niet"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness helpt door de aandacht van zorgen naar het huidige moment terug te brengen."
+  },
+  {
+    "question": "Wat is een goede start voor een mindfulness-praktijk?",
+    "options": [
+      "1 uur dagelijks",
+      "Enkele minuten dagelijks",
+      "Alleen op zondag",
+      "Alleen wanneer je gestresst bent"
+    ],
+    "correct": 1,
+    "explanation": "Beginnen met enkele minuten dagelijks is een duurzame manier om een praktijk op te bouwen."
+  },
+  {
+    "question": "Wat is een beginnersgeest in mindfulness?",
+    "options": [
+      "Dom zijn",
+      "Ervaringen met openheid tegemoet treden als een beginner",
+      "Alles vergeten wat je weet",
+      "Opnieuw beginnen"
+    ],
+    "correct": 1,
+    "explanation": "Een beginnersgeest gaat over elke ervaring met nieuwsgierigheid en openheid benaderen."
+  },
+  {
+    "question": "Hoe kan mindfulness helpen bij pijn?",
+    "options": [
+      "Het verwijdert de pijn",
+      "Het verandert je relatie tot de pijn",
+      "Het heeft geen effect",
+      "Het vergroot de pijn"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan je helpen om anders met pijn om te gaan, wat de last kan verminderen."
+  },
+  {
+    "question": "Wat is bewust wandelen?",
+    "options": [
+      "Snel lopen",
+      "Bewust zijn van elke stap",
+      "Stappen tellen",
+      "Met gesloten ogen lopen"
+    ],
+    "correct": 1,
+    "explanation": "Bewust wandelen houdt in dat je volledig aanwezig bent in de beweging en omgeving."
+  },
+  {
+    "question": "Wat is het verschil tussen meditatie en mindfulness?",
+    "options": [
+      "Ze zijn precies hetzelfde",
+      "Mindfulness is een vorm van aandacht, meditatie is een praktijk",
+      "Meditatie is beter",
+      "Er is geen verschil"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness is een staat van aandacht, terwijl meditatie een praktijk is om dit te cultiveren."
+  },
+  {
+    "question": "Kan mindfulness helpen met concentratie?",
+    "options": [
+      "Nee",
+      "Ja, het traint de aandachts-spier",
+      "Alleen bij kinderen",
+      "Het verzwakt de concentratie"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness versterkt het vermogen tot gerichte aandacht in de loop van de tijd."
+  },
+  {
+    "question": "Wat betekent het om gedachten voorbij te laten drijven als wolken?",
+    "options": [
+      "Gedachten negeren",
+      "Gedachten waarnemen zonder eraan vast te houden",
+      "Aan wolken denken",
+      "Gedachten stoppen"
+    ],
+    "correct": 1,
+    "explanation": "De metafoor illustreert hoe we gedachten kunnen observeren zonder erin verstrikt te raken."
+  },
+  {
+    "question": "Waarom is ademhaling belangrijk in mindfulness?",
+    "options": [
+      "Het is niet belangrijk",
+      "De ademhaling is altijd beschikbaar als ankerpunt",
+      "Je moet correct ademen",
+      "Het gaat om zuurstof"
+    ],
+    "correct": 1,
+    "explanation": "De ademhaling is een betrouwbaar ankerpunt omdat het altijd in het heden aanwezig is."
+  },
+  {
+    "question": "Wat is de STOP-techniek?",
+    "options": [
+      "Helemaal stoppen",
+      "Stop, Neem een ademhaling, Observeer, Ga door",
+      "Een noodtechniek",
+      "Negatieve gedachten stoppen"
+    ],
+    "correct": 1,
+    "explanation": "STOP is een eenvoudige mindfulness-techniek: Stop, Neem een ademhaling, Observeer, en Ga door met bewustzijn."
+  },
+  {
+    "question": "Kan mindfulness in een gesprek worden toegepast?",
+    "options": [
+      "Nee, alleen alleen",
+      "Ja, door aandachtig luisteren",
+      "Alleen in therapie",
+      "Het is onbeleefd"
+    ],
+    "correct": 1,
+    "explanation": "Aandachtig luisteren is mindfulness in de praktijk - volledig aanwezig zijn met de ander."
+  },
+  {
+    "question": "Wat gebeurt er in de hersenen tijdens mindfulness?",
+    "options": [
+      "Niets",
+      "Activiteit in de prefrontale cortex neemt toe",
+      "De hersenen schakelen uit",
+      "Stress neemt toe"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness versterkt gebieden in de hersenen die betrokken zijn bij aandacht en emotieregulatie."
+  },
+  {
+    "question": "Is mindfulness religieus?",
+    "options": [
+      "Ja, het is boeddhisme",
+      "Nee, het is een seculiere praktijk",
+      "Alleen voor gelovigen",
+      "Het is tegen religie"
+    ],
+    "correct": 1,
+    "explanation": "Moderne mindfulness is een seculiere praktijk die voor iedereen toegankelijk is, ongeacht geloof."
+  },
+  {
+    "question": "Wat is lovingkindness-meditatie?",
+    "options": [
+      "Romantische meditatie",
+      "Warme wensen sturen naar jezelf en anderen",
+      "Over liefde nadenken",
+      "Een gebed"
+    ],
+    "correct": 1,
+    "explanation": "Lovingkindness gaat over het cultiveren van vriendelijkheid en zorg voor jezelf en anderen."
+  },
+  {
+    "question": "Hoe ga je om met ongemak in mindfulness?",
+    "options": [
+      "Vermijd het",
+      "Observeer het met nieuwsgierigheid",
+      "Stop onmiddellijk",
+      "Ga erdoorheen"
+    ],
+    "correct": 1,
+    "explanation": "In mindfulness benaderen we ongemak met acceptatie en nieuwsgierigheid in plaats van weerstand."
+  },
+  {
+    "question": "Wat is een 3-minuten ademhaling pauze?",
+    "options": [
+      "De adem inhouden",
+      "Een korte mindfulness-oefening midden op de dag",
+      "3 minuten ademen",
+      "Een slaaptechniek"
+    ],
+    "correct": 1,
+    "explanation": "3-minuten ademhaling pauze is een korte oefening om midden op de dag terug te keren naar het heden."
+  },
+  {
+    "question": "Kan mindfulness met open ogen worden gedaan?",
+    "options": [
+      "Nee, altijd gesloten",
+      "Ja, met een zachte blik",
+      "Alleen buitenshuis",
+      "Het is moeilijker"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness kan zowel met open als gesloten ogen worden beoefend - kies wat het beste werkt."
+  },
+  {
+    "question": "Wat is bewust technologiegebruik?",
+    "options": [
+      "Meer technologie gebruiken",
+      "Bewust zijn van hoe en wanneer je technologie gebruikt",
+      "Alle technologie vermijden",
+      "Snel zijn op je mobiel"
+    ],
+    "correct": 1,
+    "explanation": "Bewust technologiegebruik gaat over bewuste keuzes maken rond schermtijd en digitale gewoonten."
+  },
+  {
+    "question": "Waarom kan mindfulness uitdagend zijn?",
+    "options": [
+      "Het is saai",
+      "De geest is gewend om te dwalen",
+      "Het is te gemakkelijk",
+      "Het kost te veel tijd"
+    ],
+    "correct": 1,
+    "explanation": "Het kan uitdagend zijn omdat de geest van nature dwaalt, en het vergt geduld om te oefenen."
+  },
+  {
+    "question": "Wat is een mindfulness-retraite?",
+    "options": [
+      "Een vakantie",
+      "Een langere periode van intensieve praktijk",
+      "Vluchten voor problemen",
+      "Een spa-behandeling"
+    ],
+    "correct": 1,
+    "explanation": "Een retraite is een kans om je meerdere dagen te verdiepen in mindfulness-praktijk."
+  },
+  {
+    "question": "Kan mindfulness therapie vervangen?",
+    "options": [
+      "Ja, helemaal",
+      "Nee, maar het kan een aanvulling zijn",
+      "Het is beter dan therapie",
+      "Therapie is onnodig"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness is een waardevolle aanvulling, maar vervangt geen professionele behandeling indien nodig."
+  },
+  {
+    "question": "Wat is lichaamsbewustzijn?",
+    "options": [
+      "Aan je lichaam denken",
+      "De signalen van het lichaam voelen en opmerken",
+      "Trainingssessie",
+      "Naar je lichaam kijken"
+    ],
+    "correct": 1,
+    "explanation": "Lichaamsbewustzijn draait om het aandacht schenken aan lichamelijke sensaties en signalen."
+  },
+  {
+    "question": "Hoe kan mindfulness helpen met woede?",
+    "options": [
+      "Door het te onderdrukken",
+      "Door bewust te zijn van de woede voordat je reageert",
+      "Door het te uiten",
+      "Het helpt niet bij woede"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness geeft je de ruimte om je woede op te merken en een reactie te kiezen in plaats van impulsief te reageren."
+  },
+  {
+    "question": "Wat is bewust werken?",
+    "options": [
+      "Harder werken",
+      "Aanwezig zijn bij de werkverplichtingen",
+      "Multitasken",
+      "Sneller werken"
+    ],
+    "correct": 1,
+    "explanation": "Bewust werken houdt in dat je je volledige aandacht geeft aan één taak tegelijk."
+  },
+  {
+    "question": "Waarom is acceptatie belangrijk in mindfulness?",
+    "options": [
+      "Om op te geven",
+      "Om de realiteit te benaderen zoals die is",
+      "Het is niet belangrijk",
+      "Om verandering te vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Acceptatie betekent dat je de realiteit erkent voordat je eventueel besluit deze te veranderen."
+  },
+  {
+    "question": "Wat is een bewuste pauze?",
+    "options": [
+      "Een lange pauze",
+      "Een kort moment van bewustzijn in het dagelijks leven",
+      "Vakantie nemen",
+      "Slapen"
+    ],
+    "correct": 1,
+    "explanation": "Een bewuste pauze is een kort moment waarin je stopt en bewust aanwezig bent."
+  },
+  {
+    "question": "Kan mindfulness helpen bij eetstoornissen?",
+    "options": [
+      "Nee",
+      "Ja, als onderdeel van de behandeling",
+      "Het verergert het",
+      "Alleen bij overeten"
+    ],
+    "correct": 1,
+    "explanation": "Mindfulness wordt vaak gebruikt als een deel van de behandeling van eetstoornissen."
+  },
+  {
+    "question": "Wat is aarding?",
+    "options": [
+      "Op de grond liggen",
+      "Technieken om geaard te voelen in het heden",
+      "Bomen planten",
+      "Buiten zijn"
+    ],
+    "correct": 1,
+    "explanation": "Aarding zijn technieken die helpen om je geaard en in het hier en nu aanwezig te voelen."
+  },
+  {
+    "question": "Hoe beïnvloedt mindfulness empathie?",
+    "options": [
+      "Geen effect",
+      "Het kan empathie en medeleven vergroten",
+      "Het vermindert empathie",
+      "Alleen voor therapeuten"
+    ],
+    "correct": 1,
+    "explanation": "Regelmatige mindfulness-oefening kan het vermogen tot empathie en medeleven versterken."
+  },
+  {
+    "question": "Wat is de 5-4-3-2-1-techniek?",
+    "options": [
+      "Een tel oefening",
+      "Alle zintuigen gebruiken om aanwezig te zijn",
+      "Een wiskundige oefening",
+      "Aftellen"
+    ],
+    "correct": 1,
+    "explanation": "5-4-3-2-1 gebruikt alle vijf zintuigen om je in het huidige moment te verankeren."
+  },
+  {
+    "question": "Kan mindfulness in de natuur worden beoefend?",
+    "options": [
+      "Nee, alleen binnen",
+      "Ja, de natuur kan de ervaring versterken",
+      "Alleen in het bos",
+      "Het is gevaarlijk"
+    ],
+    "correct": 1,
+    "explanation": "Natuur en mindfulness gaan goed samen - de natuur biedt veel sensorische ankerpunten."
+  },
+  {
+    "question": "Wat is het doel van het opmerken van gedachten?",
+    "options": [
+      "Om ze te categoriseren",
+      "Om afstand te creëren tussen jou en de gedachten",
+      "Om ze te beoordelen",
+      "Om ze te onthouden"
+    ],
+    "correct": 1,
+    "explanation": "Gedachten opmerken creëert afstand, waardoor je ze kunt observeren zonder erin gevangen te raken."
+  }
+]

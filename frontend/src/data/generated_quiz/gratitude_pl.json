@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Czym jest wdzięczność?",
+    "options": [
+      "Udawanie, że wszystko jest dobrze",
+      "Docenianie dobrych rzeczy w życiu",
+      "Ignorowanie problemów",
+      "Bycie grzecznym"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność polega na aktywnym dostrzeganiu i docenianiu pozytywów."
+  },
+  {
+    "question": "Jak wdzięczność wpływa na mózg?",
+    "options": [
+      "Nie ma efektu",
+      "Uwalnia hormony szczęścia",
+      "Sprawia, że jesteś zmęczony",
+      "Zmniejsza aktywność mózgu"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność aktywuje ośrodek nagrody i uwalnia hormony szczęścia."
+  },
+  {
+    "question": "Czym jest dziennik wdzięczności?",
+    "options": [
+      "To zwykły dziennik",
+      "To spis rzeczy, za które jesteś wdzięczny",
+      "To lista życzeń",
+      "To księga zażaleń"
+    ],
+    "correct": 1,
+    "explanation": "Dziennik wdzięczności to codzienna praktyka zapisywania rzeczy, za które jesteśmy wdzięczni."
+  },
+  {
+    "question": "Jak często powinno się praktykować wdzięczność?",
+    "options": [
+      "Tylko w urodziny",
+      "Regularnie, najlepiej codziennie",
+      "Raz do roku",
+      "Tylko gdy wszystko jest dobrze"
+    ],
+    "correct": 1,
+    "explanation": "Regularna praktyka przynosi najlepsze efekty dla dobrego samopoczucia i jakości życia."
+  },
+  {
+    "question": "Czy wdzięczność może poprawić sen?",
+    "options": [
+      "Nie",
+      "Tak, może uspokoić umysł przed snem",
+      "Tylko czasem",
+      "Utrzymuje cię w stanie czuwania"
+    ],
+    "correct": 1,
+    "explanation": "Badania pokazują, że wdzięczność przed snem może poprawić jakość snu."
+  },
+  {
+    "question": "Czy można być wdzięcznym w trudnych czasach?",
+    "options": [
+      "Nie",
+      "Tak, za drobne rzeczy",
+      "Tylko za pozytywne rzeczy",
+      "To jest fałsz"
+    ],
+    "correct": 1,
+    "explanation": "Nawet w trudnych czasach można znaleźć drobiazgi, za które można być wdzięcznym."
+  },
+  {
+    "question": "Jak wdzięczność wpływa na relacje?",
+    "options": [
+      "Nie ma efektu",
+      "Wzmacnia więzi i zwiększa satysfakcję",
+      "Uzależnia cię",
+      "Oslabia relacje"
+    ],
+    "correct": 1,
+    "explanation": "Wyrażanie wdzięczności wzmacnia relacje i zwiększa wzajemną satysfakcję."
+  },
+  {
+    "question": "Jaka jest prosta praktyka wdzięczności?",
+    "options": [
+      "Mniej narzekać",
+      "Wypisywanie trzech rzeczy, za które jesteś wdzięczny",
+      "Myślenie o tym, czego brakuje",
+      "Porównywanie się z innymi"
+    ],
+    "correct": 1,
+    "explanation": "Prostą praktyką jest codzienne notowanie trzech rzeczy, za które jesteś wdzięczny."
+  },
+  {
+    "question": "Czy wdzięczność może zmniejszyć stres?",
+    "options": [
+      "Nie",
+      "Tak, poprzez skupienie się na pozytywnych aspektach",
+      "Zwiększa stres",
+      "Tylko tymczasowo"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność pomaga przenieść uwagę z negatywów na pozytywy."
+  },
+  {
+    "question": "Dlaczego warto wyrażać wdzięczność innym?",
+    "options": [
+      "Nie jest to dobre",
+      "Wzmacnia zarówno darczyńcę, jak i odbiorcę",
+      "Tylko dla odbiorcy",
+      "To jest krępujące"
+    ],
+    "correct": 1,
+    "explanation": "Wyrażanie wdzięczności zwiększa dobrostan zarówno tych, którzy ją dają, jak i tych, którzy ją otrzymują."
+  },
+  {
+    "question": "Czy dzieci mogą nauczyć się wdzięczności?",
+    "options": [
+      "Nie, są za młode",
+      "Tak, można się tego nauczyć w każdym wieku",
+      "Tylko nastolatki",
+      "Tylko dorośli"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność można nauczyć i praktykować od najmłodszych lat."
+  },
+  {
+    "question": "Jak wdzięczność wpływa na zdrowie psychiczne?",
+    "options": [
+      "Nie ma efektu",
+      "Zmniejsza lęk i depresję",
+      "Pogarsza zdrowie psychiczne",
+      "Tylko krótkoterminowy efekt"
+    ],
+    "correct": 1,
+    "explanation": "Badania pokazują, że wdzięczność może zmniejszyć objawy lęku i depresji."
+  },
+  {
+    "question": "Co oznacza brać coś za pewnik?",
+    "options": [
+      "Być wdzięcznym",
+      "Nie doceniać tego, co masz",
+      "Być zadowolonym",
+      "Być realistą"
+    ],
+    "correct": 1,
+    "explanation": "Brać coś za pewnik oznacza nie zwracać uwagi lub nie doceniać tego, co dobre."
+  },
+  {
+    "question": "Czy wdzięczność to to samo co ignorowanie problemów?",
+    "options": [
+      "Tak",
+      "Nie, chodzi o dostrzeganie również pozytywów",
+      "Są powiązane",
+      "Tylko czasem"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność nie oznacza ignorowania problemów, ale również docenianie tego, co dobre."
+  },
+  {
+    "question": "Czy wdzięczność może poprawić zdrowie fizyczne?",
+    "options": [
+      "Nie",
+      "Tak, badania pokazują pozytywne efekty zdrowotne",
+      "Tylko zdrowie psychiczne",
+      "To jest mit"
+    ],
+    "correct": 1,
+    "explanation": "Badania pokazują, że wdzięczność wiąże się z lepszym snem i silniejszym układem odpornościowym."
+  },
+  {
+    "question": "Co jest lepsze: myśleć czy pisać o wdzięczności?",
+    "options": [
+      "Tylko myśleć",
+      "Pisanie ma silniejszy efekt",
+      "Są takie same",
+      "Żadne nie działa"
+    ],
+    "correct": 1,
+    "explanation": "Badania pokazują, że zapisywanie wdzięczności ma silniejszy pozytywny efekt."
+  },
+  {
+    "question": "Dlaczego ważne jest, aby być konkretnym w wyrażaniu wdzięczności?",
+    "options": [
+      "Nie jest to ważne",
+      "Konkretne rzeczy dają silniejsze uczucia",
+      "Ogólnie jest lepiej",
+      "To trwa za długo"
+    ],
+    "correct": 1,
+    "explanation": "Bycie konkretnym pomaga mózgowi naprawdę poczuć i docenić to, co dobre."
+  },
+  {
+    "question": "Czy wdzięczność może pomóc z samotnością?",
+    "options": [
+      "Nie",
+      "Tak, może uwidocznić pozytywne relacje",
+      "Tylko w grupach",
+      "Pogarsza sytuację"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność może pomóc dostrzec i docenić relacje, które masz."
+  },
+  {
+    "question": "Jak wdzięczność może pomóc w sytuacji porównywania się z innymi?",
+    "options": [
+      "Nie pomaga",
+      "Poprzez skupienie się na własnym życiu",
+      "Poprzez jeszcze większe porównywanie",
+      "Poprzez unikanie innych"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność przenosi fokus z tego co mają inni na to, co ty sam masz i doceniasz."
+  },
+  {
+    "question": "Czy możliwe jest odczuwanie wdzięczności i smutku jednocześnie?",
+    "options": [
+      "Nie",
+      "Tak, emocje mogą współistnieć",
+      "Musisz wybrać",
+      "Tylko jeśli jesteś zdezorientowany"
+    ],
+    "correct": 1,
+    "explanation": "Jest całkowicie naturalne odczuwać wiele emocji jednocześnie - wdzięczność nie wyklucza smutku."
+  },
+  {
+    "question": "Czym jest list wdzięczności?",
+    "options": [
+      "Zażalenie",
+      "List, w którym wyrażasz wdzięczność",
+      "Rachunek",
+      "Zaproszenie"
+    ],
+    "correct": 1,
+    "explanation": "List wdzięczności to list, w którym wyrażasz swoją wdzięczność względem kogoś."
+  },
+  {
+    "question": "Czy wdzięczność może wzmocnić układ odpornościowy?",
+    "options": [
+      "Nie",
+      "Tak, poprzez redukcję stresu",
+      "Tylko z lekami",
+      "To jest mit"
+    ],
+    "correct": 1,
+    "explanation": "Badania sugerują, że wdzięczność może mieć pozytywne efekty na układ odpornościowy."
+  },
+  {
+    "question": "Czym jest słoik wdzięczności?",
+    "options": [
+      "Wazon na kwiaty",
+      "Słoik, w którym zbierasz notki wdzięczności",
+      "Skarbonka",
+      "Dekoracja"
+    ],
+    "correct": 1,
+    "explanation": "Słoik wdzięczności to zabawny sposób na zbieranie zapisków wdzięczności w czasie."
+  },
+  {
+    "question": "Dlaczego poranna wdzięczność jest skuteczna?",
+    "options": [
+      "Nie jest skuteczna",
+      "Nadaje pozytywny ton na cały dzień",
+      "Poranek nie jest ważny",
+      "Wieczór jest lepszy"
+    ],
+    "correct": 1,
+    "explanation": "Rozpoczęcie dnia z wdzięcznością może nadać pozytywne spojrzenie na resztę dnia."
+  },
+  {
+    "question": "Czy wdzięczność może wpływać na podejmowanie decyzji?",
+    "options": [
+      "Nie",
+      "Tak, może dać lepszą perspektywę",
+      "Myląca",
+      "Tylko w dużych decyzjach"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność może pomóc w spojrzeniu na sytuacje z bardziej zrównoważonej perspektywy."
+  },
+  {
+    "question": "Czym jest refleksyjna wdzięczność?",
+    "options": [
+      "Patrzenie w lustro",
+      "Myślenie o dobrych doświadczeniach",
+      "Specjalna technika",
+      "Medytacja"
+    ],
+    "correct": 1,
+    "explanation": "Refleksyjna wdzięczność polega na spoglądaniu wstecz i docenianiu doświadczeń na przestrzeni czasu."
+  },
+  {
+    "question": "Czy wdzięczność może pomóc przy presji w pracy?",
+    "options": [
+      "Nie",
+      "Tak, może dać perspektywę",
+      "Tylko w domu",
+      "To jest nieprofesjonalne"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność w pracy może zwiększyć satysfakcję i zmniejszyć uczucie stresu."
+  },
+  {
+    "question": "Czym jest medytacja wdzięczności?",
+    "options": [
+      "Zwykła medytacja",
+      "Medytacja skupiona na tym, co dobre",
+      "Forma modlitwy",
+      "Nie istnieje"
+    ],
+    "correct": 1,
+    "explanation": "Medytacja wdzięczności łączy medytację z refleksją nad tym, co dobre."
+  },
+  {
+    "question": "Dlaczego wdzięczność jest ważna w rodzinie?",
+    "options": [
+      "Nie jest ważna",
+      "Wzmacnia więzi rodzinne",
+      "Tylko dla dorosłych",
+      "Jest zbyt uroczysta"
+    ],
+    "correct": 1,
+    "explanation": "Wyrażanie wdzięczności w rodzinie wzmacnia relacje i tworzy pozytywne środowisko."
+  },
+  {
+    "question": "Czy można być wdzięcznym za wyzwania?",
+    "options": [
+      "Nie, to dziwne",
+      "Tak, za naukę i rozwój",
+      "Tylko później",
+      "Nigdy"
+    ],
+    "correct": 1,
+    "explanation": "Wyzwania mogą przynieść cenne lekcje, za które można być wdzięcznym."
+  },
+  {
+    "question": "Czym jest wdzięczność przed posiłkami?",
+    "options": [
+      "Tradycja",
+      "Docenianie jedzenia, które masz",
+      "Tylko religijna",
+      "Strata czasu"
+    ],
+    "correct": 1,
+    "explanation": "Bycie wdzięcznym przed posiłkami to świetny sposób na codzienną praktykę wdzięczności."
+  },
+  {
+    "question": "Jak wdzięczność może pomóc w radzeniu sobie ze złością?",
+    "options": [
+      "Nie pomaga",
+      "Może dać inną perspektywę",
+      "Tłumi złość",
+      "Tylko tymczasowo"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność może pomóc zobaczyć sytuację z szerszej perspektywy."
+  },
+  {
+    "question": "Kim jest partner do wdzięczności?",
+    "options": [
+      "Partner romantyczny",
+      "Ktoś, z kim dzielisz się wdzięcznością",
+      "Terapeuta",
+      "Kolega"
+    ],
+    "correct": 1,
+    "explanation": "Partner do wdzięczności to osoba, z którą regularnie dzielisz się chwilami wdzięczności."
+  },
+  {
+    "question": "Czy wdzięczność może pomóc w samokrytyce?",
+    "options": [
+      "Nie",
+      "Tak, poprzez skupienie na mocnych stronach",
+      "Wzmacnia krytykę",
+      "Tylko dla niektórych"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność za własne mocne strony może przeciwdziałać nadmiernej samokrytyce."
+  },
+  {
+    "question": "Czym jest wieczorna wdzięczność?",
+    "options": [
+      "Bycie wdzięcznym wieczorem",
+      "Refleksja nad dobrymi rzeczami dnia",
+      "Impreza",
+      "Tradycja"
+    ],
+    "correct": 1,
+    "explanation": "Wieczorna wdzięczność to zakończenie dnia myśląc o tym, za co jesteś wdzięczny."
+  },
+  {
+    "question": "Dlaczego małe rzeczy są ważne w wdzięczności?",
+    "options": [
+      "Nie są ważne",
+      "Małe rzeczy tworzą większość życia",
+      "Liczą się tylko duże rzeczy",
+      "To powierzchowne"
+    ],
+    "correct": 1,
+    "explanation": "Codzienne małe rzeczy tworzą większą część życia i zasługują na docenienie."
+  },
+  {
+    "question": "Czy wdzięczność może zwiększyć optymizm?",
+    "options": [
+      "Nie",
+      "Tak, daje bardziej pozytywne spojrzenie",
+      "To jest naiwne",
+      "Tylko dla optymistów"
+    ],
+    "correct": 1,
+    "explanation": "Regularna praktyka wdzięczności może wzmocnić bardziej optymistyczne podejście do życia."
+  },
+  {
+    "question": "Czym jest wdzięczność za ciało?",
+    "options": [
+      "Zadowolenie z wyglądu",
+      "Docenianie funkcji ciała",
+      "Trening",
+      "Dieta"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność za to, co ciało potrafi, może poprawić postrzeganie własnego ciała."
+  },
+  {
+    "question": "Jak wdzięczność może pomóc w konfliktach?",
+    "options": [
+      "Nie pomaga",
+      "Może dać perspektywę na pozytywy w związku",
+      "Unika konfliktu",
+      "Tylko później"
+    ],
+    "correct": 1,
+    "explanation": "Pamiętanie o pozytywach może pomóc w bardziej konstruktywnym rozwiązywaniu konfliktów."
+  },
+  {
+    "question": "Czy wdzięczność może stać się nawykiem?",
+    "options": [
+      "Nie",
+      "Tak, z regularną praktyką",
+      "To jest zbyt trudne",
+      "Tylko dla niektórych"
+    ],
+    "correct": 1,
+    "explanation": "Jak każdy nawyk, wdzięczność można wzmocnić poprzez regularną praktykę."
+  },
+  {
+    "question": "Czym są rytuały wdzięczności?",
+    "options": [
+      "Rytuały religijne",
+      "Regularne praktyki wdzięczności",
+      "Specjalne okazje",
+      "Imprezy rodzinne"
+    ],
+    "correct": 1,
+    "explanation": "Rytuały wdzięczności to nawyki, które wykonujesz regularnie, aby pielęgnować wdzięczność."
+  },
+  {
+    "question": "Jak wdzięczność wpływa na kreatywność?",
+    "options": [
+      "Nie ma efektu",
+      "Pozytywne myślenie może sprzyjać kreatywności",
+      "Hamuje kreatywność",
+      "Tylko dla artystów"
+    ],
+    "correct": 1,
+    "explanation": "Pozytywne myślenie wynikające z wdzięczności może otworzyć umysł na bardziej kreatywne myślenie."
+  },
+  {
+    "question": "Czy wdzięczność można dzielić w grupach?",
+    "options": [
+      "Nie",
+      "Tak, wzmacnia to doświadczenie",
+      "To jest krępujące",
+      "Tylko w terapii"
+    ],
+    "correct": 1,
+    "explanation": "Dzieląc się wdzięcznością w grupie, można tworzyć wspólnotę i wzmacniać pozytywne odczucia."
+  },
+  {
+    "question": "Czym jest wdzięczność za przyrodę?",
+    "options": [
+      "Aktywizm ekologiczny",
+      "Docenianie piękna przyrody",
+      "Tylko dla miłośników przyrody",
+      "To jest zbyt romantyczne"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność za przyrodę może zwiększać dobrostan i świadomość ekologiczną."
+  },
+  {
+    "question": "Dlaczego wdzięczność może wydawać się trudna?",
+    "options": [
+      "To nie jest trudne",
+      "Negatywne myśli mogą dominować",
+      "To jest fałsz",
+      "Tylko dla negatywnych"
+    ],
+    "correct": 1,
+    "explanation": "Mózg ma tendencję do skupiania się na negatywach, więc wdzięczność wymaga praktyki."
+  },
+  {
+    "question": "Czy wdzięczność może pomóc w żalu?",
+    "options": [
+      "Nie",
+      "Tak, poprzez docenienie wspomnień",
+      "To jest brak szacunku",
+      "Tylko później"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność za wspomnienia i wspólny czas może być częścią procesu żałoby."
+  },
+  {
+    "question": "Czym jest wdzięczność za chwilę?",
+    "options": [
+      "Bycie niecierpliwym",
+      "Docenianie teraźniejszości",
+      "Zapominanie o przeszłości",
+      "Tylko medytacja"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność za chwilę polega na docenianiu tego, co dzieje się teraz."
+  },
+  {
+    "question": "Jak wdzięczność może pomóc w zmartwieniach?",
+    "options": [
+      "Nie pomaga",
+      "Może przenieść fokus na teraźniejszość",
+      "Ignoruje zmartwienia",
+      "Tylko dla spokojnych"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność może pomóc przywrócić uwagę do pozytywności w teraźniejszości."
+  },
+  {
+    "question": "Czy wdzięczność można się nauczyć?",
+    "options": [
+      "Nie, to jest wrodzone",
+      "Tak, to jest umiejętność",
+      "Tylko jako dziecko",
+      "Jest za późno"
+    ],
+    "correct": 1,
+    "explanation": "Wdzięczność to umiejętność, którą można rozwijać i wzmacniać poprzez praktykę."
+  },
+  {
+    "question": "Jaki jest najlepszy czas na wdzięczność?",
+    "options": [
+      "Tylko rano",
+      "Kiedy tylko ci pasuje",
+      "Tylko wieczorem",
+      "To nie jest ważne"
+    ],
+    "correct": 1,
+    "explanation": "Najlepszym czasem jest ten, który działa dla ciebie i twojej rutyny."
+  }
+]

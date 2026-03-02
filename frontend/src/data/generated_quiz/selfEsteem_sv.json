@@ -13,10 +13,10 @@
   {
     "question": "Är självkänsla och självförtroende samma sak?",
     "options": [
-      "Ja, de är precis samma sak",
+      "Ja, de är exakt likadana",
       "Nej, det är olika saker",
       "Självförtroende är en del av självkänslan",
-      "De används som om de betydde samma sak"
+      "De används som synonymer"
     ],
     "correct": 1,
     "explanation": "Självkänsla handlar om vem du ÄR, självförtroende handlar om vad du GÖR."
@@ -44,7 +44,7 @@
     "explanation": "God självkänsla handlar om att acceptera sig själv med styrkor OCH svagheter."
   },
   {
-    "question": "Vad är ett tecken på sund självkänsla?",
+    "question": "Vad är ett tecken på en sund självkänsla?",
     "options": [
       "Att aldrig göra fel",
       "Att acceptera sig själv med styrkor och svagheter",
@@ -52,7 +52,7 @@
       "Att aldrig behöva hjälp"
     ],
     "correct": 1,
-    "explanation": "Sund självkänsla betyder att acceptera sig själv som man är."
+    "explanation": "Sund självkänsla innebär att acceptera sig själv som man är."
   },
   {
     "question": "Handlar självkänsla om vem du är eller vad du gör?",
@@ -74,10 +74,10 @@
       "Att se bra ut"
     ],
     "correct": 1,
-    "explanation": "Grunden är att känna sig värdefull oberoende av yttre faktorer."
+    "explanation": "Grunden är att känna sig värdefull oavsett yttre faktorer."
   },
   {
-    "question": "Är självkänslan medfödd eller kan den utvecklas?",
+    "question": "Är självkänsla medfödd eller kan den utvecklas?",
     "options": [
       "100 % medfödd",
       "Kan utvecklas och förändras",
@@ -85,7 +85,7 @@
       "Bara genetisk"
     ],
     "correct": 1,
-    "explanation": "Självkänsla kan utvecklas och stärkas genom livet."
+    "explanation": "Självkänslan kan utvecklas och stärkas genom livet."
   },
   {
     "question": "Vad är skillnaden mellan självkänsla och självförtroende?",
@@ -125,7 +125,7 @@
     "options": [
       "Hur du ser ut",
       "Uppfattningen du har om dig själv",
-      "Vad andra tänker om dig",
+      "Vad andra tycker om dig",
       "Din roll i samhället"
     ],
     "correct": 1,
@@ -165,7 +165,7 @@
     "explanation": "Att ersätta negativa tankar med mer realistiska och vänliga tankar hjälper."
   },
   {
-    "question": "Vad betyder det att sätta sunda gränser?",
+    "question": "Vad innebär det att sätta sunda gränser?",
     "options": [
       "Att aldrig säga nej",
       "Att skydda dina behov och värderingar",
@@ -176,7 +176,7 @@
     "explanation": "Sunda gränser handlar om att skydda dina egna behov och värderingar."
   },
   {
-    "question": "Varför är självacceptans viktig?",
+    "question": "Varför är självacceptans viktigt?",
     "options": [
       "Det gör dig perfekt",
       "Det är grunden för god självkänsla",
@@ -184,24 +184,24 @@
       "Det är egoistiskt"
     ],
     "correct": 1,
-    "explanation": "Självacceptans är fundamentet för att bygga en sund självkänsla."
+    "explanation": "Självacceptans är grunden för att bygga en sund självkänsla."
   },
   {
-    "question": "Vilka är tecken på låg självkänsla?",
+    "question": "Vad är tecken på låg självkänsla?",
     "options": [
       "Högt självförtroende",
-      "Konstant jämförelse med andra",
+      "Ständig jämförelse med andra",
       "Att ta emot komplimanger",
       "Att sätta sunda gränser"
     ],
     "correct": 1,
-    "explanation": "Konstant jämförelse med andra kan vara ett tecken på låg självkänsla."
+    "explanation": "Ständig jämförelse med andra kan vara ett tecken på låg självkänsla."
   },
   {
     "question": "Hur påverkar sociala medier självkänslan?",
     "options": [
       "Alltid positivt",
-      "Kan leda till jämförelser och osäkerhet",
+      "Kan leda till jämförelse och osäkerhet",
       "Har ingen effekt",
       "Stärker alltid självbilden"
     ],
@@ -222,7 +222,7 @@
   {
     "question": "Varför är det viktigt att fira små segrar?",
     "options": [
-      "Det är slöseri med tid",
+      "Det är bortkastad tid",
       "Det bygger en positiv självkänsla",
       "Det gör dig arrogant",
       "Det har inget värde"
@@ -235,11 +235,11 @@
     "options": [
       "Att tycka synd om sig själv",
       "Att behandla dig själv med vänlighet",
-      "Att ignorera sina egna misstag",
+      "Att ignorera egna misstag",
       "Att vara egoistisk"
     ],
     "correct": 1,
-    "explanation": "Självmedkänsla handlar om att vara vänlig mot sig själv, särskilt i svåra tider."
+    "explanation": "Självmedkänsla handlar om att vara vänlig mot dig själv, särskilt i svåra tider."
   },
   {
     "question": "Hur kan negativa upplevelser påverka självkänslan?",
@@ -253,7 +253,7 @@
     "explanation": "Negativa upplevelser kan påverka självkänslan, men effekten kan bearbetas."
   },
   {
-    "question": "Vad är ett sunt förhållningssätt till misstag?",
+    "question": "Vad är en sund inställning till misstag?",
     "options": [
       "Att aldrig göra misstag",
       "Att se misstag som möjligheter till lärande",
@@ -261,10 +261,10 @@
       "Att ignorera alla misstag"
     ],
     "correct": 1,
-    "explanation": "Ett sunt förhållningssätt till misstag innebär att se dem som möjligheter att lära sig."
+    "explanation": "En sund inställning till misstag innebär att se dem som möjligheter till lärande."
   },
   {
-    "question": "Varför är det viktigt att känna till sina styrkor?",
+    "question": "Varför är det viktigt att känna sina styrkor?",
     "options": [
       "För att skryta",
       "För att bygga självförtroende och självkänsla",
@@ -272,7 +272,7 @@
       "För att jämföra sig med andra"
     ],
     "correct": 1,
-    "explanation": "Att känna till sina styrkor hjälper till att bygga en positiv självkänsla."
+    "explanation": "Att känna sina styrkor hjälper till att bygga en positiv självkänsla."
   },
   {
     "question": "Vad är perfektionism?",
@@ -300,26 +300,26 @@
     "question": "Vad är en viktig del av självacceptans?",
     "options": [
       "Att vara perfekt",
-      "Att erkänna både styrkor och svagheter",
+      "Att bekräfta både styrkor och svagheter",
       "Att ignorera svagheter",
       "Att jämföra sig med andra"
     ],
     "correct": 1,
-    "explanation": "Självacceptans innebär att erkänna hela dig själv, med alla sidor."
+    "explanation": "Självacceptans innebär att bekräfta hela dig själv, med alla sidor."
   },
   {
     "question": "Varför är det viktigt att ta hand om sig själv?",
     "options": [
       "Det är egoistiskt",
-      "Det stärker självkänsla och välmående",
+      "Det stärker självkänslan och välbefinnandet",
       "Det har inget värde",
-      "Andra ska alltid komma först"
+      "Andra bör alltid komma först"
     ],
     "correct": 1,
-    "explanation": "Att ta hand om sig själv är grundläggande för god självkänsla och psykisk hälsa."
+    "explanation": "Att ta hand om sig själv är grundläggande för god självkänsla och mental hälsa."
   },
   {
-    "question": "Vad är en konsekvens av konstant självkritik?",
+    "question": "Vad är en konsekvens av ständig självkritik?",
     "options": [
       "Bättre prestationer",
       "Försvagad självkänsla och ökad stress",
@@ -327,7 +327,7 @@
       "Bättre relationer"
     ],
     "correct": 1,
-    "explanation": "Konstant självkritik försvagar självkänslan och ökar stressnivån."
+    "explanation": "Ständig självkritik försvagar självkänslan och ökar stressnivån."
   },
   {
     "question": "Hur påverkar tidiga relationer självkänslan?",
@@ -335,7 +335,7 @@
       "De har ingen effekt",
       "De lägger grunden för självkänslan",
       "De är irrelevanta som vuxen",
-      "Endast negativa upplevelser räknas"
+      "Bara negativa upplevelser räknas"
     ],
     "correct": 1,
     "explanation": "Tidiga relationer, särskilt med omsorgspersoner, formar grunden för självkänslan."
@@ -349,7 +349,7 @@
       "Att aldrig prova nya saker"
     ],
     "correct": 1,
-    "explanation": "Att sätta upp och nå realistiska mål stärker självkänslan gradvis."
+    "explanation": "Att sätta och nå realistiska mål stärker självkänslan gradvis."
   },
   {
     "question": "Varför är det viktigt att vara autentisk?",
@@ -357,7 +357,7 @@
       "Det är inte viktigt",
       "Autenticitet stödjer en sund självkänsla",
       "Det är för riskabelt",
-      "Andra tycker inte om det"
+      "Andra gillar det inte"
     ],
     "correct": 1,
     "explanation": "Att vara autentisk stärker självkänslan eftersom du lever i linje med dina värderingar."
@@ -371,7 +371,7 @@
       "Du gör aldrig misstag"
     ],
     "correct": 1,
-    "explanation": "Självacceptans betyder att kunna se sina egna misstag utan att döma sig själv hårt."
+    "explanation": "Självacceptans innebär att kunna se sina misstag utan att döma sig själv hårt."
   },
   {
     "question": "Hur påverkar prestationspress självkänslan?",
@@ -393,7 +393,7 @@
       "Den är oföränderlig"
     ],
     "correct": 1,
-    "explanation": "Självkänsla kan variera över tid och påverkas av många faktorer."
+    "explanation": "Självkänslan kan variera över tid och påverkas av många faktorer."
   },
   {
     "question": "Varför är det viktigt att ha medkänsla med sig själv?",
@@ -404,7 +404,7 @@
       "Det är onödigt"
     ],
     "correct": 1,
-    "explanation": "Självmedkänsla hjälper dig att bearbeta svåra känslor och komma vidare."
+    "explanation": "Självmedkänsla hjälper dig att bearbeta svåra känslor och gå vidare."
   },
   {
     "question": "Vad kan hända när självkänslan är mycket låg?",
@@ -448,13 +448,13 @@
       "De är alltid sanna"
     ],
     "correct": 1,
-    "explanation": "Återkommande negativa tankar kan gradvis försvaga självkänslan."
+    "explanation": "Upprepade negativa tankar kan gradvis försvaga självkänslan."
   },
   {
-    "question": "Vad betyder det att ha en realistisk självbild?",
+    "question": "Vad innebär det att ha en realistisk självbild?",
     "options": [
       "Att bara se det negativa",
-      "Att se både styrkor och områden för utveckling",
+      "Att se både styrkor och utvecklingsområden",
       "Att bara se det positiva",
       "Att ignorera allt om sig själv"
     ],
@@ -462,9 +462,9 @@
     "explanation": "En realistisk självbild innebär att se helheten, både styrkor och utvecklingsområden."
   },
   {
-    "question": "Varför är det viktigt att undvika jämförelse?",
+    "question": "Varför är det viktigt att undvika jämförelser?",
     "options": [
-      "Jämförelse är alltid bra",
+      "Jämförelser är alltid bra",
       "Det kan försvaga självkänslan",
       "Det motiverar alltid",
       "Det har ingen effekt"
@@ -473,7 +473,7 @@
     "explanation": "Att jämföra sig med andra kan leda till negativa känslor om sig själv."
   },
   {
-    "question": "Vad är en positiv självbekeräftelse?",
+    "question": "Vad är en positiv affirmation?",
     "options": [
       "Att skryta om sig själv",
       "Ett positivt påstående om dig själv som du upprepar",
@@ -481,7 +481,7 @@
       "Att ljuga för dig själv"
     ],
     "correct": 1,
-    "explanation": "Positiva självbekeräftelser är stödjande påståenden som stärker självkänslan."
+    "explanation": "Positiva affirmationer är stödjande påståenden som stärker självkänslan."
   },
   {
     "question": "Hur påverkar relationer självkänslan?",
@@ -517,10 +517,10 @@
     "explanation": "Självrespekt visar sig genom sunda gränser och egenomsorg."
   },
   {
-    "question": "Vad är en viktig insikt om självkänsla?",
+    "question": "Vilken viktig insikt finns om självkänsla?",
     "options": [
       "Den beror helt på andra",
-      "Du kan påverka din egen självkänsla",
+      "Du har inflytande över din egen självkänsla",
       "Den kan inte förändras",
       "Den är genetiskt bestämd"
     ],
@@ -530,7 +530,7 @@
   {
     "question": "Varför är det viktigt att bekräfta sina egna känslor?",
     "options": [
-      "Det är slöseri med tid",
+      "Det är bortkastad tid",
       "Det är en del av självacceptans och självkänsla",
       "Känslor bör ignoreras",
       "Det gör dig svag"
@@ -547,6 +547,6 @@
       "Ge upp"
     ],
     "correct": 1,
-    "explanation": "Att utmana inre kritik med mer balanserade perspektiv hjälper."
+    "explanation": "Att utmana den inre kritiken med mer balanserade perspektiv hjälper."
   }
 ]

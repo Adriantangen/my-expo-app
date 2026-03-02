@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Hvad er taknemmelighed?",
+    "options": [
+      "At lade som om alt er godt",
+      "At værdsætte det gode i livet",
+      "At ignorere problemer",
+      "At være høflig"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed handler om aktivt at lægge mærke til og værdsætte det positive."
+  },
+  {
+    "question": "Hvordan påvirker taknemmelighed hjernen?",
+    "options": [
+      "Ingen effekt",
+      "Frigiver velværehormoner",
+      "Gør dig træt",
+      "Reducerer hjerneaktivitet"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed aktiverer belønningscentret og frigiver velværehormoner."
+  },
+  {
+    "question": "Hvad er en taknemmelighedsjournal?",
+    "options": [
+      "En almindelig dagbog",
+      "En logbog over ting, du er taknemmelig for",
+      "En ønskeliste",
+      "En klagebog"
+    ],
+    "correct": 1,
+    "explanation": "En taknemmelighedsjournal er en daglig praksis med at skrive ting ned, du er taknemmelig for."
+  },
+  {
+    "question": "Hvor ofte bør man praktisere taknemmelighed?",
+    "options": [
+      "Kun på fødselsdagen",
+      "Regelmæssigt, gerne dagligt",
+      "Én gang om året",
+      "Kun når alt er godt"
+    ],
+    "correct": 1,
+    "explanation": "Regelmæssig praksis giver bedst effekt på velvære og livskvalitet."
+  },
+  {
+    "question": "Kan taknemmelighed forbedre søvn?",
+    "options": [
+      "Nej",
+      "Ja, det kan berolige sindet før sengetid",
+      "Kun nogle gange",
+      "Det holder dig vågen"
+    ],
+    "correct": 1,
+    "explanation": "Forskning viser, at taknemmelighed før sengetid kan forbedre søvnkvaliteten."
+  },
+  {
+    "question": "Er det muligt at være taknemmelig i svære tider?",
+    "options": [
+      "Nej",
+      "Ja, for de små ting",
+      "Kun for positive ting",
+      "Det er falsk"
+    ],
+    "correct": 1,
+    "explanation": "Selv i svære tider kan man finde små ting at være taknemmelig for."
+  },
+  {
+    "question": "Hvordan påvirker taknemmelighed relationer?",
+    "options": [
+      "Ingen effekt",
+      "Det styrker bånd og øger tilfredshed",
+      "Det gør dig afhængig",
+      "Det svækker relationer"
+    ],
+    "correct": 1,
+    "explanation": "At udtrykke taknemmelighed styrker relationer og øger gensidig tilfredshed."
+  },
+  {
+    "question": "Hvad er en enkel taknemmelighedsøvelse?",
+    "options": [
+      "At klage mindre",
+      "At liste tre ting, du er taknemmelig for",
+      "At tænke på, hvad du mangler",
+      "At sammenligne med andre"
+    ],
+    "correct": 1,
+    "explanation": "En enkel øvelse er dagligt at notere tre ting, du er taknemmelig for."
+  },
+  {
+    "question": "Kan taknemmelighed reducere stress?",
+    "options": [
+      "Nej",
+      "Ja, ved at flytte fokus til det positive",
+      "Det øger stress",
+      "Kun midlertidigt"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed hjælper med at flytte fokus fra det negative til det positive."
+  },
+  {
+    "question": "Hvorfor er det godt at udtrykke taknemmelighed til andre?",
+    "options": [
+      "Det er ikke godt",
+      "Det styrker både giver og modtager",
+      "Kun for modtageren",
+      "Det er pinligt"
+    ],
+    "correct": 1,
+    "explanation": "At udtrykke taknemmelighed øger velvære for både den, der giver, og den, der modtager."
+  },
+  {
+    "question": "Kan børn lære taknemmelighed?",
+    "options": [
+      "Nej, de er for unge",
+      "Ja, det kan læres i alle aldre",
+      "Kun teenagere",
+      "Kun voksne"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed kan læres og praktiseres fra en tidlig alder."
+  },
+  {
+    "question": "Hvordan påvirker taknemmelighed mental sundhed?",
+    "options": [
+      "Ingen effekt",
+      "Reducerer angst og depression",
+      "Forværrer mental sundhed",
+      "Kun kortsigtet effekt"
+    ],
+    "correct": 1,
+    "explanation": "Forskning viser, at taknemmelighed kan reducere symptomer på angst og depression."
+  },
+  {
+    "question": "Hvad betyder det at tage ting for givet?",
+    "options": [
+      "At være taknemmelig",
+      "At ikke værdsætte det, du har",
+      "At være tilfreds",
+      "At være realistisk"
+    ],
+    "correct": 1,
+    "explanation": "At tage ting for givet betyder at ikke lægge mærke til eller værdsætte det gode."
+  },
+  {
+    "question": "Er taknemmelighed det samme som at ignorere problemer?",
+    "options": [
+      "Ja",
+      "Nej, det handler om også at se det positive",
+      "De er relaterede",
+      "Kun nogle gange"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed betyder ikke at ignorere problemer, men også at anerkende det gode."
+  },
+  {
+    "question": "Kan taknemmelighed forbedre fysisk sundhed?",
+    "options": [
+      "Nej",
+      "Ja, forskning viser positive sundhedseffekter",
+      "Kun mental sundhed",
+      "Det er en myte"
+    ],
+    "correct": 1,
+    "explanation": "Forskning viser, at taknemmelighed er forbundet med bedre søvn og stærkere immunforsvar."
+  },
+  {
+    "question": "Hvad er bedst: at tænke eller skrive taknemmelighed?",
+    "options": [
+      "Bare tænke",
+      "At skrive har stærkere effekt",
+      "De er ens",
+      "Ingen virker"
+    ],
+    "correct": 1,
+    "explanation": "Forskning viser, at at skrive ned taknemmelighed har en stærkere positiv effekt."
+  },
+  {
+    "question": "Hvorfor er det vigtigt at være specifik med taknemmelighed?",
+    "options": [
+      "Det er ikke vigtigt",
+      "Specifikke ting giver stærkere følelse",
+      "Generelt er bedre",
+      "Det tager for lang tid"
+    ],
+    "correct": 1,
+    "explanation": "At være specifik hjælper hjernen med virkelig at føle og værdsætte det gode."
+  },
+  {
+    "question": "Kan taknemmelighed hjælpe med ensomhed?",
+    "options": [
+      "Nej",
+      "Ja, det kan fremhæve positive forbindelser",
+      "Kun i grupper",
+      "Det gør det værre"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed kan hjælpe med at lægge mærke til og værdsætte de forbindelser, du har."
+  },
+  {
+    "question": "Hvordan kan taknemmelighed hjælpe mod sammenligning?",
+    "options": [
+      "Det hjælper ikke",
+      "Ved at fokusere på dit eget liv",
+      "Ved at sammenligne mere",
+      "Ved at undgå andre"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed flytter fokus fra, hvad andre har, til, hvad du selv har og værdsætter."
+  },
+  {
+    "question": "Er det muligt at føle taknemmelighed og tristhed samtidig?",
+    "options": [
+      "Nej",
+      "Ja, følelser kan eksistere samtidig",
+      "Du skal vælge",
+      "Kun hvis du er forvirret"
+    ],
+    "correct": 1,
+    "explanation": "Det er helt naturligt at føle flere følelser samtidig - taknemmelighed udelukker ikke tristhed."
+  },
+  {
+    "question": "Hvad er et taknemmelighedsbrev?",
+    "options": [
+      "En klage",
+      "Et brev hvor du udtrykker taknemmelighed",
+      "En regning",
+      "En invitation"
+    ],
+    "correct": 1,
+    "explanation": "Et taknemmelighedsbrev er et brev, hvor du udtrykker din taknemmelighed til nogen."
+  },
+  {
+    "question": "Kan taknemmelighed styrke immunforsvaret?",
+    "options": [
+      "Nej",
+      "Ja, via stressreduktion",
+      "Kun med medicin",
+      "Det er en myte"
+    ],
+    "correct": 1,
+    "explanation": "Forskning antyder, at taknemmelighed kan have positive effekter på immunforsvaret."
+  },
+  {
+    "question": "Hvad er en taknemmelighedskrukke?",
+    "options": [
+      "En blomsterkrukke",
+      "En krukke hvor du samler taknemmelighedsnotater",
+      "En sparegris",
+      "En dekoration"
+    ],
+    "correct": 1,
+    "explanation": "En taknemmelighedskrukke er en sjov måde at samle taknemmelighedsnotater over tid."
+  },
+  {
+    "question": "Hvorfor er morgentaknemmelighed effektivt?",
+    "options": [
+      "Det er ikke effektivt",
+      "Det sætter en positiv tone for dagen",
+      "Morgenen er ikke vigtig",
+      "Aftenen er bedre"
+    ],
+    "correct": 1,
+    "explanation": "At starte dagen med taknemmelighed kan give et positivt perspektiv for resten af dagen."
+  },
+  {
+    "question": "Kan taknemmelighed påvirke beslutningstagning?",
+    "options": [
+      "Nej",
+      "Ja, det kan give bedre perspektiv",
+      "Det forvirrer",
+      "Kun i store beslutninger"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed kan hjælpe med at se situationer fra et mere afbalanceret perspektiv."
+  },
+  {
+    "question": "Hvad er reflekterende taknemmelighed?",
+    "options": [
+      "At se i spejlet",
+      "At tænke tilbage på gode oplevelser",
+      "En speciel teknik",
+      "Meditation"
+    ],
+    "correct": 1,
+    "explanation": "Reflekterende taknemmelighed handler om at se tilbage og værdsætte oplevelser over tid."
+  },
+  {
+    "question": "Kan taknemmelighed hjælpe med arbejdspres?",
+    "options": [
+      "Nej",
+      "Ja, det kan give perspektiv",
+      "Kun derhjemme",
+      "Det er uprofessionelt"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed på arbejde kan øge tilfredshed og reducere stressfølelse."
+  },
+  {
+    "question": "Hvad er en taknemmelighedsmeditation?",
+    "options": [
+      "Almindelig meditation",
+      "Meditation fokuseret på det gode",
+      "En form for bøn",
+      "Ikke en ting"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighedsmeditation kombinerer meditation med refleksion over det gode."
+  },
+  {
+    "question": "Hvorfor er taknemmelighed vigtigt i familier?",
+    "options": [
+      "Det er ikke vigtigt",
+      "Det styrker familiebånd",
+      "Kun for voksne",
+      "Det er for højtideligt"
+    ],
+    "correct": 1,
+    "explanation": "At udtrykke taknemmelighed i familien styrker relationer og skaber et positivt miljø."
+  },
+  {
+    "question": "Kan man være taknemmelig for udfordringer?",
+    "options": [
+      "Nej, det er mærkeligt",
+      "Ja, for læring og vækst",
+      "Kun bagefter",
+      "Aldrig"
+    ],
+    "correct": 1,
+    "explanation": "Udfordringer kan give værdifulde lærdomme, som man kan være taknemmelig for."
+  },
+  {
+    "question": "Hvad er taknemmelighed før måltider?",
+    "options": [
+      "En tradition",
+      "At sætte pris på maden du har",
+      "Bare religiøst",
+      "Spild af tid"
+    ],
+    "correct": 1,
+    "explanation": "At være taknemmelig før måltider er en god måde at praktisere daglig taknemmelighed."
+  },
+  {
+    "question": "Hvordan kan taknemmelighed hjælpe med vrede?",
+    "options": [
+      "Det hjælper ikke",
+      "Det kan give et andet perspektiv",
+      "Det undertrykker vrede",
+      "Kun midlertidigt"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed kan hjælpe med at se situationen fra et bredere perspektiv."
+  },
+  {
+    "question": "Hvad er en taknemmelighedspartner?",
+    "options": [
+      "En romantisk partner",
+      "Nogen du deler taknemmelighed med",
+      "En terapeut",
+      "En kollega"
+    ],
+    "correct": 1,
+    "explanation": "En taknemmelighedspartner er en, du regelmæssigt deler taknemmelighedsoplevelser med."
+  },
+  {
+    "question": "Kan taknemmelighed hjælpe med selvkritik?",
+    "options": [
+      "Nej",
+      "Ja, ved at fokusere på styrker",
+      "Det forstærker kritik",
+      "Kun for nogle"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed for egne styrker kan modvirke overdreven selvkritik."
+  },
+  {
+    "question": "Hvad er aftentaknemmelighed?",
+    "options": [
+      "At være taknemmelig om aftenen",
+      "At reflektere over dagens gode ting",
+      "En fest",
+      "En tradition"
+    ],
+    "correct": 1,
+    "explanation": "Aftentaknemmelighed er at afslutte dagen med at tænke på, hvad du er taknemmelig for."
+  },
+  {
+    "question": "Hvorfor er små ting vigtige i taknemmelighed?",
+    "options": [
+      "De er ikke vigtige",
+      "Små ting udgør det meste af livet",
+      "Kun store ting tæller",
+      "Det er overfladisk"
+    ],
+    "correct": 1,
+    "explanation": "De små hverdagslige ting udgør det meste af livet og fortjener værdsættelse."
+  },
+  {
+    "question": "Kan taknemmelighed styrke optimisme?",
+    "options": [
+      "Nej",
+      "Ja, det giver et mere positivt syn",
+      "Det er naivt",
+      "Kun for optimister"
+    ],
+    "correct": 1,
+    "explanation": "Regelmæssig taknemmelighedspraksis kan styrke en mere optimistisk livsholdning."
+  },
+  {
+    "question": "Hvad er taknemmelighed for kroppen?",
+    "options": [
+      "At være tilfreds med udseendet",
+      "At sætte pris på kroppens funktioner",
+      "Træning",
+      "Diæt"
+    ],
+    "correct": 1,
+    "explanation": "At være taknemmelig for, hvad kroppen kan gøre, kan forbedre kropsopfattelsen."
+  },
+  {
+    "question": "Hvordan kan taknemmelighed hjælpe i konflikter?",
+    "options": [
+      "Det hjælper ikke",
+      "Det kan give perspektiv på det positive i forholdet",
+      "Det undgår konflikten",
+      "Kun bagefter"
+    ],
+    "correct": 1,
+    "explanation": "At huske det positive kan hjælpe med at navigere konflikter mere konstruktivt."
+  },
+  {
+    "question": "Kan taknemmelighed være en vane?",
+    "options": [
+      "Nej",
+      "Ja, med regelmæssig praksis",
+      "Det er for svært",
+      "Kun for nogle"
+    ],
+    "correct": 1,
+    "explanation": "Som alle vaner kan taknemmelighed styrkes gennem regelmæssig praksis."
+  },
+  {
+    "question": "Hvad er taknemmelighedsritualer?",
+    "options": [
+      "Religiøse ritualer",
+      "Regelmæssige praksisser for taknemmelighed",
+      "Specielle lejligheder",
+      "Familiefester"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighedsritualer er vaner, du udfører regelmæssigt for at dyrke taknemmelighed."
+  },
+  {
+    "question": "Hvordan påvirker taknemmelighed kreativitet?",
+    "options": [
+      "Ingen effekt",
+      "Positivt sind kan fremme kreativitet",
+      "Det hæmmer kreativitet",
+      "Kun for kunstnere"
+    ],
+    "correct": 1,
+    "explanation": "Et positivt sind fra taknemmelighed kan åbne for mere kreativ tænkning."
+  },
+  {
+    "question": "Kan taknemmelighed deles i grupper?",
+    "options": [
+      "Nej",
+      "Ja, det forstærker oplevelsen",
+      "Det er pinligt",
+      "Kun i terapi"
+    ],
+    "correct": 1,
+    "explanation": "At dele taknemmelighed i grupper kan skabe fællesskab og forstærke positive følelser."
+  },
+  {
+    "question": "Hvad er taknemmelighed for naturen?",
+    "options": [
+      "Miljøaktivisme",
+      "At sætte pris på naturens skønhed",
+      "Kun for friluftsfolk",
+      "Det er for romantisk"
+    ],
+    "correct": 1,
+    "explanation": "At være taknemmelig for naturen kan øge velvære og miljøbevidsthed."
+  },
+  {
+    "question": "Hvorfor kan taknemmelighed føles svært?",
+    "options": [
+      "Det er ikke svært",
+      "Negative tanker kan dominere",
+      "Det er falsk",
+      "Kun for negative"
+    ],
+    "correct": 1,
+    "explanation": "Hjernen har en tendens til at fokusere på det negative, så taknemmelighed kræver øvelse."
+  },
+  {
+    "question": "Kan taknemmelighed hjælpe med sorg?",
+    "options": [
+      "Nej",
+      "Ja, ved at værdsætte minder",
+      "Det er respektløst",
+      "Kun bagefter"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed for minder og tid sammen kan være en del af sorgprocessen."
+  },
+  {
+    "question": "Hvad er taknemmelighed for øjeblikket?",
+    "options": [
+      "At være utålmodig",
+      "At sætte pris på nutiden",
+      "At glemme fortiden",
+      "Kun meditation"
+    ],
+    "correct": 1,
+    "explanation": "At være taknemmelig for øjeblikket handler om at værdsætte det, der sker lige nu."
+  },
+  {
+    "question": "Hvordan kan taknemmelighed hjælpe med bekymring?",
+    "options": [
+      "Det hjælper ikke",
+      "Det kan flytte fokus til nutiden",
+      "Det ignorerer bekymringer",
+      "Kun for rolige"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed kan hjælpe med at bringe opmærksomheden tilbage til det positive i nutiden."
+  },
+  {
+    "question": "Kan taknemmelighed læres?",
+    "options": [
+      "Nej, det er medfødt",
+      "Ja, det er en færdighed",
+      "Kun som barn",
+      "Det er for sent"
+    ],
+    "correct": 1,
+    "explanation": "Taknemmelighed er en færdighed, der kan udvikles og styrkes gennem praksis."
+  },
+  {
+    "question": "Hvad er den bedste tid for taknemmelighed?",
+    "options": [
+      "Kun om morgenen",
+      "Når som helst der passer dig",
+      "Kun om aftenen",
+      "Det er ikke vigtigt"
+    ],
+    "correct": 1,
+    "explanation": "Den bedste tid er den, der fungerer for dig og din rutine."
+  }
+]

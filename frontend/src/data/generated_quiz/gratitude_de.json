@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Was ist Dankbarkeit?",
+    "options": [
+      "So tun, als ob alles gut ist",
+      "Das Gute im Leben schätzen",
+      "Probleme ignorieren",
+      "Höflich sein"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit bedeutet, aktiv das Positive wahrzunehmen und zu schätzen."
+  },
+  {
+    "question": "Wie beeinflusst Dankbarkeit das Gehirn?",
+    "options": [
+      "Keine Wirkung",
+      "Freisetzung von Wohlfühlhormonen",
+      "Macht müde",
+      "Reduziert Gehirnaktivität"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit aktiviert das Belohnungszentrum und setzt Wohlfühlhormone frei."
+  },
+  {
+    "question": "Was ist ein Dankbarkeitstagebuch?",
+    "options": [
+      "Ein normales Tagebuch",
+      "Ein Protokoll der Dinge, für die man dankbar ist",
+      "Eine Wunschliste",
+      "Ein Beschwerdebuch"
+    ],
+    "correct": 1,
+    "explanation": "Ein Dankbarkeitstagebuch ist eine tägliche Praxis, Dinge aufzuschreiben, für die man dankbar ist."
+  },
+  {
+    "question": "Wie oft sollte man Dankbarkeit üben?",
+    "options": [
+      "Nur an Geburtstagen",
+      "Regelmäßig, am besten täglich",
+      "Einmal im Jahr",
+      "Nur wenn alles gut ist"
+    ],
+    "correct": 1,
+    "explanation": "Regelmäßige Praxis hat die beste Wirkung auf Wohlbefinden und Lebensqualität."
+  },
+  {
+    "question": "Kann Dankbarkeit den Schlaf verbessern?",
+    "options": [
+      "Nein",
+      "Ja, es kann den Geist vor dem Schlafengehen beruhigen",
+      "Nur manchmal",
+      "Es hält wach"
+    ],
+    "correct": 1,
+    "explanation": "Studien zeigen, dass Dankbarkeit vor dem Schlafengehen die Schlafqualität verbessern kann."
+  },
+  {
+    "question": "Ist es möglich, in schwierigen Zeiten dankbar zu sein?",
+    "options": [
+      "Nein",
+      "Ja, für die kleinen Dinge",
+      "Nur für positive Dinge",
+      "Es ist unecht"
+    ],
+    "correct": 1,
+    "explanation": "Selbst in schwierigen Zeiten kann man kleine Dinge finden, für die man dankbar ist."
+  },
+  {
+    "question": "Wie beeinflusst Dankbarkeit Beziehungen?",
+    "options": [
+      "Keine Wirkung",
+      "Es stärkt Bindungen und erhöht die Zufriedenheit",
+      "Es macht abhängig",
+      "Es schwächt Beziehungen"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit auszudrücken stärkt Beziehungen und erhöht die gegenseitige Zufriedenheit."
+  },
+  {
+    "question": "Was ist eine einfache Dankbarkeitsübung?",
+    "options": [
+      "Weniger klagen",
+      "Drei Dinge auflisten, für die man dankbar ist",
+      "An das denken, was fehlt",
+      "Sich mit anderen vergleichen"
+    ],
+    "correct": 1,
+    "explanation": "Eine einfache Übung ist, täglich drei Dinge zu notieren, für die man dankbar ist."
+  },
+  {
+    "question": "Kann Dankbarkeit Stress reduzieren?",
+    "options": [
+      "Nein",
+      "Ja, indem man den Fokus auf das Positive lenkt",
+      "Es erhöht den Stress",
+      "Nur vorübergehend"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit hilft, den Fokus vom Negativen auf das Positive zu lenken."
+  },
+  {
+    "question": "Warum ist es gut, Dankbarkeit gegenüber anderen auszudrücken?",
+    "options": [
+      "Es ist nicht gut",
+      "Es stärkt sowohl den Geber als auch den Empfänger",
+      "Nur für den Empfänger",
+      "Es ist peinlich"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit auszudrücken erhöht das Wohlbefinden für sowohl den Geber als auch den Empfänger."
+  },
+  {
+    "question": "Können Kinder Dankbarkeit lernen?",
+    "options": [
+      "Nein, sie sind zu jung",
+      "Ja, es kann in jedem Alter gelernt werden",
+      "Nur Teenager",
+      "Nur Erwachsene"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit kann von klein auf gelernt und geübt werden."
+  },
+  {
+    "question": "Wie beeinflusst Dankbarkeit die mentale Gesundheit?",
+    "options": [
+      "Keine Wirkung",
+      "Reduziert Angst und Depressionen",
+      "Verschlechtert die mentale Gesundheit",
+      "Nur kurzfristige Wirkung"
+    ],
+    "correct": 1,
+    "explanation": "Forschung zeigt, dass Dankbarkeit Symptome von Angst und Depressionen reduzieren kann."
+  },
+  {
+    "question": "Was bedeutet es, Dinge für selbstverständlich zu halten?",
+    "options": [
+      "Dankbar sein",
+      "Nicht wertschätzen, was man hat",
+      "Zufrieden sein",
+      "Realistisch sein"
+    ],
+    "correct": 1,
+    "explanation": "Dinge für selbstverständlich zu halten, bedeutet, das Gute nicht wahrzunehmen oder zu schätzen."
+  },
+  {
+    "question": "Ist Dankbarkeit dasselbe, wie Probleme zu ignorieren?",
+    "options": [
+      "Ja",
+      "Nein, es geht darum, auch das Positive zu sehen",
+      "Sie sind verwandt",
+      "Nur manchmal"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit bedeutet nicht, Probleme zu ignorieren, sondern auch das Gute anzuerkennen."
+  },
+  {
+    "question": "Kann Dankbarkeit die körperliche Gesundheit verbessern?",
+    "options": [
+      "Nein",
+      "Ja, Forschung zeigt positive Gesundheitseffekte",
+      "Nur mentale Gesundheit",
+      "Es ist ein Mythos"
+    ],
+    "correct": 1,
+    "explanation": "Forschung zeigt, dass Dankbarkeit mit besserem Schlaf und einem stärkeren Immunsystem verbunden ist."
+  },
+  {
+    "question": "Was ist besser: Dankbarkeit denken oder aufschreiben?",
+    "options": [
+      "Nur denken",
+      "Aufschreiben hat stärkere Wirkung",
+      "Sie sind gleich",
+      "Keines wirkt"
+    ],
+    "correct": 1,
+    "explanation": "Forschung zeigt, dass das Aufschreiben von Dankbarkeit eine stärkere positive Wirkung hat."
+  },
+  {
+    "question": "Warum ist es wichtig, mit Dankbarkeit spezifisch zu sein?",
+    "options": [
+      "Es ist nicht wichtig",
+      "Spezifische Dinge schaffen ein stärkeres Gefühl",
+      "Allgemeines ist besser",
+      "Es dauert zu lange"
+    ],
+    "correct": 1,
+    "explanation": "Spezifisch zu sein, hilft dem Gehirn, das Gute wirklich zu fühlen und zu schätzen."
+  },
+  {
+    "question": "Kann Dankbarkeit bei Einsamkeit helfen?",
+    "options": [
+      "Nein",
+      "Ja, es kann positive Verbindungen betonen",
+      "Nur in Gruppen",
+      "Es macht es schlimmer"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit kann helfen, die Verbindungen zu bemerken und zu schätzen, die man hat."
+  },
+  {
+    "question": "Wie kann Dankbarkeit bei Vergleichen helfen?",
+    "options": [
+      "Es hilft nicht",
+      "Indem man sich auf das eigene Leben konzentriert",
+      "Indem man mehr vergleicht",
+      "Indem man andere vermeidet"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit lenkt den Fokus von dem, was andere haben, auf das, was man selbst hat und schätzt."
+  },
+  {
+    "question": "Ist es möglich, gleichzeitig Dankbarkeit und Traurigkeit zu empfinden?",
+    "options": [
+      "Nein",
+      "Ja, Gefühle können nebeneinander existieren",
+      "Man muss wählen",
+      "Nur wenn man verwirrt ist"
+    ],
+    "correct": 1,
+    "explanation": "Es ist völlig natürlich, mehrere Gefühle gleichzeitig zu empfinden – Dankbarkeit schließt Traurigkeit nicht aus."
+  },
+  {
+    "question": "Was ist ein Dankbarkeitsbrief?",
+    "options": [
+      "Eine Beschwerde",
+      "Ein Brief, in dem du Dankbarkeit ausdrückst",
+      "Eine Rechnung",
+      "Eine Einladung"
+    ],
+    "correct": 1,
+    "explanation": "Ein Dankbarkeitsbrief ist ein Schreiben, in dem du deine Dankbarkeit jemandem gegenüber ausdrückst."
+  },
+  {
+    "question": "Kann Dankbarkeit das Immunsystem stärken?",
+    "options": [
+      "Nein",
+      "Ja, durch Stressreduktion",
+      "Nur mit Medikamenten",
+      "Es ist ein Mythos"
+    ],
+    "correct": 1,
+    "explanation": "Forschung deutet darauf hin, dass Dankbarkeit positive Effekte auf das Immunsystem haben kann."
+  },
+  {
+    "question": "Was ist ein Dankbarkeitsglas?",
+    "options": [
+      "Eine Blumenvase",
+      "Ein Glas, in dem man Dankbarkeitsnotizen sammelt",
+      "Eine Sparbüchse",
+      "Eine Dekoration"
+    ],
+    "correct": 1,
+    "explanation": "Ein Dankbarkeitsglas ist eine unterhaltsame Art, Dankbarkeitsnotizen über die Zeit zu sammeln."
+  },
+  {
+    "question": "Warum ist Morgendankbarkeit effektiv?",
+    "options": [
+      "Es ist nicht effektiv",
+      "Es setzt einen positiven Ton für den Tag",
+      "Der Morgen ist nicht wichtig",
+      "Der Abend ist besser"
+    ],
+    "correct": 1,
+    "explanation": "Den Tag mit Dankbarkeit zu beginnen, kann eine positive Perspektive für den Rest des Tages bieten."
+  },
+  {
+    "question": "Kann Dankbarkeit die Entscheidungsfindung beeinflussen?",
+    "options": [
+      "Nein",
+      "Ja, sie kann eine bessere Perspektive bieten",
+      "Es verwirrt",
+      "Nur bei großen Entscheidungen"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit kann helfen, Situationen aus einer ausgeglicheneren Perspektive zu betrachten."
+  },
+  {
+    "question": "Was ist reflektierende Dankbarkeit?",
+    "options": [
+      "In den Spiegel schauen",
+      "An gute Erlebnisse zurückdenken",
+      "Eine spezielle Technik",
+      "Meditation"
+    ],
+    "correct": 1,
+    "explanation": "Reflektierende Dankbarkeit bedeutet, zurückzublicken und Erlebnisse im Laufe der Zeit zu schätzen."
+  },
+  {
+    "question": "Kann Dankbarkeit bei Arbeitsdruck helfen?",
+    "options": [
+      "Nein",
+      "Ja, sie kann Perspektive geben",
+      "Nur zu Hause",
+      "Es ist unprofessionell"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit bei der Arbeit kann die Zufriedenheit steigern und das Stressgefühl reduzieren."
+  },
+  {
+    "question": "Was ist eine Dankbarkeitsmeditation?",
+    "options": [
+      "Normale Meditation",
+      "Meditation, die sich auf das Gute konzentriert",
+      "Eine Gebetsform",
+      "Keine Sache"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeitsmeditation kombiniert Meditation mit der Reflexion über das Gute."
+  },
+  {
+    "question": "Warum ist Dankbarkeit in Familien wichtig?",
+    "options": [
+      "Es ist nicht wichtig",
+      "Es stärkt Familienbande",
+      "Nur für Erwachsene",
+      "Es ist zu feierlich"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit in der Familie auszudrücken, stärkt die Beziehungen und schafft ein positives Umfeld."
+  },
+  {
+    "question": "Kann man für Herausforderungen dankbar sein?",
+    "options": [
+      "Nein, das ist seltsam",
+      "Ja, für Lernen und Wachstum",
+      "Nur im Nachhinein",
+      "Niemals"
+    ],
+    "correct": 1,
+    "explanation": "Herausforderungen können wertvolle Lektionen bieten, für die man dankbar sein kann."
+  },
+  {
+    "question": "Was ist Dankbarkeit vor den Mahlzeiten?",
+    "options": [
+      "Eine Tradition",
+      "Die Wertschätzung für das Essen, das man hat",
+      "Nur religiös",
+      "Zeitverschwendung"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit vor den Mahlzeiten zu zeigen, ist eine gute Möglichkeit, tägliche Dankbarkeit zu praktizieren."
+  },
+  {
+    "question": "Wie kann Dankbarkeit bei Wut helfen?",
+    "options": [
+      "Es hilft nicht",
+      "Es kann eine andere Perspektive bieten",
+      "Es unterdrückt Wut",
+      "Nur vorübergehend"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit kann helfen, die Situation aus einer breiteren Perspektive zu sehen."
+  },
+  {
+    "question": "Was ist ein Dankbarkeitspartner?",
+    "options": [
+      "Ein romantischer Partner",
+      "Jemand, mit dem man Dankbarkeit teilt",
+      "Ein Therapeut",
+      "Ein Kollege"
+    ],
+    "correct": 1,
+    "explanation": "Ein Dankbarkeitspartner ist jemand, mit dem du regelmäßig Dankbarkeitsmomente teilst."
+  },
+  {
+    "question": "Kann Dankbarkeit bei Selbstkritik helfen?",
+    "options": [
+      "Nein",
+      "Ja, indem man sich auf Stärken konzentriert",
+      "Es verstärkt Kritik",
+      "Nur für einige"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit für eigene Stärken kann übermäßige Selbstkritik entgegenwirken."
+  },
+  {
+    "question": "Was ist Abenddankbarkeit?",
+    "options": [
+      "Am Abend dankbar sein",
+      "Über die guten Dinge des Tages nachdenken",
+      "Ein Fest",
+      "Eine Tradition"
+    ],
+    "correct": 1,
+    "explanation": "Abenddankbarkeit bedeutet, den Tag damit abzuschließen, an das zu denken, wofür du dankbar bist."
+  },
+  {
+    "question": "Warum sind kleine Dinge wichtig in der Dankbarkeit?",
+    "options": [
+      "Sie sind nicht wichtig",
+      "Kleine Dinge machen den Großteil des Lebens aus",
+      "Nur große Dinge zählen",
+      "Es ist oberflächlich"
+    ],
+    "correct": 1,
+    "explanation": "Die kleinen alltäglichen Dinge machen den größten Teil des Lebens aus und verdienen Wertschätzung."
+  },
+  {
+    "question": "Kann Dankbarkeit Optimismus stärken?",
+    "options": [
+      "Nein",
+      "Ja, es bietet eine positivere Sichtweise",
+      "Es ist naiv",
+      "Nur für Optimisten"
+    ],
+    "correct": 1,
+    "explanation": "Regelmäßige Dankbarkeitspraxis kann eine optimistischere Lebenseinstellung stärken."
+  },
+  {
+    "question": "Was ist Körperdankbarkeit?",
+    "options": [
+      "Mit dem Aussehen zufrieden sein",
+      "Die Funktion des Körpers schätzen",
+      "Training",
+      "Diät"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit dafür, was der Körper leisten kann, kann das Körperbild verbessern."
+  },
+  {
+    "question": "Wie kann Dankbarkeit bei Konflikten helfen?",
+    "options": [
+      "Es hilft nicht",
+      "Es kann Perspektive auf das Positive in der Beziehung geben",
+      "Es vermeidet den Konflikt",
+      "Nur danach"
+    ],
+    "correct": 1,
+    "explanation": "Sich an das Positive zu erinnern, kann helfen, Konflikte konstruktiver zu bewältigen."
+  },
+  {
+    "question": "Kann Dankbarkeit eine Gewohnheit sein?",
+    "options": [
+      "Nein",
+      "Ja, mit regelmäßiger Praxis",
+      "Es ist zu schwierig",
+      "Nur für einige"
+    ],
+    "correct": 1,
+    "explanation": "Wie alle Gewohnheiten kann Dankbarkeit durch regelmäßige Praxis gestärkt werden."
+  },
+  {
+    "question": "Was sind Dankbarkeitsrituale?",
+    "options": [
+      "Religiöse Rituale",
+      "Regelmäßige Praktiken für Dankbarkeit",
+      "Besondere Anlässe",
+      "Familienfeste"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeitsrituale sind Gewohnheiten, die du regelmäßig praktizierst, um Dankbarkeit zu pflegen."
+  },
+  {
+    "question": "Wie beeinflusst Dankbarkeit die Kreativität?",
+    "options": [
+      "Keine Wirkung",
+      "Ein positiver Geist kann Kreativität fördern",
+      "Es hemmt Kreativität",
+      "Nur für Künstler"
+    ],
+    "correct": 1,
+    "explanation": "Ein positiver Geist durch Dankbarkeit kann das kreative Denken öffnen."
+  },
+  {
+    "question": "Kann Dankbarkeit in Gruppen geteilt werden?",
+    "options": [
+      "Nein",
+      "Ja, es verstärkt die Erfahrung",
+      "Es ist peinlich",
+      "Nur in der Therapie"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit in der Gruppe zu teilen, kann Gemeinschaft erzeugen und positive Gefühle verstärken."
+  },
+  {
+    "question": "Was ist Dankbarkeit für die Natur?",
+    "options": [
+      "Umweltschutz",
+      "Die Schönheit der Natur zu schätzen",
+      "Nur für Naturliebhaber",
+      "Es ist zu romantisch"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit für die Natur kann das Wohlbefinden und das Umweltbewusstsein steigern."
+  },
+  {
+    "question": "Warum kann Dankbarkeit schwierig erscheinen?",
+    "options": [
+      "Es ist nicht schwierig",
+      "Negative Gedanken können dominieren",
+      "Es ist unecht",
+      "Nur für Negative"
+    ],
+    "correct": 1,
+    "explanation": "Das Gehirn tendiert dazu, sich auf das Negative zu konzentrieren, daher erfordert Dankbarkeit Übung."
+  },
+  {
+    "question": "Kann Dankbarkeit bei Trauer helfen?",
+    "options": [
+      "Nein",
+      "Ja, indem man Erinnerungen wertschätzt",
+      "Es ist respektlos",
+      "Nur im Nachhinein"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit für Erinnerungen und gemeinsame Zeit kann Teil des Trauerprozesses sein."
+  },
+  {
+    "question": "Was ist Dankbarkeit für den Moment?",
+    "options": [
+      "Ungeduldig sein",
+      "Die Gegenwart zu schätzen",
+      "Die Vergangenheit vergessen",
+      "Nur Meditation"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit für den Moment bedeutet, das zu schätzen, was gerade passiert."
+  },
+  {
+    "question": "Wie kann Dankbarkeit bei Sorgen helfen?",
+    "options": [
+      "Es hilft nicht",
+      "Es kann den Fokus auf die Gegenwart verschieben",
+      "Es ignoriert Sorgen",
+      "Nur für Ruhige"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit kann helfen, die Aufmerksamkeit zurück auf das Positive in der Gegenwart zu bringen."
+  },
+  {
+    "question": "Kann Dankbarkeit gelehrt werden?",
+    "options": [
+      "Nein, es ist angeboren",
+      "Ja, es ist eine Fähigkeit",
+      "Nur als Kind",
+      "Es ist zu spät"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeit ist eine Fähigkeit, die durch Übung entwickelt und gestärkt werden kann."
+  },
+  {
+    "question": "Was ist die beste Zeit für Dankbarkeit?",
+    "options": [
+      "Nur am Morgen",
+      "Wann immer es für dich passt",
+      "Nur am Abend",
+      "Es ist nicht wichtig"
+    ],
+    "correct": 1,
+    "explanation": "Die beste Zeit ist die, die für dich und deine Routine funktioniert."
+  }
+]

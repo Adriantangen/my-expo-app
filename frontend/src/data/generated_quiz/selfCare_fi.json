@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Mitä itsestä huolehtiminen tarkoittaa?",
+    "options": [
+      "Itsekkyyttä",
+      "Oman terveyden parantamista omia tarpeita huomioimalla",
+      "Muiden sivuuttamista",
+      "Kylpylähoitoa"
+    ],
+    "correct": 1,
+    "explanation": "Itsestä huolehtiminen tarkoittaa fyysisten, henkisten ja emotionaalisten tarpeiden huomioimista."
+  },
+  {
+    "question": "Onko itsestä huolehtiminen itsekästä?",
+    "options": [
+      "Kyllä, aina",
+      "Ei, se on välttämätöntä hyvälle toiminnalle",
+      "Vain joskus",
+      "Riippuu tilanteesta"
+    ],
+    "correct": 1,
+    "explanation": "Itsestä huolehtiminen on tarpeellista, jotta sinulla on energiaa ja kykyä huolehtia myös muista."
+  },
+  {
+    "question": "Mikä on esimerkki fyysisestä itsestä huolehtimisesta?",
+    "options": [
+      "Ylitöitä tekeminen",
+      "Riittävä uni",
+      "Sähköpostin tarkistaminen",
+      "Uutisten katselu"
+    ],
+    "correct": 1,
+    "explanation": "Uni on perusta fyysiselle itsestä huolehtimiselle ja vaikuttaa koko kehoon."
+  },
+  {
+    "question": "Mitä on emotionaalinen itsestä huolehtiminen?",
+    "options": [
+      "Tunnetilojen tukahduttamista",
+      "Tunteiden tunnistamista ja käsittelyä",
+      "Tunnetilojen sivuuttamista",
+      "Aina iloinen olemista"
+    ],
+    "correct": 1,
+    "explanation": "Emotionaalinen itsestä huolehtiminen tarkoittaa tunteiden käsittelyyn ja ymmärtämiseen panostamista."
+  },
+  {
+    "question": "Miksi rajat ovat tärkeitä itsestä huolehtimiselle?",
+    "options": [
+      "Ne eivät ole tärkeitä",
+      "Ne suojaavat aikaa ja energiaa",
+      "Ne tekevät epäsuosituksi",
+      "Ne ovat itsekkäitä"
+    ],
+    "correct": 1,
+    "explanation": "Terveet rajat suojaavat aikaasi ja energiaasi, jotta voit pitää huolta itsestäsi."
+  },
+  {
+    "question": "Mitä on henkinen itsestä huolehtiminen?",
+    "options": [
+      "Ei koskaan ajatteleminen",
+      "Aivoja stimuloivat ja lepuuttavat aktiviteetit",
+      "Jatkuva työnteko",
+      "Haasteiden välttely"
+    ],
+    "correct": 1,
+    "explanation": "Henkinen itsestä huolehtiminen tarkoittaa toimintaa, joka sekä haastaa että antaa aivoille lepoa."
+  },
+  {
+    "question": "Miten luonto voi olla osa itsestä huolehtimista?",
+    "options": [
+      "Ei voi olla",
+      "Aika luonnossa vähentää stressiä",
+      "Vain joillekin",
+      "Luonto on vaarallista"
+    ],
+    "correct": 1,
+    "explanation": "Tutkimusten mukaan aika luonnossa vähentää stressiä ja parantaa mielialaa."
+  },
+  {
+    "question": "Onko itsestä huolehtimista sanoa ei?",
+    "options": [
+      "Ei, se on epäkohteliasta",
+      "Kyllä, se suojelee rajojasi",
+      "Vain vieraille",
+      "Ei koskaan"
+    ],
+    "correct": 1,
+    "explanation": "Ei sanominen tarpeen tullen on olennainen osa itsestä huolehtimista."
+  },
+  {
+    "question": "Mitä on sosiaalinen itsestä huolehtiminen?",
+    "options": [
+      "Aina yksin oleminen",
+      "Energiaa tuovien suhteiden ylläpito",
+      "Mahdollisimman monen ystävän hankkiminen",
+      "Kaikkien kanssa oleminen"
+    ],
+    "correct": 1,
+    "explanation": "Sosiaalinen itsestä huolehtiminen tarkoittaa merkityksellisiä ihmissuhteita, jotka tukevat sinua."
+  },
+  {
+    "question": "Miksi rutiinit ovat tärkeitä itsestä huolehtimiselle?",
+    "options": [
+      "Ne ovat tylsiä",
+      "Ne luovat rakennetta ja ennakoitavuutta",
+      "Ne rajoittavat vapautta",
+      "Ne ovat tarpeettomia"
+    ],
+    "correct": 1,
+    "explanation": "Rutiinit luovat rakenteen, joka helpottaa itsestä huolehtimisen sisällyttämistä arkeen."
+  },
+  {
+    "question": "Mitä on hengellinen itsestä huolehtiminen?",
+    "options": [
+      "Vain uskonto",
+      "Toimintaa, joka tuo merkitystä ja tarkoitusta",
+      "Pelkästään meditaatio",
+      "Ei ole olemassa"
+    ],
+    "correct": 1,
+    "explanation": "Hengellinen itsestä huolehtiminen tarkoittaa yhteyden löytämistä siihen, mikä tuo sinulle merkitystä ja tarkoitusta."
+  },
+  {
+    "question": "Miten ruokavalio vaikuttaa itsestä huolehtimiseen?",
+    "options": [
+      "Se ei vaikuta",
+      "Ravinteikas ruoka tukee kehoa ja mieltä",
+      "Vain painoa",
+      "Ruoka ei ole tärkeää"
+    ],
+    "correct": 1,
+    "explanation": "Syömisesi vaikuttaa energiatasoihin, mielialaan ja yleiseen terveyteen."
+  },
+  {
+    "question": "Onko lepo itsestä huolehtimista?",
+    "options": [
+      "Ei, se on laiskuutta",
+      "Kyllä, keho ja mieli tarvitsevat lepoa",
+      "Vain kun olet sairas",
+      "Lepo on yliarvostettua"
+    ],
+    "correct": 1,
+    "explanation": "Lepo on välttämätöntä, jotta keho ja mieli toimivat. optimaalisti"
+  },
+  {
+    "question": "Mitä tarkoittaa kehon kuunteleminen?",
+    "options": [
+      "Signaalien sivuuttamista",
+      "Kehon tarpeiden huomioimista",
+      "Vain kun olet sairas",
+      "Se ei ole mahdollista"
+    ],
+    "correct": 1,
+    "explanation": "Kehon kuunteleminen tarkoittaa huomion kiinnittämistä nälän, väsymyksen jne. signaaleihin."
+  },
+  {
+    "question": "Miksi harrastukset ovat tärkeitä itsestä huolehtimiselle?",
+    "options": [
+      "Ne ovat ajanhaaskausta",
+      "Ne tuovat iloa ja rentoutusta",
+      "Vain lapsille",
+      "Ne ovat tuottavia"
+    ],
+    "correct": 1,
+    "explanation": "Harrastukset tuovat iloa, luovaa ilmaisua ja mentaalista rentoutusta."
+  },
+  {
+    "question": "Voiko itsestä huolehtiminen olla ilmaista?",
+    "options": [
+      "Ei, se maksaa aina",
+      "Kyllä, monet toiminnot ovat ilmaisia",
+      "Vain huonot asiat",
+      "Suurin osa maksaa"
+    ],
+    "correct": 1,
+    "explanation": "Monet itsestä huolehtimisen muodot ovat ilmaisia: kävelyt, hengitys, uni, aika ystävien kanssa."
+  },
+  {
+    "question": "Mikä on merkki siitä, että tarvitset enemmän itsestä huolehtimista?",
+    "options": [
+      "Paljon energiaa",
+      "Jatkuva uupumus tai ärtyneisyys",
+      "Hyvä mieli",
+      "Tuottavuus"
+    ],
+    "correct": 1,
+    "explanation": "Uupumus ja ärtyneisyys voivat olla merkkejä siitä, että laiminlyöt itsestä huolehtimista."
+  },
+  {
+    "question": "Miten päiväkirjan pito voi olla itsestä huolehtimista?",
+    "options": [
+      "Se ei voi",
+      "Se auttaa ajatusten ja tunteiden käsittelyssä",
+      "Vain kirjailijoille",
+      "Se on tylsää"
+    ],
+    "correct": 1,
+    "explanation": "Päiväkirjan pito antaa tilaa pohdiskelulle ja kokemusten käsittelylle."
+  },
+  {
+    "question": "Onko tärkeää suunnitella itsestä huolehtimista?",
+    "options": [
+      "Ei, se tapahtuu luonnollisesti",
+      "Kyllä, muuten se jää huomiotta",
+      "Vain kiireisille",
+      "Suunnittelu on stressaavaa"
+    ],
+    "correct": 1,
+    "explanation": "Itsestä huolehtimisen suunnittelu varmistaa, että se todella tulee etusijalle."
+  },
+  {
+    "question": "Mitä on ammatillinen itsestä huolehtiminen?",
+    "options": [
+      "Tehdä enemmän töitä",
+      "Asettaa rajat työssä ja välttää loppuunpalamista",
+      "Olla aina tavoitettavissa",
+      "Stressin sivuuttaminen"
+    ],
+    "correct": 1,
+    "explanation": "Ammatillinen itsestä huolehtiminen tarkoittaa terveiden työrajojen asettamista ja loppuun palamisen ehkäisyä."
+  },
+  {
+    "question": "Mitä on luova itsestä huolehtiminen?",
+    "options": [
+      "Taiteilijana oleminen",
+      "Toimintaa, joka antaa sinun ilmaista itseäsi luovasti",
+      "Vain lapsille",
+      "Kodin sisustaminen"
+    ],
+    "correct": 1,
+    "explanation": "Luova itsestä huolehtiminen tarkoittaa osallistumista toimintoihin, jotka edistävät luovaa ilmaisua."
+  },
+  {
+    "question": "Miten musiikki voi olla itsestä huolehtimista?",
+    "options": [
+      "Se ei voi",
+      "Kuunteleminen tai soittaminen voi säädellä mielialaa",
+      "Vain klassinen musiikki",
+      "Vain kovaääninen musiikki"
+    ],
+    "correct": 1,
+    "explanation": "Musiikki voi säädellä tunteita, vähentää stressiä ja lisätä hyvinvointia."
+  },
+  {
+    "question": "Mitä on taloudellinen itsestä huolehtiminen?",
+    "options": [
+      "Käyttää paljon rahaa",
+      "Ottaa talouden hallintaan vähemmän stressiä varten",
+      "Ei koskaan käyttää rahaa",
+      "Vain rikkaille"
+    ],
+    "correct": 1,
+    "explanation": "Taloudellinen itsestä huolehtiminen tarkoittaa rahatilanteen hallinnassa pitämistä stressin vähentämiseksi."
+  },
+  {
+    "question": "Miksi on tärkeää pyytää apua?",
+    "options": [
+      "Se on heikkoutta",
+      "Avun pyytäminen on itsestä huolehtimista",
+      "Vain kriiseissä",
+      "Se on nolostuttavaa"
+    ],
+    "correct": 1,
+    "explanation": "Avun pyytäminen, kun sitä tarvitset, on tärkeä osa itsestä huolehtimista."
+  },
+  {
+    "question": "Mitä on digitaalinen detox?",
+    "options": [
+      "Puhelimen korjaaminen",
+      "Tauko ruuduista ja teknologiasta",
+      "Sovellusten poistaminen",
+      "Laitteiden päivittäminen"
+    ],
+    "correct": 1,
+    "explanation": "Digitaalinen detox on tietoinen tauko teknologiasta mielen lepuuttamiseksi."
+  },
+  {
+    "question": "Miten ystävyyssuhteet vaikuttavat itsestä huolehtimiseen?",
+    "options": [
+      "Ei vaikutusta",
+      "Hyvät ystävyyssuhteet tukevat mielenterveyttä",
+      "Ystävyyssuhteet ovat vain sosiaalisia",
+      "Ne vievät liikaa aikaa"
+    ],
+    "correct": 1,
+    "explanation": "Merkitykselliset ystävyyssuhteet ovat tärkeitä emotionaaliselle tuelle ja hyvinvoinnille."
+  },
+  {
+    "question": "Mikä ero on levon ja unen välillä?",
+    "options": [
+      "Ne ovat sama asia",
+      "Lepo on tietoista rentoutumista, uni on tiedotonta",
+      "Uni on parempaa",
+      "Lepo on laiskuutta"
+    ],
+    "correct": 1,
+    "explanation": "Lepo on tietoista rentoutumista hereillä ollessa ja sekin on tärkeää keholle ja mielelle."
+  },
+  {
+    "question": "Voivatko hengitysharjoitukset olla itsestä huolehtimista?",
+    "options": [
+      "Ei",
+      "Kyllä, ne voivat rauhoittaa hermostoa",
+      "Vain meditaation aikana",
+      "Niillä ei ole vaikutusta"
+    ],
+    "correct": 1,
+    "explanation": "Hengitysharjoitukset ovat yksinkertainen ja tehokas itsestä huolehtimisen muoto, joka on saatavilla kaikkialla."
+  },
+  {
+    "question": "Mitä tarkoittaa itsensä rakastaminen?",
+    "options": [
+      "Narsismia",
+      "Itsensä kohtelua ystävällisesti ja hyväksyvästi",
+      "Itsekkyyttä",
+      "Aina edelle asettumista"
+    ],
+    "correct": 1,
+    "explanation": "Itsensä rakastaminen tarkoittaa itsensä hyväksymistä ja ystävällisyyttä, mukaan lukien virheet."
+  },
+  {
+    "question": "Miksi säännölliset tauot ovat tärkeitä?",
+    "options": [
+      "Ne ovat ajanhaaskausta",
+      "Ne estävät loppuunpalamisen ja lisäävät tuottavuutta",
+      "Vain laiskoille",
+      "Ne rikkovat flow-tilan"
+    ],
+    "correct": 1,
+    "explanation": "Säännölliset tauot antavat aivoille lepoa ja voivat oikeasti lisätä tuottavuutta."
+  },
+  {
+    "question": "Mikä on itsestä huolehtimislista?",
+    "options": [
+      "Harjoitteluohjelma",
+      "Suunnitelma kuinka huolehdit itsestäsi",
+      "Dieetti",
+      "Hoitosuunnitelma"
+    ],
+    "correct": 1,
+    "explanation": "Itsestä huolehtimislista on henkilökohtainen suunnitelma erilaisiin itsestä huolehtimisen muotoihin."
+  },
+  {
+    "question": "Voiko itsestä huolehtiminen näyttää erilaiselta jokaiselle?",
+    "options": [
+      "Ei, se on samanlaista kaikille",
+      "Kyllä, se on yksilöllistä",
+      "Vain joillakin",
+      "On olemassa vahvistettuja sääntöjä"
+    ],
+    "correct": 1,
+    "explanation": "Itsestä huolehtiminen on henkilökohtaista ja voi näyttää eri tavalla eri ihmisillä."
+  },
+  {
+    "question": "Mitä on myötätunto itseä kohtaan?",
+    "options": [
+      "Itsesääli",
+      "Ystävällisyyttä itseä kohtaan vaikeina aikoina",
+      "Kaiken anteeksi antaminen",
+      "Vastuun välttäminen"
+    ],
+    "correct": 1,
+    "explanation": "Myötätunto itseä kohtaan tarkoittaa sitä, että kohtelet itseäsi ystävällisesti, erityisesti kun asiat ovat vaikeita."
+  },
+  {
+    "question": "Miten liikkuminen voi olla itsestä huolehtimista?",
+    "options": [
+      "Vain kova treeni lasketaan",
+      "Kaikki liikkuminen, josta tulee hyvä olo, on itsestä huolehtimista",
+      "Liikunta on velvollisuus",
+      "Vain urheilullisille"
+    ],
+    "correct": 1,
+    "explanation": "Liikkuminen, joka tuntuu hyvältä kehollesi, on arvokasta itsestä huolehtimista."
+  },
+  {
+    "question": "Mikä on aamurutiini?",
+    "options": [
+      "Nukkua myöhään",
+      "Tietoiset aamurutiinit, jotka luovat päivän tunnelman",
+      "Vain aamuihmisille",
+      "Tarkistaa puhelin ensin"
+    ],
+    "correct": 1,
+    "explanation": "Hyvä aamurutiini voi antaa positiivisen alun päivälle."
+  },
+  {
+    "question": "Voiko terapia olla itsestä huolehtimista?",
+    "options": [
+      "Ei, se on hoitoa",
+      "Kyllä, avun hakeminen on itsestä huolehtimista",
+      "Vain sairaiden",
+      "Se on liian kallista"
+    ],
+    "correct": 1,
+    "explanation": "Ammattimaisen avun hakeminen tarvittaessa on tärkeä itsestä huolehtimisen muoto."
+  },
+  {
+    "question": "Mitä on tietoinen liikkuminen?",
+    "options": [
+      "Nopea liike",
+      "Liikkumista tietoisella keskittymisellä",
+      "Vain jooga",
+      "Hiljaisuus"
+    ],
+    "correct": 1,
+    "explanation": "Tietoinen liikkuminen on kehon ja hengityksen tiedostavaa huomioimista liikkeessä."
+  },
+  {
+    "question": "Miksi kiitollisuus on osa itsestä huolehtimista?",
+    "options": [
+      "Ei ole",
+      "Se parantaa mielialaa ja näkökulmaa",
+      "Vain positiivisille",
+      "Se on naivia"
+    ],
+    "correct": 1,
+    "explanation": "Kiitollisuusharjoitukset tukevat mielenterveyttä ja ovat emotionaalista itsestä huolehtimista."
+  },
+  {
+    "question": "Mikä on iltarutiini?",
+    "options": [
+      "Myöhään työskenteleminen",
+      "Tietoiset iltarutiinit paremman unen edistämiseksi",
+      "Television katsominen keskiyöhön",
+      "Sähköpostin tarkistaminen"
+    ],
+    "correct": 1,
+    "explanation": "Hyvät iltarutiinit valmistavat kehon ja mielen lepoon ja hyvään uneen."
+  },
+  {
+    "question": "Voiko lukeminen olla itsestä huolehtimista?",
+    "options": [
+      "Vain itseapuoppaiden lukeminen",
+      "Kyllä, lukeminen tarjoaa henkistä virikettä ja lepoa",
+      "Lukeminen on tylsää",
+      "Vain opiskelijoille"
+    ],
+    "correct": 1,
+    "explanation": "Lukeminen voi olla sekä stimuloivaa että rentouttavaa, ja se on arvokasta itsestä huolehtimista."
+  },
+  {
+    "question": "Mitä ovat kylpy- tai suihkurituaalit?",
+    "options": [
+      "Vain hygieniaa",
+      "Tietoisia rituaaleja rentoutumista ja huolenpitoa varten",
+      "Ajanhukkaa",
+      "Vain luksusta varten"
+    ],
+    "correct": 1,
+    "explanation": "Kylpemisen/suihkussa käymisen tekeminen tietoiseksi rituaaliksi voi olla rentouttavaa ja ravitsevaa."
+  },
+  {
+    "question": "Miten aromaterapia voi olla itsestä huolehtimista?",
+    "options": [
+      "Ei voi",
+      "Tuoksut voivat vaikuttaa mielialaan ja hyvinvointiin",
+      "Vain plaseboa",
+      "Vain joillekin"
+    ],
+    "correct": 1,
+    "explanation": "Aromaterapia voi vaikuttaa mielialaan ja stressitasoon hajuaistin kautta."
+  },
+  {
+    "question": "Mitä on rajojen asettaminen itsestä huolehtimisena?",
+    "options": [
+      "Olla hankala",
+      "Suojata omaa aikaa ja energiaa",
+      "Välttää kaikkia",
+      "Olla itsekäs"
+    ],
+    "correct": 1,
+    "explanation": "Rajojen asettaminen suojaa omia resurssejasi ja on tärkeää itsestä huolehtimista."
+  },
+  {
+    "question": "Voiko hiljaisuus olla itsestä huolehtimista?",
+    "options": [
+      "Ei, se on tylsää",
+      "Kyllä, hiljaisuus antaa aivoille lepoa",
+      "Vain introverteille",
+      "Se on vaikeaa"
+    ],
+    "correct": 1,
+    "explanation": "Hiljaisuuden hetket antavat aivoille mahdollisuuden levätä ja prosessoida."
+  },
+  {
+    "question": "Mikä on itsensä tarkistaminen?",
+    "options": [
+      "Painon tarkistaminen",
+      "Säännöllinen omien tunteiden ja tarpeiden tarkistaminen",
+      "Lääkärillä käyminen",
+      "Toisilta kysyminen"
+    ],
+    "correct": 1,
+    "explanation": "Itsensä tarkistaminen tarkoittaa pysähtymistä ja kysymistä itseltäsi, miten oikeasti voit."
+  },
+  {
+    "question": "Miksi on tärkeää juhlia pieniä voittoja?",
+    "options": [
+      "Se on lapsellista",
+      "Se rakentaa positiivista itsetuntoa",
+      "Vain suuret voitot merkitsevät",
+      "Se on kerskailua"
+    ],
+    "correct": 1,
+    "explanation": "Pienten voittojen tunnustaminen vahvistaa motivaatiota ja itsetuntoa."
+  },
+  {
+    "question": "Voiko siivoaminen olla itsestä huolehtimista?",
+    "options": [
+      "Ei, se on vain siivoamista",
+      "Kyllä, siisti ympäristö voi antaa mielenrauhaa",
+      "Vain järjestelmällisille",
+      "Se vie liikaa aikaa"
+    ],
+    "correct": 1,
+    "explanation": "Siisti ympäristö voi vähentää stressiä ja antaa hallinnan tunteen."
+  },
+  {
+    "question": "Mikä on myötätuntoinen itselle puhuminen?",
+    "options": [
+      "Puhua ääneen",
+      "Puhua itselle ystävällisesti",
+      "Positiivista ajattelua",
+      "Ylpeillä itselle jatkuvasti"
+    ],
+    "correct": 1,
+    "explanation": "Myötätuntoinen itselle puhuminen tarkoittaa itselleen puhumista kuten puhuisit hyvälle ystävälle."
+  },
+  {
+    "question": "Voiko nauru olla itsestä huolehtimista?",
+    "options": [
+      "Ei, se on vain hauskaa",
+      "Kyllä, nauru vapauttaa endorfiineja ja vähentää stressiä",
+      "Vain kun olet iloinen",
+      "Se on epäasiallista"
+    ],
+    "correct": 1,
+    "explanation": "Naurulla on todellisia terveyshyötyjä ja se on itsestä huolehtimisen muoto."
+  }
+]

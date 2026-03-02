@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Cosa sono i confini personali?",
+    "options": [
+      "Muri fisici",
+      "Regole che stabilisci su come gli altri possono trattarti",
+      "Essere scortese",
+      "Evitare tutti"
+    ],
+    "correct": 1,
+    "explanation": "I confini personali sono linee guida che stabilisci per un comportamento accettabile da parte degli altri."
+  },
+  {
+    "question": "Perché sono importanti i confini?",
+    "options": [
+      "Non sono importanti",
+      "Proteggono la tua salute mentale e le tue relazioni",
+      "Ti rendono impopolare",
+      "Creano conflitti"
+    ],
+    "correct": 1,
+    "explanation": "I confini sani ti proteggono e creano relazioni più sane."
+  },
+  {
+    "question": "È egoistico stabilire dei confini?",
+    "options": [
+      "Sì, sempre",
+      "No, è una cura di sé sana",
+      "Solo a volte",
+      "Dipende dal confine"
+    ],
+    "correct": 1,
+    "explanation": "Stabilire dei confini è una forma di rispetto e cura di sé, non egoismo."
+  },
+  {
+    "question": "Qual è un esempio di confine fisico?",
+    "options": [
+      "Condividere tutte le emozioni",
+      "Chiedere di non essere toccato senza consenso",
+      "Dire sempre sì",
+      "Non essere mai solo"
+    ],
+    "correct": 1,
+    "explanation": "I confini fisici riguardano il tuo corpo e il tuo spazio personale."
+  },
+  {
+    "question": "Cosa è un confine emotivo?",
+    "options": [
+      "Non sentire mai nulla",
+      "Proteggerti dall'energia negativa altrui",
+      "Condividere tutto con tutti",
+      "Essere freddo"
+    ],
+    "correct": 1,
+    "explanation": "I confini emotivi ti proteggono dal caricarti delle emozioni altrui."
+  },
+  {
+    "question": "Come si comunicano i confini?",
+    "options": [
+      "Ignorando gli altri",
+      "In modo chiaro e rispettoso",
+      "Arrabbiandosi",
+      "Evitando il confronto"
+    ],
+    "correct": 1,
+    "explanation": "I confini si comunicano al meglio in modo chiaro, calmo e rispettoso."
+  },
+  {
+    "question": "È giusto dire no?",
+    "options": [
+      "No, è scortese",
+      "Sì, è un diritto fondamentale",
+      "Solo agli estranei",
+      "Solo in situazioni di emergenza"
+    ],
+    "correct": 1,
+    "explanation": "Dire no è un diritto fondamentale ed è importante per i confini sani."
+  },
+  {
+    "question": "Cosa può accadere senza confini sani?",
+    "options": [
+      "Relazioni migliori",
+      "Esaurimento e sfruttamento",
+      "Maggior popolarità",
+      "Nessuna conseguenza"
+    ],
+    "correct": 1,
+    "explanation": "Senza confini si rischia esaurimento, stress e di essere sfruttati."
+  },
+  {
+    "question": "Come si fa a sapere se un confine è stato superato?",
+    "options": [
+      "Ti senti a disagio, arrabbiato o sfruttato",
+      "Ti senti felice",
+      "Non noti niente",
+      "Te lo dicono gli altri"
+    ],
+    "correct": 0,
+    "explanation": "Sentimenti come disagio, rabbia o sentirsi sfruttati segnalano che un confine è stato superato."
+  },
+  {
+    "question": "I confini possono cambiare nel tempo?",
+    "options": [
+      "No, sono fissi",
+      "Sì, possono essere adattati in base alle esigenze",
+      "Solo una volta",
+      "Solo in crisi"
+    ],
+    "correct": 1,
+    "explanation": "I confini possono e devono essere adattati man mano che tu e le situazioni cambiate."
+  },
+  {
+    "question": "Cosa è un limite di tempo?",
+    "options": [
+      "Non avere mai tempo",
+      "Stabilire limiti su quanto tempo dedichi alle diverse attività",
+      "Essere sempre occupato",
+      "Lavorare continuamente"
+    ],
+    "correct": 1,
+    "explanation": "I limiti di tempo riguardano la protezione del tuo tempo e la priorità delle cose importanti."
+  },
+  {
+    "question": "Come reagiscono alcuni alle nuove restrizioni?",
+    "options": [
+      "Tutti accettano subito",
+      "Alcuni possono reagire negativamente all'inizio",
+      "Nessuno lo nota",
+      "Tutti sono felici"
+    ],
+    "correct": 1,
+    "explanation": "Le persone abituate a superare i tuoi confini possono reagire negativamente quando li stabilisci."
+  },
+  {
+    "question": "Cosa è un confine digitale?",
+    "options": [
+      "Non usare mai la tecnologia",
+      "Regole per l'uso della tecnologia e la disponibilità",
+      "Essere sempre online",
+      "Bloccare tutti"
+    ],
+    "correct": 1,
+    "explanation": "I confini digitali riguardano quando e come sei disponibile online."
+  },
+  {
+    "question": "È importante rispettare i confini degli altri?",
+    "options": [
+      "No",
+      "Sì, è essenziale per relazioni sane",
+      "Solo a volte",
+      "Solo per alcune persone"
+    ],
+    "correct": 1,
+    "explanation": "Rispettare i confini degli altri è importante quanto stabilire i propri."
+  },
+  {
+    "question": "Come si costruisce la fiducia in se stessi per stabilire dei confini?",
+    "options": [
+      "Viene da sé",
+      "Attraverso la pratica e l'esperienza",
+      "Evitando tutti",
+      "È impossibile"
+    ],
+    "correct": 1,
+    "explanation": "La fiducia per stabilire confini si costruisce gradualmente attraverso la pratica."
+  },
+  {
+    "question": "Cosa sono le conseguenze?",
+    "options": [
+      "Punizione",
+      "Cosa accade se i confini non vengono rispettati",
+      "Minacce vuote",
+      "Inutili"
+    ],
+    "correct": 1,
+    "explanation": "Le conseguenze sono ciò che intendi fare se qualcuno non rispetta i tuoi confini."
+  },
+  {
+    "question": "Si possono stabilire confini al lavoro?",
+    "options": [
+      "No, è poco professionale",
+      "Sì, è importante per evitare esaurimenti",
+      "Solo per i capi",
+      "Solo in casi gravi"
+    ],
+    "correct": 1,
+    "explanation": "I confini lavorativi sono importanti per mantenere l'equilibrio ed evitare l'esaurimento."
+  },
+  {
+    "question": "Cosa significa il senso di colpa riguardo ai confini?",
+    "options": [
+      "Indica che il confine è sbagliato",
+      "Un sentimento comune su cui si può lavorare",
+      "Prova di egoismo",
+      "Qualcosa che dovrebbe sempre essere seguito"
+    ],
+    "correct": 1,
+    "explanation": "Il senso di colpa è comune quando si stabiliscono nuovi confini, ma non significa che il confine sia sbagliato."
+  },
+  {
+    "question": "Perché l'autoconsapevolezza è importante per i confini?",
+    "options": [
+      "Non è importante",
+      "Devi conoscere le tue necessità per stabilire dei confini",
+      "Solo per la terapia",
+      "Richiede troppo tempo"
+    ],
+    "correct": 1,
+    "explanation": "Conoscere i propri bisogni e valori ti aiuta a sapere quali confini hai bisogno di stabilire."
+  },
+  {
+    "question": "Cosa significa mantenere un confine?",
+    "options": [
+      "Non cambiarlo mai",
+      "Agire con coerenza quando viene violato",
+      "Urlare alle persone",
+      "Arrendersi"
+    ],
+    "correct": 1,
+    "explanation": "Mantenere un confine significa agire in modo coerente quando non viene rispettato."
+  },
+  {
+    "question": "Qual è la differenza tra confini e muri?",
+    "options": [
+      "Nessuna differenza",
+      "I confini sono flessibili, i muri bloccano ogni contatto",
+      "I muri sono migliori",
+      "I confini sono più forti"
+    ],
+    "correct": 1,
+    "explanation": "I confini permettono un'interazione sana, mentre i muri isolano completamente."
+  },
+  {
+    "question": "Come si stabiliscono confini con i familiari?",
+    "options": [
+      "Non è possibile",
+      "Con amore e chiarezza",
+      "Evitandoli",
+      "Litigando"
+    ],
+    "correct": 1,
+    "explanation": "I confini con la famiglia richiedono chiarezza combinata con rispetto e amore."
+  },
+  {
+    "question": "Cosa significa confusione delle identità?",
+    "options": [
+      "Una malattia",
+      "Confini malsani dove le identità si mescolano",
+      "Un tipo di relazione",
+      "Una tecnica"
+    ],
+    "correct": 1,
+    "explanation": "La confusione avviene quando i confini sono così vaghi che gli individui perdono la propria identità."
+  },
+  {
+    "question": "Come influisce l'infanzia sulla nostra capacità di stabilire confini?",
+    "options": [
+      "Nessun effetto",
+      "Impariamo i confini dalla famiglia durante l'infanzia",
+      "Solo geneticamente",
+      "Solo negativamente"
+    ],
+    "correct": 1,
+    "explanation": "Molti dei nostri modelli riguardanti i confini si imparano nell'infanzia attraverso la famiglia."
+  },
+  {
+    "question": "Cosa è la comunicazione assertiva?",
+    "options": [
+      "Comunicazione aggressiva",
+      "Esprimere bisogni chiaramente e rispettosamente",
+      "Comunicazione passiva",
+      "Restare in silenzio"
+    ],
+    "correct": 1,
+    "explanation": "La comunicazione assertiva è esprimere i propri bisogni senza offendere gli altri."
+  },
+  {
+    "question": "Si possono avere confini troppo rigidi?",
+    "options": [
+      "No, più rigidi meglio è",
+      "Sì, possono ostacolare relazioni strette",
+      "I confini rigidi sono i migliori",
+      "Non esistono"
+    ],
+    "correct": 1,
+    "explanation": "Confini troppo rigidi possono impedire intimità e connessioni sane."
+  },
+  {
+    "question": "Cosa sono i confini energetici?",
+    "options": [
+      "Confini fisici",
+      "Proteggere la tua energia mentale ed emotiva",
+      "Confini dell'elettricità",
+      "Confini dell'allenamento"
+    ],
+    "correct": 1,
+    "explanation": "I confini energetici riguardano la protezione della tua energia emotiva e mentale."
+  },
+  {
+    "question": "Come si dice no senza spiegazioni?",
+    "options": [
+      "Non si può fare",
+      "No è una risposta completa di per sé",
+      "Bisogna sempre spiegare",
+      "Solo agli estranei"
+    ],
+    "correct": 1,
+    "explanation": "Hai il diritto di dire no senza dare una lunga spiegazione."
+  },
+  {
+    "question": "Cosa significa adattarsi eccessivamente agli altri?",
+    "options": [
+      "Essere gentile",
+      "Mettere i bisogni degli altri sopra i propri a discapito di sé",
+      "Una buona qualità",
+      "Cortesia"
+    ],
+    "correct": 1,
+    "explanation": "L'adattamento eccessivo è quando metti costantemente gli altri prima dei tuoi confini e bisogni."
+  },
+  {
+    "question": "I confini possono rafforzare le relazioni?",
+    "options": [
+      "No, le distruggono",
+      "Sì, confini chiari creano sicurezza",
+      "Solo a volte",
+      "Solo nelle nuove relazioni"
+    ],
+    "correct": 1,
+    "explanation": "Confini sani creano chiarezza e sicurezza che rafforzano le relazioni."
+  },
+  {
+    "question": "Qual è il ruolo della fiducia in se stessi nella definizione dei confini?",
+    "options": [
+      "Nessun ruolo",
+      "La fiducia in se stessi rende più facile stabilire confini",
+      "La fiducia in se stessi ostacola i confini",
+      "Solo per egoisti"
+    ],
+    "correct": 1,
+    "explanation": "La fiducia in se stessi e il rispetto di sé facilitano l'impostazione e il mantenimento dei confini."
+  },
+  {
+    "question": "Come gestisci quando qualcuno si arrabbia per un tuo limite?",
+    "options": [
+      "Cambia il limite",
+      "Mantieni il limite con calma e fermezza",
+      "Arrabbiati a tua volta",
+      "Scusati"
+    ],
+    "correct": 1,
+    "explanation": "La reazione degli altri è una loro responsabilità - puoi mantenere il limite con calma e rispetto."
+  },
+  {
+    "question": "Cosa è un confine materiale?",
+    "options": [
+      "Non condividere mai",
+      "Confini riguardanti i tuoi beni e denaro",
+      "Dare via tutto",
+      "Non importante"
+    ],
+    "correct": 1,
+    "explanation": "I confini materiali riguardano chi ha accesso ai tuoi beni."
+  },
+  {
+    "question": "I confini possono essere temporanei?",
+    "options": [
+      "No, sempre permanenti",
+      "Sì, i confini possono essere regolati secondo necessità",
+      "Solo in crisi",
+      "Solo al lavoro"
+    ],
+    "correct": 1,
+    "explanation": "I confini non sono scolpiti nella pietra - possono essere modificati in base alla situazione e alle necessità."
+  },
+  {
+    "question": "Cosa è un confine intellettuale?",
+    "options": [
+      "Essere intelligente",
+      "Rispettare le proprie opinioni e quelle altrui",
+      "Un confine di QI",
+      "Un confine di apprendimento"
+    ],
+    "correct": 1,
+    "explanation": "I confini intellettuali riguardano il rispetto del diritto di avere le proprie idee e opinioni."
+  },
+  {
+    "question": "Perché è scomodo stabilire confini all'inizio?",
+    "options": [
+      "Perché è sbagliato",
+      "Perché è insolito e impegnativo",
+      "Non dovrebbe essere scomodo",
+      "Lo stai facendo male"
+    ],
+    "correct": 1,
+    "explanation": "Il disagio è normale quando si cambia un vecchio schema - non significa che sia sbagliato."
+  },
+  {
+    "question": "Cosa è un confine sessuale?",
+    "options": [
+      "Solo fisico",
+      "Confini riguardanti intimità, contatto e sessualità",
+      "Non rilevante",
+      "Solo per adulti"
+    ],
+    "correct": 1,
+    "explanation": "I confini sessuali riguardano il consenso e ciò con cui ti senti a tuo agio riguardo all'intimità."
+  },
+  {
+    "question": "Come si comunicano i confini per iscritto?",
+    "options": [
+      "Non possibile",
+      "Chiaramente, brevemente e rispettosamente",
+      "Solo verbalmente",
+      "Lungo e dettagliato"
+    ],
+    "correct": 1,
+    "explanation": "I confini scritti possono essere efficaci quando sono chiari e rispettosi."
+  },
+  {
+    "question": "Cosa è la codependenza?",
+    "options": [
+      "Dipendenza dal codice",
+      "Schemi relazionali malsani con confini poco chiari",
+      "Un problema informatico",
+      "Dipendenza normale"
+    ],
+    "correct": 1,
+    "explanation": "La codependenza spesso coinvolge confini deboli e un'eccessiva attenzione ai bisogni degli altri."
+  },
+  {
+    "question": "I confini possono aiutare con lo stress?",
+    "options": [
+      "No",
+      "Sì, proteggendo tempo e energia",
+      "Aumentano lo stress",
+      "Solo a volte"
+    ],
+    "correct": 1,
+    "explanation": "I confini ti proteggono dal sovraccarico e aiutano a gestire lo stress."
+  },
+  {
+    "question": "Cosa è un valore personale?",
+    "options": [
+      "Il tuo valore economico",
+      "Principi che sono importanti per te",
+      "Cosa pensano gli altri di te",
+      "Il tuo peso"
+    ],
+    "correct": 1,
+    "explanation": "I valori personali sono i principi che guidano le tue scelte e i tuoi confini."
+  },
+  {
+    "question": "Come si capisce quali confini sono necessari?",
+    "options": [
+      "Te lo dicono gli altri",
+      "Ascoltando i propri sentimenti e bisogni",
+      "È predeterminato",
+      "Solo attraverso la terapia"
+    ],
+    "correct": 1,
+    "explanation": "I tuoi sentimenti e bisogni sono ottime guide per i confini di cui hai bisogno."
+  },
+  {
+    "question": "Cosa è un confine sociale?",
+    "options": [
+      "Evitare tutti",
+      "Confini riguardanti l'interazione e l'impegno sociale",
+      "Numero di amici",
+      "Social media"
+    ],
+    "correct": 1,
+    "explanation": "I confini sociali riguardano quanto e come partecipi socialmente."
+  },
+  {
+    "question": "Come si stabiliscono confini con un capo?",
+    "options": [
+      "Non possibile",
+      "In modo professionale e rispettoso",
+      "Dimettendosi",
+      "Essendo scortese"
+    ],
+    "correct": 1,
+    "explanation": "I confini sul lavoro possono essere stabiliti in modo rispettoso e professionale."
+  },
+  {
+    "question": "Cosa significa che i confini sono appresi?",
+    "options": [
+      "Sono innati",
+      "Impariamo il comportamento di confine dall'ambiente circostante",
+      "Non possono essere cambiati",
+      "Solo alcuni li imparano"
+    ],
+    "correct": 1,
+    "explanation": "I modelli di confine vengono appresi e quindi possono essere disimparati e modificati."
+  },
+  {
+    "question": "Le differenze culturali possono influenzare i confini?",
+    "options": [
+      "No",
+      "Sì, le culture hanno norme diverse sui confini",
+      "Solo in alcune culture",
+      "Non è rilevante"
+    ],
+    "correct": 1,
+    "explanation": "Le culture variano su ciò che è considerato un confine normale."
+  },
+  {
+    "question": "Cosa è la protezione dei confini?",
+    "options": [
+      "Una forma di difesa",
+      "Proteggere i tuoi confini affinché non vengano oltrepassati",
+      "Un termine militare",
+      "Non rilevante"
+    ],
+    "correct": 1,
+    "explanation": "La protezione dei confini riguarda il proteggere attivamente i tuoi confini."
+  },
+  {
+    "question": "Come influisce la tecnologia sul bisogno di confini?",
+    "options": [
+      "Nessun effetto",
+      "La disponibilità digitale richiede confini consapevoli",
+      "La tecnologia rende i confini inutili",
+      "Solo per i bambini"
+    ],
+    "correct": 1,
+    "explanation": "La disponibilità digitale costante rende importanti i confini consapevoli riguardo alla tecnologia."
+  },
+  {
+    "question": "Cosa è una violazione dei confini?",
+    "options": [
+      "Stabilire un confine",
+      "Quando qualcuno non rispetta il tuo confine",
+      "Trasferirsi",
+      "Un accordo"
+    ],
+    "correct": 1,
+    "explanation": "Una violazione dei confini è quando qualcuno agisce contro un confine che hai stabilito."
+  }
+]

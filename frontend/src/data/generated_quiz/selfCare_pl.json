@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Czym jest dbanie o siebie?",
+    "options": [
+      "Egoizm",
+      "Zaspokajanie własnych potrzeb dla lepszego zdrowia",
+      "Ignorowanie innych",
+      "Zabiegi spa"
+    ],
+    "correct": 1,
+    "explanation": "Dbanie o siebie polega na troszczeniu się o własne potrzeby fizyczne, psychiczne i emocjonalne."
+  },
+  {
+    "question": "Czy dbanie o siebie to egoizm?",
+    "options": [
+      "Tak, zawsze",
+      "Nie, jest niezbędne do funkcjonowania",
+      "Tylko czasami",
+      "To zależy od sytuacji"
+    ],
+    "correct": 1,
+    "explanation": "Dbanie o siebie jest niezbędne, aby mieć energię i możliwość troszczenia się o innych."
+  },
+  {
+    "question": "Jaki jest przykład fizycznego dbania o siebie?",
+    "options": [
+      "Praca w nadgodzinach",
+      "Wystarczająca ilość snu",
+      "Sprawdzanie e-maili",
+      "Oglądanie wiadomości"
+    ],
+    "correct": 1,
+    "explanation": "Sen jest podstawowym elementem fizycznego dbania o siebie, wpływającym na całe ciało."
+  },
+  {
+    "question": "Czym jest emocjonalne dbanie o siebie?",
+    "options": [
+      "Tłamszenie uczuć",
+      "Uznawanie i przetwarzanie uczuć",
+      "Ignorowanie uczuć",
+      "Zawsze bycie wesołym"
+    ],
+    "correct": 1,
+    "explanation": "Emocjonalne dbanie o siebie polega na dawaniu przestrzeni i przetwarzaniu własnych uczuć."
+  },
+  {
+    "question": "Dlaczego granice są ważne dla dbania o siebie?",
+    "options": [
+      "Nie są ważne",
+      "Chronią czas i energię",
+      "Sprawiają, że jesteś niepopularny",
+      "Są egoistyczne"
+    ],
+    "correct": 1,
+    "explanation": "Zdrowe granice chronią twój czas i energię, co pomaga ci zadbać o siebie."
+  },
+  {
+    "question": "Czym jest mentalne dbanie o siebie?",
+    "options": [
+      "Nigdy nie myślenie",
+      "Aktywności stymulujące i dające odpoczynek dla mózgu",
+      "Ciągła praca",
+      "Unikanie wyzwań"
+    ],
+    "correct": 1,
+    "explanation": "Mentalne dbanie o siebie obejmuje aktywności, które zarówno stymulują, jak i dają odpoczynek mózgowi."
+  },
+  {
+    "question": "Jak natura może być formą dbania o siebie?",
+    "options": [
+      "Nie może",
+      "Czas spędzony w naturze redukuje stres",
+      "Tylko dla niektórych",
+      "Natura jest niebezpieczna"
+    ],
+    "correct": 1,
+    "explanation": "Badania pokazują, że czas spędzony w naturze redukuje stres i poprawia nastrój."
+  },
+  {
+    "question": "Czy powiedzenie \"nie\" to dbanie o siebie?",
+    "options": [
+      "Nie, to niegrzeczne",
+      "Tak, chroni twoje granice",
+      "Tylko wobec obcych",
+      "Nigdy"
+    ],
+    "correct": 1,
+    "explanation": "Umiejętność powiedzenia \"nie\" wtedy, kiedy jest to konieczne, jest ważnym elementem dbania o siebie."
+  },
+  {
+    "question": "Czym jest społeczne dbanie o siebie?",
+    "options": [
+      "Zawsze bycie samemu",
+      "Pielęgnowanie relacji, które dodają energii",
+      "Posiadanie jak najwięcej przyjaciół",
+      "Przebywanie ze wszystkimi"
+    ],
+    "correct": 1,
+    "explanation": "Społeczne dbanie o siebie polega na posiadaniu znaczących relacji, które cię wspierają."
+  },
+  {
+    "question": "Dlaczego rutyny są ważne dla dbania o sobie?",
+    "options": [
+      "Są nudne",
+      "Tworzą strukturę i przewidywalność",
+      "Ograniczają wolność",
+      "Są niepotrzebne"
+    ],
+    "correct": 1,
+    "explanation": "Rutyny dają strukturę, co ułatwia wprowadzenie dbania o siebie w codziennym życiu."
+  },
+  {
+    "question": "Czym jest duchowe dbanie o siebie?",
+    "options": [
+      "Tylko religia",
+      "Aktywności, które nadają sens i cel",
+      "Tylko medytacja",
+      "To nie istnieje"
+    ],
+    "correct": 1,
+    "explanation": "Duchowe dbanie o siebie polega na połączeniu z tym, co nadaje ci sens i cel."
+  },
+  {
+    "question": "Jak dieta wpływa na dbanie o siebie?",
+    "options": [
+      "Nie wpływa",
+      "Pełnowartościowe jedzenie wspiera ciało i umysł",
+      "Tylko wagę",
+      "Jedzenie nie jest ważne"
+    ],
+    "correct": 1,
+    "explanation": "To, co jesz, wpływa na poziom energii, nastrój i ogólny stan zdrowia."
+  },
+  {
+    "question": "Czy odpoczynek to forma dbania o siebie?",
+    "options": [
+      "Nie, to lenistwo",
+      "Tak, ciało i umysł potrzebują odpoczynku",
+      "Tylko gdy jesteś chory",
+      "Odpoczynek jest przeceniany"
+    ],
+    "correct": 1,
+    "explanation": "Odpoczynek jest niezbędny, aby ciało i umysł działały optymalnie."
+  },
+  {
+    "question": "Co oznacza słuchanie swojego ciała?",
+    "options": [
+      "Ignorowanie sygnałów",
+      "Zwracanie uwagi na potrzeby ciała",
+      "Tylko gdy jesteś chory",
+      "To niemożliwe"
+    ],
+    "correct": 1,
+    "explanation": "Słuchanie swojego ciała to zwracanie uwagi na sygnały dotyczące głodu, zmęczenia itd."
+  },
+  {
+    "question": "Dlaczego hobby są ważne dla dbania o siebie?",
+    "options": [
+      "To strata czasu",
+      "Przynoszą radość i relaks",
+      "Tylko dla dzieci",
+      "Są produktywne"
+    ],
+    "correct": 1,
+    "explanation": "Hobby przynoszą radość, kreatywne wyrażenie i relaks mentalny."
+  },
+  {
+    "question": "Czy dbanie o siebie może być darmowe?",
+    "options": [
+      "Nie, zawsze kosztuje",
+      "Tak, wiele aktywności jest darmowych",
+      "Tylko złe rzeczy",
+      "Większość kosztuje"
+    ],
+    "correct": 1,
+    "explanation": "Wiele form dbania o siebie jest darmowych: spacery, oddychanie, sen, czas z przyjaciółmi."
+  },
+  {
+    "question": "Jakie są oznaki, że potrzebujesz więcej dbania o siebie?",
+    "options": [
+      "Mnóstwo energii",
+      "Ciągłe zmęczenie lub rozdrażnienie",
+      "Dobry nastrój",
+      "Wydajność"
+    ],
+    "correct": 1,
+    "explanation": "Zmęczenie i rozdrażnienie mogą być oznaką zaniedbywania własnych potrzeb."
+  },
+  {
+    "question": "Jak prowadzenie dziennika może być formą dbania o siebie?",
+    "options": [
+      "To niemożliwe",
+      "Pomaga przetwarzać myśli i uczucia",
+      "Tylko dla pisarzy",
+      "To jest nudne"
+    ],
+    "correct": 1,
+    "explanation": "Prowadzenie dziennika pozwala na refleksję i przetwarzanie doświadczeń."
+  },
+  {
+    "question": "Czy ważne jest planowanie dbania o siebie?",
+    "options": [
+      "Nie, dzieje się naturalnie",
+      "Tak, inaczej jest pomijane",
+      "Tylko dla zajętych",
+      "Planowanie jest stresujące"
+    ],
+    "correct": 1,
+    "explanation": "Planowanie dbania o siebie zapewnia, że faktycznie będzie priorytetem."
+  },
+  {
+    "question": "Czym jest profesjonalne dbanie o siebie?",
+    "options": [
+      "Więcej pracy",
+      "Ustalenie granic w pracy i unikanie wypalenia",
+      "Zawsze być dostępnym",
+      "Ignorowanie stresu"
+    ],
+    "correct": 1,
+    "explanation": "Profesjonalne dbanie o siebie polega na zdrowych granicach w pracy i zapobieganiu wypaleniu."
+  },
+  {
+    "question": "Czym jest kreatywne dbanie o siebie?",
+    "options": [
+      "Bycie artystą",
+      "Aktywności pozwalające na kreatywne wyrażanie siebie",
+      "Tylko dla dzieci",
+      "Dekorowanie domu"
+    ],
+    "correct": 1,
+    "explanation": "Kreatywne dbanie o siebie polega na angażowaniu się w aktywności, które dają możliwość twórczego wyrażania."
+  },
+  {
+    "question": "Jak muzyka może być formą dbania o siebie?",
+    "options": [
+      "Nie może",
+      "Słuchanie lub granie może regulować nastrój",
+      "Tylko muzyka klasyczna",
+      "Tylko głośna muzyka"
+    ],
+    "correct": 1,
+    "explanation": "Muzyka może regulować emocje, redukować stres i zwiększać dobrostan."
+  },
+  {
+    "question": "Czym jest finansowe dbanie o siebie?",
+    "options": [
+      "Wydawanie dużo pieniędzy",
+      "Kontrola nad finansami dla mniejszego stresu",
+      "Nigdy nie wydawanie pieniędzy",
+      "Tylko dla bogatych"
+    ],
+    "correct": 1,
+    "explanation": "Finansowe dbanie o siebie polega na posiadaniu kontroli i redukcji stresu finansowego."
+  },
+  {
+    "question": "Dlaczego ważne jest prosić o pomoc?",
+    "options": [
+      "To słabość",
+      "Prośba o pomoc to forma dbania o siebie",
+      "Tylko w kryzysach",
+      "To jest wstydliwe"
+    ],
+    "correct": 1,
+    "explanation": "Proszenie o pomoc, kiedy jej potrzebujesz, to ważna część dbania o siebie."
+  },
+  {
+    "question": "Czym jest cyfrowy detoks?",
+    "options": [
+      "Naprawa telefonu",
+      "Przerwa od ekranów i technologii",
+      "Usuwanie aplikacji",
+      "Ulepszanie urządzeń"
+    ],
+    "correct": 1,
+    "explanation": "Cyfrowy detoks to świadoma przerwa od technologii dla odpoczynku umysłowego."
+  },
+  {
+    "question": "Jak przyjaźń wpływa na dbanie o siebie?",
+    "options": [
+      "Brak wpływu",
+      "Dobre przyjaźnie wspierają zdrowie psychiczne",
+      "Przyjaźń to jedynie społeczne",
+      "Zajmuje za dużo czasu"
+    ],
+    "correct": 1,
+    "explanation": "Znaczące przyjaźnie są ważne dla wsparcia emocjonalnego i dobrego samopoczucia."
+  },
+  {
+    "question": "Jaka jest różnica między odpoczynkiem a snem?",
+    "options": [
+      "To jest to samo",
+      "Odpoczynek to świadoma relaksacja, sen jest nieświadomy",
+      "Sen jest lepszy",
+      "Odpoczynek to lenistwo"
+    ],
+    "correct": 1,
+    "explanation": "Odpoczynek to świadoma relaksacja podczas czuwania i jest również ważny dla ciała i umysłu."
+  },
+  {
+    "question": "Czy ćwiczenia oddechowe mogą być formą dbania o siebie?",
+    "options": [
+      "Nie",
+      "Tak, mogą uspokoić układ nerwowy",
+      "Tylko podczas medytacji",
+      "Nie mają efektu"
+    ],
+    "correct": 1,
+    "explanation": "Ćwiczenia oddechowe to prosty i skuteczny sposób dbania o siebie dostępny wszędzie."
+  },
+  {
+    "question": "Czym jest miłość do siebie?",
+    "options": [
+      "Narcyzm",
+      "Traktowanie siebie z życzliwością i akceptacją",
+      "Bycie egoistycznym",
+      "Zawsze stawianie siebie na pierwszym miejscu"
+    ],
+    "correct": 1,
+    "explanation": "Miłość do siebie polega na akceptacji i życzliwości wobec siebie, włącznie z własnymi błędami."
+  },
+  {
+    "question": "Dlaczego regularne przerwy są ważne?",
+    "options": [
+      "To strata czasu",
+      "Zapobiegają wypaleniu i zwiększają produktywność",
+      "Tylko dla leniwych",
+      "Przerywają chod pracy"
+    ],
+    "correct": 1,
+    "explanation": "Regularne przerwy dają odpoczynek dla mózgu i mogą faktycznie zwiększyć produktywność."
+  },
+  {
+    "question": "Czym jest plan dbania o siebie?",
+    "options": [
+      "Plan treningowy",
+      "Plan dotyczący tego, jak dbać o siebie",
+      "Dieta",
+      "Plan leczenia"
+    ],
+    "correct": 1,
+    "explanation": "Plan dbania o siebie to osobisty plan różnorodnych form troski o siebie."
+  },
+  {
+    "question": "Czy dbanie o siebie może wyglądać inaczej dla każdego?",
+    "options": [
+      "Nie, jest takie samo dla wszystkich",
+      "Tak, jest indywidualne",
+      "Tylko dla niektórych",
+      "Istnieją stałe zasady"
+    ],
+    "correct": 1,
+    "explanation": "Dbanie o siebie jest osobiste i może wyglądać zupełnie inaczej dla różnych osób."
+  },
+  {
+    "question": "Czym jest współczucie dla siebie?",
+    "options": [
+      "Użalanie się nad sobą",
+      "Bycie życzliwym dla siebie w trudnych chwilach",
+      "Usprawiedliwianie wszystkiego",
+      "Nie branie odpowiedzialności"
+    ],
+    "correct": 1,
+    "explanation": "Współczucie dla siebie polega na traktowaniu siebie z życzliwością, zwłaszcza w trudnych momentach."
+  },
+  {
+    "question": "Jak ruch może być formą dbania o siebie?",
+    "options": [
+      "Tylko intensywny trening się liczy",
+      "Każdy ruch, który daje ci poczucie komfortu, to dbanie o siebie",
+      "Trening to obowiązek",
+      "Tylko dla sportowców"
+    ],
+    "correct": 1,
+    "explanation": "Ruch, który sprawia, że twoje ciało czuje się dobrze, jest wartościową formą dbania o siebie."
+  },
+  {
+    "question": "Czym jest poranna rutyna?",
+    "options": [
+      "Późne wstawanie",
+      "Świadome poranne rutyny, które nadają ton dzień",
+      "Tylko dla rannych ptaszków",
+      "Sprawdzanie telefonu na początku"
+    ],
+    "correct": 1,
+    "explanation": "Dobra poranna rutyna może dać pozytywny start dla dnia."
+  },
+  {
+    "question": "Czy terapia może być formą dbania o siebie?",
+    "options": [
+      "Nie, to leczenie",
+      "Tak, szukanie pomocy to dbanie o siebie",
+      "Tylko dla chorych",
+      "To zbyt drogie"
+    ],
+    "correct": 1,
+    "explanation": "Odszukanie profesjonalnej pomocy, kiedy tego potrzebujesz, jest ważną formą dbania o siebie."
+  },
+  {
+    "question": "Czym jest świadomy ruch?",
+    "options": [
+      "Szybki ruch",
+      "Ruch z pełną świadomością",
+      "Tylko joga",
+      "Bez ruchu"
+    ],
+    "correct": 1,
+    "explanation": "Świadomy ruch to poruszanie się z pełną uwagą na ciele i oddechu."
+  },
+  {
+    "question": "Dlaczego wdzięczność jest częścią dbania o siebie?",
+    "options": [
+      "Nie jest",
+      "Poprawia nastrój i perspektywę",
+      "Tylko dla pozytywnych",
+      "To jest naiwne"
+    ],
+    "correct": 1,
+    "explanation": "Praktykowanie wdzięczności wspiera zdrowie psychiczne i jest formą emocjonalnej opieki nad sobą."
+  },
+  {
+    "question": "Czym jest wieczorna rutyna?",
+    "options": [
+      "Praca do późna",
+      "Świadome wieczorne rutyny dla lepszego snu",
+      "Oglądanie telewizji do północy",
+      "Sprawdzanie e-maili"
+    ],
+    "correct": 1,
+    "explanation": "Dobre rutyny wieczorne przygotowują ciało i umysł na odpoczynek i dobry sen."
+  },
+  {
+    "question": "Czy czytanie może być formą dbania o siebie?",
+    "options": [
+      "Tylko książki samopomocowe",
+      "Tak, czytanie daje stymulację umysłową i odpoczynek",
+      "Czytanie jest nudne",
+      "Tylko dla studentów"
+    ],
+    "correct": 1,
+    "explanation": "Czytanie może być zarówno stymulujące, jak i relaksujące, i jest wartościowym dbaniem o siebie."
+  },
+  {
+    "question": "Czym są rytuały kąpielowe lub prysznicowe?",
+    "options": [
+      "Tylko higiena",
+      "Świadome rytuały dla relaksu i pielęgnacji",
+      "Strata czasu",
+      "Tylko luksus"
+    ],
+    "correct": 1,
+    "explanation": "Przekształcenie kąpieli/prysznica w świadomy rytuał może być relaksujące i pielęgnacyjne."
+  },
+  {
+    "question": "Jak aromaterapia może być formą dbania o siebie?",
+    "options": [
+      "Nie może",
+      "Zapachy mogą wpływać na nastrój i samopoczucie",
+      "Tylko efekt placebo",
+      "Tylko dla niektórych"
+    ],
+    "correct": 1,
+    "explanation": "Aromaterapia może wpływać na nastrój i stres poprzez zmysł węchu."
+  },
+  {
+    "question": "Czym jest ustalanie granic jako forma dbania o siebie?",
+    "options": [
+      "Bycie trudnym",
+      "Chronienie własnego czasu i energii",
+      "Unikanie wszystkich",
+      "Bycie egoistycznym"
+    ],
+    "correct": 1,
+    "explanation": "Ustalanie granic chroni twoje zasoby i jest ważnym dbaniem o siebie."
+  },
+  {
+    "question": "Czy cisza może być formą dbania o siebie?",
+    "options": [
+      "Nie, to jest nudne",
+      "Tak, cisza daje odpoczynek mózgowi",
+      "Tylko dla introwertyków",
+      "To jest trudne"
+    ],
+    "correct": 1,
+    "explanation": "Okresy ciszy dają mózgowi możliwość odpoczynku i przetwarzania."
+  },
+  {
+    "question": "Czym jest sprawdzanie samego siebie?",
+    "options": [
+      "Sprawdzanie wagi",
+      "Regularne sprawdzanie własnych uczuć i potrzeb",
+      "Wizyta u lekarza",
+      "Pytanie innych"
+    ],
+    "correct": 1,
+    "explanation": "Sprawdzanie samego siebie to zatrzymanie się i zapytanie siebie, jak naprawdę się czujesz."
+  },
+  {
+    "question": "Dlaczego ważne jest świętowanie małych sukcesów?",
+    "options": [
+      "To jest dziecinne",
+      "Buduje pozytywne poczucie własnej wartości",
+      "Tylko duże sukcesy się liczą",
+      "To jest przechwalanie się"
+    ],
+    "correct": 1,
+    "explanation": "Uznawanie małych sukcesów wzmacnia motywację i poczucie własnej wartości."
+  },
+  {
+    "question": "Czy sprzątanie może być formą dbania o siebie?",
+    "options": [
+      "Nie, to tylko sprzątanie",
+      "Tak, czyste otoczenie może dać spokój umysłu",
+      "Tylko dla porządkowych",
+      "Zajmuje za dużo czasu"
+    ],
+    "correct": 1,
+    "explanation": "Czyste środowisko może zmniejszyć stres i dawać poczucie kontroli."
+  },
+  {
+    "question": "Czym jest życzliwy monolog wewnętrzny?",
+    "options": [
+      "Mówienie na głos",
+      "Mówienie do siebie w życzliwy sposób",
+      "Pozytywne myślenie",
+      "Ciągłe chwalenie siebie"
+    ],
+    "correct": 1,
+    "explanation": "Życzliwy monolog wewnętrzny to mówienie do siebie tak, jakbyś mówił do dobrego przyjaciela."
+  },
+  {
+    "question": "Czy śmiech może być formą dbania o siebie?",
+    "options": [
+      "Nie, to tylko zabawa",
+      "Tak, śmiech uwalnia endorfiny i redukuje stres",
+      "Tylko gdy jesteś wesoły",
+      "To jest niepoważne"
+    ],
+    "correct": 1,
+    "explanation": "Śmiech ma rzeczywiste korzyści zdrowotne i jest formą dbania o siebie."
+  }
+]

@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Che cos'è l'autocura?",
+    "options": [
+      "Egoismo",
+      "Prendersi cura dei propri bisogni per una salute migliore",
+      "Ignorare gli altri",
+      "Trattamento termale"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura riguarda prendersi cura delle proprie esigenze fisiche, mentali ed emotive."
+  },
+  {
+    "question": "L'autocura è egoistica?",
+    "options": [
+      "Sì, sempre",
+      "No, è necessaria per funzionare bene",
+      "Solo a volte",
+      "Dipende dalla situazione"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura è necessaria per avere energia e capacità di prendersi cura degli altri."
+  },
+  {
+    "question": "Qual è un esempio di autocura fisica?",
+    "options": [
+      "Lavorare oltre l'orario",
+      "Dormire a sufficienza",
+      "Controllare le email",
+      "Guardare le notizie"
+    ],
+    "correct": 1,
+    "explanation": "Il sonno è un'autocura fisica fondamentale che influenza tutto il corpo."
+  },
+  {
+    "question": "Che cos'è l'autocura emotiva?",
+    "options": [
+      "Reprimere le emozioni",
+      "Riconoscere e elaborare le emozioni",
+      "Ignorare le emozioni",
+      "Essere sempre felice"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura emotiva riguarda dare spazio e elaborare le proprie emozioni."
+  },
+  {
+    "question": "Perché sono importanti i confini per l'autocura?",
+    "options": [
+      "Non sono importanti",
+      "Proteggono il tempo e l'energia",
+      "Ti rendono impopolare",
+      "Sono egoistici"
+    ],
+    "correct": 1,
+    "explanation": "Confini sani proteggono il tuo tempo e la tua energia permettendoti di prenderti cura di te stesso."
+  },
+  {
+    "question": "Che cos'è l'autocura mentale?",
+    "options": [
+      "Non pensare mai",
+      "Attività che stimolano e riposano il cervello",
+      "Lavorare costantemente",
+      "Evitare le sfide"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura mentale include attività che stimolano e riposano il cervello."
+  },
+  {
+    "question": "In che modo la natura può essere autocura?",
+    "options": [
+      "Non può esserlo",
+      "Il tempo trascorso nella natura riduce lo stress",
+      "Solo per alcuni",
+      "La natura è pericolosa"
+    ],
+    "correct": 1,
+    "explanation": "Studi dimostrano che il tempo trascorso nella natura riduce lo stress e migliora l'umore."
+  },
+  {
+    "question": "Dire no è una forma di autocura?",
+    "options": [
+      "No, è scortese",
+      "Sì, protegge i tuoi confini",
+      "Solo agli estranei",
+      "Mai"
+    ],
+    "correct": 1,
+    "explanation": "Dire no quando necessario è una parte importante dell'autocura."
+  },
+  {
+    "question": "Che cos'è l'autocura sociale?",
+    "options": [
+      "Stare sempre da soli",
+      "Coltivare relazioni che danno energia",
+      "Avere il maggior numero possibile di amici",
+      "Stare con tutti"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura sociale riguarda avere relazioni significative che ti supportano."
+  },
+  {
+    "question": "Perché sono importanti le routine per l'autocura?",
+    "options": [
+      "Sono noiose",
+      "Creano struttura e prevedibilità",
+      "Limitano la libertà",
+      "Sono inutili"
+    ],
+    "correct": 1,
+    "explanation": "Le routine forniscono una struttura che facilita l'inclusione dell'autocura nella vita quotidiana."
+  },
+  {
+    "question": "Che cos'è l'autocura spirituale?",
+    "options": [
+      "Solo religione",
+      "Attività che danno significato e scopo",
+      "Solo meditazione",
+      "Non esiste"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura spirituale riguarda il collegamento con ciò che ti dà significato e scopo."
+  },
+  {
+    "question": "Come influisce l'alimentazione sull'autocura?",
+    "options": [
+      "Non influisce",
+      "Cibo nutriente sostiene corpo e mente",
+      "Solo il peso",
+      "Il cibo non è importante"
+    ],
+    "correct": 1,
+    "explanation": "Ciò che mangi influisce sui livelli di energia, umore e salute generale."
+  },
+  {
+    "question": "Il riposo è una forma di autocura?",
+    "options": [
+      "No, è pigrizia",
+      "Sì, corpo e mente hanno bisogno di riposo",
+      "Solo quando sei malato",
+      "Il riposo è sopravvalutato"
+    ],
+    "correct": 1,
+    "explanation": "Il riposo è essenziale affinché corpo e mente funzionino al meglio."
+  },
+  {
+    "question": "Cosa significa ascoltare il proprio corpo?",
+    "options": [
+      "Ignorare i segnali",
+      "Essere attenti ai bisogni del corpo",
+      "Solo quando sei malato",
+      "Non è possibile"
+    ],
+    "correct": 1,
+    "explanation": "Ascoltare il corpo significa prestare attenzione ai segnali di fame, stanchezza, ecc."
+  },
+  {
+    "question": "Perché i passatempi sono importanti per l'autocura?",
+    "options": [
+      "Sono una perdita di tempo",
+      "Danno gioia e relax",
+      "Solo per i bambini",
+      "Sono produttivi"
+    ],
+    "correct": 1,
+    "explanation": "I passatempi offrono gioia, espressione creativa e relax mentale."
+  },
+  {
+    "question": "L'autocura può essere gratuita?",
+    "options": [
+      "No, costa sempre",
+      "Sì, molte attività sono gratuite",
+      "Solo le cose brutte",
+      "La maggior parte costa"
+    ],
+    "correct": 1,
+    "explanation": "Molte forme di autocura sono gratuite: passeggiate, respiro, sonno, tempo con amici."
+  },
+  {
+    "question": "Qual è un segno che hai bisogno di più autocura?",
+    "options": [
+      "Molta energia",
+      "Stanchezza o irritabilità costanti",
+      "Buon umore",
+      "Produttività"
+    ],
+    "correct": 1,
+    "explanation": "Stanchezza e irritabilità possono essere segni che trascuri l'autocura."
+  },
+  {
+    "question": "In che modo scrivere un diario può essere autocura?",
+    "options": [
+      "Non può esserlo",
+      "Aiuta ad elaborare pensieri e sentimenti",
+      "Solo per scrittori",
+      "È noioso"
+    ],
+    "correct": 1,
+    "explanation": "Scrivere un diario offre spazio per riflessione ed elaborazione delle esperienze."
+  },
+  {
+    "question": "È importante pianificare l'autocura?",
+    "options": [
+      "No, accade naturalmente",
+      "Sì, altrimenti viene dimenticata",
+      "Solo per chi è molto occupato",
+      "Pianificare è stressante"
+    ],
+    "correct": 1,
+    "explanation": "Pianificare l'autocura assicura che venga effettivamente prioritizzata."
+  },
+  {
+    "question": "Che cos'è l'autocura professionale?",
+    "options": [
+      "Lavorare di più",
+      "Stabilire confini sul lavoro ed evitare il burnout",
+      "Essere sempre disponibili",
+      "Ignorare lo stress"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura professionale riguarda confini lavorativi sani e prevenzione del burnout."
+  },
+  {
+    "question": "Che cos'è l'autocura creativa?",
+    "options": [
+      "Essere artista",
+      "Attività che ti permettono di esprimerti creativamente",
+      "Solo per bambini",
+      "Decorare la casa"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura creativa riguarda l'impegno in attività che offrono espressione creativa."
+  },
+  {
+    "question": "In che modo la musica può essere una forma di autocura?",
+    "options": [
+      "Non può esserlo",
+      "Ascoltare o suonare può regolare l'umore",
+      "Solo musica classica",
+      "Solo musica ad alto volume"
+    ],
+    "correct": 1,
+    "explanation": "La musica può regolare le emozioni, ridurre lo stress e migliorare il benessere."
+  },
+  {
+    "question": "Che cos'è l'autocura finanziaria?",
+    "options": [
+      "Spendere molti soldi",
+      "Prendere il controllo delle finanze per ridurre lo stress",
+      "Non spendere mai soldi",
+      "Solo per i ricchi"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura finanziaria riguarda avere una visione e un controllo per ridurre lo stress economico."
+  },
+  {
+    "question": "Perché è importante chiedere aiuto?",
+    "options": [
+      "È una debolezza",
+      "Chiedere aiuto è una forma di autocura",
+      "Solo in crisi",
+      "È imbarazzante"
+    ],
+    "correct": 1,
+    "explanation": "Chiedere aiuto quando necessario è una parte importante del prendersi cura di sé."
+  },
+  {
+    "question": "Che cos'è il digital detox?",
+    "options": [
+      "Riparare il telefono",
+      "Fare una pausa da schermi e tecnologia",
+      "Cancellare app",
+      "Aggiornare dispositivi"
+    ],
+    "correct": 1,
+    "explanation": "Il digital detox è una pausa consapevole dalla tecnologia per il riposo mentale."
+  },
+  {
+    "question": "In che modo l'amicizia influisce sull'autocura?",
+    "options": [
+      "Nessun effetto",
+      "Buone amicizie supportano la salute mentale",
+      "L'amicizia è solo sociale",
+      "Richiede troppo tempo"
+    ],
+    "correct": 1,
+    "explanation": "Le amicizie significative sono importanti per il supporto emotivo e il benessere."
+  },
+  {
+    "question": "Qual è la differenza tra riposo e sonno?",
+    "options": [
+      "Sono la stessa cosa",
+      "Il riposo è rilassamento consapevole, il sonno è inconsapevole",
+      "Il sonno è migliore",
+      "Il riposo è pigrizia"
+    ],
+    "correct": 1,
+    "explanation": "Il riposo è un rilassamento consapevole mentre sei sveglio, ed è importante per corpo e mente."
+  },
+  {
+    "question": "Gli esercizi di respirazione possono essere una forma di autocura?",
+    "options": [
+      "No",
+      "Sì, possono calmare il sistema nervoso",
+      "Solo durante la meditazione",
+      "Non hanno effetto"
+    ],
+    "correct": 1,
+    "explanation": "Gli esercizi di respirazione sono una forma semplice ed efficace di autocura disponibile ovunque."
+  },
+  {
+    "question": "Che cos'è l'auto-amore?",
+    "options": [
+      "Narcisismo",
+      "Trattare te stesso con gentilezza e accettazione",
+      "Essere egoista",
+      "Mettere sempre se stessi al primo posto"
+    ],
+    "correct": 1,
+    "explanation": "L'auto-amore riguarda l'accettazione e la gentilezza verso se stessi, inclusi i propri difetti."
+  },
+  {
+    "question": "Perché sono importanti le pause regolari?",
+    "options": [
+      "Sono una perdita di tempo",
+      "Prevengono il burnout e aumentano la produttività",
+      "Solo per i pigri",
+      "Interrompono la concentrazione"
+    ],
+    "correct": 1,
+    "explanation": "Le pause regolari offrono riposo al cervello e possono effettivamente aumentare la produttività."
+  },
+  {
+    "question": "Che cos'è un piano di autocura?",
+    "options": [
+      "Un piano di allenamento",
+      "Un piano su come prendersi cura di sé",
+      "Una dieta",
+      "Un piano di trattamento"
+    ],
+    "correct": 1,
+    "explanation": "Un piano di autocura è un progetto personale per varie forme di cura di sé."
+  },
+  {
+    "question": "L'autocura può apparire diversa per ognuno?",
+    "options": [
+      "No, è uguale per tutti",
+      "Sì, è individuale",
+      "Solo per alcuni",
+      "Ci sono regole fisse"
+    ],
+    "correct": 1,
+    "explanation": "L'autocura è personale e può apparire completamente diversa da persona a persona."
+  },
+  {
+    "question": "Che cos'è l'autocompassione?",
+    "options": [
+      "Pietà per se stessi",
+      "Essere gentili con se stessi nei momenti difficili",
+      "Scusare tutto",
+      "Non assumersi responsabilità"
+    ],
+    "correct": 1,
+    "explanation": "L'autocompassione significa affrontarsi con gentilezza, specialmente nei momenti difficili."
+  },
+  {
+    "question": "In che modo il movimento può essere una forma di autocura?",
+    "options": [
+      "Conta solo l'allenamento intenso",
+      "Qualsiasi movimento che ti fa sentire bene è autocura",
+      "L'allenamento è un dovere",
+      "Solo per gli atleti"
+    ],
+    "correct": 1,
+    "explanation": "Il movimento che fa bene al tuo corpo è una valida forma di autocura."
+  },
+  {
+    "question": "Che cos'è una routine mattutina?",
+    "options": [
+      "Alzarsi tardi",
+      "Routine mattutine consapevoli che danno il tono alla giornata",
+      "Solo per i mattinieri",
+      "Controllare il telefono subito"
+    ],
+    "correct": 1,
+    "explanation": "Una buona routine mattutina può darti un inizio positivo della giornata."
+  },
+  {
+    "question": "La terapia può essere una forma di autocura?",
+    "options": [
+      "No, è un trattamento",
+      "Sì, chiedere aiuto è autocura",
+      "Solo per i malati",
+      "È troppo costosa"
+    ],
+    "correct": 1,
+    "explanation": "Cercare aiuto professionale quando ne hai bisogno è una forma importante di autocura."
+  },
+  {
+    "question": "Che cos'è il movimento consapevole?",
+    "options": [
+      "Movimento veloce",
+      "Movimento con attenzione consapevole",
+      "Solo yoga",
+      "Silenzio"
+    ],
+    "correct": 1,
+    "explanation": "Il movimento consapevole è muoversi con piena attenzione al corpo e al respiro."
+  },
+  {
+    "question": "Perché la gratitudine è parte dell'autocura?",
+    "options": [
+      "Non lo è",
+      "Migliora l'umore e la prospettiva",
+      "Solo per i positivi",
+      "È ingenuo"
+    ],
+    "correct": 1,
+    "explanation": "La pratica della gratitudine supporta la salute mentale ed è una forma di autocura emotiva."
+  },
+  {
+    "question": "Che cos'è una routine serale?",
+    "options": [
+      "Lavorare fino a tardi",
+      "Routine serali consapevoli per un sonno migliore",
+      "Guardare la TV fino a mezzanotte",
+      "Controllare le email"
+    ],
+    "correct": 1,
+    "explanation": "Buone routine serali preparano corpo e mente per il riposo e un buon sonno."
+  },
+  {
+    "question": "La lettura può essere una forma di autocura?",
+    "options": [
+      "Solo libri di auto-aiuto",
+      "Sì, la lettura offre stimolazione mentale e relax",
+      "Leggere è noioso",
+      "Solo per studenti"
+    ],
+    "correct": 1,
+    "explanation": "La lettura può essere sia stimolante che rilassante ed è una valida forma di autocura."
+  },
+  {
+    "question": "Cosa sono i rituali del bagno o della doccia?",
+    "options": [
+      "Solo igiene",
+      "Rituali consapevoli per rilassamento e cura di sé",
+      "Perdita di tempo",
+      "Solo per lusso"
+    ],
+    "correct": 1,
+    "explanation": "Trasformare il bagno/doccia in un rituale consapevole può essere rilassante e nutriente."
+  },
+  {
+    "question": "In che modo l'aromaterapia può essere una forma di autocura?",
+    "options": [
+      "Non può esserlo",
+      "I profumi possono influenzare l'umore e il benessere",
+      "Solo placebo",
+      "Solo per alcuni"
+    ],
+    "correct": 1,
+    "explanation": "L'aromaterapia può influenzare l'umore e lo stress attraverso l'olfatto."
+  },
+  {
+    "question": "Che cos'è stabilire dei confini come autocura?",
+    "options": [
+      "Essere difficile",
+      "Proteggere il proprio tempo e le proprie energie",
+      "Evitare tutti",
+      "Essere egoista"
+    ],
+    "correct": 1,
+    "explanation": "Stabilire confini protegge le tue risorse ed è una cura di sé importante."
+  },
+  {
+    "question": "Il silenzio può essere una forma di autocura?",
+    "options": [
+      "No, è noioso",
+      "Sì, il silenzio offre riposo al cervello",
+      "Solo per introversi",
+      "È difficile"
+    ],
+    "correct": 1,
+    "explanation": "Periodi di silenzio offrono al cervello l'opportunità di riposare e processare."
+  },
+  {
+    "question": "Che cos'è un check-in con te stesso?",
+    "options": [
+      "Controllare il peso",
+      "Verificare regolarmente le proprie emozioni e necessità",
+      "Andare dal medico",
+      "Chiedere agli altri"
+    ],
+    "correct": 1,
+    "explanation": "Il check-in è fermarsi per chiedersi come stai veramente."
+  },
+  {
+    "question": "Perché è importante celebrare le piccole vittorie?",
+    "options": [
+      "È infantile",
+      "Costruisce un'autostima positiva",
+      "Contano solo le grandi vittorie",
+      "È vantarsi"
+    ],
+    "correct": 1,
+    "explanation": "Riconoscere le piccole vittorie rafforza la motivazione e l'autostima."
+  },
+  {
+    "question": "Il riordino può essere una forma di autocura?",
+    "options": [
+      "No, è solo riordino",
+      "Sì, ambienti ordinati possono dare tranquillità mentale",
+      "Solo per persone ordinate",
+      "Richiede troppo tempo"
+    ],
+    "correct": 1,
+    "explanation": "Un ambiente ordinato può ridurre lo stress e dare una sensazione di controllo."
+  },
+  {
+    "question": "Che cos'è il self-talk compassionevole?",
+    "options": [
+      "Parlare ad alta voce",
+      "Parlare a se stessi in modo amichevole",
+      "Pensiero positivo",
+      "Lodarsi costantemente"
+    ],
+    "correct": 1,
+    "explanation": "Il self-talk compassionevole è parlarsi in modo amichevole, come faresti con un buon amico."
+  },
+  {
+    "question": "La risata può essere una forma di autocura?",
+    "options": [
+      "No, è solo per divertimento",
+      "Sì, la risata libera endorfine e riduce lo stress",
+      "Solo quando sei felice",
+      "È poco serio"
+    ],
+    "correct": 1,
+    "explanation": "La risata ha effettivi benefici per la salute ed è una forma di autocura."
+  }
+]

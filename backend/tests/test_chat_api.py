@@ -8,7 +8,7 @@ import os
 import time
 
 # Get the base URL from environment variable
-BASE_URL = os.environ.get('REACT_APP_BACKEND_URL', 'https://mindary-translate.preview.emergentagent.com').rstrip('/')
+BASE_URL = os.environ.get('REACT_APP_BACKEND_URL', 'https://quiz-localize.preview.emergentagent.com').rstrip('/')
 
 
 class TestHealthCheck:

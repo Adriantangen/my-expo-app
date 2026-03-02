@@ -14,7 +14,7 @@
     "question": "Er selvværd og selvtillid det samme?",
     "options": [
       "Ja, de er helt ens",
-      "Nej, de er forskellige ting",
+      "Nej, det er forskellige ting",
       "Selvtillid er en del af selvværd",
       "De bruges i flæng"
     ],
@@ -46,7 +46,7 @@
   {
     "question": "Hvad er et tegn på sundt selvværd?",
     "options": [
-      "Aldrig at begå fejl",
+      "Aldrig at lave fejl",
       "At acceptere sig selv med styrker og svagheder",
       "At være bedre end alle andre",
       "Aldrig at have brug for hjælp"
@@ -80,8 +80,8 @@
     "question": "Er selvværd medfødt, eller kan det udvikles?",
     "options": [
       "100% medfødt",
-      "Kan udvikles og ændres",
-      "Fastlægges i barndommen",
+      "Det kan udvikles og ændres",
+      "Det fastlægges i barndommen",
       "Kun genetisk"
     ],
     "correct": 1,
@@ -115,10 +115,10 @@
       "Den har ingen effekt",
       "Den kan svække selvværdet",
       "Den styrker altid selvværdet",
-      "Den er nødvendig for vækst"
+      "Den er nødvendig for udvikling"
     ],
     "correct": 1,
-    "explanation": "Indre kritik kan svække selvværdet, når den bliver for streng."
+    "explanation": "Indre kritik kan svække selvværdet, når den bliver for hård."
   },
   {
     "question": "Hvad er selvbillede?",
@@ -137,7 +137,7 @@
       "Nej, det er permanent",
       "Ja, med indsats og tid",
       "Kun med professionel hjælp",
-      "Kun i ung alder"
+      "Kun i en ung alder"
     ],
     "correct": 1,
     "explanation": "Lavt selvværd kan forbedres med bevidst indsats og arbejde med sig selv."
@@ -180,7 +180,7 @@
     "options": [
       "Det gør dig perfekt",
       "Det er grundlaget for godt selvværd",
-      "Det stopper al vækst",
+      "Det stopper al udvikling",
       "Det er egoistisk"
     ],
     "correct": 1,
@@ -239,7 +239,7 @@
       "At være egoistisk"
     ],
     "correct": 1,
-    "explanation": "Selvmedfølelse handler om at være venlig mod dig selv, især i svære tider."
+    "explanation": "Selvmedfølelse handler om at være venlig mod dig selv, især i svære perioder."
   },
   {
     "question": "Hvordan kan negative oplevelser påvirke selvværdet?",
@@ -255,7 +255,7 @@
   {
     "question": "Hvad er et sundt forhold til fejl?",
     "options": [
-      "Aldrig at begå fejl",
+      "Aldrig at lave fejl",
       "At se fejl som muligheder for læring",
       "At straffe sig selv for fejl",
       "At ignorere alle fejl"
@@ -305,7 +305,7 @@
       "At sammenligne sig med andre"
     ],
     "correct": 1,
-    "explanation": "Selvaccept indebærer at anerkende hele dig selv, med alle sider."
+    "explanation": "Selvaccept indebærer at anerkende hele dig selv med alle sider."
   },
   {
     "question": "Hvorfor er det vigtigt at tage vare på sig selv?",
@@ -316,7 +316,7 @@
       "Andre bør altid komme først"
     ],
     "correct": 1,
-    "explanation": "At tage vare på sig selv er grundlæggende for godt selvværd og mental sundhed."
+    "explanation": "At tage vare på sig selv er grundlæggende for et godt selvværd og mental sundhed."
   },
   {
     "question": "Hvad er en konsekvens af konstant selvkritik?",
@@ -355,23 +355,23 @@
     "question": "Hvorfor er det vigtigt at være autentisk?",
     "options": [
       "Det er ikke vigtigt",
-      "Autenticitet understøtter et sundt selvværd",
+      "Autenticitet støtter et sundt selvværd",
       "Det er for risikabelt",
       "Andre kan ikke lide det"
     ],
     "correct": 1,
-    "explanation": "At være autentisk styrker selvværdet, fordi du lever i tråd med dine værdier."
+    "explanation": "At være autentisk styrker selvværdet, fordi du lever i overensstemmelse med dine værdier."
   },
   {
     "question": "Hvad er et tegn på, at du har accepteret dig selv?",
     "options": [
       "Du føler dig perfekt",
       "Du kan anerkende fejl uden selvforagt",
-      "Du er ligeglad med alting",
-      "Du begår aldrig fejl"
+      "Du er ligeglad med alt",
+      "Du laver aldrig fejl"
     ],
     "correct": 1,
-    "explanation": "Selvaccept betyder at kunne se egne fejl uden at dømme dig selv hårdt."
+    "explanation": "Selvaccept betyder at kunne se sine egne fejl uden at dømme sig selv hårdt."
   },
   {
     "question": "Hvordan påvirker præstationspres selvværdet?",
@@ -390,7 +390,7 @@
       "Det er konstant",
       "Det kan variere og påvirkes",
       "Det bestemmes af andre",
-      "Det kan ikke ændres"
+      "Det er uforanderligt"
     ],
     "correct": 1,
     "explanation": "Selvværd kan variere over tid og påvirkes af mange faktorer."
@@ -433,11 +433,11 @@
     "options": [
       "Selvværd kan opbygges",
       "Selvværd skal fortjenes gennem præstationer",
-      "Selvværd handler om, hvem du er",
+      "Selvværd handler om hvem du er",
       "Selvværd kan ændres"
     ],
     "correct": 1,
-    "explanation": "En almindelig myte er, at selvværd skal fortjenes - det handler om din iboende værdi."
+    "explanation": "En almindelig myte er, at selvværd skal fortjenes – det handler om din iboende værdi."
   },
   {
     "question": "Hvordan påvirker negative tanker selvværdet?",
@@ -454,7 +454,7 @@
     "question": "Hvad betyder det at have et realistisk selvbillede?",
     "options": [
       "Kun at se det negative",
-      "At se både styrker og områder, der kan udvikles",
+      "At se både styrker og områder for udvikling",
       "Kun at se det positive",
       "At ignorere alt ved sig selv"
     ],
@@ -476,12 +476,12 @@
     "question": "Hvad er en positiv selvbekræftelse?",
     "options": [
       "At prale af sig selv",
-      "En positiv udtalelse om dig selv, som du gentager",
+      "En positiv sætning om dig selv, som du gentager",
       "At ignorere problemer",
       "At lyve for dig selv"
     ],
     "correct": 1,
-    "explanation": "Positive selvbekræftelser er støttende udsagn, der styrker selvværdet."
+    "explanation": "Positive selvbekræftelser er støttende udsagn, som styrker selvværdet."
   },
   {
     "question": "Hvordan påvirker relationer selvværdet?",
@@ -514,7 +514,7 @@
       "Ved aldrig at sige nej"
     ],
     "correct": 1,
-    "explanation": "Selvrespekt viser sig gennem sunde grænser og egenomsorg."
+    "explanation": "Selvrespekt vises gennem sunde grænser og egenomsorg."
   },
   {
     "question": "Hvad er en vigtig indsigt om selvværd?",

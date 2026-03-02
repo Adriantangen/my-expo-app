@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Che cos'è la gratitudine?",
+    "options": [
+      "Fingere che tutto vada bene",
+      "Apprezzare il bello nella vita",
+      "Ignorare i problemi",
+      "Essere cortese"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine consiste nel notare attivamente e apprezzare gli aspetti positivi."
+  },
+  {
+    "question": "Come influisce la gratitudine sul cervello?",
+    "options": [
+      "Nessun effetto",
+      "Rilascia ormoni del benessere",
+      "Ti rende stanco",
+      "Riduce l'attività cerebrale"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine attiva il centro della ricompensa e rilascia ormoni del benessere."
+  },
+  {
+    "question": "Cos'è un diario della gratitudine?",
+    "options": [
+      "Un diario normale",
+      "Un elenco di cose per cui sei grato",
+      "Una lista dei desideri",
+      "Un libro delle lamentele"
+    ],
+    "correct": 1,
+    "explanation": "Un diario della gratitudine è un'attività quotidiana consistente nel scrivere cose per cui si è grati."
+  },
+  {
+    "question": "Con quale frequenza si dovrebbe praticare la gratitudine?",
+    "options": [
+      "Solo il giorno del compleanno",
+      "Regolarmente, preferibilmente quotidianamente",
+      "Una volta all'anno",
+      "Solo quando tutto va bene"
+    ],
+    "correct": 1,
+    "explanation": "Una pratica regolare offre i migliori effetti sul benessere e la qualità della vita."
+  },
+  {
+    "question": "La gratitudine può migliorare il sonno?",
+    "options": [
+      "No",
+      "Sì, può calmare la mente prima di dormire",
+      "Solo a volte",
+      "Ti tiene sveglio"
+    ],
+    "correct": 1,
+    "explanation": "Le ricerche dimostrano che la gratitudine prima di dormire può migliorare la qualità del sonno."
+  },
+  {
+    "question": "È possibile essere grati anche nei momenti difficili?",
+    "options": [
+      "No",
+      "Sì, per le piccole cose",
+      "Solo per le cose positive",
+      "È falso"
+    ],
+    "correct": 1,
+    "explanation": "Anche nei momenti difficili si possono trovare piccole cose per cui essere grati."
+  },
+  {
+    "question": "Come influisce la gratitudine sulle relazioni?",
+    "options": [
+      "Nessun effetto",
+      "Rafforza i legami e aumenta la soddisfazione",
+      "Ti rende dipendente",
+      "Indebolisce le relazioni"
+    ],
+    "correct": 1,
+    "explanation": "Esprimere gratitudine rafforza le relazioni e aumenta la soddisfazione reciproca."
+  },
+  {
+    "question": "Qual è un semplice esercizio di gratitudine?",
+    "options": [
+      "Lamentarsi meno",
+      "Elencare tre cose per cui sei grato",
+      "Pensare a cosa ti manca",
+      "Confrontarsi con gli altri"
+    ],
+    "correct": 1,
+    "explanation": "Un semplice esercizio è annotare ogni giorno tre cose per cui sei grato."
+  },
+  {
+    "question": "La gratitudine può ridurre lo stress?",
+    "options": [
+      "No",
+      "Sì, spostando l'attenzione sul positivo",
+      "Aumenta lo stress",
+      "Solo temporaneamente"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine aiuta a spostare l'attenzione dal negativo al positivo."
+  },
+  {
+    "question": "Perché è positivo esprimere gratitudine agli altri?",
+    "options": [
+      "Non è positivo",
+      "Rafforza sia il donatore che il destinatario",
+      "Solo per il destinatario",
+      "È imbarazzante"
+    ],
+    "correct": 1,
+    "explanation": "Esprimere gratitudine aumenta il benessere sia di chi dà che di chi riceve."
+  },
+  {
+    "question": "I bambini possono imparare la gratitudine?",
+    "options": [
+      "No, sono troppo giovani",
+      "Sì, può essere appresa a qualsiasi età",
+      "Solo adolescenti",
+      "Solo adulti"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine può essere appresa e praticata fin da giovani."
+  },
+  {
+    "question": "Come influisce la gratitudine sulla salute mentale?",
+    "options": [
+      "Nessun effetto",
+      "Riduce ansia e depressione",
+      "Pega la salute mentale",
+      "Effetto solo a breve termine"
+    ],
+    "correct": 1,
+    "explanation": "Le ricerche indicano che la gratitudine può ridurre i sintomi di ansia e depressione."
+  },
+  {
+    "question": "Cosa significa dare le cose per scontate?",
+    "options": [
+      "Essere grati",
+      "Non apprezzare ciò che hai",
+      "Essere soddisfatto",
+      "Essere realistico"
+    ],
+    "correct": 1,
+    "explanation": "Dare le cose per scontate significa non notare o apprezzare ciò che è buono."
+  },
+  {
+    "question": "La gratitudine è la stessa cosa che ignorare i problemi?",
+    "options": [
+      "Sì",
+      "No, riguarda anche vedere il lato positivo",
+      "Sono correlate",
+      "Solo a volte"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine non significa ignorare i problemi, ma anche riconoscere ciò che è positivo."
+  },
+  {
+    "question": "La gratitudine può migliorare la salute fisica?",
+    "options": [
+      "No",
+      "Sì, le ricerche mostrano effetti positivi sulla salute",
+      "Solo la salute mentale",
+      "È un mito"
+    ],
+    "correct": 1,
+    "explanation": "Le ricerche indicano che la gratitudine è collegata a un sonno migliore e un sistema immunitario più forte."
+  },
+  {
+    "question": "Cosa è meglio: pensare o scrivere gratitudine?",
+    "options": [
+      "Solo pensare",
+      "Scrivere ha un effetto più forte",
+      "Sono uguali",
+      "Nessuno funziona"
+    ],
+    "correct": 1,
+    "explanation": "Le ricerche indicano che scrivere la gratitudine ha un effetto positivo più forte."
+  },
+  {
+    "question": "Perché è importante essere specifici con la gratitudine?",
+    "options": [
+      "Non è importante",
+      "Cose specifiche danno una sensazione più forte",
+      "È meglio essere generali",
+      "Ci vuole troppo tempo"
+    ],
+    "correct": 1,
+    "explanation": "Essere specifici aiuta il cervello a percepire e apprezzare veramente ciò che è buono."
+  },
+  {
+    "question": "La gratitudine può aiutare con la solitudine?",
+    "options": [
+      "No",
+      "Sì, può evidenziare le connessioni positive",
+      "Solo in gruppo",
+      "La peggiora"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine può aiutare a notare e apprezzare le connessioni che hai."
+  },
+  {
+    "question": "Come può la gratitudine aiutare contro il paragone con gli altri?",
+    "options": [
+      "Non aiuta",
+      "Concentrandosi sulla propria vita",
+      "Paragonandosi di più",
+      "Evitando gli altri"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine sposta l'attenzione da ciò che gli altri hanno a ciò che hai e apprezzi tu."
+  },
+  {
+    "question": "È possibile provare gratitudine e tristezza allo stesso tempo?",
+    "options": [
+      "No",
+      "Sì, le emozioni possono coesistere",
+      "Devi scegliere",
+      "Solo se sei confuso"
+    ],
+    "correct": 1,
+    "explanation": "È perfettamente normale provare più emozioni contemporaneamente: la gratitudine non esclude la tristezza."
+  },
+  {
+    "question": "Cos'è una lettera di gratitudine?",
+    "options": [
+      "Una lamentela",
+      "Una lettera in cui esprimi gratitudine",
+      "Una fattura",
+      "Un invito"
+    ],
+    "correct": 1,
+    "explanation": "Una lettera di gratitudine è una lettera in cui esprimi la tua gratitudine a qualcuno."
+  },
+  {
+    "question": "La gratitudine può rafforzare il sistema immunitario?",
+    "options": [
+      "No",
+      "Sì, attraverso la riduzione dello stress",
+      "Solo con i farmaci",
+      "È un mito"
+    ],
+    "correct": 1,
+    "explanation": "La ricerca suggerisce che la gratitudine può avere effetti positivi sul sistema immunitario."
+  },
+  {
+    "question": "Cos'è un barattolo della gratitudine?",
+    "options": [
+      "Un vaso di fiori",
+      "Un barattolo in cui raccogli note di gratitudine",
+      "Un salvadanaio",
+      "Una decorazione"
+    ],
+    "correct": 1,
+    "explanation": "Un barattolo della gratitudine è un modo divertente per raccogliere note di gratitudine nel tempo."
+  },
+  {
+    "question": "Perché la gratitudine mattutina è efficace?",
+    "options": [
+      "Non è efficace",
+      "Imposta un tono positivo per la giornata",
+      "Il mattino non è importante",
+      "La sera è meglio"
+    ],
+    "correct": 1,
+    "explanation": "Iniziare la giornata con gratitudine può offrire una prospettiva positiva per il resto della giornata."
+  },
+  {
+    "question": "La gratitudine può influenzare le decisioni?",
+    "options": [
+      "No",
+      "Sì, può offrire una prospettiva migliore",
+      "Confonde",
+      "Solo nelle grandi decisioni"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine può aiutare a vedere le situazioni da una prospettiva più equilibrata."
+  },
+  {
+    "question": "Cos'è la gratitudine riflessiva?",
+    "options": [
+      "Guardarsi allo specchio",
+      "Ripensare alle esperienze positive",
+      "Una tecnica speciale",
+      "Meditazione"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine riflessiva riguarda il ripensare e apprezzare le esperienze passate nel tempo."
+  },
+  {
+    "question": "La gratitudine può aiutare con lo stress lavorativo?",
+    "options": [
+      "No",
+      "Sì, può offrire prospettiva",
+      "Solo a casa",
+      "È non professionale"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine sul lavoro può aumentare la soddisfazione e ridurre la sensazione di stress."
+  },
+  {
+    "question": "Cos'è una meditazione sulla gratitudine?",
+    "options": [
+      "Meditazione comune",
+      "Meditazione focalizzata sul positivo",
+      "Una forma di preghiera",
+      "Non esiste"
+    ],
+    "correct": 1,
+    "explanation": "La meditazione sulla gratitudine combina la meditazione con la riflessione sul positivo."
+  },
+  {
+    "question": "Perché la gratitudine è importante in famiglia?",
+    "options": [
+      "Non è importante",
+      "Rafforza i legami familiari",
+      "Solo per gli adulti",
+      "È troppo formale"
+    ],
+    "correct": 1,
+    "explanation": "Esprimere gratitudine in famiglia rafforza le relazioni e crea un ambiente positivo."
+  },
+  {
+    "question": "Si può essere grati per le sfide?",
+    "options": [
+      "No, è strano",
+      "Sì, per l'apprendimento e la crescita",
+      "Solo dopo",
+      "Mai"
+    ],
+    "correct": 1,
+    "explanation": "Le sfide possono offrire lezioni preziose per cui essere grati."
+  },
+  {
+    "question": "Cos'è la gratitudine prima dei pasti?",
+    "options": [
+      "Una tradizione",
+      "Apprezzare il cibo che hai",
+      "Solo religioso",
+      "Perdita di tempo"
+    ],
+    "correct": 1,
+    "explanation": "Essere grati prima dei pasti è un buon modo per praticare la gratitudine quotidiana."
+  },
+  {
+    "question": "Come può la gratitudine aiutare con la rabbia?",
+    "options": [
+      "Non aiuta",
+      "Può offrire una diversa prospettiva",
+      "Sopprime la rabbia",
+      "Solo temporaneamente"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine può aiutare a vedere la situazione da una prospettiva più ampia."
+  },
+  {
+    "question": "Chi è un partner di gratitudine?",
+    "options": [
+      "Un partner romantico",
+      "Qualcuno con cui condividi la gratitudine",
+      "Un terapeuta",
+      "Un collega"
+    ],
+    "correct": 1,
+    "explanation": "Un partner di gratitudine è qualcuno con cui condividi regolarmente momenti di gratitudine."
+  },
+  {
+    "question": "La gratitudine può aiutare con l'autocritica?",
+    "options": [
+      "No",
+      "Sì, concentrandosi sui punti di forza",
+      "Rafforza la critica",
+      "Solo per alcuni"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine per i propri punti di forza può contrastare un'eccessiva autocritica."
+  },
+  {
+    "question": "Cos'è la gratitudine serale?",
+    "options": [
+      "Essere grati di sera",
+      "Riflettere sulle cose buone della giornata",
+      "Una festa",
+      "Una tradizione"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine serale significa concludere la giornata pensando a ciò di cui sei grato."
+  },
+  {
+    "question": "Perché le piccole cose sono importanti nella gratitudine?",
+    "options": [
+      "Non sono importanti",
+      "Le piccole cose costituiscono la maggior parte della vita",
+      "Contano solo le grandi cose",
+      "È superficiale"
+    ],
+    "correct": 1,
+    "explanation": "Le piccole cose quotidiane costituiscono gran parte della vita e meritano apprezzamento."
+  },
+  {
+    "question": "La gratitudine può rafforzare l'ottimismo?",
+    "options": [
+      "No",
+      "Sì, offre una visione più positiva",
+      "È ingenuo",
+      "Solo per gli ottimisti"
+    ],
+    "correct": 1,
+    "explanation": "Una pratica regolare della gratitudine può rafforzare un atteggiamento di vita più ottimistico."
+  },
+  {
+    "question": "Cos'è la gratitudine per il corpo?",
+    "options": [
+      "Essere soddisfatti dell'aspetto",
+      "Apprezzare le funzioni del corpo",
+      "Esercizio fisico",
+      "Dieta"
+    ],
+    "correct": 1,
+    "explanation": "Essere grati per ciò che il corpo può fare può migliorare l'immagine corporea."
+  },
+  {
+    "question": "Come può la gratitudine aiutare nei conflitti?",
+    "options": [
+      "Non aiuta",
+      "Può offrire una prospettiva sul positivo nella relazione",
+      "Evitare il conflitto",
+      "Solo dopo"
+    ],
+    "correct": 1,
+    "explanation": "Ricordare il positivo può aiutare a gestire i conflitti in modo più costruttivo."
+  },
+  {
+    "question": "La gratitudine può diventare un'abitudine?",
+    "options": [
+      "No",
+      "Sì, con una pratica regolare",
+      "È troppo difficile",
+      "Solo per alcuni"
+    ],
+    "correct": 1,
+    "explanation": "Come tutte le abitudini, la gratitudine può essere rafforzata attraverso una pratica regolare."
+  },
+  {
+    "question": "Cosa sono i rituali di gratitudine?",
+    "options": [
+      "Rituali religiosi",
+      "Pratiche regolari di gratitudine",
+      "Occasioni speciali",
+      "Feste di famiglia"
+    ],
+    "correct": 1,
+    "explanation": "I rituali di gratitudine sono abitudini che coltivi regolarmente per sviluppare la gratitudine."
+  },
+  {
+    "question": "Come influisce la gratitudine sulla creatività?",
+    "options": [
+      "Nessun effetto",
+      "Una mente positiva può favorire la creatività",
+      "Inibisce la creatività",
+      "Solo per artisti"
+    ],
+    "correct": 1,
+    "explanation": "Una mente positiva grazie alla gratitudine può aprire a un pensiero più creativo."
+  },
+  {
+    "question": "La gratitudine può essere condivisa in gruppi?",
+    "options": [
+      "No",
+      "Sì, potenzia l'esperienza",
+      "È imbarazzante",
+      "Solo in terapia"
+    ],
+    "correct": 1,
+    "explanation": "Condividere la gratitudine in gruppo può creare comunità e rafforzare le emozioni positive."
+  },
+  {
+    "question": "Cos'è la gratitudine per la natura?",
+    "options": [
+      "Attivismo ambientale",
+      "Apprezzare la bellezza della natura",
+      "Solo per gli amanti dell'aria aperta",
+      "È troppo romantico"
+    ],
+    "correct": 1,
+    "explanation": "Essere grati per la natura può aumentare il benessere e la consapevolezza ambientale."
+  },
+  {
+    "question": "Perché la gratitudine può sembrare difficile?",
+    "options": [
+      "Non è difficile",
+      "I pensieri negativi possono dominare",
+      "È falsa",
+      "Solo per i negativi"
+    ],
+    "correct": 1,
+    "explanation": "Il cervello tende a concentrarsi sul negativo, quindi la gratitudine richiede pratica."
+  },
+  {
+    "question": "La gratitudine può aiutare con il dolore?",
+    "options": [
+      "No",
+      "Sì, apprezzando i ricordi",
+      "È irrispettoso",
+      "Solo dopo"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine per i ricordi e il tempo trascorso insieme può far parte del processo di lutto."
+  },
+  {
+    "question": "Cos'è la gratitudine per il momento?",
+    "options": [
+      "Essere impaziente",
+      "Apprezzare il presente",
+      "Dimenticare il passato",
+      "Solo meditazione"
+    ],
+    "correct": 1,
+    "explanation": "Essere grati per il momento significa apprezzare ciò che sta accadendo ora."
+  },
+  {
+    "question": "Come può la gratitudine aiutare con le preoccupazioni?",
+    "options": [
+      "Non aiuta",
+      "Può spostare l'attenzione sul presente",
+      "Ignora le preoccupazioni",
+      "Solo per chi è calmo"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine può aiutare a riportare l'attenzione su ciò che è positivo nel presente."
+  },
+  {
+    "question": "La gratitudine può essere imparata?",
+    "options": [
+      "No, è innata",
+      "Sì, è una abilità",
+      "Solo da bambini",
+      "È troppo tardi"
+    ],
+    "correct": 1,
+    "explanation": "La gratitudine è una abilità che può essere sviluppata e rafforzata attraverso la pratica."
+  },
+  {
+    "question": "Qual è il momento migliore per la gratitudine?",
+    "options": [
+      "Solo al mattino",
+      "In qualsiasi momento che ti conviene",
+      "Solo la sera",
+      "Non è importante"
+    ],
+    "correct": 1,
+    "explanation": "Il momento migliore è quello che funziona per te e la tua routine."
+  }
+]

@@ -1,0 +1,541 @@
+[
+  {
+    "question": "¿Qué es el autocuidado?",
+    "options": [
+      "Egoísmo",
+      "Cuidar de tus propias necesidades para mejorar la salud",
+      "Ignorar a los demás",
+      "Tratamiento de spa"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado implica atender a tus necesidades físicas, mentales y emocionales."
+  },
+  {
+    "question": "¿Es el autocuidado egoísta?",
+    "options": [
+      "Sí, siempre",
+      "No, es necesario para poder funcionar bien",
+      "Solo a veces",
+      "Depende de la situación"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado es necesario para tener energía y capacidad para cuidar de los demás."
+  },
+  {
+    "question": "¿Cuál es un ejemplo de autocuidado físico?",
+    "options": [
+      "Trabajar horas extras",
+      "Dormir lo suficiente",
+      "Revisar el correo electrónico",
+      "Ver las noticias"
+    ],
+    "correct": 1,
+    "explanation": "Dormir es un aspecto básico del autocuidado físico que afecta todo el cuerpo."
+  },
+  {
+    "question": "¿Qué es el autocuidado emocional?",
+    "options": [
+      "Reprimir emociones",
+      "Reconocer y procesar emociones",
+      "Ignorar emociones",
+      "Estar siempre feliz"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado emocional implica reconocer y procesar tus emociones."
+  },
+  {
+    "question": "¿Por qué son importantes los límites para el autocuidado?",
+    "options": [
+      "No son importantes",
+      "Protegen tu tiempo y energía",
+      "Te hacen impopular",
+      "Son egoístas"
+    ],
+    "correct": 1,
+    "explanation": "Los límites saludables protegen tu tiempo y energía, permitiéndote cuidar de ti mismo."
+  },
+  {
+    "question": "¿Qué es el autocuidado mental?",
+    "options": [
+      "Nunca pensar",
+      "Actividades que estimulan y descansan el cerebro",
+      "Trabajar constantemente",
+      "Evitar retos"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado mental incluye actividades que estimulan y permiten descansar al cerebro."
+  },
+  {
+    "question": "¿Cómo puede la naturaleza ser autocuidado?",
+    "options": [
+      "No puede serlo",
+      "Pasar tiempo en la naturaleza reduce el estrés",
+      "Solo para algunos",
+      "La naturaleza es peligrosa"
+    ],
+    "correct": 1,
+    "explanation": "Los estudios muestran que pasar tiempo en la naturaleza reduce el estrés y mejora el humor."
+  },
+  {
+    "question": "¿Es autocuidado decir no?",
+    "options": [
+      "No, es de mala educación",
+      "Sí, protege tus límites",
+      "Solo a extraños",
+      "Nunca"
+    ],
+    "correct": 1,
+    "explanation": "Decir no cuando es necesario es una parte importante del autocuidado."
+  },
+  {
+    "question": "¿Qué es el autocuidado social?",
+    "options": [
+      "Estar siempre solo",
+      "Cultivar relaciones que te den energía",
+      "Tener la mayor cantidad de amigos",
+      "Estar con todos"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado social implica tener relaciones significativas que te apoyen."
+  },
+  {
+    "question": "¿Por qué son importantes las rutinas para el autocuidado?",
+    "options": [
+      "Son aburridas",
+      "Crean estructura y previsibilidad",
+      "Limitan la libertad",
+      "Son innecesarias"
+    ],
+    "correct": 1,
+    "explanation": "Las rutinas brindan estructura y facilitan incluir el autocuidado en la vida diaria."
+  },
+  {
+    "question": "¿Qué es el autocuidado espiritual?",
+    "options": [
+      "Solo religión",
+      "Actividades que dan sentido y propósito",
+      "Solo meditación",
+      "No es una cosa"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado espiritual se trata de conectarte con lo que te da sentido y propósito."
+  },
+  {
+    "question": "¿Cómo afecta la alimentación al autocuidado?",
+    "options": [
+      "No lo hace",
+      "La comida nutritiva apoya cuerpo y mente",
+      "Solo el peso",
+      "La comida no es importante"
+    ],
+    "correct": 1,
+    "explanation": "Lo que comes influye en tus niveles de energía, humor y salud general."
+  },
+  {
+    "question": "¿Es el descanso una forma de autocuidado?",
+    "options": [
+      "No, es pereza",
+      "Sí, el cuerpo y la mente necesitan descanso",
+      "Solo cuando estás enfermo",
+      "El descanso está sobrevalorado"
+    ],
+    "correct": 1,
+    "explanation": "El descanso es esencial para el funcionamiento óptimo del cuerpo y la mente."
+  },
+  {
+    "question": "¿Qué significa escuchar al cuerpo?",
+    "options": [
+      "Ignorar señales",
+      "Prestar atención a las necesidades del cuerpo",
+      "Solo cuando estás enfermo",
+      "No es posible"
+    ],
+    "correct": 1,
+    "explanation": "Escuchar al cuerpo significa estar atento a señales de hambre, cansancio, etc."
+  },
+  {
+    "question": "¿Por qué son importantes los pasatiempos para el autocuidado?",
+    "options": [
+      "Son una pérdida de tiempo",
+      "Ofrecen alegría y relajación",
+      "Solo para niños",
+      "Son productivos"
+    ],
+    "correct": 1,
+    "explanation": "Los pasatiempos proporcionan alegría, expresión creativa y desconexión mental."
+  },
+  {
+    "question": "¿Puede el autocuidado ser gratuito?",
+    "options": [
+      "No, siempre cuesta",
+      "Sí, muchas actividades son gratis",
+      "Solo las cosas malas",
+      "La mayoría cuesta"
+    ],
+    "correct": 1,
+    "explanation": "Muchas formas de autocuidado son gratuitas: pasear, respirar, dormir, tiempo con amigos."
+  },
+  {
+    "question": "¿Cuál es un signo de que necesitas más autocuidado?",
+    "options": [
+      "Mucha energía",
+      "Agotamiento constante o irritabilidad",
+      "Buen ánimo",
+      "Productividad"
+    ],
+    "correct": 1,
+    "explanation": "El agotamiento y la irritabilidad pueden ser señales de que descuidas el autocuidado."
+  },
+  {
+    "question": "¿Cómo puede ser el escribir un diario un autocuidado?",
+    "options": [
+      "No puede serlo",
+      "Ayuda a procesar pensamientos y emociones",
+      "Solo para escritores",
+      "Es aburrido"
+    ],
+    "correct": 1,
+    "explanation": "Escribir un diario ofrece espacio para la reflexión y el procesamiento de experiencias."
+  },
+  {
+    "question": "¿Es importante planificar el autocuidado?",
+    "options": [
+      "No, ocurre naturalmente",
+      "Sí, de lo contrario no se prioriza",
+      "Solo para personas ocupadas",
+      "Planificar es estresante"
+    ],
+    "correct": 1,
+    "explanation": "Planificar el autocuidado asegura que realmente se le dé prioridad."
+  },
+  {
+    "question": "¿Qué es el autocuidado profesional?",
+    "options": [
+      "Trabajar más",
+      "Establecer límites en el trabajo y evitar el agotamiento",
+      "Estar siempre disponible",
+      "Ignorar el estrés"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado profesional implica límites saludables en el trabajo y prevenir el agotamiento."
+  },
+  {
+    "question": "¿Qué es el autocuidado creativo?",
+    "options": [
+      "Ser un artista",
+      "Actividades que te permitan expresarte creativamente",
+      "Solo para niños",
+      "Decorar el hogar"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado creativo implica participar en actividades que permitan la expresión creativa."
+  },
+  {
+    "question": "¿Cómo puede la música ser autocuidado?",
+    "options": [
+      "No puede serlo",
+      "Escuchar o tocar puede regular el ánimo",
+      "Solo música clásica",
+      "Solo música alta"
+    ],
+    "correct": 1,
+    "explanation": "La música puede regular las emociones, reducir el estrés y mejorar el bienestar."
+  },
+  {
+    "question": "¿Qué es el autocuidado financiero?",
+    "options": [
+      "Gastar mucho dinero",
+      "Tomar control de tus finanzas para reducir el estrés",
+      "Nunca gastar dinero",
+      "Solo para ricos"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado financiero implica tener control sobre tus finanzas para reducir el estrés económico."
+  },
+  {
+    "question": "¿Por qué es importante pedir ayuda?",
+    "options": [
+      "Es una debilidad",
+      "Pedir ayuda es una forma de autocuidado",
+      "Solo en crisis",
+      "Es embarazoso"
+    ],
+    "correct": 1,
+    "explanation": "Pedir ayuda cuando lo necesitas es una parte importante del autocuidado."
+  },
+  {
+    "question": "¿Qué es una desintoxicación digital?",
+    "options": [
+      "Reparar el teléfono",
+      "Tomar un descanso de pantallas y tecnología",
+      "Eliminar aplicaciones",
+      "Actualizar dispositivos"
+    ],
+    "correct": 1,
+    "explanation": "La desintoxicación digital es una pausa consciente de la tecnología para descansar la mente."
+  },
+  {
+    "question": "¿Cómo afecta la amistad al autocuidado?",
+    "options": [
+      "Ningún efecto",
+      "Las buenas amistades apoyan la salud mental",
+      "La amistad es solo social",
+      "Toma demasiado tiempo"
+    ],
+    "correct": 1,
+    "explanation": "Las amistades significativas son importantes para el apoyo emocional y el bienestar."
+  },
+  {
+    "question": "¿Cuál es la diferencia entre descanso y sueño?",
+    "options": [
+      "Son lo mismo",
+      "El descanso es relajación consciente, el sueño es inconsciente",
+      "El sueño es mejor",
+      "Descansar es ser perezoso"
+    ],
+    "correct": 1,
+    "explanation": "El descanso es relajación consciente mientras estás despierto, y también es esencial para el cuerpo y la mente."
+  },
+  {
+    "question": "¿Pueden los ejercicios de respiración ser autocuidado?",
+    "options": [
+      "No",
+      "Sí, pueden calmar el sistema nervioso",
+      "Solo durante la meditación",
+      "No tienen efecto"
+    ],
+    "correct": 1,
+    "explanation": "Los ejercicios de respiración son una forma sencilla y efectiva de autocuidado accesible en cualquier lugar."
+  },
+  {
+    "question": "¿Qué es el amor propio?",
+    "options": [
+      "Narcisismo",
+      "Tratarte con amabilidad y aceptación",
+      "Ser egoísta",
+      "Siempre ponerse primero"
+    ],
+    "correct": 1,
+    "explanation": "El amor propio implica aceptarte y tratarte con amabilidad, incluso con tus defectos."
+  },
+  {
+    "question": "¿Por qué son importantes los descansos regulares?",
+    "options": [
+      "Son una pérdida de tiempo",
+      "Previenen el agotamiento y aumentan la productividad",
+      "Solo para perezosos",
+      "Rompen el flujo"
+    ],
+    "correct": 1,
+    "explanation": "Los descansos regulares dan descanso al cerebro y pueden aumentar la productividad."
+  },
+  {
+    "question": "¿Qué es un plan de autocuidado?",
+    "options": [
+      "Un plan de ejercicios",
+      "Un plan para cuidar de ti mismo",
+      "Una dieta",
+      "Un plan de tratamiento"
+    ],
+    "correct": 1,
+    "explanation": "Un plan de autocuidado es un plan personal para diversas formas de autocuidado."
+  },
+  {
+    "question": "¿Puede el autocuidado verse diferente para cada persona?",
+    "options": [
+      "No, es igual para todos",
+      "Sí, es individual",
+      "Solo para algunos",
+      "Existen reglas fijas"
+    ],
+    "correct": 1,
+    "explanation": "El autocuidado es personal y puede ser completamente diferente de una persona a otra."
+  },
+  {
+    "question": "¿Qué es la autocompasión?",
+    "options": [
+      "Sentir lástima por uno mismo",
+      "Ser amable contigo mismo en momentos difíciles",
+      "Perdonar todo",
+      "No asumir responsabilidades"
+    ],
+    "correct": 1,
+    "explanation": "La autocompasión significa tratarte con amabilidad, especialmente cuando las cosas son difíciles."
+  },
+  {
+    "question": "¿Cómo puede el movimiento ser autocuidado?",
+    "options": [
+      "Solo cuentan los entrenamientos intensos",
+      "Cualquier movimiento que se sienta bien es autocuidado",
+      "El ejercicio es un deber",
+      "Solo para los atléticos"
+    ],
+    "correct": 1,
+    "explanation": "El movimiento que se siente bien para tu cuerpo es un valioso autocuidado."
+  },
+  {
+    "question": "¿Qué es una rutina de mañana?",
+    "options": [
+      "Levantarse tarde",
+      "Rutinas matutinas conscientes que establecen el tono del día",
+      "Solo para madrugadores",
+      "Revisar el móvil primero"
+    ],
+    "correct": 1,
+    "explanation": "Una buena rutina de mañana puede darte un comienzo positivo al día."
+  },
+  {
+    "question": "¿Puede la terapia ser autocuidado?",
+    "options": [
+      "No, es un tratamiento",
+      "Sí, buscar ayuda es autocuidado",
+      "Solo para enfermos",
+      "Es muy caro"
+    ],
+    "correct": 1,
+    "explanation": "Buscar ayuda profesional cuando la necesitas es una forma importante de autocuidado."
+  },
+  {
+    "question": "¿Qué es el movimiento consciente?",
+    "options": [
+      "Movimiento rápido",
+      "Movimiento con atención plena",
+      "Solo yoga",
+      "Quietud"
+    ],
+    "correct": 1,
+    "explanation": "El movimiento consciente es moverte con plena atención a tu cuerpo y respiración."
+  },
+  {
+    "question": "¿Por qué es la gratitud parte del autocuidado?",
+    "options": [
+      "No lo es",
+      "Mejora el humor y la perspectiva",
+      "Solo para los positivos",
+      "Es ingenuo"
+    ],
+    "correct": 1,
+    "explanation": "La práctica de la gratitud apoya la salud mental y es una forma de autocuidado emocional."
+  },
+  {
+    "question": "¿Qué es una rutina de noche?",
+    "options": [
+      "Trabajar hasta tarde",
+      "Rutinas nocturnas conscientes para mejor sueño",
+      "Ver TV hasta la medianoche",
+      "Revisar el correo electrónico"
+    ],
+    "correct": 1,
+    "explanation": "Buenas rutinas nocturnas preparan el cuerpo y la mente para descansar y dormir bien."
+  },
+  {
+    "question": "¿Puede la lectura ser autocuidado?",
+    "options": [
+      "Solo libros de autoayuda",
+      "Sí, la lectura proporciona estimulación mental y descanso",
+      "Leer es aburrido",
+      "Solo para estudiantes"
+    ],
+    "correct": 1,
+    "explanation": "Leer puede ser tanto estimulante como relajante, y es un valioso autocuidado."
+  },
+  {
+    "question": "¿Qué son los rituales de baño o ducha?",
+    "options": [
+      "Solo higiene",
+      "Rituales conscientes para relajación y cuidado",
+      "Pérdida de tiempo",
+      "Solo para lujo"
+    ],
+    "correct": 1,
+    "explanation": "Convertir el baño o la ducha en un ritual consciente puede ser relajante y nutritivo."
+  },
+  {
+    "question": "¿Cómo puede la aromaterapia ser autocuidado?",
+    "options": [
+      "No puede serlo",
+      "Los aromas pueden influir en el estado de ánimo y el bienestar",
+      "Solo placebo",
+      "Solo para algunos"
+    ],
+    "correct": 1,
+    "explanation": "La aromaterapia puede influir en el estado de ánimo y el estrés a través del olfato."
+  },
+  {
+    "question": "¿Qué es establecer límites como autocuidado?",
+    "options": [
+      "Ser difícil",
+      "Proteger tu tiempo y energía",
+      "Evitar a todos",
+      "Ser egoísta"
+    ],
+    "correct": 1,
+    "explanation": "Establecer límites protege tus recursos y es un autocuidado importante."
+  },
+  {
+    "question": "¿Puede el silencio ser autocuidado?",
+    "options": [
+      "No, es aburrido",
+      "Sí, el silencio da descanso al cerebro",
+      "Solo para introvertidos",
+      "Es difícil"
+    ],
+    "correct": 1,
+    "explanation": "Períodos de silencio permiten que el cerebro descanse y procese."
+  },
+  {
+    "question": "¿Qué es un chequeo contigo mismo?",
+    "options": [
+      "Revisar el peso",
+      "Verificar regularmente tus sentimientos y necesidades",
+      "Ir al médico",
+      "Preguntar a otros"
+    ],
+    "correct": 1,
+    "explanation": "Un chequeo es detenerse para preguntarte cómo te sientes realmente."
+  },
+  {
+    "question": "¿Por qué es importante celebrar pequeñas victorias?",
+    "options": [
+      "Es infantil",
+      "Fomenta una autoimagen positiva",
+      "Solo cuentan las grandes victorias",
+      "Es presumir"
+    ],
+    "correct": 1,
+    "explanation": "Reconocer pequeñas victorias fortalece la motivación y la autoimagen."
+  },
+  {
+    "question": "¿Puede ordenar ser autocuidado?",
+    "options": [
+      "No, es solo ordenar",
+      "Sí, un entorno ordenado puede dar tranquilidad mental",
+      "Solo para organizados",
+      "Lleva demasiado tiempo"
+    ],
+    "correct": 1,
+    "explanation": "Un ambiente ordenado puede reducir el estrés y dar una sensación de control."
+  },
+  {
+    "question": "¿Qué es hablarse con compasión?",
+    "options": [
+      "Hablar en voz alta",
+      "Hablarte a ti mismo de manera amable",
+      "Pensamiento positivo",
+      "Elogiarse constantemente"
+    ],
+    "correct": 1,
+    "explanation": "Hablarse con compasión es dirigirte a ti mismo como lo harías con un buen amigo."
+  },
+  {
+    "question": "¿Puede la risa ser autocuidado?",
+    "options": [
+      "No, es solo diversión",
+      "Sí, la risa libera endorfinas y reduce el estrés",
+      "Solo cuando estás feliz",
+      "Es poco serio"
+    ],
+    "correct": 1,
+    "explanation": "La risa tiene beneficios reales para la salud y es una forma de autocuidado."
+  }
+]

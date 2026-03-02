@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Was ist Selbstfürsorge?",
+    "options": [
+      "Egoismus",
+      "Sich um eigene Bedürfnisse für bessere Gesundheit kümmern",
+      "Andere ignorieren",
+      "Wellness-Behandlung"
+    ],
+    "correct": 1,
+    "explanation": "Selbstfürsorge bedeutet, sich um seine physischen, mentalen und emotionalen Bedürfnisse zu kümmern."
+  },
+  {
+    "question": "Ist Selbstfürsorge egoistisch?",
+    "options": [
+      "Ja, immer",
+      "Nein, es ist notwendig, um gut funktionieren zu können",
+      "Nur manchmal",
+      "Es hängt von der Situation ab"
+    ],
+    "correct": 1,
+    "explanation": "Selbstfürsorge ist notwendig, um Energie und Kapazität zu haben, sich um andere zu kümmern."
+  },
+  {
+    "question": "Was ist ein Beispiel für physische Selbstfürsorge?",
+    "options": [
+      "Überstunden machen",
+      "Genügend Schlaf bekommen",
+      "E-Mails checken",
+      "Nachrichten schauen"
+    ],
+    "correct": 1,
+    "explanation": "Schlaf ist grundlegende physische Selbstfürsorge, die den gesamten Körper beeinflusst."
+  },
+  {
+    "question": "Was ist emotionale Selbstfürsorge?",
+    "options": [
+      "Gefühle unterdrücken",
+      "Gefühle anerkennen und verarbeiten",
+      "Gefühle ignorieren",
+      "Immer glücklich sein"
+    ],
+    "correct": 1,
+    "explanation": "Emotionale Selbstfürsorge bedeutet, den eigenen Gefühlen Raum zu geben und sie zu verarbeiten."
+  },
+  {
+    "question": "Warum sind Grenzen wichtig für Selbstfürsorge?",
+    "options": [
+      "Sie sind nicht wichtig",
+      "Sie schützen Zeit und Energie",
+      "Sie machen dich unpopulär",
+      "Sie sind egoistisch"
+    ],
+    "correct": 1,
+    "explanation": "Gesunde Grenzen schützen deine Zeit und Energie, sodass du dich um dich selbst kümmern kannst."
+  },
+  {
+    "question": "Was ist mentale Selbstfürsorge?",
+    "options": [
+      "Nie nachdenken",
+      "Aktivitäten, die das Gehirn stimulieren und ausruhen",
+      "Ständig arbeiten",
+      "Herausforderungen vermeiden"
+    ],
+    "correct": 1,
+    "explanation": "Mentale Selbstfürsorge umfasst Aktivitäten, die das Gehirn sowohl stimulieren als auch ruhen lassen."
+  },
+  {
+    "question": "Wie kann die Natur Selbstfürsorge sein?",
+    "options": [
+      "Kann es nicht",
+      "Zeit in der Natur reduziert Stress",
+      "Nur für einige",
+      "Die Natur ist gefährlich"
+    ],
+    "correct": 1,
+    "explanation": "Forschung zeigt, dass Zeit in der Natur Stress reduziert und die Stimmung verbessert."
+  },
+  {
+    "question": "Ist es Selbstfürsorge, nein zu sagen?",
+    "options": [
+      "Nein, es ist unhöflich",
+      "Ja, es schützt deine Grenzen",
+      "Nur zu Fremden",
+      "Niemals"
+    ],
+    "correct": 1,
+    "explanation": "Nein zu sagen, wenn es notwendig ist, ist ein wichtiger Teil der Selbstfürsorge."
+  },
+  {
+    "question": "Was ist soziale Selbstfürsorge?",
+    "options": [
+      "Immer allein sein",
+      "Beziehungen pflegen, die Energie geben",
+      "So viele Freunde wie möglich haben",
+      "Mit allen zusammen sein"
+    ],
+    "correct": 1,
+    "explanation": "Soziale Selbstfürsorge bedeutet, bedeutungsvolle Beziehungen zu haben, die dich unterstützen."
+  },
+  {
+    "question": "Warum sind Routinen wichtig für Selbstfürsorge?",
+    "options": [
+      "Sie sind langweilig",
+      "Sie schaffen Struktur und Vorhersehbarkeit",
+      "Sie begrenzen die Freiheit",
+      "Sie sind unnötig"
+    ],
+    "correct": 1,
+    "explanation": "Routinen bieten Struktur, die es erleichtert, Selbstfürsorge in den Alltag zu integrieren."
+  },
+  {
+    "question": "Was ist spirituelle Selbstfürsorge?",
+    "options": [
+      "Nur Religion",
+      "Aktivitäten, die Sinn und Zweck geben",
+      "Nur Meditation",
+      "Kein Ding"
+    ],
+    "correct": 1,
+    "explanation": "Spirituelle Selbstfürsorge bedeutet, sich mit dem zu verbinden, was Ihnen Sinn und Zweck gibt."
+  },
+  {
+    "question": "Wie beeinflusst Ernährung die Selbstfürsorge?",
+    "options": [
+      "Tut es nicht",
+      "Nahrhafte Lebensmittel unterstützen Körper und Geist",
+      "Nur das Gewicht",
+      "Essen ist nicht wichtig"
+    ],
+    "correct": 1,
+    "explanation": "Was Sie essen, beeinflusst Ihr Energieniveau, Ihre Stimmung und Ihre allgemeine Gesundheit."
+  },
+  {
+    "question": "Ist Ruhe eine Form der Selbstfürsorge?",
+    "options": [
+      "Nein, das ist Faulheit",
+      "Ja, Körper und Geist brauchen Ruhe",
+      "Nur wenn man krank ist",
+      "Ruhe ist überbewertet"
+    ],
+    "correct": 1,
+    "explanation": "Ruhe ist essenziell, damit Körper und Geist optimal funktionieren."
+  },
+  {
+    "question": "Was bedeutet es, auf den Körper zu hören?",
+    "options": [
+      "Signale ignorieren",
+      "Den Bedürfnissen des Körpers Aufmerksamkeit schenken",
+      "Nur wenn man krank ist",
+      "Es ist nicht möglich"
+    ],
+    "correct": 1,
+    "explanation": "Auf den Körper zu hören bedeutet, auf Signale wie Hunger, Müdigkeit usw. zu achten."
+  },
+  {
+    "question": "Warum sind Hobbys wichtig für die Selbstfürsorge?",
+    "options": [
+      "Sie sind Zeitverschwendung",
+      "Sie bringen Freude und Entspannung",
+      "Nur für Kinder",
+      "Sie sind produktiv"
+    ],
+    "correct": 1,
+    "explanation": "Hobbys bringen Freude, kreative Entfaltung und mentale Entspannung."
+  },
+  {
+    "question": "Kann Selbstfürsorge kostenlos sein?",
+    "options": [
+      "Nein, sie kostet immer",
+      "Ja, viele Aktivitäten sind kostenlos",
+      "Nur die schlechten Dinge",
+      "Das Meiste kostet"
+    ],
+    "correct": 1,
+    "explanation": "Viele Formen der Selbstfürsorge sind kostenlos: Spaziergänge, Atmen, Schlafen, Zeit mit Freunden."
+  },
+  {
+    "question": "Was ist ein Zeichen dafür, dass Sie mehr Selbstfürsorge brauchen?",
+    "options": [
+      "Viel Energie",
+      "Ständige Erschöpfung oder Reizbarkeit",
+      "Gute Laune",
+      "Produktivität"
+    ],
+    "correct": 1,
+    "explanation": "Erschöpfung und Reizbarkeit können Anzeichen dafür sein, dass Sie die Selbstfürsorge vernachlässigen."
+  },
+  {
+    "question": "Wie kann Tagebuchschreiben Selbstfürsorge sein?",
+    "options": [
+      "Kann es nicht",
+      "Es hilft, Gedanken und Gefühle zu verarbeiten",
+      "Nur für Autoren",
+      "Es ist langweilig"
+    ],
+    "correct": 1,
+    "explanation": "Tagebuchschreiben bietet Raum für Reflexion und das Verarbeiten von Erlebnissen."
+  },
+  {
+    "question": "Ist es wichtig, Selbstfürsorge zu planen?",
+    "options": [
+      "Nein, es passiert natürlich",
+      "Ja, sonst wird es nicht priorisiert",
+      "Nur für die Vielbeschäftigten",
+      "Planung ist stressig"
+    ],
+    "correct": 1,
+    "explanation": "Selbstfürsorge zu planen stellt sicher, dass sie tatsächlich priorisiert wird."
+  },
+  {
+    "question": "Was ist professionelle Selbstfürsorge?",
+    "options": [
+      "Mehr arbeiten",
+      "Grenzen bei der Arbeit setzen und Burnout vermeiden",
+      "Immer erreichbar sein",
+      "Stress ignorieren"
+    ],
+    "correct": 1,
+    "explanation": "Professionelle Selbstfürsorge bedeutet, gesunde Arbeitsgrenzen zu setzen und Burnout zu verhindern."
+  },
+  {
+    "question": "Was ist kreative Selbstfürsorge?",
+    "options": [
+      "Ein Künstler sein",
+      "Aktivitäten, die kreativen Ausdruck ermöglichen",
+      "Nur für Kinder",
+      "Das Zuhause dekorieren"
+    ],
+    "correct": 1,
+    "explanation": "Kreative Selbstfürsorge bedeutet, sich mit Aktivitäten zu beschäftigen, die kreativen Ausdruck fördern."
+  },
+  {
+    "question": "Wie kann Musik Selbstfürsorge sein?",
+    "options": [
+      "Kann es nicht",
+      "Musik hören oder spielen kann die Stimmung regulieren",
+      "Nur klassische Musik",
+      "Nur laute Musik"
+    ],
+    "correct": 1,
+    "explanation": "Musik kann Emotionen regulieren, Stress reduzieren und das Wohlbefinden steigern."
+  },
+  {
+    "question": "Was ist finanzielle Selbstfürsorge?",
+    "options": [
+      "Viel Geld ausgeben",
+      "Die Kontrolle über die Finanzen übernehmen, um weniger Stress zu haben",
+      "Niemals Geld ausgeben",
+      "Nur für Reiche"
+    ],
+    "correct": 1,
+    "explanation": "Finanzielle Selbstfürsorge bedeutet, Überblick und Kontrolle zu haben, um finanziellen Stress zu reduzieren."
+  },
+  {
+    "question": "Warum ist es wichtig, um Hilfe zu bitten?",
+    "options": [
+      "Es ist Schwäche",
+      "Um Hilfe zu bitten, ist eine Form der Selbstfürsorge",
+      "Nur in Krisen",
+      "Es ist peinlich"
+    ],
+    "correct": 1,
+    "explanation": "Um Hilfe zu bitten, wenn Sie sie brauchen, ist ein wichtiger Teil der Selbstfürsorge."
+  },
+  {
+    "question": "Was ist digitaler Detox?",
+    "options": [
+      "Das Handy reparieren",
+      "Eine Pause von Bildschirmen und Technologie nehmen",
+      "Apps löschen",
+      "Geräte aufrüsten"
+    ],
+    "correct": 1,
+    "explanation": "Digitaler Detox ist eine bewusste Pause von Technologie für mentale Erholung."
+  },
+  {
+    "question": "Wie beeinflussen Freundschaften die Selbstfürsorge?",
+    "options": [
+      "Keine Auswirkung",
+      "Gute Freundschaften unterstützen die mentale Gesundheit",
+      "Freundschaft ist nur sozial",
+      "Es kostet zu viel Zeit"
+    ],
+    "correct": 1,
+    "explanation": "Bedeutungsvolle Freundschaften sind wichtig für emotionale Unterstützung und Wohlbefinden."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen Ruhe und Schlaf?",
+    "options": [
+      "Sie sind das Gleiche",
+      "Ruhe ist bewusste Entspannung, Schlaf ist unbewusst",
+      "Schlaf ist besser",
+      "Ruhe ist Faulheit"
+    ],
+    "correct": 1,
+    "explanation": "Ruhe ist bewusste Entspannung, während Sie wach sind, und ist auch wichtig für Körper und Geist."
+  },
+  {
+    "question": "Können Atemübungen Selbstfürsorge sein?",
+    "options": [
+      "Nein",
+      "Ja, sie können das Nervensystem beruhigen",
+      "Nur bei Meditation",
+      "Sie haben keinen Effekt"
+    ],
+    "correct": 1,
+    "explanation": "Atemübungen sind eine einfache und effektive Form der Selbstfürsorge, die überall verfügbar ist."
+  },
+  {
+    "question": "Was ist Selbstliebe?",
+    "options": [
+      "Narzissmus",
+      "Sich selbst mit Freundlichkeit und Akzeptanz behandeln",
+      "Egoistisch sein",
+      "Immer an erster Stelle kommen"
+    ],
+    "correct": 1,
+    "explanation": "Selbstliebe bedeutet, sich selbst mit Akzeptanz und Freundlichkeit zu begegnen, einschließlich der eigenen Fehler."
+  },
+  {
+    "question": "Warum sind regelmäßige Pausen wichtig?",
+    "options": [
+      "Sie sind Zeitverschwendung",
+      "Sie verhindern Burnout und steigern die Produktivität",
+      "Nur für Faule",
+      "Sie unterbrechen den Fluss"
+    ],
+    "correct": 1,
+    "explanation": "Regelmäßige Pausen geben dem Gehirn Ruhe und können tatsächlich die Produktivität steigern."
+  },
+  {
+    "question": "Was ist ein Selbstfürsorgeplan?",
+    "options": [
+      "Ein Trainingsplan",
+      "Ein Plan, wie man sich um sich selbst kümmert",
+      "Eine Diät",
+      "Ein Behandlungsplan"
+    ],
+    "correct": 1,
+    "explanation": "Ein Selbstfürsorgeplan ist ein persönlicher Plan für verschiedene Formen der Selbstfürsorge."
+  },
+  {
+    "question": "Kann Selbstfürsorge für jeden anders aussehen?",
+    "options": [
+      "Nein, es ist für alle gleich",
+      "Ja, es ist individuell",
+      "Nur für einige",
+      "Es gibt feste Regeln"
+    ],
+    "correct": 1,
+    "explanation": "Selbstfürsorge ist persönlich und kann bei jedem völlig unterschiedlich aussehen."
+  },
+  {
+    "question": "Was ist Selbstmitgefühl?",
+    "options": [
+      "Sich selbst bemitleiden",
+      "Freundlich zu sich selbst in schwierigen Zeiten sein",
+      "Alles entschuldigen",
+      "Keine Verantwortung übernehmen"
+    ],
+    "correct": 1,
+    "explanation": "Selbstmitgefühl bedeutet, sich selbst mit Freundlichkeit zu begegnen, insbesondere in schwierigen Zeiten."
+  },
+  {
+    "question": "Wie kann Bewegung Selbstfürsorge sein?",
+    "options": [
+      "Nur hartes Training zählt",
+      "Jede Bewegung, die sich gut anfühlt, ist Selbstfürsorge",
+      "Training ist Pflicht",
+      "Nur für Athleten"
+    ],
+    "correct": 1,
+    "explanation": "Bewegung, die sich gut für Ihren Körper anfühlt, ist wertvolle Selbstfürsorge."
+  },
+  {
+    "question": "Was ist eine Morgenroutine?",
+    "options": [
+      "Spät aufstehen",
+      "Bewusste Morgenrituale, die den Ton für den Tag angeben",
+      "Nur für Frühaufsteher",
+      "Zuerst das Handy checken"
+    ],
+    "correct": 1,
+    "explanation": "Eine gute Morgenroutine kann Ihnen einen positiven Start in den Tag geben."
+  },
+  {
+    "question": "Kann Therapie Selbstfürsorge sein?",
+    "options": [
+      "Nein, es ist eine Behandlung",
+      "Ja, Hilfe zu suchen ist Selbstfürsorge",
+      "Nur für Kranke",
+      "Es ist zu teuer"
+    ],
+    "correct": 1,
+    "explanation": "Professionelle Hilfe zu suchen, wenn Sie sie brauchen, ist eine wichtige Form der Selbstfürsorge."
+  },
+  {
+    "question": "Was ist achtsame Bewegung?",
+    "options": [
+      "Schnelle Bewegung",
+      "Bewegung mit bewusster Aufmerksamkeit",
+      "Nur Yoga",
+      "Stille"
+    ],
+    "correct": 1,
+    "explanation": "Achtsame Bewegung bedeutet, sich mit voller Aufmerksamkeit auf Körper und Atmung zu bewegen."
+  },
+  {
+    "question": "Warum ist Dankbarkeit ein Teil der Selbstfürsorge?",
+    "options": [
+      "Ist sie nicht",
+      "Es verbessert die Stimmung und Perspektive",
+      "Nur für Positive",
+      "Es ist naiv"
+    ],
+    "correct": 1,
+    "explanation": "Dankbarkeitspraxis unterstützt die mentale Gesundheit und ist eine Form der emotionalen Selbstfürsorge."
+  },
+  {
+    "question": "Was ist eine Abendroutine?",
+    "options": [
+      "Spät arbeiten",
+      "Bewusste Abendrituale für besseren Schlaf",
+      "Bis Mitternacht fernsehen",
+      "E-Mails checken"
+    ],
+    "correct": 1,
+    "explanation": "Gute Abendrituale bereiten Körper und Geist auf Ruhe und guten Schlaf vor."
+  },
+  {
+    "question": "Kann Lesen Selbstfürsorge sein?",
+    "options": [
+      "Nur Selbsthilfebücher",
+      "Ja, Lesen bietet mentale Anregung und Ruhe",
+      "Lesen ist langweilig",
+      "Nur für Studierende"
+    ],
+    "correct": 1,
+    "explanation": "Lesen kann sowohl stimulierend als auch entspannend sein und ist wertvolle Selbstfürsorge."
+  },
+  {
+    "question": "Was sind Bade- oder Duschrituale?",
+    "options": [
+      "Nur Hygiene",
+      "Bewusste Rituale zur Entspannung und Pflege",
+      "Zeitverschwendung",
+      "Nur für Luxus"
+    ],
+    "correct": 1,
+    "explanation": "Das Baden/Duschen zu einem bewussten Ritual zu machen, kann entspannend und wohltuend sein."
+  },
+  {
+    "question": "Wie kann Aromatherapie Selbstfürsorge sein?",
+    "options": [
+      "Kann es nicht",
+      "Düfte können die Stimmung und das Wohlbefinden beeinflussen",
+      "Nur Placebo",
+      "Nur für einige"
+    ],
+    "correct": 1,
+    "explanation": "Aromatherapie kann die Stimmung und den Stress durch den Geruchssinn beeinflussen."
+  },
+  {
+    "question": "Was ist Boundary-Setting als Selbstfürsorge?",
+    "options": [
+      "Schwierig sein",
+      "Die eigene Zeit und Energie schützen",
+      "Alle vermeiden",
+      "Egoistisch sein"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen zu setzen schützt Ihre Ressourcen und ist wichtige Selbstfürsorge."
+  },
+  {
+    "question": "Kann Stille Selbstfürsorge sein?",
+    "options": [
+      "Nein, das ist langweilig",
+      "Ja, Stille gibt dem Gehirn Ruhe",
+      "Nur für Introvertierte",
+      "Es ist schwierig"
+    ],
+    "correct": 1,
+    "explanation": "Zeiten der Stille geben dem Gehirn die Möglichkeit zu ruhen und zu verarbeiten."
+  },
+  {
+    "question": "Was ist ein Check-in mit sich selbst?",
+    "options": [
+      "Das Gewicht überprüfen",
+      "Regelmäßig die eigenen Gefühle und Bedürfnisse überprüfen",
+      "Zum Arzt gehen",
+      "Andere fragen"
+    ],
+    "correct": 1,
+    "explanation": "Ein Check-in bedeutet, innezuhalten und sich selbst zu fragen, wie es einem wirklich geht."
+  },
+  {
+    "question": "Warum ist es wichtig, kleine Erfolge zu feiern?",
+    "options": [
+      "Es ist kindisch",
+      "Es stärkt das positive Selbstwertgefühl",
+      "Nur große Erfolge zählen",
+      "Es ist prahlerisch"
+    ],
+    "correct": 1,
+    "explanation": "Kleine Erfolge zu anerkennen, stärkt Motivation und Selbstwertgefühl."
+  },
+  {
+    "question": "Kann Aufräumen Selbstfürsorge sein?",
+    "options": [
+      "Nein, es ist nur Aufräumen",
+      "Ja, ordentliche Umgebung kann mentale Ruhe bringen",
+      "Nur für Ordentliche",
+      "Es dauert zu lange"
+    ],
+    "correct": 1,
+    "explanation": "Eine ordentliche Umgebung kann Stress reduzieren und ein Gefühl der Kontrolle geben."
+  },
+  {
+    "question": "Was ist einfühlsames Selbstgespräch?",
+    "options": [
+      "Laut reden",
+      "Freundlich zu sich selbst sprechen",
+      "Positives Denken",
+      "Sich ständig loben"
+    ],
+    "correct": 1,
+    "explanation": "Einfühlsames Selbstgespräch bedeutet, so zu sich selbst zu sprechen, wie man es mit einem guten Freund tun würde."
+  },
+  {
+    "question": "Kann Lachen Selbstfürsorge sein?",
+    "options": [
+      "Nein, es ist nur Spaß",
+      "Ja, Lachen setzt Endorphine frei und reduziert Stress",
+      "Nur wenn man glücklich ist",
+      "Es ist unseriös"
+    ],
+    "correct": 1,
+    "explanation": "Lachen hat tatsächlich gesundheitliche Vorteile und ist eine Form der Selbstfürsorge."
+  }
+]

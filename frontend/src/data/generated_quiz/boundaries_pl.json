@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Czym są osobiste granice?",
+    "options": [
+      "Fizyczne mury",
+      "Zasady, które ustalasz, aby określić jak inni mogą cię traktować",
+      "Bycie nieuprzejmym",
+      "Unikanie wszystkich"
+    ],
+    "correct": 1,
+    "explanation": "Osobiste granice to wytyczne, które ustalasz w celu zaakceptowania zachowań od innych."
+  },
+  {
+    "question": "Dlaczego granice są ważne?",
+    "options": [
+      "Nie są ważne",
+      "Chronią twoje zdrowie psychiczne i relacje",
+      "Czynią cię niepopularnym",
+      "Tworzą konflikty"
+    ],
+    "correct": 1,
+    "explanation": "Zdrowe granice chronią cię i tworzą zdrowsze relacje."
+  },
+  {
+    "question": "Czy stawianie granic jest egoistyczne?",
+    "options": [
+      "Tak, zawsze",
+      "Nie, to zdrowa troska o siebie",
+      "Tylko czasami",
+      "To zależy od granicy"
+    ],
+    "correct": 1,
+    "explanation": "Stawianie granic to forma szacunku do siebie i troski o siebie, nie egoizmu."
+  },
+  {
+    "question": "Jaki jest przykład fizycznej granicy?",
+    "options": [
+      "Dzielenie się wszystkimi emocjami",
+      "Prośba, aby nie być dotykanym bez zgody",
+      "Zawsze mówić tak",
+      "Nigdy nie być samemu"
+    ],
+    "correct": 1,
+    "explanation": "Fizyczne granice dotyczą twojego ciała i przestrzeni osobistej."
+  },
+  {
+    "question": "Czym jest emocjonalna granica?",
+    "options": [
+      "Nigdy nic nie czuć",
+      "Chronić się przed negatywną energią innych",
+      "Dzielić się wszystkim ze wszystkimi",
+      "Być zimnym"
+    ],
+    "correct": 1,
+    "explanation": "Emocjonalne granice chronią cię przed przejmowaniem uczuć innych."
+  },
+  {
+    "question": "Jak komunikować granice?",
+    "options": [
+      "Ignorując innych",
+      "Jasno i z szacunkiem",
+      "Wpadając w złość",
+      "Unikając konfrontacji"
+    ],
+    "correct": 1,
+    "explanation": "Granice najlepiej komunikować w sposób jasny, spokojny i pełen szacunku."
+  },
+  {
+    "question": "Czy można powiedzieć nie?",
+    "options": [
+      "Nie, to nieuprzejme",
+      "Tak, to podstawowe prawo",
+      "Tylko wobec obcych",
+      "Tylko w sytuacjach awaryjnych"
+    ],
+    "correct": 1,
+    "explanation": "Mówienie nie jest podstawowym prawem i ważne dla zdrowych granic."
+  },
+  {
+    "question": "Co może się stać bez zdrowych granic?",
+    "options": [
+      "Lepsze relacje",
+      "Wypalenie i wykorzystanie",
+      "Większa popularność",
+      "Brak konsekwencji"
+    ],
+    "correct": 1,
+    "explanation": "Bez granic ryzykujesz wypalenie, stres i bycie wykorzystywanym."
+  },
+  {
+    "question": "Jak rozpoznać, że granica została przekroczona?",
+    "options": [
+      "Czujesz się nieswojo, zły lub wykorzystywany",
+      "Czujesz się szczęśliwy",
+      "Nic nie zauważasz",
+      "Inni ci mówią"
+    ],
+    "correct": 0,
+    "explanation": "Uczucia takie jak dyskomfort, złość lub poczucie bycia wykorzystywanym sygnalizują przekroczenie granicy."
+  },
+  {
+    "question": "Czy granice mogą się zmieniać w czasie?",
+    "options": [
+      "Nie, są stałe",
+      "Tak, można je dostosowywać w miarę potrzeb",
+      "Tylko raz",
+      "Tylko w kryzysach"
+    ],
+    "correct": 1,
+    "explanation": "Granice mogą i powinny być dostosowywane w miarę jak ty i sytuacje się zmieniają."
+  },
+  {
+    "question": "Czym jest granica czasowa?",
+    "options": [
+      "Nigdy nie mieć czasu",
+      "Stawianie granic, ile czasu poświęcasz na różne rzeczy",
+      "Zawsze być zajętym",
+      "Pracować bez przerwy"
+    ],
+    "correct": 1,
+    "explanation": "Granice czasowe dotyczą ochrony twojego czasu i priorytetyzowania ważnych rzeczy."
+  },
+  {
+    "question": "Jak ludzie reagują na nowe granice?",
+    "options": [
+      "Wszyscy akceptują od razu",
+      "Niektórzy mogą na początku reagować negatywnie",
+      "Nikt tego nie zauważa",
+      "Wszyscy są zadowoleni"
+    ],
+    "correct": 1,
+    "explanation": "Osoby przyzwyczajone do przekraczania twoich granic mogą reagować negatywnie, gdy je ustalasz."
+  },
+  {
+    "question": "Czym jest granica cyfrowa?",
+    "options": [
+      "Nigdy nie używanie technologii",
+      "Zasady dotyczące korzystania z technologii i dostępności",
+      "Zawsze być online",
+      "Blokowanie wszystkich"
+    ],
+    "correct": 1,
+    "explanation": "Granice cyfrowe dotyczą tego, kiedy i jak jesteś dostępny cyfrowo."
+  },
+  {
+    "question": "Czy ważne jest respektowanie cudzych granic?",
+    "options": [
+      "Nie",
+      "Tak, to kluczowe dla zdrowych relacji",
+      "Tylko czasem",
+      "Tylko dla niektórych osób"
+    ],
+    "correct": 1,
+    "explanation": "Szacunek dla granic innych jest tak samo ważny jak ustawianie własnych."
+  },
+  {
+    "question": "Jak budować pewność siebie, aby stawiać granice?",
+    "options": [
+      "Pojawia się sama",
+      "Poprzez praktykę i doświadczenie",
+      "Unikając wszystkich",
+      "To niemożliwe"
+    ],
+    "correct": 1,
+    "explanation": "Pewność siebie w stawianiu granic buduje się stopniowo dzięki praktyce."
+  },
+  {
+    "question": "Czym są konsekwencje?",
+    "options": [
+      "Kara",
+      "To, co się dzieje, gdy granice nie są respektowane",
+      "Puste groźby",
+      "Niepotrzebne"
+    ],
+    "correct": 1,
+    "explanation": "Konsekwencje to działania, które podejmiesz, jeśli ktoś nie uszanuje twoich granic."
+  },
+  {
+    "question": "Czy można stawiać granice w pracy?",
+    "options": [
+      "Nie, to nieprofesjonalne",
+      "Tak, to ważne, aby uniknąć wypalenia",
+      "Tylko dla szefów",
+      "Tylko w poważnych sprawach"
+    ],
+    "correct": 1,
+    "explanation": "Granice w pracy są ważne dla zachowania równowagi i unikania wypalenia."
+  },
+  {
+    "question": "Czym jest poczucie winy w odniesieniu do granic?",
+    "options": [
+      "Dowód na to, że granica jest błędna",
+      "Powszechne uczucie, nad którym można pracować",
+      "Dowód egoizmu",
+      "Coś, co zawsze należy uwzględniać"
+    ],
+    "correct": 1,
+    "explanation": "Poczucie winy jest częste przy ustanawianiu nowych granic, ale nie oznacza, że są one błędne."
+  },
+  {
+    "question": "Dlaczego znajomość samego siebie jest ważna dla granic?",
+    "options": [
+      "Nie jest ważna",
+      "Musisz znać swoje potrzeby, aby stawiać granice",
+      "Tylko do terapii",
+      "Trwa zbyt długo"
+    ],
+    "correct": 1,
+    "explanation": "Znajomość własnych potrzeb i wartości pomaga w określeniu potrzebnych granic."
+  },
+  {
+    "question": "Co oznacza trzymanie się granicy?",
+    "options": [
+      "Nigdy jej nie zmieniać",
+      "Kontynuować działania, gdy zostaje złamana",
+      "Krzyczeć na ludzi",
+      "Poddać się"
+    ],
+    "correct": 1,
+    "explanation": "Trzymanie się granicy oznacza konsekwentne postępowanie, gdy nie jest ona respektowana."
+  },
+  {
+    "question": "Jaka jest różnica między granicami a murami?",
+    "options": [
+      "Brak różnicy",
+      "Granice są elastyczne, mury blokują wszelki kontakt",
+      "Mury są lepsze",
+      "Granice są mocniejsze"
+    ],
+    "correct": 1,
+    "explanation": "Granice pozwalają na zdrową interakcję, podczas gdy mury całkowicie izolują."
+  },
+  {
+    "question": "Jak stawiać granice z członkami rodziny?",
+    "options": [
+      "To niemożliwe",
+      "Z miłością i jasno",
+      "Poprzez unikanie ich",
+      "Poprzez kłótnie"
+    ],
+    "correct": 1,
+    "explanation": "Granice z rodziną wymagają jasno wyrażonego szacunku i miłości."
+  },
+  {
+    "question": "Czym jest mieszanie tożsamości?",
+    "options": [
+      "Chorobą",
+      "Niezdrowymi granicami, gdzie tożsamości się mieszają",
+      "Rodzajem relacji",
+      "Techniką"
+    ],
+    "correct": 1,
+    "explanation": "Mieszanie tożsamości ma miejsce, gdy granice są na tyle niejasne, że osoby tracą własną tożsamość."
+  },
+  {
+    "question": "Jak dzieciństwo wpływa na naszą zdolność do stawiania granic?",
+    "options": [
+      "Nie ma żadnego wpływu",
+      "Uczymy się granic od rodziny w dzieciństwie",
+      "Tylko genetycznie",
+      "Tylko negatywnie"
+    ],
+    "correct": 1,
+    "explanation": "Wiele naszych wzorców związanych z granicami uczymy się w dzieciństwie poprzez rodzinę."
+  },
+  {
+    "question": "Czym jest asertywna komunikacja?",
+    "options": [
+      "Asertywna komunikacja",
+      "Wyrażaniem potrzeb jasno i z szacunkiem",
+      "Pasywna komunikacja",
+      "Bycie cicho"
+    ],
+    "correct": 1,
+    "explanation": "Asertywna komunikacja polega na wyrażaniu własnych potrzeb bez naruszania praw innych."
+  },
+  {
+    "question": "Czy można mieć zbyt rygorystyczne granice?",
+    "options": [
+      "Nie, im surowsze tym lepsze",
+      "Tak, mogą utrudniać bliskie relacje",
+      "Rygorystyczne granice są najlepsze",
+      "Takich nie ma"
+    ],
+    "correct": 1,
+    "explanation": "Zbyt rygorystyczne granice mogą hamować intymność i zdrowe połączenia."
+  },
+  {
+    "question": "Czym są granice energii?",
+    "options": [
+      "Fizycznymi granicami",
+      "Ochroną swojej mentalnej i emocjonalnej energii",
+      "Granicami elektryczności",
+      "Granicami treningu"
+    ],
+    "correct": 1,
+    "explanation": "Granice energii dotyczą ochrony twojej emocjonalnej i mentalnej energii."
+  },
+  {
+    "question": "Jak powiedzieć nie, nie tłumacząc się?",
+    "options": [
+      "To niemożliwe",
+      "Nie to pełna odpowiedź sama w sobie",
+      "Zawsze trzeba tłumaczyć",
+      "Tylko obcym"
+    ],
+    "correct": 1,
+    "explanation": "Masz prawo powiedzieć nie, bez udzielania długiego wyjaśnienia."
+  },
+  {
+    "question": "Czym jest nadmierne dopasowywanie się do innych?",
+    "options": [
+      "Byciem miłym",
+      "Stawianiem potrzeb innych ponad własnymi kosztem",
+      "Dobrą cechą",
+      "Uprzejmością"
+    ],
+    "correct": 1,
+    "explanation": "Nadmierne dopasowywanie się to ustawiczne priorytetowanie innych ponad własne granice i potrzeby."
+  },
+  {
+    "question": "Czy granice mogą wzmacniać relacje?",
+    "options": [
+      "Nie, niszczą",
+      "Tak, jasne granice tworzą poczucie bezpieczeństwa",
+      "Tylko czasami",
+      "Tylko w nowych relacjach"
+    ],
+    "correct": 1,
+    "explanation": "Zdrowe granice tworzą jasność i bezpieczeństwo, które wzmacniają relacje."
+  },
+  {
+    "question": "Jaka jest rola pewności siebie w stawianiu granic?",
+    "options": [
+      "Żadna rola",
+      "Pewność siebie ułatwia stawianie granic",
+      "Pewność siebie przeszkadza w stawianiu granic",
+      "Tylko dla egoistów"
+    ],
+    "correct": 1,
+    "explanation": "Pewność siebie i szacunek do samego siebie ułatwiają stawianie i utrzymywanie granic."
+  },
+  {
+    "question": "Jak sobie radzić, gdy ktoś jest zły na twoje granice?",
+    "options": [
+      "Zmień granicę",
+      "Trzymać granicę spokojnie i stanowczo",
+      "Złościć się w odpowiedzi",
+      "Przeprosić"
+    ],
+    "correct": 1,
+    "explanation": "Reakcja innych to ich odpowiedzialność - możesz trzymać granicę spokojnie i z szacunkiem."
+  },
+  {
+    "question": "Czym jest granica materialna?",
+    "options": [
+      "Nigdy niczego nie dzielić",
+      "Granice dotyczące twojego majątku i pieniędzy",
+      "Oddawać wszystko",
+      "Nie jest ważna"
+    ],
+    "correct": 1,
+    "explanation": "Granice materialne dotyczą tego, kto ma dostęp do twojego majątku."
+  },
+  {
+    "question": "Czy granice mogą być tymczasowe?",
+    "options": [
+      "Nie, zawsze są trwałe",
+      "Tak, granice można dostosować w miarę potrzeb",
+      "Tylko w kryzysach",
+      "Tylko w pracy"
+    ],
+    "correct": 1,
+    "explanation": "Granice nie są stałe - mogą się zmieniać w zależności od sytuacji i potrzeb."
+  },
+  {
+    "question": "Czym jest granica intelektualna?",
+    "options": [
+      "Byciem mądrym",
+      "Szacunkiem dla własnych i cudzych opinii",
+      "Granica IQ",
+      "Granica nauki"
+    ],
+    "correct": 1,
+    "explanation": "Granice intelektualne dotyczą szacunku dla prawa do własnych myśli i opinii."
+  },
+  {
+    "question": "Dlaczego na początku stawianie granic jest niekomfortowe?",
+    "options": [
+      "Ponieważ jest to błędne",
+      "Ponieważ jest to nowe i wyzwanie",
+      "Nie powinno być niekomfortowe",
+      "Robisz to źle"
+    ],
+    "correct": 1,
+    "explanation": "Niekomfortowe uczucia są normalne przy zmianie starych wzorców - to nie znaczy, że jest to błędne."
+  },
+  {
+    "question": "Czym jest granica seksualna?",
+    "options": [
+      "Tylko fizyczna",
+      "Granice dotyczące intymności, dotyku i seksualności",
+      "Nieistotna",
+      "Tylko dla dorosłych"
+    ],
+    "correct": 1,
+    "explanation": "Granice seksualne dotyczą zgody i tego, z czym jesteś komfortowy w zakresie intymności."
+  },
+  {
+    "question": "Jak komunikować granice na piśmie?",
+    "options": [
+      "To niemożliwe",
+      "Jasne, krótkie i z szacunkiem",
+      "Tylko ustnie",
+      "Długo i szczegółowo"
+    ],
+    "correct": 1,
+    "explanation": "Pisane granice mogą być skuteczne, gdy są jasne i pełne szacunku."
+  },
+  {
+    "question": "Czym jest współuzależnienie?",
+    "options": [
+      "Uzależnieniem od kodu",
+      "Niezdrowymi wzorcami relacji z niejasnymi granicami",
+      "Problemem z komputerem",
+      "Normalną zależnością"
+    ],
+    "correct": 1,
+    "explanation": "Współuzależnienie często obejmuje słabe granice i nadmierne skupienie na potrzebach innych."
+  },
+  {
+    "question": "Czy granice mogą pomóc w radzeniu sobie ze stresem?",
+    "options": [
+      "Nie",
+      "Tak, poprzez ochronę czasu i energii",
+      "One zwiększają stres",
+      "Tylko czasami"
+    ],
+    "correct": 1,
+    "explanation": "Granice chronią przed przeciążeniem i pomagają w radzeniu sobie ze stresem."
+  },
+  {
+    "question": "Czym jest osobista wartość?",
+    "options": [
+      "Twoją wartością ekonomiczną",
+      "Zasadami, które są dla ciebie ważne",
+      "Tym, co inni o tobie myślą",
+      "Twoją wagą"
+    ],
+    "correct": 1,
+    "explanation": "Osobiste wartości to zasady, które kierują twoimi wyborami i granicami."
+  },
+  {
+    "question": "Jak rozpoznać, jakie granice są potrzebne?",
+    "options": [
+      "Inni ci powiedzą",
+      "Słuchając własnych uczuć i potrzeb",
+      "To jest z góry ustalone",
+      "Tylko poprzez terapię"
+    ],
+    "correct": 1,
+    "explanation": "Twoje uczucia i potrzeby są dobrym wyznacznikiem potrzebnych granic."
+  },
+  {
+    "question": "Czym jest granica społeczna?",
+    "options": [
+      "Unikaniem wszystkich",
+      "Granicami dotyczącymi interakcji społecznych i zaangażowania",
+      "Liczbą przyjaciół",
+      "Mediami społecznościowymi"
+    ],
+    "correct": 1,
+    "explanation": "Granice społeczne dotyczą tego, ile i jak uczestniczysz w życiu społecznym."
+  },
+  {
+    "question": "Jak stawiać granice z szefem?",
+    "options": [
+      "To niemożliwe",
+      "Profesjonalnie i z szacunkiem",
+      "Rezygnując z pracy",
+      "Będąc nieuprzejmym"
+    ],
+    "correct": 1,
+    "explanation": "Granice w pracy można ustalać z szacunkiem i profesjonalizmem."
+  },
+  {
+    "question": "Co oznacza, że granice są nauczone?",
+    "options": [
+      "Są wrodzone",
+      "Uczymy się zachowań związanych z granicami z otoczenia",
+      "Nie można ich zmienić",
+      "Tylko niektórzy się ich uczą"
+    ],
+    "correct": 1,
+    "explanation": "Wzorce granic są nabywane, więc można je oduczać i zmieniać."
+  },
+  {
+    "question": "Czy różnice kulturowe mogą wpływać na granice?",
+    "options": [
+      "Nie",
+      "Tak, kultury mają różne normy dotyczące granic",
+      "Tylko w niektórych kulturach",
+      "To jest nieważne"
+    ],
+    "correct": 1,
+    "explanation": "Kultury różnią się w tym, co uważają za normalne granice."
+  },
+  {
+    "question": "Czym jest ochrona granic?",
+    "options": [
+      "Formą obrony",
+      "Ochroną swoich granic przed naruszeniem",
+      "Termin wojskowy",
+      "Nieistotna"
+    ],
+    "correct": 1,
+    "explanation": "Ochrona granic polega na aktywnej ochronie swoich granic."
+  },
+  {
+    "question": "Jak technologia wpływa na potrzebę granic?",
+    "options": [
+      "Nie ma wpływu",
+      "Cyfrowa dostępność wymaga świadomych granic",
+      "Technologia sprawia, że granice są zbędne",
+      "Tylko dla dzieci"
+    ],
+    "correct": 1,
+    "explanation": "Stała cyfrowa dostępność sprawia, że świadome granice dotyczące technologii są ważne."
+  },
+  {
+    "question": "Czym jest naruszenie granicy?",
+    "options": [
+      "Stawianiem granicy",
+      "Gdy ktoś nie respektuje twojej granicy",
+      "Przeprowadzką",
+      "Umową"
+    ],
+    "correct": 1,
+    "explanation": "Naruszenie granicy następuje, gdy ktoś działa wbrew ustalonej przez ciebie granicy."
+  }
+]

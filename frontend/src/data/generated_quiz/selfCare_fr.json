@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Qu'est-ce que le soin de soi ?",
+    "options": [
+      "Égoïsme",
+      "Prendre soin de ses propres besoins pour une meilleure santé",
+      "Ignorer les autres",
+      "Traitement en spa"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi consiste à satisfaire vos besoins physiques, mentaux et émotionnels."
+  },
+  {
+    "question": "Le soin de soi est-il égoïste ?",
+    "options": [
+      "Oui, toujours",
+      "Non, c'est nécessaire pour bien fonctionner",
+      "Seulement parfois",
+      "Cela dépend de la situation"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi est nécessaire pour avoir l'énergie et la capacité de prendre soin des autres."
+  },
+  {
+    "question": "Quel est un exemple de soin de soi physique ?",
+    "options": [
+      "Travailler des heures supplémentaires",
+      "Avoir suffisamment de sommeil",
+      "Vérifier ses e-mails",
+      "Regarder les actualités"
+    ],
+    "correct": 1,
+    "explanation": "Le sommeil est un soin de soi physique fondamental qui affecte tout le corps."
+  },
+  {
+    "question": "Qu'est-ce que le soin de soi émotionnel ?",
+    "options": [
+      "Réprimer les émotions",
+      "Reconnaître et traiter les émotions",
+      "Ignorer les émotions",
+      "Être toujours joyeux"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi émotionnel consiste à donner de l'espace et à traiter vos émotions."
+  },
+  {
+    "question": "Pourquoi les limites sont-elles importantes pour le soin de soi ?",
+    "options": [
+      "Elles ne sont pas importantes",
+      "Elles protègent le temps et l'énergie",
+      "Elles vous rendent impopulaire",
+      "Elles sont égoïstes"
+    ],
+    "correct": 1,
+    "explanation": "Des limites saines protègent votre temps et votre énergie pour que vous puissez prendre soin de vous-même."
+  },
+  {
+    "question": "Qu'est-ce que le soin de soi mental ?",
+    "options": [
+      "Ne jamais penser",
+      "Activités qui stimulent et reposent le cerveau",
+      "Travailler constamment",
+      "Éviter les défis"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi mental comprend des activités qui stimulent et reposent le cerveau."
+  },
+  {
+    "question": "Comment la nature peut-elle être un soin de soi ?",
+    "options": [
+      "Elle ne peut pas",
+      "Le temps passé dans la nature réduit le stress",
+      "Seulement pour certains",
+      "La nature est dangereuse"
+    ],
+    "correct": 1,
+    "explanation": "Les recherches montrent que le temps passé dans la nature réduit le stress et améliore l'humeur."
+  },
+  {
+    "question": "Est-ce un soin de soi de dire non ?",
+    "options": [
+      "Non, c'est impoli",
+      "Oui, cela protège vos limites",
+      "Seulement aux étrangers",
+      "Jamais"
+    ],
+    "correct": 1,
+    "explanation": "Dire non lorsque c'est nécessaire est une partie importante du soin de soi."
+  },
+  {
+    "question": "Qu'est-ce que le soin de soi social ?",
+    "options": [
+      "Être seul toujours",
+      "Entretenir des relations qui donnent de l'énergie",
+      "Avoir le plus d'amis possible",
+      "Être avec tout le monde"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi social concerne le fait d'avoir des relations significatives qui vous soutiennent."
+  },
+  {
+    "question": "Pourquoi les routines sont-elles importantes pour le soin de soi ?",
+    "options": [
+      "Elles sont ennuyeuses",
+      "Elles créent de la structure et de la prévisibilité",
+      "Elles limitent la liberté",
+      "Elles sont inutiles"
+    ],
+    "correct": 1,
+    "explanation": "Les routines fournissent la structure qui facilite l'inclusion du soin de soi au quotidien."
+  },
+  {
+    "question": "Qu'est-ce que le soin de soi spirituel ?",
+    "options": [
+      "Seulement la religion",
+      "Activités qui donnent sens et but",
+      "Seulement la méditation",
+      "Rien de tout ça"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi spirituel consiste à se connecter à ce qui donne sens et but à votre vie."
+  },
+  {
+    "question": "Comment l'alimentation influence-t-elle le soin de soi ?",
+    "options": [
+      "Elle ne l'influence pas",
+      "Une alimentation nutritive soutient le corps et l'esprit",
+      "Seulement le poids",
+      "La nourriture n'est pas importante"
+    ],
+    "correct": 1,
+    "explanation": "Ce que vous mangez affecte votre niveau d'énergie, votre humeur et votre santé générale."
+  },
+  {
+    "question": "Le repos est-il une forme de soin de soi ?",
+    "options": [
+      "Non, c'est de la paresse",
+      "Oui, le corps et l'esprit ont besoin de repos",
+      "Seulement quand vous êtes malade",
+      "Le repos est surestimé"
+    ],
+    "correct": 1,
+    "explanation": "Le repos est essentiel pour que le corps et l'esprit fonctionnent de manière optimale."
+  },
+  {
+    "question": "Que signifie écouter son corps ?",
+    "options": [
+      "Ignorer les signaux",
+      "Être attentif aux besoins de son corps",
+      "Seulement quand on est malade",
+      "Ce n'est pas possible"
+    ],
+    "correct": 1,
+    "explanation": "Écouter son corps signifie être attentif aux signaux de faim, de fatigue, etc."
+  },
+  {
+    "question": "Pourquoi les hobbies sont-ils importants pour le soin de soi ?",
+    "options": [
+      "Ils font perdre du temps",
+      "Ils apportent joie et détente",
+      "Seulement pour les enfants",
+      "Ils sont productifs"
+    ],
+    "correct": 1,
+    "explanation": "Les hobbies apportent joie, expression créative et détente mentale."
+  },
+  {
+    "question": "Le soin de soi peut-il être gratuit ?",
+    "options": [
+      "Non, c'est toujours payant",
+      "Oui, beaucoup d'activités sont gratuites",
+      "Seulement les mauvaises choses",
+      "La plupart des choses coûtent"
+    ],
+    "correct": 1,
+    "explanation": "Beaucoup de formes de soin de soi sont gratuites : promenades, respiration, sommeil, temps avec des amis."
+  },
+  {
+    "question": "Quel est un signe que vous avez besoin de plus de soin de soi ?",
+    "options": [
+      "Beaucoup d'énergie",
+      "Épuisement ou irritabilité constants",
+      "Bonne humeur",
+      "Productivité"
+    ],
+    "correct": 1,
+    "explanation": "L'épuisement et l'irritabilité peuvent être des signes que vous négligez le soin de soi."
+  },
+  {
+    "question": "Comment la tenue d'un journal peut-elle être un soin de soi ?",
+    "options": [
+      "Elle ne peut pas",
+      "Elle aide à traiter les pensées et les émotions",
+      "Seulement pour les écrivains",
+      "C'est ennuyeux"
+    ],
+    "correct": 1,
+    "explanation": "La tenue d'un journal offre un espace de réflexion et de traitement des expériences."
+  },
+  {
+    "question": "Est-il important de planifier le soin de soi ?",
+    "options": [
+      "Non, cela se fait naturellement",
+      "Oui, sinon cela passe en second plan",
+      "Seulement pour les gens occupés",
+      "La planification est stressante"
+    ],
+    "correct": 1,
+    "explanation": "Planifier le soin de soi garantit qu'il est effectivement priorisé."
+  },
+  {
+    "question": "Qu'est-ce que le soin de soi professionnel ?",
+    "options": [
+      "Travailler plus",
+      "Établir des limites au travail et éviter l'épuisement",
+      "Être disponible tout le temps",
+      "Ignorer le stress"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi professionnel concerne des limites de travail saines et la prévention de l'épuisement."
+  },
+  {
+    "question": "Qu'est-ce que le soin de soi créatif ?",
+    "options": [
+      "Être un artiste",
+      "Activités qui permettent de s'exprimer de manière créative",
+      "Seulement pour les enfants",
+      "Décorer la maison"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi créatif consiste à s'engager dans des activités qui permettent une expression créative."
+  },
+  {
+    "question": "Comment la musique peut-elle être un soin de soi ?",
+    "options": [
+      "Elle ne peut pas",
+      "Écouter ou jouer peut réguler l'humeur",
+      "Seulement la musique classique",
+      "Seulement la musique forte"
+    ],
+    "correct": 1,
+    "explanation": "La musique peut réguler les émotions, réduire le stress et améliorer le bien-être."
+  },
+  {
+    "question": "Qu'est-ce que le soin de soi financier ?",
+    "options": [
+      "Dépenser beaucoup d'argent",
+      "Prendre le contrôle de ses finances pour moins de stress",
+      "Ne jamais dépenser d'argent",
+      "Seulement pour les riches"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi financier consiste à avoir un aperçu et un contrôle pour réduire le stress économique."
+  },
+  {
+    "question": "Pourquoi est-il important de demander de l'aide ?",
+    "options": [
+      "C'est une faiblesse",
+      "Demander de l'aide est une forme de soin de soi",
+      "Seulement en cas de crise",
+      "C'est embarrassant"
+    ],
+    "correct": 1,
+    "explanation": "Demander de l'aide quand vous en avez besoin est une part importante du soin de soi."
+  },
+  {
+    "question": "Qu'est-ce qu'une désintoxication numérique ?",
+    "options": [
+      "Réparer le téléphone",
+      "Prendre une pause des écrans et de la technologie",
+      "Supprimer des applications",
+      "Mettre à jour les appareils"
+    ],
+    "correct": 1,
+    "explanation": "Une désintoxication numérique est une pause volontaire de la technologie pour reposer l'esprit."
+  },
+  {
+    "question": "Comment l'amitié influence-t-elle le soin de soi ?",
+    "options": [
+      "Aucun effet",
+      "Les bonnes amitiés soutiennent la santé mentale",
+      "L'amitié est seulement sociale",
+      "Cela prend trop de temps"
+    ],
+    "correct": 1,
+    "explanation": "Des amitiés significatives sont importantes pour le soutien émotionnel et le bien-être."
+  },
+  {
+    "question": "Quelle est la différence entre le repos et le sommeil ?",
+    "options": [
+      "Ils sont les mêmes",
+      "Le repos est une relaxation consciente, le sommeil est inconscient",
+      "Le sommeil est meilleur",
+      "Le repos est paresseux"
+    ],
+    "correct": 1,
+    "explanation": "Le repos est une relaxation consciente pendant que vous êtes éveillé et est également important pour le corps et l'esprit."
+  },
+  {
+    "question": "Les exercices de respiration peuvent-ils être un soin de soi ?",
+    "options": [
+      "Non",
+      "Oui, ils peuvent calmer le système nerveux",
+      "Seulement pendant la méditation",
+      "Ils n'ont aucun effet"
+    ],
+    "correct": 1,
+    "explanation": "Les exercices de respiration sont une forme simple et efficace de soin de soi accessible partout."
+  },
+  {
+    "question": "Qu'est-ce que l'amour de soi ?",
+    "options": [
+      "Narcissisme",
+      "Se traiter avec gentillesse et acceptation",
+      "Être égoïste",
+      "Toujours passer en premier"
+    ],
+    "correct": 1,
+    "explanation": "L'amour de soi consiste à être bienveillant et à s'accepter, y compris ses défauts."
+  },
+  {
+    "question": "Pourquoi les pauses régulières sont-elles importantes ?",
+    "options": [
+      "Elles font perdre du temps",
+      "Elles préviennent l'épuisement et augmentent la productivité",
+      "Seulement pour les paresseux",
+      "Elles interrompent le flux"
+    ],
+    "correct": 1,
+    "explanation": "Les pauses régulières offrent un repos au cerveau et peuvent en réalité augmenter la productivité."
+  },
+  {
+    "question": "Qu'est-ce qu'un plan de soin de soi ?",
+    "options": [
+      "Un programme d'exercices",
+      "Un plan sur la façon de prendre soin de soi",
+      "Un régime alimentaire",
+      "Un plan de traitement"
+    ],
+    "correct": 1,
+    "explanation": "Un plan de soin de soi est un plan personnel pour différentes formes de soin de soi."
+  },
+  {
+    "question": "Le soin de soi peut-il être différent pour chacun ?",
+    "options": [
+      "Non, c'est pareil pour tout le monde",
+      "Oui, c'est individuel",
+      "Seulement pour certains",
+      "Il y a des règles fixes"
+    ],
+    "correct": 1,
+    "explanation": "Le soin de soi est personnel et peut être très différent d'une personne à l'autre."
+  },
+  {
+    "question": "Qu'est-ce que la compassion envers soi-même ?",
+    "options": [
+      "Se lamenter sur son sort",
+      "Être bienveillant envers soi-même dans les moments difficiles",
+      "Tout excuser",
+      "Ne pas assumer ses responsabilités"
+    ],
+    "correct": 1,
+    "explanation": "La compassion envers soi-même consiste à se traiter avec bienveillance, surtout en période difficile."
+  },
+  {
+    "question": "Comment le mouvement peut-il être un soin de soi ?",
+    "options": [
+      "Seul l'exercice intense compte",
+      "Tout mouvement qui fait du bien est un soin de soi",
+      "L'exercice est un devoir",
+      "Seulement pour les sportifs"
+    ],
+    "correct": 1,
+    "explanation": "Un mouvement qui fait du bien à votre corps est un soin de soi précieux."
+  },
+  {
+    "question": "Qu'est-ce qu'une routine matinale ?",
+    "options": [
+      "Se lever tard",
+      "Des routines matinales conscientes qui donnent le ton pour la journée",
+      "Seulement pour les lève-tôt",
+      "Consulter son téléphone en premier"
+    ],
+    "correct": 1,
+    "explanation": "Une bonne routine matinale peut vous donner un départ positif pour la journée."
+  },
+  {
+    "question": "La thérapie peut-elle être un soin de soi ?",
+    "options": [
+      "Non, c'est un traitement",
+      "Oui, chercher de l'aide est un soin de soi",
+      "Seulement pour les malades",
+      "C'est trop cher"
+    ],
+    "correct": 1,
+    "explanation": "Chercher une aide professionnelle lorsque vous en avez besoin est une forme importante de soin de soi."
+  },
+  {
+    "question": "Qu'est-ce que le mouvement en pleine conscience ?",
+    "options": [
+      "Mouvement rapide",
+      "Mouvement avec une attention consciente",
+      "Seulement du yoga",
+      "Silence"
+    ],
+    "correct": 1,
+    "explanation": "Le mouvement en pleine conscience consiste à bouger avec pleine attention à votre corps et à votre respiration."
+  },
+  {
+    "question": "Pourquoi la gratitude fait-elle partie du soin de soi ?",
+    "options": [
+      "Elle n'en fait pas partie",
+      "Elle améliore l'humeur et la perspective",
+      "Seulement pour les personnes positives",
+      "C'est naïf"
+    ],
+    "correct": 1,
+    "explanation": "La pratique de la gratitude soutient la santé mentale et est une forme de soin émotionnel."
+  },
+  {
+    "question": "Qu'est-ce qu'une routine du soir ?",
+    "options": [
+      "Travailler tard",
+      "Des routines du soir conscientes pour un meilleur sommeil",
+      "Regarder la télé jusqu'à minuit",
+      "Consulter ses e-mails"
+    ],
+    "correct": 1,
+    "explanation": "De bonnes routines du soir préparent le corps et l'esprit au repos et à un bon sommeil."
+  },
+  {
+    "question": "La lecture peut-elle être un soin de soi ?",
+    "options": [
+      "Seulement des livres d'auto-assistance",
+      "Oui, la lecture offre une stimulation mentale et un repos",
+      "La lecture est ennuyeuse",
+      "Seulement pour les étudiants"
+    ],
+    "correct": 1,
+    "explanation": "La lecture peut être à la fois stimulante et relaxante, et constitue un soin de soi précieux."
+  },
+  {
+    "question": "Que sont les rituels de bain ou de douche ?",
+    "options": [
+      "Juste de l'hygiène",
+      "Rituels conscients pour la relaxation et le soin",
+      "Une perte de temps",
+      "Seulement pour le luxe"
+    ],
+    "correct": 1,
+    "explanation": "Faire du bain/douche un rituel conscient peut être relaxant et nourrissant."
+  },
+  {
+    "question": "Comment l'aromathérapie peut-elle être un soin de soi ?",
+    "options": [
+      "Elle ne peut pas",
+      "Les senteurs peuvent influencer l'humeur et le bien-être",
+      "Juste un placebo",
+      "Seulement pour certains"
+    ],
+    "correct": 1,
+    "explanation": "L'aromathérapie peut influencer l'humeur et le stress par l'odorat."
+  },
+  {
+    "question": "Qu'est-ce que le fait de fixer des limites comme soin de soi ?",
+    "options": [
+      "Être difficile",
+      "Protéger son temps et son énergie",
+      "Éviter tout le monde",
+      "Être égoïste"
+    ],
+    "correct": 1,
+    "explanation": "Fixer des limites protège vos ressources et est un soin de soi important."
+  },
+  {
+    "question": "Le silence peut-il être un soin de soi ?",
+    "options": [
+      "Non, c'est ennuyeux",
+      "Oui, le silence offre du repos au cerveau",
+      "Seulement pour les introvertis",
+      "C'est difficile"
+    ],
+    "correct": 1,
+    "explanation": "Des périodes de silence donnent au cerveau l'occasion de se reposer et de traiter."
+  },
+  {
+    "question": "Qu'est-ce qu'un check-in avec soi-même ?",
+    "options": [
+      "Vérifier son poids",
+      "Vérifier régulièrement ses propres émotions et besoins",
+      "Aller chez le médecin",
+      "Demander aux autres"
+    ],
+    "correct": 1,
+    "explanation": "Un check-in signifie s'arrêter et se demander comment vous vous sentez vraiment."
+  },
+  {
+    "question": "Pourquoi est-il important de célébrer de petites victoires ?",
+    "options": [
+      "C'est enfantin",
+      "Cela renforce une image de soi positive",
+      "Seules les grandes victoires comptent",
+      "C'est vaniteux"
+    ],
+    "correct": 1,
+    "explanation": "Reconnaître de petites victoires renforce la motivation et l'estime de soi."
+  },
+  {
+    "question": "Le rangement peut-il être un soin de soi ?",
+    "options": [
+      "Non, c'est juste du rangement",
+      "Oui, un environnement ordonné peut apporter la tranquillité d'esprit",
+      "Seulement pour les maniaques de l'ordre",
+      "Cela prend trop de temps"
+    ],
+    "correct": 1,
+    "explanation": "Un environnement bien rangé peut réduire le stress et donner un sentiment de contrôle."
+  },
+  {
+    "question": "Qu'est-ce que l'autodialogue compatissant ?",
+    "options": [
+      "Parler à voix haute",
+      "Se parler amicalement",
+      "La pensée positive",
+      "Se vanter constamment"
+    ],
+    "correct": 1,
+    "explanation": "L'autodialogue compatissant signifie se parler comme vous parleriez à un bon ami."
+  },
+  {
+    "question": "Le rire peut-il être un soin de soi ?",
+    "options": [
+      "Non, c'est juste pour s'amuser",
+      "Oui, le rire libère des endorphines et réduit le stress",
+      "Seulement quand on est heureux",
+      "C'est frivole"
+    ],
+    "correct": 1,
+    "explanation": "Le rire a de réels avantages pour la santé et est une forme de soin de soi."
+  }
+]

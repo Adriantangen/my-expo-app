@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Vad är egenvård?",
+    "options": [
+      "Egoism",
+      "Att ta hand om sina egna behov för bättre hälsa",
+      "Att ignorera andra",
+      "Spa-behandling"
+    ],
+    "correct": 1,
+    "explanation": "Egenvård handlar om att ta hand om dina egna fysiska, mentala och emotionella behov."
+  },
+  {
+    "question": "Är egenvård själviskt?",
+    "options": [
+      "Ja, alltid",
+      "Nej, det är nödvändigt för att fungera bra",
+      "Bara ibland",
+      "Det beror på situationen"
+    ],
+    "correct": 1,
+    "explanation": "Egenvård är nödvändigt för att ha energi och kapacitet att ta hand om andra."
+  },
+  {
+    "question": "Vad är ett exempel på fysisk egenvård?",
+    "options": [
+      "Att arbeta övertid",
+      "Att få tillräckligt med sömn",
+      "Att kolla e-post",
+      "Att titta på nyheterna"
+    ],
+    "correct": 1,
+    "explanation": "Sömn är en grundläggande fysisk egenvård som påverkar hela kroppen."
+  },
+  {
+    "question": "Vad är emotionell egenvård?",
+    "options": [
+      "Att undertrycka känslor",
+      "Att erkänna och bearbeta känslor",
+      "Att ignorera känslor",
+      "Att alltid vara glad"
+    ],
+    "correct": 1,
+    "explanation": "Emotionell egenvård handlar om att ge plats åt och bearbeta dina känslor."
+  },
+  {
+    "question": "Varför är gränser viktiga för egenvård?",
+    "options": [
+      "De är inte viktiga",
+      "De skyddar tid och energi",
+      "De gör dig impopulär",
+      "De är egoistiska"
+    ],
+    "correct": 1,
+    "explanation": "Sunda gränser skyddar din tid och energi så du kan ta hand om dig själv."
+  },
+  {
+    "question": "Vad är mental egenvård?",
+    "options": [
+      "Att aldrig tänka",
+      "Aktiviteter som stimulerar och vilar hjärnan",
+      "Att arbeta konstant",
+      "Att undvika utmaningar"
+    ],
+    "correct": 1,
+    "explanation": "Mental egenvård inkluderar aktiviteter som både stimulerar och ger hjärnan vila."
+  },
+  {
+    "question": "Hur kan natur vara egenvård?",
+    "options": [
+      "Det kan det inte",
+      "Tid i naturen minskar stress",
+      "Bara för vissa",
+      "Naturen är farlig"
+    ],
+    "correct": 1,
+    "explanation": "Forskning visar att tid i naturen minskar stress och förbättrar humöret."
+  },
+  {
+    "question": "Är det egenvård att säga nej?",
+    "options": [
+      "Nej, det är oartigt",
+      "Ja, det skyddar dina gränser",
+      "Bara till främlingar",
+      "Aldrig"
+    ],
+    "correct": 1,
+    "explanation": "Att säga nej när det är nödvändigt är en viktig del av egenvård."
+  },
+  {
+    "question": "Vad är social egenvård?",
+    "options": [
+      "Att alltid vara ensam",
+      "Att vårda relationer som ger energi",
+      "Att ha flest möjliga vänner",
+      "Att vara med alla"
+    ],
+    "correct": 1,
+    "explanation": "Social egenvård handlar om att ha meningsfulla relationer som stöttar dig."
+  },
+  {
+    "question": "Varför är rutiner viktiga för egenvård?",
+    "options": [
+      "De är tråkiga",
+      "De skapar struktur och förutsägbarhet",
+      "De begränsar frihet",
+      "De är onödiga"
+    ],
+    "correct": 1,
+    "explanation": "Rutiner ger struktur som gör det lättare att inkludera egenvård i vardagen."
+  },
+  {
+    "question": "Vad är spirituell egenvård?",
+    "options": [
+      "Bara religion",
+      "Aktiviteter som ger mening och syfte",
+      "Endast meditation",
+      "Inte en grej"
+    ],
+    "correct": 1,
+    "explanation": "Spirituell egenvård handlar om att koppla till det som ger dig mening och syfte."
+  },
+  {
+    "question": "Hur påverkar kosthållning egenvård?",
+    "options": [
+      "Det gör det inte",
+      "Näringsrik mat stödjer kropp och sinne",
+      "Bara vikten",
+      "Mat är inte viktigt"
+    ],
+    "correct": 1,
+    "explanation": "Det du äter påverkar energinivåer, humör och allmän hälsa."
+  },
+  {
+    "question": "Är vila en form av egenvård?",
+    "options": [
+      "Nej, det är lathet",
+      "Ja, kropp och sinne behöver vila",
+      "Bara när du är sjuk",
+      "Vila är övervärderat"
+    ],
+    "correct": 1,
+    "explanation": "Vila är essentiellt för att kropp och sinne ska fungera optimalt."
+  },
+  {
+    "question": "Vad innebär det att lyssna på kroppen?",
+    "options": [
+      "Ignorera signaler",
+      "Vara uppmärksam på kroppens behov",
+      "Bara när du är sjuk",
+      "Det är inte möjligt"
+    ],
+    "correct": 1,
+    "explanation": "Att lyssna på kroppen betyder att vara uppmärksam på signaler om hunger, trötthet osv."
+  },
+  {
+    "question": "Varför är hobbyer viktiga för egenvård?",
+    "options": [
+      "De är slöseri med tid",
+      "De ger glädje och avkoppling",
+      "Bara för barn",
+      "De är produktiva"
+    ],
+    "correct": 1,
+    "explanation": "Hobbyer ger glädje, kreativt uttryck och mental avkoppling."
+  },
+  {
+    "question": "Kan egenvård vara gratis?",
+    "options": [
+      "Nej, det kostar alltid",
+      "Ja, många aktiviteter är gratis",
+      "Bara de dåliga sakerna",
+      "Det mesta kostar"
+    ],
+    "correct": 1,
+    "explanation": "Många former för egenvård är gratis: promenader, andning, sömn, tid med vänner."
+  },
+  {
+    "question": "Vad är ett tecken på att du behöver mer egenvård?",
+    "options": [
+      "Mycket energi",
+      "Konstant utmattning eller irritation",
+      "Bra humör",
+      "Produktivitet"
+    ],
+    "correct": 1,
+    "explanation": "Utmattning och irritation kan vara tecken på att du försummar egenvård."
+  },
+  {
+    "question": "Hur kan dagboksskrivande vara egenvård?",
+    "options": [
+      "Det kan det inte",
+      "Det hjälper att bearbeta tankar och känslor",
+      "Bara för författare",
+      "Det är tråkigt"
+    ],
+    "correct": 1,
+    "explanation": "Dagboksskrivande ger utrymme för reflektion och bearbetning av upplevelser."
+  },
+  {
+    "question": "Är det viktigt att planera egenvård?",
+    "options": [
+      "Nej, det sker naturligt",
+      "Ja, annars prioriteras det bort",
+      "Bara för upptagna",
+      "Planering är stressande"
+    ],
+    "correct": 1,
+    "explanation": "Att planera egenvård säkerställer att det faktiskt blir prioriterat."
+  },
+  {
+    "question": "Vad är professionell egenvård?",
+    "options": [
+      "Arbeta mer",
+      "Sätta gränser på jobbet och undvika utbrändhet",
+      "Alltid vara tillgänglig",
+      "Ignorera stress"
+    ],
+    "correct": 1,
+    "explanation": "Professionell egenvård handlar om sunda arbetsgränser och förebyggande av utbrändhet."
+  },
+  {
+    "question": "Vad är kreativ egenvård?",
+    "options": [
+      "Att vara konstnär",
+      "Aktiviteter som låter dig uttrycka dig kreativt",
+      "Bara för barn",
+      "Att dekorera hemmet"
+    ],
+    "correct": 1,
+    "explanation": "Kreativ egenvård handlar om att engagera sig i aktiviteter som ger kreativt uttryck."
+  },
+  {
+    "question": "Hur kan musik vara egenvård?",
+    "options": [
+      "Det kan det inte",
+      "Att lyssna eller spela kan reglera humör",
+      "Bara klassisk musik",
+      "Bara hög musik"
+    ],
+    "correct": 1,
+    "explanation": "Musik kan reglera känslor, minska stress och öka välbefinnande."
+  },
+  {
+    "question": "Vad är finansiell egenvård?",
+    "options": [
+      "Att spendera mycket pengar",
+      "Att ta kontroll över ekonomin för mindre stress",
+      "Aldrig spendera pengar",
+      "Bara för rika"
+    ],
+    "correct": 1,
+    "explanation": "Finansiell egenvård handlar om att ha översikt och kontroll för att minska ekonomisk stress."
+  },
+  {
+    "question": "Varför är det viktigt att be om hjälp?",
+    "options": [
+      "Det är en svaghet",
+      "Att be om hjälp är en form av egenvård",
+      "Bara vid kriser",
+      "Det är pinsamt"
+    ],
+    "correct": 1,
+    "explanation": "Att be om hjälp när du behöver det är en viktig del av att ta hand om dig själv."
+  },
+  {
+    "question": "Vad är digital detox?",
+    "options": [
+      "Att reparera telefonen",
+      "Att ta paus från skärmar och teknik",
+      "Att radera appar",
+      "Att uppgradera enheter"
+    ],
+    "correct": 1,
+    "explanation": "Digital detox är en medveten paus från teknik för mental vila."
+  },
+  {
+    "question": "Hur påverkar vänskap egenvård?",
+    "options": [
+      "Ingen effekt",
+      "Goda vänskaper stödjer mental hälsa",
+      "Vänskap är bara socialt",
+      "Det tar för mycket tid"
+    ],
+    "correct": 1,
+    "explanation": "Meningsfulla vänskaper är viktiga för emotionellt stöd och välbefinnande."
+  },
+  {
+    "question": "Vad är skillnaden på vila och sömn?",
+    "options": [
+      "De är samma sak",
+      "Vila är medveten avslappning, sömn är omedveten",
+      "Sömn är bättre",
+      "Vila är lat"
+    ],
+    "correct": 1,
+    "explanation": "Vila är medveten avslappning medan du är vaken och är också viktigt för kropp och sinne."
+  },
+  {
+    "question": "Kan andningsövningar vara egenvård?",
+    "options": [
+      "Nej",
+      "Ja, de kan lugna nervsystemet",
+      "Bara under meditation",
+      "De har ingen effekt"
+    ],
+    "correct": 1,
+    "explanation": "Andningsövningar är en enkel och effektiv form av egenvård tillgänglig överallt."
+  },
+  {
+    "question": "Vad är själv-kärlek?",
+    "options": [
+      "Narcissism",
+      "Att behandla dig själv med vänlighet och acceptans",
+      "Att vara egoistisk",
+      "Att alltid komma först"
+    ],
+    "correct": 1,
+    "explanation": "Själv-kärlek handlar om acceptans och vänlighet mot dig själv, inklusive dina fel."
+  },
+  {
+    "question": "Varför är regelbundna pauser viktiga?",
+    "options": [
+      "De är slöseri med tid",
+      "De förhindrar utbrändhet och ökar produktiviteten",
+      "Bara för lata",
+      "De bryter flödet"
+    ],
+    "correct": 1,
+    "explanation": "Regelbundna pauser ger hjärnan vila och kan faktiskt öka produktiviteten."
+  },
+  {
+    "question": "Vad är en egenvårdsplan?",
+    "options": [
+      "En träningsplan",
+      "En plan för hur du tar hand om dig själv",
+      "En diet",
+      "En behandlingsplan"
+    ],
+    "correct": 1,
+    "explanation": "En egenvårdsplan är en personlig plan för olika former av egenvård."
+  },
+  {
+    "question": "Kan egenvård se olika ut för alla?",
+    "options": [
+      "Nej, det är likadant för alla",
+      "Ja, det är individuellt",
+      "Bara för vissa",
+      "Det finns fasta regler"
+    ],
+    "correct": 1,
+    "explanation": "Egenvård är personlig och kan se helt olika ut från person till person."
+  },
+  {
+    "question": "Vad är självmedkänsla?",
+    "options": [
+      "Att tycka synd om sig själv",
+      "Att vara vänlig mot sig själv i svåra tider",
+      "Att ursäkta allt",
+      "Att inte ta ansvar"
+    ],
+    "correct": 1,
+    "explanation": "Självmedkänsla handlar om att möta sig själv med vänlighet, särskilt när det är svårt."
+  },
+  {
+    "question": "Hur kan rörelse vara egenvård?",
+    "options": [
+      "Bara hård träning räknas",
+      "All rörelse som känns bra är egenvård",
+      "Träning är plikt",
+      "Bara för atletiska"
+    ],
+    "correct": 1,
+    "explanation": "Rörelse som känns bra för din kropp är värdefull egenvård."
+  },
+  {
+    "question": "Vad är morgonrutin?",
+    "options": [
+      "Att stiga upp sent",
+      "Medvetna morgonrutiner som sätter tonen för dagen",
+      "Bara för morgonmänniskor",
+      "Att kolla mobilen först"
+    ],
+    "correct": 1,
+    "explanation": "En bra morgonrutin kan ge dig en positiv start på dagen."
+  },
+  {
+    "question": "Kan terapi vara egenvård?",
+    "options": [
+      "Nej, det är behandling",
+      "Ja, att söka hjälp är egenvård",
+      "Bara för sjuka",
+      "Det är för dyrt"
+    ],
+    "correct": 1,
+    "explanation": "Att söka professionell hjälp när du behöver det är en viktig form av egenvård."
+  },
+  {
+    "question": "Vad är mindful movement?",
+    "options": [
+      "Snabb rörelse",
+      "Rörelse med medveten uppmärksamhet",
+      "Bara yoga",
+      "Stillhet"
+    ],
+    "correct": 1,
+    "explanation": "Mindful movement är att röra sig med full uppmärksamhet på kroppen och andningen."
+  },
+  {
+    "question": "Varför är tacksamhet en del av egenvård?",
+    "options": [
+      "Det är det inte",
+      "Det förbättrar humör och perspektiv",
+      "Bara för positiva",
+      "Det är naivt"
+    ],
+    "correct": 1,
+    "explanation": "Tacksamhetspraxis stödjer mental hälsa och är en form av emotionell egenvård."
+  },
+  {
+    "question": "Vad är kvällsrutin?",
+    "options": [
+      "Att arbeta sent",
+      "Medvetna kvällsrutiner för bättre sömn",
+      "Att titta på TV till midnatt",
+      "Att kolla e-post"
+    ],
+    "correct": 1,
+    "explanation": "Bra kvällsrutiner förbereder kropp och sinne för vila och god sömn."
+  },
+  {
+    "question": "Kan läsning vara egenvård?",
+    "options": [
+      "Bara självhjälpsböcker",
+      "Ja, läsning ger mental stimulans och vila",
+      "Läsning är tråkigt",
+      "Bara för studenter"
+    ],
+    "correct": 1,
+    "explanation": "Läsning kan vara både stimulerande och avkopplande, och är värdefull egenvård."
+  },
+  {
+    "question": "Vad är bad- eller duschritualer?",
+    "options": [
+      "Bara hygien",
+      "Medvetna ritualer för avslappning och omvårdnad",
+      "Slöseri med tid",
+      "Bara för lyx"
+    ],
+    "correct": 1,
+    "explanation": "Att göra bad/dusch till en medveten ritual kan vara avslappnande och närande."
+  },
+  {
+    "question": "Hur kan aromaterapi vara egenvård?",
+    "options": [
+      "Det kan det inte",
+      "Doft kan påverka humör och välbefinnande",
+      "Bara placebo",
+      "Bara för vissa"
+    ],
+    "correct": 1,
+    "explanation": "Aromaterapi kan påverka humör och stress genom luktsinnet."
+  },
+  {
+    "question": "Vad är gränssättning som egenvård?",
+    "options": [
+      "Att vara svår",
+      "Att skydda egen tid och energi",
+      "Att undvika alla",
+      "Att vara egoistisk"
+    ],
+    "correct": 1,
+    "explanation": "Att sätta gränser skyddar dina resurser och är viktig egenvård."
+  },
+  {
+    "question": "Kan tystnad vara egenvård?",
+    "options": [
+      "Nej, det är tråkigt",
+      "Ja, tystnad ger hjärnan vila",
+      "Bara för introverta",
+      "Det är svårt"
+    ],
+    "correct": 1,
+    "explanation": "Perioder med tystnad ger hjärnan möjlighet att vila och bearbeta."
+  },
+  {
+    "question": "Vad är en incheckning med dig själv?",
+    "options": [
+      "Att kolla vikten",
+      "Att regelbundet känna efter egna känslor och behov",
+      "Att gå till läkare",
+      "Att fråga andra"
+    ],
+    "correct": 1,
+    "explanation": "Incheckning är att stanna upp och fråga dig själv hur du egentligen mår."
+  },
+  {
+    "question": "Varför är det viktigt att fira små segrar?",
+    "options": [
+      "Det är barnsligt",
+      "Det bygger upp en positiv självkänsla",
+      "Bara stora segrar räknas",
+      "Det är skryt"
+    ],
+    "correct": 1,
+    "explanation": "Att erkänna små segrar stärker motivation och självkänsla."
+  },
+  {
+    "question": "Kan städning vara egenvård?",
+    "options": [
+      "Nej, det är bara städning",
+      "Ja, ordnade miljöer kan ge mental ro",
+      "Bara för pedanter",
+      "Det tar för lång tid"
+    ],
+    "correct": 1,
+    "explanation": "En ordnad miljö kan minska stress och ge en känsla av kontroll."
+  },
+  {
+    "question": "Vad är medkännande självsnack?",
+    "options": [
+      "Att prata högt",
+      "Att tala till sig själv på ett vänligt sätt",
+      "Positivt tänkande",
+      "Att ständigt berömma sig själv"
+    ],
+    "correct": 1,
+    "explanation": "Medkännande självsnack är att tala till sig själv som du skulle tala till en god vän."
+  },
+  {
+    "question": "Kan skratt vara egenvård?",
+    "options": [
+      "Nej, det är bara roligt",
+      "Ja, skratt frisätter endorfiner och minskar stress",
+      "Bara när du är glad",
+      "Det är oseriöst"
+    ],
+    "correct": 1,
+    "explanation": "Skratt har faktiska hälsofördelar och är en form av egenvård."
+  }
+]

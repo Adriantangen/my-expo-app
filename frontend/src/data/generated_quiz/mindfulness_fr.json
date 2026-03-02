@@ -1,0 +1,552 @@
+[
+  {
+    "question": "Qu'est-ce que la pleine conscience ?",
+    "options": [
+      "Penser à l'avenir",
+      "Être pleinement présent dans le moment",
+      "Méditer pendant des heures",
+      "Vider complètement l'esprit"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience consiste à être pleinement présent dans le moment présent."
+  },
+  {
+    "question": "Quel est le focus de la pleine conscience ?",
+    "options": [
+      "Le passé",
+      "Le présent",
+      "L'avenir",
+      "Les autres personnes"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience se concentre sur le présent - ce qui se passe ici et maintenant."
+  },
+  {
+    "question": "Faut-il être immobile pour pratiquer la pleine conscience ?",
+    "options": [
+      "Oui, toujours",
+      "Non, cela peut se faire dans toutes les activités",
+      "Seulement le matin",
+      "Seulement le soir"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience peut être pratiquée dans toutes les activités - manger, marcher, discuter, etc."
+  },
+  {
+    "question": "Quel est un exercice simple de pleine conscience ?",
+    "options": [
+      "Planifier la journée",
+      "Se concentrer sur la respiration",
+      "Regarder la télévision",
+      "Vérifier son téléphone"
+    ],
+    "correct": 1,
+    "explanation": "Se concentrer sur la respiration est un exercice fondamental et efficace de pleine conscience."
+  },
+  {
+    "question": "Comment la pleine conscience peut-elle aider avec le stress ?",
+    "options": [
+      "En évitant les problèmes",
+      "En calmant le système nerveux",
+      "En ignorant les émotions",
+      "En travaillant davantage"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience active le système nerveux parasympathique qui calme le corps."
+  },
+  {
+    "question": "Que signifie observer les pensées sans jugement ?",
+    "options": [
+      "Arrêter toutes les pensées",
+      "Remarquer les pensées sans les évaluer",
+      "Penser uniquement à des pensées positives",
+      "Ignorer les pensées négatives"
+    ],
+    "correct": 1,
+    "explanation": "L'observation sans jugement implique de remarquer les pensées sans les classer comme bonnes ou mauvaises."
+  },
+  {
+    "question": "Combien de temps dure un exercice de pleine conscience ?",
+    "options": [
+      "Au moins 1 heure",
+      "De quelques secondes à des heures",
+      "Exactement 20 minutes",
+      "Toute la journée"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience peut être pratiquée de quelques secondes à des séances plus longues."
+  },
+  {
+    "question": "Qu'est-ce que le balayage corporel ?",
+    "options": [
+      "Un test médical",
+      "Diriger l'attention à travers le corps",
+      "Un exercice physique",
+      "Compter les calories"
+    ],
+    "correct": 1,
+    "explanation": "Le balayage corporel est un exercice de pleine conscience où l'on dirige son attention systématiquement à travers le corps."
+  },
+  {
+    "question": "La pleine conscience peut-elle aider avec le sommeil ?",
+    "options": [
+      "Non",
+      "Oui, elle peut calmer l'esprit avant le coucher",
+      "Seulement la nuit",
+      "Elle vous maintient éveillé"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience peut aider à calmer l'esprit et à faciliter l'endormissement."
+  },
+  {
+    "question": "Qu'est-ce que manger en pleine conscience ?",
+    "options": [
+      "Manger rapidement",
+      "Manger lentement et avec une pleine attention",
+      "Compter les calories",
+      "Manger en regardant la télévision"
+    ],
+    "correct": 1,
+    "explanation": "Manger en pleine conscience consiste à être pleinement présent pendant que l'on mange."
+  },
+  {
+    "question": "Pourquoi l'esprit vagabonde-t-il pendant la méditation ?",
+    "options": [
+      "Parce que vous le faites mal",
+      "C'est tout à fait naturel pour le cerveau",
+      "Vous n'êtes pas assez concentré",
+      "Vous devriez arrêter"
+    ],
+    "correct": 1,
+    "explanation": "Il est tout à fait naturel que l'esprit vagabonde - l'exercice consiste à le remarquer et à revenir."
+  },
+  {
+    "question": "Quel est le but de se concentrer sur la respiration ?",
+    "options": [
+      "Respirer plus vite",
+      "Ancrer l'attention dans le présent",
+      "Retenir sa respiration",
+      "Hyperventiler"
+    ],
+    "correct": 1,
+    "explanation": "La respiration sert d'ancre pour garder l'attention dans le présent."
+  },
+  {
+    "question": "La pleine conscience est-elle la même chose que se détendre ?",
+    "options": [
+      "Oui, c'est identique",
+      "Non, mais la relaxation peut être un effet secondaire",
+      "La pleine conscience est plus exigeante",
+      "La relaxation est meilleure"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience concerne la conscience, pas la relaxation, même si la relaxation est souvent un bonus."
+  },
+  {
+    "question": "Comment la pleine conscience peut-elle influencer les émotions ?",
+    "options": [
+      "Elle élimine toutes les émotions",
+      "Elle vous aide à observer les émotions sans réagir impulsivement",
+      "Elle amplifie les émotions négatives",
+      "Elle n'a aucun effet"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience vous donne l'espace pour observer les émotions avant de choisir comment réagir."
+  },
+  {
+    "question": "Qu'est-ce qu'un mode inconscient ?",
+    "options": [
+      "Une technique de méditation",
+      "Faire des choses sans en être conscient",
+      "Une forme de pleine conscience",
+      "Une technique de sommeil"
+    ],
+    "correct": 1,
+    "explanation": "Le mode inconscient est quand nous faisons des choses automatiquement sans être conscients."
+  },
+  {
+    "question": "Pourquoi la pratique régulière est-elle importante ?",
+    "options": [
+      "Elle n'est pas importante",
+      "Elle construit de nouvelles voies nerveuses dans le cerveau",
+      "Vous devez le faire qu'une seule fois",
+      "C'est une perte de temps"
+    ],
+    "correct": 1,
+    "explanation": "La pratique régulière renforce la capacité du cerveau à être attentif et présent."
+  },
+  {
+    "question": "Les enfants peuvent-ils apprendre la pleine conscience ?",
+    "options": [
+      "Non, ils sont trop jeunes",
+      "Oui, elle peut être adaptée à tous les âges",
+      "Seulement les adolescents",
+      "Seulement les adultes"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience peut être adaptée et apprise par des personnes de tous âges."
+  },
+  {
+    "question": "Que signifie être non-réactif ?",
+    "options": [
+      "Ne pas se soucier",
+      "Choisir sa réponse au lieu de réagir automatiquement",
+      "Tout ignorer",
+      "Ne jamais réagir"
+    ],
+    "correct": 1,
+    "explanation": "La non-réactivité signifie avoir un moment pour choisir sa réponse plutôt que de réagir automatiquement."
+  },
+  {
+    "question": "Comment la pleine conscience peut-elle aider avec les soucis ?",
+    "options": [
+      "En se préoccupant plus",
+      "En ramenant l'attention au présent",
+      "En ignorant les problèmes",
+      "Cela n'aide pas"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience aide en ramenant l'attention des soucis au moment présent."
+  },
+  {
+    "question": "Qu'est-ce qu'un bon début pour pratiquer la pleine conscience ?",
+    "options": [
+      "1 heure par jour",
+      "Quelques minutes par jour",
+      "Seulement le dimanche",
+      "Seulement quand vous êtes stressé"
+    ],
+    "correct": 1,
+    "explanation": "Commencer par quelques minutes par jour est une façon durable de créer une pratique."
+  },
+  {
+    "question": "Qu'est-ce que l'esprit du débutant en pleine conscience ?",
+    "options": [
+      "Être stupide",
+      "Aborder les expériences avec ouverture comme un débutant",
+      "Oublier tout ce que vous savez",
+      "Recommencer à zéro"
+    ],
+    "correct": 1,
+    "explanation": "L'esprit du débutant signifie aborder chaque expérience avec curiosité et ouverture."
+  },
+  {
+    "question": "Comment la pleine conscience peut-elle aider avec la douleur ?",
+    "options": [
+      "Elle élimine la douleur",
+      "Elle change la relation à la douleur",
+      "Elle n'a aucun effet",
+      "Elle augmente la douleur"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience peut vous aider à aborder la douleur différemment, ce qui peut réduire la souffrance."
+  },
+  {
+    "question": "Qu'est-ce que la marche consciente ?",
+    "options": [
+      "Marcher rapidement",
+      "Être conscient de chaque pas",
+      "Compter les pas",
+      "Marcher les yeux fermés"
+    ],
+    "correct": 1,
+    "explanation": "La marche consciente consiste à être pleinement présent dans le mouvement et l'environnement."
+  },
+  {
+    "question": "Quelle est la différence entre méditation et pleine conscience ?",
+    "options": [
+      "Elles sont identiques",
+      "La pleine conscience est un type d'attention, la méditation est une pratique",
+      "La méditation est meilleure",
+      "Il n'y a aucune différence"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience est un état d'attention, tandis que la méditation est une pratique pour le cultiver."
+  },
+  {
+    "question": "La pleine conscience peut-elle aider à la concentration ?",
+    "options": [
+      "Non",
+      "Oui, elle entraîne le muscle de l'attention",
+      "Seulement chez les enfants",
+      "Elle affaiblit la concentration"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience renforce la capacité d'attention soutenue au fil du temps."
+  },
+  {
+    "question": "Que signifie laisser passer les pensées comme des nuages ?",
+    "options": [
+      "Ignorer les pensées",
+      "Observer les pensées sans s'y accrocher",
+      "Penser aux nuages",
+      "Arrêter les pensées"
+    ],
+    "correct": 1,
+    "explanation": "La métaphore illustre comment nous pouvons observer les pensées sans y être pris."
+  },
+  {
+    "question": "Pourquoi la respiration est-elle importante en pleine conscience ?",
+    "options": [
+      "Elle n'est pas importante",
+      "La respiration est toujours disponible comme point d'ancrage",
+      "Il faut respirer correctement",
+      "Il s'agit d'oxygène"
+    ],
+    "correct": 1,
+    "explanation": "La respiration est un point d'ancrage fiable car elle est toujours présente dans le moment."
+  },
+  {
+    "question": "Qu'est-ce que la technique STOP ?",
+    "options": [
+      "S'arrêter complètement",
+      "Stop, Prendre une respiration, Observer, Puis Poursuivre",
+      "Une technique d'urgence",
+      "Arrêter les pensées négatives"
+    ],
+    "correct": 1,
+    "explanation": "STOP est une technique simple de pleine conscience : Stop, Prendre une respiration, Observer, et Poursuivre avec conscience."
+  },
+  {
+    "question": "La pleine conscience peut-elle être pratiquée en conversation ?",
+    "options": [
+      "Non, seulement seul",
+      "Oui, par l'écoute attentive",
+      "Seulement en thérapie",
+      "C'est impoli"
+    ],
+    "correct": 1,
+    "explanation": "L'écoute attentive est la pleine conscience en pratique - être pleinement présent avec l'autre."
+  },
+  {
+    "question": "Que se passe-t-il dans le cerveau pendant la pleine conscience ?",
+    "options": [
+      "Rien",
+      "L'activité dans le cortex préfrontal augmente",
+      "Le cerveau s'arrête",
+      "Le stress augmente"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience renforce les zones du cerveau liées à l'attention et à la régulation des émotions."
+  },
+  {
+    "question": "La pleine conscience est-elle religieuse ?",
+    "options": [
+      "Oui, c'est du bouddhisme",
+      "Non, c'est une pratique laïque",
+      "Seulement pour les croyants",
+      "C'est contre la religion"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience moderne est une pratique laïque accessible à tous, indépendamment des croyances."
+  },
+  {
+    "question": "Qu'est-ce que la méditation de bienveillance aimante ?",
+    "options": [
+      "Méditation romantique",
+      "Envoyer des vœux chaleureux à soi-même et aux autres",
+      "Penser à l'amour",
+      "Une prière"
+    ],
+    "correct": 1,
+    "explanation": "La bienveillance aimante consiste à cultiver la gentillesse et la bienveillance envers soi-même et les autres."
+  },
+  {
+    "question": "Comment gérer l'inconfort dans la pleine conscience ?",
+    "options": [
+      "L'éviter",
+      "L'observer avec curiosité",
+      "Arrêter immédiatement",
+      "Passer outre"
+    ],
+    "correct": 1,
+    "explanation": "En pleine conscience, nous abordons l'inconfort avec acceptation et curiosité au lieu de résistance."
+  },
+  {
+    "question": "Qu'est-ce qu'une pause respiratoire de 3 minutes ?",
+    "options": [
+      "Retenir sa respiration",
+      "Un court exercice de pleine conscience au milieu de la journée",
+      "Respirer pendant 3 minutes",
+      "Une technique de sommeil"
+    ],
+    "correct": 1,
+    "explanation": "La pause respiratoire de 3 minutes est un court exercice pour revenir au présent en plein milieu de la journée."
+  },
+  {
+    "question": "La pleine conscience peut-elle être pratiquée les yeux ouverts ?",
+    "options": [
+      "Non, toujours fermés",
+      "Oui, avec un regard doux",
+      "Seulement à l'extérieur",
+      "C'est plus difficile"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience peut être pratiquée les yeux ouverts ou fermés - choisissez ce qui fonctionne le mieux."
+  },
+  {
+    "question": "Qu'est-ce que l'utilisation consciente de la technologie ?",
+    "options": [
+      "Utiliser plus de technologie",
+      "Être conscient de comment et quand vous utilisez la technologie",
+      "Éviter toute technologie",
+      "Être rapide sur le téléphone"
+    ],
+    "correct": 1,
+    "explanation": "L'utilisation consciente de la technologie concerne des choix réfléchis concernant le temps d'écran et les habitudes numériques."
+  },
+  {
+    "question": "Pourquoi la pleine conscience peut-elle être difficile ?",
+    "options": [
+      "C'est ennuyeux",
+      "L'esprit a l'habitude de vagabonder",
+      "C'est trop facile",
+      "Cela prend trop de temps"
+    ],
+    "correct": 1,
+    "explanation": "Cela peut être difficile parce que l'esprit vagabonde naturellement et nécessite de la patience pour s'entraîner."
+  },
+  {
+    "question": "Qu'est-ce qu'une retraite de pleine conscience ?",
+    "options": [
+      "Des vacances",
+      "Une période prolongée de pratique intensive",
+      "Fuir les problèmes",
+      "Un traitement spa"
+    ],
+    "correct": 1,
+    "explanation": "Une retraite est une occasion de se plonger profondément dans la pratique de la pleine conscience sur plusieurs jours."
+  },
+  {
+    "question": "La pleine conscience peut-elle remplacer la thérapie ?",
+    "options": [
+      "Oui, totalement",
+      "Non, mais elle peut être un complément",
+      "C'est mieux que la thérapie",
+      "La thérapie est inutile"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience est un complément précieux, mais ne remplace pas un traitement professionnel si nécessaire."
+  },
+  {
+    "question": "Qu'est-ce que la conscience corporelle ?",
+    "options": [
+      "Penser au corps",
+      "Ressentir et remarquer les signaux du corps",
+      "Faire de l'exercice",
+      "Regarder le corps"
+    ],
+    "correct": 1,
+    "explanation": "La conscience corporelle consiste à être attentif aux sensations et signaux physiques."
+  },
+  {
+    "question": "Comment la pleine conscience peut-elle aider avec la colère ?",
+    "options": [
+      "En la supprimant",
+      "En remarquant la colère avant de réagir",
+      "En l'exprimant",
+      "Elle n'aide pas avec la colère"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience vous donne l'espace pour remarquer la colère et choisir une réponse au lieu de réagir impulsivement."
+  },
+  {
+    "question": "Qu'est-ce que le travail attentif ?",
+    "options": [
+      "Travailler plus dur",
+      "Être présent dans ses tâches",
+      "Faire plusieurs choses à la fois",
+      "Travailler plus vite"
+    ],
+    "correct": 1,
+    "explanation": "Le travail attentif consiste à accorder une pleine attention à une tâche à la fois."
+  },
+  {
+    "question": "Pourquoi l'acceptation est-elle importante dans la pleine conscience ?",
+    "options": [
+      "Pour abandonner",
+      "Pour rencontrer la réalité telle qu'elle est",
+      "Ce n'est pas important",
+      "Pour éviter le changement"
+    ],
+    "correct": 1,
+    "explanation": "L'acceptation consiste à reconnaître la réalité avant de choisir éventuellement de la changer."
+  },
+  {
+    "question": "Qu'est-ce qu'une pause consciente ?",
+    "options": [
+      "Une longue pause",
+      "Un court moment de conscience dans la vie quotidienne",
+      "Prendre des vacances",
+      "Dormir"
+    ],
+    "correct": 1,
+    "explanation": "Une pause consciente est un court moment où vous vous arrêtez et êtes pleinement présent."
+  },
+  {
+    "question": "La pleine conscience peut-elle aider avec les troubles alimentaires ?",
+    "options": [
+      "Non",
+      "Oui, comme partie d'un traitement",
+      "Elle les aggrave",
+      "Seulement avec la suralimentation"
+    ],
+    "correct": 1,
+    "explanation": "La pleine conscience est souvent utilisée comme une composante du traitement des troubles alimentaires."
+  },
+  {
+    "question": "Qu'est-ce que l'ancrage ?",
+    "options": [
+      "S'allonger par terre",
+      "Techniques pour se sentir ancré dans le présent",
+      "Planter des arbres",
+      "Être à l'extérieur"
+    ],
+    "correct": 1,
+    "explanation": "L'ancrage est constitué de techniques qui vous aident à vous sentir enraciné et présent ici et maintenant."
+  },
+  {
+    "question": "Comment la pleine conscience affecte-t-elle l'empathie ?",
+    "options": [
+      "Aucun effet",
+      "Elle peut augmenter l'empathie et la compassion",
+      "Elle réduit l'empathie",
+      "Seulement pour les thérapeutes"
+    ],
+    "correct": 1,
+    "explanation": "Une pratique régulière de la pleine conscience peut renforcer la capacité d'empathie et de compassion."
+  },
+  {
+    "question": "Qu'est-ce que la technique 5-4-3-2-1 ?",
+    "options": [
+      "Un exercice de comptage",
+      "Engager tous les sens pour être présent",
+      "Un exercice mathématique",
+      "Compter à rebours"
+    ],
+    "correct": 1,
+    "explanation": "5-4-3-2-1 utilise les cinq sens pour vous ancrer dans le moment présent."
+  },
+  {
+    "question": "La pleine conscience peut-elle être pratiquée dans la nature ?",
+    "options": [
+      "Non, seulement à l'intérieur",
+      "Oui, la nature peut renforcer l'expérience",
+      "Seulement en forêt",
+      "C'est dangereux"
+    ],
+    "correct": 1,
+    "explanation": "La nature et la pleine conscience se combinent bien - la nature offre de nombreux points d'ancrage sensoriel."
+  },
+  {
+    "question": "Quel est le but de noter les pensées ?",
+    "options": [
+      "Les catégoriser",
+      "Créer une distance entre vous et les pensées",
+      "Les juger",
+      "Les mémoriser"
+    ],
+    "correct": 1,
+    "explanation": "Noter les pensées (par exemple, 'pensée' ou 'planification') aide à créer une distance entre vous et elles."
+  }
+]

@@ -1,0 +1,541 @@
+[
+  {
+    "question": "Wat zijn persoonlijke grenzen?",
+    "options": [
+      "Fysieke muren",
+      "Regels die je stelt over hoe anderen je mogen behandelen",
+      "Onoverkomelijk zijn",
+      "Iedereen vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Persoonlijke grenzen zijn de richtlijnen die je stelt voor acceptabel gedrag van anderen."
+  },
+  {
+    "question": "Waarom zijn grenzen belangrijk?",
+    "options": [
+      "Ze zijn niet belangrijk",
+      "Ze beschermen je mentale gezondheid en relaties",
+      "Ze maken je impopulair",
+      "Ze veroorzaken conflicten"
+    ],
+    "correct": 1,
+    "explanation": "Gezonde grenzen beschermen je en zorgen voor gezondere relaties."
+  },
+  {
+    "question": "Is het egoïstisch om grenzen te stellen?",
+    "options": [
+      "Ja, altijd",
+      "Nee, het is gezonde zelfzorg",
+      "Slechts af en toe",
+      "Het hangt af van de grens"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen stellen is een vorm van zelfrespect en zelfzorg, geen egoïsme."
+  },
+  {
+    "question": "Wat is een voorbeeld van een fysieke grens?",
+    "options": [
+      "Al je gevoelens delen",
+      "Vragen om niet aangeraakt te worden zonder toestemming",
+      "Altijd ja zeggen",
+      "Nooit alleen zijn"
+    ],
+    "correct": 1,
+    "explanation": "Fysieke grenzen hebben te maken met je lichaam en persoonlijke ruimte."
+  },
+  {
+    "question": "Wat is een emotionele grens?",
+    "options": [
+      "Nooit iets voelen",
+      "Je beschermen tegen de negatieve energie van anderen",
+      "Alles met iedereen delen",
+      "Koud zijn"
+    ],
+    "correct": 1,
+    "explanation": "Emotionele grenzen beschermen je tegen het overnemen van de gevoelens van anderen."
+  },
+  {
+    "question": "Hoe communiceer je grenzen?",
+    "options": [
+      "Door anderen te negeren",
+      "Duidelijk en respectvol",
+      "Door boos te worden",
+      "Door confrontatie te vermijden"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen worden het beste op een duidelijke, rustige en respectvolle manier gecommuniceerd."
+  },
+  {
+    "question": "Is het oke om nee te zeggen?",
+    "options": [
+      "Nee, dat is onbeleefd",
+      "Ja, het is een fundamenteel recht",
+      "Alleen tegen vreemden",
+      "Alleen in noodgevallen"
+    ],
+    "correct": 1,
+    "explanation": "Nee zeggen is een fundamenteel recht en belangrijk voor gezonde grenzen."
+  },
+  {
+    "question": "Wat kan er gebeuren zonder gezonde grenzen?",
+    "options": [
+      "Betere relaties",
+      "Burn-out en uitbuiting",
+      "Meer populariteit",
+      "Geen consequenties"
+    ],
+    "correct": 1,
+    "explanation": "Zonder grenzen loop je risico op burn-out, stress en uitbuiting."
+  },
+  {
+    "question": "Hoe weet je dat een grens overschreden is?",
+    "options": [
+      "Je voelt je ongemakkelijk, boos of uitgebuit",
+      "Je voelt je gelukkig",
+      "Je merkt niets",
+      "Anderen vertellen het je"
+    ],
+    "correct": 0,
+    "explanation": "Gevoelens als ongemak, boosheid of het gevoel uitgebuit te worden, geven aan dat een grens is overschreden."
+  },
+  {
+    "question": "Kunnen grenzen in de loop van de tijd veranderen?",
+    "options": [
+      "Nee, ze zijn vast",
+      "Ja, ze kunnen worden aangepast naar behoefte",
+      "Slechts één keer",
+      "Alleen in crises"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen kunnen en moeten worden aangepast naarmate jij en situaties veranderen."
+  },
+  {
+    "question": "Wat is een tijdgrens?",
+    "options": [
+      "Nooit tijd hebben",
+      "Grenzen stellen aan hoeveel tijd je aan verschillende dingen besteedt",
+      "Altijd druk zijn",
+      "Constant werken"
+    ],
+    "correct": 1,
+    "explanation": "Tijdgrenzen gaan over het beschermen van je tijd en het prioriteren van wat belangrijk is."
+  },
+  {
+    "question": "Hoe reageren sommigen op nieuwe grenzen?",
+    "options": [
+      "Iedereen accepteert het meteen",
+      "Sommigen kunnen in het begin negatief reageren",
+      "Niemand merkt het",
+      "Iedereen wordt blij"
+    ],
+    "correct": 1,
+    "explanation": "Mensen die gewend zijn je grenzen te overschrijden, kunnen negatief reageren als je ze instelt."
+  },
+  {
+    "question": "Wat is een digitale grens?",
+    "options": [
+      "Nooit technologie gebruiken",
+      "Regels voor technologiegebruik en beschikbaarheid",
+      "Altijd online zijn",
+      "Iedereen blokkeren"
+    ],
+    "correct": 1,
+    "explanation": "Digitale grenzen gaan over wanneer en hoe je digitaal beschikbaar bent."
+  },
+  {
+    "question": "Is het belangrijk om andermans grenzen te respecteren?",
+    "options": [
+      "Nee",
+      "Ja, het is essentieel voor gezonde relaties",
+      "Slechts af en toe",
+      "Alleen voor bepaalde mensen"
+    ],
+    "correct": 1,
+    "explanation": "Andermans grenzen respecteren is net zo belangrijk als je eigen stellen."
+  },
+  {
+    "question": "Hoe ontwikkel je het zelfvertrouwen om grenzen te stellen?",
+    "options": [
+      "Dat gebeurt vanzelf",
+      "Door oefening en ervaring",
+      "Door iedereen te vermijden",
+      "Dat is onmogelijk"
+    ],
+    "correct": 1,
+    "explanation": "Zelfvertrouwen om grenzen te stellen ontwikkel je geleidelijk door oefening."
+  },
+  {
+    "question": "Wat zijn consequenties?",
+    "options": [
+      "Straf",
+      "Wat er gebeurt als grenzen niet gerespecteerd worden",
+      "Loze bedreigingen",
+      "Onnodig"
+    ],
+    "correct": 1,
+    "explanation": "Consequenties zijn wat je doet als iemand je grenzen niet respecteert."
+  },
+  {
+    "question": "Kun je op het werk grenzen stellen?",
+    "options": [
+      "Nee, dat is onprofessioneel",
+      "Ja, dat is belangrijk om burn-out te voorkomen",
+      "Alleen voor bazen",
+      "Alleen in ernstige gevallen"
+    ],
+    "correct": 1,
+    "explanation": "Werkgerelateerde grenzen zijn belangrijk om de balans te bewaren en burn-out te voorkomen."
+  },
+  {
+    "question": "Wat is schuldgevoel in relatie tot grenzen?",
+    "options": [
+      "Teken dat de grens verkeerd is",
+      "Een veelvoorkomend gevoel dat je kunt aanpakken",
+      "Bewijs van egoïsme",
+      "Iets dat je altijd moet volgen"
+    ],
+    "correct": 1,
+    "explanation": "Schuldgevoel is normaal wanneer je nieuwe grenzen stelt, maar betekent niet dat de grens verkeerd is."
+  },
+  {
+    "question": "Waarom is zelfkennis belangrijk voor grenzen?",
+    "options": [
+      "Het is niet belangrijk",
+      "Je moet je behoeften kennen om grenzen te stellen",
+      "Alleen voor therapie",
+      "Het kost te veel tijd"
+    ],
+    "correct": 1,
+    "explanation": "Je eigen behoeften en waarden kennen helpt je te bepalen welke grenzen je nodig hebt."
+  },
+  {
+    "question": "Wat betekent het om een grens te handhaven?",
+    "options": [
+      "Nooit veranderen",
+      "Gevolgen in actie brengen als deze wordt overschreden",
+      "Tegen mensen schreeuwen",
+      "Opgeven"
+    ],
+    "correct": 1,
+    "explanation": "Een grens handhaven betekent consequent actie ondernemen wanneer deze niet gerespecteerd wordt."
+  },
+  {
+    "question": "Wat is het verschil tussen grenzen en muren?",
+    "options": [
+      "Geen verschil",
+      "Grenzen zijn flexibel, muren blokkeren alle contact",
+      "Muren zijn beter",
+      "Grenzen zijn sterker"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen laten gezonde interactie toe, terwijl muren volledig isoleren."
+  },
+  {
+    "question": "Hoe stel je grenzen met familieleden?",
+    "options": [
+      "Niet mogelijk",
+      "Met liefde en duidelijkheid",
+      "Door ze te vermijden",
+      "Door ruzie te maken"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen met familie vereisen duidelijkheid in combinatie met respect en liefde."
+  },
+  {
+    "question": "Wat is identiteitsvermenging?",
+    "options": [
+      "Een ziekte",
+      "Ongezonde grenzen waarbij identiteiten vermengen",
+      "Een type relatie",
+      "Een techniek"
+    ],
+    "correct": 1,
+    "explanation": "Vermenging gebeurt wanneer grenzen zo vaag zijn dat individuen hun eigen identiteit verliezen."
+  },
+  {
+    "question": "Hoe beïnvloedt onze kindertijd het vermogen om grenzen te stellen?",
+    "options": [
+      "Geen effect",
+      "We leren grenzen van familie in onze jeugd",
+      "Alleen genetisch",
+      "Alleen negatief"
+    ],
+    "correct": 1,
+    "explanation": "Veel van onze patronen rondom grenzen worden in de kindertijd geleerd via de familie."
+  },
+  {
+    "question": "Wat is assertieve communicatie?",
+    "options": [
+      "Agressieve communicatie",
+      "Je behoeften duidelijk en respectvol uiten",
+      "Passieve communicatie",
+      "Stil zijn"
+    ],
+    "correct": 1,
+    "explanation": "Assertieve communicatie is het uiten van je eigen behoeften zonder die van anderen te schaden."
+  },
+  {
+    "question": "Kun je te starre grenzen hebben?",
+    "options": [
+      "Nee, hoe strenger hoe beter",
+      "Ja, het kan hechte relaties verhinderen",
+      "Starre grenzen zijn het beste",
+      "Dat bestaat niet"
+    ],
+    "correct": 1,
+    "explanation": "Te starre grenzen kunnen intimiteit en gezonde verbindingen belemmeren."
+  },
+  {
+    "question": "Wat zijn energieke grenzen?",
+    "options": [
+      "Fysieke grenzen",
+      "Je mentale en emotionele energie beschermen",
+      "Elektriciteitsgrenzen",
+      "Trainingsgrenzen"
+    ],
+    "correct": 1,
+    "explanation": "Energieke grenzen gaan over het beschermen van je emotionele en mentale energie."
+  },
+  {
+    "question": "Hoe zeg je nee zonder je te verantwoorden?",
+    "options": [
+      "Dat kan niet",
+      "Nee is een volledig antwoord op zichzelf",
+      "Je moet altijd uitleggen",
+      "Alleen tegen vreemden"
+    ],
+    "correct": 1,
+    "explanation": "Je hebt het recht om nee te zeggen zonder een lange uitleg te geven."
+  },
+  {
+    "question": "Wat is overmatige aanpassing aan anderen?",
+    "options": [
+      "Vriendelijk zijn",
+      "Andermans behoeften boven die van jezelf stellen ten koste van jezelf",
+      "Een goede eigenschap",
+      "Hoffelijkheid"
+    ],
+    "correct": 1,
+    "explanation": "Overmatige aanpassing is wanneer je consequent anderen boven je eigen grenzen en behoeften plaatst."
+  },
+  {
+    "question": "Kunnen grenzen relaties versterken?",
+    "options": [
+      "Nee, ze vernietigen",
+      "Ja, duidelijke grenzen creëren veiligheid",
+      "Alleen soms",
+      "Alleen in nieuwe relaties"
+    ],
+    "correct": 1,
+    "explanation": "Gezonde grenzen creëren duidelijkheid en veiligheid die relaties versterken."
+  },
+  {
+    "question": "Wat is de rol van zelfvertrouwen bij het stellen van grenzen?",
+    "options": [
+      "Geen rol",
+      "Zelfvertrouwen maakt het makkelijker om grenzen te stellen",
+      "Zelfvertrouwen belemmert grenzen",
+      "Alleen voor egoïsten"
+    ],
+    "correct": 1,
+    "explanation": "Zelfvertrouwen en zelfrespect maken het makkelijker om grenzen te stellen en te handhaven."
+  },
+  {
+    "question": "Hoe ga je om met iemand die boos wordt over jouw grens?",
+    "options": [
+      "Verander de grens",
+      "Houd de grens rustig en stevig",
+      "Wordt ook boos",
+      "Verontschuldig je"
+    ],
+    "correct": 1,
+    "explanation": "De reactie van anderen is hun verantwoordelijkheid - je kunt de grens rustig en respectvol houden."
+  },
+  {
+    "question": "Wat is een materiële grens?",
+    "options": [
+      "Nooit delen",
+      "Grenzen rondom je bezittingen en geld",
+      "Alles weggeven",
+      "Niet belangrijk"
+    ],
+    "correct": 1,
+    "explanation": "Materiële grenzen gaan over wie toegang heeft tot je bezittingen."
+  },
+  {
+    "question": "Kunnen grenzen tijdelijk zijn?",
+    "options": [
+      "Nee, altijd permanent",
+      "Ja, grenzen kunnen worden aangepast naar behoefte",
+      "Alleen in crisissituaties",
+      "Alleen op het werk"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen zijn niet in steen gebeiteld - ze kunnen worden aangepast aan de situatie en behoefte."
+  },
+  {
+    "question": "Wat is een intellectuele grens?",
+    "options": [
+      "Slim zijn",
+      "Je eigen en andermans meningen respecteren",
+      "Een IQ-limiet",
+      "Een leergrens"
+    ],
+    "correct": 1,
+    "explanation": "Intellectuele grenzen gaan over het respecteren van het recht op eigen gedachten en meningen."
+  },
+  {
+    "question": "Waarom voelt het ongemakkelijk om in het begin grenzen te stellen?",
+    "options": [
+      "Omdat het fout is",
+      "Omdat het ongewoon en uitdagend is",
+      "Het zou niet ongemakkelijk moeten voelen",
+      "Je doet het fout"
+    ],
+    "correct": 1,
+    "explanation": "Ongemak is normaal wanneer je oude patronen verandert - dat betekent niet dat het fout is."
+  },
+  {
+    "question": "Wat is een seksuele grens?",
+    "options": [
+      "Alleen fysiek",
+      "Grenzen rondom intimiteit, aanraking en seksualiteit",
+      "Niet relevant",
+      "Alleen voor volwassenen"
+    ],
+    "correct": 1,
+    "explanation": "Seksuele grenzen gaan over toestemming en wat je comfortabel vindt bij intimiteit."
+  },
+  {
+    "question": "Hoe communiceer je schriftelijk grenzen?",
+    "options": [
+      "Niet mogelijk",
+      "Duidelijk, kort en respectvol",
+      "Alleen mondeling",
+      "Lang en gedetailleerd"
+    ],
+    "correct": 1,
+    "explanation": "Schriftelijke grenzen kunnen effectief zijn als ze duidelijk en respectvol zijn."
+  },
+  {
+    "question": "Wat is medenafhankelijkheid?",
+    "options": [
+      "Afhankelijkheid van code",
+      "Ongezonde relatiepatronen met vage grenzen",
+      "Een computerprobleem",
+      "Normale afhankelijkheid"
+    ],
+    "correct": 1,
+    "explanation": "Medenafhankelijkheid omvat vaak zwakke grenzen en een overdreven focus op de behoeften van anderen."
+  },
+  {
+    "question": "Kunnen grenzen helpen bij stress?",
+    "options": [
+      "Nee",
+      "Ja, door tijd en energie te beschermen",
+      "Ze verhogen stress",
+      "Alleen soms"
+    ],
+    "correct": 1,
+    "explanation": "Grenzen beschermen je tegen overbelasting en helpen bij het omgaan met stress."
+  },
+  {
+    "question": "Wat is een persoonlijke waarde?",
+    "options": [
+      "Je financiële waarde",
+      "Principes die belangrijk voor je zijn",
+      "Wat anderen van je vinden",
+      "Je gewicht"
+    ],
+    "correct": 1,
+    "explanation": "Persoonlijke waarden zijn de principes die je keuzes en grenzen sturen."
+  },
+  {
+    "question": "Hoe weet je welke grenzen je nodig hebt?",
+    "options": [
+      "Anderen vertellen het je",
+      "Door naar je eigen gevoelens en behoeften te luisteren",
+      "Het is voorbestemd",
+      "Alleen via therapie"
+    ],
+    "correct": 1,
+    "explanation": "Je gevoelens en behoeften zijn goede wegwijzers voor welke grenzen je nodig hebt."
+  },
+  {
+    "question": "Wat is een sociale grens?",
+    "options": [
+      "Iedereen vermijden",
+      "Grenzen rondom sociale interactie en betrokkenheid",
+      "Aantal vrienden",
+      "Sociale media"
+    ],
+    "correct": 1,
+    "explanation": "Sociale grenzen gaan over hoeveel en hoe je sociaal deelneemt."
+  },
+  {
+    "question": "Hoe stel je grenzen met een baas?",
+    "options": [
+      "Niet mogelijk",
+      "Professioneel en respectvol",
+      "Door te stoppen",
+      "Door onbeleefd te zijn"
+    ],
+    "correct": 1,
+    "explanation": "Werkgerelateerde grenzen kunnen respectvol en professioneel worden gesteld."
+  },
+  {
+    "question": "Wat betekent het dat grenzen zijn aangeleerd?",
+    "options": [
+      "Ze zijn aangeboren",
+      "We leren grensgedrag van onze omgeving",
+      "Ze kunnen niet worden veranderd",
+      "Alleen sommigen leren ze"
+    ],
+    "correct": 1,
+    "explanation": "Grenspatronen zijn aangeleerd en kunnen daarom ook worden afgeleerd en aangepast."
+  },
+  {
+    "question": "Kunnen culturele verschillen grenzen beïnvloeden?",
+    "options": [
+      "Nee",
+      "Ja, culturen hebben verschillende normen voor grenzen",
+      "Alleen in sommige culturen",
+      "Het is irrelevant"
+    ],
+    "correct": 1,
+    "explanation": "Culturen variëren in wat als normale grenzen wordt beschouwd."
+  },
+  {
+    "question": "Wat is grensbewaking?",
+    "options": [
+      "Een vorm van verdediging",
+      "Het beschermen van je grenzen tegen overschrijding",
+      "Een militaire term",
+      "Niet relevant"
+    ],
+    "correct": 1,
+    "explanation": "Grensbewaking gaat over het actief beschermen van je grenzen."
+  },
+  {
+    "question": "Hoe beïnvloedt technologie de behoefte aan grenzen?",
+    "options": [
+      "Geen effect",
+      "Digitale beschikbaarheid vereist bewuste grenzen",
+      "Technologie maakt grenzen overbodig",
+      "Alleen voor kinderen"
+    ],
+    "correct": 1,
+    "explanation": "Constante digitale beschikbaarheid maakt bewuste grenzen rondom technologie belangrijk."
+  },
+  {
+    "question": "Wat is een grensoverschrijding?",
+    "options": [
+      "Het stellen van een grens",
+      "Wanneer iemand je grens niet respecteert",
+      "Verhuizen",
+      "Een overeenkomst"
+    ],
+    "correct": 1,
+    "explanation": "Een grensoverschrijding is wanneer iemand een grens die je hebt gesteld, negeert."
+  }
+]
