@@ -33,6 +33,7 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 
 ### December 2025 (Latest Session)
 - **Removed Diary Reset Feature**: Removed "Nullstill dagbok" button and all related 3-step confirmation modals per user request
+- **Added 3-Step Delete All Data**: Added 3-step confirmation for "Slett all data" in settings with escalating warnings (yellow → orange → red icons)
 - **Added clearAllDiaryEntries function**: Added utility function in LocalStorage.ts (kept for potential future use)
 
 ### February 2026
