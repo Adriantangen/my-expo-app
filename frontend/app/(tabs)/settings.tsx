@@ -48,6 +48,11 @@ export default function SettingsScreen() {
   const [age, setAge] = useState<string>('');
   const [showBackgroundPicker, setShowBackgroundPicker] = useState(false);
   const [selectedBackground, setSelectedBackground] = useState<string>('summer');
+  
+  // Delete all data confirmation - 3 steps
+  const [showDeleteConfirm, setShowDeleteConfirm] = useState(false);
+  const [showSecondDeleteConfirm, setShowSecondDeleteConfirm] = useState(false);
+  const [showFinalDeleteConfirm, setShowFinalDeleteConfirm] = useState(false);
 
   const BACKGROUND_OPTIONS = [
     { value: 'summer', labelKey: 'backgroundSummer', icon: '☀️' },
