@@ -460,6 +460,40 @@ export default function DiaryScreen() {
     saveCoverSettings(coverColor, coverDesign, coverDecoration, coverFont, coverFontSize, coverPattern, position);
   };
 
+  // Reset all diary settings
+  const resetAllDiarySettings = async () => {
+    try {
+      // Remove all diary-related AsyncStorage keys
+      await AsyncStorage.removeItem('diaryCoverColor');
+      await AsyncStorage.removeItem('diaryCoverDesign');
+      await AsyncStorage.removeItem('diaryCoverDecoration');
+      await AsyncStorage.removeItem('diaryCoverFont');
+      await AsyncStorage.removeItem('diaryCoverFontSize');
+      await AsyncStorage.removeItem('diaryCoverPattern');
+      await AsyncStorage.removeItem('diaryCoverTitlePosition');
+      await AsyncStorage.removeItem('selectedSeason');
+      await AsyncStorage.removeItem('diary_entries');
+      
+      // Reset to defaults
+      setCoverColor(COVER_COLORS[2].color); // Brown
+      setCoverDesign(COVER_DESIGNS[0].id);
+      setCoverDecoration(COVER_DECORATIONS[0].id);
+      setCoverFont(FONT_OPTIONS[0].id);
+      setCoverFontSize(FONT_SIZE_OPTIONS[2].id);
+      setCoverPattern(COVER_PATTERNS[0].id);
+      setCoverTitlePosition('center');
+      setSelectedSeason('summer');
+      setEntries([]);
+      
+      // Close modals
+      setShowFinalResetConfirm(false);
+      setShowResetConfirm(false);
+      setShowCoverCustomize(false);
+    } catch (e) {
+      console.log('Failed to reset diary settings:', e);
+    }
+  };
+
   const getCoverFontSize = () => {
     const size = FONT_SIZE_OPTIONS.find(s => s.id === coverFontSize);
     return size ? size.size : FONT_SIZE_OPTIONS[2].size;
