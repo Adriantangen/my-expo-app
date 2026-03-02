@@ -33,9 +33,10 @@ const FEELINGS = [
   'happy', 'grateful', 'hopeful', 'calm', 'content', 'excited', 'proud', 'loved', 'relieved', 'peaceful',
   'inspired', 'curious', 'energized', 'connected', 'confident',
   // Utfordrende følelser (normale menneskelige følelser)
-  'sad', 'worried', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'irritated', 'disappointed', 'vulnerable',
+  'sad', 'angry', 'anxious', 'worried', 'frustrated', 'lonely', 'overwhelmed', 'confused', 'irritated', 'disappointed', 'vulnerable',
+  'jealous', 'ashamed', 'guilty', 'scared', 'hurt',
   // Nøytrale/Kroppslige tilstander  
-  'tired', 'restless', 'unfocused', 'drained', 'sensitive', 'reflective',
+  'tired', 'restless', 'unfocused', 'drained', 'sensitive', 'reflective', 'numb', 'bored',
 ];
 
 const FEELING_COLORS: Record<string, string> = {
@@ -45,12 +46,13 @@ const FEELING_COLORS: Record<string, string> = {
   relieved: '#98FB98', peaceful: '#B0E0E6', inspired: '#87CEEB', curious: '#DDA0DD',
   energized: '#FF6B6B', connected: '#FF8FAB', confident: '#4ECDC4',
   // Utfordrende - dempede farger
-  sad: '#6B8E9F', worried: '#B8A9C9', frustrated: '#D4A574', lonely: '#A394B8', 
-  overwhelmed: '#9B7EBD', confused: '#B4A5C9', irritated: '#E8A87C', 
-  disappointed: '#BC8F8F', vulnerable: '#D5B4B4',
+  sad: '#6B8E9F', angry: '#E85D5D', anxious: '#C97B84', worried: '#B8A9C9', 
+  frustrated: '#D4A574', lonely: '#A394B8', overwhelmed: '#9B7EBD', confused: '#B4A5C9', 
+  irritated: '#E8A87C', disappointed: '#BC8F8F', vulnerable: '#D5B4B4',
+  jealous: '#9ACD32', ashamed: '#CD853F', guilty: '#DEB887', scared: '#DA70D6', hurt: '#DB7093',
   // Nøytrale - grå/beige toner
   tired: '#A9A9A9', restless: '#C4B39A', unfocused: '#C0C0C0', 
-  drained: '#B0B0B0', sensitive: '#D4C4B0', reflective: '#A8BDB9',
+  drained: '#B0B0B0', sensitive: '#D4C4B0', reflective: '#A8BDB9', numb: '#808080', bored: '#BDB76B',
 };
 
 // Get reflection based on feelings (with randomness for variety)
@@ -164,8 +166,12 @@ export default function SessionScreen() {
   const [gratitude, setGratitude] = useState(''); // Ny: takknemlighet
   const [todayHighlight, setTodayHighlight] = useState(''); // Ny: dagens høydepunkt
   const [reflection, setReflection] = useState('');
+  const [aiReflection, setAiReflection] = useState(''); // AI-generert oppsummering
+  const [isLoadingAi, setIsLoadingAi] = useState(false);
   const [exercise, setExercise] = useState<ReflectionExercise | null>(null);
   const [isSaving, setIsSaving] = useState(false);
+
+  const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
   const totalSteps = 8; // Økt fra 6 til 8 med nye spørsmål
   const screenWidth = Dimensions.get('window').width;
@@ -178,6 +184,56 @@ export default function SessionScreen() {
   const loadMoodHistory = async () => {
     const history = await LocalStorage.getMoodHistoryForChart();
     setMoodHistory(history);
+  };
+
+  // Generate AI reflection based on user's input
+  const generateAiReflection = async () => {
+    setIsLoadingAi(true);
+    try {
+      const feelingsText = selectedFeelings.map(f => t(f) || f).join(', ');
+      
+      const summaryPrompt = language === 'no' 
+        ? `Jeg har nettopp fullført en daglig refleksjon. Her er det jeg delte:
+- Humør: ${moodRating}/10
+- Følelser: ${feelingsText}
+- Tanker: ${thoughts}
+${bodySensations ? `- Kroppslige fornemmelser: ${bodySensations}` : ''}
+${whyFeelThisWay ? `- Hvorfor jeg føler det slik: ${whyFeelThisWay}` : ''}
+${gratitude ? `- Takknemlig for: ${gratitude}` : ''}
+${todayHighlight ? `- Dagens høydepunkt: ${todayHighlight}` : ''}
+
+Gi meg en kort, varm og personlig oppsummering av refleksjonen min (2-3 setninger). Anerkjenn følelsene mine og gi et oppmuntrende perspektiv.`
+        : `I just completed a daily reflection. Here's what I shared:
+- Mood: ${moodRating}/10
+- Feelings: ${feelingsText}
+- Thoughts: ${thoughts}
+${bodySensations ? `- Body sensations: ${bodySensations}` : ''}
+${whyFeelThisWay ? `- Why I feel this way: ${whyFeelThisWay}` : ''}
+${gratitude ? `- Grateful for: ${gratitude}` : ''}
+${todayHighlight ? `- Today's highlight: ${todayHighlight}` : ''}
+
+Give me a short, warm and personal summary of my reflection (2-3 sentences). Acknowledge my feelings and offer an encouraging perspective.`;
+
+      const response = await fetch(`${BACKEND_URL}/api/chat/anonymous`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          message: summaryPrompt,
+          language: language,
+        }),
+      });
+
+      if (response.ok) {
+        const data = await response.json();
+        setAiReflection(data.response);
+      }
+    } catch (error) {
+      console.log('Failed to generate AI reflection:', error);
+    } finally {
+      setIsLoadingAi(false);
+    }
   };
 
   const toggleFeeling = (feeling: string) => {
@@ -218,6 +274,9 @@ export default function SessionScreen() {
       const newExercise = getExerciseForFeelings(selectedFeelings, language);
       setReflection(newReflection);
       setExercise(newExercise);
+      
+      // Generate AI reflection
+      generateAiReflection();
       
       // Reload mood history to include any recent entries before showing chart
       loadMoodHistory();
@@ -589,6 +648,35 @@ export default function SessionScreen() {
               <Text style={styles.reflectionTitle}>{t('sessionReflectionTitle')}</Text>
               <View style={styles.reflectionCard}>
                 <Text style={styles.reflectionText}>{reflection}</Text>
+              </View>
+
+              {/* AI-generert personlig oppsummering */}
+              <Text style={styles.reflectionTitle}>
+                {language === 'no' ? 'Personlig tilbakemelding' : 'Personal Feedback'}
+              </Text>
+              <View style={[styles.reflectionCard, styles.aiReflectionCard]}>
+                {isLoadingAi ? (
+                  <View style={styles.aiLoadingContainer}>
+                    <Ionicons name="sparkles" size={24} color={colors.accent.primary} />
+                    <Text style={styles.aiLoadingText}>
+                      {language === 'no' ? 'Genererer personlig tilbakemelding...' : 'Generating personal feedback...'}
+                    </Text>
+                  </View>
+                ) : aiReflection ? (
+                  <>
+                    <View style={styles.aiHeaderRow}>
+                      <Ionicons name="sparkles" size={18} color={colors.accent.primary} />
+                      <Text style={styles.aiLabel}>Mindary</Text>
+                    </View>
+                    <Text style={styles.aiReflectionText}>{aiReflection}</Text>
+                  </>
+                ) : (
+                  <Text style={styles.aiReflectionText}>
+                    {language === 'no' 
+                      ? 'Kunne ikke generere tilbakemelding. Prøv igjen senere.'
+                      : 'Could not generate feedback. Please try again later.'}
+                  </Text>
+                )}
               </View>
 
               {/* Exercise */}
@@ -1116,5 +1204,38 @@ const styles = StyleSheet.create({
     color: colors.text.inverse,
     fontSize: typography.sizes.base,
     fontWeight: typography.weights.semibold as any,
+  },
+  // AI Reflection Styles
+  aiReflectionCard: {
+    borderLeftWidth: 3,
+    borderLeftColor: colors.accent.primary,
+  },
+  aiLoadingContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: spacing.sm,
+    paddingVertical: spacing.md,
+  },
+  aiLoadingText: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    fontStyle: 'italic',
+  },
+  aiHeaderRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.xs,
+    marginBottom: spacing.sm,
+  },
+  aiLabel: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.accent.primary,
+  },
+  aiReflectionText: {
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
+    lineHeight: 24,
   },
 });
