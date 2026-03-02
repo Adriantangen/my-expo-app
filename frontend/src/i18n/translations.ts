@@ -3733,8 +3733,8 @@ export const translations = {
     rarityUncommon: "Uncommon",
     rarityRare: "Rare",
     rarityEpic: "Epic",
-    rarityLegendary: "Legendary"
-      achieveCreative: "Created something",
+    rarityLegendary: "Legendary",
+    achieveCreative: "Created something",
     achieveHabit: "Kept a good habit",
     achieveHelping: "Helped someone else",
     achieveLearning: "Learned something new",
