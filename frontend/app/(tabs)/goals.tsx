@@ -836,8 +836,8 @@ const styles = StyleSheet.create({
     borderRadius: borderRadius.xl,
     padding: spacing.lg,
     marginBottom: spacing.md,
-    borderWidth: 1,
-    borderColor: 'rgba(0, 0, 0, 0.08)',
+    borderWidth: 2,
+    borderColor: 'rgba(74, 124, 89, 0.25)',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.08,
@@ -846,7 +846,7 @@ const styles = StyleSheet.create({
   },
   goalCardCompleted: {
     backgroundColor: 'rgba(255, 255, 255, 0.85)',
-    borderColor: 'rgba(76, 175, 80, 0.2)',
+    borderColor: 'rgba(76, 175, 80, 0.4)',
   },
   goalCheckbox: {
     marginRight: spacing.md,
