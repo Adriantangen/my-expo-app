@@ -88,6 +88,7 @@ export default function HomeScreen() {
   const { user } = useLocalAuth();
   const { language } = useLanguage();
   const [entries, setEntries] = useState<DiaryEntry[]>([]);
+  const [dailyReflections, setDailyReflections] = useState<any[]>([]);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const [selectedSeason, setSelectedSeason] = useState<string>('summer');
   const [journalStats, setJournalStats] = useState<JournalStats>({
@@ -168,13 +169,14 @@ export default function HomeScreen() {
       setEntries(data.slice(0, 5));
       
       // Get daily reflections as well
-      const dailyReflections = await LocalStorage.getDailyReflections();
+      const dailyReflectionsData = await LocalStorage.getDailyReflections();
+      setDailyReflections(dailyReflectionsData);
       
       // Calculate total reflections (diary entries + daily reflections)
-      const totalReflections = data.length + dailyReflections.length;
+      const totalReflections = data.length + dailyReflectionsData.length;
       
       // Count daily reflections for the "Daglige refleksjoner" card
-      const dailyReflectionsCount = dailyReflections.length;
+      const dailyReflectionsCount = dailyReflectionsData.length;
       
       // Calculate streak
       const { currentStreak, longestStreak } = calculateStreak(data);
@@ -464,8 +466,59 @@ export default function HomeScreen() {
 
         <View style={{ height: spacing.xl }} />
 
-        {/* Empty State */}
-        {entries.length === 0 && (
+        {/* Daily Reflections Log */}
+        {dailyReflections.length > 0 ? (
+          <View style={styles.reflectionsLogSection}>
+            <Text style={styles.reflectionsLogTitle}>
+              {t('recentReflections') || 'Siste refleksjoner'}
+            </Text>
+            {dailyReflections.slice(0, 5).map((reflection, index) => {
+              const date = new Date(reflection.date);
+              const formattedDate = date.toLocaleDateString(language === 'no' ? 'nb-NO' : 'en-US', {
+                weekday: 'short',
+                day: 'numeric',
+                month: 'short'
+              });
+              const feelings = reflection.feelings?.slice(0, 3).map((f: string) => t(f) || f).join(', ') || '';
+              
+              return (
+                <TouchableOpacity 
+                  key={reflection.id || index}
+                  style={styles.reflectionLogItem}
+                  onPress={() => router.push('/reflections')}
+                >
+                  <View style={styles.reflectionLogMood}>
+                    <Text style={styles.reflectionLogMoodText}>
+                      {reflection.moodRating <= 3 ? '😔' : 
+                       reflection.moodRating <= 5 ? '😐' : 
+                       reflection.moodRating <= 7 ? '🙂' : '😊'}
+                    </Text>
+                    <Text style={styles.reflectionLogMoodNumber}>{reflection.moodRating}/10</Text>
+                  </View>
+                  <View style={styles.reflectionLogContent}>
+                    <Text style={styles.reflectionLogDate}>{formattedDate}</Text>
+                    {feelings && (
+                      <Text style={styles.reflectionLogFeelings} numberOfLines={1}>
+                        {feelings}
+                      </Text>
+                    )}
+                  </View>
+                  <Ionicons name="chevron-forward" size={18} color={colors.text.tertiary} />
+                </TouchableOpacity>
+              );
+            })}
+            {dailyReflections.length > 5 && (
+              <TouchableOpacity 
+                style={styles.seeAllButton}
+                onPress={() => router.push('/reflections')}
+              >
+                <Text style={styles.seeAllButtonText}>
+                  {t('seeAll') || 'Se alle'} ({dailyReflections.length})
+                </Text>
+              </TouchableOpacity>
+            )}
+          </View>
+        ) : (
           <View style={styles.emptyState}>
             <View style={styles.emptyIcon}>
               <Ionicons name="journal-outline" size={48} color={colors.text.tertiary} />
@@ -866,5 +919,62 @@ const styles = StyleSheet.create({
   reflectionsSubtitle: {
     fontSize: typography.sizes.sm,
     color: colors.text.secondary,
+  },
+  // Daily Reflections Log styles
+  reflectionsLogSection: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.lg,
+    marginBottom: spacing.xl,
+    ...shadows.sm,
+  },
+  reflectionsLogTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+    marginBottom: spacing.md,
+  },
+  reflectionLogItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingVertical: spacing.md,
+    borderBottomWidth: 1,
+    borderBottomColor: colors.ui.border,
+  },
+  reflectionLogMood: {
+    alignItems: 'center',
+    marginRight: spacing.md,
+    width: 50,
+  },
+  reflectionLogMoodText: {
+    fontSize: 24,
+  },
+  reflectionLogMoodNumber: {
+    fontSize: typography.sizes.xs,
+    color: colors.text.tertiary,
+    marginTop: 2,
+  },
+  reflectionLogContent: {
+    flex: 1,
+  },
+  reflectionLogDate: {
+    fontSize: typography.sizes.sm,
+    fontWeight: typography.weights.medium as any,
+    color: colors.text.primary,
+  },
+  reflectionLogFeelings: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    marginTop: 2,
+  },
+  seeAllButton: {
+    alignItems: 'center',
+    paddingVertical: spacing.md,
+    marginTop: spacing.sm,
+  },
+  seeAllButtonText: {
+    fontSize: typography.sizes.sm,
+    color: colors.accent.primary,
+    fontWeight: typography.weights.medium as any,
   },
 });
