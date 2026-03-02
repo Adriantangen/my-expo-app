@@ -398,7 +398,9 @@ export default function DiaryScreen() {
       const savedFontSize = await AsyncStorage.getItem('diaryCoverFontSize');
       const savedPattern = await AsyncStorage.getItem('diaryCoverPattern');
       const savedTitlePosition = await AsyncStorage.getItem('diaryCoverTitlePosition');
-      if (savedColor) setCoverColor(savedColor);
+      
+      // Use brown (#5D4037) as default if no color is saved
+      setCoverColor(savedColor || '#5D4037');
       if (savedDesign) setCoverDesign(savedDesign);
       if (savedDecoration) setCoverDecoration(savedDecoration);
       if (savedFont) setCoverFont(savedFont);
