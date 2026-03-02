@@ -550,151 +550,41 @@ Keep the tone warm, personal and supportive. Avoid clichés. Use "you" and speak
         return (
           <ScrollView style={styles.reflectionScroll} showsVerticalScrollIndicator={false}>
             <View style={styles.stepContent}>
-              {/* Today's Mood Rating */}
-              <Text style={styles.moodSectionTitle}>{t('sessionMoodToday')}</Text>
-              <View style={styles.moodSummaryCard}>
-                <Text style={styles.moodSummaryEmoji}>
-                  {moodRating <= 2 ? '😢' : 
-                   moodRating <= 4 ? '😔' : 
-                   moodRating <= 6 ? '😐' : 
-                   moodRating <= 8 ? '🙂' : '😊'}
-                </Text>
-                <Text style={styles.moodSummaryNumber}>{moodRating}/10</Text>
-                <Text style={styles.moodSummaryDescription}>
-                  {moodRating <= 2 ? t('sessionMoodSummary1') : 
-                   moodRating <= 4 ? t('sessionMoodSummary2') : 
-                   moodRating <= 6 ? t('sessionMoodSummary3') : 
-                   moodRating <= 8 ? t('sessionMoodSummary4') : 
-                   t('sessionMoodSummary5')}
+              {/* AI-generert personlig refleksjon */}
+              <View style={styles.aiReflectionHeader}>
+                <Ionicons name="sparkles" size={32} color={colors.accent.primary} />
+                <Text style={styles.aiReflectionTitle}>
+                  {language === 'no' ? 'Din personlige refleksjon' : 'Your Personal Reflection'}
                 </Text>
               </View>
-
-              {/* Mood History Chart */}
-              <Text style={styles.moodSectionTitle}>{t('sessionMoodRecent')}</Text>
-              <View style={styles.chartContainer}>
-                {(() => {
-                  // Create chart data: history + current rating
-                  const today = new Date().toLocaleDateString('no-NO', { weekday: 'short' });
-                  const chartDataWithCurrent = [
-                    ...moodHistory,
-                    { date: today, rating: moodRating }
-                  ];
-                  
-                  // Need at least 2 data points for a chart
-                  if (chartDataWithCurrent.length >= 2) {
-                    return (
-                      <>
-                        <LineChart
-                          data={{
-                            labels: chartDataWithCurrent.map(h => h.date),
-                            datasets: [{
-                              data: chartDataWithCurrent.map(h => h.rating),
-                              color: (opacity = 1) => `rgba(74, 124, 89, ${opacity})`,
-                              strokeWidth: 3,
-                            }],
-                          }}
-                          width={screenWidth - 64}
-                          height={180}
-                          yAxisSuffix=""
-                          yAxisInterval={1}
-                          chartConfig={{
-                            backgroundColor: '#ffffff',
-                            backgroundGradientFrom: '#ffffff',
-                            backgroundGradientTo: '#f5f5f0',
-                            decimalPlaces: 0,
-                            color: (opacity = 1) => `rgba(74, 124, 89, ${opacity})`,
-                            labelColor: (opacity = 1) => `rgba(102, 102, 102, ${opacity})`,
-                            style: {
-                              borderRadius: 16,
-                            },
-                            propsForDots: {
-                              r: '6',
-                              strokeWidth: '2',
-                              stroke: '#4A7C59',
-                            },
-                            propsForBackgroundLines: {
-                              strokeDasharray: '',
-                              stroke: '#e0e0e0',
-                            },
-                          }}
-                          bezier
-                          style={{
-                            marginVertical: 8,
-                            borderRadius: 16,
-                          }}
-                          fromZero={false}
-                          segments={5}
-                        />
-                        <Text style={styles.chartSubtext}>
-                          {t('sessionLastReflections').replace('{count}', chartDataWithCurrent.length.toString())} {chartDataWithCurrent.length}
-                        </Text>
-                      </>
-                    );
-                  } else {
-                    return (
-                      <View style={styles.chartPlaceholder}>
-                        <Text style={styles.chartPlaceholderText}>
-                          {t('sessionChartPlaceholder')}
-                        </Text>
-                      </View>
-                    );
-                  }
-                })()}
-              </View>
-
-              {/* Gratitude */}
-              {gratitude.trim() && (
-                <>
-                  <Text style={styles.reflectionTitle}>{t('sessionGratitudeTitle')}</Text>
-                  <View style={styles.gratitudeCard}>
-                    <Text style={styles.gratitudeText}>{gratitude}</Text>
-                  </View>
-                </>
-              )}
-
-              {/* Highlight */}
-              {todayHighlight.trim() && (
-                <>
-                  <Text style={styles.reflectionTitle}>{t('sessionHighlightTitle')}</Text>
-                  <View style={styles.highlightCard}>
-                    <Text style={styles.highlightText}>{todayHighlight}</Text>
-                  </View>
-                </>
-              )}
-
-              {/* AI-generert personlig respons med øvelse */}
-              <Text style={styles.reflectionTitle}>
-                {language === 'no' ? 'Din personlige tilbakemelding' : 'Your Personal Feedback'}
-              </Text>
-              <View style={[styles.reflectionCard, styles.aiReflectionCard]}>
+              
+              <View style={styles.aiReflectionMainCard}>
                 {isLoadingAi ? (
-                  <View style={styles.aiLoadingContainer}>
-                    <Ionicons name="sparkles" size={28} color={colors.accent.primary} />
-                    <Text style={styles.aiLoadingText}>
+                  <View style={styles.aiLoadingContainerLarge}>
+                    <Ionicons name="sparkles" size={40} color={colors.accent.primary} />
+                    <Text style={styles.aiLoadingTextLarge}>
                       {language === 'no' ? 'Mindary leser refleksjonen din...' : 'Mindary is reading your reflection...'}
+                    </Text>
+                    <Text style={styles.aiLoadingSubtext}>
+                      {language === 'no' ? 'Lager en personlig tilbakemelding og øvelse for deg' : 'Creating a personal response and exercise for you'}
                     </Text>
                   </View>
                 ) : aiReflection ? (
-                  <>
-                    <View style={styles.aiHeaderRow}>
-                      <Ionicons name="sparkles" size={20} color={colors.accent.primary} />
-                      <Text style={styles.aiLabel}>Mindary</Text>
-                    </View>
-                    <Text style={styles.aiReflectionText}>{aiReflection}</Text>
-                  </>
+                  <Text style={styles.aiReflectionMainText}>{aiReflection}</Text>
                 ) : (
-                  <View>
-                    <Text style={styles.aiReflectionText}>
+                  <View style={styles.aiErrorContainer}>
+                    <Ionicons name="cloud-offline-outline" size={40} color={colors.text.tertiary} />
+                    <Text style={styles.aiErrorText}>
                       {language === 'no' 
-                        ? 'Kunne ikke generere tilbakemelding akkurat nå.'
-                        : 'Could not generate feedback right now.'}
+                        ? 'Kunne ikke generere refleksjon akkurat nå.'
+                        : 'Could not generate reflection right now.'}
                     </Text>
                     <TouchableOpacity 
-                      style={styles.retryButton}
+                      style={styles.retryButtonLarge}
                       onPress={generateAiReflection}
                     >
-                      <Ionicons name="refresh" size={16} color={colors.accent.primary} />
-                      <Text style={styles.retryButtonText}>
+                      <Ionicons name="refresh" size={20} color="#fff" />
+                      <Text style={styles.retryButtonLargeText}>
                         {language === 'no' ? 'Prøv igjen' : 'Try again'}
                       </Text>
                     </TouchableOpacity>
@@ -1246,5 +1136,75 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.sm,
     color: colors.accent.primary,
     fontWeight: typography.weights.medium as any,
+  },
+  // New simplified AI reflection styles
+  aiReflectionHeader: {
+    alignItems: 'center',
+    marginBottom: spacing.xl,
+    gap: spacing.sm,
+  },
+  aiReflectionTitle: {
+    fontSize: typography.sizes.xl,
+    fontWeight: typography.weights.bold as any,
+    color: colors.text.primary,
+    textAlign: 'center',
+  },
+  aiReflectionMainCard: {
+    backgroundColor: colors.background.card,
+    borderRadius: borderRadius.xl,
+    padding: spacing.xl,
+    minHeight: 300,
+    ...shadows.md,
+  },
+  aiLoadingContainerLarge: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: spacing.xxl,
+    gap: spacing.md,
+  },
+  aiLoadingTextLarge: {
+    fontSize: typography.sizes.lg,
+    color: colors.text.primary,
+    fontWeight: typography.weights.medium as any,
+    textAlign: 'center',
+  },
+  aiLoadingSubtext: {
+    fontSize: typography.sizes.sm,
+    color: colors.text.secondary,
+    textAlign: 'center',
+  },
+  aiReflectionMainText: {
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
+    lineHeight: 26,
+  },
+  aiErrorContainer: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: spacing.xxl,
+    gap: spacing.md,
+  },
+  aiErrorText: {
+    fontSize: typography.sizes.base,
+    color: colors.text.secondary,
+    textAlign: 'center',
+  },
+  retryButtonLarge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: spacing.sm,
+    backgroundColor: colors.accent.primary,
+    paddingVertical: spacing.md,
+    paddingHorizontal: spacing.xl,
+    borderRadius: borderRadius.md,
+    marginTop: spacing.md,
+  },
+  retryButtonLargeText: {
+    fontSize: typography.sizes.base,
+    color: '#fff',
+    fontWeight: typography.weights.semibold as any,
   },
 });
