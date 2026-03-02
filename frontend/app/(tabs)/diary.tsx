@@ -458,52 +458,6 @@ export default function DiaryScreen() {
     saveCoverSettings(coverColor, coverDesign, coverDecoration, coverFont, coverFontSize, coverPattern, position);
   };
 
-  // Reset all diary settings
-  const resetAllDiarySettings = async () => {
-    try {
-      // Define default values
-      const defaultColor = '#5D4037'; // Brown
-      const defaultDesign = COVER_DESIGNS[0].id;
-      const defaultDecoration = COVER_DECORATIONS[0].id;
-      const defaultFont = FONT_OPTIONS[0].id;
-      const defaultFontSize = FONT_SIZE_OPTIONS[2].id;
-      const defaultPattern = COVER_PATTERNS[0].id;
-      const defaultTitlePosition = 'center';
-      
-      // Clear diary entries from local storage
-      await LocalStorage.clearAllDiaryEntries();
-      
-      // Save default values to AsyncStorage (instead of removing)
-      // This ensures brown is the default even after app restart
-      await AsyncStorage.setItem('diaryCoverColor', defaultColor);
-      await AsyncStorage.setItem('diaryCoverDesign', defaultDesign);
-      await AsyncStorage.setItem('diaryCoverDecoration', defaultDecoration);
-      await AsyncStorage.setItem('diaryCoverFont', defaultFont);
-      await AsyncStorage.setItem('diaryCoverFontSize', defaultFontSize);
-      await AsyncStorage.setItem('diaryCoverPattern', defaultPattern);
-      await AsyncStorage.setItem('diaryCoverTitlePosition', defaultTitlePosition);
-      
-      // Reset state to defaults
-      setCoverColor(defaultColor);
-      setCoverDesign(defaultDesign);
-      setCoverDecoration(defaultDecoration);
-      setCoverFont(defaultFont);
-      setCoverFontSize(defaultFontSize);
-      setCoverPattern(defaultPattern);
-      setCoverTitlePosition(defaultTitlePosition);
-      setSelectedSeason('summer');
-      setEntries([]);
-      
-      // Close modals
-      setShowFinalResetConfirm(false);
-      setShowSecondResetConfirm(false);
-      setShowResetConfirm(false);
-      setShowCoverCustomize(false);
-    } catch (e) {
-      console.log('Failed to reset diary settings:', e);
-    }
-  };
-
   const getCoverFontSize = () => {
     const size = FONT_SIZE_OPTIONS.find(s => s.id === coverFontSize);
     return size ? size.size : FONT_SIZE_OPTIONS[2].size;
