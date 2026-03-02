@@ -32,10 +32,8 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 ## Changelog
 
 ### December 2025 (Latest Session)
-- **3-Step Diary Reset**: Implemented full 3-step confirmation for diary reset with escalating warnings (yellow → orange → red icons), final step warns that deletion is irreversible
-- **Default Brown Diary Color Fix**: Fixed bug where diary showed green after reset. Now saves default brown (#5D4037) to AsyncStorage during reset to ensure persistence
-- **Added clearAllDiaryEntries function**: Added utility function in LocalStorage.ts to properly clear diary entries
-- **Translation Updates**: Added Norwegian and English translations for reset confirmation modals (resetDiary, resetConfirmTitle, secondResetTitle, finalResetTitle, dataCannotBeRecovered, etc.)
+- **Removed Diary Reset Feature**: Removed "Nullstill dagbok" button and all related 3-step confirmation modals per user request
+- **Added clearAllDiaryEntries function**: Added utility function in LocalStorage.ts (kept for potential future use)
 
 ### February 2026
 - **Goals Page "Add Goal" Button Fix**: Fixed critical bug where users could not add more than one goal. Implemented a Floating Action Button (FAB) with absolute positioning (bottom: 100, right: 24, zIndex: 999) placed outside ScrollView. Changed condition from `activeGoals.length > 0` to `goals.length > 0` to ensure FAB shows when any goals exist (active or completed).
