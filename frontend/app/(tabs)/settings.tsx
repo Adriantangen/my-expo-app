@@ -167,28 +167,13 @@ export default function SettingsScreen() {
   };
 
   const handleResetData = () => {
-    if (Platform.OS === 'web') {
-      if (window.confirm(t('deleteAllDataConfirm'))) {
-        resetAllData();
-        router.replace('/local-auth/setup');
-      }
-    } else {
-      Alert.alert(
-        t('deleteAllData'),
-        t('deleteAllDataConfirm'),
-        [
-          { text: t('cancel'), style: 'cancel' },
-          {
-            text: t('delete'),
-            style: 'destructive',
-            onPress: async () => {
-              await resetAllData();
-              router.replace('/local-auth/setup');
-            },
-          },
-        ]
-      );
-    }
+    setShowDeleteConfirm(true);
+  };
+  
+  const executeDeleteAllData = async () => {
+    await resetAllData();
+    setShowFinalDeleteConfirm(false);
+    router.replace('/local-auth/setup');
   };
 
   return (
