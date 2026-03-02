@@ -466,25 +466,36 @@ export default function DiaryScreen() {
   // Reset all diary settings
   const resetAllDiarySettings = async () => {
     try {
-      // Remove all diary-related AsyncStorage keys
-      await AsyncStorage.removeItem('diaryCoverColor');
-      await AsyncStorage.removeItem('diaryCoverDesign');
-      await AsyncStorage.removeItem('diaryCoverDecoration');
-      await AsyncStorage.removeItem('diaryCoverFont');
-      await AsyncStorage.removeItem('diaryCoverFontSize');
-      await AsyncStorage.removeItem('diaryCoverPattern');
-      await AsyncStorage.removeItem('diaryCoverTitlePosition');
-      await AsyncStorage.removeItem('selectedSeason');
-      await AsyncStorage.removeItem('diary_entries');
+      // Define default values
+      const defaultColor = '#5D4037'; // Brown
+      const defaultDesign = COVER_DESIGNS[0].id;
+      const defaultDecoration = COVER_DECORATIONS[0].id;
+      const defaultFont = FONT_OPTIONS[0].id;
+      const defaultFontSize = FONT_SIZE_OPTIONS[2].id;
+      const defaultPattern = COVER_PATTERNS[0].id;
+      const defaultTitlePosition = 'center';
       
-      // Reset to defaults - Brown color
-      setCoverColor('#5D4037'); // Brown
-      setCoverDesign(COVER_DESIGNS[0].id);
-      setCoverDecoration(COVER_DECORATIONS[0].id);
-      setCoverFont(FONT_OPTIONS[0].id);
-      setCoverFontSize(FONT_SIZE_OPTIONS[2].id);
-      setCoverPattern(COVER_PATTERNS[0].id);
-      setCoverTitlePosition('center');
+      // Clear diary entries from local storage
+      await LocalStorage.clearAllDiaryEntries();
+      
+      // Save default values to AsyncStorage (instead of removing)
+      // This ensures brown is the default even after app restart
+      await AsyncStorage.setItem('diaryCoverColor', defaultColor);
+      await AsyncStorage.setItem('diaryCoverDesign', defaultDesign);
+      await AsyncStorage.setItem('diaryCoverDecoration', defaultDecoration);
+      await AsyncStorage.setItem('diaryCoverFont', defaultFont);
+      await AsyncStorage.setItem('diaryCoverFontSize', defaultFontSize);
+      await AsyncStorage.setItem('diaryCoverPattern', defaultPattern);
+      await AsyncStorage.setItem('diaryCoverTitlePosition', defaultTitlePosition);
+      
+      // Reset state to defaults
+      setCoverColor(defaultColor);
+      setCoverDesign(defaultDesign);
+      setCoverDecoration(defaultDecoration);
+      setCoverFont(defaultFont);
+      setCoverFontSize(defaultFontSize);
+      setCoverPattern(defaultPattern);
+      setCoverTitlePosition(defaultTitlePosition);
       setSelectedSeason('summer');
       setEntries([]);
       
