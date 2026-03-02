@@ -193,26 +193,44 @@ export default function SessionScreen() {
       const feelingsText = selectedFeelings.map(f => t(f) || f).join(', ');
       
       const summaryPrompt = language === 'no' 
-        ? `Jeg har nettopp fullført en daglig refleksjon. Her er det jeg delte:
-- Humør: ${moodRating}/10
-- Følelser: ${feelingsText}
-- Tanker: ${thoughts}
-${bodySensations ? `- Kroppslige fornemmelser: ${bodySensations}` : ''}
-${whyFeelThisWay ? `- Hvorfor jeg føler det slik: ${whyFeelThisWay}` : ''}
-${gratitude ? `- Takknemlig for: ${gratitude}` : ''}
-${todayHighlight ? `- Dagens høydepunkt: ${todayHighlight}` : ''}
+        ? `Du er en varm, støttende mental helse-veileder. En bruker har nettopp fullført sin daglige refleksjon. Her er det de delte:
 
-Gi meg en kort, varm og personlig oppsummering av refleksjonen min (2-3 setninger). Anerkjenn følelsene mine og gi et oppmuntrende perspektiv.`
-        : `I just completed a daily reflection. Here's what I shared:
-- Mood: ${moodRating}/10
-- Feelings: ${feelingsText}
-- Thoughts: ${thoughts}
-${bodySensations ? `- Body sensations: ${bodySensations}` : ''}
-${whyFeelThisWay ? `- Why I feel this way: ${whyFeelThisWay}` : ''}
-${gratitude ? `- Grateful for: ${gratitude}` : ''}
-${todayHighlight ? `- Today's highlight: ${todayHighlight}` : ''}
+📊 Humør: ${moodRating}/10
+💭 Følelser: ${feelingsText}
+✍️ Tanker: ${thoughts}
+${bodySensations ? `🧘 Kroppslige fornemmelser: ${bodySensations}` : ''}
+${whyFeelThisWay ? `❓ Hvorfor de føler det slik: ${whyFeelThisWay}` : ''}
+${gratitude ? `🙏 Takknemlig for: ${gratitude}` : ''}
+${todayHighlight ? `⭐ Dagens høydepunkt: ${todayHighlight}` : ''}
 
-Give me a short, warm and personal summary of my reflection (2-3 sentences). Acknowledge my feelings and offer an encouraging perspective.`;
+Gi en personlig, varm respons som:
+
+1. **Anerkjennelse** (2-3 setninger): Start med å bekrefte og validere følelsene deres. Vis at du ser dem og at det de føler er helt normalt og menneskelig.
+
+2. **Refleksjon** (2-3 setninger): Gi et støttende perspektiv eller innsikt basert på det de har delt. Vær oppmuntrende uten å være overfladisk.
+
+3. **Anbefalt øvelse** (3-4 setninger): Foreslå EN enkel, konkret øvelse de kan gjøre akkurat nå (2-5 minutter) som er relevant for følelsene deres. Forklar kort hvordan den gjøres og hvorfor den kan hjelpe.
+
+Hold tonen varm, personlig og støttende. Unngå klisjeer. Bruk "du" og snakk direkte til brukeren.`
+        : `You are a warm, supportive mental health guide. A user just completed their daily reflection. Here's what they shared:
+
+📊 Mood: ${moodRating}/10
+💭 Feelings: ${feelingsText}
+✍️ Thoughts: ${thoughts}
+${bodySensations ? `🧘 Body sensations: ${bodySensations}` : ''}
+${whyFeelThisWay ? `❓ Why they feel this way: ${whyFeelThisWay}` : ''}
+${gratitude ? `🙏 Grateful for: ${gratitude}` : ''}
+${todayHighlight ? `⭐ Today's highlight: ${todayHighlight}` : ''}
+
+Provide a personal, warm response that includes:
+
+1. **Acknowledgment** (2-3 sentences): Start by validating their feelings. Show that you see them and that what they're feeling is completely normal and human.
+
+2. **Reflection** (2-3 sentences): Offer a supportive perspective or insight based on what they shared. Be encouraging without being superficial.
+
+3. **Recommended exercise** (3-4 sentences): Suggest ONE simple, concrete exercise they can do right now (2-5 minutes) that's relevant to their feelings. Briefly explain how to do it and why it might help.
+
+Keep the tone warm, personal and supportive. Avoid clichés. Use "you" and speak directly to the user.`;
 
       const response = await fetch(`${BACKEND_URL}/api/chat/anonymous`, {
         method: 'POST',
@@ -644,71 +662,45 @@ Give me a short, warm and personal summary of my reflection (2-3 sentences). Ack
                 </>
               )}
 
-              {/* Reflection */}
-              <Text style={styles.reflectionTitle}>{t('sessionReflectionTitle')}</Text>
-              <View style={styles.reflectionCard}>
-                <Text style={styles.reflectionText}>{reflection}</Text>
-              </View>
-
-              {/* AI-generert personlig oppsummering */}
+              {/* AI-generert personlig respons med øvelse */}
               <Text style={styles.reflectionTitle}>
-                {language === 'no' ? 'Personlig tilbakemelding' : 'Personal Feedback'}
+                {language === 'no' ? 'Din personlige tilbakemelding' : 'Your Personal Feedback'}
               </Text>
               <View style={[styles.reflectionCard, styles.aiReflectionCard]}>
                 {isLoadingAi ? (
                   <View style={styles.aiLoadingContainer}>
-                    <Ionicons name="sparkles" size={24} color={colors.accent.primary} />
+                    <Ionicons name="sparkles" size={28} color={colors.accent.primary} />
                     <Text style={styles.aiLoadingText}>
-                      {language === 'no' ? 'Genererer personlig tilbakemelding...' : 'Generating personal feedback...'}
+                      {language === 'no' ? 'Mindary leser refleksjonen din...' : 'Mindary is reading your reflection...'}
                     </Text>
                   </View>
                 ) : aiReflection ? (
                   <>
                     <View style={styles.aiHeaderRow}>
-                      <Ionicons name="sparkles" size={18} color={colors.accent.primary} />
+                      <Ionicons name="sparkles" size={20} color={colors.accent.primary} />
                       <Text style={styles.aiLabel}>Mindary</Text>
                     </View>
                     <Text style={styles.aiReflectionText}>{aiReflection}</Text>
                   </>
                 ) : (
-                  <Text style={styles.aiReflectionText}>
-                    {language === 'no' 
-                      ? 'Kunne ikke generere tilbakemelding. Prøv igjen senere.'
-                      : 'Could not generate feedback. Please try again later.'}
-                  </Text>
+                  <View>
+                    <Text style={styles.aiReflectionText}>
+                      {language === 'no' 
+                        ? 'Kunne ikke generere tilbakemelding akkurat nå.'
+                        : 'Could not generate feedback right now.'}
+                    </Text>
+                    <TouchableOpacity 
+                      style={styles.retryButton}
+                      onPress={generateAiReflection}
+                    >
+                      <Ionicons name="refresh" size={16} color={colors.accent.primary} />
+                      <Text style={styles.retryButtonText}>
+                        {language === 'no' ? 'Prøv igjen' : 'Try again'}
+                      </Text>
+                    </TouchableOpacity>
+                  </View>
                 )}
               </View>
-
-              {/* Exercise */}
-              <Text style={styles.reflectionTitle}>{t('sessionExerciseTitle')}</Text>
-              {exercise && (
-                <View style={styles.exerciseCard}>
-                  <View style={styles.exerciseHeader}>
-                    <Ionicons name={exercise.icon as any} size={28} color={colors.accent.primary} />
-                    <View style={styles.exerciseTitleContainer}>
-                      <Text style={styles.exerciseTitle}>{exercise.title}</Text>
-                      {exercise.duration && (
-                        <View style={styles.durationBadge}>
-                          <Ionicons name="time-outline" size={12} color={colors.text.secondary} />
-                          <Text style={styles.durationText}>{exercise.duration}</Text>
-                        </View>
-                      )}
-                    </View>
-                  </View>
-                  <Text style={styles.exerciseText}>{exercise.description}</Text>
-                  {exercise.category && (
-                    <View style={styles.categoryBadge}>
-                      <Text style={styles.categoryText}>
-                        {exercise.category === 'pust' || exercise.category === 'breathing' ? t('sessionExerciseCategoryBreathing') : 
-                         exercise.category === 'grounding' ? t('sessionExerciseCategoryGrounding') :
-                         exercise.category === 'kropp' || exercise.category === 'body' ? t('sessionExerciseCategoryBody') :
-                         exercise.category === 'emosjonell' || exercise.category === 'emotional' ? t('sessionExerciseCategoryEmotional') :
-                         exercise.category === 'kreativ' || exercise.category === 'creative' ? t('sessionExerciseCategoryCreative') : ''}
-                      </Text>
-                    </View>
-                  )}
-                </View>
-              )}
             </View>
           </ScrollView>
         );
@@ -1237,5 +1229,22 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.base,
     color: colors.text.primary,
     lineHeight: 24,
+  },
+  retryButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: spacing.xs,
+    marginTop: spacing.md,
+    paddingVertical: spacing.sm,
+    paddingHorizontal: spacing.md,
+    backgroundColor: colors.background.secondary,
+    borderRadius: borderRadius.md,
+    alignSelf: 'center',
+  },
+  retryButtonText: {
+    fontSize: typography.sizes.sm,
+    color: colors.accent.primary,
+    fontWeight: typography.weights.medium as any,
   },
 });
