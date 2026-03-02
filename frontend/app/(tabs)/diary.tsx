@@ -333,7 +333,7 @@ export default function DiaryScreen() {
   }, [initialViewSet]);
   
   // Cover customization state
-  const [coverColor, setCoverColor] = useState(COVER_COLORS[3].color); // Default brown
+  const [coverColor, setCoverColor] = useState(COVER_COLORS[2].color); // Default brown
   const [coverDesign, setCoverDesign] = useState(COVER_DESIGNS[0].id); // Default classic design
   const [coverDecoration, setCoverDecoration] = useState(COVER_DECORATIONS[0].id); // Default decoration
   const [coverFont, setCoverFont] = useState(FONT_OPTIONS[0].id); // Default font for cover
