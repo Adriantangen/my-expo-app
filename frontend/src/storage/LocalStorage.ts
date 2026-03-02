@@ -191,6 +191,10 @@ export async function getDiaryEntriesForDate(date: string): Promise<LocalDiaryEn
   return entries.filter(e => e.date.startsWith(date.substring(0, 10)));
 }
 
+export async function clearAllDiaryEntries(): Promise<void> {
+  await AsyncStorage.setItem(KEYS.DIARY_ENTRIES, JSON.stringify([]));
+}
+
 // ============ DIARY SETTINGS ============
 
 export interface LocalDiarySettings {
