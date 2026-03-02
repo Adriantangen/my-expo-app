@@ -600,6 +600,129 @@ export default function SettingsScreen() {
         </TouchableOpacity>
       </Modal>
 
+      {/* First Delete Confirmation Modal */}
+      <Modal
+        visible={showDeleteConfirm}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowDeleteConfirm(false)}
+      >
+        <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'center', alignItems: 'center', padding: 20 }}>
+          <View style={{ backgroundColor: '#fff', borderRadius: 20, padding: 24, width: '100%', maxWidth: 340 }}>
+            <View style={{ alignItems: 'center', marginBottom: 16 }}>
+              <View style={{ backgroundColor: '#FFF3E0', padding: 16, borderRadius: 50, marginBottom: 12 }}>
+                <Ionicons name="warning" size={40} color="#FF9800" />
+              </View>
+              <Text style={{ fontSize: 20, fontWeight: '700', color: '#333', textAlign: 'center' }}>
+                {t('deleteConfirmTitle') || 'Er du sikker?'}
+              </Text>
+            </View>
+            <Text style={{ fontSize: 15, color: '#666', textAlign: 'center', lineHeight: 22, marginBottom: 24 }}>
+              {t('deleteAllDataConfirm') || 'Dette vil slette all data permanent.'}
+            </Text>
+            <View style={{ flexDirection: 'row', gap: 12 }}>
+              <TouchableOpacity
+                style={{ flex: 1, backgroundColor: '#F5F5F5', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                onPress={() => setShowDeleteConfirm(false)}
+              >
+                <Text style={{ color: '#666', fontWeight: '600', fontSize: 16 }}>{t('cancel') || 'Avbryt'}</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                style={{ flex: 1, backgroundColor: '#FF9800', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                onPress={() => {
+                  setShowDeleteConfirm(false);
+                  setShowSecondDeleteConfirm(true);
+                }}
+              >
+                <Text style={{ color: '#fff', fontWeight: '600', fontSize: 16 }}>{t('continue') || 'Fortsett'}</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </View>
+      </Modal>
+
+      {/* Second Delete Confirmation Modal */}
+      <Modal
+        visible={showSecondDeleteConfirm}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowSecondDeleteConfirm(false)}
+      >
+        <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'center', alignItems: 'center', padding: 20 }}>
+          <View style={{ backgroundColor: '#fff', borderRadius: 20, padding: 24, width: '100%', maxWidth: 340 }}>
+            <View style={{ alignItems: 'center', marginBottom: 16 }}>
+              <View style={{ backgroundColor: '#FFF3E0', padding: 16, borderRadius: 50, marginBottom: 12 }}>
+                <Ionicons name="alert" size={40} color="#E65100" />
+              </View>
+              <Text style={{ fontSize: 20, fontWeight: '700', color: '#E65100', textAlign: 'center' }}>
+                {t('secondDeleteTitle') || 'Er du helt sikker?'}
+              </Text>
+            </View>
+            <Text style={{ fontSize: 15, color: '#666', textAlign: 'center', lineHeight: 22, marginBottom: 24 }}>
+              {t('secondDeleteMessage') || 'All data vil bli slettet. Vil du fortsette?'}
+            </Text>
+            <View style={{ flexDirection: 'row', gap: 12 }}>
+              <TouchableOpacity
+                style={{ flex: 1, backgroundColor: '#F5F5F5', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                onPress={() => setShowSecondDeleteConfirm(false)}
+              >
+                <Text style={{ color: '#666', fontWeight: '600', fontSize: 16 }}>{t('cancel') || 'Avbryt'}</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                style={{ flex: 1, backgroundColor: '#E65100', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                onPress={() => {
+                  setShowSecondDeleteConfirm(false);
+                  setShowFinalDeleteConfirm(true);
+                }}
+              >
+                <Text style={{ color: '#fff', fontWeight: '600', fontSize: 16 }}>{t('continue') || 'Fortsett'}</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </View>
+      </Modal>
+
+      {/* Final Delete Confirmation Modal */}
+      <Modal
+        visible={showFinalDeleteConfirm}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowFinalDeleteConfirm(false)}
+      >
+        <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'center', alignItems: 'center', padding: 20 }}>
+          <View style={{ backgroundColor: '#fff', borderRadius: 20, padding: 24, width: '100%', maxWidth: 340 }}>
+            <View style={{ alignItems: 'center', marginBottom: 16 }}>
+              <View style={{ backgroundColor: '#FFEBEE', padding: 16, borderRadius: 50, marginBottom: 12 }}>
+                <Ionicons name="trash" size={40} color="#D32F2F" />
+              </View>
+              <Text style={{ fontSize: 20, fontWeight: '700', color: '#D32F2F', textAlign: 'center' }}>
+                {t('finalDeleteTitle') || 'Siste advarsel!'}
+              </Text>
+            </View>
+            <Text style={{ fontSize: 15, color: '#666', textAlign: 'center', lineHeight: 22, marginBottom: 8 }}>
+              {t('finalDeleteMessage') || 'Sletting av data er ikke reversibelt.'}
+            </Text>
+            <Text style={{ fontSize: 15, color: '#D32F2F', textAlign: 'center', lineHeight: 22, marginBottom: 24, fontWeight: '600' }}>
+              {t('dataCannotBeRecovered') || 'Data kan ikke gjenopprettes.'}
+            </Text>
+            <View style={{ flexDirection: 'row', gap: 12 }}>
+              <TouchableOpacity
+                style={{ flex: 1, backgroundColor: '#F5F5F5', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                onPress={() => setShowFinalDeleteConfirm(false)}
+              >
+                <Text style={{ color: '#666', fontWeight: '600', fontSize: 16 }}>{t('cancel') || 'Avbryt'}</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                style={{ flex: 1, backgroundColor: '#D32F2F', padding: 14, borderRadius: 12, alignItems: 'center' }}
+                onPress={executeDeleteAllData}
+              >
+                <Text style={{ color: '#fff', fontWeight: '600', fontSize: 16 }}>{t('deleteAll') || 'Slett alt'}</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </View>
+      </Modal>
+
       {/* Avatar Selector Modal */}
       <AvatarSelector
         visible={showAvatarPicker}
