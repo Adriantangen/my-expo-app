@@ -1,43 +1,702 @@
-<analysis>**original_problem_statement**: The user's initial goal was to create a multi-lingual AI chat for their mental health app, Mindary. The work has since evolved to include extensive content expansion for the app's quiz features, UI/UX improvements, and adding new customization options. The current session focused heavily on refining the AI chat's personality, adding new content to the Forståelse (Understanding) page, and styling the Mål (Goals) and Dagbok (Diary) pages based on iterative user feedback.
+<analysis>**original_problem_statement**: The user's initial goal was to refine the Mindary mental health app by improving UI/UX, expanding quiz content, and fixing bugs. The current session began by focusing on a Reset Diary feature, but the user's priorities shifted dramatically. The primary, overarching goal is now to ensure that **every single piece of text** in the application is fully and accurately translated into all 13 supported languages. This includes all pages, components, chat messages, and dynamic content.
 
 **PRODUCT REQUIREMENTS**:
--   (Carry-over) Expand all quiz categories to have a specific number of questions.
--   (Carry-over) Remove the progress/total count display from the quiz category selection screen.
--   (Carry-over) Add more background image options.
--   (Carry-over) Apply the chosen background image to all main pages.
--   (Carry-over) The Biometric Login (Face ID) feature is broken and needs to be fixed.
--   (New) Refine the AI chat's personality to be less clinical, avoid specific phrases/emojis, and handle conversation endings more gracefully.
--   (New) Add extensive content about thought patterns to the Forståelse page and translate it to all 13 supported languages.
--   (New) Restyle the cards on the Mål (Goals) page to be penere (prettier), including frames and specific colors.
--   (New) Change the default color of the Dagbok (Diary) cover to brown.
--   (New) Add a Reset Diary function with a three-step confirmation process to prevent accidental data loss.
+-   (P0) Translate 100% of the app's text content into all 13 supported languages (Norwegian, English, Swedish, Danish, German, Spanish, French, Italian, Polish, Portuguese, Arabic, Hindi, Japanese, and Russian).
+-   (P1) (Carry-over) Expand all quiz categories to have 50 questions each.
+-   (P2) (Carry-over) Fix the broken Biometric Login (Face ID) feature.
 
 **User's preferred language**: Norwegian. The next agent MUST respond in Norwegian.
 
 **what currently exists?**
-The application is a functional mental health app. In this session, the agent performed a large number of iterative updates based on direct user feedback. The AI chat's system prompts were heavily modified across all languages to change its tone, personality, and safety guardrails. A large new content section on thought patterns was written, translated, and implemented for all 13 languages in the app. The UI for the Goals page was restyled with new colors and borders. A Reset Diary feature was added, including a multi-step confirmation flow. A critical web-preview bug that was blocking testing was also diagnosed and fixed.
+The application is a functional mental health app. In this session, the agent implemented a three-step confirmation modal for the Slett all data (Delete All Data) function in the settings page. A significant amount of time was spent on the user's request for full translation coverage. An initial attempt involved adding English fallback text for missing keys, which was rejected by the user. The agent then began a more systematic process of generating real translations, but this led to multiple instances of file corruption in , requiring restoration from git. The agent is now in the middle of a more careful, language-by-language approach to complete the translations.
 
 **Last working item**:
--   **Last item agent was working**: Implementing a three-step confirmation process for the Nullstill dagbok (Reset Diary) feature in . The user requested a final warning that the action is irreversible.
+-   **Last item agent was working**: Generating complete translations for all app content into 13 languages. The agent acknowledged the user's demand for 100% real translations (not English fallbacks) and started a systematic, one-language-at-a-time process. The work began with generating a full set of translations for Swedish ().
 -   **Status**: IN PROGRESS
 -   **Agent Testing Done**: N
--   **Which testing method agent to use?**: Frontend testing agent or manual user testing to verify the new 3-step modal flow.
+-   **Which testing method agent to use?**: Manual user testing is critical. The agent should take screenshots of key pages (e.g., Home, Diary, a Quiz question) after translating a language to provide a basic smoke test, but final verification must come from the user switching languages in the app.
 -   **User Testing Done**: N
 
 **All Pending/In progress Issue list**:
--   Issue 1: Default diary cover color is incorrect after reset (P0)
+-   Issue 1: Incomplete and incorrect translations for 12 of the 13 supported languages (P0)
 -   Issue 2: Biometric Login (Face ID) is not working (P2)
 
 **Issues Detail**:
--   **Issue 1: Default diary cover color is incorrect after reset**
-    -   **Attempted fixes**: The agent tried multiple approaches in : changing the default index, setting the color explicitly in , setting the initial state directly to brown, and adding the color to  during the reset function. Despite these efforts, the user reports the cover is still green after a reset.
+-   **Issue 1: Incomplete and incorrect translations**
+    -   **Attempted fixes**:
+        1.  The agent first populated all missing translation keys across all languages with English text as a fallback. The user rejected this as it did not provide real translations.
+        2.  The agent then attempted large-scale, scripted updates to , which repeatedly corrupted the file due to syntax errors and duplicate keys.
+        3.  The agent had to restore the file from version control to recover from the corruption.
+        4.  The current, more stable approach is to generate and insert translations for one language at a time, followed by verification.
     -   **Next debug checklist**:
-        1.  Add  statements in  and  in  to trace the value of  and see what's being loaded from .
-        2.  Verify that  is successfully executed and completes *before*  is called again.
-        3.  Check the  dependency arrays in  to ensure there isn't an unintended re-render that re-loads an old state after the reset.
-    -   **Why fix this issue and what will be achieved with the fix?**: The user's request for a brown default cover is not being met, which makes the new reset feature feel broken. Fixing it will improve user experience and fulfill a direct request.
+        1.  Execute the Python script created in the last step to generate the complete set of Swedish () translations.
+        2.  Create and run a new script to *carefully* insert the generated Swedish translations into the  object within .
+        3.  Run yarn run v1.22.22
+$ expo lint
+env: load .env
+env: export EXPO_TUNNEL_SUBDOMAIN EXPO_PACKAGER_HOSTNAME EXPO_PUBLIC_BACKEND_URL EXPO_USE_FAST_RESOLVER METRO_CACHE_ROOT EXPO_PACKAGER_PROXY_URL
+$ /app/frontend/node_modules/.bin/eslint /app/frontend/src /app/frontend/app --fix=false --cache=true --cache-location=/app/frontend/.expo/cache/eslint/
+
+/app/frontend/app/(tabs)/chat.tsx
+  170:18  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+/app/frontend/app/(tabs)/diary.tsx
+    1:40  warning  'useMemo' is defined but never used                   @typescript-eslint/no-unused-vars
+   16:3   warning  'Animated' is defined but never used                  @typescript-eslint/no-unused-vars
+  308:11  warning  'user' is assigned a value but never used             @typescript-eslint/no-unused-vars
+  317:10  warning  'selectedDate' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  317:24  warning  'setSelectedDate' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  371:18  warning  'error' is defined but never used                     @typescript-eslint/no-unused-vars
+
+/app/frontend/app/(tabs)/goals.tsx
+   24:53  warning  'shadows' is defined but never used             @typescript-eslint/no-unused-vars
+  115:11  warning  'user' is assigned a value but never used       @typescript-eslint/no-unused-vars
+  133:18  warning  'error' is defined but never used               @typescript-eslint/no-unused-vars
+  167:18  warning  'setFilter' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  283:15  warning  'cat' is assigned a value but never used        @typescript-eslint/no-unused-vars
+
+/app/frontend/app/(tabs)/index.tsx
+   10:3   warning  'Platform' is defined but never used                                                                                                @typescript-eslint/no-unused-vars
+   20:62  warning  'fontFamilies' is defined but never used                                                                                            @typescript-eslint/no-unused-vars
+   29:7   warning  'ZEN_BACKGROUND' is assigned a value but never used                                                                                 @typescript-eslint/no-unused-vars
+  118:18  warning  'error' is defined but never used                                                                                                   @typescript-eslint/no-unused-vars
+  130:10  warning  'fontsLoaded' is assigned a value but never used                                                                                    @typescript-eslint/no-unused-vars
+  138:6   warning  React Hook useEffect has missing dependencies: 'fetchEntries' and 'loadAvatar'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+  144:8   warning  React Hook useCallback has a missing dependency: 'loadAvatar'. Either include it or remove the dependency array                     react-hooks/exhaustive-deps
+  294:9   warning  'formatDate' is assigned a value but never used                                                                                     @typescript-eslint/no-unused-vars
+
+/app/frontend/app/(tabs)/life.tsx
+  161:7   warning  'LIFE_ENTRIES_KEY' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  165:11  warning  'user' is assigned a value but never used              @typescript-eslint/no-unused-vars
+  185:18  warning  'error' is defined but never used                      @typescript-eslint/no-unused-vars
+
+/app/frontend/app/(tabs)/notes.tsx
+   1:38  warning  'useCallback' is defined but never used    @typescript-eslint/no-unused-vars
+  33:11  warning  'user' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/app/frontend/app/(tabs)/session.tsx
+  153:11  warning  'user' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/app/frontend/app/(tabs)/settings.tsx
+  13:3  warning  'Platform' is defined but never used                                                                                                   @typescript-eslint/no-unused-vars
+  78:6  warning  React Hook useEffect has missing dependencies: 'loadAvatar' and 'loadProfileData'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+/app/frontend/app/(tabs)/today.tsx
+  15:10  warning  'useLocalAuth' is defined but never used                                                                                 @typescript-eslint/no-unused-vars
+  72:8   warning  React Hook useCallback has a missing dependency: 'fetchTodaysEntries'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/app/frontend/app/(tabs)/understanding.tsx
+  12:27  warning  '/app/frontend/node_modules/expo-router/build/index.js' imported multiple times  import/no-duplicates
+  13:32  warning  '/app/frontend/node_modules/expo-router/build/index.js' imported multiple times  import/no-duplicates
+  77:18  warning  'error' is defined but never used                                                @typescript-eslint/no-unused-vars
+
+/app/frontend/app/admin/promo-codes.tsx
+   55:6   warning  React Hook useEffect has a missing dependency: 'loadPromoCodes'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  108:14  warning  'e' is defined but never used                                                                                      @typescript-eslint/no-unused-vars
+
+/app/frontend/app/auth/login.tsx
+  13:3   warning  'Switch' is defined but never used                                                                                      @typescript-eslint/no-unused-vars
+  31:5   warning  'biometricAvailable' is assigned a value but never used                                                                 @typescript-eslint/no-unused-vars
+  43:10  warning  'canUseBiometric' is assigned a value but never used                                                                    @typescript-eslint/no-unused-vars
+  50:6   warning  React Hook useEffect has a missing dependency: 'checkBiometricSetup'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/app/frontend/app/auth/register.tsx
+  23:10  warning  'colors' is defined but never used        @typescript-eslint/no-unused-vars
+  23:18  warning  'typography' is defined but never used    @typescript-eslint/no-unused-vars
+  23:30  warning  'spacing' is defined but never used       @typescript-eslint/no-unused-vars
+  23:39  warning  'borderRadius' is defined but never used  @typescript-eslint/no-unused-vars
+
+/app/frontend/app/auth/verify-2fa.tsx
+  38:6  warning  React Hook useEffect has a missing dependency: 'handleSendCode'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/app/frontend/app/backup/index.tsx
+  257:52  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  257:70  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  269:22  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  269:36  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  306:52  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  306:75  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  345:79  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  345:87  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+/app/frontend/app/entry/[id].tsx
+  57:6  warning  React Hook useEffect has a missing dependency: 'fetchEntry'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/app/frontend/app/games/index.tsx
+   8:3   warning  'Modal' is defined but never used          @typescript-eslint/no-unused-vars
+  37:11  warning  'user' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/app/frontend/app/games/trophies.tsx
+  46:9  warning  'getTrophyInfo' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/app/frontend/app/index.tsx
+  33:6  warning  React Hook useEffect has missing dependencies: 'loginSilently' and 'router'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+  48:6  warning  React Hook useEffect has a missing dependency: 'router'. Either include it or remove the dependency array                        react-hooks/exhaustive-deps
+
+/app/frontend/app/legal/privacy.tsx
+  12:39  warning  'borderRadius' is defined but never used                         @typescript-eslint/no-unused-vars
+  32:20  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  32:23  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  32:26  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  32:30  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  32:33  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  32:37  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  78:62  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  78:85  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+/app/frontend/app/legal/terms.tsx
+  96:29  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  96:40  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+/app/frontend/app/local-auth/lock.tsx
+   37:16  warning  'SCREEN_WIDTH' is assigned a value but never used                                                                                                                   @typescript-eslint/no-unused-vars
+   45:5   warning  'authenticateWithBiometric' is assigned a value but never used                                                                                                      @typescript-eslint/no-unused-vars
+   60:10  warning  'localBiometricAvailable' is assigned a value but never used                                                                                                        @typescript-eslint/no-unused-vars
+  124:6   warning  React Hook useEffect has missing dependencies: 'biometricAvailable', 'biometricEnabled', and 'handleBiometric'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+  160:9   warning  'handlePinSubmit' is assigned a value but never used                                                                                                                @typescript-eslint/no-unused-vars
+  333:14  warning  'error' is defined but never used                                                                                                                                   @typescript-eslint/no-unused-vars
+
+/app/frontend/app/onboarding/index.tsx
+   8:3  warning  'Image' is defined but never used           @typescript-eslint/no-unused-vars
+  17:9  warning  'width' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/app/frontend/app/settings/security.tsx
+  24:5  warning  'user' is assigned a value but never used                                                                              @typescript-eslint/no-unused-vars
+  27:5  warning  'enable2FA' is assigned a value but never used                                                                         @typescript-eslint/no-unused-vars
+  41:6  warning  React Hook useEffect has a missing dependency: 'loadSecurityStatus'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/app/frontend/app/subscription/index.tsx
+   30:18  warning  'user' is assigned a value but never used                                                                                   @typescript-eslint/no-unused-vars
+   40:6   warning  React Hook useEffect has a missing dependency: 'fetchSubscriptionStatus'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+   98:14  warning  'e' is defined but never used                                                                                               @typescript-eslint/no-unused-vars
+  124:22  warning  'e' is defined but never used                                                                                               @typescript-eslint/no-unused-vars
+
+/app/frontend/src/components/AmbientSoundPlayer.tsx
+  56:6  warning  React Hook useEffect has a missing dependency: 'pulseAnim'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/app/frontend/src/components/AvatarBuilder.tsx
+    9:3   warning  'Platform' is defined but never used            @typescript-eslint/no-unused-vars
+  247:10  warning  'avatarKey' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/app/frontend/src/components/AvatarSelector.tsx
+    9:3   warning  'Dimensions' is defined but never used                 @typescript-eslint/no-unused-vars
+   11:3   warning  'ScrollView' is defined but never used                 @typescript-eslint/no-unused-vars
+   12:3   warning  'Platform' is defined but never used                   @typescript-eslint/no-unused-vars
+   18:7   warning  'AVATAR_SIZE' is assigned a value but never used       @typescript-eslint/no-unused-vars
+  203:20  error    Component definition is missing display name           react/display-name
+  293:9   warning  'renderAvatarItem' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  301:9   warning  'keyExtractor' is assigned a value but never used      @typescript-eslint/no-unused-vars
+
+/app/frontend/src/context/AuthContext.tsx
+   72:6   warning  React Hook useEffect has a missing dependency: 'loadStoredAuth'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  100:14  warning  'e' is defined but never used                                                                                      @typescript-eslint/no-unused-vars
+
+/app/frontend/src/context/LanguageContext.tsx
+  22:6  warning  React Hook useEffect has a missing dependency: 'loadLanguage'. Either include it or remove the dependency array           react-hooks/exhaustive-deps
+  32:6  warning  React Hook useEffect has missing dependencies: 'i18n' and 'language'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+/app/frontend/src/context/LocalAuthContext.tsx
+   9:20  warning  'Alert' is defined but never used                                                                                  @typescript-eslint/no-unused-vars
+  72:6   warning  React Hook useEffect has a missing dependency: 'initializeAuth'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/app/frontend/src/data/gameQuestions.ts
+  2385:7  warning  'anxietyQuestions' is assigned a value but never used     @typescript-eslint/no-unused-vars
+  2799:7  warning  'depressionQuestions' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/app/frontend/src/i18n/index.ts
+  5:1  warning  Caution: `i18n` also has a named export `use`. Check if you meant to write `import {use} from 'i18next'` instead  import/no-named-as-default-member
+
+/app/frontend/src/i18n/translations_backup.ts
+    264:5  error  Duplicate key 'gallery'                    no-dupe-keys
+    265:5  error  Duplicate key 'camera'                     no-dupe-keys
+    273:5  error  Duplicate key 'startWriting'               no-dupe-keys
+    322:5  error  Duplicate key 'today'                      no-dupe-keys
+    372:5  error  Duplicate key 'cancel'                     no-dupe-keys
+    421:5  error  Duplicate key 'recentEntries'              no-dupe-keys
+    430:5  error  Duplicate key 'happy'                      no-dupe-keys
+    472:5  error  Duplicate key 'howAreYouToday'             no-dupe-keys
+    474:5  error  Duplicate key 'howDoYouFeel'               no-dupe-keys
+    495:5  error  Duplicate key 'myGoals'                    no-dupe-keys
+    769:5  error  Duplicate key 'addGoal'                    no-dupe-keys
+    770:5  error  Duplicate key 'noGoalsYet'                 no-dupe-keys
+    775:5  error  Duplicate key 'goalTitle'                  no-dupe-keys
+    776:5  error  Duplicate key 'goalDescription'            no-dupe-keys
+    782:5  error  Duplicate key 'deleteGoal'                 no-dupe-keys
+    784:5  error  Duplicate key 'cancel'                     no-dupe-keys
+    785:5  error  Duplicate key 'delete'                     no-dupe-keys
+    786:5  error  Duplicate key 'save'                       no-dupe-keys
+    816:5  error  Duplicate key 'of'                         no-dupe-keys
+    856:5  error  Duplicate key 'goalCompleted'              no-dupe-keys
+    857:5  error  Duplicate key 'goalProgress'               no-dupe-keys
+    858:5  error  Duplicate key 'goalCategories'             no-dupe-keys
+    859:5  error  Duplicate key 'healthGoals'                no-dupe-keys
+    860:5  error  Duplicate key 'personalGoals'              no-dupe-keys
+    861:5  error  Duplicate key 'workGoals'                  no-dupe-keys
+    863:5  error  Duplicate key 'createNewGoal'              no-dupe-keys
+    864:5  error  Duplicate key 'goalTitle'                  no-dupe-keys
+    865:5  error  Duplicate key 'goalDescription'            no-dupe-keys
+    868:5  error  Duplicate key 'deleteGoal'                 no-dupe-keys
+    885:5  error  Duplicate key 'work'                       no-dupe-keys
+    887:5  error  Duplicate key 'health'                     no-dupe-keys
+    889:5  error  Duplicate key 'social'                     no-dupe-keys
+    933:5  error  Duplicate key 'yourTrophies'               no-dupe-keys
+    934:5  error  Duplicate key 'lockedTrophies'             no-dupe-keys
+    935:5  error  Duplicate key 'earned'                     no-dupe-keys
+    938:5  error  Duplicate key 'save'                       no-dupe-keys
+    939:5  error  Duplicate key 'cancel'                     no-dupe-keys
+    940:5  error  Duplicate key 'delete'                     no-dupe-keys
+    941:5  error  Duplicate key 'edit'                       no-dupe-keys
+    942:5  error  Duplicate key 'done'                       no-dupe-keys
+   1073:5  error  Duplicate key 'confirmDelete'              no-dupe-keys
+   1074:5  error  Duplicate key 'cancel'                     no-dupe-keys
+   1075:5  error  Duplicate key 'delete'                     no-dupe-keys
+   1091:5  error  Duplicate key 'male'                       no-dupe-keys
+   1092:5  error  Duplicate key 'female'                     no-dupe-keys
+   1136:5  error  Duplicate key 'name'                       no-dupe-keys
+   1175:5  error  Duplicate key 'active'                     no-dupe-keys
+   1176:5  error  Duplicate key 'inactive'                   no-dupe-keys
+   1192:5  error  Duplicate key 'startYourJourney'           no-dupe-keys
+   1194:5  error  Duplicate key 'confirmPassword'            no-dupe-keys
+   1195:5  error  Duplicate key 'signUp'                     no-dupe-keys
+   1196:5  error  Duplicate key 'alreadyHaveAccount'         no-dupe-keys
+   1197:5  error  Duplicate key 'signIn'                     no-dupe-keys
+   1221:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+   1229:5  error  Duplicate key 'work'                       no-dupe-keys
+   1230:5  error  Duplicate key 'relationships'              no-dupe-keys
+   1231:5  error  Duplicate key 'health'                     no-dupe-keys
+   1232:5  error  Duplicate key 'finances'                   no-dupe-keys
+   1233:5  error  Duplicate key 'social'                     no-dupe-keys
+   1234:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   1235:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   1236:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   1291:5  error  Duplicate key 'dailyEncouragement'         no-dupe-keys
+   1296:5  error  Duplicate key 'update'                     no-dupe-keys
+   1297:5  error  Duplicate key 'reflect'                    no-dupe-keys
+   1298:5  error  Duplicate key 'save'                       no-dupe-keys
+   1314:5  error  Duplicate key 'days'                       no-dupe-keys
+   1358:5  error  Duplicate key 'days'                       no-dupe-keys
+   1403:5  error  Duplicate key 'chatHistory'                no-dupe-keys
+   1490:5  error  Duplicate key 'chatPlaceholder'            no-dupe-keys
+   1495:5  error  Duplicate key 'chatWelcomeAI'              no-dupe-keys
+   1497:5  error  Duplicate key 'chatSuggestion1'            no-dupe-keys
+   1498:5  error  Duplicate key 'chatSuggestion2'            no-dupe-keys
+   1499:5  error  Duplicate key 'chatSuggestion3'            no-dupe-keys
+   1511:5  error  Duplicate key 'reflectionChat'             no-dupe-keys
+   1520:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+   1522:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+   1526:5  error  Duplicate key 'moodAmazing'                no-dupe-keys
+   1579:5  error  Duplicate key 'moodResponseVeryPositive2'  no-dupe-keys
+   1580:5  error  Duplicate key 'moodFollowUpVeryPositive'   no-dupe-keys
+   2038:5  error  Duplicate key 'security'                   no-dupe-keys
+   2046:5  error  Duplicate key 'delete'                     no-dupe-keys
+   2047:5  error  Duplicate key 'years'                      no-dupe-keys
+   2050:5  error  Duplicate key 'enterName'                  no-dupe-keys
+   2051:5  error  Duplicate key 'nameUpdated'                no-dupe-keys
+   2052:5  error  Duplicate key 'success'                    no-dupe-keys
+   2055:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+   2056:5  error  Duplicate key 'lifeSubtitle'               no-dupe-keys
+   2057:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+   2058:5  error  Duplicate key 'edit'                       no-dupe-keys
+   2059:5  error  Duplicate key 'relationships'              no-dupe-keys
+   2060:5  error  Duplicate key 'finances'                   no-dupe-keys
+   2061:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   2062:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   2063:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   2245:5  error  Duplicate key 'nowPlaying'                 no-dupe-keys
+   2399:5  error  Duplicate key 'today'                      no-dupe-keys
+   2768:5  error  Duplicate key 'howAreYouToday'             no-dupe-keys
+   2786:5  error  Duplicate key 'lifeAreas'                  no-dupe-keys
+   2792:5  error  Duplicate key 'work'                       no-dupe-keys
+   2794:5  error  Duplicate key 'health'                     no-dupe-keys
+   2796:5  error  Duplicate key 'social'                     no-dupe-keys
+   2809:5  error  Duplicate key 'diary'                      no-dupe-keys
+   2810:5  error  Duplicate key 'writeNewEntry'              no-dupe-keys
+   2811:5  error  Duplicate key 'allYourReflections'         no-dupe-keys
+   2812:5  error  Duplicate key 'noDiaryEntries'             no-dupe-keys
+   2816:5  error  Duplicate key 'myGoals'                    no-dupe-keys
+   3090:5  error  Duplicate key 'addGoal'                    no-dupe-keys
+   3091:5  error  Duplicate key 'noGoalsYet'                 no-dupe-keys
+   3095:5  error  Duplicate key 'goalCompleted'              no-dupe-keys
+   3099:5  error  Duplicate key 'healthGoals'                no-dupe-keys
+   3104:5  error  Duplicate key 'goalTitle'                  no-dupe-keys
+   3105:5  error  Duplicate key 'goalDescription'            no-dupe-keys
+   3107:5  error  Duplicate key 'deleteGoal'                 no-dupe-keys
+   3109:5  error  Duplicate key 'cancel'                     no-dupe-keys
+   3110:5  error  Duplicate key 'delete'                     no-dupe-keys
+   3116:5  error  Duplicate key 'gallery'                    no-dupe-keys
+   3117:5  error  Duplicate key 'camera'                     no-dupe-keys
+   3153:5  error  Duplicate key 'of'                         no-dupe-keys
+   3194:5  error  Duplicate key 'chooseAvatar'               no-dupe-keys
+   3195:5  error  Duplicate key 'choose'                     no-dupe-keys
+   3196:5  error  Duplicate key 'selectAvatarBelow'          no-dupe-keys
+   3197:5  error  Duplicate key 'female'                     no-dupe-keys
+   3198:5  error  Duplicate key 'male'                       no-dupe-keys
+   3199:5  error  Duplicate key 'neutral'                    no-dupe-keys
+   3201:5  error  Duplicate key 'deleteGoal'                 no-dupe-keys
+   3240:5  error  Duplicate key 'yourTrophies'               no-dupe-keys
+   3241:5  error  Duplicate key 'lockedTrophies'             no-dupe-keys
+   3242:5  error  Duplicate key 'earned'                     no-dupe-keys
+   3245:5  error  Duplicate key 'save'                       no-dupe-keys
+   3246:5  error  Duplicate key 'cancel'                     no-dupe-keys
+   3247:5  error  Duplicate key 'delete'                     no-dupe-keys
+   3249:5  error  Duplicate key 'done'                       no-dupe-keys
+   3353:5  error  Duplicate key 'diaryEntries'               no-dupe-keys
+   3359:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+   3360:5  error  Duplicate key 'noReflectionsYet'           no-dupe-keys
+   3361:5  error  Duplicate key 'startFirstReflection'       no-dupe-keys
+   3362:5  error  Duplicate key 'journalSummary'             no-dupe-keys
+   3364:5  error  Duplicate key 'goalsCompleted'             no-dupe-keys
+   3367:5  error  Duplicate key 'work'                       no-dupe-keys
+   3368:5  error  Duplicate key 'relationships'              no-dupe-keys
+   3369:5  error  Duplicate key 'health'                     no-dupe-keys
+   3370:5  error  Duplicate key 'finances'                   no-dupe-keys
+   3371:5  error  Duplicate key 'social'                     no-dupe-keys
+   3372:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   3373:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   3374:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   3431:5  error  Duplicate key 'update'                     no-dupe-keys
+   3432:5  error  Duplicate key 'reflect'                    no-dupe-keys
+   3433:5  error  Duplicate key 'save'                       no-dupe-keys
+   3451:5  error  Duplicate key 'howDoYouFeel'               no-dupe-keys
+   3463:5  error  Duplicate key 'confirmDelete'              no-dupe-keys
+   3464:5  error  Duplicate key 'cancel'                     no-dupe-keys
+   3465:5  error  Duplicate key 'delete'                     no-dupe-keys
+   3466:5  error  Duplicate key 'profile'                    no-dupe-keys
+   3467:5  error  Duplicate key 'language'                   no-dupe-keys
+   3468:5  error  Duplicate key 'notifications'              no-dupe-keys
+   3471:5  error  Duplicate key 'privacy'                    no-dupe-keys
+   3473:5  error  Duplicate key 'logout'                     no-dupe-keys
+   3479:5  error  Duplicate key 'male'                       no-dupe-keys
+   3480:5  error  Duplicate key 'female'                     no-dupe-keys
+   3485:5  error  Duplicate key 'editProfile'                no-dupe-keys
+   3523:5  error  Duplicate key 'name'                       no-dupe-keys
+   3534:5  error  Duplicate key 'days'                       no-dupe-keys
+   3608:5  error  Duplicate key 'chatHistory'                no-dupe-keys
+   3611:5  error  Duplicate key 'howIsYourDayGoing'          no-dupe-keys
+   3612:5  error  Duplicate key 'howWasYourDay'              no-dupe-keys
+   3613:5  error  Duplicate key 'timeToRelax'                no-dupe-keys
+   3702:5  error  Duplicate key 'reflectionChat'             no-dupe-keys
+   3709:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+   3710:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+   3832:5  error  Duplicate key 'crisisTitle'                no-dupe-keys
+   3866:5  error  Duplicate key 'homeDailyReflections'       no-dupe-keys
+   3957:5  error  Duplicate key 'security'                   no-dupe-keys
+   3960:5  error  Duplicate key 'backup'                     no-dupe-keys
+   3965:5  error  Duplicate key 'delete'                     no-dupe-keys
+   3966:5  error  Duplicate key 'years'                      no-dupe-keys
+   3969:5  error  Duplicate key 'enterName'                  no-dupe-keys
+   3970:5  error  Duplicate key 'nameUpdated'                no-dupe-keys
+   3971:5  error  Duplicate key 'success'                    no-dupe-keys
+   3974:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+   3976:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+   3977:5  error  Duplicate key 'edit'                       no-dupe-keys
+   3978:5  error  Duplicate key 'relationships'              no-dupe-keys
+   3979:5  error  Duplicate key 'finances'                   no-dupe-keys
+   3980:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   3981:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   3982:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   4138:5  error  Duplicate key 'dailyEncouragement'         no-dupe-keys
+   4139:5  error  Duplicate key 'welcomeMessage'             no-dupe-keys
+   4140:5  error  Duplicate key 'welcomeSubtext'             no-dupe-keys
+   4141:5  error  Duplicate key 'recentReflections'          no-dupe-keys
+   4142:5  error  Duplicate key 'noReflectionsYet'           no-dupe-keys
+   4143:5  error  Duplicate key 'startFirstReflection'       no-dupe-keys
+   4145:5  error  Duplicate key 'thisWeek'                   no-dupe-keys
+   4146:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+   4175:5  error  Duplicate key 'nowPlaying'                 no-dupe-keys
+   4406:5  error  Duplicate key 'goalCompleted'              no-dupe-keys
+   4546:5  error  Duplicate key 'work'                       no-dupe-keys
+   4547:5  error  Duplicate key 'relationships'              no-dupe-keys
+   4548:5  error  Duplicate key 'health'                     no-dupe-keys
+   4549:5  error  Duplicate key 'finances'                   no-dupe-keys
+   4550:5  error  Duplicate key 'social'                     no-dupe-keys
+   4551:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   4552:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   4553:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   4592:5  error  Duplicate key 'update'                     no-dupe-keys
+   4593:5  error  Duplicate key 'reflect'                    no-dupe-keys
+   4643:5  error  Duplicate key 'tapToOpen'                  no-dupe-keys
+   4653:5  error  Duplicate key 'of'                         no-dupe-keys
+   4945:5  error  Duplicate key 'recentReflections'          no-dupe-keys
+   4946:5  error  Duplicate key 'noReflectionsYet'           no-dupe-keys
+   4947:5  error  Duplicate key 'startFirstReflection'       no-dupe-keys
+   4949:5  error  Duplicate key 'thisWeek'                   no-dupe-keys
+   4950:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+   4980:5  error  Duplicate key 'delete'                     no-dupe-keys
+   4989:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+   4991:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+   4993:5  error  Duplicate key 'relationships'              no-dupe-keys
+   4994:5  error  Duplicate key 'finances'                   no-dupe-keys
+   4995:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   4996:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   4997:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   5313:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+   5314:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+   5591:5  error  Duplicate key 'goalCompleted'              no-dupe-keys
+   5730:5  error  Duplicate key 'work'                       no-dupe-keys
+   5731:5  error  Duplicate key 'relationships'              no-dupe-keys
+   5732:5  error  Duplicate key 'health'                     no-dupe-keys
+   5733:5  error  Duplicate key 'finances'                   no-dupe-keys
+   5734:5  error  Duplicate key 'social'                     no-dupe-keys
+   5735:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   5736:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   5737:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   5776:5  error  Duplicate key 'update'                     no-dupe-keys
+   5777:5  error  Duplicate key 'reflect'                    no-dupe-keys
+   5827:5  error  Duplicate key 'tapToOpen'                  no-dupe-keys
+   5837:5  error  Duplicate key 'of'                         no-dupe-keys
+   5866:5  error  Duplicate key 'days'                       no-dupe-keys
+   6095:5  error  Duplicate key 'recentReflections'          no-dupe-keys
+   6096:5  error  Duplicate key 'noReflectionsYet'           no-dupe-keys
+   6097:5  error  Duplicate key 'startFirstReflection'       no-dupe-keys
+   6099:5  error  Duplicate key 'thisWeek'                   no-dupe-keys
+   6100:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+   6130:5  error  Duplicate key 'delete'                     no-dupe-keys
+   6139:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+   6141:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+   6143:5  error  Duplicate key 'relationships'              no-dupe-keys
+   6144:5  error  Duplicate key 'finances'                   no-dupe-keys
+   6145:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   6146:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   6147:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   6455:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+   6456:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+   6713:5  error  Duplicate key 'work'                       no-dupe-keys
+   6714:5  error  Duplicate key 'relationships'              no-dupe-keys
+   6715:5  error  Duplicate key 'health'                     no-dupe-keys
+   6716:5  error  Duplicate key 'finances'                   no-dupe-keys
+   6717:5  error  Duplicate key 'social'                     no-dupe-keys
+   6718:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   6719:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   6720:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   6904:5  error  Duplicate key 'myBadges'                   no-dupe-keys
+   6931:5  error  Duplicate key 'of'                         no-dupe-keys
+   6948:5  error  Duplicate key 'understanding'              no-dupe-keys
+   6966:5  error  Duplicate key 'days'                       no-dupe-keys
+   7181:5  error  Duplicate key 'recentReflections'          no-dupe-keys
+   7185:5  error  Duplicate key 'thisWeek'                   no-dupe-keys
+   7186:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+   7230:5  error  Duplicate key 'delete'                     no-dupe-keys
+   7239:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+   7241:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+   7243:5  error  Duplicate key 'relationships'              no-dupe-keys
+   7244:5  error  Duplicate key 'finances'                   no-dupe-keys
+   7245:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   7246:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   7247:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   7555:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+   7556:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+   7826:5  error  Duplicate key 'work'                       no-dupe-keys
+   7827:5  error  Duplicate key 'relationships'              no-dupe-keys
+   7828:5  error  Duplicate key 'health'                     no-dupe-keys
+   7829:5  error  Duplicate key 'finances'                   no-dupe-keys
+   7830:5  error  Duplicate key 'social'                     no-dupe-keys
+   7831:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   7832:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   7833:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   8017:5  error  Duplicate key 'myBadges'                   no-dupe-keys
+   8019:5  error  Duplicate key 'badge_first_goal'           no-dupe-keys
+   8020:5  error  Duplicate key 'badge_streak_7'             no-dupe-keys
+   8021:5  error  Duplicate key 'badge_five_goals'           no-dupe-keys
+   8022:5  error  Duplicate key 'badge_ten_goals'            no-dupe-keys
+   8023:5  error  Duplicate key 'badge_health_hero'          no-dupe-keys
+   8024:5  error  Duplicate key 'badge_consistency'          no-dupe-keys
+   8025:5  error  Duplicate key 'badge_quiz_beginner'        no-dupe-keys
+   8026:5  error  Duplicate key 'badge_quiz_master'          no-dupe-keys
+   8027:5  error  Duplicate key 'badge_knowledge_seeker'     no-dupe-keys
+   8028:5  error  Duplicate key 'badge_mental_health_pro'    no-dupe-keys
+   8029:5  error  Duplicate key 'badge_diary_starter'        no-dupe-keys
+   8030:5  error  Duplicate key 'badge_reflection_master'    no-dupe-keys
+   8044:5  error  Duplicate key 'of'                         no-dupe-keys
+   8060:5  error  Duplicate key 'understanding'              no-dupe-keys
+   8072:5  error  Duplicate key 'days'                       no-dupe-keys
+   8300:5  error  Duplicate key 'recentReflections'          no-dupe-keys
+   8304:5  error  Duplicate key 'thisWeek'                   no-dupe-keys
+   8305:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+   8335:5  error  Duplicate key 'delete'                     no-dupe-keys
+   8344:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+   8346:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+   8348:5  error  Duplicate key 'relationships'              no-dupe-keys
+   8349:5  error  Duplicate key 'finances'                   no-dupe-keys
+   8350:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   8351:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   8352:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   8660:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+   8661:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+   8931:5  error  Duplicate key 'work'                       no-dupe-keys
+   8932:5  error  Duplicate key 'relationships'              no-dupe-keys
+   8933:5  error  Duplicate key 'health'                     no-dupe-keys
+   8934:5  error  Duplicate key 'finances'                   no-dupe-keys
+   8935:5  error  Duplicate key 'social'                     no-dupe-keys
+   8936:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   8937:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   8938:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   9122:5  error  Duplicate key 'myBadges'                   no-dupe-keys
+   9124:5  error  Duplicate key 'badge_first_goal'           no-dupe-keys
+   9125:5  error  Duplicate key 'badge_streak_7'             no-dupe-keys
+   9126:5  error  Duplicate key 'badge_five_goals'           no-dupe-keys
+   9127:5  error  Duplicate key 'badge_ten_goals'            no-dupe-keys
+   9128:5  error  Duplicate key 'badge_health_hero'          no-dupe-keys
+   9129:5  error  Duplicate key 'badge_consistency'          no-dupe-keys
+   9130:5  error  Duplicate key 'badge_quiz_beginner'        no-dupe-keys
+   9131:5  error  Duplicate key 'badge_quiz_master'          no-dupe-keys
+   9132:5  error  Duplicate key 'badge_knowledge_seeker'     no-dupe-keys
+   9133:5  error  Duplicate key 'badge_mental_health_pro'    no-dupe-keys
+   9134:5  error  Duplicate key 'badge_diary_starter'        no-dupe-keys
+   9135:5  error  Duplicate key 'badge_reflection_master'    no-dupe-keys
+   9149:5  error  Duplicate key 'of'                         no-dupe-keys
+   9165:5  error  Duplicate key 'understanding'              no-dupe-keys
+   9177:5  error  Duplicate key 'days'                       no-dupe-keys
+   9405:5  error  Duplicate key 'recentReflections'          no-dupe-keys
+   9409:5  error  Duplicate key 'thisWeek'                   no-dupe-keys
+   9410:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+   9440:5  error  Duplicate key 'delete'                     no-dupe-keys
+   9449:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+   9451:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+   9453:5  error  Duplicate key 'relationships'              no-dupe-keys
+   9454:5  error  Duplicate key 'finances'                   no-dupe-keys
+   9455:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+   9456:5  error  Duplicate key 'spirituality'               no-dupe-keys
+   9457:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+   9765:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+   9766:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+  10036:5  error  Duplicate key 'work'                       no-dupe-keys
+  10037:5  error  Duplicate key 'relationships'              no-dupe-keys
+  10038:5  error  Duplicate key 'health'                     no-dupe-keys
+  10039:5  error  Duplicate key 'finances'                   no-dupe-keys
+  10040:5  error  Duplicate key 'social'                     no-dupe-keys
+  10041:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+  10042:5  error  Duplicate key 'spirituality'               no-dupe-keys
+  10043:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+  10116:5  error  Duplicate key 'myBadges'                   no-dupe-keys
+  10118:5  error  Duplicate key 'badge_first_goal'           no-dupe-keys
+  10119:5  error  Duplicate key 'badge_streak_7'             no-dupe-keys
+  10120:5  error  Duplicate key 'badge_five_goals'           no-dupe-keys
+  10121:5  error  Duplicate key 'badge_ten_goals'            no-dupe-keys
+  10122:5  error  Duplicate key 'badge_health_hero'          no-dupe-keys
+  10123:5  error  Duplicate key 'badge_consistency'          no-dupe-keys
+  10124:5  error  Duplicate key 'badge_quiz_beginner'        no-dupe-keys
+  10125:5  error  Duplicate key 'badge_quiz_master'          no-dupe-keys
+  10126:5  error  Duplicate key 'badge_knowledge_seeker'     no-dupe-keys
+  10127:5  error  Duplicate key 'badge_mental_health_pro'    no-dupe-keys
+  10128:5  error  Duplicate key 'badge_diary_starter'        no-dupe-keys
+  10129:5  error  Duplicate key 'badge_reflection_master'    no-dupe-keys
+  10143:5  error  Duplicate key 'of'                         no-dupe-keys
+  10159:5  error  Duplicate key 'understanding'              no-dupe-keys
+  10282:5  error  Duplicate key 'days'                       no-dupe-keys
+  10510:5  error  Duplicate key 'recentReflections'          no-dupe-keys
+  10514:5  error  Duplicate key 'thisWeek'                   no-dupe-keys
+  10515:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+  10545:5  error  Duplicate key 'delete'                     no-dupe-keys
+  10554:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+  10556:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+  10558:5  error  Duplicate key 'relationships'              no-dupe-keys
+  10559:5  error  Duplicate key 'finances'                   no-dupe-keys
+  10560:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+  10561:5  error  Duplicate key 'spirituality'               no-dupe-keys
+  10562:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+  10870:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+  10871:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+  11141:5  error  Duplicate key 'work'                       no-dupe-keys
+  11142:5  error  Duplicate key 'relationships'              no-dupe-keys
+  11143:5  error  Duplicate key 'health'                     no-dupe-keys
+  11144:5  error  Duplicate key 'finances'                   no-dupe-keys
+  11145:5  error  Duplicate key 'social'                     no-dupe-keys
+  11146:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+  11147:5  error  Duplicate key 'spirituality'               no-dupe-keys
+  11148:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+  11221:5  error  Duplicate key 'myBadges'                   no-dupe-keys
+  11235:5  error  Duplicate key 'of'                         no-dupe-keys
+  11251:5  error  Duplicate key 'understanding'              no-dupe-keys
+  11263:5  error  Duplicate key 'days'                       no-dupe-keys
+  11602:5  error  Duplicate key 'recentReflections'          no-dupe-keys
+  11606:5  error  Duplicate key 'thisWeek'                   no-dupe-keys
+  11607:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+  11637:5  error  Duplicate key 'delete'                     no-dupe-keys
+  11646:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+  11648:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+  11650:5  error  Duplicate key 'relationships'              no-dupe-keys
+  11651:5  error  Duplicate key 'finances'                   no-dupe-keys
+  11652:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+  11653:5  error  Duplicate key 'spirituality'               no-dupe-keys
+  11654:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+  11962:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+  11963:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+  12233:5  error  Duplicate key 'work'                       no-dupe-keys
+  12234:5  error  Duplicate key 'relationships'              no-dupe-keys
+  12235:5  error  Duplicate key 'health'                     no-dupe-keys
+  12236:5  error  Duplicate key 'finances'                   no-dupe-keys
+  12237:5  error  Duplicate key 'social'                     no-dupe-keys
+  12238:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+  12239:5  error  Duplicate key 'spirituality'               no-dupe-keys
+  12240:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+  12313:5  error  Duplicate key 'myBadges'                   no-dupe-keys
+  12315:5  error  Duplicate key 'badge_first_goal'           no-dupe-keys
+  12316:5  error  Duplicate key 'badge_streak_7'             no-dupe-keys
+  12317:5  error  Duplicate key 'badge_five_goals'           no-dupe-keys
+  12318:5  error  Duplicate key 'badge_ten_goals'            no-dupe-keys
+  12319:5  error  Duplicate key 'badge_health_hero'          no-dupe-keys
+  12320:5  error  Duplicate key 'badge_consistency'          no-dupe-keys
+  12321:5  error  Duplicate key 'badge_quiz_beginner'        no-dupe-keys
+  12322:5  error  Duplicate key 'badge_quiz_master'          no-dupe-keys
+  12323:5  error  Duplicate key 'badge_knowledge_seeker'     no-dupe-keys
+  12324:5  error  Duplicate key 'badge_mental_health_pro'    no-dupe-keys
+  12325:5  error  Duplicate key 'badge_diary_starter'        no-dupe-keys
+  12326:5  error  Duplicate key 'badge_reflection_master'    no-dupe-keys
+  12340:5  error  Duplicate key 'of'                         no-dupe-keys
+  12356:5  error  Duplicate key 'understanding'              no-dupe-keys
+  12368:5  error  Duplicate key 'days'                       no-dupe-keys
+  12596:5  error  Duplicate key 'recentReflections'          no-dupe-keys
+  12600:5  error  Duplicate key 'thisWeek'                   no-dupe-keys
+  12601:5  error  Duplicate key 'seeAll'                     no-dupe-keys
+  12742:5  error  Duplicate key 'delete'                     no-dupe-keys
+  12751:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+  12753:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+  12755:5  error  Duplicate key 'relationships'              no-dupe-keys
+  12756:5  error  Duplicate key 'finances'                   no-dupe-keys
+  12757:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+  12758:5  error  Duplicate key 'spirituality'               no-dupe-keys
+  12759:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+  13067:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+  13068:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+  13442:5  error  Duplicate key 'work'                       no-dupe-keys
+  13443:5  error  Duplicate key 'relationships'              no-dupe-keys
+  13444:5  error  Duplicate key 'health'                     no-dupe-keys
+  13445:5  error  Duplicate key 'finances'                   no-dupe-keys
+  13446:5  error  Duplicate key 'social'                     no-dupe-keys
+  13447:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+  13448:5  error  Duplicate key 'spirituality'               no-dupe-keys
+  13449:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+  13522:5  error  Duplicate key 'myBadges'                   no-dupe-keys
+  13536:5  error  Duplicate key 'of'                         no-dupe-keys
+  13558:5  error  Duplicate key 'days'                       no-dupe-keys
+  13799:5  error  Duplicate key 'delete'                     no-dupe-keys
+  13808:5  error  Duplicate key 'lifeOverview'               no-dupe-keys
+  13810:5  error  Duplicate key 'notYetAnswered'             no-dupe-keys
+  13812:5  error  Duplicate key 'relationships'              no-dupe-keys
+  13813:5  error  Duplicate key 'finances'                   no-dupe-keys
+  13814:5  error  Duplicate key 'hobbies'                    no-dupe-keys
+  13815:5  error  Duplicate key 'spirituality'               no-dupe-keys
+  13816:5  error  Duplicate key 'personalGrowth'             no-dupe-keys
+  14124:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+  14125:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+  14958:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+  14959:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+  15792:5  error  Duplicate key 'moodGood'                   no-dupe-keys
+  15793:5  error  Duplicate key 'moodOkay'                   no-dupe-keys
+
+/app/frontend/src/i18n/translations_backup2.ts
+  3737:6  error  Parsing error: ',' expected
+
+✖ 581 problems (497 errors, 84 warnings)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command. or a similar tool to verify the syntax of  *before* proceeding.
+        4.  Repeat steps 1-3 for the next language (e.g., Danish, ), continuing until all 12 remaining languages are fully translated.
+    -   **Why fix this issue and what will be achieved with the fix?**: This is the user's explicit, highest-priority request. Completing it is essential for the app to be usable in all targeted regions.
     -   **Status**: IN PROGRESS
-    -   **Is recurring issue?**: Y
+    -   **Is recurring issue?**: Y (The agent has struggled with this task, causing file corruption).
     -   **Should Test frontend/backend/both after fix?**: Frontend.
     -   **Blocked on other issue**: None.
 
@@ -47,31 +706,27 @@ The application is a functional mental health app. In this session, the agent pe
     -   **Why fix this issue and what will be achieved with the fix?**: This is a core convenience and security feature for the app.
     -   **Status**: NOT STARTED
     -   **Is recurring issue?**: Y
-    -   **Should Test frontend/backend/both after fix?**: Frontend (will require user testing on a physical device).
+    -   **Should Test frontend/backend/both after fix?**: Frontend (requires user testing on a physical device).
     -   **Blocked on other issue**: None.
 
 **In progress Task List**:
--   **Task 1: Finalize 3-step diary reset confirmation** (P0)
-    -   **Where to resume**: In . The agent has added state for two modals but needs to extend the logic to support a third confirmation step as requested by the user. This involves adding state for a third modal and updating the JSX and handler functions to create a three-step sequence.
-    -   **What will be achieved with this?**: Fulfills the user's explicit requirement for a robust, multi-step confirmation flow to prevent accidental data loss.
+-   **Task 1: Generate and implement translations for all languages** (P0)
+    -   **Where to resume**: The agent has created a script to generate Swedish translations. The next step is to execute it, then create another script to insert the results into , and then repeat this entire process for the 11 other languages.
+    -   **What will be achieved with this?**: The app will be fully localized for all 13 languages, fulfilling the user's primary requirement.
     -   **Status**: IN PROGRESS
     -   **Should Test frontend/backend/both after fix?**: Frontend.
     -   **Blocked on something**: None.
 
 **Upcoming and Future Tasks**
 -   **Upcoming Tasks**:
-    -   (P1) **Finalize Quiz Content**: Review  and ensure each category has 50 relevant questions for both Norwegian () and English ().
+    -   (P1) **Finalize Quiz Content**: Review  and ensure each category has 50 relevant questions for Norwegian () and English (). This should be done before translating the quiz questions into other languages.
 -   **Future Tasks**:
-    -   (P2) **Fix Biometric Login**: Debug and fix the Face ID functionality. (This is Issue #2).
-    -   (P2) **Translate All Quiz Questions**: Translate the 50 questions per category into the remaining 11 supported languages.
+    -   (P2) **Fix Biometric Login**: Debug and fix the Face ID functionality (This is Issue #2).
 
 **Completed work in this session**
--   **AI Chat Refinements**: Updated system prompts in  for all languages to be more supportive, avoid clinical language/diagnoses, ask open-ended questions, not use emojis, and handle conversation endings better.
--   **Content Expansion**: Added a large section on thought patterns and translated it across all 13 languages in .
--   **UI/UX - Goals Page**: Restyled the cards in  with new borders and colors based on user feedback.
--   **UI/UX - Diary**: Implemented a Reset Diary button in  with a (currently 2-step) confirmation flow and set the default cover color to brown (though this is buggy).
--   **Bug Fix - Web Preview**: Fixed a critical  error that caused a white screen by removing duplicate  packages from , unblocking UI testing.
--   **Investigation**: Confirmed the Mindary logo font () and verified the app has no Made with Emergent branding.
+-   **Delete All Data Enhancement**: Implemented a three-step confirmation flow with escalating warnings for the Slett all data button in .
+-   **Translation Addition**: Added new translation keys and text for the Delete All Data confirmation modals in .
+-   **Feature Removal**: Added a Reset Diary feature and subsequently **removed it completely** per user's change of request. This involved cleaning up state, modals, and functions from .
 
 **Earlier issues found/mentioned but not fixed**
 -   **Issue 1: Biometric Login not working**: This is a long-standing issue from a previous fork that remains unaddressed.
@@ -85,67 +740,107 @@ The application is a functional mental health app. In this session, the agent pe
 
 
 **Key Technical Concepts**
--   **Iterative AI Prompt Engineering**: Extensive refinement of AI behavior by modifying system prompts in  based on nuanced user feedback.
--   **Complex i18n Management**: Managed a very large translation file (), adding a large, structured JSON object () for 13 different languages.
--   **Expo Web Preview Debugging**: Diagnosed and fixed a complex dependency issue between  and  by cleaning .
--   **React Native State & AsyncStorage**: Worked with , , and  to manage user settings and implement a reset feature.
+-   **Large-Scale i18n Management**: The core challenge of this session. The agent struggled with updating a massive (15,000+ line) translation file, leading to corruption. The key takeaway is to use a cautious, verifiable, one-language-at-a-time approach.
+-   **React State for Multi-Step Modals**: Successfully used  and multiple modal components to create a robust confirmation flow in .
+-   **Pivoting on User Requirements**: Demonstrated the ability to build and then completely dismantle a feature (Reset Diary) based on a rapid change in user direction.
 
 **key DB schema**
 -   No database interactions. All data is stored in frontend state or device .
 
 **All files of reference**
--   : Contains the in-progress reset functionality and the buggy default color logic.
--   : Contains the newly styled goal cards.
--   : Contains all new content and translation fixes.
--   : Contains the critical new rules for the AI chat.
+-   : **CRITICAL FILE**. This is the focus of the main P0 task. It is very large and fragile. All changes must be syntactically verified.
+-   : Contains the recently completed 3-step confirmation logic.
+-   : The file from which the Reset Diary feature was removed.
 
 **Areas that need refactoring**:
--   The  file has grown to over 15,000 lines. It should be split into separate files per language (e.g., , ) and loaded on demand to improve maintainability and performance.
+-   The  file is extremely large and prone to breaking. It desperately needs to be split into separate files per language (e.g., , ) and loaded dynamically. The repeated corruption of this file by the agent proves that its current structure is not maintainable.
 
 **key api endpoints**
--   : Behavior significantly modified via prompts in .
+-   None modified in this session.
 
 **Critical Info for New Agent**
--   **Your first action MUST be to address the P0 items:**
-    1.  **Finish the 3-step diary reset:** The user explicitly requested a third, irreversible warning. Resume work in .
-    2.  **Fix the default diary color bug:** After resetting, the diary cover is still green, not brown. The user has confirmed this multiple times. Debugging  interaction in  is crucial.
--   The user is very specific about UI and AI behavior. Pay close attention to their feedback and implement changes precisely.
--   The web preview was fixed by removing duplicate  packages. If it breaks again with a  error, check  first.
+-   **The #1 priority is the translation task.** You must proceed with extreme caution. **DO NOT** attempt to update all languages at once. Follow this cycle for each language: 1) Generate translations, 2) Insert into , 3) **Verify file syntax immediately**.
+-   The user wants **100% real, accurate translations**, not English placeholders.
+-   The  file has been corrupted multiple times. Be defensive and make small, verifiable changes. Proposing a refactor to split the file after the translations are complete would be a valuable suggestion.
+-   The Biometric Login issue is a long-standing bug that should be addressed after the P0 translation task is complete.
 
 **documents and test reports created in this job**
 -   None.
 
 **Last 10 User Messages and any pending HUMAN messages**
-1.  **User**: Requests a three-step confirmation for deleting all diary data, with the last warning stating the action is irreversible. **(Current P0 Task)**
-2.  **User**: Reports the diary is still green after deleting everything. **(Current P0 Bug)**
-3.  **User**: Asks to reset user settings to see the new default brown diary cover.
-4.  **User**: Requests the default diary cover to be brown.
-5.  **User**: Cannot see the style changes on the Mål (Goals) page. (Resolved)
-6.  **User**: Asks for the frame and flag on ingen mål enda to match the color of the legg til nytt mål box. (Completed)
-7.  **User**: Asks to remove the green circle around the flag icon. (Completed)
-8.  **User**: Requests a darker text color and a light pastel background for the flag icon on the Mål page. (Completed)
-9.  **User**: Asks to change colors on the Mål page to different shades of green. (Completed)
-10. **User**: Requests prettier cards on the Mål page, suggesting a frame. (Completed)
+1.  **User**: I want 100% for all languages.
+2.  **Agent**: Acknowledges the huge task and asks if Russian is enough for now.
+3.  **User**: Reports that Russian translations are incomplete and still show English text.
+4.  **Agent**: Declares translation task finished (incorrectly, with English fallbacks).
+5.  **User**: Asks to translate everything in the app to all languages.
+6.  **Agent**: Finishes implementing the 3-step confirmation for Delete All Data.
+7.  **User**: Asks to add a 3-step confirmation to Delete All Data.
+8.  **Agent**: Finishes removing the Reset Diary function.
+9.  **User**: Asks to remove the Reset Diary function.
+10. **Agent**: Declares the fix for the diary's default color is complete (this was before the feature was removed).
 
 **Project Health Check:**
--   **Working**: AI Chat (with new rules), Goals page styling, Content on Forståelse page, Web Preview.
--   **In Progress/Buggy**: Diary reset feature (3-step flow incomplete), Default diary color (shows green instead of brown after reset).
+-   **Working**: Delete All Data 3-step confirmation flow.
+-   **In Progress**: Full translation of the app into 13 languages.
 -   **Broken**: Biometric Login (Face ID).
 
 **3rd Party Integrations**
 -   **OpenAI GPT-5.2**: Powers the AI chat, using the Emergent LLM Key.
 -   **i18next / react-i18next**: For application-wide translations.
--   **expo-linear-gradient**: Used for UI gradient effects.
 
 **Testing status**
 -   Testing agent used after significant changes: NO
--   Troubleshoot agent used after agent stuck in loop: YES (for the web-preview issue).
--   Test files created: None.
--   Known regressions: The diary default color logic shows green instead of the intended brown.
+-   Troubleshoot agent used after agent stuck in loop: NO
+-   Test files created: None
+-   Known regressions: The translation file  was repeatedly corrupted and had to be restored from usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]
+           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]
+           [--super-prefix=<path>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone     Clone a repository into a new directory
+   init      Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add       Add file contents to the index
+   mv        Move or rename a file, a directory, or a symlink
+   restore   Restore working tree files
+   rm        Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect    Use binary search to find the commit that introduced a bug
+   diff      Show changes between commits, commit and working tree, etc
+   grep      Print lines matching a pattern
+   log       Show commit logs
+   show      Show various types of objects
+   status    Show the working tree status
+
+grow, mark and tweak your common history
+   branch    List, create, or delete branches
+   commit    Record changes to the repository
+   merge     Join two or more development histories together
+   rebase    Reapply commits on top of another base tip
+   reset     Reset current HEAD to the specified state
+   switch    Switch branches
+   tag       Create, list, delete or verify a tag object signed with GPG
+
+collaborate (see also: git help workflows)
+   fetch     Download objects and refs from another repository
+   pull      Fetch from and integrate with another repository or a local branch
+   push      Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system..
 
 **Credentials to test flow:**
--   None required. The app can be tested by completing the onboarding flow.
+-   None required.
 
 **What agent forgot to execute**
--   The agent did not address the long-standing Biometric Login issue.
--   The agent did not begin the Finalize Quiz Content task.</analysis>
+-   The agent has not addressed the long-standing Biometric Login issue from the original handoff.
+-   The agent has not started the Finalize Quiz Content task.</analysis>

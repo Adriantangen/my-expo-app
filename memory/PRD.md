@@ -31,7 +31,15 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 
 ## Changelog
 
-### December 2025 (Latest Session)
+### March 2026 (Latest Session)
+- **COMPLETE Content Block Translations**: Added all 9 mental health article content blocks (selfEsteemContent, copingContent, thoughtPatternsContent, stressContent, mindfulnessContent, selfCareContent, gratitudePracticeContent, boundariesContent, shameContent) to all 13 languages
+- **Translation Infrastructure**: Created automated translation scripts using GPT-5.2:
+  - `/app/backend/scripts/generate_translations.py` - Generates translations for content blocks
+  - `/app/backend/scripts/insert_translations.py` - Safely inserts translations into translations.ts
+  - Generated translations stored in `/app/frontend/src/i18n/generated/`
+- **File Growth**: translations.ts grew from ~24,683 to 27,150 lines (100% content coverage)
+
+### December 2025
 - **Removed Diary Reset Feature**: Removed "Nullstill dagbok" button and all related 3-step confirmation modals per user request
 - **Added 3-Step Delete All Data**: Added 3-step confirmation for "Slett all data" in settings with escalating warnings (yellow → orange → red icons)
 - **Complete Translation Coverage**: Added ~9,700 missing translations across all 11 non-Norwegian languages. All languages now have 1,800+ keys matching the Norwegian master
@@ -53,9 +61,13 @@ Create a multi-lingual AI chat for the mental health app "Mindary" with support 
 ## Known Issues (Backlog)
 1. **P2 - Biometric Login (Face ID)**: Not working, needs debugging
 
+## Completed Tasks (This Session)
+1. ✅ **Complete Content Block Translations**: All 9 mental health article blocks translated to all 13 languages
+
 ## Pending Tasks
 1. **P1 - Finalize Quiz Content**: Review all quiz categories and ensure each has 50 relevant questions
 2. **P2 - Translate Quiz Questions**: Translate 50 questions per category to remaining 11 languages
+3. **P2 - Fix Biometric Login**: Debug Face ID/Touch ID functionality
 
 ## Technical Notes
 - Background implementation uses `ImageBackground` + `LinearGradient` from `expo-linear-gradient`

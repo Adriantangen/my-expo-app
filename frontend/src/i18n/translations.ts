@@ -3753,7 +3753,31 @@ export const translations = {
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLoginFailed: "Biometric login failed",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Boundaries",
+  sections: [
+    {
+      heading: "📖 What are boundaries?",
+      text: "Boundaries are the invisible lines that define where you end and others begin. They protect your time, energy, emotions, and well-being.\n\nSetting boundaries isn’t selfish — it’s necessary to take care of yourself and maintain healthy relationships."
+    },
+    {
+      heading: "🔔 Types of boundaries",
+      text: "• Physical: Personal space, touch, privacy\n• Emotional: What you share, how people speak to you\n• Time: How much time you give to others\n• Mental: Your opinions and values\n• Material: Your belongings and money\n• Digital: Availability, social media"
+    },
+    {
+      heading: "⚠️ Signs of poor boundaries",
+      text: "• You say yes when you want to say no\n• You take responsibility for other people’s emotions\n• You often feel taken advantage of\n• You overwork to please others\n• You share too much too soon\n• You tolerate disrespectful treatment\n• You feel guilty for taking care of yourself"
+    },
+    {
+      heading: "💪 How to set boundaries",
+      text: "1. Know your own needs and limits\n2. Communicate clearly and directly\n3. Use “I” statements: “I need...”\n4. Be consistent — stick to your boundaries\n5. Expect pushback — it’s normal\n6. Remember: “No” is a complete sentence\n\nExample: “I appreciate you thinking of me, but I can’t take on any more tasks right now.”"
+    },
+    {
+      heading: "🌱 Boundaries and self-respect",
+      text: "Setting boundaries tells others (and yourself) that you have value. It’s an act of self-respect.\n\nPeople who respect you will respect your boundaries. Those who don’t show you who they are.\n\nIt gets easier with practice — start with small boundaries and build from there."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     cameraPermissionMessage: "We need camera access to take photos.",
     captureYourThoughts: "Capture your thoughts...",
@@ -4080,6 +4104,85 @@ export const translations = {
     writingPrompt7: "What did you dream about last night?",
     writingPrompt8: "What would make your day better?",
     writtenAt: "Written at",
+    mindfulnessContent: {
+  title: "Mindfulness",
+  sections: [
+    {
+      heading: "📖 What is mindfulness?",
+      text: "Mindfulness is about being fully present in the moment—without judging what you’re experiencing. It’s a way of relating to thoughts and feelings that reduces stress and increases well-being.\n\nMindfulness has roots in Buddhist meditation, but today it is evidence-based and used in healthcare systems around the world."
+    },
+    {
+      heading: "🧠 Why mindfulness works",
+      text: "Research shows that regular mindfulness practice:\n\n• Reduces stress and worry\n• Improves concentration and focus\n• Strengthens the immune system\n• Increases emotional regulation\n• Promotes better sleep\n• Lowers blood pressure"
+    },
+    {
+      heading: "🌬️ Basic breathing technique",
+      text: "1. Sit comfortably and close your eyes\n2. Focus on your breath—feel the air flowing in and out\n3. When your mind wanders (and it will!), gently bring your attention back to the breath\n4. Start with 5 minutes daily\n\nIt’s not about emptying your mind of thoughts, but about noticing them without getting caught up in them."
+    },
+    {
+      heading: "👁️ 5-4-3-2-1 Grounding",
+      text: "This technique brings you back to the present moment:\n\n• Look for 5 things around you\n• Notice 4 sounds\n• Feel 3 things you can touch\n• Smell 2 things (or think of 2 smells)\n• Taste 1 thing\n\nPerfect when your thoughts are racing or you’re feeling overwhelmed."
+    },
+    {
+      heading: "🚶 Mindful walking",
+      text: "Walking with full awareness:\n\n• Feel your feet against the ground\n• Notice how your body moves\n• Observe your surroundings—colors, sounds, smells\n• Let thoughts come and go\n\nYou don’t need to meditate in silence—mindfulness can be practiced anywhere."
+    },
+    {
+      heading: "💡 Tips to get started",
+      text: "• Start small—5 minutes is enough\n• Choose a set time each day\n• Use an app like Headspace or Insight Timer\n• Be patient—it takes time to build the habit\n• Remember: There’s no such thing as a “perfect” meditation"
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Self-Care",
+  sections: [
+    {
+      heading: "📖 What is self-care?",
+      text: "Self-care is about the intentional actions you take to look after your physical, mental, and emotional health. It’s not selfishness—it’s essential maintenance.\n\nLike they say on an airplane: \"Put on your own oxygen mask first.\" You can’t take care of others if you’re running on empty."
+    },
+    {
+      heading: "🏃 Physical self-care",
+      text: "• Enough sleep (7–9 hours)\n• Regular movement\n• Healthy, varied food\n• Drink enough water\n• Regular health check-ups\n• Limit alcohol and caffeine\n• Time outdoors in fresh air"
+    },
+    {
+      heading: "🧠 Mental self-care",
+      text: "• Set boundaries around work\n• Take breaks throughout the day\n• Learn something new\n• Limit screen time and social media\n• Journal\n• Practice mindfulness\n• Say no to things that drain you"
+    },
+    {
+      heading: "💜 Emotional self-care",
+      text: "• Allow yourself to feel all your emotions\n• Talk to someone you trust\n• Set boundaries in relationships\n• Practice self-compassion\n• Do things that bring you joy\n• Avoid people who drain you\n• Celebrate small wins"
+    },
+    {
+      heading: "🎯 Create your self-care plan",
+      text: "1. Identify what gives you energy\n2. Figure out what drains you\n3. Schedule short breaks daily\n4. Set aside time for hobbies weekly\n5. Put together an \"emergency kit\" for tough days\n\nSelf-care doesn’t have to be spa days and shopping—it can be saying no to an invitation or going for a walk on your own."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Gratitude Practice",
+  sections: [
+    {
+      heading: "📖 The Power of Gratitude",
+      text: "Gratitude is more than saying \"thank you\"—it’s a way of seeing the world that focuses on what’s good. Research shows that regular gratitude practice can:\n\n• Increase happiness\n• Improve sleep\n• Strengthen relationships\n• Reduce stress\n• Improve physical health"
+    },
+    {
+      heading: "✍️ Gratitude Journal",
+      text: "The simplest practice:\n\n1. Every evening, write down 3 things you’re grateful for\n2. Be specific—\"that warm cup of coffee this morning\" rather than just \"coffee\"\n3. Mix it up—find new things to appreciate\n4. Include both big and small things\n5. Reflect on why you’re grateful"
+    },
+    {
+      heading: "💡 Other Ways to Practice",
+      text: "• Send someone a thank-you message\n• Pause and appreciate the moment\n• Say out loud what you appreciate\n• Take photos of things you’re grateful for\n• Share gratitude with the family at dinner\n• Write a thank-you letter (you don’t have to send it)"
+    },
+    {
+      heading: "🧠 Why It Works",
+      text: "Our brains tend to focus on the negative—it was useful for survival. Gratitude trains the brain to notice the positive.\n\nThe more you practice, the easier it becomes to see the good—even on difficult days."
+    },
+    {
+      heading: "⚠️ Common Pitfalls",
+      text: "• Feeling like you \"have to\" be grateful\n• Using gratitude to suppress difficult feelings\n• Comparing yourself to others who \"have it worse\"\n\nGratitude isn’t about ignoring problems, but about seeing the whole picture—both challenges and joys."
+    }
+  ]
+},
 },
   de: {
     appName: "Therapietagebuch",
@@ -5157,7 +5260,31 @@ export const translations = {
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Grenzen",
+  sections: [
+    {
+      heading: "📖 Was sind Grenzen?",
+      text: "Grenzen sind die unsichtbaren Linien, die definieren, wo du aufhörst und andere anfangen. Sie schützen deine Zeit, Energie, Gefühle und dein Wohlbefinden.\n\nGrenzen zu setzen ist nicht egoistisch – es ist notwendig, um gut für dich zu sorgen und gesunde Beziehungen zu führen."
+    },
+    {
+      heading: "🔔 Arten von Grenzen",
+      text: "• Körperliche: persönlicher Raum, Berührung, Privatsphäre\n• Emotionale: was du teilst, wie Menschen mit dir sprechen\n• Zeitliche: wie viel Zeit du anderen gibst\n• Mentale: deine Meinungen und Werte\n• Materielle: deine Sachen und dein Geld\n• Digitale: Erreichbarkeit, soziale Medien"
+    },
+    {
+      heading: "⚠️ Anzeichen für schlechte Grenzen",
+      text: "• Du sagst ja, obwohl du nein sagen willst\n• Du übernimmst Verantwortung für die Gefühle anderer\n• Du fühlst dich oft ausgenutzt\n• Du überarbeitest dich, um es anderen recht zu machen\n• Du teilst zu viel, zu schnell\n• Du tolerierst respektloses Verhalten\n• Du fühlst dich schuldig, wenn du für dich selbst sorgst"
+    },
+    {
+      heading: "💪 So setzt du Grenzen",
+      text: "1. Kenne deine eigenen Bedürfnisse und Grenzen\n2. Kommuniziere klar und direkt\n3. Nutze \"Ich\"-Aussagen: \"Ich brauche...\"\n4. Sei konsequent – halte deine Grenzen ein\n5. Rechne mit Widerstand – das ist normal\n6. Denk daran: \"Nein\" ist ein vollständiger Satz\n\nBeispiel: \"Ich freue mich, dass du an mich denkst, aber ich kann im Moment keine weiteren Aufgaben übernehmen.\""
+    },
+    {
+      heading: "🌱 Grenzen und Selbstachtung",
+      text: "Grenzen zu setzen zeigt anderen (und dir selbst), dass du wertvoll bist. Es ist ein Akt der Selbstachtung.\n\nMenschen, die dich respektieren, werden deine Grenzen respektieren. Diejenigen, die das nicht tun, zeigen dir, wer sie sind.\n\nMit Übung wird es leichter – fang mit kleinen Grenzen an und bau darauf auf."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calmMusicForReflection: "Calm music while you reflect",
     cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
@@ -5950,7 +6077,198 @@ export const translations = {
           text: "Denkmuster zu ändern braucht Zeit, ist aber möglich:\n\n• Sei geduldig mit dir selbst\n• Feiere kleine Fortschritte\n• Übe täglich - es wird leichter\n• Suche Unterstützung, wenn du sie brauchst\n\nJedes Mal, wenn du einen ausgewogeneren Gedanken wählst, stärkst du neue Nervenbahnen im Gehirn."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Selbstwertgefühl",
+  sections: [
+    {
+      heading: "📖 Was ist Selbstwertgefühl?",
+      text: "Selbstwertgefühl beschreibt das grundlegende Gefühl, das du über dich selbst hast – ob du dich als wertvoll und als Mensch \"gut genug\" fühlst. Es ist nicht dasselbe wie Selbstvertrauen.\n\nSelbstvertrauen bezieht sich darauf, was du KANNST und worin du kompetent bist (z. B. „Ich bin gut im Präsentieren“). Selbstwertgefühl bezieht sich darauf, wer du BIST („Ich bin als Mensch etwas wert“).\n\nDu kannst im Job ein hohes Selbstvertrauen haben, aber ein niedriges Selbstwertgefühl. Selbstwertgefühl entwickelt sich ein Leben lang, doch die Kindheit legt eine wichtige Grundlage – durch die Art und Weise, wie Bezugspersonen uns begegnet sind."
+    },
+    {
+      heading: "⚠️ Anzeichen für ein niedriges Selbstwertgefühl",
+      text: "• Ständige Selbstkritik und negativer innerer Dialog\n• Vergleicht sich negativ mit anderen\n• Schwierigkeiten, Komplimente anzunehmen\n• Stellt die Bedürfnisse anderer immer vor die eigenen\n• Sucht ständig Bestätigung bei anderen\n• Fällt es schwer, Nein zu sagen und Grenzen zu setzen\n• Meidet Herausforderungen aus Angst zu scheitern"
+    },
+    {
+      heading: "💔 Scham und Selbstwertgefühl",
+      text: "Scham ist eng mit einem niedrigen Selbstwertgefühl verbunden. Während Schuld sagt: „Ich habe etwas falsch gemacht“, sagt Scham: „Ich BIN falsch“. Scham betrifft die Identität – das Gefühl, im Kern grundsätzlich falsch zu sein.\n\nScham gedeiht im Verborgenen. Das Gegenmittel ist Empathie – wenn du die Scham mit jemandem teilst, der dir mit Verständnis begegnet, verliert sie an Macht."
+    },
+    {
+      heading: "🌱 So stärkst du dein Selbstwertgefühl",
+      text: "• Sprich mit dir selbst wie mit einem guten Freund\n• Würdige Erfolge – auch die kleinen\n• Setze Grenzen – du darfst Nein sagen\n• Lerne aus Fehlern, statt dich selbst zu verurteilen\n• Umgib dich mit Menschen, die dich anfeuern\n• Übe zu sagen: „Ich bin gut genug“ – selbst wenn es sich seltsam anfühlt\n\nDein Wert hängt nicht von Leistung oder der Meinung anderer ab. Selbstwertgefühl aufzubauen braucht Zeit – kleine Schritte führen zu großen Veränderungen."
     }
+  ]
+},
+    copingContent: {
+  title: "Bewältigung",
+  sections: [
+    {
+      heading: "📖 Was ist Bewältigung?",
+      text: "Bewältigung beschreibt, wie du mit Stress, Herausforderungen und schwierigen Gefühlen umgehst. Gute Bewältigungsstrategien sind Werkzeuge, die du nutzen kannst, wenn das Leben schwierig wird.\n\nBewältigung bedeutet nicht, schwierige Gefühle zu vermeiden, sondern mit ihnen so umzugehen, dass es dir nicht schadet. Je mehr Werkzeuge du hast, desto besser bist du gewappnet."
+    },
+    {
+      heading: "🎯 Problemorientierte Bewältigung",
+      text: "Dabei geht es darum, das Problem selbst zu lösen. Am besten geeignet, wenn du die Situation beeinflussen kannst.\n\n• Das Problem klar benennen\n• Informationen und Rat einholen\n• Einen konkreten Plan erstellen\n• Die Situation Schritt für Schritt angehen\n• Um praktische Hilfe bitten\n\nBeispiel: Wenn du wegen einer Prüfung gestresst bist, kannst du einen Lernplan erstellen, dir Hilfe bei der Lehrkraft holen oder eine Lerngruppe bilden."
+    },
+    {
+      heading: "💚 Emotionsorientierte Bewältigung",
+      text: "Dabei geht es darum, mit den Gefühlen umzugehen, wenn die Situation außerhalb deiner Kontrolle liegt.\n\n• Mit jemandem sprechen, dem du vertraust\n• Akzeptieren, was du nicht ändern kannst\n• Atemtechniken und Entspannung\n• Sinn in der Situation finden\n• Gefühle kreativ ausdrücken\n\nBeispiel: Bei Trauer oder Verlust kannst du die Situation nicht ändern, aber du kannst die Gefühle verarbeiten, indem du darüber sprichst, Tagebuch schreibst oder Unterstützung suchst."
+    },
+    {
+      heading: "✅ Gesunde Strategien",
+      text: "• Soziale Unterstützung – die Last mit anderen teilen\n• Körperliche Aktivität – Bewegung setzt Endorphine frei\n• Kreativer Ausdruck – Schreiben, Zeichnen, Musik\n• Entspannung – Atemtechniken, Meditation\n• Struktur – große Aufgaben in kleine Schritte aufteilen"
+    },
+    {
+      heading: "⚠️ Vermeide das",
+      text: "Manche Strategien fühlen sich im Moment gut an, verschlimmern aber auf Dauer die Situation:\n\n• Vermeidung – das Problem nicht angehen\n• Substanzen als Flucht\n• Rückzug von anderen Menschen\n• Übermäßige Arbeit oder Sport als Ablenkung\n\nWenn du dich darin wiedererkennst, ist es wichtig, dir Hilfe zu holen. Es gibt bessere Alternativen."
+    },
+    {
+      heading: "🌬️ Atemtechnik 4-7-8",
+      text: "Der Atem ist dein schnellster Weg zur Ruhe:\n\n1. 4 Sekunden lang durch die Nase einatmen\n2. 7 Sekunden lang die Luft anhalten\n3. 8 Sekunden lang durch den Mund ausatmen\n4. 4-mal wiederholen\n\nDas aktiviert die Entspannungsreaktion des Körpers und senkt die Stresshormone."
+    }
+  ]
+},
+    stressContent: {
+  title: "Stress",
+  sections: [
+    {
+      heading: "📖 Was ist Stress?",
+      text: "Stress ist die natürliche Reaktion des Körpers auf Anforderungen und Druck. Ein bisschen Stress kann sogar gut sein – er hilft dir, wach und fokussiert zu bleiben.\n\nProblematisch wird es, wenn der Stress zu groß wird oder zu lange anhält. Dann kann er sowohl die körperliche als auch die psychische Gesundheit beeinträchtigen."
+    },
+    {
+      heading: "⚖️ Guter vs. schlechter Stress",
+      text: "✓ Guter Stress (Eustress): Kurzfristig und bewältigbar. Gibt dir Energie und Motivation. Hilft dir, Leistung zu bringen.\n\n✗ Schlechter Stress (Distress): Lang anhaltend oder überwältigend. Raubt dir Energie. Beeinträchtigt Funktionsfähigkeit und Wohlbefinden."
+    },
+    {
+      heading: "🧠 Wie reagiert der Körper auf negativen Stress?",
+      text: "Wenn du negativen Stress erlebst, wird die \"Kampf-oder-Flucht\"-Reaktion aktiviert:\n\n• Das Herz schlägt schneller\n• Die Atmung wird schneller\n• Die Muskeln spannen sich an\n• Stresshormone werden ausgeschüttet\n\nDas war für unsere Vorfahren nützlich, die vor Raubtieren fliehen mussten. Heute wird dieselbe Reaktion durch E-Mails und Deadlines ausgelöst."
+    },
+    {
+      heading: "⚠️ Anzeichen von Stress",
+      text: "Körperlich: Kopfschmerzen, Muskelverspannungen, Schlafprobleme, Müdigkeit, Herzklopfen, Magenprobleme.\n\nPsychisch: Reizbarkeit, Konzentrationsschwierigkeiten, ständiges Grübeln, das Gefühl, die Kontrolle zu verlieren, Schwierigkeiten, Entscheidungen zu treffen."
+    },
+    {
+      heading: "💪 So gehst du mit Stress um",
+      text: "• Identifiziere deine Stressauslöser\n• Priorisiere und delegiere – du musst nicht alles allein machen\n• Mach über den Tag verteilt Pausen\n• Beweg dich – körperliche Aktivität reduziert Stresshormone\n• Sag Nein – es ist in Ordnung, Grenzen zu setzen\n• Sorge für ausreichend Schlaf (7–9 Stunden)\n\nHol dir Hilfe, wenn der Stress lange anhält oder du im Alltag deutlich schlechter funktionierst."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Achtsamkeit",
+  sections: [
+    {
+      heading: "📖 Was ist Achtsamkeit?",
+      text: "Achtsamkeit bedeutet, im gegenwärtigen Moment voll präsent zu sein – ohne das zu bewerten, was du erlebst. Es ist eine Art, mit Gedanken und Gefühlen umzugehen, die Stress reduziert und das Wohlbefinden steigert.\n\nAchtsamkeit hat ihre Wurzeln in der buddhistischen Meditation, ist heute jedoch evidenzbasiert und wird im Gesundheitswesen weltweit eingesetzt."
+    },
+    {
+      heading: "🧠 Warum Achtsamkeit wirkt",
+      text: "Forschung zeigt, dass regelmäßige Achtsamkeitspraxis:\n\n• Stress und Grübeln reduziert\n• Konzentration und Fokus verbessert\n• Das Immunsystem stärkt\n• Die Emotionsregulation verbessert\n• Besseren Schlaf fördert\n• Den Blutdruck senkt"
+    },
+    {
+      heading: "🌬️ Grundlegende Atemtechnik",
+      text: "1. Setz dich bequem hin und schließe die Augen\n2. Richte deine Aufmerksamkeit auf den Atem – spüre, wie die Luft ein- und ausströmt\n3. Wenn deine Gedanken abschweifen (und das werden sie!), bring deine Aufmerksamkeit sanft zurück zum Atem\n4. Beginne mit 5 Minuten täglich\n\nEs geht nicht darum, den Kopf von Gedanken zu leeren, sondern sie zu beobachten, ohne dich in ihnen zu verfangen."
+    },
+    {
+      heading: "👁️ 5-4-3-2-1 Erdung",
+      text: "Diese Technik bringt dich zurück ins Hier und Jetzt:\n\n• Sieh 5 Dinge um dich herum\n• Hör 4 Geräusche\n• Spüre 3 Dinge, die du berührst\n• Riech 2 Dinge (oder denk an 2 Gerüche)\n• Schmeck 1 Sache\n\nPerfekt, wenn die Gedanken kreisen oder du dich überfordert fühlst."
+    },
+    {
+      heading: "🚶 Achtsames Gehen",
+      text: "Mit voller Aufmerksamkeit gehen:\n\n• Spüre die Füße auf dem Boden\n• Nimm wahr, wie sich der Körper bewegt\n• Beobachte die Umgebung – Farben, Geräusche, Gerüche\n• Lass die Gedanken kommen und gehen\n\nDu musst nicht in Stille meditieren – Achtsamkeit kann überall praktiziert werden."
+    },
+    {
+      heading: "💡 Tipps für den Einstieg",
+      text: "• Fang klein an – 5 Minuten reichen\n• Wähle jeden Tag eine feste Zeit\n• Nutze eine App wie Headspace oder Insight Timer\n• Sei geduldig – es braucht Zeit, die Gewohnheit aufzubauen\n• Denk daran: Es gibt keine \"perfekte\" Meditation"
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Selbstfürsorge",
+  sections: [
+    {
+      heading: "📖 Was ist Selbstfürsorge?",
+      text: "Selbstfürsorge bedeutet bewusste Handlungen, die du unternimmst, um deine körperliche, mentale und emotionale Gesundheit zu schützen. Das ist nicht egoistisch – es ist notwendige Pflege.\n\nWie man im Flugzeug sagt: \"Setz zuerst deine eigene Sauerstoffmaske auf.\" Du kannst dich nicht um andere kümmern, wenn du selbst leer bist."
+    },
+    {
+      heading: "🏃 Körperliche Selbstfürsorge",
+      text: "• Ausreichend Schlaf (7–9 Stunden)\n• Regelmäßige Bewegung\n• Gesunde und abwechslungsreiche Ernährung\n• Genug Wasser trinken\n• Regelmäßige Gesundheitschecks\n• Alkohol und Koffein begrenzen\n• Zeit draußen an der frischen Luft"
+    },
+    {
+      heading: "🧠 Mentale Selbstfürsorge",
+      text: "• Grenzen bei der Arbeit setzen\n• Über den Tag verteilt Pausen machen\n• Etwas Neues lernen\n• Bildschirmzeit und soziale Medien begrenzen\n• Tagebuch schreiben\n• Achtsamkeit praktizieren\n• Zu Dingen Nein sagen, die dich auslaugen"
+    },
+    {
+      heading: "💜 Emotionale Selbstfürsorge",
+      text: "• Erlaube dir, alle Gefühle zu fühlen\n• Sprich mit jemandem, dem du vertraust\n• Grenzen in Beziehungen setzen\n• Selbstmitgefühl praktizieren\n• Dinge tun, die dir Freude bereiten\n• Menschen meiden, die dich auslaugen\n• Kleine Erfolge feiern"
+    },
+    {
+      heading: "🎯 Erstelle deinen Selbstfürsorge-Plan",
+      text: "1. Identifiziere, was dir Energie gibt\n2. Finde heraus, was dich auslaugt\n3. Plane täglich kleine Pausen ein\n4. Nimm dir wöchentlich Zeit für Hobbys\n5. Erstelle ein \"Notfall-Kit\" für schwierige Tage\n\nSelbstfürsorge muss nicht Spa und Shopping sein – es kann auch bedeuten, eine Einladung abzulehnen oder allein spazieren zu gehen."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Dankbarkeitspraxis",
+  sections: [
+    {
+      heading: "📖 Die Kraft der Dankbarkeit",
+      text: "Dankbarkeit ist mehr als nur \"Danke\" zu sagen – sie ist eine Art, die Welt zu betrachten, bei der das Gute im Fokus steht. Studien zeigen, dass eine regelmäßige Dankbarkeitspraxis:\n\n• das Glücksempfinden steigern kann\n• den Schlaf verbessern kann\n• Beziehungen stärken kann\n• Stress reduzieren kann\n• die körperliche Gesundheit verbessern kann"
+    },
+    {
+      heading: "✍️ Dankbarkeitstagebuch",
+      text: "Die einfachste Übung:\n\n1. Schreibe jeden Abend 3 Dinge auf, für die du dankbar bist\n2. Sei konkret – „die warme Tasse Kaffee heute Morgen“ statt nur „Kaffee“\n3. Sorge für Abwechslung – finde neue Dinge, die du wertschätzen kannst\n4. Beziehe sowohl große als auch kleine Dinge ein\n5. Reflektiere darüber, warum du dankbar bist"
+    },
+    {
+      heading: "💡 Weitere Möglichkeiten zum Üben",
+      text: "• Schicke jemandem eine Dankesnachricht\n• Halte inne und würdige den Moment\n• Sage laut, was du wertschätzt\n• Mache Fotos von Dingen, für die du dankbar bist\n• Teile beim Abendessen Dankbarkeit mit der Familie\n• Schreibe einen Dankesbrief (du musst ihn nicht abschicken)"
+    },
+    {
+      heading: "🧠 Warum es wirkt",
+      text: "Unser Gehirn neigt dazu, sich auf das Negative zu konzentrieren – das war fürs Überleben hilfreich. Dankbarkeit trainiert das Gehirn, das Positive wahrzunehmen.\n\nJe mehr du übst, desto leichter fällt es dir, das Gute zu sehen – selbst an schwierigen Tagen."
+    },
+    {
+      heading: "⚠️ Häufige Stolperfallen",
+      text: "• Das Gefühl, dass du \"dankbar sein musst\"\n• Dankbarkeit zu nutzen, um schwierige Gefühle zu unterdrücken\n• Dich mit anderen zu vergleichen, denen es \"schlechter geht\"\n\nBei Dankbarkeit geht es nicht darum, Probleme zu ignorieren, sondern das ganze Bild zu sehen – sowohl Herausforderungen als auch Freuden."
+    }
+  ]
+},
+    shameContent: {
+  title: "Scham",
+  sections: [
+    {
+      heading: "Was ist Scham?",
+      text: "Scham ist eine der schmerzhaftesten menschlichen Emotionen. Während Schuld sagt: \"Ich habe etwas falsch gemacht\", sagt Scham: \"Ich BIN falsch\".\n\nScham hat mit Identität zu tun – dem Gefühl, als Mensch grundlegend falsch, unwürdig oder nicht akzeptabel zu sein."
+    },
+    {
+      heading: "Der Unterschied zwischen Scham und Schuld",
+      text: "🔴 SCHULD bezieht sich auf Handlungen:\n• \"Ich habe etwas Dummes gemacht\"\n• Kann durch eine Entschuldigung wiedergutgemacht werden\n• Motiviert dazu, es besser zu machen\n\n🟤 SCHAM bezieht sich auf Identität:\n• \"Ich bin dumm\"\n• Fühlt sich an, als wäre das ganze Selbst defekt\n• Führt oft zu Rückzug"
+    },
+    {
+      heading: "Woher kommt Scham?",
+      text: "Scham entwickelt sich oft in der Kindheit durch:\n\n• Kritik und Herabsetzung\n• Emotionale Vernachlässigung\n• Mobbing durch Gleichaltrige\n• Wenn dir gesagt wird, du seist \"zu viel\" oder \"nicht genug\"\n• Traumata und Missbrauch\n• Kulturelle und religiöse Botschaften"
+    },
+    {
+      heading: "Anzeichen tiefer Scham",
+      text: "• Du fühlst dich grundlegend anders oder falsch\n• Du vermeidest Intimität aus Angst, \"entlarvt\" zu werden\n• Du kämpfst mit Perfektionismus\n• Du kritisierst dich ständig selbst\n• Du fühlst dich der Liebe nicht würdig\n• Du isolierst dich von anderen"
+    },
+    {
+      heading: "Wie Scham uns beeinflusst",
+      text: "🔹 Beziehungen: Es ist schwer, verletzlich zu sein\n🔹 Psychische Gesundheit: Verbunden mit Depressionen und Angst\n🔹 Verhalten: Perfektionismus oder Rückzug\n🔹 Selbstbild: Verstärkt das Gefühl, \"nicht gut genug\" zu sein"
+    },
+    {
+      heading: "Wie man mit Scham umgehen kann",
+      text: "1️⃣ Erkenne die Scham – Benenne das Gefühl\n2️⃣ Sprich darüber – Scham gedeiht im Verborgenen\n3️⃣ Übe Selbstmitgefühl\n4️⃣ Trenne Handlung von Identität\n5️⃣ Suche Unterstützung – Therapie kann transformierend sein"
+    },
+    {
+      heading: "Brené Browns Forschung",
+      text: "• Scham ist universell – alle empfinden sie\n• Scham gedeiht in Geheimhaltung und Schweigen\n• Empathie ist das Gegenmittel gegen Scham\n• Verletzlichkeit ist der Schlüssel zu Zugehörigkeit\n\n\"Scham kann nicht überleben, wenn man darüber spricht.\" – Brené Brown"
+    },
+    {
+      heading: "Denk daran",
+      text: "Du bist NICHT deine Scham. Das Gefühl, falsch zu sein, bedeutet nicht, dass du es tatsächlich BIST.\n\nScham ist eine erlernte Reaktion, und was erlernt ist, kann auch wieder verlernt werden. Mit Zeit und Unterstützung kann sich der Griff der Scham lösen."
+    }
+  ]
+},
   },
   fr: {
     appName: "Journal Thérapeutique",
@@ -7004,7 +7322,31 @@ export const translations = {
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Limites",
+  sections: [
+    {
+      heading: "📖 Que sont les limites ?",
+      text: "Les limites sont des lignes invisibles qui définissent où vous vous arrêtez et où les autres commencent. Elles protègent votre temps, votre énergie, vos émotions et votre bien-être.\n\nPoser des limites n’est pas égoïste — c’est nécessaire pour prendre soin de vous et entretenir des relations saines."
+    },
+    {
+      heading: "🔔 Types de limites",
+      text: "• Physiques : Espace personnel, contact, intimité\n• Émotionnelles : Ce que vous partagez, la manière dont on vous parle\n• Temporelles : Le temps que vous accordez aux autres\n• Mentales : Vos opinions et vos valeurs\n• Matérielles : Vos affaires et votre argent\n• Numériques : Disponibilité, réseaux sociaux"
+    },
+    {
+      heading: "⚠️ Signes de limites peu saines",
+      text: "• Vous dites oui alors que vous voulez dire non\n• Vous vous sentez responsable des émotions des autres\n• Vous vous sentez souvent utilisé(e)\n• Vous vous surmenez pour faire plaisir aux autres\n• Vous vous confiez trop, trop vite\n• Vous tolérez un traitement irrespectueux\n• Vous vous sentez coupable de prendre soin de vous"
+    },
+    {
+      heading: "💪 Comment poser des limites",
+      text: "1. Identifiez vos besoins et vos limites\n2. Communiquez clairement et directement\n3. Utilisez des phrases en « je » : « J’ai besoin de... »\n4. Soyez cohérent(e) — maintenez vos limites\n5. Attendez-vous à de la résistance — c’est normal\n6. N’oubliez pas : « Non » est une phrase complète\n\nExemple : « J’apprécie que tu penses à moi, mais je ne peux pas assumer davantage de tâches en ce moment. »"
+    },
+    {
+      heading: "🌱 Limites et respect de soi",
+      text: "Poser des limites dit aux autres (et à vous-même) que vous avez de la valeur. C’est un acte de respect de soi.\n\nLes personnes qui vous respectent respecteront vos limites. Celles qui ne le font pas vous montrent qui elles sont.\n\nAvec la pratique, cela devient plus facile — commencez par de petites limites et construisez à partir de là."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calmMusicForReflection: "Calm music while you reflect",
     cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
@@ -7821,7 +8163,198 @@ export const translations = {
           text: "Changer les schémas de pensée prend du temps, mais c'est possible:\n\n• Soyez patient avec vous-même\n• Célébrez les petits progrès\n• Pratiquez quotidiennement - ça devient plus facile\n• Cherchez du soutien quand vous en avez besoin\n\nChaque fois que vous choisissez une pensée plus équilibrée, vous renforcez de nouvelles connexions neuronales dans le cerveau."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Estime de soi",
+  sections: [
+    {
+      heading: "📖 Qu’est-ce que l’estime de soi ?",
+      text: "L’estime de soi concerne le ressenti profond que tu as à propos de toi-même — le fait de te sentir digne et « assez bien » en tant que personne. Ce n’est pas la même chose que la confiance en soi.\n\nLa confiance en soi concerne ce que tu PEUX faire et ce que tu maîtrises (par ex. « je suis doué(e) pour présenter »). L’estime de soi concerne qui tu ES (« j’ai de la valeur en tant qu’être humain »).\n\nTu peux avoir une grande confiance en toi au travail, mais une faible estime de toi. L’estime de soi se construit tout au long de la vie, mais l’enfance pose des bases importantes, à travers la manière dont nous avons été accueillis par nos figures d’attachement."
+    },
+    {
+      heading: "⚠️ Signes d’une faible estime de soi",
+      text: "• Autocritique constante et dialogue intérieur négatif\n• Se comparer défavorablement aux autres\n• Difficulté à accepter les compliments\n• Mettre toujours les besoins des autres avant les siens\n• Rechercher sans cesse la validation des autres\n• Difficulté à dire non et à poser des limites\n• Éviter les défis par peur d’échouer"
+    },
+    {
+      heading: "💔 Honte et estime de soi",
+      text: "La honte est étroitement liée à une faible estime de soi. Alors que la culpabilité dit « j’ai fait quelque chose de mal », la honte dit « je SUIS mauvais(e) ». La honte touche à l’identité — le sentiment d’être fondamentalement inadéquat(e).\n\nLa honte se nourrit du secret. L’antidote, c’est l’empathie : partager sa honte avec quelqu’un qui t’accueille avec compréhension en réduit le pouvoir."
+    },
+    {
+      heading: "🌱 Comment renforcer ton estime de soi",
+      text: "• Parle-toi comme tu parlerais à un(e) bon(ne) ami(e)\n• Reconnais tes réussites — même les petites\n• Pose des limites — tu as le droit de dire non\n• Apprends de tes erreurs au lieu de te juger\n• Entoure-toi de personnes qui t’encouragent\n• Entraîne-toi à dire « je suis assez bien » — même si ça te paraît étrange\n\nTa valeur ne dépend ni de tes performances ni de l’opinion des autres. Construire son estime de soi prend du temps — de petits pas mènent à de grands changements."
     }
+  ]
+},
+    copingContent: {
+  title: "Faire face",
+  sections: [
+    {
+      heading: "📖 Qu’est-ce que l’adaptation ?",
+      text: "L’adaptation, c’est la manière dont tu fais face au stress, aux défis et aux émotions difficiles. De bonnes stratégies d’adaptation sont des outils que tu peux utiliser quand la vie devient compliquée.\n\nL’adaptation ne consiste pas à éviter les émotions difficiles, mais à les gérer d’une façon qui ne te fait pas de mal. Plus tu as d’outils, mieux tu es armé(e)."
+    },
+    {
+      heading: "🎯 Adaptation centrée sur le problème",
+      text: "Il s’agit de résoudre le problème lui-même. C’est le plus utile quand tu peux agir sur la situation.\n\n• Identifier clairement le problème\n• Chercher des informations et des conseils\n• Élaborer un plan concret\n• Aborder la situation étape par étape\n• Demander une aide pratique\n\nExemple : Si tu es stressé(e) par un examen, tu peux faire un planning de révision, demander de l’aide à ton/ta professeur(e), ou former un groupe de travail."
+    },
+    {
+      heading: "💚 Adaptation centrée sur les émotions",
+      text: "Il s’agit de gérer tes émotions quand la situation est hors de ton contrôle.\n\n• Parler à quelqu’un en qui tu as confiance\n• Accepter ce que tu ne peux pas changer\n• Techniques de respiration et relaxation\n• Trouver du sens à la situation\n• Exprimer tes émotions de façon créative\n\nExemple : En cas de deuil ou de perte, tu ne peux pas changer la situation, mais tu peux traverser et travailler tes émotions en en parlant, en tenant un journal, ou en cherchant du soutien."
+    },
+    {
+      heading: "✅ Stratégies saines",
+      text: "• Soutien social - partager la charge avec les autres\n• Activité physique - le mouvement libère des endorphines\n• Expression créative - écriture, dessin, musique\n• Relaxation - techniques de respiration, méditation\n• Structure - découper les grandes tâches en petites étapes"
+    },
+    {
+      heading: "⚠️ À éviter",
+      text: "Certaines stratégies soulagent sur le moment, mais aggravent les choses à long terme :\n\n• Évitement - ne pas s’attaquer au problème\n• Les substances psychoactives comme échappatoire\n• S’isoler des autres\n• Travail ou entraînement excessifs comme distraction\n\nSi tu te reconnais là-dedans, il est important de demander de l’aide. Il existe de meilleures alternatives."
+    },
+    {
+      heading: "🌬️ Technique de respiration 4-7-8",
+      text: "La respiration est ton moyen le plus rapide de retrouver le calme :\n\n1. Inspire par le nez pendant 4 secondes\n2. Retiens ta respiration pendant 7 secondes\n3. Expire par la bouche pendant 8 secondes\n4. Répète 4 fois\n\nCela active la réponse de relaxation du corps et réduit les hormones du stress."
+    }
+  ]
+},
+    stressContent: {
+  title: "Stress",
+  sections: [
+    {
+      heading: "📖 Qu'est-ce que le stress ?",
+      text: "Le stress est la réponse naturelle du corps face aux exigences et à la pression. Un peu de stress peut même être bénéfique : il t’aide à rester vigilant·e et concentré·e.\n\nLe problème apparaît lorsque le stress devient trop intense ou dure trop longtemps. Il peut alors affecter la santé physique comme la santé mentale."
+    },
+    {
+      heading: "⚖️ Bon stress vs mauvais stress",
+      text: "✓ Bon stress (eustress) : de courte durée et gérable. Donne de l’énergie et de la motivation. Aide à être performant·e.\n\n✗ Mauvais stress (détresse) : prolongé ou écrasant. Épuise. Nuit au fonctionnement et au bien-être."
+    },
+    {
+      heading: "🧠 Quelle est la réponse du corps au stress négatif ?",
+      text: "Lorsque tu ressens un stress négatif, la réponse de « lutte ou fuite » s’active :\n\n• Le cœur bat plus vite\n• La respiration s’accélère\n• Les muscles se contractent\n• Des hormones du stress sont libérées\n\nC’était utile pour nos ancêtres, qui devaient fuir des prédateurs. Aujourd’hui, cette même réaction peut être déclenchée par des e-mails et des échéances."
+    },
+    {
+      heading: "⚠️ Signes de stress",
+      text: "Physiques : maux de tête, tensions musculaires, troubles du sommeil, fatigue, palpitations, troubles digestifs.\n\nMentaux : irritabilité, difficultés de concentration, inquiétude constante, impression de perdre le contrôle, difficulté à prendre des décisions."
+    },
+    {
+      heading: "💪 Comment gérer le stress",
+      text: "• Identifie tes facteurs de stress\n• Priorise et délègue : tu n’as pas à tout faire\n• Fais des pauses dans la journée\n• Bouge : l’activité physique réduit les hormones du stress\n• Dis non : tu as le droit de poser des limites\n• Assure-toi de dormir suffisamment (7 à 9 heures)\n\nDemande de l’aide si le stress dure longtemps ou si tu as du mal à fonctionner au quotidien."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Pleine conscience",
+  sections: [
+    {
+      heading: "📖 Qu'est-ce que la pleine conscience ?",
+      text: "La pleine conscience consiste à être pleinement présent dans l'instant — sans juger ce que vous vivez. C'est une manière d'aborder les pensées et les émotions qui réduit le stress et augmente le bien-être.\n\nIssue de la méditation bouddhiste, la pleine conscience est aujourd'hui validée scientifiquement et utilisée dans les services de santé partout dans le monde."
+    },
+    {
+      heading: "🧠 Pourquoi la pleine conscience fonctionne",
+      text: "Les recherches montrent qu'une pratique régulière de la pleine conscience :\n\n• Réduit le stress et les inquiétudes\n• Améliore la concentration et l'attention\n• Renforce le système immunitaire\n• Améliore la régulation émotionnelle\n• Favorise un meilleur sommeil\n• Fait baisser la tension artérielle"
+    },
+    {
+      heading: "🌬️ Technique de respiration de base",
+      text: "1. Asseyez-vous confortablement et fermez les yeux\n2. Portez votre attention sur la respiration — sentez l'air entrer et sortir\n3. Quand l'esprit s'égare (et c'est normal !), ramenez doucement l'attention à la respiration\n4. Commencez par 5 minutes par jour\n\nIl ne s'agit pas de vider la tête de ses pensées, mais de les observer sans se laisser happer."
+    },
+    {
+      heading: "👁️ Ancrage 5-4-3-2-1",
+      text: "Cette technique vous ramène au moment présent :\n\n• Regardez 5 choses autour de vous\n• Écoutez 4 sons\n• Sentez 3 choses que vous touchez\n• Sentez 2 odeurs (ou pensez à 2 odeurs)\n• Goûtez 1 chose\n\nParfait quand les pensées s'emballent ou que vous vous sentez submergé."
+    },
+    {
+      heading: "🚶 Marche en pleine conscience",
+      text: "Marcher avec une attention totale :\n\n• Sentez vos pieds sur le sol\n• Remarquez comment votre corps bouge\n• Observez votre environnement — couleurs, sons, odeurs\n• Laissez les pensées aller et venir\n\nVous n'avez pas besoin de méditer en silence — la pleine conscience peut se pratiquer partout."
+    },
+    {
+      heading: "💡 Conseils pour bien commencer",
+      text: "• Commencez petit — 5 minutes suffisent\n• Choisissez un moment fixe chaque jour\n• Utilisez une application comme Headspace ou Insight Timer\n• Soyez patient — il faut du temps pour installer l'habitude\n• Rappelez-vous : il n'existe pas de méditation \"parfaite\""
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Autosoins",
+  sections: [
+    {
+      heading: "📖 Que sont les autosoins ?",
+      text: "Les autosoins regroupent les actions intentionnelles que vous mettez en place pour prendre soin de votre santé physique, mentale et émotionnelle. Ce n’est pas de l’égoïsme — c’est un entretien nécessaire.\n\nComme on le dit dans l’avion : \"Mettez votre masque à oxygène avant d’aider les autres.\" Vous ne pouvez pas prendre soin des autres si vous êtes vous-même à bout."
+    },
+    {
+      heading: "🏃 Autosoins physiques",
+      text: "• Assez de sommeil (7 à 9 heures)\n• Activité physique régulière\n• Alimentation saine et variée\n• Boire suffisamment d’eau\n• Bilans de santé réguliers\n• Limiter l’alcool et la caféine\n• Passer du temps dehors à l’air frais"
+    },
+    {
+      heading: "🧠 Autosoins mentaux",
+      text: "• Fixer des limites au travail\n• Faire des pauses au fil de la journée\n• Apprendre quelque chose de nouveau\n• Limiter le temps d’écran et les réseaux sociaux\n• Tenir un journal\n• Pratiquer la pleine conscience\n• Dire non aux choses qui vous épuisent"
+    },
+    {
+      heading: "💜 Autosoins émotionnels",
+      text: "• Vous autoriser à ressentir toutes vos émotions\n• Parler à quelqu’un en qui vous avez confiance\n• Fixer des limites dans vos relations\n• Pratiquer l’autocompassion\n• Faire des choses qui vous apportent de la joie\n• Éviter les personnes qui vous épuisent\n• Célébrer les petites victoires"
+    },
+    {
+      heading: "🎯 Créez votre plan d’autosoins",
+      text: "1. Identifiez ce qui vous donne de l’énergie\n2. Repérez ce qui vous épuise\n3. Prévoyez de courtes pauses chaque jour\n4. Réservez du temps pour vos loisirs chaque semaine\n5. Préparez un \"kit d’urgence\" pour les jours difficiles\n\nLes autosoins ne se résument pas au spa et au shopping — cela peut aussi être dire non à une invitation ou aller marcher seul(e)."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Pratique de la gratitude",
+  sections: [
+    {
+      heading: "📖 Le pouvoir de la gratitude",
+      text: "La gratitude, c’est plus que dire « merci » — c’est une manière de regarder le monde en se concentrant sur ce qui va bien. Les recherches montrent qu’une pratique régulière de la gratitude peut :\n\n• Augmenter le niveau de bonheur\n• Améliorer le sommeil\n• Renforcer les relations\n• Réduire le stress\n• Améliorer la santé physique"
+    },
+    {
+      heading: "✍️ Journal de gratitude",
+      text: "La pratique la plus simple :\n\n1. Chaque soir, note 3 choses pour lesquelles tu éprouves de la gratitude\n2. Sois précise — « la tasse de café chaud de ce matin » plutôt que simplement « le café »\n3. Varie — trouve de nouvelles choses à apprécier\n4. Inclue aussi bien les grandes que les petites choses\n5. Réfléchis à la raison pour laquelle tu es reconnaissante"
+    },
+    {
+      heading: "💡 D’autres façons de pratiquer",
+      text: "• Envoie un message de remerciement à quelqu’un\n• Fais une pause et savoure l’instant\n• Dis à voix haute ce que tu apprécies\n• Prends des photos de ce pour quoi tu es reconnaissant(e)\n• Partagez votre gratitude en famille au dîner\n• Écris une lettre de remerciement (tu n’es pas obligé(e) de l’envoyer)"
+    },
+    {
+      heading: "🧠 Pourquoi ça marche",
+      text: "Notre cerveau a tendance à se focaliser sur le négatif — c’était utile à la survie. La gratitude entraîne le cerveau à remarquer le positif.\n\nPlus tu pratiques, plus il devient facile de voir ce qui va bien — même les jours difficiles."
+    },
+    {
+      heading: "⚠️ Pièges fréquents",
+      text: "• Avoir l’impression que tu « dois » être reconnaissant(e)\n• Utiliser la gratitude pour étouffer des émotions difficiles\n• Te comparer à d’autres qui « ont pire »\n\nLa gratitude ne consiste pas à ignorer les problèmes, mais à voir l’ensemble du tableau — à la fois les défis et les joies."
+    }
+  ]
+},
+    shameContent: {
+  title: "La honte",
+  sections: [
+    {
+      heading: "Qu’est-ce que la honte ?",
+      text: "La honte est l’une des émotions humaines les plus douloureuses. Alors que la culpabilité dit « j’ai fait quelque chose de mal », la honte dit « je SUIS mauvais(e) ».\n\nLa honte touche à l’identité : le sentiment d’être fondamentalement défectueux(se), indigne ou inacceptable en tant qu’être humain."
+    },
+    {
+      heading: "La différence entre honte et culpabilité",
+      text: "🔴 La CULPABILITÉ concerne l’action :\n• « J’ai fait quelque chose de stupide »\n• Peut être réparée par des excuses\n• Motive à faire mieux\n\n🟤 La HONTE concerne l’identité :\n• « Je suis stupide »\n• Donne l’impression que tout le soi est défectueux\n• Conduit souvent au retrait"
+    },
+    {
+      heading: "D’où vient la honte ?",
+      text: "La honte se développe souvent dans l’enfance à travers :\n\n• La critique et la dévalorisation\n• La négligence émotionnelle\n• Le harcèlement par les pairs\n• Le fait d’entendre que tu es « trop » ou « pas assez »\n• Les traumatismes et les abus\n• Des messages culturels et religieux"
+    },
+    {
+      heading: "Signes de honte profonde",
+      text: "• Tu te sens fondamentalement différent(e) ou « pas comme il faut »\n• Tu évites l’intimité par peur d’être « démasqué(e) »\n• Tu luttes avec le perfectionnisme\n• Tu te critiques constamment\n• Tu te sens indigne d’amour\n• Tu t’isoles des autres"
+    },
+    {
+      heading: "Comment la honte nous affecte",
+      text: "🔹 Relations : difficile d’être vulnérable\n🔹 Santé mentale : associée à la dépression et à l’anxiété\n🔹 Comportements : perfectionnisme ou retrait\n🔹 Image de soi : renforce le sentiment de « ne pas être assez bien »"
+    },
+    {
+      heading: "Comment faire face à la honte",
+      text: "1️⃣ Reconnais la honte — nomme l’émotion\n2️⃣ Parle-en — la honte prospère dans le secret\n3️⃣ Pratique l’autocompassion\n4️⃣ Distingue l’action de l’identité\n5️⃣ Cherche du soutien — la thérapie peut être transformatrice"
+    },
+    {
+      heading: "Les recherches de Brené Brown",
+      text: "• La honte est universelle — tout le monde la ressent\n• La honte prospère dans le secret et le silence\n• L’empathie est l’antidote à la honte\n• La vulnérabilité est la clé du sentiment d’appartenance\n\n« La honte ne peut pas survivre au fait d’être mise en mots. » — Brené Brown"
+    },
+    {
+      heading: "Souviens-toi de ceci",
+      text: "Tu n’es PAS ta honte. Ressentir que tu es « pas comme il faut » ne signifie pas que tu l’es réellement.\n\nLa honte est une réponse apprise, et ce qui est appris peut se désapprendre. Avec du temps et du soutien, l’emprise de la honte peut se relâcher."
+    }
+  ]
+},
   },
   es: {
     appName: "Diario Terapéutico",
@@ -8841,7 +9374,31 @@ export const translations = {
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Límites",
+  sections: [
+    {
+      heading: "📖 ¿Qué son los límites?",
+      text: "Los límites son las líneas invisibles que definen dónde terminas tú y dónde empiezan los demás. Protegen tu tiempo, tu energía, tus emociones y tu bienestar.\n\nPoner límites no es egoísta: es necesario para cuidarte y tener relaciones saludables."
+    },
+    {
+      heading: "🔔 Tipos de límites",
+      text: "• Físicos: Espacio personal, contacto físico, privacidad\n• Emocionales: Lo que compartes, cómo te habla la gente\n• Tiempo: Cuánto tiempo dedicas a los demás\n• Mentales: Tus opiniones y valores\n• Materiales: Tus cosas y tu dinero\n• Digitales: Disponibilidad, redes sociales"
+    },
+    {
+      heading: "⚠️ Señales de límites poco saludables",
+      text: "• Dices que sí cuando quieres decir que no\n• Te responsabilizas de las emociones de los demás\n• A menudo sientes que se aprovechan de ti\n• Te exiges de más para complacer a los demás\n• Compartes demasiado, demasiado pronto\n• Toleras un trato irrespetuoso\n• Te sientes culpable por cuidarte"
+    },
+    {
+      heading: "💪 Cómo poner límites",
+      text: "1. Reconoce tus propias necesidades y límites\n2. Comunica de forma clara y directa\n3. Usa frases en primera persona: \"Necesito...\"\n4. Sé constante: mantén tus límites\n5. Espera resistencia: es normal\n6. Recuerda: \"No\" es una frase completa\n\nEjemplo: \"Agradezco que pienses en mí, pero ahora no puedo asumir más tareas.\""
+    },
+    {
+      heading: "🌱 Límites y autorrespeto",
+      text: "Poner límites les dice a los demás (y a ti) que tienes valor. Es un acto de autorrespeto.\n\nLas personas que te respetan respetarán tus límites. Quienes no lo hacen te muestran quiénes son.\n\nSe vuelve más fácil con la práctica: empieza con límites pequeños y construye a partir de ahí."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calmMusicForReflection: "Calm music while you reflect",
     cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
@@ -9692,7 +10249,198 @@ export const translations = {
           text: "Cambiar patrones de pensamiento toma tiempo, pero es posible:\n\n• Sé paciente contigo mismo\n• Celebra los pequeños progresos\n• Practica diariamente - se vuelve más fácil\n• Busca apoyo cuando lo necesites\n\nCada vez que eliges un pensamiento más equilibrado, fortaleces nuevas conexiones neuronales en el cerebro."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Autoestima",
+  sections: [
+    {
+      heading: "📖 ¿Qué es la autoestima?",
+      text: "La autoestima tiene que ver con la sensación básica que tienes sobre ti mismo/a: si te sientes valioso/a y suficientemente bueno/a como persona. No es lo mismo que la confianza en uno mismo.\n\nLa confianza en uno mismo tiene que ver con lo que PUEDES hacer y dominas (p. ej., \"se me da bien presentar\"). La autoestima tiene que ver con quién ERES (\"valgo como persona\").\n\nPuedes tener mucha confianza en el trabajo, pero baja autoestima. La autoestima se desarrolla a lo largo de toda la vida, pero la infancia sienta una base importante a través de cómo nos trataron nuestros cuidadores."
+    },
+    {
+      heading: "⚠️ Señales de baja autoestima",
+      text: "• Autocrítica constante y diálogo interno negativo\n• Se compara negativamente con los demás\n• Dificultad para aceptar cumplidos\n• Pone siempre las necesidades de los demás por delante de las propias\n• Busca continuamente la validación de los demás\n• Dificultad para decir que no y poner límites\n• Evita los retos por miedo a fracasar"
+    },
+    {
+      heading: "💔 Vergüenza y autoestima",
+      text: "La vergüenza está estrechamente vinculada a la baja autoestima. Mientras la culpa dice \"hice algo mal\", la vergüenza dice \"yo ESTOY mal\". La vergüenza tiene que ver con la identidad: la sensación de estar fundamentalmente mal.\n\nLa vergüenza prospera en el secreto. El antídoto es la empatía: compartir la vergüenza con alguien que te reciba con comprensión reduce su poder."
+    },
+    {
+      heading: "🌱 Cómo fortalecer la autoestima",
+      text: "• Háblate como le hablarías a un buen amigo\n• Reconoce tus logros, incluso los pequeños\n• Pon límites: está bien decir que no\n• Aprende de los errores en lugar de juzgarte\n• Rodéate de personas que te animen\n• Practica decir \"soy suficiente\" incluso cuando se sienta raro\n\nTu valor no depende de los logros ni de la opinión de los demás. Fortalecer la autoestima lleva tiempo: los pequeños pasos conducen a grandes cambios."
     }
+  ]
+},
+    copingContent: {
+  title: "Afrontamiento",
+  sections: [
+    {
+      heading: "📖 ¿Qué es el afrontamiento?",
+      text: "El afrontamiento se refiere a cómo gestionas el estrés, los desafíos y las emociones difíciles. Las buenas estrategias de afrontamiento son herramientas que puedes usar cuando la vida se pone cuesta arriba.\n\nAfrontar no significa evitar las emociones difíciles, sino manejarlas de una forma que no te haga daño. Cuantas más herramientas tengas, mejor preparado/a estarás."
+    },
+    {
+      heading: "🎯 Afrontamiento centrado en el problema",
+      text: "Consiste en resolver el problema en sí. Es más útil cuando puedes influir en la situación.\n\n• Identificar el problema con claridad\n• Buscar información y consejo\n• Hacer un plan concreto\n• Abordar la situación paso a paso\n• Pedir ayuda práctica\n\nEjemplo: Si estás estresado/a por un examen, puedes hacer un plan de estudio, pedir ayuda al profesor o formar un grupo de estudio."
+    },
+    {
+      heading: "💚 Afrontamiento centrado en las emociones",
+      text: "Consiste en gestionar las emociones cuando la situación está fuera de tu control.\n\n• Hablar con alguien de confianza\n• Aceptar lo que no puedes cambiar\n• Técnicas de respiración y relajación\n• Encontrar sentido a la situación\n• Expresar las emociones de forma creativa\n\nEjemplo: Ante un duelo o una pérdida no puedes cambiar la situación, pero sí puedes procesar las emociones hablando de ello, escribiendo un diario o buscando apoyo."
+    },
+    {
+      heading: "✅ Estrategias saludables",
+      text: "• Apoyo social: comparte la carga con otras personas\n• Actividad física: el movimiento libera endorfinas\n• Expresión creativa: escritura, dibujo, música\n• Relajación: técnicas de respiración, meditación\n• Estructura: divide las tareas grandes en pasos pequeños"
+    },
+    {
+      heading: "⚠️ Evita esto",
+      text: "Algunas estrategias se sienten bien en el momento, pero empeoran las cosas con el tiempo:\n\n• Evitación: no afrontar el problema\n• Sustancias como vía de escape\n• Aislarse de otras personas\n• Trabajar o entrenar en exceso como distracción\n\nSi te identificas con esto, es importante buscar ayuda. Hay alternativas mejores."
+    },
+    {
+      heading: "🌬️ Técnica de respiración 4-7-8",
+      text: "La respiración es tu vía más rápida hacia la calma:\n\n1. Inhala por la nariz durante 4 segundos\n2. Mantén la respiración durante 7 segundos\n3. Exhala por la boca durante 8 segundos\n4. Repite 4 veces\n\nEsto activa la respuesta de relajación del cuerpo y reduce las hormonas del estrés."
+    }
+  ]
+},
+    stressContent: {
+  title: "Estrés",
+  sections: [
+    {
+      heading: "📖 ¿Qué es el estrés?",
+      text: "El estrés es la respuesta natural del cuerpo ante demandas y presión. Un poco de estrés puede ser beneficioso: te ayuda a estar alerta y concentrado.\n\nEl problema aparece cuando el estrés es demasiado intenso o se prolonga en el tiempo. Entonces puede afectar tanto a la salud física como a la mental."
+    },
+    {
+      heading: "⚖️ Estrés bueno vs. estrés malo",
+      text: "✓ Estrés bueno (eustrés): A corto plazo y manejable. Te da energía y motivación. Te ayuda a rendir.\n\n✗ Estrés malo (distrés): Prolongado o abrumador. Te agota la energía. Dificulta el funcionamiento y el bienestar."
+    },
+    {
+      heading: "🧠 ¿Cuál es la respuesta del cuerpo ante el estrés negativo?",
+      text: "Cuando experimentas estrés negativo, se activa la respuesta de \"lucha o huida\":\n\n• El corazón late más rápido\n• La respiración se acelera\n• Los músculos se tensan\n• Se liberan hormonas del estrés\n\nEsto fue útil para nuestros antepasados, que tenían que escapar de depredadores. Hoy en día, la misma respuesta se activa con correos electrónicos y fechas límite."
+    },
+    {
+      heading: "⚠️ Señales de estrés",
+      text: "Físicas: Dolor de cabeza, tensión muscular, problemas de sueño, cansancio, palpitaciones, problemas estomacales.\n\nMentales: Irritabilidad, dificultades de concentración, preocupación constante, sensación de perder el control, dificultad para tomar decisiones."
+    },
+    {
+      heading: "💪 Cómo manejar el estrés",
+      text: "• Identifica tus factores de estrés\n• Prioriza y delega: no tienes que hacerlo todo\n• Haz pausas a lo largo del día\n• Muévete: la actividad física reduce las hormonas del estrés\n• Di que no: es válido poner límites\n• Asegúrate de dormir lo suficiente (7-9 horas)\n\nBusca ayuda si el estrés dura mucho tiempo o si te cuesta funcionar en la vida diaria."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Mindfulness",
+  sections: [
+    {
+      heading: "📖 ¿Qué es el mindfulness?",
+      text: "El mindfulness consiste en estar plenamente presente en el momento, sin juzgar lo que estás experimentando. Es una forma de relacionarte con los pensamientos y las emociones que reduce el estrés y aumenta el bienestar.\n\nEl mindfulness proviene de la meditación budista, pero hoy cuenta con respaldo científico y se utiliza en los sistemas de salud de todo el mundo."
+    },
+    {
+      heading: "🧠 Por qué el mindfulness funciona",
+      text: "Las investigaciones muestran que la práctica regular de mindfulness:\n\n• Reduce el estrés y la preocupación\n• Mejora la concentración y el enfoque\n• Fortalece el sistema inmunitario\n• Aumenta la regulación emocional\n• Favorece un mejor sueño\n• Reduce la presión arterial"
+    },
+    {
+      heading: "🌬️ Técnica básica de respiración",
+      text: "1. Siéntate cómodamente y cierra los ojos\n2. Concéntrate en la respiración: siente el aire entrar y salir\n3. Cuando la mente divague (¡y lo hará!), lleva la atención suavemente de vuelta a la respiración\n4. Empieza con 5 minutos al día\n\nNo se trata de vaciar la mente de pensamientos, sino de observarlos sin quedar atrapado en ellos."
+    },
+    {
+      heading: "👁️ Anclaje 5-4-3-2-1",
+      text: "Esta técnica te devuelve al presente:\n\n• Mira 5 cosas a tu alrededor\n• Escucha 4 sonidos\n• Siente 3 cosas que estás tocando\n• Huele 2 cosas (o piensa en 2 olores)\n• Saborea 1 cosa\n\nPerfecta cuando los pensamientos se aceleran o te sientes abrumado."
+    },
+    {
+      heading: "🚶 Caminata consciente",
+      text: "Caminar con plena atención:\n\n• Siente los pies sobre el suelo\n• Observa cómo se mueve el cuerpo\n• Observa el entorno: colores, sonidos, olores\n• Deja que los pensamientos vengan y se vayan\n\nNo necesitas meditar en silencio: el mindfulness puede practicarse en cualquier lugar."
+    },
+    {
+      heading: "💡 Consejos para empezar",
+      text: "• Empieza poco a poco: 5 minutos son suficientes\n• Elige una hora fija cada día\n• Usa una app como Headspace o Insight Timer\n• Ten paciencia: lleva tiempo crear el hábito\n• Recuerda: no existe una meditación \"perfecta\""
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Autocuidado",
+  sections: [
+    {
+      heading: "📖 ¿Qué es el autocuidado?",
+      text: "El autocuidado consiste en acciones conscientes que haces para cuidar tu salud física, mental y emocional. No es egoísmo: es un mantenimiento necesario.\n\nComo dicen en el avión: \"Ponte primero tu propia mascarilla de oxígeno.\" No puedes cuidar de los demás si tú estás vacío/a."
+    },
+    {
+      heading: "🏃 Autocuidado físico",
+      text: "• Dormir lo suficiente (7-9 horas)\n• Actividad física regular\n• Alimentación saludable y variada\n• Beber suficiente agua\n• Revisiones médicas periódicas\n• Limitar el alcohol y la cafeína\n• Pasar tiempo al aire libre y respirar aire fresco"
+    },
+    {
+      heading: "🧠 Autocuidado mental",
+      text: "• Poner límites al trabajo\n• Hacer pausas durante el día\n• Aprender algo nuevo\n• Limitar el tiempo de pantalla y las redes sociales\n• Escribir un diario\n• Practicar mindfulness\n• Decir que no a cosas que te drenan"
+    },
+    {
+      heading: "💜 Autocuidado emocional",
+      text: "• Permitirte sentir todas las emociones\n• Hablar con alguien en quien confías\n• Poner límites en las relaciones\n• Practicar la autocompasión\n• Hacer cosas que te den alegría\n• Evitar a personas que te drenan\n• Celebrar los pequeños logros"
+    },
+    {
+      heading: "🎯 Crea tu plan de autocuidado",
+      text: "1. Identifica qué te da energía\n2. Averigua qué te drena\n3. Planifica pequeñas pausas a diario\n4. Reserva tiempo para tus hobbies cada semana\n5. Prepara un \"kit de emergencia\" para los días difíciles\n\nEl autocuidado no tiene por qué ser spa y compras: puede ser decir que no a una invitación o salir a caminar a solas."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Práctica de gratitud",
+  sections: [
+    {
+      heading: "📖 El poder de la gratitud",
+      text: "La gratitud es más que decir \"gracias\": es una manera de mirar el mundo que pone el foco en lo bueno. La investigación muestra que una práctica regular de gratitud puede:\n\n• Aumentar el nivel de felicidad\n• Mejorar el sueño\n• Fortalecer las relaciones\n• Reducir el estrés\n• Mejorar la salud física"
+    },
+    {
+      heading: "✍️ Diario de gratitud",
+      text: "La práctica más sencilla:\n\n1. Cada noche, anota 3 cosas por las que te sientas agradecida\n2. Sé específica: \"la taza de café caliente de esta mañana\" en lugar de solo \"café\"\n3. Varía: encuentra cosas nuevas que valorar\n4. Incluye tanto cosas grandes como pequeñas\n5. Reflexiona sobre por qué te sientes agradecida"
+    },
+    {
+      heading: "💡 Otras formas de practicar",
+      text: "• Envía un mensaje de agradecimiento a alguien\n• Haz una pausa y aprecia el momento\n• Di en voz alta lo que valoras\n• Toma fotos de cosas por las que te sientas agradecida\n• Comparte gratitud con la familia durante la cena\n• Escribe una carta de agradecimiento (no hace falta que la envíes)"
+    },
+    {
+      heading: "🧠 Por qué funciona",
+      text: "Nuestro cerebro tiende a centrarse en lo negativo; eso fue útil para la supervivencia. La gratitud entrena al cerebro para fijarse en lo positivo.\n\nCuanto más practiques, más fácil te resultará ver lo bueno, incluso en días difíciles."
+    },
+    {
+      heading: "⚠️ Trampas comunes",
+      text: "• Sentir que \"debes\" estar agradecida\n• Usar la gratitud para reprimir emociones difíciles\n• Compararte con otras personas que \"lo tienen peor\"\n\nLa gratitud no consiste en ignorar los problemas, sino en ver el panorama completo: tanto los retos como las alegrías."
+    }
+  ]
+},
+    shameContent: {
+  title: "Vergüenza",
+  sections: [
+    {
+      heading: "¿Qué es la vergüenza?",
+      text: "La vergüenza es una de las emociones humanas más dolorosas. Mientras la culpa dice \"hice algo mal\", la vergüenza dice \"yo SOY malo\".\n\nLa vergüenza tiene que ver con la identidad: la sensación de ser fundamentalmente defectuoso, indigno o inaceptable como persona."
+    },
+    {
+      heading: "La diferencia entre vergüenza y culpa",
+      text: "🔴 LA CULPA se relaciona con la conducta:\n• \"Hice algo tonto\"\n• Puede repararse pidiendo disculpas\n• Motiva a hacerlo mejor\n\n🟤 LA VERGÜENZA se relaciona con la identidad:\n• \"Soy tonto\"\n• Se siente como si todo el yo estuviera defectuoso\n• A menudo conduce al retraimiento"
+    },
+    {
+      heading: "¿De dónde viene la vergüenza?",
+      text: "La vergüenza suele desarrollarse en la infancia a través de:\n\n• Críticas y humillaciones\n• Negligencia emocional\n• Acoso por parte de los iguales\n• Que te digan que eres \"demasiado\" o \"insuficiente\"\n• Traumas y abusos\n• Mensajes culturales y religiosos"
+    },
+    {
+      heading: "Señales de vergüenza profunda",
+      text: "• Te sientes fundamentalmente diferente o defectuoso\n• Evitas la intimidad por miedo a que te \"descubran\"\n• Luchas con el perfeccionismo\n• Te criticas constantemente\n• Te sientes indigno de amor\n• Te aíslas de los demás"
+    },
+    {
+      heading: "Cómo nos afecta la vergüenza",
+      text: "🔹 Relaciones: Dificultad para ser vulnerable\n🔹 Salud mental: Se asocia con la depresión y la ansiedad\n🔹 Conducta: Perfeccionismo o retraimiento\n🔹 Autoimagen: Refuerza la sensación de \"no ser suficiente\""
+    },
+    {
+      heading: "Cómo manejar la vergüenza",
+      text: "1️⃣ Reconoce la vergüenza: ponle nombre a la emoción\n2️⃣ Habla de ello: la vergüenza prospera en el secreto\n3️⃣ Practica la autocompasión\n4️⃣ Separa la conducta de la identidad\n5️⃣ Busca apoyo: la terapia puede ser transformadora"
+    },
+    {
+      heading: "La investigación de Brené Brown",
+      text: "• La vergüenza es universal: todo el mundo la siente\n• La vergüenza prospera en el secreto y el silencio\n• La empatía es el antídoto contra la vergüenza\n• La vulnerabilidad es la clave de la pertenencia\n\n\"La vergüenza no puede sobrevivir a que se hable de ella.\" - Brené Brown"
+    },
+    {
+      heading: "Recuerda esto",
+      text: "Tú NO eres tu vergüenza. Sentir que eres defectuoso no significa que realmente LO SEAS.\n\nLa vergüenza es una respuesta aprendida, y lo que se aprende se puede desaprender. Con tiempo y apoyo, el agarre de la vergüenza puede aflojar."
+    }
+  ]
+},
   },
   ru: {
     appName: "Терапевтический дневник",
@@ -10704,7 +11452,31 @@ export const translations = {
     biometricLoginFailed: "Ошибка биометрического входа",
     birds: "Птицы",
     boundaries: "Границы",
-    boundariesContent: "Границы",
+    boundariesContent: {
+  title: "Границы",
+  sections: [
+    {
+      heading: "📖 Что такое границы?",
+      text: "Границы — это невидимые линии, которые определяют, где заканчиваетесь вы и начинаются другие. Они защищают ваше время, энергию, чувства и благополучие.\n\nУстанавливать границы — не эгоизм, а необходимость, чтобы заботиться о себе и строить здоровые отношения."
+    },
+    {
+      heading: "🔔 Виды границ",
+      text: "• Физические: личное пространство, прикосновения, приватность\n• Эмоциональные: чем вы делитесь, как с вами разговаривают\n• Временные: сколько времени вы отдаёте другим\n• Ментальные: ваши мнения и ценности\n• Материальные: ваши вещи и деньги\n• Цифровые: доступность, социальные сети"
+    },
+    {
+      heading: "⚠️ Признаки слабых границ",
+      text: "• Вы говорите «да», когда хотите сказать «нет»\n• Вы берёте на себя ответственность за чужие чувства\n• Вы часто чувствуете, что вами пользуются\n• Вы перерабатываете, чтобы угодить другим\n• Вы слишком быстро раскрываете слишком много личного\n• Вы терпите неуважительное отношение\n• Вы чувствуете вину за заботу о себе"
+    },
+    {
+      heading: "💪 Как устанавливать границы",
+      text: "1. Осознайте свои потребности и пределы\n2. Говорите ясно и прямо\n3. Используйте «я»-высказывания: «Мне нужно…»\n4. Будьте последовательны — держитесь своих границ\n5. Ожидайте сопротивления — это нормально\n6. Помните: «Нет» — это полноценный ответ\n\nПример: «Я ценю, что вы обо мне подумали, но сейчас я не могу брать на себя больше задач»."
+    },
+    {
+      heading: "🌱 Границы и самоуважение",
+      text: "Устанавливая границы, вы сообщаете другим (и себе), что вы ценны. Это акт самоуважения.\n\nЛюди, которые вас уважают, будут уважать и ваши границы. Те, кто этого не делает, показывают вам, кто они.\n\nС практикой становится легче — начните с небольших границ и постепенно расширяйте их."
+    }
+  ]
+},
     burnout: "Выгорание",
     calmMusicForReflection: "Спокойная музыка для размышлений",
     cameraPermissionDenied: "Доступ к камере запрещён. Перейдите в настройки для включения.",
@@ -11563,7 +12335,198 @@ export const translations = {
           text: "Изменение паттернов мышления требует времени, но это возможно:\n\n• Будьте терпеливы к себе\n• Празднуйте маленькие успехи\n• Практикуйте ежедневно — это становится легче\n• Ищите поддержку, когда она нужна\n\nКаждый раз, когда вы выбираете более сбалансированную мысль, вы укрепляете новые нейронные связи в мозге."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Самооценка",
+  sections: [
+    {
+      heading: "📖 Что такое самооценка?",
+      text: "Самооценка — это базовое ощущение по отношению к себе: чувствуете ли вы, что вы ценны и достаточно хороши как человек. Это не то же самое, что уверенность в себе.\n\nУверенность в себе связана с тем, что вы МОЖЕТЕ и с чем справляетесь (например: «я хорошо выступаю с презентациями»). Самооценка связана с тем, кто вы ЕСТЬ («я чего-то стою как человек»).\n\nМожно быть очень уверенным в себе на работе, но при этом иметь низкую самооценку. Самооценка формируется на протяжении всей жизни, но детство закладывает важный фундамент — через то, как с нами обращались значимые взрослые."
+    },
+    {
+      heading: "⚠️ Признаки низкой самооценки",
+      text: "• Постоянная самокритика и негативный внутренний диалог\n• Негативно сравнивает себя с другими\n• Трудно принимать комплименты\n• Всегда ставит потребности других выше своих\n• Постоянно ищет подтверждения со стороны\n• Трудно говорить «нет» и выстраивать границы\n• Избегает вызовов из страха потерпеть неудачу"
+    },
+    {
+      heading: "💔 Стыд и самооценка",
+      text: "Стыд тесно связан с низкой самооценкой. Если вина говорит: «я сделал что-то не так», то стыд говорит: «со мной что-то не так». Стыд относится к идентичности — это чувство, что ты в своей основе неправильный.\n\nСтыд питается тайной. Противоядие — эмпатия: когда вы делитесь стыдом с тем, кто относится к вам с пониманием, его власть ослабевает."
+    },
+    {
+      heading: "🌱 Как укреплять самооценку",
+      text: "• Разговаривайте с собой так, как разговаривали бы с хорошим другом\n• Признавайте достижения — даже самые маленькие\n• Устанавливайте границы — вы имеете право говорить «нет»\n• Учитесь на ошибках вместо того, чтобы осуждать себя\n• Окружайте себя людьми, которые вас поддерживают\n• Тренируйтесь говорить: «я достаточно хорош(а)» — даже если это кажется странным\n\nВаша ценность не зависит от достижений или чужого мнения. Укрепление самооценки требует времени — маленькие шаги приводят к большим изменениям."
     }
+  ]
+},
+    copingContent: {
+  title: "Совладание",
+  sections: [
+    {
+      heading: "📖 Что такое совладание?",
+      text: "Совладание — это то, как вы справляетесь со стрессом, трудностями и тяжёлыми чувствами. Эффективные стратегии совладания — это инструменты, которые можно использовать, когда жизнь становится сложной.\n\nСовладание — не про то, чтобы избегать неприятных чувств, а про то, чтобы обходиться с ними так, чтобы это не причиняло вам вреда. Чем больше у вас инструментов, тем лучше вы подготовлены."
+    },
+    {
+      heading: "🎯 Проблемно-ориентированное совладание",
+      text: "Речь о том, чтобы решать саму проблему. Лучше всего подходит, когда вы можете повлиять на ситуацию.\n\n• Чётко определить проблему\n• Искать информацию и советы\n• Составить конкретный план\n• Действовать шаг за шагом\n• Попросить практической помощи\n\nПример: Если вы переживаете из-за экзамена, можно составить план подготовки, обратиться за помощью к преподавателю или организовать учебную группу."
+    },
+    {
+      heading: "💚 Эмоционально-ориентированное совладание",
+      text: "Речь о том, чтобы справляться с чувствами, когда ситуация вне вашего контроля.\n\n• Поговорить с тем, кому вы доверяете\n• Принять то, что вы не можете изменить\n• Дыхательные техники и расслабление\n• Найти смысл в происходящем\n• Творчески выражать чувства\n\nПример: При горе или утрате вы не можете изменить ситуацию, но можете проживать и перерабатывать чувства — разговаривая об этом, ведя дневник или обращаясь за поддержкой."
+    },
+    {
+      heading: "✅ Здоровые стратегии",
+      text: "• Социальная поддержка — разделите нагрузку с другими\n• Физическая активность — движение способствует выработке эндорфинов\n• Творческое самовыражение — письмо, рисование, музыка\n• Расслабление — дыхательные техники, медитация\n• Структура — разбивайте большие задачи на маленькие шаги"
+    },
+    {
+      heading: "⚠️ Чего стоит избегать",
+      text: "Некоторые стратегии кажутся хорошими в моменте, но со временем только ухудшают ситуацию:\n\n• Избегание — не браться за решение проблемы\n• Употребление психоактивных веществ как способ бегства\n• Изоляция от других людей\n• Чрезмерная работа или тренировки как отвлечение\n\nЕсли вы узнаёте себя в этом, важно обратиться за помощью. Есть более безопасные и эффективные варианты."
+    },
+    {
+      heading: "🌬️ Дыхательная техника 4-7-8",
+      text: "Дыхание — ваш самый быстрый путь к спокойствию:\n\n1. Вдохните через нос в течение 4 секунд\n2. Задержите дыхание на 7 секунд\n3. Выдохните через рот в течение 8 секунд\n4. Повторите 4 раза\n\nЭто запускает в организме реакцию расслабления и снижает уровень гормонов стресса."
+    }
+  ]
+},
+    stressContent: {
+  title: "Стресс",
+  sections: [
+    {
+      heading: "📖 Что такое стресс?",
+      text: "Стресс — это естественная реакция организма на требования и давление. Небольшой стресс действительно может быть полезен — он помогает быть собраннее и лучше концентрироваться.\n\nПроблемы начинаются, когда стресса становится слишком много или он длится слишком долго. Тогда он может повлиять и на физическое, и на психическое здоровье."
+    },
+    {
+      heading: "⚖️ Хороший и плохой стресс",
+      text: "✓ Хороший стресс (эустресс): кратковременный и посильный. Даёт энергию и мотивацию. Помогает показывать результат.\n\n✗ Плохой стресс (дистресс): длительный или чрезмерный. Истощает. Снижает работоспособность и ухудшает самочувствие."
+    },
+    {
+      heading: "🧠 Как организм реагирует на негативный стресс?",
+      text: "Когда вы сталкиваетесь с негативным стрессом, включается реакция «бей или беги»:\n\n• Сердце бьётся быстрее\n• Дыхание учащается\n• Мышцы напрягаются\n• Вырабатываются гормоны стресса\n\nЭто было полезно нашим предкам, которым нужно было спасаться от хищников. Сегодня та же реакция запускается из‑за писем на почте и дедлайнов."
+    },
+    {
+      heading: "⚠️ Признаки стресса",
+      text: "Физические: головная боль, мышечное напряжение, проблемы со сном, усталость, учащённое сердцебиение, проблемы с желудком.\n\nПсихические: раздражительность, трудности с концентрацией, постоянное беспокойство, ощущение потери контроля, сложности с принятием решений."
+    },
+    {
+      heading: "💪 Как справляться со стрессом",
+      text: "• Определите свои стрессоры\n• Расставляйте приоритеты и делегируйте — вам не обязательно делать всё\n• Делайте перерывы в течение дня\n• Двигайтесь — физическая активность снижает уровень гормонов стресса\n• Говорите «нет» — вы вправе устанавливать границы\n• Следите за сном (7–9 часов)\n\nОбратитесь за помощью, если стресс длится долго или вам трудно нормально функционировать в повседневной жизни."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Осознанность",
+  sections: [
+    {
+      heading: "📖 Что такое осознанность?",
+      text: "Осознанность — это умение полностью присутствовать в текущем моменте, не оценивая то, что вы переживаете. Это способ относиться к мыслям и чувствам так, чтобы снижать стресс и повышать уровень благополучия.\n\nОсознанность берёт начало в буддийской медитации, но сегодня она имеет доказательную базу и используется в здравоохранении по всему миру."
+    },
+    {
+      heading: "🧠 Почему осознанность работает",
+      text: "Исследования показывают, что регулярная практика осознанности:\n\n• Снижает стресс и тревожные мысли\n• Улучшает концентрацию и фокус\n• Укрепляет иммунную систему\n• Повышает эмоциональную регуляцию\n• Способствует более качественному сну\n• Снижает артериальное давление"
+    },
+    {
+      heading: "🌬️ Базовая техника дыхания",
+      text: "1. Сядьте удобно и закройте глаза\n2. Сфокусируйтесь на дыхании — почувствуйте, как воздух входит и выходит\n3. Когда мысли начинают блуждать (а это будет!), мягко верните внимание к дыханию\n4. Начните с 5 минут в день\n\nСмысл не в том, чтобы очистить голову от мыслей, а в том, чтобы наблюдать их, не вовлекаясь."
+    },
+    {
+      heading: "👁️ Заземление 5-4-3-2-1",
+      text: "Эта техника возвращает вас в настоящий момент:\n\n• Назовите 5 вещей вокруг себя\n• Услышьте 4 звука\n• Почувствуйте 3 вещи, которых вы касаетесь\n• Уловите 2 запаха (или представьте 2 запаха)\n• Почувствуйте 1 вкус\n\nИдеально, когда мысли «закручиваются» или вы чувствуете себя перегруженным."
+    },
+    {
+      heading: "🚶 Осознанная ходьба",
+      text: "Ходьба с полным вниманием:\n\n• Почувствуйте стопы на земле\n• Замечайте, как движется тело\n• Наблюдайте за окружением — цвета, звуки, запахи\n• Позвольте мыслям приходить и уходить\n\nНе обязательно медитировать в тишине — осознанность можно практиковать где угодно."
+    },
+    {
+      heading: "💡 Советы, чтобы начать",
+      text: "• Начните с малого — 5 минут достаточно\n• Выберите постоянное время каждый день\n• Используйте приложение, например Headspace или Insight Timer\n• Будьте терпеливы — на формирование привычки нужно время\n• Помните: «идеальной» медитации не существует"
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Забота о себе",
+  sections: [
+    {
+      heading: "📖 Что такое забота о себе?",
+      text: "Забота о себе — это осознанные действия, которые вы предпринимаете, чтобы поддерживать своё физическое, психическое и эмоциональное здоровье. Это не эгоизм — это необходимая «профилактика».\n\nКак говорят в самолёте: \"Сначала наденьте кислородную маску на себя.\" Вы не сможете заботиться о других, если сами истощены."
+    },
+    {
+      heading: "🏃 Физическая забота о себе",
+      text: "• Достаточный сон (7–9 часов)\n• Регулярная физическая активность\n• Полезное и разнообразное питание\n• Достаточно воды\n• Регулярные профилактические осмотры\n• Ограничьте алкоголь и кофеин\n• Время на свежем воздухе"
+    },
+    {
+      heading: "🧠 Ментальная забота о себе",
+      text: "• Устанавливайте границы в работе\n• Делайте перерывы в течение дня\n• Учитесь чему-то новому\n• Ограничивайте экранное время и социальные сети\n• Ведите дневник\n• Практикуйте осознанность (mindfulness)\n• Говорите «нет» тому, что вас истощает"
+    },
+    {
+      heading: "💜 Эмоциональная забота о себе",
+      text: "• Позволяйте себе проживать любые эмоции\n• Разговаривайте с тем, кому доверяете\n• Устанавливайте границы в отношениях\n• Практикуйте самосострадание\n• Делайте то, что приносит вам радость\n• Избегайте людей, которые вас истощают\n• Отмечайте маленькие победы"
+    },
+    {
+      heading: "🎯 Составьте свой план заботы о себе",
+      text: "1. Определите, что наполняет вас энергией\n2. Выясните, что вас истощает\n3. Планируйте короткие паузы каждый день\n4. Выделяйте время на хобби еженедельно\n5. Соберите \"набор первой помощи\" для трудных дней\n\nЗабота о себе — это не обязательно спа и шопинг: иногда это просто сказать «нет» приглашению или выйти на прогулку в одиночестве."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Практика благодарности",
+  sections: [
+    {
+      heading: "📖 Сила благодарности",
+      text: "Благодарность — это больше, чем сказать \"спасибо\": это способ смотреть на мир, фокусируясь на хорошем. Исследования показывают, что регулярная практика благодарности может:\n\n• Повышать уровень счастья\n• Улучшать сон\n• Укреплять отношения\n• Снижать стресс\n• Улучшать физическое здоровье"
+    },
+    {
+      heading: "✍️ Дневник благодарности",
+      text: "Самая простая практика:\n\n1. Каждый вечер записывайте 3 вещи, за которые вы благодарны\n2. Будьте конкретны — \"тёплая чашка кофе утром\", а не просто \"кофе\"\n3. Вносите разнообразие — находите новые вещи, которые можно ценить\n4. Включайте и большие, и маленькие вещи\n5. Подумайте, почему вы благодарны"
+    },
+    {
+      heading: "💡 Другие способы практиковать",
+      text: "• Отправьте кому-нибудь сообщение с благодарностью\n• Остановитесь и оцените момент\n• Произнесите вслух, что вы цените\n• Фотографируйте то, за что вы благодарны\n• Делитесь благодарностью с семьёй за ужином\n• Напишите благодарственное письмо (его не обязательно отправлять)"
+    },
+    {
+      heading: "🧠 Почему это работает",
+      text: "Наш мозг склонен фокусироваться на негативе — для выживания это было полезно. Благодарность тренирует мозг замечать позитивное.\n\nЧем больше вы практикуете, тем легче становится видеть хорошее — даже в трудные дни."
+    },
+    {
+      heading: "⚠️ Распространённые ловушки",
+      text: "• Ощущение, что вы \"должны\" быть благодарны\n• Использование благодарности, чтобы подавлять сложные чувства\n• Сравнение себя с другими, у кого \"всё хуже\"\n\nБлагодарность — не про то, чтобы игнорировать проблемы, а про то, чтобы видеть картину целиком — и трудности, и радости."
+    }
+  ]
+},
+    shameContent: {
+  title: "Стыд",
+  sections: [
+    {
+      heading: "Что такое стыд?",
+      text: "Стыд — одно из самых болезненных человеческих переживаний. Если вина говорит: \"я сделал(а) что-то не так\", то стыд говорит: \"со мной что-то не так\".\n\nСтыд связан с идентичностью — ощущением, что ты в своей основе неправильный(ая), недостойный(ая) или неприемлемый(ая) как человек."
+    },
+    {
+      heading: "Разница между стыдом и виной",
+      text: "🔴 ВИНА касается поступка:\n• \"Я сделал(а) глупость\"\n• Можно исправить через извинение\n• Мотивирует стараться лучше\n\n🟤 СТЫД касается идентичности:\n• \"Я глупый(ая)\"\n• Ощущается так, будто дефектно всё «я»\n• Часто приводит к уходу в себя"
+    },
+    {
+      heading: "Откуда берётся стыд?",
+      text: "Стыд часто формируется в детстве через:\n\n• Критику и унижение\n• Эмоциональную депривацию\n• Травлю со стороны сверстников\n• Когда тебе говорят, что ты \"слишком\" или \"недостаточно\"\n• Травмы и насилие\n• Культурные и религиозные послания"
+    },
+    {
+      heading: "Признаки глубокого стыда",
+      text: "• Ты чувствуешь себя в корне другим(ой) или «неправильным(ой)»\n• Ты избегаешь близости из страха, что тебя \"раскроют\"\n• Тебе трудно из-за перфекционизма\n• Ты постоянно критикуешь себя\n• Ты чувствуешь себя недостойным(ой) любви\n• Ты изолируешься от других"
+    },
+    {
+      heading: "Как стыд влияет на нас",
+      text: "🔹 Отношения: трудно быть уязвимым(ой)\n🔹 Психическое здоровье: связан с депрессией и тревожностью\n🔹 Поведение: перфекционизм или уход в себя\n🔹 Самовосприятие: усиливает ощущение «я недостаточно хорош(а)»"
+    },
+    {
+      heading: "Как справляться со стыдом",
+      text: "1️⃣ Признай стыд — назови это чувство\n2️⃣ Говори об этом — стыд живёт в тайне\n3️⃣ Практикуй самосострадание\n4️⃣ Отделяй поступок от идентичности\n5️⃣ Ищи поддержку — терапия может стать преобразующей"
+    },
+    {
+      heading: "Исследования Брене Браун",
+      text: "• Стыд универсален — его испытывают все\n• Стыд питается секретностью и молчанием\n• Эмпатия — противоядие от стыда\n• Уязвимость — ключ к принадлежности\n\n\"Стыд не выживает, когда о нём говорят.\" — Брене Браун"
+    },
+    {
+      heading: "Помни",
+      text: "Ты — НЕ твой стыд. Ощущение, что с тобой что-то не так, не означает, что ты действительно «неправильный(ая)».\n\nСтыд — это выученная реакция, а то, чему научились, можно разучить. Со временем и при поддержке хватка стыда может ослабнуть."
+    }
+  ]
+},
   },
   ar: {
     appName: "يوميات العلاج",
@@ -12575,7 +13538,31 @@ export const translations = {
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "الحدود",
+  sections: [
+    {
+      heading: "📖 ما هي الحدود؟",
+      text: "الحدود هي الخطوط غير المرئية التي تُحدِّد أين تنتهي أنت ويبدأ الآخرون. وهي تحمي وقتك وطاقتك ومشاعرك ورفاهك.\n\nوضع الحدود ليس أنانية—بل هو ضروري للاعتناء بنفسك وبناء علاقات صحية."
+    },
+    {
+      heading: "🔔 أنواع الحدود",
+      text: "• جسدية: المساحة الشخصية، اللمس، الخصوصية\n• عاطفية: ما تشاركه، وكيف يتحدث الناس معك\n• الوقت: مقدار الوقت الذي تمنحه للآخرين\n• ذهنية: آراؤك وقيمك\n• مادية: ممتلكاتك ومالك\n• رقمية: مدى التوفر، وسائل التواصل الاجتماعي"
+    },
+    {
+      heading: "⚠️ علامات الحدود غير الصحية",
+      text: "• تقول نعم عندما تريد أن تقول لا\n• تتحمّل مسؤولية مشاعر الآخرين\n• تشعر كثيرًا بأنك مُستغَل\n• تُرهق نفسك لإرضاء الآخرين\n• تشارك أكثر مما ينبغي وبسرعة كبيرة\n• تتسامح مع معاملة غير محترمة\n• تشعر بالذنب لأنك تعتني بنفسك"
+    },
+    {
+      heading: "💪 كيف تضع حدودًا",
+      text: "1. تعرّف على احتياجاتك وحدودك\n2. تواصل بوضوح وبشكل مباشر\n3. استخدم عبارات \"أنا\": \"أنا بحاجة إلى...\"\n4. كن ثابتًا—تمسّك بحدودك\n5. توقّع مقاومة—هذا طبيعي\n6. تذكّر: \"لا\" جملة كاملة\n\nمثال: \"أقدّر أنك تفكر بي، لكن لا أستطيع تحمّل مهام إضافية الآن.\""
+    },
+    {
+      heading: "🌱 الحدود واحترام الذات",
+      text: "وضع الحدود يُخبر الآخرين (وكذلك نفسك) بأن لك قيمة. إنه فعل من أفعال احترام الذات.\n\nالأشخاص الذين يحترمونك سيحترمون حدودك. أما الذين لا يفعلون ذلك، فهم يبيّنون لك حقيقتهم.\n\nيصبح الأمر أسهل مع الممارسة—ابدأ بحدود صغيرة وابنِ عليها."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calmMusicForReflection: "Calm music while you reflect",
     cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
@@ -13434,7 +14421,198 @@ export const translations = {
           text: "تغيير أنماط التفكير يحتاج وقتاً، لكنه ممكن:\n\n• كن صبوراً مع نفسك\n• احتفل بالتقدم الصغير\n• تدرب يومياً - يصبح أسهل\n• ابحث عن الدعم عندما تحتاجه\n\nكل مرة تختار فكرة أكثر توازناً، تقوي مسارات عصبية جديدة في الدماغ."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "تقدير الذات",
+  sections: [
+    {
+      heading: "📖 ما هو تقدير الذات؟",
+      text: "تقدير الذات هو الإحساس الأساسي الذي تحمله تجاه نفسك — هل تشعر أنك شخص ذو قيمة وأنك «كافٍ» كما أنت. وهذا ليس هو نفسه الثقة بالنفس.\n\nالثقة بالنفس تتعلق بما تستطيع فعله وما تتقنه (مثلًا: \"أنا بارع في تقديم العروض\"). أمّا تقدير الذات فيتعلق بمن تكون أنت (\"أنا شخص ذو قيمة\").\n\nقد تكون لديك ثقة عالية بالنفس في العمل، لكن تقدير ذات منخفض. يتطور تقدير الذات طوال الحياة، لكن الطفولة تضع أساسًا مهمًا من خلال الطريقة التي استقبلنا بها مقدمو الرعاية."
+    },
+    {
+      heading: "⚠️ علامات انخفاض تقدير الذات",
+      text: "• نقد ذاتي دائم وحديث داخلي سلبي\n• مقارنة النفس بالآخرين بشكل سلبي\n• صعوبة تقبّل المديح\n• وضع احتياجات الآخرين دائمًا قبل احتياجاتك\n• السعي المستمر للحصول على تأكيد من الآخرين\n• صعوبة قول «لا» ووضع حدود\n• تجنّب التحديات خوفًا من الفشل"
+    },
+    {
+      heading: "💔 الخزي وتقدير الذات",
+      text: "الخزي مرتبط ارتباطًا وثيقًا بانخفاض تقدير الذات. بينما يقول الذنب: \"لقد فعلت شيئًا خاطئًا\"، يقول الخزي: \"أنا خاطئ\". الخزي يتعلق بالهوية — الإحساس بأنك معيب من الأساس.\n\nالخزي يزدهر في السرّ. والترياق هو التعاطف — مشاركة الخزي مع شخص يقابلك بتفهّم تقلّل من قوّته."
+    },
+    {
+      heading: "🌱 كيف تبني تقدير الذات",
+      text: "• خاطب نفسك كما تخاطب صديقًا مقرّبًا\n• اعترف بإنجازاتك — حتى الصغيرة منها\n• ضع حدودًا — من حقك أن تقول «لا»\n• تعلّم من الأخطاء بدلًا من إصدار الأحكام على نفسك\n• أحط نفسك بأشخاص يشجّعونك ويدعمونك\n• تدرّب على قول: \"أنا كافٍ\" — حتى عندما يبدو ذلك غريبًا\n\nقيمتك لا تعتمد على الإنجازات أو على رأي الآخرين. بناء تقدير الذات يحتاج وقتًا — خطوات صغيرة تقود إلى تغييرات كبيرة."
     }
+  ]
+},
+    copingContent: {
+  title: "التكيّف",
+  sections: [
+    {
+      heading: "📖 ما هو التكيّف؟",
+      text: "التكيّف يعني كيف تتعامل مع الضغط النفسي والتحديات والمشاعر الصعبة. استراتيجيات التكيّف الجيدة هي أدوات يمكنك استخدامها عندما تصبح الحياة صعبة.\n\nالتكيّف لا يعني تجنّب المشاعر الصعبة، بل التعامل معها بطريقة لا تضرّك. كلما امتلكت أدوات أكثر، كنت أكثر قدرة على المواجهة."
+    },
+    {
+      heading: "🎯 التكيّف المرتكز على المشكلة",
+      text: "يركّز على حل المشكلة نفسها. يكون الأفضل عندما تستطيع التأثير في الموقف.\n\n• تحديد المشكلة بوضوح\n• البحث عن معلومات ونصائح\n• وضع خطة محددة\n• التعامل مع الموقف خطوة بخطوة\n• طلب مساعدة عملية\n\nمثال: إذا كنت متوترًا بشأن امتحان، يمكنك إعداد خطة للمذاكرة، أو طلب المساعدة من المعلّم، أو تشكيل مجموعة مذاكرة."
+    },
+    {
+      heading: "💚 التكيّف المرتكز على الانفعال",
+      text: "يركّز على التعامل مع المشاعر عندما يكون الموقف خارج نطاق سيطرتك.\n\n• التحدث مع شخص تثق به\n• تقبّل ما لا يمكنك تغييره\n• تقنيات التنفّس والاسترخاء\n• إيجاد معنى في الموقف\n• التعبير عن المشاعر بشكل إبداعي\n\nمثال: عند الحزن أو الفقد لا يمكنك تغيير الموقف، لكن يمكنك معالجة المشاعر عبر الحديث عنه، أو كتابة اليوميات، أو طلب الدعم."
+    },
+    {
+      heading: "✅ استراتيجيات صحية",
+      text: "• الدعم الاجتماعي - شارك العبء مع الآخرين\n• النشاط البدني - الحركة تطلق الإندورفين\n• التعبير الإبداعي - الكتابة، الرسم، الموسيقى\n• الاسترخاء - تقنيات التنفّس، التأمل\n• التنظيم - قسّم المهام الكبيرة إلى خطوات صغيرة"
+    },
+    {
+      heading: "⚠️ تجنّب هذا",
+      text: "قد تبدو بعض الاستراتيجيات جيدة في اللحظة، لكنها تجعل الأمور أسوأ مع الوقت:\n\n• التجنّب - عدم مواجهة المشكلة\n• تعاطي المواد كمحاولة للهروب\n• العزلة عن الآخرين\n• الإفراط في العمل أو التمرين كوسيلة للتشتّت\n\nإذا وجدت نفسك في هذا، فمن المهم طلب المساعدة. توجد بدائل أفضل."
+    },
+    {
+      heading: "🌬️ تقنية التنفّس 4-7-8",
+      text: "التنفّس هو أسرع طريقك إلى الهدوء:\n\n1. خذ شهيقًا عبر الأنف لمدة 4 ثوانٍ\n2. احبس النفس لمدة 7 ثوانٍ\n3. أخرج الزفير عبر الفم لمدة 8 ثوانٍ\n4. كرّر 4 مرات\n\nهذا يفعّل استجابة الاسترخاء في الجسم ويخفّف هرمونات التوتر."
+    }
+  ]
+},
+    stressContent: {
+  title: "التوتر",
+  sections: [
+    {
+      heading: "📖 ما هو التوتر؟",
+      text: "التوتر هو استجابة الجسم الطبيعية للمتطلبات والضغوط. قد يكون القليل من التوتر مفيدًا بالفعل—إذ يساعدك على البقاء متيقظًا ومركّزًا.\n\nتظهر المشكلة عندما يصبح التوتر شديدًا أو يستمر لفترة طويلة. عندها قد يؤثر في الصحة الجسدية والنفسية معًا."
+    },
+    {
+      heading: "⚖️ التوتر الجيد مقابل التوتر السيئ",
+      text: "✓ التوتر الجيد (اليوسترس): قصير المدى ويمكن التعامل معه. يمنحك طاقة ودافعية. يساعدك على الأداء بشكل أفضل.\n\n✗ التوتر السيئ (الديسترس): طويل الأمد أو مُرهِق ومُثقِل. يستنزف طاقتك. يعيق الأداء والرفاه."
+    },
+    {
+      heading: "🧠 ما هي استجابة الجسم للتوتر السلبي؟",
+      text: "عندما تختبر توترًا سلبيًا، تتفعّل استجابة \"القتال أو الهروب\":\n\n• يتسارع نبض القلب\n• يصبح التنفس أسرع\n• تتشنج العضلات\n• تُفرَز هرمونات التوتر\n\nكان هذا مفيدًا لأسلافنا الذين كانوا يحتاجون إلى الهروب من الحيوانات المفترسة. أما اليوم فتتفعّل الاستجابة نفسها بسبب رسائل البريد الإلكتروني والمواعيد النهائية."
+    },
+    {
+      heading: "⚠️ علامات التوتر",
+      text: "جسديًا: صداع، توتر عضلي، مشاكل في النوم، إرهاق، خفقان، مشاكل في المعدة.\n\nذهنيًا: سرعة الانفعال، صعوبة في التركيز، قلق مستمر، شعور بفقدان السيطرة، صعوبة في اتخاذ القرارات."
+    },
+    {
+      heading: "💪 كيف تتعامل مع التوتر",
+      text: "• حدِّد مصادر التوتر لديك\n• رتِّب الأولويات وفوِّض—لا يلزم أن تفعل كل شيء\n• خذ فترات استراحة خلال اليوم\n• تحرّك—النشاط البدني يقلّل هرمونات التوتر\n• قل لا—من حقك وضع حدود\n• احرص على نوم كافٍ (7-9 ساعات)\n\nاطلب المساعدة إذا استمر التوتر لفترة طويلة أو إذا كان يؤثر سلبًا في قدرتك على أداء مهامك اليومية."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "اليقظة الذهنية",
+  sections: [
+    {
+      heading: "📖 ما هي اليقظة الذهنية؟",
+      text: "تتمحور اليقظة الذهنية حول الحضور الكامل في اللحظة الراهنة—من دون إصدار أحكام على ما تختبره. إنها طريقة للتعامل مع الأفكار والمشاعر تُخفّف التوتر وتزيد الشعور بالرفاه.\n\nترجع اليقظة الذهنية إلى التأمل البوذي، لكنها اليوم قائمة على الأدلة العلمية وتُستخدم في الرعاية الصحية حول العالم."
+    },
+    {
+      heading: "🧠 لماذا تنجح اليقظة الذهنية",
+      text: "تُظهر الأبحاث أن ممارسة اليقظة الذهنية بانتظام:\n\n• تقلّل التوتر والقلق\n• تحسّن التركيز والانتباه\n• تعزّز جهاز المناعة\n• تزيد القدرة على تنظيم الانفعالات\n• تدعم نومًا أفضل\n• تخفّض ضغط الدم"
+    },
+    {
+      heading: "🌬️ تقنية تنفّس أساسية",
+      text: "1. اجلس بشكل مريح وأغمض عينيك\n2. ركّز على تنفّسك—اشعر بالهواء يدخل ويخرج\n3. عندما تسرح الأفكار (وسيحدث ذلك!) أعد انتباهك بلطف إلى التنفّس\n4. ابدأ بـ 5 دقائق يوميًا\n\nليس الهدف إفراغ الرأس من الأفكار، بل ملاحظتها من دون أن تنجرف معها."
+    },
+    {
+      heading: "👁️ تقنية التأريض 5-4-3-2-1",
+      text: "تعيدك هذه التقنية إلى الحاضر:\n\n• انظر إلى 5 أشياء من حولك\n• استمع إلى 4 أصوات\n• اشعر بـ 3 أشياء تلمسها\n• اشمّ رائحتين (أو فكّر في رائحتين)\n• تذوّق شيئًا واحدًا\n\nممتازة عندما تتسارع الأفكار أو تشعر بالإرهاق."
+    },
+    {
+      heading: "🚶 المشي الواعي",
+      text: "المشي بكامل الانتباه:\n\n• اشعر بقدميك على الأرض\n• لاحظ كيف يتحرّك جسمك\n• راقب ما حولك—الألوان والأصوات والروائح\n• دع الأفكار تأتي وتذهب\n\nلست بحاجة إلى التأمل في صمت—يمكن ممارسة اليقظة الذهنية في أي مكان."
+    },
+    {
+      heading: "💡 نصائح للبدء",
+      text: "• ابدأ بخطوات صغيرة—5 دقائق تكفي\n• اختر وقتًا ثابتًا كل يوم\n• استخدم تطبيقًا مثل Headspace أو Insight Timer\n• تحلَّ بالصبر—يستغرق بناء العادة وقتًا\n• تذكّر: لا توجد جلسة تأمل \"مثالية\""
+    }
+  ]
+},
+    selfCareContent: {
+  title: "العناية الذاتية",
+  sections: [
+    {
+      heading: "📖 ما هي العناية الذاتية؟",
+      text: "العناية الذاتية هي أفعال واعية تقوم بها للحفاظ على صحتك الجسدية والنفسية والعاطفية. ليست أنانية—بل هي صيانة ضرورية.\n\nكما يقولون في الطائرة: \"ضع قناع الأكسجين الخاص بك أولاً.\" لا يمكنك الاعتناء بالآخرين إذا كنت مستنزفًا من الداخل."
+    },
+    {
+      heading: "🏃 العناية الذاتية الجسدية",
+      text: "• نوم كافٍ (7–9 ساعات)\n• حركة/نشاط بدني منتظم\n• طعام صحي ومتوازن ومتنوع\n• اشرب كمية كافية من الماء\n• فحوصات صحية دورية\n• قلّل من الكحول والكافيين\n• وقت في الخارج في هواء نقي"
+    },
+    {
+      heading: "🧠 العناية الذاتية النفسية",
+      text: "• ضع حدودًا للعمل\n• خذ فترات استراحة خلال اليوم\n• تعلّم شيئًا جديدًا\n• قلّل وقت الشاشة ووسائل التواصل الاجتماعي\n• اكتب يوميات\n• مارس اليقظة الذهنية\n• قل لا للأشياء التي تستنزفك"
+    },
+    {
+      heading: "💜 العناية الذاتية العاطفية",
+      text: "• اسمح لنفسك بالشعور بكل المشاعر\n• تحدّث مع شخص تثق به\n• ضع حدودًا في العلاقات\n• مارس التعاطف مع الذات\n• افعل أشياء تمنحك الفرح\n• تجنّب الأشخاص الذين يستنزفونك\n• احتفل بالإنجازات الصغيرة"
+    },
+    {
+      heading: "🎯 ضع خطة للعناية الذاتية الخاصة بك",
+      text: "1. حدّد ما الذي يمنحك طاقة\n2. اكتشف ما الذي يستنزفك\n3. خطّط لاستراحات صغيرة يوميًا\n4. خصّص وقتًا للهوايات أسبوعيًا\n5. جهّز \"عدة طوارئ\" للأيام الصعبة\n\nالعناية الذاتية ليست بالضرورة منتجعًا صحيًا وتسوقًا—قد تكون قول \"لا\" لدعوة أو الخروج في نزهة بمفردك."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "ممارسة الامتنان",
+  sections: [
+    {
+      heading: "📖 قوة الامتنان",
+      text: "الامتنان أكثر من مجرد قول \"شكرًا\"—إنه طريقة للنظر إلى العالم تركّز على الجوانب الجيدة. تُظهر الأبحاث أن ممارسة الامتنان بانتظام يمكن أن:\n\n• تزيد مستوى السعادة\n• تحسّن النوم\n• تعزّز العلاقات\n• تقلّل التوتر\n• تحسّن الصحة الجسدية"
+    },
+    {
+      heading: "✍️ دفتر يوميات الامتنان",
+      text: "أبسط ممارسة:\n\n1. كل مساء، اكتب 3 أشياء تشعر بالامتنان لها\n2. كن محددًا—\"كوب القهوة الدافئ هذا الصباح\" بدلًا من مجرد \"قهوة\"\n3. نوّع—ابحث عن أشياء جديدة لتقديرها\n4. ضمّن أشياء كبيرة وصغيرة\n5. تأمّل لماذا تشعر بالامتنان"
+    },
+    {
+      heading: "💡 طرق أخرى للممارسة",
+      text: "• أرسل رسالة شكر إلى أحدهم\n• توقّف لحظة وقدّر الموقف\n• عبّر بصوت عالٍ عمّا تقدّره\n• التقط صورًا لأشياء تشعر بالامتنان لها\n• شارك الامتنان مع العائلة أثناء العشاء\n• اكتب رسالة شكر (ليس عليك إرسالها)"
+    },
+    {
+      heading: "🧠 لماذا ينجح هذا",
+      text: "يميل دماغنا إلى التركيز على السلبي—وكان ذلك مفيدًا للبقاء. الامتنان يدرّب الدماغ على ملاحظة الإيجابي.\n\nكلما مارست أكثر، أصبح من الأسهل رؤية الجيد—even في الأيام الصعبة."
+    },
+    {
+      heading: "⚠️ فِخاخ شائعة",
+      text: "• الشعور بأنك \"يجب\" أن تكون ممتنًا\n• استخدام الامتنان لكبت المشاعر الصعبة\n• مقارنة نفسك بالآخرين الذين \"حالهم أسوأ\"\n\nالامتنان لا يعني تجاهل المشكلات، بل رؤية الصورة كاملة—التحديات والأفراح معًا."
+    }
+  ]
+},
+    shameContent: {
+  title: "العار",
+  sections: [
+    {
+      heading: "ما هو العار؟",
+      text: "العار هو أحد أكثر المشاعر الإنسانية إيلامًا. بينما يقول الذنب: \"لقد فعلت شيئًا خاطئًا\"، يقول العار: \"أنا خاطئ\".\n\nيتعلق العار بالهوية — الإحساس بأنك مخطئ من الأساس، أو غير جدير، أو غير مقبول كإنسان."
+    },
+    {
+      heading: "الفرق بين العار والذنب",
+      text: "🔴 الذنب يتعلق بالفعل:\n• \"فعلت شيئًا غبيًا\"\n• يمكن إصلاحه عبر الاعتذار\n• يحفّز على القيام بما هو أفضل\n\n🟤 العار يتعلق بالهوية:\n• \"أنا غبي\"\n• يبدو وكأن الذات كلها معطوبة\n• غالبًا ما يؤدي إلى الانسحاب"
+    },
+    {
+      heading: "من أين يأتي العار؟",
+      text: "غالبًا ما يتطور العار في الطفولة من خلال:\n\n• النقد والتحقير\n• الإهمال العاطفي\n• التنمر من الأقران\n• أن يُقال لك إنك \"أكثر مما ينبغي\" أو \"غير كافٍ\"\n• الصدمات والإساءة\n• رسائل ثقافية ودينية"
+    },
+    {
+      heading: "علامات العار العميق",
+      text: "• تشعر بأنك مختلف جذريًا أو مخطئ\n• تتجنب الحميمية خوفًا من أن يتم \"كشفك\"\n• تعاني من الكمالية\n• تنتقد نفسك باستمرار\n• تشعر بأنك غير جدير بالحب\n• تعزل نفسك عن الآخرين"
+    },
+    {
+      heading: "كيف يؤثر العار علينا",
+      text: "🔹 العلاقات: صعوبة في أن تكون هشًا/ة وصريحًا/ة\n🔹 الصحة النفسية: مرتبط بالاكتئاب والقلق\n🔹 السلوك: كمالية أو انسحاب\n🔹 صورة الذات: يعزز شعور \"لست جيدًا بما يكفي\""
+    },
+    {
+      heading: "كيف نتعامل مع العار",
+      text: "1️⃣ تعرّف على العار — سمِّ الشعور\n2️⃣ تحدث عنه — العار يزدهر في السرية\n3️⃣ مارس التعاطف مع الذات\n4️⃣ افصل بين الفعل والهوية\n5️⃣ اطلب الدعم — العلاج النفسي قد يكون مُغيّرًا للحياة"
+    },
+    {
+      heading: "أبحاث برينيه براون",
+      text: "• العار شعور عالمي — الجميع يختبره\n• العار يزدهر في السرية والصمت\n• التعاطف هو الترياق للعار\n• الهشاشة هي مفتاح الشعور بالانتماء\n\n\"لا يستطيع العار أن يبقى حيًا عندما نتحدث عنه.\" — برينيه براون"
+    },
+    {
+      heading: "تذكّر هذا",
+      text: "أنت لست عارك. الشعور بأنك مخطئ لا يعني أنك بالفعل مخطئ.\n\nالعار استجابة متعلمة، وما نتعلمه يمكن أن نتعلمه من جديد بطريقة مختلفة. مع الوقت والدعم يمكن لقبضة العار أن تضعف."
+    }
+  ]
+},
   },
   pl: {
     appName: "Dziennik Terapeutyczny",
@@ -14446,7 +15624,31 @@ export const translations = {
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Granice",
+  sections: [
+    {
+      heading: "📖 Czym są granice?",
+      text: "Granice to niewidzialne linie, które wyznaczają, gdzie kończysz się Ty, a zaczynają inni. Chronią Twój czas, energię, emocje i dobrostan.\n\nStawianie granic nie jest egoistyczne — jest konieczne, by dbać o siebie i budować zdrowe relacje."
+    },
+    {
+      heading: "🔔 Rodzaje granic",
+      text: "• Fizyczne: przestrzeń osobista, dotyk, prywatność\n• Emocjonalne: co ujawniasz, w jaki sposób ludzie się do Ciebie zwracają\n• Czasowe: ile czasu poświęcasz innym\n• Mentalne: Twoje opinie i wartości\n• Materialne: Twoje rzeczy i pieniądze\n• Cyfrowe: dostępność, media społecznościowe"
+    },
+    {
+      heading: "⚠️ Oznaki słabych granic",
+      text: "• Mówisz tak, gdy chcesz powiedzieć nie\n• Bierzesz odpowiedzialność za emocje innych\n• Często czujesz się wykorzystywana/y\n• Przepracowujesz się, żeby zadowolić innych\n• Zbyt szybko dzielisz się zbyt wieloma rzeczami\n• Tolerujesz brak szacunku\n• Czujesz poczucie winy, gdy dbasz o siebie"
+    },
+    {
+      heading: "💪 Jak stawiać granice",
+      text: "1. Rozpoznaj swoje potrzeby i granice\n2. Komunikuj się jasno i bezpośrednio\n3. Używaj komunikatów „ja”: „Potrzebuję...”\n4. Bądź konsekwentna/y — trzymaj się swoich granic\n5. Spodziewaj się oporu — to normalne\n6. Pamiętaj: „Nie” jest pełnym zdaniem\n\nPrzykład: „Doceniam, że o mnie myślisz, ale nie mogę teraz wziąć na siebie kolejnych zadań.”"
+    },
+    {
+      heading: "🌱 Granice a szacunek do siebie",
+      text: "Stawianie granic mówi innym (i Tobie), że masz wartość. To akt szacunku do siebie.\n\nOsoby, które Cię szanują, będą szanować Twoje granice. Te, które tego nie robią, pokazują, kim są.\n\nZ praktyką staje się to łatwiejsze — zacznij od małych granic i buduj od nich."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calmMusicForReflection: "Calm music while you reflect",
     cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
@@ -15305,7 +16507,198 @@ export const translations = {
           text: "Zmiana wzorców myślenia wymaga czasu, ale jest możliwa:\n\n• Bądź cierpliwy wobec siebie\n• Świętuj małe postępy\n• Ćwicz codziennie - staje się łatwiej\n• Szukaj wsparcia, gdy go potrzebujesz\n\nZa każdym razem, gdy wybierasz bardziej zrównoważoną myśl, wzmacniasz nowe ścieżki neuronowe w mózgu."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Poczucie własnej wartości",
+  sections: [
+    {
+      heading: "📖 Czym jest poczucie własnej wartości?",
+      text: "Poczucie własnej wartości dotyczy podstawowego odczucia, jakie masz wobec siebie — tego, czy czujesz się wartościową osobą i „wystarczająco dobrą” jako człowiek. To nie jest to samo co pewność siebie.\n\nPewność siebie dotyczy tego, co POTRAFISZ i w czym jesteś skuteczny/a (np. „dobrze prezentuję”). Poczucie własnej wartości dotyczy tego, kim JESTEŚ („jestem wartościowy/a jako człowiek”).\n\nMożesz mieć wysoką pewność siebie w pracy, a jednocześnie niskie poczucie własnej wartości. Poczucie własnej wartości rozwija się przez całe życie, ale dzieciństwo stanowi ważny fundament — poprzez to, jak reagowali na nas opiekunowie."
+    },
+    {
+      heading: "⚠️ Oznaki niskiego poczucia własnej wartości",
+      text: "• Ciągła samokrytyka i negatywny wewnętrzny dialog\n• Negatywne porównywanie się z innymi\n• Trudność w przyjmowaniu komplementów\n• Zawsze stawianie potrzeb innych ponad własnymi\n• Stałe szukanie potwierdzenia u innych\n• Trudność w mówieniu „nie” i stawianiu granic\n• Unikanie wyzwań z lęku przed porażką"
+    },
+    {
+      heading: "💔 Wstyd a poczucie własnej wartości",
+      text: "Wstyd jest ściśle powiązany z niskim poczuciem własnej wartości. Podczas gdy poczucie winy mówi „zrobiłem/am coś złego”, wstyd mówi „to ja jestem zły/a”. Wstyd dotyczy tożsamości — poczucia, że jest się u podstaw „wadliwym”.\n\nWstyd najlepiej rozwija się w tajemnicy. Antidotum stanowi empatia — podzielenie się wstydem z kimś, kto odpowie zrozumieniem, zmniejsza jego siłę."
+    },
+    {
+      heading: "🌱 Jak budować poczucie własnej wartości",
+      text: "• Mów do siebie tak, jak do dobrego przyjaciela\n• Doceniaj osiągnięcia — także te małe\n• Stawiaj granice — masz prawo mówić „nie”\n• Wyciągaj wnioski z błędów zamiast siebie oceniać\n• Otaczaj się ludźmi, którzy Ci kibicują\n• Ćwicz mówienie „jestem wystarczająco dobry/a” — nawet gdy brzmi to dziwnie\n\nTwoja wartość nie zależy od osiągnięć ani od opinii innych. Budowanie poczucia własnej wartości wymaga czasu — małe kroki prowadzą do dużych zmian."
     }
+  ]
+},
+    copingContent: {
+  title: "Radzenie sobie",
+  sections: [
+    {
+      heading: "📖 Czym jest radzenie sobie?",
+      text: "Radzenie sobie dotyczy tego, jak reagujesz na stres, wyzwania i trudne emocje. Dobre strategie radzenia sobie to narzędzia, z których możesz korzystać, gdy życie staje się trudne.\n\nNie chodzi o unikanie trudnych uczuć, lecz o radzenie sobie z nimi w sposób, który Ci nie szkodzi. Im więcej masz narzędzi, tym lepiej jesteś przygotowany/a."
+    },
+    {
+      heading: "🎯 Radzenie sobie skoncentrowane na problemie",
+      text: "Polega na rozwiązaniu samego problemu. Najlepiej działa, gdy masz wpływ na sytuację.\n\n• Jasno zidentyfikować problem\n• Szukać informacji i porad\n• Ułożyć konkretny plan\n• Zająć się sytuacją krok po kroku\n• Poprosić o praktyczną pomoc\n\nPrzykład: Jeśli stresujesz się egzaminem, możesz ułożyć plan nauki, poprosić nauczyciela o wsparcie lub utworzyć grupę do wspólnej nauki."
+    },
+    {
+      heading: "💚 Radzenie sobie skoncentrowane na emocjach",
+      text: "Polega na regulowaniu emocji, gdy sytuacja jest poza Twoją kontrolą.\n\n• Porozmawiać z kimś, komu ufasz\n• Zaakceptować to, czego nie możesz zmienić\n• Techniki oddechowe i relaksacja\n• Znaleźć sens w sytuacji\n• Wyrażać emocje w twórczy sposób\n\nPrzykład: W żałobie lub po stracie nie możesz zmienić sytuacji, ale możesz przepracować emocje, rozmawiając o tym, prowadząc dziennik lub szukając wsparcia."
+    },
+    {
+      heading: "✅ Zdrowe strategie",
+      text: "• Wsparcie społeczne - podziel się ciężarem z innymi\n• Aktywność fizyczna - ruch uwalnia endorfiny\n• Twórcza ekspresja - pisanie, rysowanie, muzyka\n• Relaksacja - techniki oddechowe, medytacja\n• Struktura - dziel duże zadania na małe kroki"
+    },
+    {
+      heading: "⚠️ Unikaj tego",
+      text: "Niektóre strategie dają ulgę w danej chwili, ale z czasem pogarszają sprawę:\n\n• Unikanie - niepodejmowanie problemu\n• Używki jako ucieczka\n• Izolowanie się od innych ludzi\n• Nadmierna praca lub trening jako forma odwrócenia uwagi\n\nJeśli rozpoznajesz u siebie te zachowania, ważne jest, aby poszukać pomocy. Istnieją lepsze alternatywy."
+    },
+    {
+      heading: "🌬️ Technika oddechowa 4-7-8",
+      text: "Oddech to najszybsza droga do uspokojenia:\n\n1. Wdech przez nos przez 4 sekundy\n2. Wstrzymaj oddech na 7 sekund\n3. Wydech przez usta przez 8 sekund\n4. Powtórz 4 razy\n\nTo aktywuje reakcję relaksacyjną organizmu i obniża poziom hormonów stresu."
+    }
+  ]
+},
+    stressContent: {
+  title: "Stres",
+  sections: [
+    {
+      heading: "📖 Czym jest stres?",
+      text: "Stres to naturalna reakcja organizmu na wymagania i presję. Odrobina stresu może być nawet korzystna – pomaga zachować czujność i koncentrację.\n\nProblem pojawia się wtedy, gdy stres jest zbyt silny lub trwa zbyt długo. Wówczas może wpływać zarówno na zdrowie fizyczne, jak i psychiczne."
+    },
+    {
+      heading: "⚖️ Dobry vs. zły stres",
+      text: "✓ Dobry stres (eustres): Krótkotrwały i możliwy do opanowania. Dodaje energii i motywacji. Pomaga osiągać dobre wyniki.\n\n✗ Zły stres (dystres): Długotrwały lub przytłaczający. Wyczerpuje energię. Utrudnia funkcjonowanie i obniża dobrostan."
+    },
+    {
+      heading: "🧠 Jak organizm reaguje na negatywny stres?",
+      text: "Gdy doświadczasz negatywnego stresu, uruchamia się reakcja „walcz albo uciekaj”:\n\n• Serce bije szybciej\n• Oddech przyspiesza\n• Mięśnie się napinają\n• Uwalniają się hormony stresu\n\nByło to przydatne dla naszych przodków, którzy musieli uciekać przed drapieżnikami. Dziś tę samą reakcję wywołują e-maile i terminy."
+    },
+    {
+      heading: "⚠️ Oznaki stresu",
+      text: "Fizyczne: Bóle głowy, napięcie mięśni, problemy ze snem, zmęczenie, kołatanie serca, dolegliwości żołądkowe.\n\nPsychiczne: Drażliwość, trudności z koncentracją, ciągłe zamartwianie się, poczucie utraty kontroli, trudność w podejmowaniu decyzji."
+    },
+    {
+      heading: "💪 Jak radzić sobie ze stresem",
+      text: "• Zidentyfikuj swoje czynniki stresu\n• Ustal priorytety i deleguj – nie musisz robić wszystkiego\n• Rób przerwy w ciągu dnia\n• Ruszaj się – aktywność fizyczna obniża poziom hormonów stresu\n• Mów „nie” – masz prawo stawiać granice\n• Dbaj o odpowiednią ilość snu (7–9 godzin)\n\nPoszukaj pomocy, jeśli stres utrzymuje się długo lub jeśli gorzej funkcjonujesz na co dzień."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Mindfulness",
+  sections: [
+    {
+      heading: "📖 Czym jest mindfulness?",
+      text: "Mindfulness polega na byciu w pełni obecnym tu i teraz – bez oceniania tego, co przeżywasz. To sposób odnoszenia się do myśli i emocji, który zmniejsza stres i zwiększa dobrostan.\n\nMindfulness wywodzi się z medytacji buddyjskiej, ale dziś ma solidne podstawy naukowe i jest stosowane w ochronie zdrowia na całym świecie."
+    },
+    {
+      heading: "🧠 Dlaczego mindfulness działa",
+      text: "Badania pokazują, że regularna praktyka mindfulness:\n\n• Zmniejsza stres i zamartwianie się\n• Poprawia koncentrację i skupienie\n• Wzmacnia układ odpornościowy\n• Zwiększa regulację emocji\n• Wspiera lepszy sen\n• Obniża ciśnienie krwi"
+    },
+    {
+      heading: "🌬️ Podstawowa technika oddechowa",
+      text: "1. Usiądź wygodnie i zamknij oczy\n2. Skup się na oddechu – poczuj, jak powietrze wpływa i wypływa\n3. Gdy myśli odpłyną (a na pewno tak będzie!), delikatnie skieruj uwagę z powrotem na oddech\n4. Zacznij od 5 minut dziennie\n\nNie chodzi o to, by opróżnić głowę z myśli, ale by je obserwować, nie dając się w nie wciągnąć."
+    },
+    {
+      heading: "👁️ Uziemienie 5-4-3-2-1",
+      text: "Ta technika pomaga wrócić do chwili obecnej:\n\n• Zobacz 5 rzeczy wokół siebie\n• Usłysz 4 dźwięki\n• Poczuj 3 rzeczy, których dotykasz\n• Poczuj 2 zapachy (albo pomyśl o 2 zapachach)\n• Posmakuj 1 rzeczy\n\nIdealne, gdy myśli pędzą albo czujesz się przytłoczony/a."
+    },
+    {
+      heading: "🚶 Uważny spacer",
+      text: "Chodzenie z pełną uważnością:\n\n• Poczuj stopy na podłożu\n• Zauważ, jak porusza się ciało\n• Obserwuj otoczenie – kolory, dźwięki, zapachy\n• Pozwól myślom przychodzić i odchodzić\n\nNie musisz medytować w ciszy – mindfulness można praktykować wszędzie."
+    },
+    {
+      heading: "💡 Wskazówki na dobry start",
+      text: "• Zacznij od małych kroków – 5 minut wystarczy\n• Wybierz stałą porę każdego dnia\n• Korzystaj z aplikacji, takich jak Headspace lub Insight Timer\n• Bądź cierpliwy/a – zbudowanie nawyku wymaga czasu\n• Pamiętaj: nie ma \"idealnej\" medytacji"
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Samoopieka",
+  sections: [
+    {
+      heading: "📖 Czym jest samoopieka?",
+      text: "Samoopieka to świadome działania, które podejmujesz, aby dbać o swoje zdrowie fizyczne, psychiczne i emocjonalne. To nie egoizm — to niezbędna forma dbania o siebie.\n\nJak mówią w samolocie: \"Najpierw załóż własną maskę tlenową.\" Nie możesz dbać o innych, jeśli sam(a) jesteś na wyczerpaniu."
+    },
+    {
+      heading: "🏃 Samoopieka fizyczna",
+      text: "• Wystarczająco dużo snu (7–9 godzin)\n• Regularna aktywność fizyczna\n• Zdrowe i urozmaicone jedzenie\n• Pij wystarczająco dużo wody\n• Regularne badania kontrolne\n• Ogranicz alkohol i kofeinę\n• Czas na świeżym powietrzu"
+    },
+    {
+      heading: "🧠 Samoopieka psychiczna",
+      text: "• Wyznaczaj granice w pracy\n• Rób przerwy w ciągu dnia\n• Ucz się czegoś nowego\n• Ogranicz czas przed ekranem i media społecznościowe\n• Prowadź dziennik\n• Praktykuj uważność\n• Mów „nie” rzeczom, które cię wyczerpują"
+    },
+    {
+      heading: "💜 Samoopieka emocjonalna",
+      text: "• Pozwól sobie czuć wszystkie emocje\n• Porozmawiaj z kimś, komu ufasz\n• Wyznaczaj granice w relacjach\n• Praktykuj samowspółczucie\n• Rób rzeczy, które dają ci radość\n• Unikaj ludzi, którzy cię wyczerpują\n• Świętuj małe zwycięstwa"
+    },
+    {
+      heading: "🎯 Stwórz swój plan samoopieki",
+      text: "1. Zidentyfikuj, co dodaje ci energii\n2. Sprawdź, co cię wyczerpuje\n3. Zaplanuj codziennie krótkie przerwy\n4. Zarezerwuj raz w tygodniu czas na hobby\n5. Przygotuj „zestaw ratunkowy” na trudne dni\n\nSamoopieka nie musi oznaczać spa i zakupów — czasem to powiedzenie „nie” zaproszeniu albo samotny spacer."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Praktyka wdzięczności",
+  sections: [
+    {
+      heading: "📖 Siła wdzięczności",
+      text: "Wdzięczność to coś więcej niż powiedzenie „dziękuję” — to sposób patrzenia na świat, który koncentruje się na tym, co dobre. Badania pokazują, że regularna praktyka wdzięczności może:\n\n• Zwiększać poczucie szczęścia\n• Poprawiać sen\n• Wzmacniać relacje\n• Zmniejszać stres\n• Poprawiać zdrowie fizyczne"
+    },
+    {
+      heading: "✍️ Dziennik wdzięczności",
+      text: "Najprostsza praktyka:\n\n1. Każdego wieczoru zapisz 3 rzeczy, za które jesteś wdzięczna/wdzięczny\n2. Bądź konkretna/konkretny — „ciepła kawa rano” zamiast po prostu „kawa”\n3. Urozmaicaj — szukaj nowych rzeczy, które możesz docenić\n4. Uwzględniaj zarówno duże, jak i małe rzeczy\n5. Zastanów się, dlaczego jesteś za nie wdzięczna/wdzięczny"
+    },
+    {
+      heading: "💡 Inne sposoby praktykowania",
+      text: "• Wyślij komuś wiadomość z podziękowaniem\n• Zatrzymaj się na chwilę i doceń dany moment\n• Powiedz na głos, co doceniasz\n• Rób zdjęcia rzeczy, za które jesteś wdzięczna/wdzięczny\n• Dzielcie się wdzięcznością z rodziną podczas kolacji\n• Napisz list z podziękowaniem (nie musisz go wysyłać)"
+    },
+    {
+      heading: "🧠 Dlaczego to działa",
+      text: "Nasz mózg ma tendencję do skupiania się na tym, co negatywne — kiedyś pomagało to przetrwać. Wdzięczność trenuje mózg, by częściej zauważał to, co pozytywne.\n\nIm częściej praktykujesz, tym łatwiej dostrzegać dobro — nawet w trudne dni."
+    },
+    {
+      heading: "⚠️ Częste pułapki",
+      text: "• Poczucie, że „musisz” być wdzięczna/wdzięczny\n• Wykorzystywanie wdzięczności do tłumienia trudnych emocji\n• Porównywanie się z innymi, którzy „mają gorzej”\n\nWdzięczność nie polega na ignorowaniu problemów, tylko na dostrzeganiu pełnego obrazu — zarówno wyzwań, jak i radości."
+    }
+  ]
+},
+    shameContent: {
+  title: "Wstyd",
+  sections: [
+    {
+      heading: "Czym jest wstyd?",
+      text: "Wstyd jest jedną z najbardziej bolesnych ludzkich emocji. Podczas gdy poczucie winy mówi: \"zrobiłem/am coś złego\", wstyd mówi: \"to JA jestem zły/a\".\n\nWstyd dotyczy tożsamości – poczucia, że jako człowiek jest się w swojej istocie \"nie takim/jaką trzeba\", niegodnym/niegodną albo nie do zaakceptowania."
+    },
+    {
+      heading: "Różnica między wstydem a poczuciem winy",
+      text: "🔴 POCZUCIE WINY dotyczy działania:\n• \"Zrobiłem/am coś głupiego\"\n• Można to naprawić poprzez przeprosiny\n• Motywuje do tego, by robić lepiej\n\n🟤 WSTYD dotyczy tożsamości:\n• \"Jestem głupi/a\"\n• Daje poczucie, jakby całe \"ja\" było wadliwe\n• Często prowadzi do wycofania"
+    },
+    {
+      heading: "Skąd bierze się wstyd?",
+      text: "Wstyd często rozwija się w dzieciństwie poprzez:\n\n• Krytykę i upokarzanie\n• Zaniedbanie emocjonalne\n• Przemoc rówieśniczą\n• Słyszenie, że jesteś \"za bardzo\" albo \"niewystarczający/a\"\n• Traumę i nadużycia\n• Przekazy kulturowe i religijne"
+    },
+    {
+      heading: "Oznaki głębokiego wstydu",
+      text: "• Czujesz się fundamentalnie inny/a albo \"nie taki/a jak trzeba\"\n• Unikasz bliskości z obawy przed \"zdemaskowaniem\"\n• Zmagasz się z perfekcjonizmem\n• Nieustannie siebie krytykujesz\n• Czujesz się niegodny/a miłości\n• Izolujesz się od innych"
+    },
+    {
+      heading: "Jak wstyd na nas wpływa",
+      text: "🔹 Relacje: Trudno być wrażliwym/ą\n🔹 Zdrowie psychiczne: Powiązany z depresją i lękiem\n🔹 Zachowanie: Perfekcjonizm albo wycofanie\n🔹 Obraz siebie: Wzmacnia poczucie \"nie jestem dość dobry/a\""
+    },
+    {
+      heading: "Jak radzić sobie ze wstydem",
+      text: "1️⃣ Rozpoznaj wstyd – nazwij tę emocję\n2️⃣ Porozmawiaj o tym – wstyd najlepiej czuje się w tajemnicy\n3️⃣ Praktykuj samowspółczucie\n4️⃣ Oddziel działanie od tożsamości\n5️⃣ Szukaj wsparcia – terapia może przynieść głęboką zmianę"
+    },
+    {
+      heading: "Badania Brené Brown",
+      text: "• Wstyd jest uniwersalny – każdy go odczuwa\n• Wstyd karmi się tajemnicą i milczeniem\n• Empatia jest antidotum na wstyd\n• Wrażliwość jest kluczem do poczucia przynależności\n\n\"Wstyd nie jest w stanie przetrwać, gdy się o nim mówi.\" – Brené Brown"
+    },
+    {
+      heading: "Zapamiętaj",
+      text: "NIE jesteś swoim wstydem. To, że czujesz się \"nie taki/a jak trzeba\", nie oznacza, że naprawdę taki/a jesteś.\n\nWstyd jest wyuczoną reakcją, a to, co wyuczone, można oduczyć. Z czasem i wsparciem uścisk wstydu może osłabnąć."
+    }
+  ]
+},
   },
   sv: {
     appName: "Mindary",
@@ -16317,7 +17710,31 @@ export const translations = {
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Gränser",
+  sections: [
+    {
+      heading: "📖 Vad är gränser?",
+      text: "Gränser är de osynliga linjerna som definierar var du slutar och andra börjar. De skyddar din tid, energi, dina känslor och ditt välmående.\n\nAtt sätta gränser är inte egoistiskt – det är nödvändigt för att ta hand om dig själv och ha sunda relationer."
+    },
+    {
+      heading: "🔔 Typer av gränser",
+      text: "• Fysiska: Personligt utrymme, beröring, privatliv\n• Känslomässiga: Vad du delar, hur människor pratar med dig\n• Tid: Hur mycket tid du ger till andra\n• Mentala: Dina åsikter och värderingar\n• Materiella: Dina saker och pengar\n• Digitala: Tillgänglighet, sociala medier"
+    },
+    {
+      heading: "⚠️ Tecken på dåliga gränser",
+      text: "• Du säger ja när du vill säga nej\n• Du tar ansvar för andras känslor\n• Du känner dig ofta utnyttjad\n• Du överarbetar för att vara andra till lags\n• Du delar för mycket för snabbt\n• Du tolererar respektlöst bemötande\n• Du känner skuld för att ta hand om dig själv"
+    },
+    {
+      heading: "💪 Så sätter du gränser",
+      text: "1. Lär känna dina egna behov och gränser\n2. Kommunicera tydligt och direkt\n3. Använd \"jag\"-budskap: \"Jag behöver...\"\n4. Var konsekvent – håll fast vid dina gränser\n5. Förvänta dig motstånd – det är normalt\n6. Kom ihåg: \"Nej\" är en fullständig mening\n\nExempel: \"Jag uppskattar att du tänker på mig, men jag kan inte ta på mig fler uppgifter just nu.\""
+    },
+    {
+      heading: "🌱 Gränser och självrespekt",
+      text: "Att sätta gränser visar andra (och dig själv) att du har ett värde. Det är en handling av självrespekt.\n\nMänniskor som respekterar dig kommer att respektera dina gränser. De som inte gör det visar dig vilka de är.\n\nDet blir lättare med övning – börja med små gränser och bygg vidare därifrån."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calmMusicForReflection: "Calm music while you reflect",
     cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
@@ -17176,7 +18593,198 @@ export const translations = {
           text: "Att ändra tankemönster tar tid, men är möjligt:\n\n• Var tålmodig med dig själv\n• Fira små framsteg\n• Öva dagligen - det blir lättare\n• Sök stöd när du behöver det\n\nVarje gång du väljer en mer balanserad tanke, stärker du nya nervbanor i hjärnan."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Självkänsla",
+  sections: [
+    {
+      heading: "📖 Vad är självkänsla?",
+      text: "Självkänsla handlar om den grundläggande känslan du har om dig själv – om du känner dig värdefull och tillräcklig som människa. Det är inte samma sak som självförtroende.\n\nSjälvförtroende handlar om vad du KAN och behärskar (t.ex. \"jag är bra på att presentera\"). Självkänsla handlar om vem du ÄR (\"jag är värd något som människa\").\n\nDu kan ha högt självförtroende på jobbet, men låg självkänsla. Självkänsla utvecklas genom hela livet, men barndomen lägger en viktig grund genom hur vi blev bemötta av omsorgspersoner."
+    },
+    {
+      heading: "⚠️ Tecken på låg självkänsla",
+      text: "• Konstant självkritik och negativ inre dialog\n• Jämför sig negativt med andra\n• Svårt att ta emot komplimanger\n• Sätter alltid andras behov före sina egna\n• Söker ständigt bekräftelse från andra\n• Svårt att säga nej och sätta gränser\n• Undviker utmaningar av rädsla för att misslyckas"
+    },
+    {
+      heading: "💔 Skam och självkänsla",
+      text: "Skam är nära kopplad till låg självkänsla. Medan skuld säger \"jag gjorde något fel\", säger skam \"jag ÄR fel\". Skam handlar om identitet – känslan av att vara grundläggande fel.\n\nSkam trivs i hemlighet. Motgiftet är empati – att dela skammen med någon som möter dig med förståelse minskar dess makt."
+    },
+    {
+      heading: "🌱 Så bygger du självkänsla",
+      text: "• Prata med dig själv som du skulle prata med en god vän\n• Bekräfta prestationer – även de små\n• Sätt gränser – det är okej att säga nej\n• Lär av misstag i stället för att döma dig själv\n• Omge dig med människor som hejar på dig\n• Öva på att säga \"jag är tillräcklig\" – även när det känns konstigt\n\nDitt värde är inte beroende av prestationer eller andras åsikter. Att bygga självkänsla tar tid – små steg leder till stora förändringar."
     }
+  ]
+},
+    copingContent: {
+  title: "Coping",
+  sections: [
+    {
+      heading: "📖 Vad är coping?",
+      text: "Coping handlar om hur du hanterar stress, utmaningar och svåra känslor. Bra copingstrategier är verktyg du kan använda när livet blir svårt.\n\nCoping handlar inte om att undvika svåra känslor, utan om att hantera dem på ett sätt som inte skadar dig. Ju fler verktyg du har, desto bättre rustad är du."
+    },
+    {
+      heading: "🎯 Problemfokuserad coping",
+      text: "Handlar om att lösa själva problemet. Fungerar bäst när du kan påverka situationen.\n\n• Identifiera problemet tydligt\n• Söka information och råd\n• Göra en konkret plan\n• Ta itu med situationen steg för steg\n• Be om praktisk hjälp\n\nExempel: Om du är stressad inför en tenta kan du göra en studieplan, be om hjälp från läraren eller bilda en studiegrupp."
+    },
+    {
+      heading: "💚 Emotionsfokuserad coping",
+      text: "Handlar om att hantera känslorna när situationen är utanför din kontroll.\n\n• Prata med någon du litar på\n• Acceptera det du inte kan förändra\n• Andningstekniker och avslappning\n• Hitta mening i situationen\n• Uttrycka känslor kreativt\n\nExempel: Vid sorg eller förlust kan du inte förändra situationen, men du kan bearbeta känslorna genom att prata om det, skriva dagbok eller söka stöd."
+    },
+    {
+      heading: "✅ Hälsosamma strategier",
+      text: "• Socialt stöd - dela bördan med andra\n• Fysisk aktivitet - rörelse frigör endorfiner\n• Kreativt uttryck - skriva, teckna, musik\n• Avslappning - andningstekniker, meditation\n• Struktur - dela upp stora uppgifter i små steg"
+    },
+    {
+      heading: "⚠️ Undvik detta",
+      text: "Vissa strategier känns bra i stunden, men gör saker värre över tid:\n\n• Undvikande - att inte ta tag i problemet\n• Droger som flykt\n• Isolering från andra människor\n• Överdrivet jobb eller träning som distraktion\n\nOm du känner igen dig i detta är det viktigt att söka hjälp. Det finns bättre alternativ."
+    },
+    {
+      heading: "🌬️ Andningsteknik 4-7-8",
+      text: "Andningen är din snabbaste väg till lugn:\n\n1. Andas in genom näsan i 4 sekunder\n2. Håll andan i 7 sekunder\n3. Andas ut genom munnen i 8 sekunder\n4. Upprepa 4 gånger\n\nDetta aktiverar kroppens avslappningsrespons och dämpar stresshormonerna."
+    }
+  ]
+},
+    stressContent: {
+  title: "Stress",
+  sections: [
+    {
+      heading: "📖 Vad är stress?",
+      text: "Stress är kroppens naturliga respons på krav och press. Lite stress kan faktiskt vara bra – det hjälper dig att vara skärpt och fokuserad.\n\nProblemet uppstår när stressen blir för stor eller pågår för länge. Då kan den påverka både den fysiska och psykiska hälsan."
+    },
+    {
+      heading: "⚖️ Bra vs. dålig stress",
+      text: "✓ Bra stress (eustress): Kortvarig och hanterbar. Ger dig energi och motivation. Hjälper dig att prestera.\n\n✗ Dålig stress (distress): Långvarig eller överväldigande. Tömmer dig på energi. Hämmar funktion och välmående."
+    },
+    {
+      heading: "🧠 Hur reagerar kroppen på negativ stress?",
+      text: "När du upplever negativ stress aktiveras \"fight or flight\"-responsen:\n\n• Hjärtat slår snabbare\n• Andningen blir snabbare\n• Musklerna spänns\n• Stresshormoner frigörs\n\nDetta var nyttigt för våra förfäder som behövde fly från rovdjur. I dag kan samma respons triggas av mejl och deadlines."
+    },
+    {
+      heading: "⚠️ Tecken på stress",
+      text: "Fysiskt: Huvudvärk, muskelspänningar, sömnproblem, trötthet, hjärtklappning, magbesvär.\n\nMentalt: Irritabilitet, koncentrationssvårigheter, ständig oro, känsla av att tappa kontrollen, svårt att fatta beslut."
+    },
+    {
+      heading: "💪 Så hanterar du stress",
+      text: "• Identifiera dina stressfaktorer\n• Prioritera och delegera – du behöver inte göra allt\n• Ta pauser under dagen\n• Rör på dig – fysisk aktivitet minskar stresshormoner\n• Säg nej – det är okej att sätta gränser\n• Se till att få tillräckligt med sömn (7–9 timmar)\n\nSök hjälp om stressen pågår länge eller om du fungerar sämre i vardagen."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Mindfulness",
+  sections: [
+    {
+      heading: "📖 Vad är mindfulness?",
+      text: "Mindfulness handlar om att vara fullt närvarande i stunden – utan att döma det du upplever. Det är ett sätt att förhålla sig till tankar och känslor som minskar stress och ökar välbefinnande.\n\nMindfulness har sina rötter i buddhistisk meditation, men är i dag evidensbaserat och används inom vården över hela världen."
+    },
+    {
+      heading: "🧠 Varför mindfulness fungerar",
+      text: "Forskning visar att regelbunden mindfulness-träning:\n\n• Minskar stress och oro\n• Förbättrar koncentration och fokus\n• Stärker immunförsvaret\n• Ökar emotionell reglering\n• Främjar bättre sömn\n• Sänker blodtrycket"
+    },
+    {
+      heading: "🌬️ Grundläggande andningsteknik",
+      text: "1. Sätt dig bekvämt och blunda\n2. Fokusera på andningen – känn luften strömma in och ut\n3. När tankarna vandrar (och det kommer de att göra!), för varsamt tillbaka uppmärksamheten till andningen\n4. Börja med 5 minuter dagligen\n\nDet handlar inte om att tömma huvudet på tankar, utan om att observera dem utan att fastna i dem."
+    },
+    {
+      heading: "👁️ 5-4-3-2-1 Jordning",
+      text: "Den här tekniken hjälper dig tillbaka till nuet:\n\n• Se 5 saker runt dig\n• Hör 4 ljud\n• Känn 3 saker du rör vid\n• Lukta 2 saker (eller tänk på 2 dofter)\n• Smaka 1 sak\n\nPerfekt när tankarna snurrar eller du känner dig överväldigad."
+    },
+    {
+      heading: "🚶 Medveten promenad",
+      text: "Att gå med full uppmärksamhet:\n\n• Känn fötterna mot marken\n• Lägg märke till hur kroppen rör sig\n• Observera omgivningen – färger, ljud, dofter\n• Låt tankarna komma och gå\n\nDu behöver inte meditera i tystnad – mindfulness kan praktiseras överallt."
+    },
+    {
+      heading: "💡 Tips för att komma igång",
+      text: "• Börja smått – 5 minuter räcker\n• Välj en fast tid varje dag\n• Använd en app som Headspace eller Insight Timer\n• Ha tålamod – det tar tid att bygga vanan\n• Kom ihåg: Det finns ingen \"perfekt\" meditation"
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Egenvård",
+  sections: [
+    {
+      heading: "📖 Vad är egenvård?",
+      text: "Egenvård handlar om medvetna handlingar du gör för att ta hand om din fysiska, mentala och emotionella hälsa. Det är inte egoism – det är nödvändigt underhåll.\n\nSom de säger på flyget: \"Sätt på din egen syrgasmask först.\" Du kan inte ta hand om andra om du själv är tom."
+    },
+    {
+      heading: "🏃 Fysisk egenvård",
+      text: "• Tillräckligt med sömn (7–9 timmar)\n• Regelbunden rörelse\n• Hälsosam och varierad mat\n• Drick tillräckligt med vatten\n• Regelbundna hälsokontroller\n• Begränsa alkohol och koffein\n• Tid ute i frisk luft"
+    },
+    {
+      heading: "🧠 Mental egenvård",
+      text: "• Sätt gränser för arbetet\n• Ta pauser under dagen\n• Lär dig något nytt\n• Begränsa skärmtid och sociala medier\n• Skriv dagbok\n• Utöva mindfulness\n• Säg nej till sådant som dränerar dig"
+    },
+    {
+      heading: "💜 Emotionell egenvård",
+      text: "• Tillåt dig att känna alla känslor\n• Prata med någon du litar på\n• Sätt gränser i relationer\n• Öva självmedkänsla\n• Gör sådant som ger dig glädje\n• Undvik människor som dränerar dig\n• Fira små segrar"
+    },
+    {
+      heading: "🎯 Gör din egenvårdsplan",
+      text: "1. Identifiera vad som ger dig energi\n2. Ta reda på vad som dränerar dig\n3. Planera in små pauser dagligen\n4. Avsätt tid för hobbyer varje vecka\n5. Gör ett \"nöd-kit\" för tuffa dagar\n\nEgenvård behöver inte vara spa och shopping – det kan vara att säga nej till en inbjudan eller ta en promenad ensam."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Tacksamhetspraktik",
+  sections: [
+    {
+      heading: "📖 Kraften i tacksamhet",
+      text: "Tacksamhet är mer än att säga \"tack\" – det är ett sätt att se på världen som fokuserar på det som är bra. Forskning visar att regelbunden tacksamhetspraktik kan:\n\n• Öka lyckonivån\n• Förbättra sömnen\n• Stärka relationer\n• Minska stress\n• Förbättra den fysiska hälsan"
+    },
+    {
+      heading: "✍️ Tacksamhetsdagbok",
+      text: "Den enklaste praktiken:\n\n1. Varje kväll, skriv ner 3 saker du är tacksam för\n2. Var specifik – \"den varma koppen kaffe i morse\" i stället för bara \"kaffe\"\n3. Variera – hitta nya saker att uppskatta\n4. Inkludera både stora och små saker\n5. Reflektera över varför du är tacksam"
+    },
+    {
+      heading: "💡 Andra sätt att praktisera",
+      text: "• Skicka ett tackmeddelande till någon\n• Stanna upp och uppskatta stunden\n• Säg högt vad du uppskattar\n• Ta bilder av saker du är tacksam för\n• Dela tacksamhet med familjen vid middagen\n• Skriv ett tackbrev (du behöver inte skicka det)"
+    },
+    {
+      heading: "🧠 Varför det fungerar",
+      text: "Vår hjärna har en tendens att fokusera på det negativa – det var användbart för överlevnaden. Tacksamhet tränar hjärnan att lägga märke till det positiva.\n\nJu mer du praktiserar, desto lättare blir det att se det goda – även under svåra dagar."
+    },
+    {
+      heading: "⚠️ Vanliga fallgropar",
+      text: "• Att känna att du \"måste\" vara tacksam\n• Att använda tacksamhet för att trycka undan svåra känslor\n• Att jämföra dig med andra som \"har det värre\"\n\nTacksamhet handlar inte om att ignorera problem, utan om att se hela bilden – både utmaningar och glädjeämnen."
+    }
+  ]
+},
+    shameContent: {
+  title: "Skam",
+  sections: [
+    {
+      heading: "Vad är skam?",
+      text: "Skam är en av de mest smärtsamma mänskliga känslorna. Medan skuld säger \"jag gjorde något fel\", säger skam \"jag ÄR fel\".\n\nSkam handlar om identitet – känslan av att vara grundläggande fel, ovärdig eller oacceptabel som människa."
+    },
+    {
+      heading: "Skillnaden mellan skam och skuld",
+      text: "🔴 SKULD handlar om handling:\n• \"Jag gjorde något dumt\"\n• Kan repareras genom en ursäkt\n• Motiverar till att göra bättre\n\n🟤 SKAM handlar om identitet:\n• \"Jag är dum\"\n• Känns som att hela jaget är trasigt\n• Leder ofta till tillbakadragande"
+    },
+    {
+      heading: "Var kommer skam ifrån?",
+      text: "Skam utvecklas ofta i barndomen genom:\n\n• Kritik och nedvärdering\n• Emotionell försummelse\n• Mobbning från jämnåriga\n• Att få höra att du är \"för mycket\" eller \"inte tillräcklig\"\n• Trauman och övergrepp\n• Kulturella och religiösa budskap"
+    },
+    {
+      heading: "Tecken på djup skam",
+      text: "• Du känner dig grundläggande annorlunda eller fel\n• Du undviker intimitet av rädsla för att bli \"avslöjad\"\n• Du kämpar med perfektionism\n• Du kritiserar dig själv konstant\n• Du känner dig ovärdig kärlek\n• Du isolerar dig från andra"
+    },
+    {
+      heading: "Hur skam påverkar oss",
+      text: "🔹 Relationer: Svårt att vara sårbar\n🔹 Psykisk hälsa: Kopplad till depression och ångest\n🔹 Beteende: Perfektionism eller tillbakadragande\n🔹 Självbild: Förstärker känslan av att \"inte vara bra nog\""
+    },
+    {
+      heading: "Hur hantera skam",
+      text: "1️⃣ Känn igen skammen – sätt ord på känslan\n2️⃣ Prata om det – skam frodas i hemlighet\n3️⃣ Öva självmedkänsla\n4️⃣ Skilj handling från identitet\n5️⃣ Sök stöd – terapi kan vara omvälvande"
+    },
+    {
+      heading: "Brené Browns forskning",
+      text: "• Skam är universell – alla känner den\n• Skam frodas i hemlighet och tystnad\n• Empati är motgiftet mot skam\n• Sårbarhet är nyckeln till tillhörighet\n\n\"Skam kan inte överleva att man pratar om den.\" – Brené Brown"
+    },
+    {
+      heading: "Kom ihåg detta",
+      text: "Du är INTE din skam. Känslan av att vara fel betyder inte att du faktiskt ÄR fel.\n\nSkam är en inlärd respons, och det som är inlärt kan avläras. Med tid och stöd kan skammens grepp släppa."
+    }
+  ]
+},
   },
   da: {
     appName: "Terapidagbogen",
@@ -18188,7 +19796,31 @@ export const translations = {
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Grænser",
+  sections: [
+    {
+      heading: "📖 Hvad er grænser?",
+      text: "Grænser er de usynlige linjer, der definerer, hvor du slutter, og andre begynder. De beskytter din tid, energi, dine følelser og dit velbefindende.\n\nAt sætte grænser er ikke egoistisk – det er nødvendigt for at passe på dig selv og have sunde relationer."
+    },
+    {
+      heading: "🔔 Typer af grænser",
+      text: "• Fysiske: Personligt rum, berøring, privatliv\n• Følelsesmæssige: Hvad du deler, hvordan folk taler til dig\n• Tid: Hvor meget tid du giver andre\n• Mentale: Dine meninger og værdier\n• Materielle: Dine ting og penge\n• Digitale: Tilgængelighed, sociale medier"
+    },
+    {
+      heading: "⚠️ Tegn på dårlige grænser",
+      text: "• Du siger ja, når du har lyst til at sige nej\n• Du tager ansvar for andres følelser\n• Du føler dig ofte udnyttet\n• Du overpræsterer for at please andre\n• Du deler for meget for hurtigt\n• Du tolererer respektløs behandling\n• Du føler skyld over at passe på dig selv"
+    },
+    {
+      heading: "💪 Sådan sætter du grænser",
+      text: "1. Kend dine egne behov og grænser\n2. Kommunikér tydeligt og direkte\n3. Brug \"jeg\"-sætninger: \"Jeg har brug for...\"\n4. Vær konsekvent – hold fast i grænserne\n5. Forvent modstand – det er normalt\n6. Husk: \"Nej\" er en fuldkommen sætning\n\nEksempel: \"Jeg sætter pris på, at du tænker på mig, men jeg kan ikke påtage mig flere opgaver lige nu.\""
+    },
+    {
+      heading: "🌱 Grænser og selvrespekt",
+      text: "At sætte grænser fortæller andre (og dig selv), at du har værdi. Det er en handling af selvrespekt.\n\nMennesker, der respekterer dig, vil respektere dine grænser. De, der ikke gør, viser dig, hvem de er.\n\nDet bliver lettere med øvelse – start med små grænser og byg videre derfra."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calmMusicForReflection: "Calm music while you reflect",
     cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
@@ -19047,7 +20679,198 @@ export const translations = {
           text: "At ændre tankemønstre tager tid, men er muligt:\n\n• Vær tålmodig med dig selv\n• Fejr små fremskridt\n• Øv dagligt - det bliver lettere\n• Søg støtte, når du har brug for det\n\nHver gang du vælger en mere balanceret tanke, styrker du nye nervebaner i hjernen."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Selvværd",
+  sections: [
+    {
+      heading: "📖 Hvad er selvværd?",
+      text: "Selvværd handler om den grundlæggende følelse, du har om dig selv – om du føler dig værdifuld og god nok som menneske. Det er ikke det samme som selvtillid.\n\nSelvtillid handler om, hvad du KAN og mestrer (f.eks. \"jeg er god til at præsentere\"). Selvværd handler om, hvem du ER (\"jeg er noget værd som menneske\").\n\nDu kan have høj selvtillid på arbejdet, men lavt selvværd. Selvværd udvikles gennem hele livet, men barndommen lægger et vigtigt fundament gennem den måde, vi blev mødt af omsorgspersoner."
+    },
+    {
+      heading: "⚠️ Tegn på lavt selvværd",
+      text: "• Konstant selvkritik og negativ indre dialog\n• Sammenligner sig negativt med andre\n• Svært ved at tage imod komplimenter\n• Sætter altid andres behov foran egne\n• Søger hele tiden bekræftelse fra andre\n• Svært ved at sige nej og sætte grænser\n• Undgår udfordringer af frygt for at mislykkes"
+    },
+    {
+      heading: "💔 Skam og selvværd",
+      text: "Skam er tæt forbundet med lavt selvværd. Mens skyld siger \"jeg gjorde noget forkert\", siger skam \"jeg ER forkert\". Skam handler om identitet – følelsen af at være grundlæggende forkert.\n\nSkam trives i hemmelighed. Modgiften er empati – at dele skammen med nogen, der møder dig med forståelse, mindsker dens magt."
+    },
+    {
+      heading: "🌱 Sådan opbygger du selvværd",
+      text: "• Tal til dig selv, som du ville tale til en god ven\n• Anerkend præstationer – også de små\n• Sæt grænser – det er okay at sige nej\n• Lær af fejl i stedet for at dømme dig selv\n• Omgiv dig med mennesker, der hepper på dig\n• Øv dig i at sige \"jeg er god nok\" – også når det føles mærkeligt\n\nDin værdi afhænger ikke af præstationer eller andres mening. At opbygge selvværd tager tid – små skridt fører til store forandringer."
     }
+  ]
+},
+    copingContent: {
+  title: "Mestring",
+  sections: [
+    {
+      heading: "📖 Hvad er mestring?",
+      text: "Mestring handler om, hvordan du håndterer stress, udfordringer og svære følelser. Gode mestringsstrategier er redskaber, du kan bruge, når livet bliver svært.\n\nMestring handler ikke om at undgå svære følelser, men om at håndtere dem på en måde, der ikke skader dig. Jo flere redskaber du har, desto bedre rustet er du."
+    },
+    {
+      heading: "🎯 Problemfokuseret mestring",
+      text: "Handler om at løse selve problemet. Bedst, når du kan påvirke situationen.\n\n• Identificere problemet tydeligt\n• Søge information og råd\n• Lave en konkret plan\n• Tage fat på situationen trin for trin\n• Bede om praktisk hjælp\n\nEksempel: Hvis du er stresset over en eksamen, kan du lave en læseplan, søge hjælp hos en lærer eller danne en læsegruppe."
+    },
+    {
+      heading: "💚 Emotionsfokuseret mestring",
+      text: "Handler om at håndtere følelserne, når situationen er uden for din kontrol.\n\n• Tale med nogen, du stoler på\n• Acceptere det, du ikke kan ændre\n• Åndedrætsteknikker og afspænding\n• Finde mening i situationen\n• Udtrykke følelser kreativt\n\nEksempel: Ved sorg eller tab kan du ikke ændre situationen, men du kan bearbejde følelserne ved at tale om det, skrive dagbog eller søge støtte."
+    },
+    {
+      heading: "✅ Sunde strategier",
+      text: "• Social støtte - del byrden med andre\n• Fysisk aktivitet - bevægelse frigiver endorfiner\n• Kreativt udtryk - skrivning, tegning, musik\n• Afspænding - åndedrætsteknikker, meditation\n• Struktur - del store opgaver op i små trin"
+    },
+    {
+      heading: "⚠️ Undgå dette",
+      text: "Nogle strategier føles gode i øjeblikket, men gør tingene værre over tid:\n\n• Undgåelse - ikke at tage fat på problemet\n• Rusmidler som flugt\n• Isolation fra andre mennesker\n• Overdrevent arbejde eller træning som distraktion\n\nHvis du kan genkende dig selv i dette, er det vigtigt at søge hjælp. Der findes bedre alternativer."
+    },
+    {
+      heading: "🌬️ Åndedrætsteknik 4-7-8",
+      text: "Åndedrættet er din hurtigste vej til ro:\n\n1. Træk vejret ind gennem næsen i 4 sekunder\n2. Hold vejret i 7 sekunder\n3. Pust ud gennem munden i 8 sekunder\n4. Gentag 4 gange\n\nDette aktiverer kroppens afslapningsrespons og dæmper stresshormonerne."
+    }
+  ]
+},
+    stressContent: {
+  title: "Stress",
+  sections: [
+    {
+      heading: "📖 Hvad er stress?",
+      text: "Stress er kroppens naturlige respons på krav og pres. Lidt stress kan faktisk være godt – det hjælper dig med at være skarp og fokuseret.\n\nProblemet opstår, når stressen bliver for stor eller varer for længe. Så kan den påvirke både den fysiske og den psykiske sundhed."
+    },
+    {
+      heading: "⚖️ God vs. dårlig stress",
+      text: "✓ God stress (eustress): Kortvarig og overskuelig. Giver dig energi og motivation. Hjælper dig med at præstere.\n\n✗ Dårlig stress (distress): Langvarig eller overvældende. Dræner dig for energi. Hæmmer funktion og trivsel."
+    },
+    {
+      heading: "🧠 Hvad er kroppens respons på negativ stress?",
+      text: "Når du oplever negativ stress, aktiveres \"fight or flight\"-responsen:\n\n• Hjertet slår hurtigere\n• Vejrtrækningen bliver hurtigere\n• Musklerne spænder\n• Stresshormoner frigives\n\nDet var nyttigt for vores forfædre, som måtte flygte fra rovdyr. I dag aktiveres den samme respons af e-mails og deadlines."
+    },
+    {
+      heading: "⚠️ Tegn på stress",
+      text: "Fysisk: Hovedpine, muskelspændinger, søvnproblemer, træthed, hjertebanken, maveproblemer.\n\nMentalt: Irritabilitet, koncentrationsbesvær, konstant bekymring, følelsen af at miste kontrollen, svært ved at træffe beslutninger."
+    },
+    {
+      heading: "💪 Sådan håndterer du stress",
+      text: "• Identificér dine stressfaktorer\n• Prioritér og uddelegér – du behøver ikke at gøre det hele\n• Hold pauser i løbet af dagen\n• Bevæg dig – fysisk aktivitet reducerer stresshormoner\n• Sig nej – det er okay at sætte grænser\n• Sørg for nok søvn (7-9 timer)\n\nSøg hjælp, hvis stressen varer ved i længere tid, eller hvis du fungerer dårligt i hverdagen."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Mindfulness",
+  sections: [
+    {
+      heading: "📖 Hvad er mindfulness?",
+      text: "Mindfulness handler om at være fuldt til stede i øjeblikket – uden at dømme det, du oplever. Det er en måde at forholde sig til tanker og følelser på, som reducerer stress og øger trivsel.\n\nMindfulness stammer fra buddhistisk meditation, men er i dag evidensbaseret og bruges i sundhedsvæsenet verden over."
+    },
+    {
+      heading: "🧠 Hvorfor mindfulness virker",
+      text: "Forskning viser, at regelmæssig mindfulness-praksis:\n\n• Reducerer stress og bekymring\n• Forbedrer koncentration og fokus\n• Styrker immunforsvaret\n• Øger følelsesregulering\n• Fremmer bedre søvn\n• Sænker blodtrykket"
+    },
+    {
+      heading: "🌬️ Grundlæggende vejrtrækningsteknik",
+      text: "1. Sæt dig komfortabelt og luk øjnene\n2. Fokuser på vejrtrækningen – mærk luften strømme ind og ud\n3. Når tankerne vandrer (og det vil de!), så før blidt opmærksomheden tilbage til vejrtrækningen\n4. Start med 5 minutter dagligt\n\nDet handler ikke om at tømme hovedet for tanker, men om at observere dem uden at blive fanget af dem."
+    },
+    {
+      heading: "👁️ 5-4-3-2-1 Forankring",
+      text: "Denne teknik bringer dig tilbage til nuet:\n\n• Se 5 ting omkring dig\n• Hør 4 lyde\n• Mærk 3 ting, du rører ved\n• Duft til 2 ting (eller tænk på 2 dufte)\n• Smag 1 ting\n\nPerfekt, når tankerne kører i ring, eller du føler dig overvældet."
+    },
+    {
+      heading: "🚶 Mindful gang",
+      text: "At gå med fuld opmærksomhed:\n\n• Mærk fødderne mod underlaget\n• Læg mærke til, hvordan kroppen bevæger sig\n• Observer omgivelserne – farver, lyde, dufte\n• Lad tankerne komme og gå\n\nDu behøver ikke at meditere i stilhed – mindfulness kan praktiseres overalt."
+    },
+    {
+      heading: "💡 Tips til at komme i gang",
+      text: "• Start i det små – 5 minutter er nok\n• Vælg et fast tidspunkt hver dag\n• Brug en app som Headspace eller Insight Timer\n• Vær tålmodig – det tager tid at opbygge vanen\n• Husk: Der findes ingen \"perfekt\" meditation"
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Egenomsorg",
+  sections: [
+    {
+      heading: "📖 Hvad er egenomsorg?",
+      text: "Egenomsorg handler om bevidste handlinger, du gør for at tage vare på din fysiske, mentale og følelsesmæssige sundhed. Det er ikke egoisme – det er nødvendigt vedligehold.\n\nSom de siger i flyet: \"Tag din egen iltmaske på først.\" Du kan ikke tage dig af andre, hvis du selv er helt tom."
+    },
+    {
+      heading: "🏃 Fysisk egenomsorg",
+      text: "• Nok søvn (7-9 timer)\n• Regelmæssig bevægelse\n• Sund og varieret kost\n• Drik nok vand\n• Regelmæssige helbredstjek\n• Begræns alkohol og koffein\n• Tid ude i frisk luft"
+    },
+    {
+      heading: "🧠 Mental egenomsorg",
+      text: "• Sæt grænser for arbejdet\n• Hold pauser i løbet af dagen\n• Lær noget nyt\n• Begræns skærmtid og sociale medier\n• Skriv dagbog\n• Praktisér mindfulness\n• Sig nej til ting, der dræner dig"
+    },
+    {
+      heading: "💜 Følelsesmæssig egenomsorg",
+      text: "• Tillad dig selv at føle alle følelser\n• Tal med nogen, du stoler på\n• Sæt grænser i relationer\n• Praktisér selvmedfølelse\n• Gør ting, der giver dig glæde\n• Undgå mennesker, der dræner dig\n• Fejr små sejre"
+    },
+    {
+      heading: "🎯 Lav din egenomsorgsplan",
+      text: "1. Identificér, hvad der giver dig energi\n2. Find ud af, hvad der dræner dig\n3. Planlæg små pauser hver dag\n4. Sæt tid af til hobbyer hver uge\n5. Lav et \"nødsæt\" til svære dage\n\nEgenomsorg behøver ikke at være spa og shopping – det kan være at sige nej til en invitation eller gå en tur alene."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Taknemmelighedspraksis",
+  sections: [
+    {
+      heading: "📖 Taknemmelighedens kraft",
+      text: "Taknemmelighed er mere end at sige \"tak\" – det er en måde at se verden på, hvor man fokuserer på det gode. Forskning viser, at regelmæssig taknemmelighedspraksis kan:\n\n• Øge lykkefølelsen\n• Forbedre søvnen\n• Styrke relationer\n• Reducere stress\n• Forbedre den fysiske sundhed"
+    },
+    {
+      heading: "✍️ Taknemmelighedsdagbog",
+      text: "Den enkleste praksis:\n\n1. Hver aften: skriv 3 ting ned, du er taknemmelig for\n2. Vær specifik – \"den varme kop kaffe i morges\" frem for bare \"kaffe\"\n3. Variér – find nye ting at værdsætte\n4. Medtag både store og små ting\n5. Reflektér over, hvorfor du er taknemmelig"
+    },
+    {
+      heading: "💡 Andre måder at praktisere på",
+      text: "• Send en takkehilsen til nogen\n• Stop op og sæt pris på øjeblikket\n• Sig højt, hvad du værdsætter\n• Tag billeder af ting, du er taknemmelig for\n• Del taknemmelighed med familien ved middagen\n• Skriv et takkebrev (du behøver ikke sende det)"
+    },
+    {
+      heading: "🧠 Hvorfor det virker",
+      text: "Vores hjerne har en tendens til at fokusere på det negative – det var nyttigt for overlevelse. Taknemmelighed træner hjernen i at lægge mærke til det positive.\n\nJo mere du øver dig, jo lettere bliver det at se det gode – selv på svære dage."
+    },
+    {
+      heading: "⚠️ Typiske faldgruber",
+      text: "• At føle, at du \"skal\" være taknemmelig\n• At bruge taknemmelighed til at undertrykke svære følelser\n• At sammenligne dig med andre, som \"har det værre\"\n\nTaknemmelighed handler ikke om at ignorere problemer, men om at se hele billedet – både udfordringer og glæder."
+    }
+  ]
+},
+    shameContent: {
+  title: "Skam",
+  sections: [
+    {
+      heading: "Hvad er skam?",
+      text: "Skam er en af de mest smertefulde menneskelige følelser. Mens skyld siger \"jeg gjorde noget forkert\", siger skam \"jeg ER forkert\".\n\nSkam handler om identitet – følelsen af at være grundlæggende forkert, uværdig eller uacceptabel som menneske."
+    },
+    {
+      heading: "Forskellen mellem skam og skyld",
+      text: "🔴 SKYLD handler om handling:\n• \"Jeg gjorde noget dumt\"\n• Kan repareres gennem en undskyldning\n• Motiverer til at gøre det bedre\n\n🟤 SKAM handler om identitet:\n• \"Jeg er dum\"\n• Føles som om hele selvet er defekt\n• Fører ofte til tilbagetrækning"
+    },
+    {
+      heading: "Hvor kommer skam fra?",
+      text: "Skam udvikles ofte i barndommen gennem:\n\n• Kritik og nedgørelse\n• Emotionel omsorgssvigt\n• Mobning fra jævnaldrende\n• At få at vide, at du er \"for meget\" eller \"ikke nok\"\n• Traumer og overgreb\n• Kulturelle og religiøse budskaber"
+    },
+    {
+      heading: "Tegn på dyb skam",
+      text: "• Du føler dig grundlæggende anderledes eller forkert\n• Du undgår intimitet af frygt for at blive \"afsløret\"\n• Du kæmper med perfektionisme\n• Du kritiserer dig selv konstant\n• Du føler dig uværdig til kærlighed\n• Du isolerer dig fra andre"
+    },
+    {
+      heading: "Hvordan skam påvirker os",
+      text: "🔹 Relationer: Svært at være sårbar\n🔹 Psykisk sundhed: Forbundet med depression og angst\n🔹 Adfærd: Perfektionisme eller tilbagetrækning\n🔹 Selvopfattelse: Forstærker \"ikke god nok\"-følelsen"
+    },
+    {
+      heading: "Hvordan man håndterer skam",
+      text: "1️⃣ Genkend skammen – sæt ord på følelsen\n2️⃣ Tal om det – skam trives i hemmelighed\n3️⃣ Øv selvmedfølelse\n4️⃣ Adskil handling fra identitet\n5️⃣ Søg støtte – terapi kan være transformerende"
+    },
+    {
+      heading: "Brené Browns forskning",
+      text: "• Skam er universel – alle føler den\n• Skam trives i hemmelighed og tavshed\n• Empati er modgiften mod skam\n• Sårbarhed er nøglen til tilhørsforhold\n\n\"Skam kan ikke overleve at blive talt om.\" – Brené Brown"
+    },
+    {
+      heading: "Husk dette",
+      text: "Du er IKKE din skam. Følelsen af at være forkert betyder ikke, at du faktisk ER forkert.\n\nSkam er en tillært reaktion, og det, der er tillært, kan aflæres. Med tid og støtte kan skammens greb løsne."
+    }
+  ]
+},
   },
   it: {
     appName: "Diario Terapeutico",
@@ -20036,7 +21859,31 @@ export const translations = {
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Confini",
+  sections: [
+    {
+      heading: "📖 Cosa sono i confini?",
+      text: "I confini sono le linee invisibili che definiscono dove finisci tu e dove iniziano gli altri. Proteggono il tuo tempo, la tua energia, le tue emozioni e il tuo benessere.\n\nStabilire confini non è egoista: è necessario per prenderti cura di te e avere relazioni sane."
+    },
+    {
+      heading: "🔔 Tipi di confini",
+      text: "• Fisici: Spazio personale, contatto fisico, privacy\n• Emotivi: Cosa condividi, come le persone ti parlano\n• Tempo: Quanto tempo dedichi agli altri\n• Mentali: Le tue opinioni e i tuoi valori\n• Materiali: Le tue cose e i tuoi soldi\n• Digitali: Reperibilità, social media"
+    },
+    {
+      heading: "⚠️ Segnali di confini poco chiari",
+      text: "• Dici sì quando vorresti dire no\n• Ti prendi la responsabilità delle emozioni degli altri\n• Ti senti spesso sfruttato/a\n• Ti sovraccarichi per compiacere gli altri\n• Condividi troppo e troppo in fretta\n• Toller(i) un trattamento irrispettoso\n• Ti senti in colpa per prenderti cura di te"
+    },
+    {
+      heading: "💪 Come stabilire confini",
+      text: "1. Riconosci i tuoi bisogni e i tuoi limiti\n2. Comunica in modo chiaro e diretto\n3. Usa frasi in prima persona: \"Io ho bisogno di...\"\n4. Sii coerente: mantieni i confini\n5. Aspettati resistenze: è normale\n6. Ricorda: \"No\" è una frase completa\n\nEsempio: \"Apprezzo che tu abbia pensato a me, ma in questo momento non posso prendermi altri incarichi.\""
+    },
+    {
+      heading: "🌱 Confini e rispetto di sé",
+      text: "Stabilire confini dice agli altri (e a te stesso/a) che hai valore. È un atto di rispetto di sé.\n\nLe persone che ti rispettano rispetteranno anche i tuoi confini. Chi non lo fa, ti mostra chi è.\n\nCon la pratica diventa più facile: inizia con confini piccoli e costruisci da lì."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calmMusicForReflection: "Calm music while you reflect",
     cameraPermissionDenied: "Camera access is denied. Go to settings to enable access.",
@@ -20914,7 +22761,198 @@ export const translations = {
           text: "Cambiare gli schemi di pensiero richiede tempo, ma è possibile:\n\n• Sii paziente con te stesso\n• Celebra i piccoli progressi\n• Pratica quotidianamente - diventa più facile\n• Cerca supporto quando ne hai bisogno\n\nOgni volta che scegli un pensiero più equilibrato, rafforzi nuove connessioni neurali nel cervello."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Autostima",
+  sections: [
+    {
+      heading: "📖 Che cos'è l'autostima?",
+      text: "L'autostima riguarda la sensazione di base che hai di te stesso/a: se ti senti una persona di valore e abbastanza così come sei. Non è la stessa cosa della fiducia in sé.\n\nLa fiducia in sé riguarda ciò che SAI fare e in cui sei competente (ad es. \"sono bravo/a a fare presentazioni\"). L'autostima riguarda chi SEI (\"valgo come essere umano\").\n\nPuoi avere molta fiducia in te al lavoro, ma una bassa autostima. L'autostima si sviluppa lungo tutto l'arco della vita, ma l'infanzia pone basi importanti, attraverso il modo in cui siamo stati accolti e trattati dalle figure di riferimento."
+    },
+    {
+      heading: "⚠️ Segnali di bassa autostima",
+      text: "• Autocritica costante e dialogo interiore negativo\n• Tendenza a confrontarsi con gli altri in modo sfavorevole\n• Difficoltà ad accettare i complimenti\n• Mettere sempre i bisogni degli altri prima dei propri\n• Cercare continuamente conferme dagli altri\n• Difficoltà a dire di no e a porre dei limiti\n• Evitare le sfide per paura di fallire"
+    },
+    {
+      heading: "💔 Vergogna e autostima",
+      text: "La vergogna è strettamente legata a una bassa autostima. Mentre il senso di colpa dice \"ho fatto qualcosa di sbagliato\", la vergogna dice \"io SONO sbagliato/a\". La vergogna riguarda l'identità: la sensazione di essere, nel profondo, difettosi.\n\nLa vergogna si alimenta nel segreto. L'antidoto è l'empatia: condividere la vergogna con qualcuno che ti accoglie con comprensione ne riduce il potere."
+    },
+    {
+      heading: "🌱 Come costruire l'autostima",
+      text: "• Parla a te stesso/a come parleresti a un buon amico\n• Riconosci i risultati, anche quelli piccoli\n• Metti dei limiti: è lecito dire di no\n• Impara dagli errori invece di giudicarti\n• Circondati di persone che ti sostengono\n• Allenati a dire \"sono abbastanza\" anche quando ti sembra strano\n\nIl tuo valore non dipende dai risultati o dall'opinione degli altri. Costruire l'autostima richiede tempo: piccoli passi portano a grandi cambiamenti."
     }
+  ]
+},
+    copingContent: {
+  title: "Strategie di coping",
+  sections: [
+    {
+      heading: "📖 Che cos’è il coping?",
+      text: "Il coping riguarda il modo in cui gestisci lo stress, le sfide e le emozioni difficili. Le buone strategie di coping sono strumenti che puoi usare quando la vita si fa dura.\n\nIl coping non significa evitare le emozioni difficili, ma affrontarle in un modo che non ti faccia male. Più strumenti hai, meglio sarai preparato."
+    },
+    {
+      heading: "🎯 Coping focalizzato sul problema",
+      text: "Consiste nel risolvere il problema alla radice. È più utile quando puoi influenzare la situazione.\n\n• Identificare chiaramente il problema\n• Cercare informazioni e consigli\n• Fare un piano concreto\n• Affrontare la situazione passo dopo passo\n• Chiedere un aiuto pratico\n\nEsempio: Se sei stressato per un esame, puoi creare un piano di studio, chiedere aiuto all’insegnante o formare un gruppo di studio."
+    },
+    {
+      heading: "💚 Coping focalizzato sulle emozioni",
+      text: "Consiste nel gestire le emozioni quando la situazione è fuori dal tuo controllo.\n\n• Parlare con qualcuno di cui ti fidi\n• Accettare ciò che non puoi cambiare\n• Tecniche di respirazione e rilassamento\n• Trovare un senso nella situazione\n• Esprimere le emozioni in modo creativo\n\nEsempio: Nel lutto o in caso di perdita non puoi cambiare la situazione, ma puoi elaborare le emozioni parlandone, scrivendo un diario o cercando sostegno."
+    },
+    {
+      heading: "✅ Strategie sane",
+      text: "• Supporto sociale - condividi il peso con gli altri\n• Attività fisica - il movimento rilascia endorfine\n• Espressione creativa - scrittura, disegno, musica\n• Rilassamento - tecniche di respirazione, meditazione\n• Struttura - suddividi i grandi compiti in piccoli passi"
+    },
+    {
+      heading: "⚠️ Evita questo",
+      text: "Alcune strategie fanno sentire meglio sul momento, ma con il tempo peggiorano le cose:\n\n• Evitamento - non affrontare il problema\n• Sostanze come via di fuga\n• Isolarsi dalle altre persone\n• Lavoro o allenamento eccessivi come distrazione\n\nSe ti riconosci in questo, è importante chiedere aiuto. Esistono alternative migliori."
+    },
+    {
+      heading: "🌬️ Tecnica di respirazione 4-7-8",
+      text: "Il respiro è la via più rapida verso la calma:\n\n1. Inspira dal naso per 4 secondi\n2. Trattieni il respiro per 7 secondi\n3. Espira dalla bocca per 8 secondi\n4. Ripeti 4 volte\n\nQuesto attiva la risposta di rilassamento del corpo e riduce gli ormoni dello stress."
+    }
+  ]
+},
+    stressContent: {
+  title: "Stress",
+  sections: [
+    {
+      heading: "📖 Che cos’è lo stress?",
+      text: "Lo stress è la risposta naturale del corpo alle richieste e alle pressioni. Un po’ di stress può persino essere utile: ti aiuta a restare vigile e concentrato.\n\nIl problema nasce quando lo stress diventa eccessivo o dura troppo a lungo. In quel caso può influire sia sulla salute fisica sia su quella psicologica."
+    },
+    {
+      heading: "⚖️ Stress positivo vs. stress negativo",
+      text: "✓ Stress positivo (eustress): Di breve durata e gestibile. Ti dà energia e motivazione. Ti aiuta a rendere al meglio.\n\n✗ Stress negativo (distress): Prolungato o travolgente. Ti prosciuga le energie. Compromette il funzionamento e il benessere."
+    },
+    {
+      heading: "🧠 Qual è la risposta del corpo allo stress negativo?",
+      text: "Quando sperimenti stress negativo, si attiva la risposta di “attacco o fuga”:\n\n• Il cuore batte più velocemente\n• Il respiro diventa più rapido\n• I muscoli si tendono\n• Vengono rilasciati ormoni dello stress\n\nQuesto era utile per i nostri antenati, che dovevano scappare dai predatori. Oggi la stessa risposta viene attivata da e-mail e scadenze."
+    },
+    {
+      heading: "⚠️ Segnali di stress",
+      text: "Fisici: Mal di testa, tensione muscolare, problemi di sonno, stanchezza, palpitazioni, disturbi gastrointestinali.\n\nMentali: Irritabilità, difficoltà di concentrazione, preoccupazione costante, sensazione di perdere il controllo, difficoltà a prendere decisioni."
+    },
+    {
+      heading: "💪 Come gestire lo stress",
+      text: "• Identifica i tuoi fattori di stress\n• Dai priorità e delega: non devi fare tutto tu\n• Fai pause durante la giornata\n• Muoviti: l’attività fisica riduce gli ormoni dello stress\n• Impara a dire di no: è legittimo mettere dei confini\n• Assicurati di dormire a sufficienza (7–9 ore)\n\nCerca aiuto se lo stress dura a lungo o se fai fatica a funzionare nella vita quotidiana."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Mindfulness",
+  sections: [
+    {
+      heading: "📖 Che cos'è la mindfulness?",
+      text: "La mindfulness consiste nell'essere pienamente presenti nel momento, senza giudicare ciò che stai vivendo. È un modo di rapportarsi a pensieri ed emozioni che riduce lo stress e aumenta il benessere.\n\nLa mindfulness deriva dalla meditazione buddhista, ma oggi è basata su evidenze scientifiche ed è utilizzata nei servizi sanitari di tutto il mondo."
+    },
+    {
+      heading: "🧠 Perché la mindfulness funziona",
+      text: "La ricerca mostra che una pratica regolare di mindfulness:\n\n• Riduce stress e preoccupazioni\n• Migliora concentrazione e attenzione\n• Rafforza il sistema immunitario\n• Aumenta la regolazione emotiva\n• Favorisce un sonno migliore\n• Riduce la pressione sanguigna"
+    },
+    {
+      heading: "🌬️ Tecnica di respirazione di base",
+      text: "1. Siediti comodamente e chiudi gli occhi\n2. Porta l'attenzione al respiro: senti l'aria entrare e uscire\n3. Quando la mente vaga (e succederà!), riporta gentilmente l'attenzione al respiro\n4. Inizia con 5 minuti al giorno\n\nNon si tratta di svuotare la mente dai pensieri, ma di osservarli senza rimanerne intrappolati."
+    },
+    {
+      heading: "👁️ Ancoraggio 5-4-3-2-1",
+      text: "Questa tecnica ti riporta al presente:\n\n• Guarda 5 cose intorno a te\n• Ascolta 4 suoni\n• Percepisci 3 cose che stai toccando\n• Annusa 2 cose (oppure pensa a 2 odori)\n• Assapora 1 cosa\n\nPerfetta quando i pensieri vorticano o ti senti sopraffatto/a."
+    },
+    {
+      heading: "🚶 Camminata mindful",
+      text: "Camminare con piena consapevolezza:\n\n• Senti i piedi a contatto con il suolo\n• Nota come si muove il corpo\n• Osserva l'ambiente: colori, suoni, odori\n• Lascia che i pensieri vadano e vengano\n\nNon hai bisogno di meditare in silenzio: la mindfulness si può praticare ovunque."
+    },
+    {
+      heading: "💡 Consigli per iniziare",
+      text: "• Inizia in piccolo: 5 minuti bastano\n• Scegli un orario fisso ogni giorno\n• Usa un'app come Headspace o Insight Timer\n• Sii paziente: ci vuole tempo per creare l'abitudine\n• Ricorda: non esiste una meditazione \"perfetta\""
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Cura di sé",
+  sections: [
+    {
+      heading: "📖 Che cos’è la cura di sé?",
+      text: "La cura di sé riguarda azioni consapevoli che fai per prenderti cura della tua salute fisica, mentale ed emotiva. Non è egoismo: è manutenzione necessaria.\n\nCome dicono in aereo: \"Indossa prima la tua maschera d’ossigeno.\" Non puoi prenderti cura degli altri se tu per primo sei a corto di energie."
+    },
+    {
+      heading: "🏃 Cura di sé fisica",
+      text: "• Sonno a sufficienza (7–9 ore)\n• Attività fisica regolare\n• Alimentazione sana e varia\n• Bere abbastanza acqua\n• Controlli medici regolari\n• Limitare alcol e caffeina\n• Tempo all’aperto, all’aria fresca"
+    },
+    {
+      heading: "🧠 Cura di sé mentale",
+      text: "• Stabilisci confini per il lavoro\n• Fai pause durante la giornata\n• Impara qualcosa di nuovo\n• Limita il tempo davanti agli schermi e sui social media\n• Tieni un diario\n• Pratica la mindfulness\n• Di’ di no a ciò che ti prosciuga"
+    },
+    {
+      heading: "💜 Cura di sé emotiva",
+      text: "• Concediti di provare tutte le emozioni\n• Parla con qualcuno di cui ti fidi\n• Metti dei confini nelle relazioni\n• Pratica l’autocompassione\n• Fai cose che ti danno gioia\n• Evita le persone che ti prosciugano\n• Festeggia i piccoli traguardi"
+    },
+    {
+      heading: "🎯 Crea il tuo piano di cura di sé",
+      text: "1. Identifica cosa ti dà energia\n2. Capisci cosa ti prosciuga\n3. Programma ogni giorno piccole pause\n4. Dedica tempo agli hobby ogni settimana\n5. Prepara un \"kit di emergenza\" per le giornate difficili\n\nLa cura di sé non deve essere per forza spa e shopping: può essere dire di no a un invito o fare una passeggiata da solo."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Pratica della gratitudine",
+  sections: [
+    {
+      heading: "📖 Il potere della gratitudine",
+      text: "La gratitudine è più che dire \"grazie\": è un modo di guardare il mondo che mette a fuoco ciò che c’è di buono. La ricerca mostra che una pratica regolare della gratitudine può:\n\n• Aumentare il livello di felicità\n• Migliorare il sonno\n• Rafforzare le relazioni\n• Ridurre lo stress\n• Migliorare la salute fisica"
+    },
+    {
+      heading: "✍️ Diario della gratitudine",
+      text: "La pratica più semplice:\n\n1. Ogni sera, scrivi 3 cose per cui sei grato/a\n2. Sii specifico/a: \"la tazza di caffè caldo di stamattina\" invece di solo \"caffè\"\n3. Varia: trova cose nuove da apprezzare\n4. Includi sia cose grandi sia piccole\n5. Rifletti sul perché ne sei grato/a"
+    },
+    {
+      heading: "💡 Altri modi per praticarla",
+      text: "• Invia un messaggio di ringraziamento a qualcuno\n• Fermati un attimo e apprezza il momento\n• Di' ad alta voce ciò che apprezzi\n• Scatta foto di cose per cui sei grato/a\n• Condividi la gratitudine con la famiglia a cena\n• Scrivi una lettera di ringraziamento (non è necessario inviarla)"
+    },
+    {
+      heading: "🧠 Perché funziona",
+      text: "Il nostro cervello tende a concentrarsi sul negativo: un tempo era utile per la sopravvivenza. La gratitudine allena il cervello a notare il positivo.\n\nPiù ti eserciti, più diventa facile vedere il buono, anche nelle giornate difficili."
+    },
+    {
+      heading: "⚠️ Trappole comuni",
+      text: "• Sentire di \"dover\" essere grato/a\n• Usare la gratitudine per reprimere emozioni difficili\n• Paragonarti ad altri che \"stanno peggio\"\n\nLa gratitudine non significa ignorare i problemi, ma vedere l’intero quadro: sia le sfide sia le gioie."
+    }
+  ]
+},
+    shameContent: {
+  title: "Vergogna",
+  sections: [
+    {
+      heading: "Che cos’è la vergogna?",
+      text: "La vergogna è una delle emozioni umane più dolorose. Mentre il senso di colpa dice \"ho fatto qualcosa di sbagliato\", la vergogna dice \"io SONO sbagliato\".\n\nLa vergogna riguarda l’identità: la sensazione di essere, come persona, fondamentalmente difettosi, indegni o inaccettabili."
+    },
+    {
+      heading: "La differenza tra vergogna e senso di colpa",
+      text: "🔴 SENSO DI COLPA riguarda l’azione:\n• \"Ho fatto una sciocchezza\"\n• Può essere riparato con delle scuse\n• Motiva a fare meglio\n\n🟤 VERGOGNA riguarda l’identità:\n• \"Sono stupido\"\n• Si vive come se tutto il sé fosse difettoso\n• Spesso porta al ritiro"
+    },
+    {
+      heading: "Da dove viene la vergogna?",
+      text: "La vergogna si sviluppa spesso nell’infanzia attraverso:\n\n• Critiche e umiliazioni\n• Trascuratezza emotiva\n• Bullismo da parte dei coetanei\n• Sentirsi dire che sei \"troppo\" o \"non abbastanza\"\n• Traumi e abusi\n• Messaggi culturali e religiosi"
+    },
+    {
+      heading: "Segnali di una vergogna profonda",
+      text: "• Ti senti fondamentalmente diverso o sbagliato\n• Eviti l’intimità per paura di essere \"smascherato\"\n• Fai fatica con il perfezionismo\n• Ti critichi costantemente\n• Ti senti indegno d’amore\n• Ti isoli dagli altri"
+    },
+    {
+      heading: "Come la vergogna ci influenza",
+      text: "🔹 Relazioni: è difficile essere vulnerabili\n🔹 Salute mentale: è collegata a depressione e ansia\n🔹 Comportamento: perfezionismo o ritiro\n🔹 Immagine di sé: rafforza la sensazione di \"non essere abbastanza\""
+    },
+    {
+      heading: "Come gestire la vergogna",
+      text: "1️⃣ Riconosci la vergogna: dai un nome all’emozione\n2️⃣ Parlane: la vergogna prospera nel segreto\n3️⃣ Pratica l’autocompassione\n4️⃣ Separa l’azione dall’identità\n5️⃣ Cerca supporto: la terapia può essere trasformativa"
+    },
+    {
+      heading: "La ricerca di Brené Brown",
+      text: "• La vergogna è universale: tutti la provano\n• La vergogna prospera nel segreto e nel silenzio\n• L’empatia è l’antidoto alla vergogna\n• La vulnerabilità è la chiave dell’appartenenza\n\n\"La vergogna non può sopravvivere quando se ne parla.\" - Brené Brown"
+    },
+    {
+      heading: "Ricorda questo",
+      text: "Tu NON sei la tua vergogna. Sentirsi sbagliati non significa che tu lo sia davvero.\n\nLa vergogna è una risposta appresa, e ciò che è appreso può essere disimparato. Con tempo e supporto, la presa della vergogna può allentarsi."
+    }
+  ]
+},
   },
   fi: {
     appName: "Terapiapäiväkirja",
@@ -21731,7 +23769,31 @@ export const translations = {
     bodyFeelingPlaceholder: "Describe any physical sensations (optional)...",
     bored: "Bored",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Rajat",
+  sections: [
+    {
+      heading: "📖 Mitä rajat ovat?",
+      text: "Rajat ovat näkymättömiä linjoja, jotka määrittävät, missä sinä päätyt ja missä muut alkavat. Ne suojaavat aikaasi, energiaasi, tunteitasi ja hyvinvointiasi.\n\nRajojen asettaminen ei ole itsekästä – se on välttämätöntä, jotta pidät huolta itsestäsi ja voit ylläpitää terveitä ihmissuhteita."
+    },
+    {
+      heading: "🔔 Rajojen tyypit",
+      text: "• Fyysiset: henkilökohtainen tila, kosketus, yksityisyys\n• Tunneperäiset: mitä jaat, miten ihmiset puhuvat sinulle\n• Aikaan liittyvät: kuinka paljon aikaa annat muille\n• Henkiset: mielipiteesi ja arvosi\n• Materiaaliset: tavarasi ja rahasi\n• Digitaaliset: tavoitettavuus, sosiaalinen media"
+    },
+    {
+      heading: "⚠️ Huonojen rajojen merkkejä",
+      text: "• Sanot kyllä, vaikka haluaisit sanoa ei\n• Otat vastuuta muiden tunteista\n• Sinusta tuntuu usein, että sinua käytetään hyväksi\n• Teet liikaa miellyttääksesi muita\n• Jaet liikaa liian nopeasti\n• Siedät epäkunnioittavaa kohtelua\n• Tunnet syyllisyyttä siitä, että pidät huolta itsestäsi"
+    },
+    {
+      heading: "💪 Näin asetat rajoja",
+      text: "1. Tunnista omat tarpeesi ja rajasi\n2. Viesti selkeästi ja suoraan\n3. Käytä \"minä\"-viestejä: \"Minä tarvitsen...\"\n4. Ole johdonmukainen – pidä kiinni rajoistasi\n5. Varaudu vastustukseen – se on normaalia\n6. Muista: \"Ei\" on kokonainen lause\n\nEsimerkki: \"Arvostan sitä, että ajattelet minua, mutta en voi ottaa nyt enempää tehtäviä.\""
+    },
+    {
+      heading: "🌱 Rajat ja itsekunnioitus",
+      text: "Rajojen asettaminen viestii muille (ja myös itsellesi), että olet arvokas. Se on itsekunnioituksen teko.\n\nIhmiset, jotka kunnioittavat sinua, kunnioittavat myös rajojasi. Ne, jotka eivät kunnioita, näyttävät sinulle, keitä he ovat.\n\nHarjoittelun myötä se helpottuu – aloita pienistä rajoista ja rakenna siitä eteenpäin."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calm: "Calm",
     calmMusicForReflection: "Calm music while you reflect",
@@ -22786,7 +24848,198 @@ export const translations = {
           text: "Ajatusmallien muuttaminen vie aikaa, mutta on mahdollista:\n\n• Ole kärsivällinen itsellesi\n• Juhli pieniä edistysaskeleita\n• Harjoittele päivittäin - se helpottuu\n• Hae tukea tarvittaessa\n\nJoka kerta kun valitset tasapainoisemman ajatuksen, vahvistat uusia hermoratoja aivoissa."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Itsetunto",
+  sections: [
+    {
+      heading: "📖 Mitä itsetunto on?",
+      text: "Itsetunto tarkoittaa perustavaa tunnetta, joka sinulla on itsestäsi – koetko olevasi arvokas ja riittävä ihmisenä. Se ei ole sama asia kuin itseluottamus.\n\nItseluottamus liittyy siihen, mitä OSAAT ja missä pärjäät (esim. \"olen hyvä pitämään esityksiä\"). Itsetunto liittyy siihen, kuka OLET (\"olen arvokas ihmisenä\").\n\nVoit olla työssäsi itsevarma, mutta itsetuntosi voi silti olla matala. Itsetunto kehittyy koko elämän ajan, mutta lapsuus luo tärkeän pohjan sen kautta, miten huoltajat ja muut läheiset aikuiset ovat sinut kohdanneet."
+    },
+    {
+      heading: "⚠️ Matalan itsetunnon merkkejä",
+      text: "• Jatkuva itsekritiikki ja negatiivinen sisäinen puhe\n• Vertaa itseään muihin itseä lannistavasti\n• Vaikea ottaa kehuja vastaan\n• Asettaa aina muiden tarpeet omien edelle\n• Hakee jatkuvasti vahvistusta muilta\n• Vaikea sanoa ei ja asettaa rajoja\n• Välttää haasteita epäonnistumisen pelon vuoksi"
+    },
+    {
+      heading: "💔 Häpeä ja itsetunto",
+      text: "Häpeä liittyy läheisesti matalaan itsetuntoon. Siinä missä syyllisyys sanoo \"tein jotain väärin\", häpeä sanoo \"minussa on jotain väärää\". Häpeä koskee identiteettiä – tunnetta siitä, että on pohjimmiltaan viallinen.\n\nHäpeä viihtyy salassa. Vastamyrkky on empatia: kun jaat häpeäsi jonkun kanssa, joka kohtaa sinut ymmärryksellä, sen valta vähenee."
+    },
+    {
+      heading: "🌱 Näin vahvistat itsetuntoa",
+      text: "• Puhu itsellesi kuten puhuisit hyvälle ystävälle\n• Huomaa ja tunnista onnistumiset – myös pienet\n• Aseta rajat – saat sanoa ei\n• Opi virheistä sen sijaan, että tuomitsisit itsesi\n• Ympäröi itsesi ihmisillä, jotka kannustavat sinua\n• Harjoittele sanomaan \"olen riittävä\" – vaikka se tuntuisi oudolta\n\nArvosi ei riipu suorituksista tai muiden mielipiteistä. Itsetunnon rakentaminen vie aikaa – pienet askeleet johtavat suuriin muutoksiin."
     }
+  ]
+},
+    copingContent: {
+  title: "Selvselviytyminen",
+  sections: [
+    {
+      heading: "📖 Mitä selviytyminen on?",
+      text: "Selviytyminen tarkoittaa sitä, miten käsittelet stressiä, haasteita ja vaikeita tunteita. Hyvät selviytymiskeinot ovat työkaluja, joita voit käyttää silloin kun elämä tuntuu vaikealta.\n\nSelviytyminen ei tarkoita vaikeiden tunteiden välttelyä, vaan niiden kohtaamista tavalla, joka ei vahingoita sinua. Mitä enemmän työkaluja sinulla on, sitä paremmin olet varautunut."
+    },
+    {
+      heading: "🎯 Ongelmakeskeinen selviytyminen",
+      text: "Tarkoittaa itse ongelman ratkaisemista. Toimii parhaiten silloin, kun voit vaikuttaa tilanteeseen.\n\n• Tunnistaa ongelma selkeästi\n• Etsiä tietoa ja neuvoja\n• Tehdä konkreettinen suunnitelma\n• Tarttua tilanteeseen askel askeleelta\n• Pyytää käytännön apua\n\nEsimerkki: Jos sinua stressaa koe, voit tehdä lukusuunnitelman, pyytää apua opettajalta tai perustaa lukupiirin."
+    },
+    {
+      heading: "💚 Tunnetäyteinen selviytyminen",
+      text: "Tarkoittaa tunteiden käsittelyä silloin, kun tilanne on oman kontrollisi ulkopuolella.\n\n• Puhua jonkun luotettavan kanssa\n• Hyväksyä se, mitä et voi muuttaa\n• Hengitystekniikat ja rentoutuminen\n• Löytää tilanteesta merkitystä\n• Ilmaista tunteita luovasti\n\nEsimerkki: Surussa tai menetyksessä et voi muuttaa tilannetta, mutta voit käsitellä tunteita puhumalla siitä, kirjoittamalla päiväkirjaa tai hakemalla tukea."
+    },
+    {
+      heading: "✅ Terveet keinot",
+      text: "• Sosiaalinen tuki – jaa taakkaa muiden kanssa\n• Liikunta – liike vapauttaa endorfiineja\n• Luova ilmaisu – kirjoittaminen, piirtäminen, musiikki\n• Rentoutuminen – hengitystekniikat, meditaatio\n• Rakenne – pilko suuret tehtävät pieniin askeliin"
+    },
+    {
+      heading: "⚠️ Vältä tätä",
+      text: "Jotkin keinot tuntuvat hetkessä helpottavilta, mutta pitkällä aikavälillä pahentavat tilannetta:\n\n• Välttely – ettet tartu ongelmaan\n• Päihteet pakokeinona\n• Eristäytyminen muista ihmisistä\n• Liiallinen työnteko tai treenaaminen huomion siirtämiseksi\n\nJos tunnistat itsesi tästä, on tärkeää hakea apua. On olemassa parempia vaihtoehtoja."
+    },
+    {
+      heading: "🌬️ Hengitystekniikka 4-7-8",
+      text: "Hengitys on nopein reittisi rauhoittumiseen:\n\n1. Hengitä sisään nenän kautta 4 sekunnin ajan\n2. Pidätä hengitystä 7 sekuntia\n3. Hengitä ulos suun kautta 8 sekunnin ajan\n4. Toista 4 kertaa\n\nTämä aktivoi kehon rentoutumisreaktion ja vähentää stressihormonien vaikutusta."
+    }
+  ]
+},
+    stressContent: {
+  title: "Stressi",
+  sections: [
+    {
+      heading: "📖 Mitä stressi on?",
+      text: "Stressi on kehon luonnollinen reaktio vaatimuksiin ja paineeseen. Pieni määrä stressiä voi olla jopa hyödyksi – se auttaa sinua pysymään virkeänä ja keskittyneenä.\n\nOngelma syntyy, kun stressiä on liikaa tai se jatkuu liian pitkään. Silloin se voi vaikuttaa sekä fyysiseen että psyykkiseen terveyteen."
+    },
+    {
+      heading: "⚖️ Hyvä vs. haitallinen stressi",
+      text: "✓ Hyvä stressi (eustressi): Lyhytaikaista ja hallittavaa. Antaa energiaa ja motivaatiota. Auttaa suoriutumaan.\n\n✗ Haitallinen stressi (distressi): Pitkittynyttä tai ylivoimaiselta tuntuvaa. Vie energiaa. Heikentää toimintakykyä ja hyvinvointia."
+    },
+    {
+      heading: "🧠 Miten keho reagoi haitalliseen stressiin?",
+      text: "Kun koet haitallista stressiä, \"taistele tai pakene\" -reaktio aktivoituu:\n\n• Sydän lyö nopeammin\n• Hengitys tihenee\n• Lihakset jännittyvät\n• Stressihormoneja vapautuu\n\nTämä oli hyödyllistä esi-isillemme, joiden piti paeta petoja. Nykyään sama reaktio käynnistyy sähköposteista ja deadlineista."
+    },
+    {
+      heading: "⚠️ Stressin merkkejä",
+      text: "Fyysiset: Päänsärky, lihasjännitys, uniongelmat, väsymys, sydämentykytys, vatsavaivat.\n\nPsyykkiset: Ärtyneisyys, keskittymisvaikeudet, jatkuva huolehtiminen, tunne hallinnan menettämisestä, vaikeus tehdä päätöksiä."
+    },
+    {
+      heading: "💪 Näin hallitset stressiä",
+      text: "• Tunnista omat stressitekijäsi\n• Priorisoi ja delegoi – sinun ei tarvitse tehdä kaikkea\n• Pidä taukoja päivän aikana\n• Liiku – fyysinen aktiivisuus vähentää stressihormoneja\n• Sano ei – rajojen asettaminen on sallittua\n• Huolehdi riittävästä unesta (7–9 tuntia)\n\nHae apua, jos stressi jatkuu pitkään tai toimintakykysi arjessa heikkenee."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Mindfulness",
+  sections: [
+    {
+      heading: "📖 Mitä mindfulness on?",
+      text: "Mindfulness tarkoittaa sitä, että olet täysin läsnä tässä hetkessä – tuomitsematta sitä, mitä koet. Se on tapa suhtautua ajatuksiin ja tunteisiin niin, että stressi vähenee ja hyvinvointi lisääntyy.\n\nMindfulness pohjautuu buddhalaisiin meditaatioperinteisiin, mutta nykyään se on tutkittuun näyttöön perustuva menetelmä ja sitä käytetään terveydenhuollossa ympäri maailmaa."
+    },
+    {
+      heading: "🧠 Miksi mindfulness toimii",
+      text: "Tutkimukset osoittavat, että säännöllinen mindfulness-harjoittelu:\n\n• Vähentää stressiä ja huolta\n• Parantaa keskittymistä ja tarkkaavaisuutta\n• Vahvistaa immuunijärjestelmää\n• Lisää tunnesäätelyä\n• Edistää parempaa unta\n• Alentaa verenpainetta"
+    },
+    {
+      heading: "🌬️ Perushengitystekniikka",
+      text: "1. Istu mukavasti ja sulje silmät\n2. Keskity hengitykseen – tunne, miten ilma virtaa sisään ja ulos\n3. Kun mieli harhailee (ja niin se tekee!), tuo huomio lempeästi takaisin hengitykseen\n4. Aloita 5 minuutilla päivässä\n\nTarkoitus ei ole tyhjentää mieltä ajatuksista, vaan tarkkailla niitä ilman, että jäät niihin kiinni."
+    },
+    {
+      heading: "👁️ 5-4-3-2-1 Ankkuroituminen",
+      text: "Tämä tekniikka tuo sinut takaisin nykyhetkeen:\n\n• Katso 5 asiaa ympärilläsi\n• Kuule 4 ääntä\n• Tunne 3 asiaa, joita kosketat\n• Haista 2 asiaa (tai ajattele 2 tuoksua)\n• Maista 1 asia\n\nTäydellinen silloin, kun ajatukset pyörivät kehää tai tunnet olosi ylikuormittuneeksi."
+    },
+    {
+      heading: "🚶 Tietoinen kävely",
+      text: "Kävelyä täydellä tietoisuudella:\n\n• Tunnustele jalkapohjien kosketusta maahan\n• Huomaa, miten keho liikkuu\n• Havainnoi ympäristöä – värejä, ääniä, tuoksuja\n• Anna ajatusten tulla ja mennä\n\nSinun ei tarvitse meditoida hiljaisuudessa – mindfulnessia voi harjoittaa missä tahansa."
+    },
+    {
+      heading: "💡 Vinkkejä aloittamiseen",
+      text: "• Aloita pienestä – 5 minuuttia riittää\n• Valitse joka päivälle sama ajankohta\n• Käytä sovellusta, kuten Headspace tai Insight Timer\n• Ole kärsivällinen – tavan rakentaminen vie aikaa\n• Muista: \"täydellistä\" meditaatiota ei ole"
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Itsestä huolehtiminen",
+  sections: [
+    {
+      heading: "📖 Mitä itsestä huolehtiminen on?",
+      text: "Itsestä huolehtiminen tarkoittaa tietoisia tekoja, joilla pidät huolta fyysisestä, psyykkisestä ja emotionaalisesta hyvinvoinnistasi. Se ei ole itsekkyyttä – se on välttämätöntä ylläpitoa.\n\nKuten lentokoneessa sanotaan: \"Aseta oma happimaskisi ensin.\" Et voi huolehtia muista, jos olet itse aivan loppu."
+    },
+    {
+      heading: "🏃 Fyysinen itsestä huolehtiminen",
+      text: "• Riittävä uni (7–9 tuntia)\n• Säännöllinen liikkuminen\n• Terveellinen ja monipuolinen ruokavalio\n• Juo riittävästi vettä\n• Säännölliset terveystarkastukset\n• Rajoita alkoholia ja kofeiinia\n• Aikaa ulkona raikkaassa ilmassa"
+    },
+    {
+      heading: "🧠 Psyykkinen itsestä huolehtiminen",
+      text: "• Aseta rajat työlle\n• Pidä taukoja päivän aikana\n• Opettele jotain uutta\n• Rajoita ruutuaikaa ja sosiaalista mediaa\n• Kirjoita päiväkirjaa\n• Harjoita tietoisuustaitoja (mindfulness)\n• Sano ei asioille, jotka vievät sinulta voimia"
+    },
+    {
+      heading: "💜 Emotionaalinen itsestä huolehtiminen",
+      text: "• Salli itsesi tuntea kaikki tunteet\n• Puhu jonkun luotettavan kanssa\n• Aseta rajat ihmissuhteissa\n• Harjoita itsemyötätuntoa\n• Tee asioita, jotka tuottavat sinulle iloa\n• Vältä ihmisiä, jotka vievät sinulta voimia\n• Juhli pieniä voittoja"
+    },
+    {
+      heading: "🎯 Tee oma itsestä huolehtimisen suunnitelmasi",
+      text: "1. Tunnista, mikä antaa sinulle energiaa\n2. Selvitä, mikä vie sinulta voimia\n3. Suunnittele päivittäin pieniä taukoja\n4. Varaa viikoittain aikaa harrastuksille\n5. Tee \"hätäpakkaus\" vaikeita päiviä varten\n\nItsestä huolehtimisen ei tarvitse olla kylpylää ja shoppailua – se voi olla myös sitä, että sanot ei kutsulle tai lähdet kävelylle yksin."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Kiitollisuusharjoitus",
+  sections: [
+    {
+      heading: "📖 Kiitollisuuden voima",
+      text: "Kiitollisuus on enemmän kuin \"kiitos\" sanomista – se on tapa katsoa maailmaa ja keskittyä hyvään. Tutkimus osoittaa, että säännöllinen kiitollisuusharjoittelu voi:\n\n• Lisätä onnellisuutta\n• Parantaa unta\n• Vahvistaa ihmissuhteita\n• Vähentää stressiä\n• Parantaa fyysistä terveyttä"
+    },
+    {
+      heading: "✍️ Kiitollisuuspäiväkirja",
+      text: "Yksinkertaisin harjoitus:\n\n1. Kirjoita joka ilta ylös 3 asiaa, joista olet kiitollinen\n2. Ole tarkka – mieluummin \"lämmin kahvikuppi aamulla\" kuin pelkkä \"kahvi\"\n3. Vaihtele – etsi uusia asioita, joita arvostaa\n4. Sisällytä sekä suuria että pieniä asioita\n5. Pohdi, miksi olet kiitollinen"
+    },
+    {
+      heading: "💡 Muita tapoja harjoitella",
+      text: "• Lähetä kiitosviesti jollekin\n• Pysähdy ja arvosta hetkeä\n• Sano ääneen, mitä arvostat\n• Ota kuvia asioista, joista olet kiitollinen\n• Jaa kiitollisuutta perheen kanssa päivällisellä\n• Kirjoita kiitoskirje (sinun ei tarvitse lähettää sitä)"
+    },
+    {
+      heading: "🧠 Miksi se toimii",
+      text: "Aivomme suuntautuvat helposti negatiiviseen – siitä oli hyötyä selviytymisen kannalta. Kiitollisuus harjoittaa aivoja huomaamaan myös myönteisen.\n\nMitä enemmän harjoittelet, sitä helpommaksi tulee nähdä hyvä – myös vaikeina päivinä."
+    },
+    {
+      heading: "⚠️ Yleiset sudenkuopat",
+      text: "• Tunne siitä, että sinun \"pitäisi\" olla kiitollinen\n• Kiitollisuuden käyttäminen vaikeiden tunteiden tukahduttamiseen\n• Itsesi vertaaminen muihin, joilla \"on asiat huonommin\"\n\nKiitollisuus ei tarkoita ongelmien sivuuttamista, vaan koko kuvan näkemistä – sekä haasteet että ilot."
+    }
+  ]
+},
+    shameContent: {
+  title: "Häpeä",
+  sections: [
+    {
+      heading: "Mitä häpeä on?",
+      text: "Häpeä on yksi kivuliaimmista inhimillisistä tunteista. Kun syyllisyys sanoo \"tein jotain väärin\", häpeä sanoo \"MINÄ olen väärä\".\n\nHäpeä liittyy identiteettiin – tunteeseen siitä, että on pohjimmiltaan viallinen, arvoton tai ihmisarvoltaan kelpaamaton."
+    },
+    {
+      heading: "Häpeän ja syyllisyyden ero",
+      text: "🔴 SYYLLISYYS liittyy tekoihin:\n• \"Tein jotain tyhmää\"\n• Voidaan korjata pyytämällä anteeksi\n• Motivoi toimimaan paremmin\n\n🟤 HÄPEÄ liittyy identiteettiin:\n• \"Olen tyhmä\"\n• Tuntuu siltä kuin koko minä olisi viallinen\n• Johtaa usein vetäytymiseen"
+    },
+    {
+      heading: "Mistä häpeä tulee?",
+      text: "Häpeä kehittyy usein lapsuudessa esimerkiksi seuraavista:\n\n• Kritiikki ja vähättely\n• Emotionaalinen laiminlyönti\n• Kiusaaminen ikätovereiden taholta\n• Sinulle sanotaan, että olet \"liikaa\" tai \"et riitä\"\n• Traumaattiset kokemukset ja hyväksikäyttö\n• Kulttuuriset ja uskonnolliset viestit"
+    },
+    {
+      heading: "Syvän häpeän merkkejä",
+      text: "• Koet olevasi pohjimmiltaan erilainen tai viallinen\n• Välttelet läheisyyttä peläten, että sinut \"paljastetaan\"\n• Kamppailet perfektionismin kanssa\n• Arvostelet itseäsi jatkuvasti\n• Koet olevasi rakkauden arvoinen\n• Eristäydyt muista"
+    },
+    {
+      heading: "Miten häpeä vaikuttaa meihin",
+      text: "🔹 Ihmissuhteet: Haastavaa olla haavoittuvainen\n🔹 Mielenterveys: Yhteydessä masennukseen ja ahdistukseen\n🔹 Käyttäytyminen: Perfektionismia tai vetäytymistä\n🔹 Minäkuva: Vahvistaa \"en ole tarpeeksi hyvä\" -tunnetta"
+    },
+    {
+      heading: "Miten häpeää voi käsitellä",
+      text: "1️⃣ Tunnista häpeä – nimeä tunne\n2️⃣ Puhu siitä – häpeä kukoistaa salailussa\n3️⃣ Harjoita itsemyötätuntoa\n4️⃣ Erota teko identiteetistä\n5️⃣ Hae tukea – terapia voi olla mullistavaa"
+    },
+    {
+      heading: "Brené Brownin tutkimus",
+      text: "• Häpeä on universaalia – kaikki kokevat sitä\n• Häpeä viihtyy salassa ja hiljaisuudessa\n• Empatia on vastalääke häpeälle\n• Haavoittuvuus on avain yhteenkuuluvuuteen\n\n\"Häpeä ei selviä hengissä, jos siitä puhutaan.\" – Brené Brown"
+    },
+    {
+      heading: "Muista tämä",
+      text: "Sinä ET ole häpeäsi. Se, että sinusta tuntuu olevasi vääränlainen, ei tarkoita, että todella OLET vääränlainen.\n\nHäpeä on opittu reaktio, ja sen minkä on oppinut, voi myös oppia pois. Ajan ja tuen myötä häpeän ote voi hellittää."
+    }
+  ]
+},
   },
   nl: {
     appName: "Therapiedagboek",
@@ -23603,7 +25856,31 @@ export const translations = {
     bodyFeelingPlaceholder: "Describe any physical sensations (optional)...",
     bored: "Bored",
     boundaries: "Boundaries",
-    boundariesContent: "Boundaries",
+    boundariesContent: {
+  title: "Grenzen",
+  sections: [
+    {
+      heading: "📖 Wat zijn grenzen?",
+      text: "Grenzen zijn de onzichtbare lijnen die bepalen waar jij ophoudt en de ander begint. Ze beschermen je tijd, energie, gevoelens en welzijn.\n\nGrenzen stellen is niet egoïstisch - het is noodzakelijk om goed voor jezelf te zorgen en gezonde relaties te hebben."
+    },
+    {
+      heading: "🔔 Soorten grenzen",
+      text: "• Fysiek: persoonlijke ruimte, aanraking, privacy\n• Emotioneel: wat je deelt, hoe mensen tegen je praten\n• Tijd: hoeveel tijd je aan anderen geeft\n• Mentaal: jouw meningen en waarden\n• Materieel: jouw spullen en geld\n• Digitaal: bereikbaarheid, sociale media"
+    },
+    {
+      heading: "⚠️ Signalen van slechte grenzen",
+      text: "• Je zegt ja terwijl je nee wilt zeggen\n• Je neemt verantwoordelijkheid voor de gevoelens van anderen\n• Je voelt je vaak gebruikt\n• Je werkt te hard om anderen tevreden te stellen\n• Je deelt te veel, te snel\n• Je tolereert respectloos gedrag\n• Je voelt je schuldig als je voor jezelf zorgt"
+    },
+    {
+      heading: "💪 Zo stel je grenzen",
+      text: "1. Ken je eigen behoeften en grenzen\n2. Communiceer duidelijk en direct\n3. Gebruik \"ik\"-zinnen: \"Ik heb nodig...\"\n4. Wees consequent - houd vast aan je grenzen\n5. Verwacht weerstand - dat is normaal\n6. Onthoud: \"Nee\" is een volledige zin\n\nVoorbeeld: \"Ik waardeer het dat je aan me denkt, maar ik kan nu geen extra taken op me nemen.\""
+    },
+    {
+      heading: "🌱 Grenzen en zelfrespect",
+      text: "Grenzen stellen laat anderen (en jezelf) zien dat je waarde hebt. Het is een daad van zelfrespect.\n\nMensen die je respecteren, zullen je grenzen respecteren. Wie dat niet doet, laat je zien wie hij of zij is.\n\nMet oefening wordt het makkelijker - begin met kleine grenzen en bouw van daaruit verder."
+    }
+  ]
+},
     burnout: "Feeling burned out",
     calm: "Calm",
     calmMusicForReflection: "Calm music while you reflect",
@@ -24658,7 +26935,198 @@ export const translations = {
           text: "Denkpatronen veranderen kost tijd, maar is mogelijk:\n\n• Wees geduldig met jezelf\n• Vier kleine vooruitgang\n• Oefen dagelijks - het wordt makkelijker\n• Zoek ondersteuning wanneer je die nodig hebt\n\nElke keer dat je een meer gebalanceerde gedachte kiest, versterk je nieuwe neurale verbindingen in de hersenen."
         }
       ]
+    },
+    selfEsteemContent: {
+  title: "Zelfwaardering",
+  sections: [
+    {
+      heading: "📖 Wat is zelfwaardering?",
+      text: "Zelfwaardering gaat over het fundamentele gevoel dat je over jezelf hebt – of je je waardevol en goed genoeg voelt als mens. Het is niet hetzelfde als zelfvertrouwen.\n\nZelfvertrouwen gaat over wat je KUNT en waar je goed in bent (bijv. \"ik ben goed in presenteren\"). Zelfwaardering gaat over wie je BENT (\"ik ben als mens iets waard\").\n\nJe kunt op je werk veel zelfvertrouwen hebben, maar toch een lage zelfwaardering. Zelfwaardering ontwikkelt zich gedurende je hele leven, maar de kindertijd legt een belangrijke basis door de manier waarop opvoeders en verzorgers op ons reageerden."
+    },
+    {
+      heading: "⚠️ Signalen van een lage zelfwaardering",
+      text: "• Constante zelfkritiek en negatieve innerlijke dialoog\n• Jezelf op een negatieve manier vergelijken met anderen\n• Moeite met het aannemen van complimenten\n• Altijd de behoeften van anderen boven die van jezelf stellen\n• Steeds bevestiging zoeken bij anderen\n• Moeite met nee zeggen en grenzen stellen\n• Uitdagingen vermijden uit angst om te falen"
+    },
+    {
+      heading: "💔 Schaamte en zelfwaardering",
+      text: "Schaamte is nauw verbonden met een lage zelfwaardering. Waar schuld zegt: \"ik heb iets fout gedaan\", zegt schaamte: \"ik ben fout\". Schaamte gaat over identiteit – het gevoel dat je in de kern niet deugt.\n\nSchaamte gedijt in het verborgene. Het tegengif is empathie – schaamte delen met iemand die je met begrip tegemoetkomt, vermindert haar macht."
+    },
+    {
+      heading: "🌱 Zo bouw je zelfwaardering op",
+      text: "• Praat tegen jezelf zoals je tegen een goede vriend(in) zou praten\n• Erken je prestaties – ook de kleine\n• Stel grenzen – je mag nee zeggen\n• Leer van fouten in plaats van jezelf te veroordelen\n• Omring je met mensen die je aanmoedigen\n• Oefen met zeggen: \"ik ben goed genoeg\" – zelfs als het vreemd voelt\n\nJe waarde hangt niet af van prestaties of van de mening van anderen. Zelfwaardering opbouwen kost tijd – kleine stappen leiden tot grote veranderingen."
     }
+  ]
+},
+    copingContent: {
+  title: "Coping",
+  sections: [
+    {
+      heading: "📖 Wat is coping?",
+      text: "Coping gaat over hoe je omgaat met stress, uitdagingen en moeilijke gevoelens. Goede copingstrategieën zijn hulpmiddelen die je kunt inzetten wanneer het leven zwaar wordt.\n\nCoping gaat niet over het vermijden van moeilijke gevoelens, maar over ermee omgaan op een manier die jou niet schaadt. Hoe meer hulpmiddelen je hebt, hoe beter je bent toegerust."
+    },
+    {
+      heading: "🎯 Probleemgerichte coping",
+      text: "Gaat over het oplossen van het probleem zelf. Het werkt het best wanneer je de situatie kunt beïnvloeden.\n\n• Het probleem duidelijk in kaart brengen\n• Informatie en advies zoeken\n• Een concreet plan maken\n• De situatie stap voor stap aanpakken\n• Om praktische hulp vragen\n\nVoorbeeld: Als je stress hebt voor een examen, kun je een studieschema maken, hulp vragen aan een docent, of een studiegroep vormen."
+    },
+    {
+      heading: "💚 Emotiegerichte coping",
+      text: "Gaat over het omgaan met je gevoelens wanneer de situatie buiten jouw controle ligt.\n\n• Praten met iemand die je vertrouwt\n• Accepteren wat je niet kunt veranderen\n• Ademhalingstechnieken en ontspanning\n• Betekenis proberen te vinden in de situatie\n• Gevoelens creatief uiten\n\nVoorbeeld: Bij rouw of verlies kun je de situatie niet veranderen, maar je kunt je gevoelens verwerken door erover te praten, een dagboek bij te houden, of steun te zoeken."
+    },
+    {
+      heading: "✅ Gezonde strategieën",
+      text: "• Sociale steun - deel de last met anderen\n• Lichaamsbeweging - beweging maakt endorfines vrij\n• Creatieve expressie - schrijven, tekenen, muziek\n• Ontspanning - ademhalingstechnieken, meditatie\n• Structuur - verdeel grote taken in kleine stappen"
+    },
+    {
+      heading: "⚠️ Vermijd dit",
+      text: "Sommige strategieën voelen op het moment goed, maar maken het op de lange termijn erger:\n\n• Vermijding - het probleem niet aanpakken\n• Middelengebruik als vlucht\n• Je isoleren van andere mensen\n• Overmatig werken of sporten als afleiding\n\nAls je jezelf hierin herkent, is het belangrijk om hulp te zoeken. Er zijn betere alternatieven."
+    },
+    {
+      heading: "🌬️ Ademhalingstechniek 4-7-8",
+      text: "Je ademhaling is je snelste weg naar rust:\n\n1. Adem 4 seconden in door je neus\n2. Houd je adem 7 seconden vast\n3. Adem 8 seconden uit door je mond\n4. Herhaal 4 keer\n\nDit activeert de ontspanningsreactie van het lichaam en verlaagt de stresshormonen."
+    }
+  ]
+},
+    stressContent: {
+  title: "Stress",
+  sections: [
+    {
+      heading: "📖 Wat is stress?",
+      text: "Stress is de natuurlijke reactie van je lichaam op eisen en druk. Een beetje stress kan zelfs goed zijn – het helpt je alert en gefocust te blijven.\n\nHet probleem ontstaat wanneer stress te groot wordt of te lang aanhoudt. Dan kan het zowel je lichamelijke als je psychische gezondheid beïnvloeden."
+    },
+    {
+      heading: "⚖️ Goede vs. slechte stress",
+      text: "✓ Goede stress (eustress): Kortdurend en behapbaar. Geeft je energie en motivatie. Helpt je presteren.\n\n✗ Slechte stress (distress): Langdurig of overweldigend. Put je uit. Belemmert functioneren en welbevinden."
+    },
+    {
+      heading: "🧠 Wat is de reactie van het lichaam op negatieve stress?",
+      text: "Wanneer je negatieve stress ervaart, wordt de \"fight-or-flight\"-reactie geactiveerd:\n\n• Je hart klopt sneller\n• Je ademhaling versnelt\n• Je spieren spannen zich aan\n• Stresshormonen komen vrij\n\nDit was nuttig voor onze voorouders, die moesten vluchten voor roofdieren. Tegenwoordig wordt dezelfde reactie geactiveerd door e-mails en deadlines."
+    },
+    {
+      heading: "⚠️ Signalen van stress",
+      text: "Lichamelijk: Hoofdpijn, spierspanning, slaapproblemen, vermoeidheid, hartkloppingen, maag- en darmklachten.\n\nMentaal: Prikkelbaarheid, concentratieproblemen, voortdurend piekeren, het gevoel de controle te verliezen, moeite met beslissingen nemen."
+    },
+    {
+      heading: "💪 Zo ga je om met stress",
+      text: "• Breng je stressfactoren in kaart\n• Stel prioriteiten en delegeer – je hoeft niet alles te doen\n• Neem pauzes gedurende de dag\n• Beweeg – lichamelijke activiteit vermindert stresshormonen\n• Zeg nee – je mag grenzen stellen\n• Zorg voor voldoende slaap (7-9 uur)\n\nZoek hulp als de stress lang aanhoudt of als je in het dagelijks leven minder goed functioneert."
+    }
+  ]
+},
+    mindfulnessContent: {
+  title: "Mindfulness",
+  sections: [
+    {
+      heading: "📖 Wat is mindfulness?",
+      text: "Mindfulness draait om volledig aanwezig zijn in het moment – zonder te oordelen over wat je ervaart. Het is een manier om met gedachten en gevoelens om te gaan die stress vermindert en het welzijn vergroot.\n\nMindfulness komt voort uit boeddhistische meditatie, maar is tegenwoordig evidence-based en wordt wereldwijd in de gezondheidszorg toegepast."
+    },
+    {
+      heading: "🧠 Waarom mindfulness werkt",
+      text: "Onderzoek laat zien dat regelmatige mindfulness-beoefening:\n\n• Stress en piekeren vermindert\n• Concentratie en focus verbetert\n• Het immuunsysteem versterkt\n• De emotieregulatie vergroot\n• Betere slaap bevordert\n• De bloeddruk verlaagt"
+    },
+    {
+      heading: "🌬️ Basistechniek voor ademhaling",
+      text: "1. Ga comfortabel zitten en sluit je ogen\n2. Richt je aandacht op je ademhaling – voel de lucht in- en uitstromen\n3. Wanneer je gedachten afdwalen (en dat zullen ze!), breng je aandacht dan zachtjes terug naar je ademhaling\n4. Begin met 5 minuten per dag\n\nHet gaat er niet om je hoofd leeg te maken, maar om je gedachten te observeren zonder erin meegetrokken te worden."
+    },
+    {
+      heading: "👁️ 5-4-3-2-1 Aarding",
+      text: "Deze techniek brengt je terug naar het hier en nu:\n\n• Zie 5 dingen om je heen\n• Hoor 4 geluiden\n• Voel 3 dingen die je aanraakt\n• Ruik 2 dingen (of denk aan 2 geuren)\n• Proef 1 ding\n\nPerfect wanneer je gedachten blijven malen of je je overweldigd voelt."
+    },
+    {
+      heading: "🚶 Mindful wandelen",
+      text: "Wandelen met volledige aandacht:\n\n• Voel je voeten op de grond\n• Merk op hoe je lichaam beweegt\n• Observeer je omgeving – kleuren, geluiden, geuren\n• Laat gedachten komen en gaan\n\nJe hoeft niet in stilte te mediteren – mindfulness kun je overal beoefenen."
+    },
+    {
+      heading: "💡 Tips om te beginnen",
+      text: "• Begin klein – 5 minuten is genoeg\n• Kies elke dag een vast moment\n• Gebruik een app zoals Headspace of Insight Timer\n• Wees geduldig – het kost tijd om er een gewoonte van te maken\n• Onthoud: er bestaat geen \"perfecte\" meditatie"
+    }
+  ]
+},
+    selfCareContent: {
+  title: "Zelfzorg",
+  sections: [
+    {
+      heading: "📖 Wat is zelfzorg?",
+      text: "Zelfzorg gaat over bewuste acties die je onderneemt om goed te zorgen voor je fysieke, mentale en emotionele gezondheid. Het is geen egoïsme – het is noodzakelijk onderhoud.\n\nZoals ze in het vliegtuig zeggen: \"Zet eerst je eigen zuurstofmasker op.\" Je kunt niet voor anderen zorgen als je zelf leeg bent."
+    },
+    {
+      heading: "🏃 Fysieke zelfzorg",
+      text: "• Genoeg slaap (7-9 uur)\n• Regelmatig bewegen\n• Gezonde en gevarieerde voeding\n• Drink voldoende water\n• Regelmatige gezondheidscontroles\n• Beperk alcohol en cafeïne\n• Tijd buiten in de frisse lucht"
+    },
+    {
+      heading: "🧠 Mentale zelfzorg",
+      text: "• Stel grenzen aan werk\n• Neem pauzes gedurende de dag\n• Leer iets nieuws\n• Beperk schermtijd en sociale media\n• Schrijf een dagboek\n• Beoefen mindfulness\n• Zeg nee tegen dingen die je energie kosten"
+    },
+    {
+      heading: "💜 Emotionele zelfzorg",
+      text: "• Sta jezelf toe alle gevoelens te voelen\n• Praat met iemand die je vertrouwt\n• Stel grenzen in relaties\n• Oefen zelfcompassie\n• Doe dingen waar je blij van wordt\n• Vermijd mensen die je leegzuigen\n• Vier kleine successen"
+    },
+    {
+      heading: "🎯 Maak je eigen zelfzorgplan",
+      text: "1. Breng in kaart wat je energie geeft\n2. Ontdek wat je energie kost\n3. Plan dagelijks korte pauzes in\n4. Maak wekelijks tijd vrij voor hobby's\n5. Stel een \"noodkit\" samen voor moeilijke dagen\n\nZelfzorg hoeft niet te draaien om spa en shoppen – het kan ook betekenen dat je nee zegt tegen een uitnodiging of alleen een wandeling maakt."
+    }
+  ]
+},
+    gratitudePracticeContent: {
+  title: "Dankbaarheidspraktijk",
+  sections: [
+    {
+      heading: "📖 De kracht van dankbaarheid",
+      text: "Dankbaarheid is meer dan \"dank je\" zeggen – het is een manier om naar de wereld te kijken waarbij je je richt op het goede. Onderzoek laat zien dat een regelmatige dankbaarheidspraktijk kan:\n\n• Het geluksniveau verhogen\n• De slaap verbeteren\n• Relaties versterken\n• Stress verminderen\n• De lichamelijke gezondheid verbeteren"
+    },
+    {
+      heading: "✍️ Dankbaarheidsdagboek",
+      text: "De eenvoudigste oefening:\n\n1. Schrijf elke avond 3 dingen op waarvoor je dankbaar bent\n2. Wees specifiek – \"die warme kop koffie van vanochtend\" in plaats van alleen \"koffie\"\n3. Varieer – zoek nieuwe dingen om te waarderen\n4. Neem zowel grote als kleine dingen mee\n5. Sta stil bij waarom je dankbaar bent"
+    },
+    {
+      heading: "💡 Andere manieren om te oefenen",
+      text: "• Stuur iemand een bedankbericht\n• Sta even stil en waardeer het moment\n• Zeg hardop wat je waardeert\n• Maak foto's van dingen waarvoor je dankbaar bent\n• Deel dankbaarheid met het gezin tijdens het avondeten\n• Schrijf een bedankbrief (je hoeft hem niet te versturen)"
+    },
+    {
+      heading: "🧠 Waarom het werkt",
+      text: "Onze hersenen hebben de neiging om op het negatieve te focussen – dat was nuttig voor overleving. Dankbaarheid traint de hersenen om het positieve op te merken.\n\nHoe vaker je oefent, hoe makkelijker het wordt om het goede te zien – zelfs op moeilijke dagen."
+    },
+    {
+      heading: "⚠️ Veelvoorkomende valkuilen",
+      text: "• Het gevoel hebben dat je \"moet\" dankbaar zijn\n• Dankbaarheid gebruiken om moeilijke gevoelens weg te drukken\n• Jezelf vergelijken met anderen die \"het erger hebben\"\n\nDankbaarheid gaat niet over het negeren van problemen, maar over het hele plaatje zien – zowel uitdagingen als vreugde."
+    }
+  ]
+},
+    shameContent: {
+  title: "Schaamte",
+  sections: [
+    {
+      heading: "Wat is schaamte?",
+      text: "Schaamte is een van de pijnlijkste menselijke gevoelens. Terwijl schuld zegt: \"ik deed iets verkeerd\", zegt schaamte: \"ik BEN verkeerd\".\n\nSchaamte gaat over identiteit: het gevoel dat je als mens fundamenteel niet deugt, onwaardig bent of onacceptabel."
+    },
+    {
+      heading: "Het verschil tussen schaamte en schuld",
+      text: "🔴 SCHULD gaat over gedrag:\n• \"Ik deed iets doms\"\n• Kan worden hersteld door excuses aan te bieden\n• Motiveert om het beter te doen\n\n🟤 SCHAAMTE gaat over identiteit:\n• \"Ik ben dom\"\n• Voelt alsof je hele zelf defect is\n• Leidt vaak tot terugtrekking"
+    },
+    {
+      heading: "Waar komt schaamte vandaan?",
+      text: "Schaamte ontstaat vaak in de kindertijd door:\n\n• Kritiek en kleinering\n• Emotionele verwaarlozing\n• Pesten door leeftijdsgenoten\n• Te horen krijgen dat je \"te veel\" bent of \"niet genoeg\"\n• Trauma en misbruik\n• Culturele en religieuze boodschappen"
+    },
+    {
+      heading: "Tekenen van diepe schaamte",
+      text: "• Je voelt je fundamenteel anders of verkeerd\n• Je vermijdt intimiteit uit angst om \"ontmaskerd\" te worden\n• Je worstelt met perfectionisme\n• Je bekritiseert jezelf voortdurend\n• Je voelt je onwaardig om liefde te ontvangen\n• Je isoleert je van anderen"
+    },
+    {
+      heading: "Hoe schaamte ons beïnvloedt",
+      text: "🔹 Relaties: Moeilijk om kwetsbaar te zijn\n🔹 Mentale gezondheid: Verband met depressie en angst\n🔹 Gedrag: Perfectionisme of terugtrekking\n🔹 Zelfbeeld: Versterkt het gevoel \"niet goed genoeg\" te zijn"
+    },
+    {
+      heading: "Hoe om te gaan met schaamte",
+      text: "1️⃣ Herken de schaamte - benoem het gevoel\n2️⃣ Praat erover - schaamte gedijt in geheimhouding\n3️⃣ Oefen zelfcompassie\n4️⃣ Scheid gedrag van identiteit\n5️⃣ Zoek steun - therapie kan transformerend zijn"
+    },
+    {
+      heading: "Het onderzoek van Brené Brown",
+      text: "• Schaamte is universeel - iedereen voelt het\n• Schaamte gedijt in geheimhouding en stilte\n• Empathie is het tegengif tegen schaamte\n• Kwetsbaarheid is de sleutel tot erbij horen\n\n\"Schaamte kan niet overleven als erover gesproken wordt.\" - Brené Brown"
+    },
+    {
+      heading: "Onthoud dit",
+      text: "Je BENT NIET je schaamte. Het gevoel dat je niet deugt betekent niet dat je daadwerkelijk niet deugt.\n\nSchaamte is een aangeleerde reactie, en wat is aangeleerd kan ook weer worden afgeleerd. Met tijd en steun kan de greep van schaamte losser worden."
+    }
+  ]
+},
   }
 };
 
