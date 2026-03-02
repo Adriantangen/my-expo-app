@@ -566,9 +566,7 @@ export default function GoalsScreen() {
             {goals.length === 0 && (
               <View style={{ marginHorizontal: spacing.lg, borderRadius: 20, borderWidth: 3, borderColor: '#66BB6A', backgroundColor: '#ffffff', overflow: 'hidden' }}>
                 <View style={[styles.emptyState, { marginHorizontal: 0, borderWidth: 0, backgroundColor: 'transparent' }]}>
-                  <View style={{ backgroundColor: '#C8E6C9', padding: 24, borderRadius: 60, marginBottom: 20 }}>
-                    <Ionicons name="flag" size={56} color="#2E7D32" />
-                  </View>
+                  <Ionicons name="flag" size={56} color="#43A047" style={{ marginBottom: 16 }} />
                   <Text style={[styles.emptyStateTitle, { color: '#1B5E20', fontWeight: '700', fontSize: 20 }]}>{t('noGoalsYet') || 'Ingen mål ennå'}</Text>
                   <Text style={[styles.emptyStateText, { color: '#33691E' }]}>
                     {t('startAddingGoals') || 'Start med å legge til ditt første mål for å holde deg motivert!'}
