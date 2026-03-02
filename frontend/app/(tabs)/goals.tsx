@@ -871,13 +871,13 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: spacing.sm,
-    paddingVertical: 2,
-    borderRadius: borderRadius.sm,
-    gap: 4,
+    paddingVertical: 4,
+    borderRadius: borderRadius.md,
+    gap: 5,
   },
   categoryBadgeText: {
     fontSize: typography.sizes.xs,
-    fontWeight: '500' as any,
+    fontWeight: '600' as any,
   },
   daysRemaining: {
     fontSize: typography.sizes.xs,
