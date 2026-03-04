@@ -11,8 +11,7 @@ import {
   ImageBackground,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { useRouter } from 'expo-router';
-import { useFocusEffect } from '@react-navigation/native';
+import { useRouter, useFocusEffect } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
@@ -141,10 +140,15 @@ export default function HomeScreen() {
   // Reload data when screen comes into focus (e.g., after completing a reflection, adding goals, etc.)
   useFocusEffect(
     useCallback(() => {
-      fetchEntries();
-      fetchJournalStats();
-      loadAvatar();
-    }, [user?.id])
+      const refreshData = async () => {
+        console.log('Home screen focused - refreshing data...');
+        await fetchEntries();
+        await fetchJournalStats();
+        await loadAvatar();
+        console.log('Home screen data refreshed');
+      };
+      refreshData();
+    }, [])
   );
 
   const loadAvatar = async () => {
