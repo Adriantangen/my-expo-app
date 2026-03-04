@@ -284,13 +284,29 @@ export default function LifeScreen() {
     
     try {
       const parsed = JSON.parse(entry);
+      console.log('Parsed entry for', areaId, ':', parsed);
       const firstAnswer = Object.values(parsed).find(v => v && typeof v === 'string') as string;
       if (!firstAnswer) return null;
-      // Try to translate the value (it might be a translation key like 'workFullTime')
+      
+      console.log('First answer:', firstAnswer);
+      
+      // The stored value should be the translation key (e.g., 'financeGood')
+      // Try to translate it to the current language
       const translated = t(firstAnswer);
-      // If translation returns the same key, it's not a translation key, return as-is
-      return translated !== firstAnswer ? translated : firstAnswer;
-    } catch {
+      console.log('Translated:', translated);
+      
+      // If translation worked (returned something different), use it
+      if (translated && translated !== firstAnswer) {
+        return translated;
+      }
+      
+      // Final fallback: convert camelCase/lowercase to readable text
+      return firstAnswer
+        .replace(/([a-z])([A-Z])/g, '$1 $2')
+        .replace(/^./, str => str.toUpperCase())
+        .trim();
+    } catch (e) {
+      console.log('Error parsing entry:', e);
       return entry.substring(0, 50);
     }
   };
