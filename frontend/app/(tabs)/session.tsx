@@ -555,7 +555,7 @@ Keep the tone warm and personal. Use "you" and speak directly to the user. Retur
               <View style={styles.aiReflectionHeader}>
                 <Ionicons name="sparkles" size={32} color={colors.accent.primary} />
                 <Text style={styles.aiReflectionTitle}>
-                  {language === 'no' ? 'Din oppsummering' : 'Your Summary'}
+                  {t('sessionYourSummary')}
                 </Text>
               </View>
               
@@ -564,10 +564,10 @@ Keep the tone warm and personal. Use "you" and speak directly to the user. Retur
                   <View style={styles.aiLoadingContainerLarge}>
                     <Ionicons name="sparkles" size={40} color={colors.accent.primary} />
                     <Text style={styles.aiLoadingTextLarge}>
-                      {language === 'no' ? 'Mindary leser refleksjonen din...' : 'Mindary is reading your reflection...'}
+                      {t('sessionMindaryReading')}
                     </Text>
                     <Text style={styles.aiLoadingSubtext}>
-                      {language === 'no' ? 'Lager en personlig tilbakemelding og øvelse for deg' : 'Creating a personal response and exercise for you'}
+                      {t('sessionCreatingFeedback')}
                     </Text>
                   </View>
                 </View>
@@ -578,7 +578,7 @@ Keep the tone warm and personal. Use "you" and speak directly to the user. Retur
                     <View style={styles.summaryCardHeader}>
                       <Ionicons name="heart" size={20} color="#E57373" />
                       <Text style={styles.summaryCardTitle}>
-                        {language === 'no' ? 'Til deg' : 'For you'}
+                        {t('sessionForYou')}
                       </Text>
                     </View>
                     <Text style={styles.summaryCardText}>{aiReflection.validation}</Text>
@@ -590,7 +590,7 @@ Keep the tone warm and personal. Use "you" and speak directly to the user. Retur
                     <View style={styles.summaryCardHeader}>
                       <Ionicons name="fitness" size={20} color={colors.accent.primary} />
                       <Text style={styles.summaryCardTitle}>
-                        {language === 'no' ? 'Prøv denne øvelsen' : 'Try this exercise'}
+                        {t('sessionTryExercise')}
                       </Text>
                     </View>
                     <Text style={styles.exerciseTitleText}>{aiReflection.exerciseTitle}</Text>
@@ -602,9 +602,7 @@ Keep the tone warm and personal. Use "you" and speak directly to the user. Retur
                   <View style={styles.aiErrorContainer}>
                     <Ionicons name="cloud-offline-outline" size={40} color={colors.text.tertiary} />
                     <Text style={styles.aiErrorText}>
-                      {language === 'no' 
-                        ? 'Kunne ikke generere refleksjon akkurat nå.'
-                        : 'Could not generate reflection right now.'}
+                      {t('sessionCouldNotGenerate')}
                     </Text>
                     <TouchableOpacity 
                       style={styles.retryButtonLarge}
@@ -612,7 +610,7 @@ Keep the tone warm and personal. Use "you" and speak directly to the user. Retur
                     >
                       <Ionicons name="refresh" size={20} color="#fff" />
                       <Text style={styles.retryButtonLargeText}>
-                        {language === 'no' ? 'Prøv igjen' : 'Try again'}
+                        {t('sessionTryAgain')}
                       </Text>
                     </TouchableOpacity>
                   </View>

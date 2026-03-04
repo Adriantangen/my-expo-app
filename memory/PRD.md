@@ -83,6 +83,8 @@ Expand all quiz categories to have at least 50 questions per category/language.
 4. 🟡 Refactor translations.ts into language-specific files (27000+ lines - requires careful handling of nested objects like xxxContent)
 
 ## Change Log
+- Dec 2025: **SESSION SUMMARY FIXED** - Replaced hardcoded language checks with t() functions in session.tsx, added 7 new translation keys to all 13 languages
+- Dec 2025: **ARABIC QUIZ CATEGORIES** - Translated 20+ game category keys from English to Arabic (boundaries, gratitude, mindfulness, selfCare, etc.)
 - Dec 2025: **FEELING KEYS ADDED** - Added hurt, jealous, scared translations to all 12 non-Norwegian languages
 - Dec 2025: **TRANSLATION VERIFICATION** - All 13 languages verified 99%+ coverage, fixed 74+ missing keys
 - Dec 2025: **P3 COMPLETE** - Refactored gameQuestions.ts into 12 modular files
