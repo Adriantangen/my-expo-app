@@ -169,8 +169,11 @@ export default function LifeScreen() {
 
   // Helper function to get translation directly from translations object
   const getDirectTranslation = (key: string): string | undefined => {
+    console.log('[getDirectTranslation] language:', language, 'key:', key);
     const langTranslations = translations[language as keyof typeof translations] || translations.no;
-    return (langTranslations as any)[key];
+    const result = (langTranslations as any)[key];
+    console.log('[getDirectTranslation] result:', result);
+    return result;
   };
   
   const [lifeEntries, setLifeEntries] = useState<Record<string, { entry: string; updated_at: string }>>({});
