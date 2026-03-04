@@ -13813,7 +13813,7 @@ export const translations = {
     faqAITitle: "بماذا يمكن أن يساعدني المرشد الذكي؟",
     faqDataAnswer: "نعم، جميع بياناتك مشفرة ومخزنة بأمان.",
     faqDataTitle: "هل بياناتي آمنة؟",
-    faqReflectionAnswer: "اضغط على "بدء التأمل" في الشاشة الرئيسية واتبع الخطوات.",
+    faqReflectionAnswer: "اضغط على 'بدء التأمل' في الشاشة الرئيسية واتبع الخطوات.",
     faqReflectionTitle: "كيف أكتب تأملاً؟",
     feedbackDescription: "نقدر ملاحظاتك! لا تتردد في مشاركة أفكارك.",
     feedbackError: "تعذر إرسال الملاحظات. يرجى المحاولة مرة أخرى لاحقاً.",
