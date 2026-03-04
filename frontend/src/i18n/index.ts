@@ -11,7 +11,7 @@ i18n
         { translation: trans },
       ])
     ),
-    lng: 'no',
+    lng: 'en',
     fallbackLng: 'en',
     interpolation: {
       escapeValue: false,
