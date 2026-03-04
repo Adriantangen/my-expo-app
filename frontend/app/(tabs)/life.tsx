@@ -19,11 +19,9 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
-import { useLanguage } from '../../src/context/LanguageContext';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { translations } from '../../src/i18n/translations';
 
 // Background options - same as home screen
 const SEASONAL_BACKGROUNDS: Record<string, string> = {
@@ -164,17 +162,7 @@ const LIFE_ENTRIES_KEY = 'mindary_life_entries';
 
 export default function LifeScreen() {
   const { t } = useTranslation();
-  const { language } = useLanguage();
   const { user } = useLocalAuth();
-
-  // Helper function to get translation directly from translations object
-  const getDirectTranslation = (key: string): string | undefined => {
-    console.log('[getDirectTranslation] language:', language, 'key:', key);
-    const langTranslations = translations[language as keyof typeof translations] || translations.no;
-    const result = (langTranslations as any)[key];
-    console.log('[getDirectTranslation] result:', result);
-    return result;
-  };
   
   const [lifeEntries, setLifeEntries] = useState<Record<string, { entry: string; updated_at: string }>>({});
   const [selectedArea, setSelectedArea] = useState<LifeArea | null>(null);
@@ -297,25 +285,9 @@ export default function LifeScreen() {
     try {
       const parsed = JSON.parse(entry);
       
-      // Get the first question's answer
-      const entries = Object.entries(parsed);
-      if (entries.length === 0) return null;
-      
-      const [questionId, answerKey] = entries[0];
-      if (!answerKey || typeof answerKey !== 'string') return null;
-      
-      // Get translation directly from translations object
-      const translated = getDirectTranslation(answerKey);
-      
-      if (translated) {
-        return translated;
-      }
-      
-      // Fallback - make the key readable
-      return answerKey
-        .replace(/([a-z])([A-Z])/g, '$1 $2')
-        .replace(/^./, str => str.toUpperCase())
-        .trim();
+      // Get the first question's answer (now stored as translated text)
+      const firstAnswer = Object.values(parsed).find(v => v && typeof v === 'string') as string;
+      return firstAnswer || null;
     } catch (e) {
       return entry.substring(0, 50);
     }
@@ -349,22 +321,23 @@ export default function LifeScreen() {
                       key={optionKey}
                       style={[
                         styles.optionButton,
-                        answers[question.id] === optionKey && { 
+                        answers[question.id] === optionLabel && { 
                           backgroundColor: selectedArea?.color,
                           borderColor: selectedArea?.color,
                         }
                       ]}
                       onPress={() => {
-                        if (answers[question.id] === optionKey) {
+                        if (answers[question.id] === optionLabel) {
                           updateAnswer(question.id, '');
                         } else {
-                          updateAnswer(question.id, optionKey);
+                          // Store the translated label, not the key
+                          updateAnswer(question.id, optionLabel);
                         }
                       }}
                     >
                       <Text style={[
                         styles.optionText,
-                        answers[question.id] === optionKey && styles.optionTextSelected
+                        answers[question.id] === optionLabel && styles.optionTextSelected
                       ]}>
                         {optionLabel}
                       </Text>
