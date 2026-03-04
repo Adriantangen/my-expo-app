@@ -284,29 +284,33 @@ export default function LifeScreen() {
     
     try {
       const parsed = JSON.parse(entry);
-      console.log('Parsed entry for', areaId, ':', parsed);
-      const firstAnswer = Object.values(parsed).find(v => v && typeof v === 'string') as string;
-      if (!firstAnswer) return null;
       
-      console.log('First answer:', firstAnswer);
+      // Get the first question's answer
+      const entries = Object.entries(parsed);
+      if (entries.length === 0) return null;
       
-      // The stored value should be the translation key (e.g., 'financeGood')
-      // Try to translate it to the current language
-      const translated = t(firstAnswer);
-      console.log('Translated:', translated);
+      const [questionId, answerKey] = entries[0];
+      if (!answerKey || typeof answerKey !== 'string') return null;
       
-      // If translation worked (returned something different), use it
-      if (translated && translated !== firstAnswer) {
+      // Debug: Log the key and translation attempt
+      console.log(`[getEntrySummary] areaId: ${areaId}, questionId: ${questionId}, answerKey: "${answerKey}"`);
+      
+      // Translate the answer key
+      const translated = t(answerKey);
+      console.log(`[getEntrySummary] translated: "${translated}"`);
+      
+      // If translation worked, return it
+      if (translated && translated !== answerKey) {
         return translated;
       }
       
-      // Final fallback: convert camelCase/lowercase to readable text
-      return firstAnswer
+      // Final fallback - make the key readable
+      return answerKey
         .replace(/([a-z])([A-Z])/g, '$1 $2')
         .replace(/^./, str => str.toUpperCase())
         .trim();
     } catch (e) {
-      console.log('Error parsing entry:', e);
+      console.log('[getEntrySummary] Error:', e);
       return entry.substring(0, 50);
     }
   };
