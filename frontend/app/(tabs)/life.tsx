@@ -315,7 +315,14 @@ export default function LifeScreen() {
             <ScrollView horizontal showsHorizontalScrollIndicator={false}>
               <View style={styles.optionsRow}>
                 {question.options?.map((optionKey) => {
-                  const optionLabel = t(optionKey) || optionKey;
+                  // Get translated label
+                  const translatedLabel = t(optionKey);
+                  // Use translated if different from key, otherwise use key as fallback
+                  const optionLabel = (translatedLabel && translatedLabel !== optionKey) ? translatedLabel : optionKey;
+                  
+                  // Debug log
+                  console.log(`[Life] optionKey: "${optionKey}", t() result: "${translatedLabel}", using: "${optionLabel}"`);
+                  
                   return (
                     <TouchableOpacity
                       key={optionKey}
@@ -331,6 +338,7 @@ export default function LifeScreen() {
                           updateAnswer(question.id, '');
                         } else {
                           // Store the translated label, not the key
+                          console.log(`[Life] Storing: "${optionLabel}"`);
                           updateAnswer(question.id, optionLabel);
                         }
                       }}
