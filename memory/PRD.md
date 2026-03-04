@@ -80,10 +80,15 @@ Expand all quiz categories to have at least 50 questions per category/language.
 1. ✅ ~~P1: Quiz content expansion~~ (DONE!)
 2. ✅ ~~P3: Code refactoring~~ (DONE!)
 3. ✅ ~~Translation verification~~ (DONE!)
-4. 🟡 Refactor translations.ts into language-specific files (27000+ lines is large)
+4. 🟡 Refactor translations.ts into language-specific files (27000+ lines - requires careful handling of nested objects like xxxContent)
 
 ## Change Log
+- Dec 2025: **FEELING KEYS ADDED** - Added hurt, jealous, scared translations to all 12 non-Norwegian languages
 - Dec 2025: **TRANSLATION VERIFICATION** - All 13 languages verified 99%+ coverage, fixed 74+ missing keys
 - Dec 2025: **P3 COMPLETE** - Refactored gameQuestions.ts into 12 modular files
 - Dec 2025: **P1 COMPLETE** - All 7 categories have 50+ questions in 13 languages
 - Previous: Full translation completed for all 13 languages
+
+## Technical Notes
+- translations.ts refactoring attempted but rolled back due to complex nested object structures (xxxContent objects with sections arrays)
+- File splitting requires more sophisticated parsing to handle TypeScript/i18next nested translations properly
