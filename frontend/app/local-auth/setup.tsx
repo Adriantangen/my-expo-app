@@ -180,20 +180,22 @@ export default function SetupScreen() {
       <Text style={styles.stepTitle}>{t('setupChoosePin')}</Text>
       <Text style={styles.stepSubtitle}>{t('setupChoose6DigitPin')}</Text>
       
-      <View style={styles.pinInputWrapper}>
-        <TextInput
-          style={styles.pinInput}
-          placeholder="• • • • • •"
-          placeholderTextColor="#999"
-          value={pin}
-          onChangeText={(text) => setPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
-          keyboardType="numeric"
-          secureTextEntry={!showPin}
-          maxLength={6}
-          autoFocus
-          textAlign="center"
-        />
-        <TouchableOpacity onPress={() => setShowPin(!showPin)} style={styles.eyeButton}>
+      <View style={styles.pinContainerWithEye}>
+        <View style={styles.pinInputWrapperWithEye}>
+          <TextInput
+            style={styles.pinInputWithEye}
+            placeholder="• • • • • •"
+            placeholderTextColor="#999"
+            value={pin}
+            onChangeText={(text) => setPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
+            keyboardType="numeric"
+            secureTextEntry={!showPin}
+            maxLength={6}
+            autoFocus
+            textAlign="center"
+          />
+        </View>
+        <TouchableOpacity onPress={() => setShowPin(!showPin)} style={styles.eyeButtonOutside}>
           <Ionicons name={showPin ? 'eye-off' : 'eye'} size={24} color="#666" />
         </TouchableOpacity>
       </View>
@@ -216,9 +218,9 @@ export default function SetupScreen() {
       <Text style={styles.stepTitle}>{t('setupConfirmPin')}</Text>
       <Text style={styles.stepSubtitle}>{t('setupEnterPinAgain')}</Text>
       
-      <View style={styles.pinInputWrapper}>
+      <View style={styles.pinInputWrapperCentered}>
         <TextInput
-          style={styles.pinInput}
+          style={styles.pinInputCentered}
           placeholder="• • • • • •"
           placeholderTextColor="#999"
           value={confirmPin}
@@ -521,6 +523,55 @@ const styles = StyleSheet.create({
     backgroundColor: 'transparent',
     borderWidth: 0,
     ...(Platform.OS === 'web' ? { outlineStyle: 'none', outlineWidth: 0 } : {}),
+  },
+  pinInputWrapperCentered: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: '#F5F5F5',
+    borderRadius: 12,
+    marginBottom: 8,
+    width: '100%',
+    maxWidth: 280,
+    alignSelf: 'center',
+  },
+  pinInputCentered: {
+    width: '100%',
+    padding: 16,
+    fontSize: 28,
+    letterSpacing: 8,
+    textAlign: 'center',
+    backgroundColor: 'transparent',
+    borderWidth: 0,
+    ...(Platform.OS === 'web' ? { outlineStyle: 'none', outlineWidth: 0 } : {}),
+  },
+  pinContainerWithEye: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    width: '100%',
+    maxWidth: 340,
+    marginBottom: 8,
+  },
+  pinInputWrapperWithEye: {
+    flex: 1,
+    backgroundColor: '#F5F5F5',
+    borderRadius: 12,
+    maxWidth: 280,
+  },
+  pinInputWithEye: {
+    width: '100%',
+    padding: 16,
+    fontSize: 28,
+    letterSpacing: 8,
+    textAlign: 'center',
+    backgroundColor: 'transparent',
+    borderWidth: 0,
+    ...(Platform.OS === 'web' ? { outlineStyle: 'none', outlineWidth: 0 } : {}),
+  },
+  eyeButtonOutside: {
+    padding: 12,
+    marginLeft: 8,
   },
   eyeButton: {
     padding: 16,
