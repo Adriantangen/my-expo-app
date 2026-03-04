@@ -119,7 +119,7 @@ export default function SetupScreen() {
   const handleComplete = async () => {
     // Valider sikkerhetsspørsmål - kun ett spørsmål nå
     if (!customQuestion.trim() || !answer.trim()) {
-      Alert.alert(t('commonError'), 'Fyll inn sikkerhetsspørsmål og svar');
+      Alert.alert(t('commonError'), t('setupFillSecurityQuestion'));
       return;
     }
     
@@ -276,11 +276,11 @@ export default function SetupScreen() {
           <Ionicons name="finger-print-outline" size={48} color="#999" />
           <Text style={styles.biometricNotAvailableText}>
             {Platform.OS === 'ios' 
-              ? 'For å bruke Face ID/Touch ID, må du først aktivere det i telefonens Innstillinger → Face ID og kode'
-              : 'For å bruke fingeravtrykk, må du først aktivere det i telefonens Innstillinger → Sikkerhet → Fingeravtrykk'}
+              ? t('setupBiometricEnableIos')
+              : t('setupBiometricEnableAndroid')}
           </Text>
           <Text style={styles.biometricSkipText}>
-            Du kan aktivere dette senere i Innstillinger
+            {t('setupBiometricEnableLater')}
           </Text>
         </View>
       )}
@@ -297,24 +297,24 @@ export default function SetupScreen() {
 
   const renderStep5 = () => (
     <View style={styles.stepContainer}>
-      <Text style={styles.stepTitle}>Sikkerhetsspørsmål</Text>
+      <Text style={styles.stepTitle}>{t('setupSecurityQuestion')}</Text>
       <Text style={styles.stepSubtitle}>
-        Lag et spørsmål du kan svare på hvis du glemmer PIN-koden
+        {t('setupSecurityQuestionSubtitle')}
       </Text>
       
       {/* Kun ETT spørsmål */}
       <View style={styles.securityQuestionContainer}>
-        <Text style={styles.questionLabel}>Ditt sikkerhetsspørsmål</Text>
+        <Text style={styles.questionLabel}>{t('setupYourSecurityQuestion')}</Text>
         <TextInput
           style={styles.questionInput}
-          placeholder="F.eks: Hva heter katten min?"
+          placeholder={t('setupSecurityQuestionPlaceholder')}
           placeholderTextColor="#999"
           value={customQuestion}
           onChangeText={setCustomQuestion}
         />
         <TextInput
           style={styles.answerInput}
-          placeholder="Ditt svar"
+          placeholder={t('setupYourAnswer')}
           placeholderTextColor="#999"
           value={answer}
           onChangeText={setAnswer}
@@ -399,7 +399,7 @@ export default function SetupScreen() {
                 onPress={() => setStep(step - 1)}
               >
                 <Ionicons name="arrow-back" size={20} color="#666" />
-                <Text style={styles.backButtonText}>Tilbake</Text>
+                <Text style={styles.backButtonText}>{t('commonBack')}</Text>
               </TouchableOpacity>
             )}
             
@@ -407,7 +407,7 @@ export default function SetupScreen() {
             <View style={styles.privacyNote}>
               <Ionicons name="shield-checkmark" size={16} color="#4A7C59" />
               <Text style={styles.privacyText}>
-                All data lagres kun på din enhet. Ingen informasjon sendes til servere.
+                {t('setupPrivacyNote')}
               </Text>
             </View>
           </ScrollView>

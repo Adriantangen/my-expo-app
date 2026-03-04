@@ -8,7 +8,7 @@ import os
 import requests
 import time
 
-API_URL = "https://i18n-debug-1.preview.emergentagent.com/api/chat/anonymous"
+API_URL = "https://mindary-i18n-fix.preview.emergentagent.com/api/chat/anonymous"
 
 LANGUAGE_NAMES = {
     'it': 'Italian', 'fi': 'Finnish', 'nl': 'Dutch',

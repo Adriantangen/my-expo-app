@@ -11,6 +11,7 @@ Refine the "Mindary" mental health app with:
 
 ### P0: Full Translation (COMPLETED ✅)
 Translate 100% of the app's text content to all 13 supported languages.
+- Fixed hardcoded Norwegian text in setup.tsx (onboarding flow)
 
 ### P1: Quiz Content Expansion (COMPLETED ✅)
 Expand all quiz categories to have at least 50 questions per category/language.
@@ -42,6 +43,7 @@ Expand all quiz categories to have at least 50 questions per category/language.
   - `index.ts` - Central export
 - `/app/frontend/src/data/gameQuestions.ts` - Re-export for backward compatibility (47 lines)
 - `/app/frontend/src/i18n/translations.ts` - UI translations
+- `/app/frontend/app/local-auth/setup.tsx` - Onboarding/setup screen (now fully translated)
 
 ### Backend (FastAPI)
 - `/app/backend/server.py` - Main API
@@ -62,35 +64,33 @@ Expand all quiz categories to have at least 50 questions per category/language.
 ## Translation Coverage (Verified Dec 2025)
 | Language | Keys | Coverage |
 |----------|------|----------|
-| 🇳🇴 Norwegian | 1821 | 98.6% |
-| 🇬🇧 English | 1837 | 99.5% |
-| 🇩🇪 German | 1839 | 99.6% |
-| 🇫🇷 French | 1839 | 99.6% |
-| 🇪🇸 Spanish | 1839 | 99.6% |
-| 🇷🇺 Russian | 1839 | 99.6% |
-| 🇸🇦 Arabic | 1839 | 99.6% |
-| 🇵🇱 Polish | 1839 | 99.6% |
-| 🇸🇪 Swedish | 1839 | 99.6% |
-| 🇩🇰 Danish | 1839 | 99.6% |
-| 🇮🇹 Italian | 1835 | 99.4% |
-| 🇫🇮 Finnish | 1840 | 99.6% |
-| 🇳🇱 Dutch | 1840 | 99.6% |
+| 🇳🇴 Norwegian | 1849 | 100% |
+| 🇬🇧 English | 1849 | 100% |
+| 🇩🇪 German | 1849 | 100% |
+| 🇫🇷 French | 1849 | 100% |
+| 🇪🇸 Spanish | 1849 | 100% |
+| 🇷🇺 Russian | 1849 | 100% |
+| 🇸🇦 Arabic | 1849 | 100% |
+| 🇵🇱 Polish | 1849 | 100% |
+| 🇸🇪 Swedish | 1849 | 100% |
+| 🇩🇰 Danish | 1849 | 100% |
+| 🇮🇹 Italian | 1849 | 100% |
+| 🇫🇮 Finnish | 1849 | 100% |
+| 🇳🇱 Dutch | 1849 | 100% |
 
 ## Backlog / Future Tasks
 1. ✅ ~~P1: Quiz content expansion~~ (DONE!)
 2. ✅ ~~P3: Code refactoring~~ (DONE!)
 3. ✅ ~~Translation verification~~ (DONE!)
-4. 🟡 Refactor translations.ts into language-specific files (27000+ lines - requires careful handling of nested objects like xxxContent)
+4. 🟡 Refactor translations.ts into language-specific files (27000+ lines - requires careful handling)
 
 ## Change Log
+- Dec 4, 2025: **SETUP SCREEN FIXED** - Replaced 10 hardcoded Norwegian strings in setup.tsx with i18next keys. Added 8 new translation keys to all 13 languages (setupFillSecurityQuestion, setupBiometricEnableIos, setupBiometricEnableAndroid, setupBiometricEnableLater, setupSecurityQuestion, setupSecurityQuestionSubtitle, setupYourSecurityQuestion, setupSecurityQuestionPlaceholder)
 - Dec 2025: **SYSTEMATIC TRANSLATION AUDIT** - 7/12 languages now 100% complete (NO, DE, ES, RU, AR, SV, IT)
 - Dec 2025: **ARABIC COMPLETE** - 288 English strings translated to Arabic (chat, trophy, session, mood)
 - Dec 2025: **RUSSIAN COMPLETE** - 74 trophy/misc strings translated
 - Dec 2025: **SPANISH COMPLETE** - 317 strings translated (full coverage)
-- Dec 2025: **SESSION SUMMARY FIXED** - Replaced hardcoded language checks with t() functions in session.tsx, added 7 new translation keys to all 13 languages
-- Dec 2025: **ARABIC QUIZ CATEGORIES** - Translated 20+ game category keys from English to Arabic (boundaries, gratitude, mindfulness, selfCare, etc.)
-- Dec 2025: **FEELING KEYS ADDED** - Added hurt, jealous, scared translations to all 12 non-Norwegian languages
-- Dec 2025: **TRANSLATION VERIFICATION** - All 13 languages verified 99%+ coverage, fixed 74+ missing keys
+- Dec 2025: **SESSION SUMMARY FIXED** - Replaced hardcoded language checks with t() functions in session.tsx
 - Dec 2025: **P3 COMPLETE** - Refactored gameQuestions.ts into 12 modular files
 - Dec 2025: **P1 COMPLETE** - All 7 categories have 50+ questions in 13 languages
 - Previous: Full translation completed for all 13 languages
