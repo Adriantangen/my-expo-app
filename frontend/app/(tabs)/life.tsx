@@ -285,7 +285,11 @@ export default function LifeScreen() {
     try {
       const parsed = JSON.parse(entry);
       const firstAnswer = Object.values(parsed).find(v => v && typeof v === 'string') as string;
-      return firstAnswer || null;
+      if (!firstAnswer) return null;
+      // Try to translate the value (it might be a translation key like 'workFullTime')
+      const translated = t(firstAnswer);
+      // If translation returns the same key, it's not a translation key, return as-is
+      return translated !== firstAnswer ? translated : firstAnswer;
     } catch {
       return entry.substring(0, 50);
     }
