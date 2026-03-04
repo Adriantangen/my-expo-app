@@ -83,6 +83,10 @@ Expand all quiz categories to have at least 50 questions per category/language.
 4. 🟡 Refactor translations.ts into language-specific files (27000+ lines - requires careful handling of nested objects like xxxContent)
 
 ## Change Log
+- Dec 2025: **SYSTEMATIC TRANSLATION AUDIT** - 7/12 languages now 100% complete (NO, DE, ES, RU, AR, SV, IT)
+- Dec 2025: **ARABIC COMPLETE** - 288 English strings translated to Arabic (chat, trophy, session, mood)
+- Dec 2025: **RUSSIAN COMPLETE** - 74 trophy/misc strings translated
+- Dec 2025: **SPANISH COMPLETE** - 317 strings translated (full coverage)
 - Dec 2025: **SESSION SUMMARY FIXED** - Replaced hardcoded language checks with t() functions in session.tsx, added 7 new translation keys to all 13 languages
 - Dec 2025: **ARABIC QUIZ CATEGORIES** - Translated 20+ game category keys from English to Arabic (boundaries, gratitude, mindfulness, selfCare, etc.)
 - Dec 2025: **FEELING KEYS ADDED** - Added hurt, jealous, scared translations to all 12 non-Norwegian languages
@@ -90,6 +94,23 @@ Expand all quiz categories to have at least 50 questions per category/language.
 - Dec 2025: **P3 COMPLETE** - Refactored gameQuestions.ts into 12 modular files
 - Dec 2025: **P1 COMPLETE** - All 7 categories have 50+ questions in 13 languages
 - Previous: Full translation completed for all 13 languages
+
+## Translation Status (P0)
+| Language | Status |
+|----------|--------|
+| 🇳🇴 Norwegian | ✅ COMPLETE |
+| 🇬🇧 English | ✅ COMPLETE (base) |
+| 🇩🇪 German | ✅ COMPLETE |
+| 🇫🇷 French | 🔴 104 remaining |
+| 🇪🇸 Spanish | ✅ COMPLETE |
+| 🇷🇺 Russian | ✅ COMPLETE |
+| 🇸🇦 Arabic | ✅ COMPLETE |
+| 🇵🇱 Polish | 🔴 107 remaining |
+| 🇸🇪 Swedish | ✅ COMPLETE |
+| 🇩🇰 Danish | 🔴 107 remaining |
+| 🇮🇹 Italian | ✅ COMPLETE |
+| 🇫🇮 Finnish | 🔴 116 remaining |
+| 🇳🇱 Dutch | TBD |
 
 ## Technical Notes
 - translations.ts refactoring attempted but rolled back due to complex nested object structures (xxxContent objects with sections arrays)
