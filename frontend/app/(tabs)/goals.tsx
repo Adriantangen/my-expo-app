@@ -602,9 +602,9 @@ export default function GoalsScreen() {
                 }}
               >
                 <Ionicons name="arrow-back" size={20} color={colors.accent.primary} />
-                <Text style={styles.backButtonText}>Tilbake</Text>
+                <Text style={styles.backButtonText}>{t('back')}</Text>
               </TouchableOpacity>
-              <Text style={styles.modalTitle}>{t('newGoal') || 'Nytt mål'}</Text>
+              <Text style={styles.modalTitle}>{t('newGoal')}</Text>
               <TouchableOpacity 
                 onPress={createGoal}
                 disabled={!newGoalTitle.trim() || !selectedCategory}
@@ -613,7 +613,7 @@ export default function GoalsScreen() {
                   styles.saveText,
                   (!newGoalTitle.trim() || !selectedCategory) && styles.saveTextDisabled
                 ]}>
-                  Lagre
+                  {t('save')}
                 </Text>
               </TouchableOpacity>
             </View>
