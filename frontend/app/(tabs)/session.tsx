@@ -166,7 +166,12 @@ export default function SessionScreen() {
   const [gratitude, setGratitude] = useState(''); // Ny: takknemlighet
   const [todayHighlight, setTodayHighlight] = useState(''); // Ny: dagens høydepunkt
   const [reflection, setReflection] = useState('');
-  const [aiReflection, setAiReflection] = useState(''); // AI-generert oppsummering
+  const [aiReflection, setAiReflection] = useState<{
+    validation: string;
+    support: string;
+    exerciseTitle: string;
+    exerciseDescription: string;
+  } | null>(null); // AI-generert strukturert oppsummering
   const [isLoadingAi, setIsLoadingAi] = useState(false);
   const [exercise, setExercise] = useState<ReflectionExercise | null>(null);
   const [isSaving, setIsSaving] = useState(false);
@@ -203,15 +208,15 @@ ${whyFeelThisWay ? `Hvorfor de føler det slik: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Takknemlig for: ${gratitude}` : ''}
 ${todayHighlight ? `Dagens høydepunkt: ${todayHighlight}` : ''}
 
-Skriv en sammenhengende, varm og personlig oppsummering uten overskrifter eller punktlister. Teksten skal flyte naturlig og inkludere:
+Svar i JSON-format med følgende struktur:
+{
+  "validation": "2-3 setninger som bekrefter og validerer følelsene deres på en varm måte. Vis at du ser dem og at det de føler er helt normalt.",
+  "support": "2-3 setninger med støttende tanker eller perspektiver basert på det de har delt. Vær oppmuntrende uten å være overfladisk.",
+  "exerciseTitle": "Kort tittel på øvelsen (3-5 ord)",
+  "exerciseDescription": "Beskrivelse av én enkel, konkret øvelse de kan gjøre akkurat nå (2-5 minutter) som passer til følelsene deres. Forklar hvordan den gjøres og hvorfor den kan hjelpe."
+}
 
-1. Start med å bekrefte og validere følelsene deres på en varm måte (2-3 setninger). Vis at du ser dem og at det de føler er helt normalt.
-
-2. Fortsett med noen støttende tanker eller perspektiver basert på det de har delt (2-3 setninger). Vær oppmuntrende uten å være overfladisk.
-
-3. Avslutt med å foreslå én enkel, konkret øvelse de kan gjøre akkurat nå (2-5 minutter) som passer til følelsene deres. Forklar kort hvordan den gjøres og hvorfor den kan hjelpe.
-
-Skriv alt som sammenhengende tekst med naturlige avsnitt. Ikke bruk overskrifter, stjernetegn, punktlister eller formatering. Hold tonen varm og personlig. Bruk "du" og snakk direkte til brukeren.`
+Hold tonen varm og personlig. Bruk "du" og snakk direkte til brukeren. Returner KUN gyldig JSON, ingen annen tekst.`
         : `You are a warm, supportive mental health guide. A user just completed their daily reflection. Here's what they shared:
 
 Mood: ${moodRating}/10
@@ -222,15 +227,15 @@ ${whyFeelThisWay ? `Why they feel this way: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Grateful for: ${gratitude}` : ''}
 ${todayHighlight ? `Today's highlight: ${todayHighlight}` : ''}
 
-Write a cohesive, warm and personal summary without headings or bullet points. The text should flow naturally and include:
+Respond in JSON format with the following structure:
+{
+  "validation": "2-3 sentences validating their feelings in a warm way. Show that you see them and that what they're feeling is completely normal.",
+  "support": "2-3 sentences with supportive thoughts or perspectives based on what they shared. Be encouraging without being superficial.",
+  "exerciseTitle": "Short title for the exercise (3-5 words)",
+  "exerciseDescription": "Description of one simple, concrete exercise they can do right now (2-5 minutes) that fits their feelings. Explain how to do it and why it might help."
+}
 
-1. Start by validating their feelings in a warm way (2-3 sentences). Show that you see them and that what they're feeling is completely normal.
-
-2. Continue with some supportive thoughts or perspectives based on what they shared (2-3 sentences). Be encouraging without being superficial.
-
-3. End by suggesting one simple, concrete exercise they can do right now (2-5 minutes) that fits their feelings. Briefly explain how to do it and why it might help.
-
-Write everything as flowing text with natural paragraphs. Do not use headings, asterisks, bullet points or formatting. Keep the tone warm and personal. Use "you" and speak directly to the user.`;
+Keep the tone warm and personal. Use "you" and speak directly to the user. Return ONLY valid JSON, no other text.`;
 
       const response = await fetch(`${BACKEND_URL}/api/chat/anonymous`, {
         method: 'POST',
@@ -245,7 +250,26 @@ Write everything as flowing text with natural paragraphs. Do not use headings, a
 
       if (response.ok) {
         const data = await response.json();
-        setAiReflection(data.response);
+        try {
+          // Parse the JSON response from AI
+          const parsed = JSON.parse(data.response);
+          setAiReflection(parsed);
+        } catch (parseError) {
+          // If parsing fails, try to extract JSON from the response
+          const jsonMatch = data.response.match(/\{[\s\S]*\}/);
+          if (jsonMatch) {
+            try {
+              const parsed = JSON.parse(jsonMatch[0]);
+              setAiReflection(parsed);
+            } catch {
+              console.log('Failed to parse AI response as JSON');
+              setAiReflection(null);
+            }
+          } else {
+            console.log('No JSON found in AI response');
+            setAiReflection(null);
+          }
+        }
       }
     } catch (error) {
       console.log('Failed to generate AI reflection:', error);
@@ -554,12 +578,12 @@ Write everything as flowing text with natural paragraphs. Do not use headings, a
               <View style={styles.aiReflectionHeader}>
                 <Ionicons name="sparkles" size={32} color={colors.accent.primary} />
                 <Text style={styles.aiReflectionTitle}>
-                  {language === 'no' ? 'Oppsummering' : 'Summary'}
+                  {language === 'no' ? 'Din oppsummering' : 'Your Summary'}
                 </Text>
               </View>
               
-              <View style={styles.aiReflectionMainCard}>
-                {isLoadingAi ? (
+              {isLoadingAi ? (
+                <View style={styles.aiReflectionMainCard}>
                   <View style={styles.aiLoadingContainerLarge}>
                     <Ionicons name="sparkles" size={40} color={colors.accent.primary} />
                     <Text style={styles.aiLoadingTextLarge}>
@@ -569,9 +593,35 @@ Write everything as flowing text with natural paragraphs. Do not use headings, a
                       {language === 'no' ? 'Lager en personlig tilbakemelding og øvelse for deg' : 'Creating a personal response and exercise for you'}
                     </Text>
                   </View>
-                ) : aiReflection ? (
-                  <Text style={styles.aiReflectionMainText}>{aiReflection}</Text>
-                ) : (
+                </View>
+              ) : aiReflection ? (
+                <>
+                  {/* Validering og støtte kort */}
+                  <View style={styles.summaryValidationCard}>
+                    <View style={styles.summaryCardHeader}>
+                      <Ionicons name="heart" size={20} color="#E57373" />
+                      <Text style={styles.summaryCardTitle}>
+                        {language === 'no' ? 'Til deg' : 'For you'}
+                      </Text>
+                    </View>
+                    <Text style={styles.summaryCardText}>{aiReflection.validation}</Text>
+                    <Text style={[styles.summaryCardText, { marginTop: 12 }]}>{aiReflection.support}</Text>
+                  </View>
+                  
+                  {/* Øvelse kort */}
+                  <View style={styles.summaryExerciseCard}>
+                    <View style={styles.summaryCardHeader}>
+                      <Ionicons name="fitness" size={20} color={colors.accent.primary} />
+                      <Text style={styles.summaryCardTitle}>
+                        {language === 'no' ? 'Prøv denne øvelsen' : 'Try this exercise'}
+                      </Text>
+                    </View>
+                    <Text style={styles.exerciseTitleText}>{aiReflection.exerciseTitle}</Text>
+                    <Text style={styles.summaryCardText}>{aiReflection.exerciseDescription}</Text>
+                  </View>
+                </>
+              ) : (
+                <View style={styles.aiReflectionMainCard}>
                   <View style={styles.aiErrorContainer}>
                     <Ionicons name="cloud-offline-outline" size={40} color={colors.text.tertiary} />
                     <Text style={styles.aiErrorText}>
@@ -589,8 +639,8 @@ Write everything as flowing text with natural paragraphs. Do not use headings, a
                       </Text>
                     </TouchableOpacity>
                   </View>
-                )}
-              </View>
+                </View>
+              )}
             </View>
           </ScrollView>
         );
@@ -1206,5 +1256,46 @@ const styles = StyleSheet.create({
     fontSize: typography.sizes.base,
     color: '#fff',
     fontWeight: typography.weights.semibold as any,
+  },
+  // New structured summary styles
+  summaryValidationCard: {
+    backgroundColor: '#FFF5F5',
+    borderRadius: borderRadius.xl,
+    padding: spacing.xl,
+    marginBottom: spacing.lg,
+    borderLeftWidth: 4,
+    borderLeftColor: '#E57373',
+    ...shadows.sm,
+  },
+  summaryExerciseCard: {
+    backgroundColor: '#F0F7F4',
+    borderRadius: borderRadius.xl,
+    padding: spacing.xl,
+    marginBottom: spacing.lg,
+    borderLeftWidth: 4,
+    borderLeftColor: colors.accent.primary,
+    ...shadows.sm,
+  },
+  summaryCardHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+    marginBottom: spacing.md,
+  },
+  summaryCardTitle: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.semibold as any,
+    color: colors.text.primary,
+  },
+  summaryCardText: {
+    fontSize: typography.sizes.base,
+    color: colors.text.primary,
+    lineHeight: 24,
+  },
+  exerciseTitleText: {
+    fontSize: typography.sizes.lg,
+    fontWeight: typography.weights.bold as any,
+    color: colors.accent.primary,
+    marginBottom: spacing.sm,
   },
 });
