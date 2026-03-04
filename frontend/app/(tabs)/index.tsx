@@ -138,10 +138,11 @@ export default function HomeScreen() {
     loadAvatar();
   }, [user]);
 
-  // Reload data when screen comes into focus (e.g., after completing a reflection)
+  // Reload data when screen comes into focus (e.g., after completing a reflection, adding goals, etc.)
   useFocusEffect(
     useCallback(() => {
       fetchEntries();
+      fetchJournalStats();
       loadAvatar();
     }, [user?.id])
   );
