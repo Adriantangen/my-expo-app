@@ -138,9 +138,10 @@ export default function HomeScreen() {
     loadAvatar();
   }, [user]);
 
-  // Reload avatar when screen comes into focus (e.g., after changing avatar in settings)
+  // Reload data when screen comes into focus (e.g., after completing a reflection)
   useFocusEffect(
     useCallback(() => {
+      fetchEntries();
       loadAvatar();
     }, [user?.id])
   );
