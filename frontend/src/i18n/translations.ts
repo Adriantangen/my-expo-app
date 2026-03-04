@@ -1127,6 +1127,12 @@ export const translations = {
     emailVerification: "E-postverifisering",
     emailVerificationDesc: "Motta en kode på e-post ved innlogging",
     biometricLogin: "Biometrisk innlogging",
+    biometricLoginDesc: "Bruk Face ID eller fingeravtrykk for å låse opp appen",
+
+    continue: "Fortsett",
+
+    localUser: "Lokal bruker",
+
     faceIdTouchId: "Face ID / Touch ID",
     fingerprint: "Fingeravtrykk",
     biometricDesc: "Logg inn raskt med biometri etter første 2FA-verifisering",
@@ -2428,6 +2434,12 @@ export const translations = {
     deleteAccount: "Delete account",
     changePin: "Change PIN",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Use Face ID or fingerprint to unlock the app",
+
+    continue: "Continue",
+
+    localUser: "Local user",
+
     darkMode: "Dark mode",
     soundEffects: "Sound effects",
     selectFeelings: "Select feelings",
@@ -5264,6 +5276,12 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Verwende Face ID oder Fingerabdruck, um die App zu entsperren",
+
+    continue: "Fortfahren",
+
+    localUser: "Lokaler Benutzer",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
@@ -7326,6 +7344,11 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Utilisez Face ID ou empreinte digitale pour déverrouiller l'application",
+    continue: "Continuer",
+
+    localUser: "Utilisateur local",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
@@ -9378,6 +9401,12 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Usa Face ID o huella dactilar para desbloquear la app",
+
+    continue: "Continuar",
+
+    localUser: "Usuario local",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
@@ -11456,6 +11485,12 @@ export const translations = {
     biometricEnabled: "Биометрический вход включён",
     biometricExplanation: "Используйте отпечаток пальца или лицо для быстрого входа",
     biometricLogin: "Биометрический вход",
+    biometricLoginDesc: "Используйте Face ID или отпечаток пальца для разблокировки приложения",
+
+    continue: "Продолжить",
+
+    localUser: "Локальный пользователь",
+
     biometricLoginFailed: "Ошибка биометрического входа",
     birds: "Птицы",
     boundaries: "Границы",
@@ -13542,6 +13577,12 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "استخدم Face ID أو بصمة الإصبع لفتح التطبيق",
+
+    continue: "استمرار",
+
+    localUser: "مستخدم محلي",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
@@ -15628,6 +15669,12 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Użyj Face ID lub odcisku palca, aby odblokować aplikację",
+
+    continue: "Kontynuuj",
+
+    localUser: "Użytkownik lokalny",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
@@ -17714,6 +17761,12 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Använd Face ID eller fingeravtryck för att låsa upp appen",
+
+    continue: "Fortsätt",
+
+    localUser: "Lokal användare",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
@@ -19800,6 +19853,11 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Brug Face ID eller fingeraftryk til at låse appen op",
+    continue: "Fortsæt",
+
+    localUser: "Lokal bruger",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
@@ -21863,6 +21921,11 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Usa Face ID o impronta digitale per sbloccare l'app",
+    continue: "Continua",
+
+    localUser: "Utente locale",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     boundaries: "Boundaries",
@@ -23770,6 +23833,12 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Käytä Face ID:tä tai sormenjälkeä avataksesi sovelluksen",
+
+    continue: "Jatka",
+
+    localUser: "Paikallinen käyttäjä",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     bodyFeeling: "How did it feel in your body?",
@@ -25857,6 +25926,12 @@ export const translations = {
     biometricEnabled: "Biometric login is enabled",
     biometricExplanation: "Use fingerprint or face for faster login",
     biometricLogin: "Biometric login",
+    biometricLoginDesc: "Gebruik Face ID of vingerafdruk om de app te ontgrendelen",
+
+    continue: "Doorgaan",
+
+    localUser: "Lokale gebruiker",
+
     biometricLoginFailed: "Biometric login failed",
     birds: "Birds",
     bodyFeeling: "How did it feel in your body?",
