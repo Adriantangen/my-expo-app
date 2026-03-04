@@ -164,7 +164,6 @@ export default function SessionScreen() {
   const [bodySensations, setBodySensations] = useState('');
   const [whyFeelThisWay, setWhyFeelThisWay] = useState('');
   const [gratitude, setGratitude] = useState(''); // Ny: takknemlighet
-  const [todayHighlight, setTodayHighlight] = useState(''); // Ny: dagens høydepunkt
   const [reflection, setReflection] = useState('');
   const [aiReflection, setAiReflection] = useState<{
     validation: string;
@@ -206,7 +205,6 @@ Tanker: ${thoughts}
 ${bodySensations ? `Kroppslige fornemmelser: ${bodySensations}` : ''}
 ${whyFeelThisWay ? `Hvorfor de føler det slik: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Takknemlig for: ${gratitude}` : ''}
-${todayHighlight ? `Dagens høydepunkt: ${todayHighlight}` : ''}
 
 Svar i JSON-format med følgende struktur:
 {
@@ -225,7 +223,6 @@ Thoughts: ${thoughts}
 ${bodySensations ? `Body sensations: ${bodySensations}` : ''}
 ${whyFeelThisWay ? `Why they feel this way: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Grateful for: ${gratitude}` : ''}
-${todayHighlight ? `Today's highlight: ${todayHighlight}` : ''}
 
 Respond in JSON format with the following structure:
 {
@@ -300,17 +297,15 @@ Keep the tone warm and personal. Use "you" and speak directly to the user. Retur
         return true; // Hvorfor - valgfritt
       case 6:
         return true; // Takknemlighet - valgfritt
-      case 7:
-        return true; // Dagens høydepunkt - valgfritt
       default:
         return true;
     }
   };
 
   const handleNext = () => {
-    if (step < 7) {
+    if (step < 6) {
       setStep(step + 1);
-    } else if (step === 7) {
+    } else if (step === 6) {
       // Generate local reflection and exercise based on language
       const newReflection = getReflectionForFeelings(selectedFeelings, language);
       const newExercise = getExerciseForFeelings(selectedFeelings, language);
@@ -345,7 +340,6 @@ Keep the tone warm and personal. Use "you" and speak directly to the user. Retur
         date: new Date().toISOString(),
         category: 'daily',
         gratitude: gratitude.trim() || undefined,
-        highlight: todayHighlight.trim() || undefined,
         responses: {
           moodRating: moodRating.toString(),
           howAreYou,
@@ -554,23 +548,6 @@ Keep the tone warm and personal. Use "you" and speak directly to the user. Retur
           </View>
         );
       case 7:
-        return (
-          <View style={styles.stepContent}>
-            <Text style={styles.stepQuestion}>{t('sessionHighlightQuestion')}</Text>
-            <Text style={styles.stepSubtext}>{t('sessionHighlightSubtext')}</Text>
-            <TextInput
-              style={styles.textArea}
-              placeholder={t('sessionHighlightPlaceholder')}
-              placeholderTextColor={colors.text.tertiary}
-              value={todayHighlight}
-              onChangeText={setTodayHighlight}
-              multiline
-              numberOfLines={5}
-              textAlignVertical="top"
-            />
-          </View>
-        );
-      case 8:
         return (
           <ScrollView style={styles.reflectionScroll} showsVerticalScrollIndicator={false}>
             <View style={styles.stepContent}>
