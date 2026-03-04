@@ -19,9 +19,11 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
+import { useLanguage } from '../../src/context/LanguageContext';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 import * as LocalStorage from '../../src/storage/LocalStorage';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { translations } from '../../src/i18n/translations';
 
 // Background options - same as home screen
 const SEASONAL_BACKGROUNDS: Record<string, string> = {
@@ -162,7 +164,14 @@ const LIFE_ENTRIES_KEY = 'mindary_life_entries';
 
 export default function LifeScreen() {
   const { t } = useTranslation();
+  const { language } = useLanguage();
   const { user } = useLocalAuth();
+
+  // Helper function to get translation directly from translations object
+  const getDirectTranslation = (key: string): string | undefined => {
+    const langTranslations = translations[language as keyof typeof translations] || translations.no;
+    return (langTranslations as any)[key];
+  };
   
   const [lifeEntries, setLifeEntries] = useState<Record<string, { entry: string; updated_at: string }>>({});
   const [selectedArea, setSelectedArea] = useState<LifeArea | null>(null);
@@ -292,25 +301,19 @@ export default function LifeScreen() {
       const [questionId, answerKey] = entries[0];
       if (!answerKey || typeof answerKey !== 'string') return null;
       
-      // Debug: Log the key and translation attempt
-      console.log(`[getEntrySummary] areaId: ${areaId}, questionId: ${questionId}, answerKey: "${answerKey}"`);
+      // Get translation directly from translations object
+      const translated = getDirectTranslation(answerKey);
       
-      // Translate the answer key
-      const translated = t(answerKey);
-      console.log(`[getEntrySummary] translated: "${translated}"`);
-      
-      // If translation worked, return it
-      if (translated && translated !== answerKey) {
+      if (translated) {
         return translated;
       }
       
-      // Final fallback - make the key readable
+      // Fallback - make the key readable
       return answerKey
         .replace(/([a-z])([A-Z])/g, '$1 $2')
         .replace(/^./, str => str.toUpperCase())
         .trim();
     } catch (e) {
-      console.log('[getEntrySummary] Error:', e);
       return entry.substring(0, 50);
     }
   };
