@@ -85,6 +85,7 @@ Expand all quiz categories to have at least 50 questions per category/language.
 4. 🟡 Refactor translations.ts into language-specific files (27000+ lines - requires careful handling)
 
 ## Change Log
+- Dec 4, 2025: **LOCK SCREEN & SETUP FIXED** - Replaced 15+ hardcoded Norwegian strings in lock.tsx with i18next keys. Added 12 new translation keys for lock screen to all 13 languages. Removed eye icon from PIN entry in setup.tsx.
 - Dec 4, 2025: **PROFILE SETTINGS FIXED** - Translated gender, age, selectGender keys from English to German, French, Spanish, Polish, Swedish, Danish, Italian, Finnish, and Dutch (27 translations)
 - Dec 4, 2025: **SETUP SCREEN FIXED** - Replaced 10 hardcoded Norwegian strings in setup.tsx with i18next keys. Added 8 new translation keys to all 13 languages
 - Dec 2025: **SYSTEMATIC TRANSLATION AUDIT** - 7/12 languages now 100% complete (NO, DE, ES, RU, AR, SV, IT)

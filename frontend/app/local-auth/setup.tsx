@@ -41,7 +41,6 @@ export default function SetupScreen() {
   const [confirmPin, setConfirmPin] = useState('');
   const [enableBiometric, setEnableBiometric] = useState(true);
   const [loading, setLoading] = useState(false);
-  const [showPin, setShowPin] = useState(false);
   const [localBiometricAvailable, setLocalBiometricAvailable] = useState(false);
   
   // Kun ETT sikkerhetsspørsmål
@@ -180,24 +179,19 @@ export default function SetupScreen() {
       <Text style={styles.stepTitle}>{t('setupChoosePin')}</Text>
       <Text style={styles.stepSubtitle}>{t('setupChoose6DigitPin')}</Text>
       
-      <View style={styles.pinContainerWithEye}>
-        <View style={styles.pinInputWrapperWithEye}>
-          <TextInput
-            style={styles.pinInputWithEye}
-            placeholder="• • • • • •"
-            placeholderTextColor="#999"
-            value={pin}
-            onChangeText={(text) => setPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
-            keyboardType="numeric"
-            secureTextEntry={!showPin}
-            maxLength={6}
-            autoFocus
-            textAlign="center"
-          />
-        </View>
-        <TouchableOpacity onPress={() => setShowPin(!showPin)} style={styles.eyeButtonOutside}>
-          <Ionicons name={showPin ? 'eye-off' : 'eye'} size={24} color="#666" />
-        </TouchableOpacity>
+      <View style={styles.pinInputWrapperCentered}>
+        <TextInput
+          style={styles.pinInputCentered}
+          placeholder="• • • • • •"
+          placeholderTextColor="#999"
+          value={pin}
+          onChangeText={(text) => setPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
+          keyboardType="numeric"
+          secureTextEntry
+          maxLength={6}
+          autoFocus
+          textAlign="center"
+        />
       </View>
       
       <Text style={styles.pinHint}>{pin.length}/6 {t('setupDigits')}</Text>

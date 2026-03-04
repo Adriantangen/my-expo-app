@@ -426,7 +426,7 @@ export default function LockScreen() {
             <Ionicons name="close" size={24} color="#333" />
           </TouchableOpacity>
           <Text style={styles.modalTitle}>
-            {forgotPinStep === 1 ? 'Gjenopprett PIN' : 'Ny PIN-kode'}
+            {forgotPinStep === 1 ? t('lockRecoverPin') : t('lockNewPin')}
           </Text>
           <View style={{ width: 24 }} />
         </View>
@@ -435,7 +435,7 @@ export default function LockScreen() {
           {forgotPinStep === 1 ? (
             <>
               <Text style={styles.modalDescription}>
-                Svar på sikkerhetsspørsmålet ditt for å tilbakestille PIN-koden.
+                {t('lockAnswerSecurityQuestion')}
               </Text>
               
               {securityQuestions && (
@@ -446,7 +446,7 @@ export default function LockScreen() {
                     </Text>
                     <TextInput
                       style={styles.securityAnswerInput}
-                      placeholder="Ditt svar"
+                      placeholder={t('lockYourAnswer')}
                       placeholderTextColor="#999"
                       value={securityAnswer1}
                       onChangeText={setSecurityAnswer1}
@@ -462,7 +462,7 @@ export default function LockScreen() {
                       </Text>
                       <TextInput
                         style={styles.securityAnswerInput}
-                        placeholder="Ditt svar"
+                        placeholder={t('lockYourAnswer')}
                         placeholderTextColor="#999"
                         value={securityAnswer2}
                         onChangeText={setSecurityAnswer2}
@@ -482,20 +482,20 @@ export default function LockScreen() {
                 onPress={handleVerifySecurityAnswers}
                 disabled={!securityAnswer1}
               >
-                <Text style={styles.verifyButtonText}>Bekreft</Text>
+                <Text style={styles.verifyButtonText}>{t('commonConfirm')}</Text>
               </TouchableOpacity>
             </>
           ) : (
             <>
               <Text style={styles.modalDescription}>
-                Flott! Nå kan du sette en ny 6-sifret PIN-kode.
+                {t('lockSetNewPinDescription')}
               </Text>
               
               <View style={styles.securityQuestionBlock}>
-                <Text style={styles.securityQuestionLabel}>Ny PIN-kode</Text>
+                <Text style={styles.securityQuestionLabel}>{t('lockNewPinLabel')}</Text>
                 <TextInput
                   style={styles.securityAnswerInput}
-                  placeholder="6 siffer"
+                  placeholder={t('lock6Digits')}
                   placeholderTextColor="#999"
                   value={newPin}
                   onChangeText={(text) => setNewPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
@@ -506,10 +506,10 @@ export default function LockScreen() {
               </View>
 
               <View style={styles.securityQuestionBlock}>
-                <Text style={styles.securityQuestionLabel}>Bekreft PIN-kode</Text>
+                <Text style={styles.securityQuestionLabel}>{t('lockConfirmPinLabel')}</Text>
                 <TextInput
                   style={styles.securityAnswerInput}
-                  placeholder="Gjenta PIN-koden"
+                  placeholder={t('lockRepeatPin')}
                   placeholderTextColor="#999"
                   value={confirmNewPin}
                   onChangeText={(text) => setConfirmNewPin(text.replace(/[^0-9]/g, '').slice(0, 6))}
@@ -528,7 +528,7 @@ export default function LockScreen() {
                 onPress={handleSetNewPin}
                 disabled={newPin.length !== 6 || confirmNewPin.length !== 6}
               >
-                <Text style={styles.verifyButtonText}>Lagre ny PIN</Text>
+                <Text style={styles.verifyButtonText}>{t('lockSaveNewPin')}</Text>
               </TouchableOpacity>
             </>
           )}
@@ -554,7 +554,7 @@ export default function LockScreen() {
             Mindary
           </Text>
           {user && (
-            <Text style={styles.greeting}>Hei, {user.name}!</Text>
+            <Text style={styles.greeting}>{t('lockHello', { name: user.name })}</Text>
           )}
         </View>
 
@@ -562,8 +562,8 @@ export default function LockScreen() {
         <Animated.View style={[styles.pinContainer, animatedStyle]}>
           <Text style={styles.pinLabel}>
             {locked 
-              ? `Låst i ${lockTimer} sekunder` 
-              : 'Skriv inn PIN-kode'}
+              ? t('lockLockedFor', { seconds: lockTimer })
+              : t('lockEnterPin')}
           </Text>
           <View style={styles.pinDots}>
             {renderPinDots()}
@@ -582,7 +582,7 @@ export default function LockScreen() {
                 <Ionicons name="checkmark" size={14} color="#fff" />
               )}
             </View>
-            <Text style={styles.stayLoggedInText}>Forbli pålogget</Text>
+            <Text style={styles.stayLoggedInText}>{t('lockStayLoggedIn')}</Text>
           </TouchableOpacity>
         </Animated.View>
 
@@ -596,7 +596,7 @@ export default function LockScreen() {
           style={styles.forgotPin}
           onPress={handleForgotPin}
         >
-          <Text style={styles.forgotPinText}>Glemt PIN-kode?</Text>
+          <Text style={styles.forgotPinText}>{t('lockForgotPin')}</Text>
         </TouchableOpacity>
 
         {/* Forgot PIN Modal */}
