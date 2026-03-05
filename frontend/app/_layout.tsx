@@ -13,39 +13,29 @@ import '../src/i18n';
 // Preload image
 const splashImage = require('../assets/images/splash-book.png');
 
-// Simple Splash Screen
-const CustomSplashScreen = ({ onFinish, imageReady }: { onFinish: () => void, imageReady: boolean }) => {
+// Simple Splash Screen - shows only when everything is ready
+const CustomSplashScreen = ({ onFinish }: { onFinish: () => void }) => {
   const progressAnim = React.useRef(new Animated.Value(0)).current;
   const fadeAnim = React.useRef(new Animated.Value(1)).current;
-  const [started, setStarted] = useState(false);
 
   useEffect(() => {
-    // Only start animation when image is ready
-    if (imageReady && !started) {
-      setStarted(true);
-      Animated.timing(progressAnim, {
-        toValue: 1,
-        duration: 2000,
-        useNativeDriver: false,
-      }).start(() => {
-        Animated.timing(fadeAnim, {
-          toValue: 0,
-          duration: 400,
-          useNativeDriver: true,
-        }).start(onFinish);
-      });
-    }
-  }, [imageReady, started]);
+    Animated.timing(progressAnim, {
+      toValue: 1,
+      duration: 2000,
+      useNativeDriver: false,
+    }).start(() => {
+      Animated.timing(fadeAnim, {
+        toValue: 0,
+        duration: 400,
+        useNativeDriver: true,
+      }).start(onFinish);
+    });
+  }, []);
 
   const progressWidth = progressAnim.interpolate({
     inputRange: [0, 1],
     outputRange: ['0%', '100%'],
   });
-
-  // Show nothing until image is ready
-  if (!imageReady) {
-    return <View style={styles.splashContainer} />;
-  }
 
   return (
     <Animated.View style={[styles.splashContainer, { opacity: fadeAnim }]}>
@@ -90,7 +80,7 @@ export default function RootLayout() {
         setAssetsReady(true);
       } catch (e) {
         console.log('Asset preload error:', e);
-        setAssetsReady(true); // Continue anyway
+        setAssetsReady(true);
       }
     };
     loadAssets();
@@ -106,14 +96,15 @@ export default function RootLayout() {
     return () => clearTimeout(timer);
   }, [fontsLoaded]);
 
-  // Show splash until everything is ready
-  if (showSplash || (!fontsLoaded && !fontError && !fontTimeout)) {
-    return (
-      <CustomSplashScreen 
-        onFinish={() => setShowSplash(false)} 
-        imageReady={assetsReady}
-      />
-    );
+  // Show blank white screen until everything is ready
+  const allReady = assetsReady && (fontsLoaded || fontError || fontTimeout);
+  
+  if (!allReady) {
+    return <View style={styles.splashContainer} />;
+  }
+
+  if (showSplash) {
+    return <CustomSplashScreen onFinish={() => setShowSplash(false)} />;
   }
 
   return (
