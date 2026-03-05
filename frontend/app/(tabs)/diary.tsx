@@ -1,4 +1,4 @@
-import React, { useState, useCallback, useMemo, useEffect } from 'react';
+import React, { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import {
   View,
   Text,
@@ -315,6 +315,7 @@ export default function DiaryScreen() {
   const [currentView, setCurrentView] = useState<ViewState>('cover');
   const [initialViewSet, setInitialViewSet] = useState(false);
   const [selectedDate, setSelectedDate] = useState<Date>(new Date());
+  const selectedDateRef = useRef<Date>(new Date()); // Ref to track the actual date for saving
   const [selectedEntry, setSelectedEntry] = useState<DiaryEntry | null>(null);
   const [showImageViewer, setShowImageViewer] = useState(false);
   const [viewingImage, setViewingImage] = useState<string | null>(null);
@@ -701,10 +702,13 @@ export default function DiaryScreen() {
     
     setSaving(true);
     try {
-      // Use selectedDate for the entry date, preserving the current time
-      const entryDate = new Date(selectedDate);
+      // Use selectedDateRef for reliable date (not affected by React state batching)
+      const entryDate = new Date(selectedDateRef.current);
       const now = new Date();
       entryDate.setHours(now.getHours(), now.getMinutes(), now.getSeconds(), now.getMilliseconds());
+      
+      console.log('Saving entry with date:', entryDate.toISOString());
+      console.log('selectedDateRef.current:', selectedDateRef.current.toISOString());
       
       // If editing, use the existing entry's createdAt date
       const isEditing = editingEntryId !== null;
@@ -754,6 +758,10 @@ export default function DiaryScreen() {
   };
 
   const goToWrite = () => {
+    // Reset to today's date when clicking the "Write new entry" button
+    const today = new Date();
+    selectedDateRef.current = today;
+    setSelectedDate(today);
     resetWriteState();
     setCurrentView('write');
   };
@@ -763,9 +771,11 @@ export default function DiaryScreen() {
     const entriesOnDay = getEntriesForDate(day);
     console.log('entriesOnDay:', entriesOnDay.length);
     
-    // Set the selected date
+    // Set the selected date using both state and ref
     const clickedDate = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day);
-    setSelectedDate(clickedDate);
+    console.log('Setting selectedDate to:', clickedDate.toISOString());
+    selectedDateRef.current = clickedDate; // Update ref immediately (synchronous)
+    setSelectedDate(clickedDate); // Update state for UI
     
     if (entriesOnDay.length > 0) {
       if (entriesOnDay.length === 1) {
@@ -776,7 +786,13 @@ export default function DiaryScreen() {
         openEntry(entriesOnDay[0]);
       }
     } else {
-      console.log('No entries, going to write mode');
+      console.log('No entries, going to write mode for date:', clickedDate.toISOString());
+      // Reset write state first, then go to write mode
+      setDiaryText('');
+      setSelectedMood(null);
+      setSelectedColor(ENTRY_COLORS[0].color);
+      setSelectedImages([]);
+      setEditingEntryId(null);
       setCurrentView('write');
     }
   };
@@ -1646,8 +1662,10 @@ export default function DiaryScreen() {
     const bgColor = selectedEntry.thoughts && selectedEntry.thoughts.startsWith('#') ? selectedEntry.thoughts : ENTRY_COLORS[0].color;
     
     const handleEditEntry = () => {
-      // Set the selected date to the entry's date
-      setSelectedDate(new Date(selectedEntry.created_at));
+      // Set the selected date to the entry's date using both ref and state
+      const entryDate = new Date(selectedEntry.created_at);
+      selectedDateRef.current = entryDate; // Update ref for saving
+      setSelectedDate(entryDate); // Update state for UI
       // Populate the write form with existing data
       setDiaryText(selectedEntry.situation || '');
       setSelectedMood(selectedEntry.feelings?.[0] || null);
