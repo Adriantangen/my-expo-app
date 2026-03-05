@@ -703,7 +703,7 @@ export default function DiaryScreen() {
       // Save to local storage
       const entry: LocalStorage.LocalDiaryEntry = {
         id: LocalStorage.generateId(),
-        date: new Date().toISOString(),
+        date: selectedDate.toISOString(),
         situation: diaryText.trim(),
         feelings: selectedMood ? [selectedMood] : ['content'],
         thoughts: selectedColor, // Using thoughts to store color as before
@@ -753,6 +753,11 @@ export default function DiaryScreen() {
     console.log('handleDatePress called with day:', day);
     const entriesOnDay = getEntriesForDate(day);
     console.log('entriesOnDay:', entriesOnDay.length);
+    
+    // Set the selected date
+    const clickedDate = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day);
+    setSelectedDate(clickedDate);
+    
     if (entriesOnDay.length > 0) {
       if (entriesOnDay.length === 1) {
         console.log('Opening single entry');
@@ -1492,7 +1497,7 @@ export default function DiaryScreen() {
           >
             {/* Date */}
             <Text style={styles.writeDate}>
-              {new Date().toLocaleDateString(getLocale(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+              {selectedDate.toLocaleDateString(getLocale(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
             </Text>
 
             {/* Mood selection */}
