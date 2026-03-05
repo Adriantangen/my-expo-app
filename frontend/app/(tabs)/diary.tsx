@@ -705,29 +705,16 @@ export default function DiaryScreen() {
     
     setSaving(true);
     try {
-      // Get the selected date from AsyncStorage (bulletproof approach)
-      const storedDateString = await AsyncStorage.getItem('diary_selected_date');
+      // Use the selectedDate state directly - it should be correct now
       console.log('=== SAVE ENTRY DEBUG ===');
-      console.log('Stored date from AsyncStorage:', storedDateString);
+      console.log('selectedDate state:', selectedDate.toISOString());
       
-      let entryDate: Date;
-      if (storedDateString) {
-        const storedDate = new Date(storedDateString);
-        entryDate = new Date(storedDate.getFullYear(), storedDate.getMonth(), storedDate.getDate());
-        console.log('Using stored date:', entryDate.toISOString());
-      } else {
-        // Fallback to today if no date stored
-        console.log('WARNING: No stored date, using today');
-        entryDate = new Date();
-      }
-      
+      // Create entry date from selectedDate state
+      const entryDate = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), selectedDate.getDate());
       const now = new Date();
       entryDate.setHours(now.getHours(), now.getMinutes(), now.getSeconds(), now.getMilliseconds());
       
       console.log('Final entryDate to save:', entryDate.toISOString());
-      
-      // Show alert to confirm the date being saved
-      Alert.alert('Lagrer innlegg', `Dato som lagres: ${entryDate.toLocaleDateString('no-NO', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}`);
       
       // If editing, use the existing entry's createdAt date
       const isEditing = editingEntryId !== null;
@@ -737,11 +724,11 @@ export default function DiaryScreen() {
         date: entryDate.toISOString(),
         situation: diaryText.trim(),
         feelings: selectedMood ? [selectedMood] : ['content'],
-        thoughts: selectedColor, // Using thoughts to store color as before
+        thoughts: selectedColor,
         mood: selectedMood || 'content',
         images: selectedImages.length > 0 ? selectedImages : undefined,
         backgroundColor: selectedColor,
-        createdAt: entryDate.toISOString(), // Use selected date, not current date
+        createdAt: entryDate.toISOString(),
         updatedAt: new Date().toISOString(),
       };
       
@@ -795,50 +782,48 @@ export default function DiaryScreen() {
   const handleDatePress = async (day: number) => {
     console.log('=== handleDatePress DEBUG ===');
     console.log('Day clicked:', day);
+    console.log('Calendar month:', calendarMonth.getFullYear(), calendarMonth.getMonth());
     const entriesOnDay = getEntriesForDate(day);
     console.log('entriesOnDay:', entriesOnDay.length);
     
     // Set the selected date
-    const clickedDate = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day);
+    const year = calendarMonth.getFullYear();
+    const month = calendarMonth.getMonth();
+    const clickedDate = new Date(year, month, day);
     const dateString = clickedDate.toISOString();
-    console.log('Creating clickedDate:', dateString);
+    console.log('Creating clickedDate:', year, month, day, '->', dateString);
     
-    // Store in AsyncStorage for reliable retrieval (bulletproof approach)
+    // Update all date storage mechanisms
+    savedSelectedDate = clickedDate;
+    selectedDateRef.current = clickedDate;
+    
+    // Store in AsyncStorage
     try {
       await AsyncStorage.setItem('diary_selected_date', dateString);
-      console.log('Successfully stored date in AsyncStorage:', dateString);
-      
-      // Verify it was stored
-      const verifyDate = await AsyncStorage.getItem('diary_selected_date');
-      console.log('Verified stored date:', verifyDate);
-      
-      // Show alert to confirm (for debugging)
-      // Alert.alert('Dato valgt', `Lagret dato: ${clickedDate.toLocaleDateString('no-NO')}`);
     } catch (e) {
       console.log('Error storing date:', e);
     }
     
-    savedSelectedDate = clickedDate; // Global variable
-    selectedDateRef.current = clickedDate; // Ref
-    setSelectedDate(clickedDate); // State for UI
-    
     if (entriesOnDay.length > 0) {
       if (entriesOnDay.length === 1) {
-        console.log('Opening single entry');
         openEntry(entriesOnDay[0]);
       } else {
-        console.log('Opening first of multiple entries');
         openEntry(entriesOnDay[0]);
       }
     } else {
-      console.log('No entries, going to write mode for date:', dateString);
-      // Reset write state first, then go to write mode
+      // Set the date and then switch view
+      // Use a function form to ensure we're working with the correct state
+      setSelectedDate(clickedDate);
       setDiaryText('');
       setSelectedMood(null);
       setSelectedColor(ENTRY_COLORS[0].color);
       setSelectedImages([]);
       setEditingEntryId(null);
-      setCurrentView('write');
+      
+      // Small delay to ensure state updates are processed
+      setTimeout(() => {
+        setCurrentView('write');
+      }, 50);
     }
   };
 
