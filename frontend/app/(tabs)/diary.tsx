@@ -759,12 +759,8 @@ export default function DiaryScreen() {
         openEntry(entriesOnDay[0]);
       }
     } else {
-      // No entries - go to write mode for this date
-      const selectedDate = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day);
-      // Only allow writing for today or past dates
-      if (selectedDate <= new Date()) {
-        setCurrentView('write');
-      }
+      // No entries - go to write mode
+      setCurrentView('write');
     }
   };
 
