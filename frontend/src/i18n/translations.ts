@@ -5349,7 +5349,7 @@ export const translations = {
     afraidOfLoss: "Afraid of loss",
     afraidOfRejection: "Afraid of rejection",
     afraidOfUnknown: "Afraid of the unknown",
-    age: "Âge",
+    age: "Alter",
     all: "All",
     allOfAbove: "All of the above",
     amazing: "Amazing",
