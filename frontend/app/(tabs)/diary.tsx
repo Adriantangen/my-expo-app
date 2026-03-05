@@ -349,6 +349,7 @@ export default function DiaryScreen() {
   const [selectedImages, setSelectedImages] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
   const [selectedFont, setSelectedFont] = useState(FONT_OPTIONS[0].id);
+  const [editingEntryId, setEditingEntryId] = useState<string | null>(null);
 
   // Calendar state
   const [calendarMonth, setCalendarMonth] = useState(new Date());
@@ -700,17 +701,24 @@ export default function DiaryScreen() {
     
     setSaving(true);
     try {
-      // Save to local storage
+      // Use selectedDate for the entry date, preserving the current time
+      const entryDate = new Date(selectedDate);
+      const now = new Date();
+      entryDate.setHours(now.getHours(), now.getMinutes(), now.getSeconds(), now.getMilliseconds());
+      
+      // If editing, use the existing entry's createdAt date
+      const isEditing = editingEntryId !== null;
+      
       const entry: LocalStorage.LocalDiaryEntry = {
-        id: LocalStorage.generateId(),
-        date: selectedDate.toISOString(),
+        id: isEditing ? editingEntryId : LocalStorage.generateId(),
+        date: entryDate.toISOString(),
         situation: diaryText.trim(),
         feelings: selectedMood ? [selectedMood] : ['content'],
         thoughts: selectedColor, // Using thoughts to store color as before
         mood: selectedMood || 'content',
         images: selectedImages.length > 0 ? selectedImages : undefined,
         backgroundColor: selectedColor,
-        createdAt: new Date().toISOString(),
+        createdAt: entryDate.toISOString(), // Use selected date, not current date
         updatedAt: new Date().toISOString(),
       };
       
@@ -732,6 +740,7 @@ export default function DiaryScreen() {
     setSelectedMood(null);
     setSelectedColor(ENTRY_COLORS[0].color);
     setSelectedImages([]);
+    setEditingEntryId(null);
   };
 
   const openEntry = (entry: DiaryEntry) => {
@@ -1472,10 +1481,10 @@ export default function DiaryScreen() {
         >
           {/* Header */}
           <View style={styles.pageHeader}>
-            <TouchableOpacity onPress={() => setCurrentView('calendar')} style={styles.backButton}>
+            <TouchableOpacity onPress={() => { resetWriteState(); setCurrentView('calendar'); }} style={styles.backButton}>
               <Ionicons name="chevron-back" size={24} color="#5D4037" />
             </TouchableOpacity>
-            <Text style={styles.pageTitle}>{t('newEntry')}</Text>
+            <Text style={styles.pageTitle}>{editingEntryId ? (t('editEntry') || 'Rediger innlegg') : t('newEntry')}</Text>
             <TouchableOpacity 
               onPress={saveEntry}
               disabled={(!diaryText.trim() && selectedImages.length === 0) || saving}
@@ -1541,15 +1550,12 @@ export default function DiaryScreen() {
 
             {/* Font selection */}
             <View style={styles.fontSection}>
-              <TouchableOpacity 
-                style={styles.fontSectionHeader}
-                onPress={() => setShowFontPicker && setShowFontPicker(true)}
-              >
+              <View style={styles.fontSectionHeader}>
                 <Text style={styles.sectionLabel}>{t('selectFont')}</Text>
                 <Text style={styles.selectedFontLabel}>
                   {t(FONT_OPTIONS.find(f => f.id === selectedFont)?.nameKey || 'fontDefault') || 'Standard'}
                 </Text>
-              </TouchableOpacity>
+              </View>
               <ScrollView 
                 horizontal 
                 showsHorizontalScrollIndicator={false}
@@ -1639,6 +1645,19 @@ export default function DiaryScreen() {
     const dateInfo = formatDate(selectedEntry.created_at);
     const bgColor = selectedEntry.thoughts && selectedEntry.thoughts.startsWith('#') ? selectedEntry.thoughts : ENTRY_COLORS[0].color;
     
+    const handleEditEntry = () => {
+      // Set the selected date to the entry's date
+      setSelectedDate(new Date(selectedEntry.created_at));
+      // Populate the write form with existing data
+      setDiaryText(selectedEntry.situation || '');
+      setSelectedMood(selectedEntry.feelings?.[0] || null);
+      setSelectedColor(bgColor);
+      setSelectedImages(selectedEntry.images || []);
+      // Store the entry ID for updating (use entry_id from DiaryEntry interface)
+      setEditingEntryId(selectedEntry.entry_id);
+      setCurrentView('write');
+    };
+    
     return (
       <SafeAreaView style={styles.container} edges={['top']}>
         <View style={styles.diaryPage}>
@@ -1648,7 +1667,9 @@ export default function DiaryScreen() {
               <Ionicons name="chevron-back" size={24} color="#5D4037" />
             </TouchableOpacity>
             <Text style={styles.pageTitle}>{dateInfo.day}. {dateInfo.month}</Text>
-            <View style={{ width: 40 }} />
+            <TouchableOpacity onPress={handleEditEntry} style={styles.editButton}>
+              <Ionicons name="pencil" size={22} color="#5D4037" />
+            </TouchableOpacity>
           </View>
 
           <ScrollView 
@@ -2666,6 +2687,9 @@ const styles = StyleSheet.create({
     color: '#FFF',
     fontSize: 14,
     fontWeight: '600',
+  },
+  editButton: {
+    padding: 8,
   },
 
   // ============ VIEW PAGE ============

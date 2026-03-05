@@ -1,5 +1,13 @@
 # Mindary - Mental Health App PRD
 
+## CHANGELOG (2025-03-05)
+- **FIXED**: Diary entries now save with the selected date instead of today's date
+- **FIXED**: Added `editingEntryId` state for proper entry editing
+- **FIXED**: `handleEditEntry` now uses correct field names (`entry_id`, `feelings`)
+- **ADDED**: "editEntry" translation keys in Norwegian and English
+- **ADDED**: `editButton` style for VIEW mode
+- **IMPROVED**: Write view header shows "Edit entry" vs "New entry" dynamically
+
 ## Original Problem Statement
 Refine the "Mindary" mental health app with:
 - UI/UX improvements
