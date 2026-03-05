@@ -1310,8 +1310,15 @@ export default function DiaryScreen() {
               {/* Calendar grid */}
               <View style={styles.calendarGrid}>
                 {getCalendarDays().map((day, idx) => {
-                  const selectedDate = day !== null ? new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day) : null;
-                  const isFutureDate = selectedDate && selectedDate > new Date();
+                  const today = new Date();
+                  today.setHours(0, 0, 0, 0);
+                  
+                  let isFutureDate = false;
+                  if (day !== null) {
+                    const selectedDate = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day);
+                    selectedDate.setHours(0, 0, 0, 0);
+                    isFutureDate = selectedDate > today;
+                  }
                   
                   return (
                   <TouchableOpacity
@@ -1323,7 +1330,11 @@ export default function DiaryScreen() {
                       day !== null && hasEntriesOnDate(day) && styles.calendarDayHasEntry,
                       isFutureDate && styles.calendarDayFuture,
                     ]}
-                    onPress={() => day !== null && !isFutureDate && handleDatePress(day)}
+                    onPress={() => {
+                      if (day !== null && !isFutureDate) {
+                        handleDatePress(day);
+                      }
+                    }}
                     disabled={day === null || isFutureDate}
                   >
                     {day !== null && (
