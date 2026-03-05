@@ -10,7 +10,7 @@ import sys
 from datetime import datetime
 
 # Configuration
-BACKEND_URL = "https://mindary-i18n-fix.preview.emergentagent.com/api"
+BACKEND_URL = "https://mindary-translation.preview.emergentagent.com/api"
 TEST_EMAIL = "123test@test.com"
 TEST_PASSWORD = "123test"
 

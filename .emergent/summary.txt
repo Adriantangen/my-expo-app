@@ -1,137 +1,122 @@
-<analysis>**original_problem_statement**: The user's initial goal was to refine the Mindary mental health app by improving UI/UX, expanding quiz content, and fixing bugs. The project's primary focus (P0) has been to translate every piece of text in the application into 13 supported languages. The agent has now systematically translated nearly all content, and the current work involves spot-fixing the remaining gaps reported by the user.
+<analysis>**original_problem_statement**: The user's initial goal was to refine the Mindary mental health app by improving UI/UX, expanding quiz content, and fixing bugs. The project's primary focus (P0) has been to translate every piece of text in the application into 13 supported languages. The work has evolved from fixing simple missing translations to addressing deep-rooted data corruption, hardcoded strings in components, and untranslated AI-generated content.
 
 **PRODUCT REQUIREMENTS**:
-*   (P0) Translate 100% of the app's text content. (IN PROGRESS - ~99% complete, spot-fixing remaining issues)
+*   (P0) Translate 100% of the app's text content. (IN PROGRESS - ~99% complete, now focusing on AI-generated content and complex edge cases).
 *   (P1) Expand all quiz categories to have at least 50 questions each per language. (COMPLETED)
 *   (P2) Fix the broken Biometric Login (Face ID) feature. (RESOLVED)
 
 **User's preferred language**: Norwegian. The next agent MUST respond in Norwegian.
 
 **what currently exists?**
-The Mindary app is a full-stack application using React Native with Expo for the frontend and FastAPI for the backend. All state is managed client-side via , with no database.
+The application is a React Native (Expo) frontend with a FastAPI backend. All text is managed via a monolithic  file.
 
-The primary task of translating the app into 13 languages is nearly complete. The agent undertook a massive, systematic effort to find and translate all remaining English strings across all language files within the monolithic  file.
+A significant amount of work in this session involved a cycle of the user reporting untranslated text and the agent fixing it. This led to a critical discovery: the massive  file was severely corrupted with over 500 duplicate keys and cross-language contamination (e.g., French values in the German section). This was causing the i18next parser to fail unpredictably, leading to text falling back to English, which the user perceived as caching issues or failed translations.
 
-However, the user is still finding untranslated text. Investigation revealed that these were not missing translations in , but **hardcoded Norwegian or English strings** directly in the component files (e.g., , ). The agent has fixed several of these instances. The most recent user report, confirmed with a screenshot, identified more hardcoded Norwegian text in the onboarding/login flow ().
+The agent successfully ran a Python script to deduplicate the  file, which resolved the core instability. Subsequent work involved fixing the default language for new users, implementing functional changes (removing a UI step), and preventing browser auto-translation. The current task has moved beyond simple strings to translating the AI prompt that generates dynamic content.
 
 **Last working item**:
--   **Last item agent was working**: Fixing hardcoded Norwegian text in the onboarding/login component (). The user provided a screenshot showing Norwegian text (e.g., Hva heter du?, Velkommen tilbake) on the initial setup screens, even when the language was set to Arabic. The agent has identified the hardcoded strings in the file and is ready to replace them with  keys.
+-   **Last item agent was working**: Translating the AI-generated Daily Reflection Summary. The agent identified that the AI prompt in  was hardcoded to generate summaries in only Norwegian or English. The agent started modifying the  string to instruct the AI to respond in the user's current language, adding logic for all 13 supported languages. This task was interrupted mid-edit.
 -   **Status**: IN PROGRESS
 -   **Agent Testing Done**: N
--   **Which testing method agent to use?**: Screenshot tool. After implementing the fix, the agent must set the app language to a non-Norwegian language (e.g., Arabic) and take a screenshot of the setup screens to verify that the hardcoded Norwegian text has been replaced by the correct translations.
--   **User Testing Done**: Y (User provided the screenshot that identified the issue).
+-   **Which testing method agent to use?**: Manual testing. After completing the prompt modification, the agent must:
+    1.  Set the app language to a non-English/Norwegian language (e.g., Italian or German).
+    2.  Complete a Daily Reflection.
+    3.  Verify that the AI-generated summary at the end is in the correct language (Italian/German) and not English or Norwegian.
+-   **User Testing Done**: Y (User reported the issue).
 
 **All Pending/In progress Issue list**:
--   **Issue 1: Hardcoded Norwegian text in the onboarding flow (P0 - HIGHEST PRIORITY)**
-    -   **Description**: The file  contains multiple hardcoded Norwegian strings for UI elements like titles, placeholders, and button text. This breaks the user experience for all non-Norwegian languages.
-    -   **Attempted fixes**: None yet. The issue has just been identified.
+-   **Issue 1: AI Reflection Summary is Not Translated (P0 - HIGHEST PRIORITY)**
+    -   **Description**: The AI prompt that generates the daily reflection summary is hardcoded to only support English and Norwegian, causing summaries to appear in English for all other languages.
+    -   **Attempted fixes**: The agent started editing the  in  to include instructions for all 13 languages. The fix is incomplete.
     -   **Next debug checklist**:
-        1.  Open .
-        2.  Identify all hardcoded Norwegian strings (e.g., Hva heter du?, Velkommen tilbake, Ditt navn, Neste, Opprett PIN-kode, etc.).
-        3.  Replace each hardcoded string with a new  translation key using the  function (e.g., ).
-        4.  Open .
-        5.  Add the new keys with their corresponding translations to all 13 language objects in the file.
-    -   **Why fix this issue and what will be achieved with the fix?**: This is a critical UI bug that prevents users from properly onboarding in any language other than Norwegian. Fixing it is essential for the P0 goal of full translation.
+        1.  View .
+        2.  Complete the modification of the  string to dynamically include the correct language instruction based on the  variable.
+        3.  Ensure the prompt is clear and tells the AI to Provide a summary in [Language Name].
+        4.  Manually test the feature in a language like Italian or German to confirm the fix.
+    -   **Why fix this issue and what will be achieved with the fix?**: This is one of the last remaining pieces of untranslated content and is a core feature. Fixing it moves closer to the 100% translation goal.
     -   **Status**: IN PROGRESS
-    -   **Is recurring issue?**: Y (The pattern of finding hardcoded strings is recurring).
-    -   **Should Test frontend/backend/both after fix?**: Frontend
-    -   **Blocked on other issue**: None
+    -   **Is recurring issue?**: N
+    -   **Should Test frontend/backend/both after fix?**: Frontend (feature logic).
+    -   **Blocked on other issue**: None.
 
 **In progress Task List**:
 -   **Task 1: Complete App-Wide Translation (Spot-Fixing) (P0)**
-    -   **Description**: While the systematic translation pass is complete, the user is still finding edge cases and hardcoded text. This task involves continuing to address user-reported translation issues as they arise.
-    -   **Where to resume**: After fixing Issue 1, await further user feedback or perform a verification pass.
-    -   **What will be achieved with this?**: Achieve 100% translation coverage and finalize the P0 requirement.
+    -   **Description**: Continue addressing user-reported translation issues as they arise until 100% coverage is achieved.
+    -   **Where to resume**: After fixing Issue 1, await further user feedback.
+    -   **What will be achieved with this?**: Finalize the P0 requirement.
     -   **Status**: IN PROGRESS
-    -   **Should Test frontend/backend/both after fix?**: Frontend
-    -   **Blocked on something**: Awaiting resolution of Issue 1 and further user feedback.
+    -   **Blocked on something**: Awaiting resolution of Issue 1.
 
 **Upcoming and Future Tasks**
 -   **Upcoming Tasks**:
-    -   **(P0) Final Translation Verification**: After fixing the current  issue, propose a final verification pass to the user. This could involve taking screenshots of key app screens (Home, Chat, Goals, Profile, Setup) in a few key languages (like Arabic and Spanish) to ensure all recent fixes have been correctly applied and no regressions were introduced.
+    -   **(P0) Final Translation Verification**: After fixing the AI summary, propose a final verification pass to the user. This could involve taking screenshots of key app screens (Home, Chat, Goals, Profile, Settings) in a few key languages (like Arabic, German, and Italian) to ensure no regressions occurred after the major  cleanup.
 -   **Future Tasks**:
-    -   **(P1) Refactor **: The monolithic  file (~28,000 lines) is extremely difficult to maintain and impacts performance. This high-priority refactoring task should split the file into per-language files (e.g., , ). This must be done with a robust script (e.g., Python with a proper TS parser), as a previous attempt with bash scripts failed.
-    -   **(P2) Implement Lazy Loading for Translations**: Once the  file is refactored, implement lazy loading to only load the active language file. This will significantly improve the app's initial load time.
+    -   **(P1) Refactor **: The monolithic  file, despite being cleaned of duplicates, remains a massive bottleneck (~28,000 lines). This high-priority refactoring task should split the file into per-language files (e.g., , ). This is critical for maintainability and performance.
+    -   **(P2) Implement Lazy Loading for Translations**: Once the  file is refactored, implement lazy loading to only load the active language file, significantly improving app startup time.
 
 **Completed work in this session**
--   **Systematic Translation**: Completed a massive translation effort, finding and translating hundreds of missing strings for Arabic, Russian, Spanish, French, Polish, and other languages, bringing them to near-100% completion.
--   **Hardcoded Text Fixes**:
-    -   Refactored the daily reflection summary in  to use  keys instead of hardcoded strings.
-    -   Fixed hardcoded Tilbake (Back) and Lagre (Save) buttons in .
-    -   Translated the gender label on the profile page into Arabic.
--   **Bug Fix**: Resolved a critical app crash by fixing a syntax error (improper quotation marks) within the Arabic translation strings in .
--   **Configuration Change**: Set the app's default language back to English as per user request by updating  and .
+-   **CRITICAL FIX: Data Corruption Repair**: Found and removed ~521 duplicate keys from . This fixed a major instability that was causing translation failures across the entire app.
+-   **Hardcoded Text & Translation Fixes**:
+    -   Fixed dozens of hardcoded strings and missing translations across the app, including in , , , and .
+    -   Translated UI components:  button, trophy names,  text.
+    -   Translated content: Quiz categories (, etc.), daily reflection questions, and summary-related text.
+-   **Configuration & Functional Fixes**:
+    -   Set the default app language for new users to English by correcting the initial state in .
+    -   Disabled automatic browser/device translation by adding  meta tags and attributes.
+    -   Removed the third confirmation step from the Delete All Data flow in settings.
+-   **User Support**: Analyzed the codebase to provide the user with a detailed breakdown of the app's online vs. offline functionality.
 
 **Earlier issues found/mentioned but not fixed**
--   A previous testing agent report mentioned that the Norwegian () translation file is missing 28 keys that exist in other languages. This was never investigated and remains an outstanding data integrity issue, though low priority.
-
-**Known issue recurrence from previous fork**
--   **Issue recurrence in previous fork**: AI service for content generation is unstable.
--   **Recurrence count**: Persistent
--   **Status**: BLOCKED. A manual workaround is in place. Not a current priority.
+-   An old testing report mentioned that the Norwegian () translation file is missing 28 keys that exist in other languages. This was never investigated and remains a low-priority data integrity issue.
 
 **Code Architecture**
 
 
 **Key Technical Concepts**
--   **i18next / react-i18next**: The internationalization framework used for translations.
--   **Hardcoded Strings**: The primary source of recent bugs. The agent has been systematically replacing hardcoded UI text in component files with calls to the  function.
--   **Systematic Translation Scripts**: The agent successfully used Python and shell commands (, ) to efficiently find and translate hundreds of strings across the massive  file.
--   **State Management**: App state (like selected language) is managed through React Context () and persisted to the device via .
+-   **i18next / react-i18next**: The internationalization framework used.
+-   **Data Deduplication**: A critical step performed using a Python script to fix the corrupted  file, resolving widespread issues.
+-   **AI Prompt Engineering**: The current task involves modifying a system prompt in  to make an AI model's output multilingual.
+-   **Expo for Web Configuration**: Modified  and created a custom  to control browser behavior.
 
 **key DB schema**
 -   No database is used. State is persisted on the client-side using .
 
 **All files of reference**
--   : The location of the current high-priority issue.
--   : The central file for all translation work. All new keys must be added here.
--   : Recently modified to fix hardcoded buttons.
--   : Recently modified to fix hardcoded text.
--   : The main i18next configuration file.
--   : Manages the app's active language.
+-   : Location of the current IN PROGRESS task.
+-   : The central translation file. It is now cleaned of duplicates but is a prime candidate for refactoring.
+-   : Where the default language was fixed.
+-   : Where the Delete Data flow was modified.
+-   : Custom template created to disable translation.
+-   : Modified to point to the custom web template.
 
 **Areas that need refactoring**:
--   ****: Critically needs to be split into multiple files per language to improve maintainability and performance. This is a high-priority future task.
--   ****: Currently contains hardcoded text and needs to be refactored to use  keys. This is the immediate next step.
+-   ****: This file is the single largest piece of technical debt in the project. Its monolithic nature caused the massive data corruption that plagued this session. It **must** be split into per-language files.
 
 **Critical Info for New Agent**
--   Your immediate task is to fix the hardcoded Norwegian text in . Do not assume the problem is in . The issue is hardcoded strings inside the component itself.
--   You must replace each hardcoded string with a new, appropriate  key and then add that new key and its translation to all 13 language sections within .
--   After the fix, you MUST verify it with the screenshot tool by setting the language to something other than Norwegian to confirm the onboarding flow is translated.
--   The P0 goal is almost complete, but be prepared for more spot-fixing of hardcoded text as the user continues to test.
-
-**documents and test reports created in this job**
--    (updated)
+-   Your immediate task is to finish editing the AI system prompt in  to make the reflection summary multilingual. The previous agent was interrupted.
+-   The biggest problem in this session was a corrupted  file with 500+ duplicate keys. This has been fixed, but be aware that any large-scale automated edits to this file are risky. The file should be refactored into smaller, per-language files as a high-priority future task.
+-   After fixing the current issue, propose a final verification pass to the user before considering the P0 translation task complete.
 
 **Last 10 User Messages and any pending HUMAN messages**
-1.  **User**: *Provides screenshot of the onboarding screen showing hardcoded Norwegian text (Hva heter du?).* **Status: PENDING FIX.**
-2.  **Agent**: Asks for the specific text seen on the login screen.
-3.  **User**: Og i innlogging var det noe som ikke var oversatt til arabisk! (And in login there was something that wasn't translated to Arabic!) **Status: ADDRESSED** (led to the discovery of the  issue).
-4.  **User**: Standardspråk for appen må være engelsk (The default language for the app must be English). **Status: COMPLETED**.
-5.  **User**: Inne på profil står det «gender» der hvor man velger kjønn (On the profile it says gender where you choose gender). **Status: COMPLETED**.
-6.  **Agent**: Informs user the app is running again after fixing a syntax error.
-7.  **User**: Jeg kommer ikke inn i preview nå (I can't get into the preview now). **Status: RESOLVED** (was caused by a syntax error in ).
-8.  **Agent**: Asks which 4 quiz categories have English headers.
-9.  **User**: Inne på test kunnskapen din er det fortsatt 4 kategorier som Har engelske overskrifter (Inside 'test your knowledge' there are still 4 categories that have English headlines). **Status: ADDRESSED** (agent translated them).
-10. **User**: Reports that tilbake (back) is in Norwegian and new goal is in English on the new goal screen in Arabic. **Status: COMPLETED**.
+1.  **User**: Asks if the reflection summary is translated for all languages. **Status: IN PROGRESS (Last working item)**
+2.  **User**: Asks about offline app access. **Status: COMPLETED** (Agent provided a detailed breakdown).
+3.  **User**: Asks to disable auto-translation from devices. **Status: COMPLETED**.
+4.  **User**: Asks to remove one of the delete all data confirmation warnings. **Status: COMPLETED**.
+5.  **User**: Reports more untranslated Finnish words (, , chat suggestions). **Status: COMPLETED**.
+6.  **User**: Reports  is not translated in Finnish profile. **Status: COMPLETED**.
+7.  **User**: Reports the default language for new users is Norwegian, not English. **Status: COMPLETED**.
+8.  **User**: Reports they still see English text even after restarting the app. **Status: RESOLVED** (This led to the discovery and fix of duplicate keys in ).
+9.  **User**: Provides a screenshot of the daily reflection in Italian, showing it is mostly in English. **Status: COMPLETED** (led to fixing multiple  keys).
+10. **User**: Reports skip and next are in English during daily reflection. **Status: COMPLETED**.
 
 **Project Health Check:**
--   **Working**: Core application logic, daily reflections, quizzes, chat, and ~99% of translations.
--   **Broken**: The user onboarding flow () is currently broken for all non-Norwegian users due to hardcoded text.
+-   **Working**: Core application logic, UI, login, settings, quizzes. Most translations are now correctly implemented and displaying after the deduplication of .
+-   **Broken**: The AI-generated Daily Reflection Summary is only functional in English and Norwegian. This is the current task.
 -   **Mocked**: Biometric Login (works in native builds, not testable in web preview).
 
 **3rd Party Integrations**
--   **OpenAI GPT Models**: Used for AI-powered features via . Uses the Emergent LLM Key.
+-   **OpenAI GPT Models**: Used for the AI Chat and Daily Reflection Summary via an API call in . Uses the Emergent LLM Key.
 -   **i18next / react-i18next**: Manages the application's internationalization (i18n) framework.
 
-**Testing status**
--   **Testing agent used after significant changes**: NO
--   **Troubleshoot agent used after agent stuck in loop**: NO
--   **Test files created**: None
--   **Known regressions**: None.
-
-**Credentials to test flow:**
--   None required. The app uses a PIN-based local login.
-
 **What agent forgot to execute**
--   The 28 missing Norwegian translation keys reported by a testing agent in a much older session have still not been investigated or fixed. This is very low priority.</analysis>
+-   The 28 missing Norwegian translation keys reported by a testing agent in a much older session have still not been investigated or fixed. This remains a very low priority.</analysis>

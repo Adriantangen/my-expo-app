@@ -196,8 +196,9 @@ export default function SessionScreen() {
     try {
       const feelingsText = selectedFeelings.map(f => t(f) || f).join(', ');
       
-      const summaryPrompt = language === 'no' 
-        ? `Du er en varm, støttende mental helse-veileder. En bruker har nettopp fullført sin daglige refleksjon. Her er det de delte:
+      // Language-specific prompts for AI summary
+      const prompts: Record<string, string> = {
+        'no': `Du er en varm, støttende mental helse-veileder. En bruker har nettopp fullført sin daglige refleksjon. Her er det de delte:
 
 Humør: ${moodRating}/10
 Følelser: ${feelingsText}
@@ -208,14 +209,226 @@ ${gratitude ? `Takknemlig for: ${gratitude}` : ''}
 
 Svar i JSON-format med følgende struktur:
 {
-  "validation": "2-3 setninger som bekrefter og validerer følelsene deres på en varm måte. Vis at du ser dem og at det de føler er helt normalt.",
-  "support": "2-3 setninger med støttende tanker eller perspektiver basert på det de har delt. Vær oppmuntrende uten å være overfladisk.",
+  "validation": "2-3 setninger som bekrefter og validerer følelsene deres på en varm måte.",
+  "support": "2-3 setninger med støttende tanker basert på det de har delt.",
   "exerciseTitle": "Kort tittel på øvelsen (3-5 ord)",
-  "exerciseDescription": "Beskrivelse av én enkel, konkret øvelse de kan gjøre akkurat nå (2-5 minutter) som passer til følelsene deres. Forklar hvordan den gjøres og hvorfor den kan hjelpe."
+  "exerciseDescription": "Beskrivelse av én enkel øvelse de kan gjøre akkurat nå (2-5 minutter)."
 }
 
-Hold tonen varm og personlig. Bruk "du" og snakk direkte til brukeren. Returner KUN gyldig JSON, ingen annen tekst.`
-        : `You are a warm, supportive mental health guide. A user just completed their daily reflection. Here's what they shared:
+Returner KUN gyldig JSON, ingen annen tekst.`,
+
+        'de': `Du bist ein warmherziger, unterstützender Mental-Health-Begleiter. Ein Benutzer hat gerade seine tägliche Reflexion abgeschlossen. Hier ist, was er geteilt hat:
+
+Stimmung: ${moodRating}/10
+Gefühle: ${feelingsText}
+Gedanken: ${thoughts}
+${bodySensations ? `Körperempfindungen: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Warum sie sich so fühlen: ${whyFeelThisWay}` : ''}
+${gratitude ? `Dankbar für: ${gratitude}` : ''}
+
+Antworte im JSON-Format:
+{
+  "validation": "2-3 Sätze, die ihre Gefühle warm bestätigen.",
+  "support": "2-3 Sätze mit unterstützenden Gedanken.",
+  "exerciseTitle": "Kurzer Übungstitel (3-5 Wörter)",
+  "exerciseDescription": "Beschreibung einer einfachen Übung für jetzt (2-5 Minuten)."
+}
+
+Gib NUR gültiges JSON zurück.`,
+
+        'fr': `Tu es un guide de santé mentale chaleureux et bienveillant. Un utilisateur vient de terminer sa réflexion quotidienne. Voici ce qu'il a partagé:
+
+Humeur: ${moodRating}/10
+Sentiments: ${feelingsText}
+Pensées: ${thoughts}
+${bodySensations ? `Sensations corporelles: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Pourquoi il se sent ainsi: ${whyFeelThisWay}` : ''}
+${gratitude ? `Reconnaissant pour: ${gratitude}` : ''}
+
+Réponds au format JSON:
+{
+  "validation": "2-3 phrases validant chaleureusement ses sentiments.",
+  "support": "2-3 phrases de soutien basées sur ce qu'il a partagé.",
+  "exerciseTitle": "Titre court de l'exercice (3-5 mots)",
+  "exerciseDescription": "Description d'un exercice simple à faire maintenant (2-5 minutes)."
+}
+
+Retourne UNIQUEMENT du JSON valide.`,
+
+        'es': `Eres un guía de salud mental cálido y comprensivo. Un usuario acaba de completar su reflexión diaria. Esto es lo que compartió:
+
+Estado de ánimo: ${moodRating}/10
+Sentimientos: ${feelingsText}
+Pensamientos: ${thoughts}
+${bodySensations ? `Sensaciones corporales: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Por qué se siente así: ${whyFeelThisWay}` : ''}
+${gratitude ? `Agradecido por: ${gratitude}` : ''}
+
+Responde en formato JSON:
+{
+  "validation": "2-3 oraciones validando cálidamente sus sentimientos.",
+  "support": "2-3 oraciones de apoyo basadas en lo que compartió.",
+  "exerciseTitle": "Título corto del ejercicio (3-5 palabras)",
+  "exerciseDescription": "Descripción de un ejercicio simple para hacer ahora (2-5 minutos)."
+}
+
+Devuelve SOLO JSON válido.`,
+
+        'it': `Sei una guida di salute mentale calorosa e comprensiva. Un utente ha appena completato la sua riflessione quotidiana. Ecco cosa ha condiviso:
+
+Umore: ${moodRating}/10
+Sentimenti: ${feelingsText}
+Pensieri: ${thoughts}
+${bodySensations ? `Sensazioni corporee: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Perché si sente così: ${whyFeelThisWay}` : ''}
+${gratitude ? `Grato per: ${gratitude}` : ''}
+
+Rispondi in formato JSON:
+{
+  "validation": "2-3 frasi che convalidano calorosamente i suoi sentimenti.",
+  "support": "2-3 frasi di supporto basate su ciò che ha condiviso.",
+  "exerciseTitle": "Titolo breve dell'esercizio (3-5 parole)",
+  "exerciseDescription": "Descrizione di un esercizio semplice da fare ora (2-5 minuti)."
+}
+
+Restituisci SOLO JSON valido.`,
+
+        'ru': `Ты тёплый, поддерживающий наставник по ментальному здоровью. Пользователь только что завершил ежедневную рефлексию. Вот чем он поделился:
+
+Настроение: ${moodRating}/10
+Чувства: ${feelingsText}
+Мысли: ${thoughts}
+${bodySensations ? `Телесные ощущения: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Почему он так себя чувствует: ${whyFeelThisWay}` : ''}
+${gratitude ? `Благодарен за: ${gratitude}` : ''}
+
+Ответь в формате JSON:
+{
+  "validation": "2-3 предложения, тепло подтверждающие его чувства.",
+  "support": "2-3 предложения поддержки на основе того, чем он поделился.",
+  "exerciseTitle": "Короткое название упражнения (3-5 слов)",
+  "exerciseDescription": "Описание простого упражнения на сейчас (2-5 минут)."
+}
+
+Верни ТОЛЬКО валидный JSON.`,
+
+        'ar': `أنت مرشد صحة نفسية دافئ وداعم. أكمل المستخدم للتو تأمله اليومي. إليك ما شاركه:
+
+المزاج: ${moodRating}/10
+المشاعر: ${feelingsText}
+الأفكار: ${thoughts}
+${bodySensations ? `الأحاسيس الجسدية: ${bodySensations}` : ''}
+${whyFeelThisWay ? `لماذا يشعر بهذه الطريقة: ${whyFeelThisWay}` : ''}
+${gratitude ? `ممتن لـ: ${gratitude}` : ''}
+
+أجب بتنسيق JSON:
+{
+  "validation": "2-3 جمل تؤكد مشاعره بدفء.",
+  "support": "2-3 جمل داعمة بناءً على ما شاركه.",
+  "exerciseTitle": "عنوان قصير للتمرين (3-5 كلمات)",
+  "exerciseDescription": "وصف تمرين بسيط للقيام به الآن (2-5 دقائق)."
+}
+
+أعد JSON صالح فقط.`,
+
+        'pl': `Jesteś ciepłym, wspierającym przewodnikiem zdrowia psychicznego. Użytkownik właśnie zakończył codzienną refleksję. Oto co udostępnił:
+
+Nastrój: ${moodRating}/10
+Uczucia: ${feelingsText}
+Myśli: ${thoughts}
+${bodySensations ? `Odczucia cielesne: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Dlaczego tak się czuje: ${whyFeelThisWay}` : ''}
+${gratitude ? `Wdzięczny za: ${gratitude}` : ''}
+
+Odpowiedz w formacie JSON:
+{
+  "validation": "2-3 zdania ciepło potwierdzające jego uczucia.",
+  "support": "2-3 zdania wsparcia na podstawie tego, co udostępnił.",
+  "exerciseTitle": "Krótki tytuł ćwiczenia (3-5 słów)",
+  "exerciseDescription": "Opis prostego ćwiczenia do wykonania teraz (2-5 minut)."
+}
+
+Zwróć TYLKO prawidłowy JSON.`,
+
+        'sv': `Du är en varm, stödjande mental hälsa-guide. En användare har just avslutat sin dagliga reflektion. Här är vad de delade:
+
+Humör: ${moodRating}/10
+Känslor: ${feelingsText}
+Tankar: ${thoughts}
+${bodySensations ? `Kroppsliga förnimmelser: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Varför de känner så: ${whyFeelThisWay}` : ''}
+${gratitude ? `Tacksam för: ${gratitude}` : ''}
+
+Svara i JSON-format:
+{
+  "validation": "2-3 meningar som varmt bekräftar deras känslor.",
+  "support": "2-3 meningar med stöd baserat på vad de delat.",
+  "exerciseTitle": "Kort övningstitel (3-5 ord)",
+  "exerciseDescription": "Beskrivning av en enkel övning att göra nu (2-5 minuter)."
+}
+
+Returnera ENDAST giltig JSON.`,
+
+        'da': `Du er en varm, støttende mental sundhedsguide. En bruger har lige afsluttet sin daglige refleksion. Her er hvad de delte:
+
+Humør: ${moodRating}/10
+Følelser: ${feelingsText}
+Tanker: ${thoughts}
+${bodySensations ? `Kropslige fornemmelser: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Hvorfor de føler sådan: ${whyFeelThisWay}` : ''}
+${gratitude ? `Taknemmelig for: ${gratitude}` : ''}
+
+Svar i JSON-format:
+{
+  "validation": "2-3 sætninger der varmt bekræfter deres følelser.",
+  "support": "2-3 sætninger med støtte baseret på hvad de delte.",
+  "exerciseTitle": "Kort øvelsestitel (3-5 ord)",
+  "exerciseDescription": "Beskrivelse af en enkel øvelse at lave nu (2-5 minutter)."
+}
+
+Returner KUN gyldig JSON.`,
+
+        'fi': `Olet lämmin, tukeva mielenterveyden opas. Käyttäjä on juuri suorittanut päivittäisen pohdintansa. Tässä mitä hän jakoi:
+
+Mieliala: ${moodRating}/10
+Tunteet: ${feelingsText}
+Ajatukset: ${thoughts}
+${bodySensations ? `Keholliset tuntemukset: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Miksi hän tuntee näin: ${whyFeelThisWay}` : ''}
+${gratitude ? `Kiitollinen: ${gratitude}` : ''}
+
+Vastaa JSON-muodossa:
+{
+  "validation": "2-3 lausetta, jotka lämpimästi vahvistavat hänen tunteensa.",
+  "support": "2-3 lausetta tukea perustuen siihen mitä hän jakoi.",
+  "exerciseTitle": "Lyhyt harjoituksen otsikko (3-5 sanaa)",
+  "exerciseDescription": "Kuvaus yksinkertaisesta harjoituksesta tehtäväksi nyt (2-5 minuuttia)."
+}
+
+Palauta VAIN kelvollinen JSON.`,
+
+        'nl': `Je bent een warme, ondersteunende gids voor geestelijke gezondheid. Een gebruiker heeft zojuist zijn dagelijkse reflectie voltooid. Dit is wat hij deelde:
+
+Stemming: ${moodRating}/10
+Gevoelens: ${feelingsText}
+Gedachten: ${thoughts}
+${bodySensations ? `Lichamelijke gewaarwordingen: ${bodySensations}` : ''}
+${whyFeelThisWay ? `Waarom hij zich zo voelt: ${whyFeelThisWay}` : ''}
+${gratitude ? `Dankbaar voor: ${gratitude}` : ''}
+
+Antwoord in JSON-formaat:
+{
+  "validation": "2-3 zinnen die warm zijn gevoelens bevestigen.",
+  "support": "2-3 zinnen ondersteuning gebaseerd op wat hij deelde.",
+  "exerciseTitle": "Korte oefeningstitel (3-5 woorden)",
+  "exerciseDescription": "Beschrijving van een eenvoudige oefening om nu te doen (2-5 minuten)."
+}
+
+Geef ALLEEN geldige JSON terug.`
+      };
+
+      // Default to English if language not found
+      const summaryPrompt = prompts[language] || `You are a warm, supportive mental health guide. A user just completed their daily reflection. Here's what they shared:
 
 Mood: ${moodRating}/10
 Feelings: ${feelingsText}
@@ -226,13 +439,13 @@ ${gratitude ? `Grateful for: ${gratitude}` : ''}
 
 Respond in JSON format with the following structure:
 {
-  "validation": "2-3 sentences validating their feelings in a warm way. Show that you see them and that what they're feeling is completely normal.",
-  "support": "2-3 sentences with supportive thoughts or perspectives based on what they shared. Be encouraging without being superficial.",
+  "validation": "2-3 sentences validating their feelings in a warm way.",
+  "support": "2-3 sentences with supportive thoughts based on what they shared.",
   "exerciseTitle": "Short title for the exercise (3-5 words)",
-  "exerciseDescription": "Description of one simple, concrete exercise they can do right now (2-5 minutes) that fits their feelings. Explain how to do it and why it might help."
+  "exerciseDescription": "Description of one simple exercise they can do right now (2-5 minutes)."
 }
 
-Keep the tone warm and personal. Use "you" and speak directly to the user. Return ONLY valid JSON, no other text.`;
+Return ONLY valid JSON, no other text.`;
 
       const response = await fetch(`${BACKEND_URL}/api/chat/anonymous`, {
         method: 'POST',

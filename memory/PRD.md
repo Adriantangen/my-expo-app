@@ -46,7 +46,7 @@ Expand all quiz categories to have at least 50 questions per category/language.
 - `/app/frontend/app/local-auth/setup.tsx` - Onboarding/setup screen (now fully translated)
 
 ### Backend (FastAPI)
-- `/app/backend/server.py` - Main API
+- `/app/backend/server.py` - Main API with multilingual AI chat support for all 13 languages
 - `/app/backend/prompts.py` - AI chat prompts
 
 ## Implemented Features
@@ -85,6 +85,7 @@ Expand all quiz categories to have at least 50 questions per category/language.
 4. 🟡 Refactor translations.ts into language-specific files (27000+ lines - requires careful handling)
 
 ## Change Log
+- Mar 5, 2026: **AI CHAT MULTILINGUAL SUPPORT COMPLETE** - Added full system prompts for 6 missing languages (it, ru, ar, pl, fi, nl) in backend/server.py. Updated user_labels, history_intro, reply_as, and error messages for all 13 languages. AI chat and daily reflection summaries now work in all supported languages.
 - Dec 4, 2025: **LOCK SCREEN & SETUP FIXED** - Replaced 15+ hardcoded Norwegian strings in lock.tsx with i18next keys. Added 12 new translation keys for lock screen to all 13 languages. Removed eye icon from PIN entry in setup.tsx.
 - Dec 4, 2025: **PROFILE SETTINGS FIXED** - Translated gender, age, selectGender keys from English to German, French, Spanish, Polish, Swedish, Danish, Italian, Finnish, and Dutch (27 translations)
 - Dec 4, 2025: **SETUP SCREEN FIXED** - Replaced 10 hardcoded Norwegian strings in setup.tsx with i18next keys. Added 8 new translation keys to all 13 languages
