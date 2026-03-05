@@ -56,22 +56,25 @@ export default function TrophiesScreen() {
     });
   };
 
-  // Trofé-definisjonene med norske navn
-  const trophyDefinitions: Record<string, { title: string; description: string; icon: string; color: string }> = {
-    first_goal: { title: 'Første steg', description: 'Fullførte ditt første mål', icon: 'flag', color: '#4A7C59' },
-    five_goals: { title: 'Målbevisst', description: 'Fullførte 5 mål', icon: 'ribbon', color: '#5DADE2' },
-    ten_goals: { title: 'Tidobbelt', description: 'Fullførte 10 mål', icon: 'medal', color: '#9B59B6' },
-    twenty_goals: { title: 'Mester', description: 'Fullførte 20 mål', icon: 'trophy', color: '#F5B041' },
-    first_reflection: { title: 'Første refleksjon', description: 'Skrev din første daglige refleksjon', icon: 'leaf', color: '#66BB6A' },
-    streak_7: { title: 'En uke i strekk', description: '7 dager på rad med refleksjon', icon: 'flame', color: '#E74C3C' },
-    streak_30: { title: 'Månedsmester', description: '30 dager på rad med refleksjon', icon: 'flame', color: '#E67E22' },
-    first_diary: { title: 'Dagbokstart', description: 'Skrev ditt første dagbokinnlegg', icon: 'book', color: '#3498DB' },
-    quiz_master: { title: 'Quizmester', description: 'Fullførte alle quizer', icon: 'school', color: '#1ABC9C' },
+  // Trophy definitions using i18n keys
+  const trophyDefinitions: Record<string, { titleKey: string; descKey: string; icon: string; color: string }> = {
+    first_goal: { titleKey: 'trophyFirstGoalTitle', descKey: 'trophyFirstGoalDesc', icon: 'flag', color: '#4A7C59' },
+    five_goals: { titleKey: 'trophyFiveGoalsTitle', descKey: 'trophyFiveGoalsDesc', icon: 'ribbon', color: '#5DADE2' },
+    ten_goals: { titleKey: 'trophyTenGoalsTitle', descKey: 'trophyTenGoalsDesc', icon: 'medal', color: '#9B59B6' },
+    twenty_goals: { titleKey: 'trophyTwentyGoalsTitle', descKey: 'trophyTwentyGoalsDesc', icon: 'trophy', color: '#F5B041' },
+    first_reflection: { titleKey: 'trophyFirstReflectionTitle', descKey: 'trophyFirstReflectionDesc', icon: 'leaf', color: '#66BB6A' },
+    streak_7: { titleKey: 'trophyStreak7Title', descKey: 'trophyStreak7Desc', icon: 'flame', color: '#E74C3C' },
+    streak_30: { titleKey: 'trophyStreak30Title', descKey: 'trophyStreak30Desc', icon: 'flame', color: '#E67E22' },
+    first_diary: { titleKey: 'trophyFirstDiaryTitle', descKey: 'trophyFirstDiaryDesc', icon: 'book', color: '#3498DB' },
+    quiz_master: { titleKey: 'trophyQuizMasterTitle', descKey: 'trophyQuizMasterDesc', icon: 'school', color: '#1ABC9C' },
   };
 
   const allTrophies = Object.entries(trophyDefinitions).map(([id, info]) => ({
     id,
-    ...info,
+    title: t(info.titleKey),
+    description: t(info.descKey),
+    icon: info.icon,
+    color: info.color,
     earned: earnedTrophies.some(t => t.id === id),
     earnedAt: earnedTrophies.find(t => t.id === id)?.earnedAt,
   }));
