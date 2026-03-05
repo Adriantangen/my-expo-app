@@ -160,7 +160,7 @@ export function LocalAuthProvider({ children }: { children: ReactNode }) {
     pin: string, 
     enableBiometric: boolean,
     securityData?: { q1: string; a1: string; q2: string; a2: string },
-    language: string = 'no'
+    language: string = 'en'
   ): Promise<void> => {
     try {
       // Create user profile
