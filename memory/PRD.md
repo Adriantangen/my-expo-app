@@ -42,7 +42,10 @@ Expand all quiz categories to have at least 50 questions per category/language.
   - `stress.ts` - Stress questions
   - `index.ts` - Central export
 - `/app/frontend/src/data/gameQuestions.ts` - Re-export for backward compatibility (47 lines)
-- `/app/frontend/src/i18n/translations.ts` - UI translations
+- `/app/frontend/src/i18n/locales/` - Refactored translations (13 language files)
+  - `no.ts`, `en.ts`, `de.ts`, `fr.ts`, `es.ts`, `ru.ts`, `ar.ts`, `pl.ts`, `sv.ts`, `da.ts`, `it.ts`, `fi.ts`, `nl.ts`
+  - `index.ts` - Central export
+- `/app/frontend/src/i18n/index.ts` - i18next configuration
 - `/app/frontend/app/local-auth/setup.tsx` - Onboarding/setup screen (now fully translated)
 
 ### Backend (FastAPI)
@@ -82,9 +85,10 @@ Expand all quiz categories to have at least 50 questions per category/language.
 1. ✅ ~~P1: Quiz content expansion~~ (DONE!)
 2. ✅ ~~P3: Code refactoring~~ (DONE!)
 3. ✅ ~~Translation verification~~ (DONE!)
-4. 🟡 Refactor translations.ts into language-specific files (27000+ lines - requires careful handling)
+4. ✅ ~~Refactor translations.ts into language-specific files~~ (DONE! - Mar 2026)
 
 ## Change Log
+- Mar 5, 2026: **TRANSLATIONS REFACTORED** - Split monolithic translations.ts (27,850 lines) into 13 separate language files in `/src/i18n/locales/`. Each language now has its own file (~2,100 lines each) for better maintainability. Old file backed up as translations.ts.backup.
 - Mar 5, 2026: **AI CHAT MULTILINGUAL SUPPORT COMPLETE** - Added full system prompts for 6 missing languages (it, ru, ar, pl, fi, nl) in backend/server.py. Updated user_labels, history_intro, reply_as, and error messages for all 13 languages. AI chat and daily reflection summaries now work in all supported languages.
 - Dec 4, 2025: **LOCK SCREEN & SETUP FIXED** - Replaced 15+ hardcoded Norwegian strings in lock.tsx with i18next keys. Added 12 new translation keys for lock screen to all 13 languages. Removed eye icon from PIN entry in setup.tsx.
 - Dec 4, 2025: **PROFILE SETTINGS FIXED** - Translated gender, age, selectGender keys from English to German, French, Spanish, Polish, Swedish, Danish, Italian, Finnish, and Dutch (27 translations)
@@ -118,5 +122,6 @@ Expand all quiz categories to have at least 50 questions per category/language.
 **All 13 languages are now 100% translated!**
 
 ## Technical Notes
-- translations.ts refactoring attempted but rolled back due to complex nested object structures (xxxContent objects with sections arrays)
-- File splitting requires more sophisticated parsing to handle TypeScript/i18next nested translations properly
+- Translations are now split into 13 separate files in `/src/i18n/locales/` for easier maintenance
+- Quiz questions are modularized in `/src/data/questions/` with ~50 questions per category per language
+- Backend supports all 13 languages with full AI system prompts
