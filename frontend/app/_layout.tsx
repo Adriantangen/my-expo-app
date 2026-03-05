@@ -7,39 +7,51 @@ import { LanguageProvider } from '../src/context/LanguageContext';
 import { useFonts, Poppins_600SemiBold, Poppins_700Bold } from '@expo-google-fonts/poppins';
 import { DancingScript_700Bold } from '@expo-google-fonts/dancing-script';
 import { AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
+import { Asset } from 'expo-asset';
 import '../src/i18n';
 
+// Preload image
+const splashImage = require('../assets/images/splash-book.png');
+
 // Simple Splash Screen
-const CustomSplashScreen = ({ onFinish }: { onFinish: () => void }) => {
+const CustomSplashScreen = ({ onFinish, imageReady }: { onFinish: () => void, imageReady: boolean }) => {
   const progressAnim = React.useRef(new Animated.Value(0)).current;
   const fadeAnim = React.useRef(new Animated.Value(1)).current;
+  const [started, setStarted] = useState(false);
 
   useEffect(() => {
-    // Simple progress bar
-    Animated.timing(progressAnim, {
-      toValue: 1,
-      duration: 2000,
-      useNativeDriver: false,
-    }).start(() => {
-      // Smooth fade out
-      Animated.timing(fadeAnim, {
-        toValue: 0,
-        duration: 400,
-        useNativeDriver: true,
-      }).start(onFinish);
-    });
-  }, []);
+    // Only start animation when image is ready
+    if (imageReady && !started) {
+      setStarted(true);
+      Animated.timing(progressAnim, {
+        toValue: 1,
+        duration: 2000,
+        useNativeDriver: false,
+      }).start(() => {
+        Animated.timing(fadeAnim, {
+          toValue: 0,
+          duration: 400,
+          useNativeDriver: true,
+        }).start(onFinish);
+      });
+    }
+  }, [imageReady, started]);
 
   const progressWidth = progressAnim.interpolate({
     inputRange: [0, 1],
     outputRange: ['0%', '100%'],
   });
 
+  // Show nothing until image is ready
+  if (!imageReady) {
+    return <View style={styles.splashContainer} />;
+  }
+
   return (
     <Animated.View style={[styles.splashContainer, { opacity: fadeAnim }]}>
       <View style={styles.splashContent}>
         <Image
-          source={require('../assets/images/splash-book.png')}
+          source={splashImage}
           style={styles.splashIcon}
           resizeMode="contain"
         />
@@ -59,6 +71,8 @@ const CustomSplashScreen = ({ onFinish }: { onFinish: () => void }) => {
 
 export default function RootLayout() {
   const [showSplash, setShowSplash] = useState(true);
+  const [assetsReady, setAssetsReady] = useState(false);
+  
   const [fontsLoaded, fontError] = useFonts({
     Poppins_600SemiBold,
     Poppins_700Bold,
@@ -67,6 +81,20 @@ export default function RootLayout() {
   });
 
   const [fontTimeout, setFontTimeout] = React.useState(false);
+
+  // Preload all assets
+  useEffect(() => {
+    const loadAssets = async () => {
+      try {
+        await Asset.loadAsync([splashImage]);
+        setAssetsReady(true);
+      } catch (e) {
+        console.log('Asset preload error:', e);
+        setAssetsReady(true); // Continue anyway
+      }
+    };
+    loadAssets();
+  }, []);
   
   React.useEffect(() => {
     const timer = setTimeout(() => {
@@ -78,9 +106,13 @@ export default function RootLayout() {
     return () => clearTimeout(timer);
   }, [fontsLoaded]);
 
+  // Show splash until everything is ready
   if (showSplash || (!fontsLoaded && !fontError && !fontTimeout)) {
     return (
-      <CustomSplashScreen onFinish={() => setShowSplash(false)} />
+      <CustomSplashScreen 
+        onFinish={() => setShowSplash(false)} 
+        imageReady={assetsReady}
+      />
     );
   }
 
