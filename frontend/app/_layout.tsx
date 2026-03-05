@@ -40,18 +40,20 @@ export default function RootLayout() {
   }
 
   return (
-    <LocalAuthProvider>
-      <LanguageProvider>
-        <StatusBar style="light" />
-        <Stack
-          screenOptions={{
-            headerShown: false,
-            contentStyle: { backgroundColor: '#1a1f2e' },
-            animation: 'slide_from_right',
+    <View style={{ flex: 1 }} className="notranslate" translate="no">
+      <LocalAuthProvider>
+        <LanguageProvider>
+          <StatusBar style="light" />
+          <Stack
+            screenOptions={{
+              headerShown: false,
+              contentStyle: { backgroundColor: '#1a1f2e' },
+              animation: 'slide_from_right',
           }}
         />
       </LanguageProvider>
     </LocalAuthProvider>
+    </View>
   );
 }
 
