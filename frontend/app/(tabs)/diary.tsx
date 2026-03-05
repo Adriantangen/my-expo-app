@@ -750,16 +750,19 @@ export default function DiaryScreen() {
   };
 
   const handleDatePress = (day: number) => {
+    console.log('handleDatePress called with day:', day);
     const entriesOnDay = getEntriesForDate(day);
+    console.log('entriesOnDay:', entriesOnDay.length);
     if (entriesOnDay.length > 0) {
       if (entriesOnDay.length === 1) {
+        console.log('Opening single entry');
         openEntry(entriesOnDay[0]);
       } else {
-        // Show first entry, could be expanded to show list
+        console.log('Opening first of multiple entries');
         openEntry(entriesOnDay[0]);
       }
     } else {
-      // No entries - go to write mode
+      console.log('No entries, going to write mode');
       setCurrentView('write');
     }
   };
@@ -1309,6 +1312,7 @@ export default function DiaryScreen() {
                   return (
                   <TouchableOpacity
                     key={idx}
+                    activeOpacity={0.6}
                     style={[
                       styles.calendarDay,
                       day === null && styles.calendarDayEmpty,
@@ -1316,11 +1320,11 @@ export default function DiaryScreen() {
                       day !== null && hasEntriesOnDate(day) && styles.calendarDayHasEntry,
                     ]}
                     onPress={() => {
+                      console.log('Day pressed:', day);
                       if (day !== null) {
                         handleDatePress(day);
                       }
                     }}
-                    disabled={day === null}
                   >
                     {day !== null && (
                       <>
