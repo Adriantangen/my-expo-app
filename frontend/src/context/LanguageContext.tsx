@@ -2,11 +2,13 @@ import React, { createContext, useContext, useState, useEffect, ReactNode, useCa
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useTranslation } from 'react-i18next';
 import { useLocalAuth } from './LocalAuthContext';
+import { loadLanguage as loadLanguageBundle } from '../i18n';
 
 interface LanguageContextType {
   language: string;
   setLanguage: (lang: string) => Promise<void>;
   forceRefresh: number; // Counter to force re-renders
+  isLoading: boolean; // Loading state for language switch
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
@@ -14,30 +16,45 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [language, setLanguageState] = useState('en');
   const [forceRefresh, setForceRefresh] = useState(0);
+  const [isLoading, setIsLoading] = useState(false);
   const { i18n } = useTranslation();
   const { user, updateProfile } = useLocalAuth();
 
   useEffect(() => {
-    loadLanguage();
+    loadSavedLanguage();
   }, []);
 
   useEffect(() => {
     if (user?.language && user.language !== language) {
-      setLanguageState(user.language);
-      i18n.changeLanguage(user.language).then(() => {
-        // Force re-render of all components after language change
-        setForceRefresh(prev => prev + 1);
-      });
+      switchLanguage(user.language);
     }
   }, [user?.language]);
 
-  const loadLanguage = async () => {
+  // Load language bundle and switch to it
+  const switchLanguage = async (lang: string) => {
+    setIsLoading(true);
+    try {
+      // Load the language bundle if not already loaded
+      await loadLanguageBundle(lang);
+      
+      // Switch i18n to the new language
+      await i18n.changeLanguage(lang);
+      setLanguageState(lang);
+      
+      // Force re-render of all components
+      setForceRefresh(prev => prev + 1);
+    } catch (e) {
+      console.log('Failed to switch language:', e);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const loadSavedLanguage = async () => {
     try {
       const storedLang = await AsyncStorage.getItem('preferred_language');
-      if (storedLang) {
-        setLanguageState(storedLang);
-        await i18n.changeLanguage(storedLang);
-        setForceRefresh(prev => prev + 1);
+      if (storedLang && storedLang !== 'en') {
+        await switchLanguage(storedLang);
       }
     } catch (e) {
       console.log('Failed to load language:', e);
@@ -45,12 +62,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   };
 
   const setLanguage = useCallback(async (lang: string) => {
-    setLanguageState(lang);
-    await i18n.changeLanguage(lang);
+    await switchLanguage(lang);
     await AsyncStorage.setItem('preferred_language', lang);
-    
-    // Force immediate re-render of all components
-    setForceRefresh(prev => prev + 1);
     
     if (user) {
       try {
@@ -59,10 +72,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
         console.log('Failed to update language preference:', e);
       }
     }
-  }, [user, updateProfile, i18n]);
+  }, [user, updateProfile]);
 
   return (
-    <LanguageContext.Provider value={{ language, setLanguage, forceRefresh }}>
+    <LanguageContext.Provider value={{ language, setLanguage, forceRefresh, isLoading }}>
       {children}
     </LanguageContext.Provider>
   );

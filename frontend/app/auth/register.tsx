@@ -19,7 +19,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import * as AppleAuthentication from 'expo-apple-authentication';
 import { useAuth } from '../../src/context/AuthContext';
-import { LANGUAGES } from '../../src/i18n/translations';
+import { LANGUAGES } from '../../src/i18n/locales';
 import { colors, typography, spacing, borderRadius } from '../../src/theme';
 
 export default function RegisterScreen() {

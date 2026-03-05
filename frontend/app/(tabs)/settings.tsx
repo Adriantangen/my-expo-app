@@ -19,7 +19,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { useLanguage } from '../../src/context/LanguageContext';
-import { LANGUAGES } from '../../src/i18n/translations';
+import { LANGUAGES } from '../../src/i18n/locales';
 import { colors, typography, spacing, borderRadius, shadows } from '../../src/theme';
 import AvatarSelector from '../../src/components/AvatarSelector';
 import AsyncStorage from '@react-native-async-storage/async-storage';

@@ -88,6 +88,7 @@ Expand all quiz categories to have at least 50 questions per category/language.
 4. ✅ ~~Refactor translations.ts into language-specific files~~ (DONE! - Mar 2026)
 
 ## Change Log
+- Mar 5, 2026: **LAZY LOADING IMPLEMENTED** - Languages are now loaded on-demand. Only English loads at startup, other languages load when user selects them. Updated LanguageContext.tsx to use dynamic imports via loadLanguage() function.
 - Mar 5, 2026: **TRANSLATIONS REFACTORED** - Split monolithic translations.ts (27,850 lines) into 13 separate language files in `/src/i18n/locales/`. Each language now has its own file (~2,100 lines each) for better maintainability. Old file backed up as translations.ts.backup.
 - Mar 5, 2026: **AI CHAT MULTILINGUAL SUPPORT COMPLETE** - Added full system prompts for 6 missing languages (it, ru, ar, pl, fi, nl) in backend/server.py. Updated user_labels, history_intro, reply_as, and error messages for all 13 languages. AI chat and daily reflection summaries now work in all supported languages.
 - Dec 4, 2025: **LOCK SCREEN & SETUP FIXED** - Replaced 15+ hardcoded Norwegian strings in lock.tsx with i18next keys. Added 12 new translation keys for lock screen to all 13 languages. Removed eye icon from PIN entry in setup.tsx.

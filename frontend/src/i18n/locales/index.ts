@@ -31,4 +31,21 @@ export const translations = {
   nl,
 };
 
+export const LANGUAGES = [
+  { code: "no", name: "Norsk", flag: "🇳🇴" },
+  { code: "en", name: "English", flag: "🇬🇧" },
+  { code: "de", name: "Deutsch", flag: "🇩🇪" },
+  { code: "fr", name: "Français", flag: "🇫🇷" },
+  { code: "es", name: "Español", flag: "🇪🇸" },
+  { code: "ru", name: "Русский", flag: "🇷🇺" },
+  { code: "ar", name: "العربية", flag: "🇸🇦" },
+  { code: "pl", name: "Polski", flag: "🇵🇱" },
+  { code: "sv", name: "Svenska", flag: "🇸🇪" },
+  { code: "da", name: "Dansk", flag: "🇩🇰" },
+  { code: "it", name: "Italiano", flag: "🇮🇹" },
+  { code: "fi", name: "Suomi", flag: "🇫🇮" },
+  { code: "nl", name: "Nederlands", flag: "🇳🇱" },
+];
+
 export type TranslationKey = keyof typeof translations.en;
+export type LanguageCode = keyof typeof translations;
