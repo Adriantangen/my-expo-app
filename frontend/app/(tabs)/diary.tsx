@@ -1310,16 +1310,6 @@ export default function DiaryScreen() {
               {/* Calendar grid */}
               <View style={styles.calendarGrid}>
                 {getCalendarDays().map((day, idx) => {
-                  const today = new Date();
-                  today.setHours(0, 0, 0, 0);
-                  
-                  let isFutureDate = false;
-                  if (day !== null) {
-                    const selectedDate = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day);
-                    selectedDate.setHours(0, 0, 0, 0);
-                    isFutureDate = selectedDate > today;
-                  }
-                  
                   return (
                   <TouchableOpacity
                     key={idx}
@@ -1328,14 +1318,13 @@ export default function DiaryScreen() {
                       day === null && styles.calendarDayEmpty,
                       day !== null && isToday(day) && styles.calendarDayToday,
                       day !== null && hasEntriesOnDate(day) && styles.calendarDayHasEntry,
-                      isFutureDate && styles.calendarDayFuture,
                     ]}
                     onPress={() => {
-                      if (day !== null && !isFutureDate) {
+                      if (day !== null) {
                         handleDatePress(day);
                       }
                     }}
-                    disabled={day === null || isFutureDate}
+                    disabled={day === null}
                   >
                     {day !== null && (
                       <>
@@ -1343,7 +1332,6 @@ export default function DiaryScreen() {
                           styles.calendarDayText,
                           isToday(day) && styles.calendarDayTextToday,
                           hasEntriesOnDate(day) && styles.calendarDayTextHasEntry,
-                          isFutureDate && styles.calendarDayTextFuture,
                         ]}>
                           {day}
                         </Text>
