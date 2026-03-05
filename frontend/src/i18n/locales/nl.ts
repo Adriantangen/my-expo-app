@@ -2141,4 +2141,50 @@ shameContent: {
 }
   ]
 },
+anxietyContent: {
+  "title": "Angst",
+  "sections": [
+    {
+      "heading": "Wat is angst?",
+      "text": "Angst is het natuurlijke alarmsysteem van het lichaam. Het heeft mensen duizenden jaren geholpen te overleven.\n\nAngst wordt een probleem wanneer:\n• Het optreedt zonder echte dreiging\n• Het veel sterker is dan de situatie rechtvaardigt\n• Het je belet dagelijkse activiteiten te doen"
+    },
+    {
+      "heading": "Hoe angst aanvoelt in het lichaam",
+      "text": "Wanneer angst toeslaat:\n\n• Je hart klopt sneller\n• Je ademt sneller\n• Je zweet\n• Je maag raakt van streek\n• Je trilt\n\nDit is ongemakkelijk maar niet gevaarlijk. Het lichaam probeert je te beschermen."
+    },
+    {
+      "heading": "Verschillende soorten angst",
+      "text": "• Gegeneraliseerde angst - constante zorgen\n• Sociale angst - angst voor het oordeel van anderen\n• Paniekstoornis - plotselinge, intense aanvallen\n• Specifieke fobieën - angst voor bepaalde dingen\n• Gezondheidsangst - overmatige zorgen over ziekte"
+    },
+    {
+      "heading": "Wat kan helpen?",
+      "text": "🌬️ Ademhalingstechniek (4-7-8):\nAdem in voor 4 seconden, houd 7 vast, adem 8 uit\n\n🦶 Grounding (5-4-3-2-1):\nZie 5 dingen, hoor 4, voel 3, ruik 2, proef 1\n\n💪 Geleidelijke blootstelling:\nGa in kleine stappen om met wat je vreest\n\n🏃 Lichaamsbeweging:\nVerbrandt stresshormonen"
+    }
+  ]
+},
+depressionContent: {
+  "title": "Depressie",
+  "sections": [
+    {
+      "heading": "Wat is depressie?",
+      "text": "Depressie is meer dan verdrietig zijn of een slechte dag hebben. Het is een aandoening die beïnvloedt hoe je denkt, voelt en functioneert.\n\nDepressie kan variëren van mild tot ernstig en is behandelbaar."
+    },
+    {
+      "heading": "Veelvoorkomende tekenen van depressie",
+      "text": "• Aanhoudende verdriet of leegte\n• Verlies van interesse in dingen waar je van genoot\n• Slaapproblemen\n• Constante vermoeidheid\n• Concentratieproblemen\n• Veranderde eetlust\n• Gevoelens van waardeloosheid\n• Gedachten dat niets ertoe doet"
+    },
+    {
+      "heading": "Belangrijk om te weten",
+      "text": "💚 Depressie is NIET jouw schuld\nHet is een ziekte, geen zwakte\n\n💚 Depressie KAN behandeld worden\nMet de juiste hulp worden de meesten beter\n\n💚 Je bent NIET alleen\nVelen ervaren depressie\n\n💚 Er IS hoop"
+    },
+    {
+      "heading": "Wat kan helpen?",
+      "text": "• Praat met iemand die je vertrouwt\n• Probeer routines te behouden\n• Ga naar buiten - zelfs een korte wandeling helpt\n• Wees vriendelijk voor jezelf\n• Vermijd alcohol\n• Zoek professionele hulp"
+    },
+    {
+      "heading": "Wanneer hulp zoeken?",
+      "text": "Neem contact op met een arts of psycholoog als:\n• De symptomen langer dan twee weken duren\n• Je moeite hebt met functioneren\n• Je gedachten hebt om jezelf pijn te doen\n\nHulp vragen is MOEDIG."
+    }
+  ]
+},
 };

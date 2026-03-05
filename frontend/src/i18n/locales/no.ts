@@ -3,6 +3,23 @@
 
 export const no = {
 appName: "Mindary",
+myProfile: "Min profil",
+saveChanges: "Lagre endringer",
+about: "Om",
+deleteAccount: "Slett konto",
+changePin: "Endre PIN",
+darkMode: "Mørk modus",
+soundEffects: "Lydeffekter",
+stressed: "Stresset",
+uncertain: "Usikker",
+afraid: "Redd",
+chatWithTherapist: "Chat med terapeut",
+therapistAvailable: "Terapeut tilgjengelig",
+therapistUnavailable: "Terapeut utilgjengelig",
+aiResponding: "AI svarer",
+depression: "Depresjon",
+anxiety: "Angst",
+reflectionsTotal: "Totalt refleksjoner",
 chooseAvatar: "Velg avatar",
 choose: "Velg",
 selectAvatarBelow: "Velg en avatar nedenfor",
@@ -2118,5 +2135,51 @@ rarityCommon: "Vanlig",
 rarityUncommon: "Uvanlig",
 rarityRare: "Sjelden",
 rarityEpic: "Episk",
-rarityLegendary: "Legendarisk"
+rarityLegendary: "Legendarisk",
+anxietyContent: {
+  "title": "Angst",
+  "sections": [
+    {
+      "heading": "Hva er angst?",
+      "text": "Angst er kroppens naturlige alarmsystem. Det har hjulpet mennesker å overleve i tusenvis av år.\n\nAngst blir et problem når:\n• Det oppstår uten reell trussel\n• Det er mye sterkere enn situasjonen tilsier\n• Det hindrer deg i daglige aktiviteter"
+    },
+    {
+      "heading": "Hvordan angst kjennes i kroppen",
+      "text": "Når angsten slår inn:\n\n• Hjertet slår raskere\n• Du puster raskere\n• Du svetter\n• Magen blir urolig\n• Du skjelver\n\nDette er ubehagelig, men ikke farlig. Kroppen prøver å beskytte deg."
+    },
+    {
+      "heading": "Ulike typer angst",
+      "text": "• Generalisert angst - konstant bekymring\n• Sosial angst - frykt for andres vurdering\n• Panikklidelse - plutselige, intense anfall\n• Spesifikke fobier - frykt for bestemte ting\n• Helseangst - overdreven bekymring for sykdom"
+    },
+    {
+      "heading": "Hva kan hjelpe?",
+      "text": "🌬️ Pusteteknikk (4-7-8):\nPust inn i 4 sekunder, hold i 7, ut i 8\n\n🦶 Grounding (5-4-3-2-1):\nSe 5 ting, hør 4, føl 3, lukt 2, smak 1\n\n💪 Gradvis eksponering:\nMøt det du frykter i små steg\n\n🏃 Fysisk aktivitet:\nBrenner stresshormoner"
+    }
+  ]
+},
+depressionContent: {
+  "title": "Depresjon",
+  "sections": [
+    {
+      "heading": "Hva er depresjon?",
+      "text": "Depresjon er mer enn å være trist eller ha en dårlig dag. Det er en tilstand som påvirker hvordan du tenker, føler og fungerer.\n\nDepresjon kan variere fra mild til alvorlig, og kan behandles."
+    },
+    {
+      "heading": "Vanlige tegn på depresjon",
+      "text": "• Vedvarende tristhet eller tomhet\n• Mistet interesse for ting du pleide å like\n• Søvnproblemer\n• Konstant tretthet\n• Konsentrasjonsvansker\n• Endret appetitt\n• Følelser av verdiløshet\n• Tanker om at ingenting betyr noe"
+    },
+    {
+      "heading": "Viktig å vite",
+      "text": "💚 Depresjon er IKKE din feil\nDet er en sykdom, ikke en svakhet\n\n💚 Depresjon KAN behandles\nMed riktig hjelp blir de fleste bedre\n\n💚 Du er IKKE alene\nMange opplever depresjon\n\n💚 Det ER håp"
+    },
+    {
+      "heading": "Hva kan hjelpe?",
+      "text": "• Snakk med noen du stoler på\n• Prøv å opprettholde rutiner\n• Kom deg ut - selv en kort tur hjelper\n• Vær snill mot deg selv\n• Unngå alkohol\n• Søk profesjonell hjelp"
+    },
+    {
+      "heading": "Når bør du søke hjelp?",
+      "text": "Kontakt lege eller psykolog hvis:\n• Symptomene varer mer enn to uker\n• Du har vanskeligheter med å fungere\n• Du har tanker om å skade deg selv\n\nDet er MODIG å be om hjelp."
+    }
+  ]
+},
 };

@@ -2135,4 +2135,50 @@ shameContent: {
 }
   ]
 },
+anxietyContent: {
+  "title": "Ansia",
+  "sections": [
+    {
+      "heading": "Cos'è l'ansia?",
+      "text": "L'ansia è il sistema di allarme naturale del corpo. Ha aiutato gli esseri umani a sopravvivere per migliaia di anni.\n\nL'ansia diventa un problema quando:\n• Si verifica senza una reale minaccia\n• È molto più forte di quanto la situazione giustifichi\n• Ti impedisce di svolgere attività quotidiane"
+    },
+    {
+      "heading": "Come si sente l'ansia nel corpo",
+      "text": "Quando l'ansia si attiva:\n\n• Il cuore batte più veloce\n• Respiri più velocemente\n• Sudi\n• Lo stomaco si agita\n• Tremi\n\nQuesto è scomodo ma non pericoloso. Il corpo sta cercando di proteggerti."
+    },
+    {
+      "heading": "Diversi tipi di ansia",
+      "text": "• Ansia generalizzata - preoccupazione costante\n• Ansia sociale - paura del giudizio degli altri\n• Disturbo di panico - attacchi improvvisi e intensi\n• Fobie specifiche - paura di certe cose\n• Ansia per la salute - preoccupazione eccessiva per le malattie"
+    },
+    {
+      "heading": "Cosa può aiutare?",
+      "text": "🌬️ Tecnica di respirazione (4-7-8):\nInspira per 4 secondi, trattieni 7, espira 8\n\n🦶 Grounding (5-4-3-2-1):\nVedi 5 cose, ascolta 4, senti 3, annusa 2, assapora 1\n\n💪 Esposizione graduale:\nAffronta ciò che temi a piccoli passi\n\n🏃 Attività fisica:\nBrucia gli ormoni dello stress"
+    }
+  ]
+},
+depressionContent: {
+  "title": "Depressione",
+  "sections": [
+    {
+      "heading": "Cos'è la depressione?",
+      "text": "La depressione è più che essere tristi o avere una brutta giornata. È una condizione che influenza come pensi, senti e funzioni.\n\nLa depressione può variare da lieve a grave e può essere trattata."
+    },
+    {
+      "heading": "Segni comuni di depressione",
+      "text": "• Tristezza o vuoto persistente\n• Perdita di interesse per le cose che ti piacevano\n• Problemi di sonno\n• Stanchezza costante\n• Difficoltà di concentrazione\n• Cambiamenti nell'appetito\n• Sentimenti di inutilità\n• Pensieri che nulla abbia importanza"
+    },
+    {
+      "heading": "Importante sapere",
+      "text": "💚 La depressione NON è colpa tua\nÈ una malattia, non una debolezza\n\n💚 La depressione PUÒ essere trattata\nCon il giusto aiuto, la maggior parte migliora\n\n💚 NON sei solo/a\nMolti sperimentano la depressione\n\n💚 C'È speranza"
+    },
+    {
+      "heading": "Cosa può aiutare?",
+      "text": "• Parla con qualcuno di cui ti fidi\n• Cerca di mantenere le routine\n• Esci all'aperto - anche una breve passeggiata aiuta\n• Sii gentile con te stesso/a\n• Evita l'alcol\n• Cerca aiuto professionale"
+    },
+    {
+      "heading": "Quando cercare aiuto?",
+      "text": "Contatta un medico o psicologo se:\n• I sintomi durano più di due settimane\n• Hai difficoltà a funzionare\n• Hai pensieri di farti del male\n\nÈ CORAGGIOSO chiedere aiuto."
+    }
+  ]
+},
 };

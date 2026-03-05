@@ -2139,4 +2139,50 @@ shameContent: {
 }
   ]
 },
+anxietyContent: {
+  "title": "Angst",
+  "sections": [
+    {
+      "heading": "Hvad er angst?",
+      "text": "Angst er kroppens naturlige alarmsystem. Det har hjulpet mennesker med at overleve i tusindvis af år.\n\nAngst bliver et problem, når:\n• Det opstår uden reel trussel\n• Det er meget stærkere end situationen berettiger\n• Det forhindrer dig i daglige aktiviteter"
+    },
+    {
+      "heading": "Hvordan angst føles i kroppen",
+      "text": "Når angsten rammer:\n\n• Hjertet slår hurtigere\n• Du trækker vejret hurtigere\n• Du sveder\n• Maven bliver urolig\n• Du ryster\n\nDet er ubehageligt, men ikke farligt. Kroppen forsøger at beskytte dig."
+    },
+    {
+      "heading": "Forskellige typer angst",
+      "text": "• Generaliseret angst - konstant bekymring\n• Social angst - frygt for andres bedømmelse\n• Panikanfald - pludselige, intense anfald\n• Specifikke fobier - frygt for bestemte ting\n• Sundhedsangst - overdreven bekymring om sygdom"
+    },
+    {
+      "heading": "Hvad kan hjælpe?",
+      "text": "🌬️ Åndedrætsteknik (4-7-8):\nIndånd i 4 sekunder, hold i 7, ud i 8\n\n🦶 Grounding (5-4-3-2-1):\nSe 5 ting, hør 4, mærk 3, lugt 2, smag 1\n\n💪 Gradvis eksponering:\nMød det du frygter i små skridt\n\n🏃 Fysisk aktivitet:\nBrænder stresshormoner"
+    }
+  ]
+},
+depressionContent: {
+  "title": "Depression",
+  "sections": [
+    {
+      "heading": "Hvad er depression?",
+      "text": "Depression er mere end at være trist eller have en dårlig dag. Det er en tilstand, der påvirker, hvordan du tænker, føler og fungerer.\n\nDepression kan variere fra mild til alvorlig og kan behandles."
+    },
+    {
+      "heading": "Almindelige tegn på depression",
+      "text": "• Vedvarende tristhed eller tomhed\n• Mistet interesse for ting, du plejede at nyde\n• Søvnproblemer\n• Konstant træthed\n• Koncentrationsbesvær\n• Ændret appetit\n• Følelser af værdiløshed\n• Tanker om at intet betyder noget"
+    },
+    {
+      "heading": "Vigtigt at vide",
+      "text": "💚 Depression er IKKE din skyld\nDet er en sygdom, ikke en svaghed\n\n💚 Depression KAN behandles\nMed den rette hjælp bliver de fleste bedre\n\n💚 Du er IKKE alene\nMange oplever depression\n\n💚 Der ER håb"
+    },
+    {
+      "heading": "Hvad kan hjælpe?",
+      "text": "• Tal med nogen du stoler på\n• Prøv at opretholde rutiner\n• Kom udenfor - selv en kort gåtur hjælper\n• Vær venlig mod dig selv\n• Undgå alkohol\n• Søg professionel hjælp"
+    },
+    {
+      "heading": "Hvornår skal du søge hjælp?",
+      "text": "Kontakt læge eller psykolog, hvis:\n• Symptomerne varer mere end to uger\n• Du har svært ved at fungere\n• Du har tanker om at skade dig selv\n\nDet er MODIGT at bede om hjælp."
+    }
+  ]
+},
 };
