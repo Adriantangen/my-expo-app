@@ -705,15 +705,25 @@ export default function DiaryScreen() {
     
     setSaving(true);
     try {
-      // Use global savedSelectedDate for reliable date (not affected by React state)
+      // Get the selected date from AsyncStorage (bulletproof approach)
+      const storedDateString = await AsyncStorage.getItem('diary_selected_date');
       console.log('=== SAVE ENTRY DEBUG ===');
-      console.log('savedSelectedDate global:', savedSelectedDate.toISOString());
+      console.log('Stored date from AsyncStorage:', storedDateString);
       
-      const entryDate = new Date(savedSelectedDate.getFullYear(), savedSelectedDate.getMonth(), savedSelectedDate.getDate());
+      let entryDate: Date;
+      if (storedDateString) {
+        const storedDate = new Date(storedDateString);
+        entryDate = new Date(storedDate.getFullYear(), storedDate.getMonth(), storedDate.getDate());
+      } else {
+        // Fallback to today if no date stored
+        console.log('No stored date, using today');
+        entryDate = new Date();
+      }
+      
       const now = new Date();
       entryDate.setHours(now.getHours(), now.getMinutes(), now.getSeconds(), now.getMilliseconds());
       
-      console.log('entryDate after construction:', entryDate.toISOString());
+      console.log('entryDate to save:', entryDate.toISOString());
       
       // If editing, use the existing entry's createdAt date
       const isEditing = editingEntryId !== null;
@@ -734,6 +744,9 @@ export default function DiaryScreen() {
       console.log('Entry createdAt:', entry.createdAt);
       
       await LocalStorage.saveDiaryEntry(entry);
+      
+      // Clear the stored date after saving
+      await AsyncStorage.removeItem('diary_selected_date');
       
       resetWriteState();
       fetchEntries();
@@ -764,9 +777,10 @@ export default function DiaryScreen() {
     setShowImageViewer(true);
   };
 
-  const goToWrite = () => {
+  const goToWrite = async () => {
     // Reset to today's date when clicking the "Write new entry" button
     const today = new Date();
+    await AsyncStorage.setItem('diary_selected_date', today.toISOString());
     savedSelectedDate = today; // Update global variable
     selectedDateRef.current = today;
     setSelectedDate(today);
@@ -774,19 +788,24 @@ export default function DiaryScreen() {
     setCurrentView('write');
   };
 
-  const handleDatePress = (day: number) => {
+  const handleDatePress = async (day: number) => {
     console.log('=== handleDatePress DEBUG ===');
     console.log('Day clicked:', day);
     const entriesOnDay = getEntriesForDate(day);
     console.log('entriesOnDay:', entriesOnDay.length);
     
-    // Set the selected date using global variable (guaranteed synchronous)
+    // Set the selected date
     const clickedDate = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day);
-    console.log('Creating clickedDate:', clickedDate.toISOString());
-    savedSelectedDate = clickedDate; // Global variable - synchronous
-    console.log('savedSelectedDate set to:', savedSelectedDate.toISOString());
-    selectedDateRef.current = clickedDate; // Also update ref
-    setSelectedDate(clickedDate); // Update state for UI
+    const dateString = clickedDate.toISOString();
+    console.log('Creating clickedDate:', dateString);
+    
+    // Store in AsyncStorage for reliable retrieval (bulletproof approach)
+    await AsyncStorage.setItem('diary_selected_date', dateString);
+    console.log('Stored date in AsyncStorage:', dateString);
+    
+    savedSelectedDate = clickedDate; // Global variable
+    selectedDateRef.current = clickedDate; // Ref
+    setSelectedDate(clickedDate); // State for UI
     
     if (entriesOnDay.length > 0) {
       if (entriesOnDay.length === 1) {
@@ -797,7 +816,7 @@ export default function DiaryScreen() {
         openEntry(entriesOnDay[0]);
       }
     } else {
-      console.log('No entries, going to write mode for date:', clickedDate.toISOString());
+      console.log('No entries, going to write mode for date:', dateString);
       // Reset write state first, then go to write mode
       setDiaryText('');
       setSelectedMood(null);
@@ -1672,9 +1691,10 @@ export default function DiaryScreen() {
     const dateInfo = formatDate(selectedEntry.created_at);
     const bgColor = selectedEntry.thoughts && selectedEntry.thoughts.startsWith('#') ? selectedEntry.thoughts : ENTRY_COLORS[0].color;
     
-    const handleEditEntry = () => {
-      // Set the selected date to the entry's date using global variable, ref, and state
+    const handleEditEntry = async () => {
+      // Set the selected date to the entry's date
       const entryDate = new Date(selectedEntry.created_at);
+      await AsyncStorage.setItem('diary_selected_date', entryDate.toISOString());
       savedSelectedDate = entryDate; // Update global variable
       selectedDateRef.current = entryDate; // Update ref for saving
       setSelectedDate(entryDate); // Update state for UI
