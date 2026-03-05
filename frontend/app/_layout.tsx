@@ -36,9 +36,9 @@ const CustomSplashScreen = ({ onFinish }: { onFinish: () => void }) => {
   return (
     <Animated.View style={[styles.splashContainer, { opacity: fadeAnim }]}>
       <View style={styles.splashContent}>
-        {/* Book icon from app */}
+        {/* Mindary Book Logo */}
         <Image
-          source={require('../assets/images/icon.png')}
+          source={require('../assets/images/splash-book.png')}
           style={styles.splashIcon}
           resizeMode="contain"
         />
@@ -118,7 +118,7 @@ const styles = StyleSheet.create({
   },
   splashContainer: {
     flex: 1,
-    backgroundColor: '#E8F0EB',
+    backgroundColor: '#FFFFFF',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -129,9 +129,9 @@ const styles = StyleSheet.create({
     width: '100%',
   },
   splashIcon: {
-    width: 120,
-    height: 120,
-    marginBottom: 20,
+    width: 200,
+    height: 200,
+    marginBottom: 24,
   },
   splashTitle: {
     fontSize: 36,
