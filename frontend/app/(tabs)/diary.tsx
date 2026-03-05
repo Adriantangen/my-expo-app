@@ -714,16 +714,20 @@ export default function DiaryScreen() {
       if (storedDateString) {
         const storedDate = new Date(storedDateString);
         entryDate = new Date(storedDate.getFullYear(), storedDate.getMonth(), storedDate.getDate());
+        console.log('Using stored date:', entryDate.toISOString());
       } else {
         // Fallback to today if no date stored
-        console.log('No stored date, using today');
+        console.log('WARNING: No stored date, using today');
         entryDate = new Date();
       }
       
       const now = new Date();
       entryDate.setHours(now.getHours(), now.getMinutes(), now.getSeconds(), now.getMilliseconds());
       
-      console.log('entryDate to save:', entryDate.toISOString());
+      console.log('Final entryDate to save:', entryDate.toISOString());
+      
+      // Show alert to confirm the date being saved
+      Alert.alert('Lagrer innlegg', `Dato som lagres: ${entryDate.toLocaleDateString('no-NO', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}`);
       
       // If editing, use the existing entry's createdAt date
       const isEditing = editingEntryId !== null;
@@ -800,8 +804,19 @@ export default function DiaryScreen() {
     console.log('Creating clickedDate:', dateString);
     
     // Store in AsyncStorage for reliable retrieval (bulletproof approach)
-    await AsyncStorage.setItem('diary_selected_date', dateString);
-    console.log('Stored date in AsyncStorage:', dateString);
+    try {
+      await AsyncStorage.setItem('diary_selected_date', dateString);
+      console.log('Successfully stored date in AsyncStorage:', dateString);
+      
+      // Verify it was stored
+      const verifyDate = await AsyncStorage.getItem('diary_selected_date');
+      console.log('Verified stored date:', verifyDate);
+      
+      // Show alert to confirm (for debugging)
+      // Alert.alert('Dato valgt', `Lagret dato: ${clickedDate.toLocaleDateString('no-NO')}`);
+    } catch (e) {
+      console.log('Error storing date:', e);
+    }
     
     savedSelectedDate = clickedDate; // Global variable
     selectedDateRef.current = clickedDate; // Ref
