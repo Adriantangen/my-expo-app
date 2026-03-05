@@ -51,7 +51,6 @@ export default function SettingsScreen() {
   
   // Delete all data confirmation - 3 steps
   const [showDeleteConfirm, setShowDeleteConfirm] = useState(false);
-  const [showSecondDeleteConfirm, setShowSecondDeleteConfirm] = useState(false);
   const [showFinalDeleteConfirm, setShowFinalDeleteConfirm] = useState(false);
 
   const BACKGROUND_OPTIONS = [
@@ -661,47 +660,6 @@ export default function SettingsScreen() {
                 style={{ flex: 1, backgroundColor: '#FF9800', padding: 14, borderRadius: 12, alignItems: 'center' }}
                 onPress={() => {
                   setShowDeleteConfirm(false);
-                  setShowSecondDeleteConfirm(true);
-                }}
-              >
-                <Text style={{ color: '#fff', fontWeight: '600', fontSize: 16 }}>{t('continue') || 'Fortsett'}</Text>
-              </TouchableOpacity>
-            </View>
-          </View>
-        </View>
-      </Modal>
-
-      {/* Second Delete Confirmation Modal */}
-      <Modal
-        visible={showSecondDeleteConfirm}
-        transparent
-        animationType="fade"
-        onRequestClose={() => setShowSecondDeleteConfirm(false)}
-      >
-        <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'center', alignItems: 'center', padding: 20 }}>
-          <View style={{ backgroundColor: '#fff', borderRadius: 20, padding: 24, width: '100%', maxWidth: 340 }}>
-            <View style={{ alignItems: 'center', marginBottom: 16 }}>
-              <View style={{ backgroundColor: '#FFF3E0', padding: 16, borderRadius: 50, marginBottom: 12 }}>
-                <Ionicons name="alert" size={40} color="#E65100" />
-              </View>
-              <Text style={{ fontSize: 20, fontWeight: '700', color: '#E65100', textAlign: 'center' }}>
-                {t('secondDeleteTitle') || 'Er du helt sikker?'}
-              </Text>
-            </View>
-            <Text style={{ fontSize: 15, color: '#666', textAlign: 'center', lineHeight: 22, marginBottom: 24 }}>
-              {t('secondDeleteMessage') || 'All data vil bli slettet. Vil du fortsette?'}
-            </Text>
-            <View style={{ flexDirection: 'row', gap: 12 }}>
-              <TouchableOpacity
-                style={{ flex: 1, backgroundColor: '#F5F5F5', padding: 14, borderRadius: 12, alignItems: 'center' }}
-                onPress={() => setShowSecondDeleteConfirm(false)}
-              >
-                <Text style={{ color: '#666', fontWeight: '600', fontSize: 16 }}>{t('cancel') || 'Avbryt'}</Text>
-              </TouchableOpacity>
-              <TouchableOpacity
-                style={{ flex: 1, backgroundColor: '#E65100', padding: 14, borderRadius: 12, alignItems: 'center' }}
-                onPress={() => {
-                  setShowSecondDeleteConfirm(false);
                   setShowFinalDeleteConfirm(true);
                 }}
               >
