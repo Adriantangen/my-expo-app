@@ -758,6 +758,13 @@ export default function DiaryScreen() {
         // Show first entry, could be expanded to show list
         openEntry(entriesOnDay[0]);
       }
+    } else {
+      // No entries - go to write mode for this date
+      const selectedDate = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day);
+      // Only allow writing for today or past dates
+      if (selectedDate <= new Date()) {
+        setCurrentView('write');
+      }
     }
   };
 
@@ -1302,7 +1309,11 @@ export default function DiaryScreen() {
 
               {/* Calendar grid */}
               <View style={styles.calendarGrid}>
-                {getCalendarDays().map((day, idx) => (
+                {getCalendarDays().map((day, idx) => {
+                  const selectedDate = day !== null ? new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day) : null;
+                  const isFutureDate = selectedDate && selectedDate > new Date();
+                  
+                  return (
                   <TouchableOpacity
                     key={idx}
                     style={[
@@ -1310,9 +1321,10 @@ export default function DiaryScreen() {
                       day === null && styles.calendarDayEmpty,
                       day !== null && isToday(day) && styles.calendarDayToday,
                       day !== null && hasEntriesOnDate(day) && styles.calendarDayHasEntry,
+                      isFutureDate && styles.calendarDayFuture,
                     ]}
-                    onPress={() => day !== null && hasEntriesOnDate(day) && handleDatePress(day)}
-                    disabled={day === null || !hasEntriesOnDate(day)}
+                    onPress={() => day !== null && !isFutureDate && handleDatePress(day)}
+                    disabled={day === null || isFutureDate}
                   >
                     {day !== null && (
                       <>
@@ -1320,6 +1332,7 @@ export default function DiaryScreen() {
                           styles.calendarDayText,
                           isToday(day) && styles.calendarDayTextToday,
                           hasEntriesOnDate(day) && styles.calendarDayTextHasEntry,
+                          isFutureDate && styles.calendarDayTextFuture,
                         ]}>
                           {day}
                         </Text>
@@ -1329,7 +1342,8 @@ export default function DiaryScreen() {
                       </>
                     )}
                   </TouchableOpacity>
-                ))}
+                  );
+                })}
               </View>
             </View>
 
@@ -2431,6 +2445,9 @@ const styles = StyleSheet.create({
     backgroundColor: '#D7CCC8',
     borderRadius: 20,
   },
+  calendarDayFuture: {
+    opacity: 0.4,
+  },
   calendarDayText: {
     fontSize: 14,
     color: '#5D4037',
@@ -2441,6 +2458,9 @@ const styles = StyleSheet.create({
   calendarDayTextHasEntry: {
     fontWeight: '600',
     color: '#4E342E',
+  },
+  calendarDayTextFuture: {
+    color: '#A1887F',
   },
   entryDot: {
     width: 4,
