@@ -340,8 +340,8 @@ export default function SetupScreen() {
 
   return (
     <LinearGradient
-      colors={['#FFFFFF', '#F5FAF6', '#E8F5E9', '#C8E6C9']}
-      locations={[0, 0.15, 0.4, 1]}
+      colors={['#FFFFFF', '#FFFFFF', '#FFFFFF', '#F0F7F1', '#D4E8D6']}
+      locations={[0, 0.35, 0.5, 0.75, 1]}
       style={styles.gradient}
     >
       <SafeAreaView style={styles.container}>
