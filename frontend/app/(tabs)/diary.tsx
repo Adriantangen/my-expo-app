@@ -303,6 +303,9 @@ const MOODS = [
 
 type ViewState = 'cover' | 'calendar' | 'write' | 'view';
 
+// Global variable to store the selected date for saving (outside component to avoid React state issues)
+let savedSelectedDate: Date = new Date();
+
 export default function DiaryScreen() {
   const { t, i18n } = useTranslation();
   const { user } = useLocalAuth();
@@ -702,13 +705,15 @@ export default function DiaryScreen() {
     
     setSaving(true);
     try {
-      // Use selectedDateRef for reliable date (not affected by React state batching)
-      const entryDate = new Date(selectedDateRef.current);
+      // Use global savedSelectedDate for reliable date (not affected by React state)
+      console.log('=== SAVE ENTRY DEBUG ===');
+      console.log('savedSelectedDate global:', savedSelectedDate.toISOString());
+      
+      const entryDate = new Date(savedSelectedDate.getFullYear(), savedSelectedDate.getMonth(), savedSelectedDate.getDate());
       const now = new Date();
       entryDate.setHours(now.getHours(), now.getMinutes(), now.getSeconds(), now.getMilliseconds());
       
-      console.log('Saving entry with date:', entryDate.toISOString());
-      console.log('selectedDateRef.current:', selectedDateRef.current.toISOString());
+      console.log('entryDate after construction:', entryDate.toISOString());
       
       // If editing, use the existing entry's createdAt date
       const isEditing = editingEntryId !== null;
@@ -725,6 +730,8 @@ export default function DiaryScreen() {
         createdAt: entryDate.toISOString(), // Use selected date, not current date
         updatedAt: new Date().toISOString(),
       };
+      
+      console.log('Entry createdAt:', entry.createdAt);
       
       await LocalStorage.saveDiaryEntry(entry);
       
@@ -760,6 +767,7 @@ export default function DiaryScreen() {
   const goToWrite = () => {
     // Reset to today's date when clicking the "Write new entry" button
     const today = new Date();
+    savedSelectedDate = today; // Update global variable
     selectedDateRef.current = today;
     setSelectedDate(today);
     resetWriteState();
@@ -767,14 +775,17 @@ export default function DiaryScreen() {
   };
 
   const handleDatePress = (day: number) => {
-    console.log('handleDatePress called with day:', day);
+    console.log('=== handleDatePress DEBUG ===');
+    console.log('Day clicked:', day);
     const entriesOnDay = getEntriesForDate(day);
     console.log('entriesOnDay:', entriesOnDay.length);
     
-    // Set the selected date using both state and ref
+    // Set the selected date using global variable (guaranteed synchronous)
     const clickedDate = new Date(calendarMonth.getFullYear(), calendarMonth.getMonth(), day);
-    console.log('Setting selectedDate to:', clickedDate.toISOString());
-    selectedDateRef.current = clickedDate; // Update ref immediately (synchronous)
+    console.log('Creating clickedDate:', clickedDate.toISOString());
+    savedSelectedDate = clickedDate; // Global variable - synchronous
+    console.log('savedSelectedDate set to:', savedSelectedDate.toISOString());
+    selectedDateRef.current = clickedDate; // Also update ref
     setSelectedDate(clickedDate); // Update state for UI
     
     if (entriesOnDay.length > 0) {
@@ -1662,8 +1673,9 @@ export default function DiaryScreen() {
     const bgColor = selectedEntry.thoughts && selectedEntry.thoughts.startsWith('#') ? selectedEntry.thoughts : ENTRY_COLORS[0].color;
     
     const handleEditEntry = () => {
-      // Set the selected date to the entry's date using both ref and state
+      // Set the selected date to the entry's date using global variable, ref, and state
       const entryDate = new Date(selectedEntry.created_at);
+      savedSelectedDate = entryDate; // Update global variable
       selectedDateRef.current = entryDate; // Update ref for saving
       setSelectedDate(entryDate); // Update state for UI
       // Populate the write form with existing data
