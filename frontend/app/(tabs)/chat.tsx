@@ -212,13 +212,14 @@ export default function ChatScreen() {
     setIsLoading(true);
 
     try {
-      // Bygg conversation history for kontekst (siste 10 meldinger)
-      const recentHistory = newMessages.slice(-10).map(m => ({
+      // Bygg conversation history for kontekst (siste 20 meldinger for bedre telling)
+      const recentHistory = newMessages.slice(-20).map(m => ({
         role: m.isUser ? 'user' : 'assistant',
         content: m.text
       }));
 
       console.log('Sending chat message to API...');
+      console.log('History length:', recentHistory.length);
 
       const response = await fetch(`${API_BASE_URL}/api/chat/anonymous`, {
         method: 'POST',

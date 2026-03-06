@@ -2147,23 +2147,27 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
         user_label = user_labels.get(lang, "User")
 
         # Count total messages in conversation (user messages only)
-        message_count = len([m for m in (data.conversation_history or []) if m.role == "user"]) + 1
+        history_length = len(data.conversation_history or [])
+        user_message_count = len([m for m in (data.conversation_history or []) if m.role == "user"]) + 1
+        
+        # Log for debugging
+        print(f"Chat message count - History: {history_length}, User messages: {user_message_count}")
         
         # Add message count instruction to system message
-        if message_count >= 10:
+        if user_message_count >= 8:
             message_count_instructions = {
-                "no": f"\n\n⚠️ OBLIGATORISK HANDLING - MELDING {message_count}:\nDu MÅ avslutte denne meldingen med å spørre: 'Er det noe mer du ønsker å ta opp?'\nHvis brukeren allerede har sagt 'nei', 'takk', 'ok' eller lignende - avslutt NÅ med 'Ta vare på deg!'\nIKKE still flere spørsmål om temaet. Samtalen skal avsluttes.",
-                "en": f"\n\n⚠️ MANDATORY ACTION - MESSAGE {message_count}:\nYou MUST end this message by asking: 'Is there anything else you'd like to talk about?'\nIf user already said 'no', 'thanks', 'ok' etc - END NOW with 'Take care!'\nDO NOT ask more questions about the topic. The conversation should end."
+                "no": f"\n\n⚠️ OBLIGATORISK - MELDING {user_message_count}:\nSamtalen har vart lenge nok. Du MÅ avslutte denne meldingen med å spørre: 'Er det noe mer du ønsker å ta opp?'\nHvis brukeren sier 'nei', 'takk', 'ok' eller lignende - avslutt med 'Ta vare på deg!' uten flere spørsmål.",
+                "en": f"\n\n⚠️ MANDATORY - MESSAGE {user_message_count}:\nThe conversation has gone on long enough. You MUST end by asking: 'Is there anything else you'd like to talk about?'\nIf user says 'no', 'thanks', 'ok' - end with 'Take care!' without more questions."
             }
-        elif message_count >= 7:
+        elif user_message_count >= 5:
             message_count_instructions = {
-                "no": f"\n\n[Melding {message_count}: Begynn å tilby avslutning. Spør om det er noe mer brukeren vil snakke om.]",
-                "en": f"\n\n[Message {message_count}: Start offering to end. Ask if there's anything else the user wants to talk about.]"
+                "no": f"\n\n[Melding {user_message_count}: Du kan begynne å spørre om det er noe mer brukeren vil snakke om.]",
+                "en": f"\n\n[Message {user_message_count}: You can start asking if there's anything else.]"
             }
         else:
             message_count_instructions = {
-                "no": f"\n\n[Melding {message_count}: Fortsett samtalen naturlig.]",
-                "en": f"\n\n[Message {message_count}: Continue the conversation naturally.]"
+                "no": "",
+                "en": ""
             }
         
         system_message_with_count = system_message + message_count_instructions.get(lang, message_count_instructions.get("en", ""))
