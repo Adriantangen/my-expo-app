@@ -322,6 +322,8 @@ export default function DiaryScreen() {
   const [selectedEntry, setSelectedEntry] = useState<DiaryEntry | null>(null);
   const [showImageViewer, setShowImageViewer] = useState(false);
   const [viewingImage, setViewingImage] = useState<string | null>(null);
+  const [showDeleteConfirm, setShowDeleteConfirm] = useState(false);
+  const [entryToDelete, setEntryToDelete] = useState<string | null>(null);
   
   // Check for direct navigation to entries
   useEffect(() => {
@@ -557,36 +559,34 @@ export default function DiaryScreen() {
     fetchEntries();
   };
 
-  // Delete diary entry
+  // Delete diary entry - show confirmation modal
   const handleDeleteEntry = (entryId: string) => {
-    console.log('Delete entry called with ID:', entryId);
-    Alert.alert(
-      t('deleteEntry') || 'Slett innlegg',
-      t('confirmDeleteEntry') || 'Er du sikker på at du vil slette dette innlegget?',
-      [
-        { text: t('cancel') || 'Avbryt', style: 'cancel' },
-        {
-          text: t('delete') || 'Slett',
-          style: 'destructive',
-          onPress: async () => {
-            console.log('Delete confirmed for ID:', entryId);
-            try {
-              await LocalStorage.deleteDiaryEntry(entryId);
-              console.log('Entry deleted successfully');
-              // Refresh entries
-              fetchEntries();
-              // Close entry view if we deleted the selected entry
-              if (selectedEntry?.entry_id === entryId) {
-                setSelectedEntry(null);
-                setCurrentView('calendar');
-              }
-            } catch (error) {
-              console.log('Failed to delete entry:', error);
-            }
-          },
-        },
-      ]
-    );
+    console.log('Delete button pressed for entry:', entryId);
+    setEntryToDelete(entryId);
+    setShowDeleteConfirm(true);
+  };
+
+  // Confirm delete
+  const confirmDeleteEntry = async () => {
+    if (!entryToDelete) return;
+    
+    console.log('Confirming delete for:', entryToDelete);
+    try {
+      await LocalStorage.deleteDiaryEntry(entryToDelete);
+      console.log('Entry deleted successfully');
+      // Refresh entries
+      fetchEntries();
+      // Close entry view if we deleted the selected entry
+      if (selectedEntry?.entry_id === entryToDelete) {
+        setSelectedEntry(null);
+        setCurrentView('calendar');
+      }
+    } catch (error) {
+      console.log('Failed to delete entry:', error);
+    } finally {
+      setShowDeleteConfirm(false);
+      setEntryToDelete(null);
+    }
   };
 
   const getLocale = () => {
@@ -1816,6 +1816,38 @@ export default function DiaryScreen() {
           </ScrollView>
         </View>
 
+        {/* Delete Confirmation Modal */}
+        <Modal
+          visible={showDeleteConfirm}
+          transparent={true}
+          animationType="fade"
+          onRequestClose={() => setShowDeleteConfirm(false)}
+        >
+          <View style={styles.deleteModalOverlay}>
+            <View style={styles.deleteModalContent}>
+              <Text style={styles.deleteModalTitle}>{t('deleteEntry') || 'Slett innlegg'}</Text>
+              <Text style={styles.deleteModalText}>{t('confirmDeleteEntry') || 'Er du sikker på at du vil slette dette innlegget?'}</Text>
+              <View style={styles.deleteModalButtons}>
+                <TouchableOpacity 
+                  style={styles.deleteModalCancelBtn}
+                  onPress={() => {
+                    setShowDeleteConfirm(false);
+                    setEntryToDelete(null);
+                  }}
+                >
+                  <Text style={styles.deleteModalCancelText}>{t('cancel') || 'Avbryt'}</Text>
+                </TouchableOpacity>
+                <TouchableOpacity 
+                  style={styles.deleteModalDeleteBtn}
+                  onPress={confirmDeleteEntry}
+                >
+                  <Text style={styles.deleteModalDeleteText}>{t('delete') || 'Slett'}</Text>
+                </TouchableOpacity>
+              </View>
+            </View>
+          </View>
+        </Modal>
+
         {/* Image Viewer Modal - Full screen */}
         <Modal
           visible={showImageViewer && !!viewingImage}
@@ -2873,6 +2905,63 @@ const styles = StyleSheet.create({
     color: '#8D6E63',
     textAlign: 'center',
     fontStyle: 'italic',
+  },
+
+  // ============ DELETE MODAL ============
+  deleteModalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.5)',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  deleteModalContent: {
+    backgroundColor: '#FFF',
+    borderRadius: 16,
+    padding: 24,
+    width: SCREEN_WIDTH - 60,
+    alignItems: 'center',
+  },
+  deleteModalTitle: {
+    fontSize: 18,
+    fontWeight: '600',
+    color: '#5D4037',
+    marginBottom: 12,
+  },
+  deleteModalText: {
+    fontSize: 15,
+    color: '#666',
+    textAlign: 'center',
+    marginBottom: 24,
+  },
+  deleteModalButtons: {
+    flexDirection: 'row',
+    gap: 12,
+  },
+  deleteModalCancelBtn: {
+    flex: 1,
+    paddingVertical: 12,
+    paddingHorizontal: 24,
+    borderRadius: 8,
+    backgroundColor: '#E0E0E0',
+    alignItems: 'center',
+  },
+  deleteModalCancelText: {
+    fontSize: 15,
+    fontWeight: '600',
+    color: '#666',
+  },
+  deleteModalDeleteBtn: {
+    flex: 1,
+    paddingVertical: 12,
+    paddingHorizontal: 24,
+    borderRadius: 8,
+    backgroundColor: '#D32F2F',
+    alignItems: 'center',
+  },
+  deleteModalDeleteText: {
+    fontSize: 15,
+    fontWeight: '600',
+    color: '#FFF',
   },
 
   // ============ IMAGE VIEWER ============
