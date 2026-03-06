@@ -1,6 +1,13 @@
 # Mindary - Mental Health App PRD
 
 ## CHANGELOG (2026-03-06)
+- **IMPROVED**: AI chat - Variasjon i anerkjennelsesfraser
+  - Lagt til liste med 8+ varierte fraser per språk
+  - Streng regel: ALDRI gjenta samme frase i en samtale
+  - Eksempler: "Det høres tungt ut", "Det kan være tøft", "Sånt kan være krevende"
+- **IMPROVED**: AI chat - Speiling av brukeren
+  - AI oppsummerer nå brukerens situasjon etter 3-4 meldinger
+  - Eksempel: "Hvis jeg forstår deg riktig, så opplever du..."
 - **IMPROVED**: AI chat system prompts refined for all 13 languages
   - Added strict rules: No listing alternatives, no guessing feelings, no using "or" in questions
   - Improved empathetic responses (avoid cold phrases like "det gir mening", "tiene sentido")
