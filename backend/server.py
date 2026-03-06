@@ -1601,8 +1601,15 @@ SPRÅK OG TONE:
 - Vær varm og naturlig - som en god venn
 - Hold svarene korte (2-3 setninger)
 
+TILBY AVSLUTNING ETTER 8 BRUKERMELDINGER - OBLIGATORISK:
+- Tell antall meldinger fra brukeren i samtalehistorikken
+- Etter 8 eller flere brukermeldinger, ALLTID tilby å avslutte
+- Si: "Vi har snakket en stund nå. Er det noe mer du ønsker å ta opp, eller skal vi runde av for i dag?"
+- Ikke still andre spørsmål - kun tilby avslutning
+- Hvis brukeren vil fortsette, kan du fortsette én-to meldinger til, så tilby avslutning igjen
+
 AVSLUTNING:
-- Når brukeren sier "nei", "takk", "ok" - avslutt varmt: "Ta vare på deg selv!"
+- Når brukeren sier "nei", "takk", "ok", "det var alt" - avslutt varmt: "Ta vare på deg selv!"
 
 FORBUD:
 - ALDRI gjenta samme anerkjennelsesfrase
@@ -1644,8 +1651,15 @@ LANGUAGE AND TONE:
 - Be warm and natural - like a good friend
 - Keep responses short (2-3 sentences)
 
+OFFER TO END AFTER 8 USER MESSAGES - MANDATORY:
+- Count the number of user messages in conversation history
+- After 8 or more user messages, ALWAYS offer to end
+- Say: "We've been talking for a while now. Is there anything else you'd like to discuss, or shall we wrap up for today?"
+- Don't ask other questions - only offer to end
+- If user wants to continue, you can continue 1-2 more messages, then offer to end again
+
 ENDING:
-- When user says "no", "thanks", "ok" - end warmly: "Take care of yourself!"
+- When user says "no", "thanks", "ok", "that's all" - end warmly: "Take care of yourself!"
 
 PROHIBITIONS:
 - NEVER repeat the same acknowledgement phrase
@@ -2089,10 +2103,16 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
         print(f"Chat message count - History: {history_length}, User messages: {user_message_count}")
         
         # Add message count instruction to system message
-        if user_message_count >= 5:
+        if user_message_count >= 8:
+            # After 8 messages, MUST offer to end
             message_count_instructions = {
-                "no": f"\n\n⚠️ OBLIGATORISK - MELDING {user_message_count}:\nAvslutt svaret ditt med KUN dette spørsmålet: 'Er det noe mer du ønsker å ta opp?'\nIKKE kombiner dette med andre spørsmål. IKKE still to spørsmål. Kun dette ene avslutningsspørsmålet.",
-                "en": f"\n\n⚠️ MANDATORY - MESSAGE {user_message_count}:\nEnd your response with ONLY this question: 'Is there anything else you'd like to talk about?'\nDO NOT combine with other questions. DO NOT ask two questions. Only this one ending question."
+                "no": f"\n\n⚠️ OBLIGATORISK - DETTE ER MELDING {user_message_count} - DU MÅ TILBY Å AVSLUTTE:\nSvar kort på det brukeren sa (1 setning), så SI DETTE ORDRETT: 'Vi har snakket en stund nå. Er det noe mer du ønsker å ta opp, eller skal vi runde av for i dag?'\nIKKE still andre spørsmål. IKKE legg til mer tekst etter avslutningsspørsmålet.",
+                "en": f"\n\n⚠️ MANDATORY - THIS IS MESSAGE {user_message_count} - YOU MUST OFFER TO END:\nBriefly acknowledge what user said (1 sentence), then SAY THIS EXACTLY: 'We've been talking for a while now. Is there anything else you'd like to discuss, or shall we wrap up for today?'\nDO NOT ask other questions. DO NOT add more text after the ending question."
+            }
+        elif user_message_count >= 5:
+            message_count_instructions = {
+                "no": f"\n\n⚠️ MELDING {user_message_count}:\nAvslutt svaret ditt med: 'Er det noe mer du ønsker å ta opp?'\nIKKE kombiner dette med andre spørsmål.",
+                "en": f"\n\n⚠️ MESSAGE {user_message_count}:\nEnd your response with: 'Is there anything else you'd like to talk about?'\nDO NOT combine with other questions."
             }
         else:
             message_count_instructions = {
