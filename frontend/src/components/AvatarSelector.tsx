@@ -107,8 +107,8 @@ const generateAvatars = () => {
     });
   }
 
-  // BRUNT HÅR (110 avatarer - 100 + 10 menn)
-  for (let i = 1; i <= 110; i++) {
+  // BRUNT HÅR (102 avatarer - fjernet 8 som ikke lastet)
+  for (let i = 1; i <= 102; i++) {
     const skinColor = i % 2 === 0 ? LIGHT_SKIN[i % LIGHT_SKIN.length] : 
                       (i % 3 === 0 ? DARK_SKIN[i % DARK_SKIN.length] : OLIVE_SKIN[i % OLIVE_SKIN.length]);
     
@@ -124,8 +124,8 @@ const generateAvatars = () => {
     });
   }
 
-  // SVART HÅR (110 avatarer - 100 + 10 menn)
-  for (let i = 1; i <= 110; i++) {
+  // SVART HÅR (103 avatarer - fjernet 7 som ikke lastet)
+  for (let i = 1; i <= 103; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     categories.svart.push({
       id: `avatar_${idCounter++}`,
