@@ -60,7 +60,7 @@ const CRISIS_KEYWORDS = [
   'ikke orker mer', 'orker ikke mer', 'vil bare forsvinne', 'vil ikke være her',
   'ingen vits å leve', 'bedre uten meg', 'vil skade meg selv', 'kutte meg',
   'ønsker jeg var død', 'skulle ønske jeg var død', 'vil ikke våkne',
-  'vil sovne for alltid', 'vil bare sove', 'hater livet mitt', 'ser ingen utvei',
+  'vil sovne for alltid', 'hater livet mitt', 'ser ingen utvei',
   'ingen grunn til å leve', 'vil forsvinne', 'vil ikke eksistere',
   
   // English - direct and subtle variations
