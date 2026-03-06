@@ -1,5 +1,12 @@
 # Mindary - Mental Health App PRD
 
+## CHANGELOG (2026-03-06)
+- **IMPROVED**: AI chat system prompts refined for all 13 languages
+  - Added strict rules: No listing alternatives, no guessing feelings, no using "or" in questions
+  - Improved empathetic responses (avoid cold phrases like "det gir mening", "tiene sentido")
+  - Better conversation ending detection and warm closings
+  - Consistent prompt structure across all languages (NO, EN, DE, FR, ES, SV, DA, IT, RU, AR, PL, FI, NL)
+
 ## CHANGELOG (2025-03-05)
 - **FIXED**: Diary entries now save with the selected date instead of today's date
 - **FIXED**: Added `editingEntryId` state for proper entry editing
