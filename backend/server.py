@@ -2150,18 +2150,23 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
         message_count = len([m for m in (data.conversation_history or []) if m.role == "user"]) + 1
         
         # Add message count instruction to system message
-        message_count_instructions = {
-            "no": f"\n\n[VIKTIG: Dette er melding nummer {message_count} fra brukeren. " + 
-                  ("Du MÅ nå spørre: 'Er det noe mer du ønsker å ta opp?' og hvis brukeren sier nei, avslutt samtalen.]" if message_count >= 10 else
-                   "Vent med å tilby avslutning til melding 10.]" if message_count < 5 else
-                   "Du kan begynne å spørre om det er noe mer brukeren vil snakke om.]"),
-            "en": f"\n\n[IMPORTANT: This is message number {message_count} from the user. " +
-                  ("You MUST now ask: 'Is there anything else you'd like to talk about?' and if user says no, end the conversation.]" if message_count >= 10 else
-                   "Wait to offer ending until message 10.]" if message_count < 5 else
-                   "You can start asking if there's anything else the user wants to talk about.]")
-        }
+        if message_count >= 10:
+            message_count_instructions = {
+                "no": f"\n\n⚠️ OBLIGATORISK HANDLING - MELDING {message_count}:\nDu MÅ avslutte denne meldingen med å spørre: 'Er det noe mer du ønsker å ta opp?'\nHvis brukeren allerede har sagt 'nei', 'takk', 'ok' eller lignende - avslutt NÅ med 'Ta vare på deg!'\nIKKE still flere spørsmål om temaet. Samtalen skal avsluttes.",
+                "en": f"\n\n⚠️ MANDATORY ACTION - MESSAGE {message_count}:\nYou MUST end this message by asking: 'Is there anything else you'd like to talk about?'\nIf user already said 'no', 'thanks', 'ok' etc - END NOW with 'Take care!'\nDO NOT ask more questions about the topic. The conversation should end."
+            }
+        elif message_count >= 7:
+            message_count_instructions = {
+                "no": f"\n\n[Melding {message_count}: Begynn å tilby avslutning. Spør om det er noe mer brukeren vil snakke om.]",
+                "en": f"\n\n[Message {message_count}: Start offering to end. Ask if there's anything else the user wants to talk about.]"
+            }
+        else:
+            message_count_instructions = {
+                "no": f"\n\n[Melding {message_count}: Fortsett samtalen naturlig.]",
+                "en": f"\n\n[Message {message_count}: Continue the conversation naturally.]"
+            }
         
-        system_message_with_count = system_message + message_count_instructions.get(lang, message_count_instructions["en"])
+        system_message_with_count = system_message + message_count_instructions.get(lang, message_count_instructions.get("en", ""))
 
         # Build the full message with conversation history
         full_message = ""
