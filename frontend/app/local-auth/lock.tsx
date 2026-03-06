@@ -484,7 +484,15 @@ export default function LockScreen() {
             <Text style={styles.errorText}>{error}</Text>
           ) : null}
           
-          {/* Stay logged in checkbox - placed right under PIN dots */}
+          {/* Forgot PIN option - moved here under PIN dots */}
+          <TouchableOpacity 
+            style={styles.forgotPin}
+            onPress={handleForgotPin}
+          >
+            <Text style={styles.forgotPinText}>{t('lockForgotPin')}</Text>
+          </TouchableOpacity>
+          
+          {/* Stay logged in checkbox */}
           <TouchableOpacity 
             style={styles.stayLoggedInContainer}
             onPress={() => setStayLoggedIn(!stayLoggedIn)}
@@ -502,14 +510,6 @@ export default function LockScreen() {
         <View style={styles.numberPad}>
           {renderNumberPad()}
         </View>
-
-        {/* Forgot PIN option */}
-        <TouchableOpacity 
-          style={styles.forgotPin}
-          onPress={handleForgotPin}
-        >
-          <Text style={styles.forgotPinText}>{t('lockForgotPin')}</Text>
-        </TouchableOpacity>
 
         {/* Forgot PIN Modal */}
         {renderForgotPinModal()}
