@@ -1484,6 +1484,7 @@ secondResetMessage: "All diary entries and settings will be deleted. Do you want
 secondResetTitle: "Are you absolutely sure?",
 securityInfo: "Two-factor authentication adds an extra layer of security to your account by requiring a code in addition to your password.",
 seeAll: "See all",
+latestEntries: "Viimeisimmät merkinnät",
 seekHelpIfNeeded: "Jos sinulla on vaikeuksia, älä epäröi hakea ammattiapua. Ansaitset tukea.",
 selectAllThatApply: "Valitse kaikki sopivat",
 selectAvatarBelow: "Select an avatar below",

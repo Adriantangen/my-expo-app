@@ -1761,9 +1761,14 @@ export default function DiaryScreen() {
               <Ionicons name="chevron-back" size={24} color="#5D4037" />
             </TouchableOpacity>
             <Text style={styles.pageTitle}>{dateInfo.day}. {dateInfo.month}</Text>
-            <TouchableOpacity onPress={handleEditEntry} style={styles.editButton}>
-              <Ionicons name="pencil" size={22} color="#5D4037" />
-            </TouchableOpacity>
+            <View style={styles.headerActions}>
+              <TouchableOpacity onPress={handleEditEntry} style={styles.editButton}>
+                <Ionicons name="pencil" size={22} color="#5D4037" />
+              </TouchableOpacity>
+              <TouchableOpacity onPress={() => handleDeleteEntry(selectedEntry.entry_id)} style={styles.deleteButtonHeader}>
+                <Ionicons name="trash-outline" size={22} color="#D32F2F" />
+              </TouchableOpacity>
+            </View>
           </View>
 
           <ScrollView 
@@ -2784,6 +2789,14 @@ const styles = StyleSheet.create({
   },
   editButton: {
     padding: 8,
+  },
+  headerActions: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  deleteButtonHeader: {
+    padding: 8,
+    marginLeft: 4,
   },
 
   // ============ VIEW PAGE ============
