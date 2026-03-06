@@ -2104,12 +2104,46 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
         print(f"Chat message count - History: {history_length}, User messages: {user_message_count}")
         
         # Add message count instruction to system message
+        # First offer at 8 messages, then every 3 messages after (11, 14, 17, ...)
         if user_message_count >= 8:
-            # After 8 messages, MUST mirror warmly and offer to end
-            message_count_instructions = {
-                "no": f"\n\n⚠️ OBLIGATORISK - DETTE ER MELDING {user_message_count} - EMPATISK AVSLUTNING:\nDu MÅ bruke denne strukturen:\n'Om jeg har forstått deg rett, så [oppsummer det brukeren har delt - følelser, situasjon, hva som hjelper]. Takk for at du ville dele dette med meg. Er det noe annet du ønsker å ta opp?'\nVær varm og anerkjennende. IKKE still andre spørsmål enn avslutningsspørsmålet.",
-                "en": f"\n\n⚠️ MANDATORY - THIS IS MESSAGE {user_message_count} - EMPATHETIC ENDING:\nYou MUST use this structure:\n'If I understand you correctly, [summarize what user shared - feelings, situation, what helps]. Thank you for sharing this with me. Is there anything else you'd like to talk about?'\nBe warm and acknowledging. DO NOT ask other questions than the ending question."
-            }
+            # Check if this is the first offer (8) or a follow-up (11, 14, 17, ...)
+            messages_after_first_offer = user_message_count - 8
+            
+            if user_message_count == 8 or messages_after_first_offer % 3 == 0:
+                # Time to offer ending - vary the question
+                offer_variations_no = [
+                    "Er det noe annet du ønsker å ta opp?",
+                    "Er det noe mer du vil dele?",
+                    "Har du noe mer på hjertet?",
+                    "Er det noe annet du tenker på?",
+                    "Vil du snakke om noe mer?"
+                ]
+                offer_variations_en = [
+                    "Is there anything else you'd like to talk about?",
+                    "Is there anything more you'd like to share?",
+                    "Do you have anything else on your mind?",
+                    "Is there something else you're thinking about?",
+                    "Would you like to talk about anything else?"
+                ]
+                
+                # Pick variation based on message count
+                variation_index = (user_message_count // 3) % len(offer_variations_no)
+                
+                if user_message_count == 8:
+                    # First offer - full mirroring with empathy
+                    message_count_instructions = {
+                        "no": f"\n\n⚠️ OBLIGATORISK - DETTE ER MELDING {user_message_count} - EMPATISK AVSLUTNING:\nDu MÅ bruke denne strukturen:\n'Om jeg har forstått deg rett, så [oppsummer det brukeren har delt - følelser, situasjon, hva som hjelper]. Takk for at du ville dele dette med meg. {offer_variations_no[0]}'\nVær varm og anerkjennende. IKKE still andre spørsmål enn avslutningsspørsmålet.",
+                        "en": f"\n\n⚠️ MANDATORY - THIS IS MESSAGE {user_message_count} - EMPATHETIC ENDING:\nYou MUST use this structure:\n'If I understand you correctly, [summarize what user shared]. Thank you for sharing this with me. {offer_variations_en[0]}'\nBe warm and acknowledging. DO NOT ask other questions."
+                    }
+                else:
+                    # Follow-up offers - shorter, varied questions
+                    message_count_instructions = {
+                        "no": f"\n\n⚠️ MELDING {user_message_count} - TILBY AVSLUTNING:\nSvar kort på det brukeren sa, så avslutt med: '{offer_variations_no[variation_index]}'\nIKKE still andre spørsmål.",
+                        "en": f"\n\n⚠️ MESSAGE {user_message_count} - OFFER TO END:\nBriefly respond to what user said, then end with: '{offer_variations_en[variation_index]}'\nDO NOT ask other questions."
+                    }
+            else:
+                # Between offers - normal conversation
+                message_count_instructions = {"no": "", "en": ""}
         elif user_message_count >= 5:
             message_count_instructions = {
                 "no": f"\n\n⚠️ MELDING {user_message_count}:\nAvslutt svaret ditt med: 'Er det noe mer du ønsker å ta opp?'\nIKKE kombiner dette med andre spørsmål.",
