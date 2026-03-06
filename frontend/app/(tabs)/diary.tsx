@@ -557,6 +557,35 @@ export default function DiaryScreen() {
     fetchEntries();
   };
 
+  // Delete diary entry
+  const handleDeleteEntry = (entryId: string) => {
+    Alert.alert(
+      t('deleteEntry') || 'Slett innlegg',
+      t('confirmDeleteEntry') || 'Er du sikker på at du vil slette dette innlegget?',
+      [
+        { text: t('cancel') || 'Avbryt', style: 'cancel' },
+        {
+          text: t('delete') || 'Slett',
+          style: 'destructive',
+          onPress: async () => {
+            try {
+              await LocalStorage.deleteDiaryEntry(entryId);
+              // Refresh entries
+              fetchEntries();
+              // Close entry view if we deleted the selected entry
+              if (selectedEntry?.entry_id === entryId) {
+                setSelectedEntry(null);
+                setCurrentView('calendar');
+              }
+            } catch (error) {
+              console.log('Failed to delete entry:', error);
+            }
+          },
+        },
+      ]
+    );
+  };
+
   const getLocale = () => {
     const lang = i18n.language || 'no';
     return lang === 'no' ? 'nb-NO' : lang;
@@ -1487,31 +1516,38 @@ export default function DiaryScreen() {
                     const dateInfo = formatDate(entry.created_at);
                     const bgColor = entry.thoughts && entry.thoughts.startsWith('#') ? entry.thoughts : ENTRY_COLORS[0].color;
                     return (
-                      <TouchableOpacity
-                        key={entry.entry_id}
-                        style={[styles.allEntriesItem, { backgroundColor: bgColor }]}
-                        onPress={() => {
-                          setShowAllEntries(false);
-                          openEntry(entry);
-                        }}
-                      >
-                        <View style={styles.allEntriesItemHeader}>
-                          <View>
-                            <Text style={styles.allEntriesItemDate}>{dateInfo.full}</Text>
-                            <Text style={styles.allEntriesItemTime}>kl. {dateInfo.time}</Text>
+                      <View key={entry.entry_id} style={[styles.allEntriesItem, { backgroundColor: bgColor }]}>
+                        <TouchableOpacity
+                          style={styles.allEntriesItemContent}
+                          onPress={() => {
+                            setShowAllEntries(false);
+                            openEntry(entry);
+                          }}
+                        >
+                          <View style={styles.allEntriesItemHeader}>
+                            <View>
+                              <Text style={styles.allEntriesItemDate}>{dateInfo.full}</Text>
+                              <Text style={styles.allEntriesItemTime}>kl. {dateInfo.time}</Text>
+                            </View>
+                            <Text style={styles.allEntriesItemMood}>{getMoodEmoji(entry.feelings)}</Text>
                           </View>
-                          <Text style={styles.allEntriesItemMood}>{getMoodEmoji(entry.feelings)}</Text>
-                        </View>
-                        <Text style={styles.allEntriesItemText} numberOfLines={3}>
-                          {entry.situation}
-                        </Text>
-                        {entry.images && entry.images.length > 0 && (
-                          <View style={styles.allEntriesItemImages}>
-                            <Ionicons name="images-outline" size={14} color="#8D6E63" />
-                            <Text style={styles.allEntriesItemImagesText}>{entry.images.length} bilde{entry.images.length > 1 ? 'r' : ''}</Text>
-                          </View>
-                        )}
-                      </TouchableOpacity>
+                          <Text style={styles.allEntriesItemText} numberOfLines={3}>
+                            {entry.situation}
+                          </Text>
+                          {entry.images && entry.images.length > 0 && (
+                            <View style={styles.allEntriesItemImages}>
+                              <Ionicons name="images-outline" size={14} color="#8D6E63" />
+                              <Text style={styles.allEntriesItemImagesText}>{entry.images.length} bilde{entry.images.length > 1 ? 'r' : ''}</Text>
+                            </View>
+                          )}
+                        </TouchableOpacity>
+                        <TouchableOpacity
+                          style={styles.deleteEntryButton}
+                          onPress={() => handleDeleteEntry(entry.entry_id)}
+                        >
+                          <Ionicons name="trash-outline" size={20} color="#D32F2F" />
+                        </TouchableOpacity>
+                      </View>
                     );
                   })
                 )}
@@ -3110,6 +3146,15 @@ const styles = StyleSheet.create({
     marginBottom: 12,
     borderLeftWidth: 4,
     borderLeftColor: '#8B4513',
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+  },
+  allEntriesItemContent: {
+    flex: 1,
+  },
+  deleteEntryButton: {
+    padding: 8,
+    marginLeft: 8,
   },
   allEntriesItemHeader: {
     flexDirection: 'row',
