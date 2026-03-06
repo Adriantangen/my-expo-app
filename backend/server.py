@@ -2185,6 +2185,12 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
             full_message += reply_as.get(lang, reply_as['en'])
         else:
             full_message = data.message
+        
+        # Check if message is asking for JSON response (e.g., daily reflection summary)
+        is_json_request = "JSON" in data.message or "json" in data.message
+        if is_json_request:
+            # Override system message for JSON requests - let the user message control the format
+            system_message_with_count = "You are a helpful assistant. Follow the user's instructions exactly. Return ONLY valid JSON, no other text."
 
         # Generate AI response using Claude
         ai_response = await call_ai_with_emergent(
