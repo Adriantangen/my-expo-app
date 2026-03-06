@@ -700,17 +700,25 @@ export default function DiaryScreen() {
     }
   };
 
-  const saveEntry = async () => {
+  const saveEntry = async (dateToSave?: Date) => {
     if (!diaryText.trim() && selectedImages.length === 0) return;
     
     setSaving(true);
     try {
-      // Use the selectedDate state directly - it should be correct now
+      // Use the passed date, or fall back to ref, then state
+      const currentSelectedDate = dateToSave || selectedDateRef.current || selectedDate;
       console.log('=== SAVE ENTRY DEBUG ===');
-      console.log('selectedDate state:', selectedDate.toISOString());
+      console.log('dateToSave parameter:', dateToSave?.toISOString());
+      console.log('selectedDateRef.current:', selectedDateRef.current?.toISOString());
+      console.log('selectedDate state:', selectedDate?.toISOString());
+      console.log('Using date:', currentSelectedDate.toISOString());
       
-      // Create entry date from selectedDate state
-      const entryDate = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), selectedDate.getDate());
+      // Create entry date
+      const entryDate = new Date(
+        currentSelectedDate.getFullYear(), 
+        currentSelectedDate.getMonth(), 
+        currentSelectedDate.getDate()
+      );
       const now = new Date();
       entryDate.setHours(now.getHours(), now.getMinutes(), now.getSeconds(), now.getMilliseconds());
       
@@ -1532,7 +1540,7 @@ export default function DiaryScreen() {
             </TouchableOpacity>
             <Text style={styles.pageTitle}>{editingEntryId ? (t('editEntry') || 'Rediger innlegg') : t('newEntry')}</Text>
             <TouchableOpacity 
-              onPress={saveEntry}
+              onPress={() => saveEntry(selectedDate)}
               disabled={(!diaryText.trim() && selectedImages.length === 0) || saving}
               style={[styles.saveButton, ((!diaryText.trim() && selectedImages.length === 0) || saving) && styles.saveButtonDisabled]}
             >
