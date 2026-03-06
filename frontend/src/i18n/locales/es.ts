@@ -1503,7 +1503,7 @@ reflectionComfort3: "Está bien no tener todas las respuestas. 💙 Tómalo día
 reflectionComfort4: "Tus sentimientos son válidos. 💙 Date espacio para sentirlos.",
 reflectionEncouragement2: "Cada día es una nueva oportunidad. 💙 Tienes fuerza dentro de ti.",
 reflectionEncouragement3: "Incluso los pequeños pasos adelante cuentan. 💙 Siéntete orgulloso de ti mismo.",
-reflectionEncouragement4: "Has sobrevivido el 100% de tus peores días. 💙 Eso dice algo.",
+reflectionEncouragement4: "Cada día es una nueva oportunidad. Eres más fuerte de lo que piensas. 💙",
 reflectionGratitude2: "Es hermoso que aprecies los buenos momentos. 💛 Deja que te llenen.",
 reflectionGratitude3: "La gratitud cambia todo. 💛 ¡Sigue notando lo bueno!",
 reflectionGratitude4: "Celebrating joy is just as important as processing grief. 💛 Enjoy this!",

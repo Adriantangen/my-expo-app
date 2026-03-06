@@ -1499,7 +1499,7 @@ reflectionComfort3: "لا بأس ألا يكون لديك كل الإجابات.
 reflectionComfort4: "مشاعرك صالحة. 💙 أعطِ نفسك مساحة للشعور بها.",
 reflectionEncouragement2: "كل يوم فرصة جديدة. 💙 لديك قوة بداخلك.",
 reflectionEncouragement3: "حتى الخطوات الصغيرة للأمام مهمة. 💙 كن فخوراً بنفسك.",
-reflectionEncouragement4: "لقد نجوت من 100% من أيامك الصعبة. 💙 هذا يقول شيئاً.",
+reflectionEncouragement4: "كل يوم هو فرصة جديدة. أنت أقوى مما تعتقد. 💙",
 reflectionGratitude2: "من الجميل أنك تقدر اللحظات الجيدة. 💛 دع ذلك يملأك.",
 reflectionGratitude3: "الامتنان يغير كل شيء. 💛 استمر في ملاحظة الجيد!",
 reflectionGratitude4: "الاحتفاء بالفرح مهم مثل معالجة الحزن. 💛 استمتع بهذا!",

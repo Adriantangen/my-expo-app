@@ -1419,7 +1419,7 @@ reflectionComfort3: "It's ok not to have all the answers. 💙 Take one day at a
 reflectionComfort4: "Your feelings are valid. 💙 Give yourself space to feel them.",
 reflectionEncouragement2: "Every day is a new opportunity. 💙 You have strength within you.",
 reflectionEncouragement3: "Even small steps forward count. 💙 Be proud of yourself.",
-reflectionEncouragement4: "You've survived 100% of your worst days. 💙 That says something about your strength.",
+reflectionEncouragement4: "Jokainen päivä on uusi mahdollisuus. Olet vahvempi kuin luulet. 💙",
 reflectionGratitude2: "It's beautiful that you appreciate the good moments. 💛 Let them fill you with warmth.",
 reflectionGratitude3: "Gratitude changes everything. 💛 Keep noticing the good!",
 reflectionGratitude4: "Celebrating joy is just as important as processing grief. 💛 Enjoy this!",

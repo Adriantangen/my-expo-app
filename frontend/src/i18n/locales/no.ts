@@ -1698,7 +1698,7 @@ reflectionComfort4: "Følelsene dine er gyldige. 💙 Gi deg selv rom til å kje
 reflectionEncouragement: "Du gjør så godt du kan, og det er nok. 💙 En dag av gangen.",
 reflectionEncouragement2: "Hver dag er en ny mulighet. 💙 Du har styrke i deg.",
 reflectionEncouragement3: "Selv små skritt fremover teller. 💙 Vær stolt av deg selv.",
-reflectionEncouragement4: "Du har overlevd 100% av dine verste dager. 💙 Det sier noe om styrken din.",
+reflectionEncouragement4: "Hver dag er en ny mulighet. Du er sterkere enn du tror. 💙",
 reflectionGratitude: "Å legge merke til det gode i livet er en superkraft. 💛 Takk for at du delte det med meg!",
 reflectionGratitude2: "Det er vakkert at du verdsetter de gode øyeblikkene. 💛 La dem fylle deg med varme.",
 reflectionGratitude3: "Takknemlighet endrer alt. 💛 Fortsett å legge merke til det gode!",
