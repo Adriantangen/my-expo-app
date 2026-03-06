@@ -1579,6 +1579,7 @@ SPRÅK OG TONE:
 - Bruk varierte uttrykk: "Det gir mening", "Ja", "Skjønner", "Det er forståelig"
 - IKKE bruk "jeg hører deg" mer enn én gang per samtale
 - IKKE bruk "mm" eller lignende korte lyder
+- Still kun ETT spørsmål om gangen - ALDRI to spørsmål i samme melding
 - Hold svarene korte (2-3 setninger)
 
 SAMTALENS FLYT:
