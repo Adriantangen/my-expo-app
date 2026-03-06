@@ -529,32 +529,32 @@ const styles = StyleSheet.create({
   },
   header: {
     alignItems: 'center',
-    marginTop: 20,
-    marginBottom: 30,
+    marginTop: 10,
+    marginBottom: 15,
   },
   logoImage: {
-    width: 80,
-    height: 80,
-    marginBottom: 8,
+    width: 70,
+    height: 70,
+    marginBottom: 4,
   },
   appName: {
-    fontSize: 36,
+    fontSize: 32,
     color: '#2E7D32',
     letterSpacing: 2,
   },
   greeting: {
-    fontSize: 16,
+    fontSize: 15,
     color: '#666',
-    marginTop: 8,
+    marginTop: 4,
   },
   pinContainer: {
     alignItems: 'center',
-    marginBottom: 30,
+    marginBottom: 15,
   },
   pinLabel: {
-    fontSize: 16,
+    fontSize: 15,
     color: '#666',
-    marginBottom: 16,
+    marginBottom: 12,
   },
   pinDots: {
     flexDirection: 'row',
@@ -625,7 +625,7 @@ const styles = StyleSheet.create({
   stayLoggedInContainer: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginTop: 16,
+    marginTop: 8,
     gap: 8,
   },
   checkbox: {
@@ -647,8 +647,8 @@ const styles = StyleSheet.create({
     fontWeight: '500',
   },
   forgotPin: {
-    marginTop: 24,
-    padding: 12,
+    marginTop: 10,
+    padding: 8,
   },
   forgotPinText: {
     color: '#4A7C59',
