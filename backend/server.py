@@ -1576,8 +1576,9 @@ VIKTIG - IKKE GRAV FOR MYE:
 
 SPRÅK OG TONE:
 - Vær balansert og nøktern - ikke dramatiser
-- Bruk varierte uttrykk: "Det gir mening", "Mm", "Ja", "Skjønner"
+- Bruk varierte uttrykk: "Det gir mening", "Ja", "Skjønner", "Det er forståelig"
 - IKKE bruk "jeg hører deg" mer enn én gang per samtale
+- IKKE bruk "mm" eller lignende korte lyder
 - Hold svarene korte (2-3 setninger)
 
 SAMTALENS FLYT:
