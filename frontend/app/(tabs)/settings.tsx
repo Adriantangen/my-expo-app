@@ -34,7 +34,7 @@ const GENDER_OPTIONS = [
 export default function SettingsScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const { user, updateProfile, resetAllData, lockApp, biometricAvailable, biometricEnabled, toggleBiometric } = useLocalAuth();
+  const { user, updateProfile, resetAllData, lockApp } = useLocalAuth();
   const { language, setLanguage } = useLanguage();
   const [showLanguagePicker, setShowLanguagePicker] = useState(false);
   const [showAvatarPicker, setShowAvatarPicker] = useState(false);
@@ -333,35 +333,6 @@ export default function SettingsScreen() {
         {/* Security Section */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>{t('security')}</Text>
-          
-          {/* Biometric Login Toggle - only show on mobile */}
-          {Platform.OS !== 'web' && biometricAvailable && (
-            <View style={styles.settingRow}>
-              <View style={styles.settingLeft}>
-                <View style={[styles.settingIcon, { backgroundColor: '#E3F2FD' }]}>
-                  <Ionicons name="finger-print" size={20} color="#2196F3" />
-                </View>
-                <View>
-                  <Text style={styles.settingLabel}>{t('biometricLogin') || 'Biometrisk innlogging'}</Text>
-                  <Text style={styles.settingSubLabel}>{t('biometricLoginDesc') || 'Face ID / Touch ID'}</Text>
-                </View>
-              </View>
-              <Switch
-                value={biometricEnabled}
-                onValueChange={async (value) => {
-                  try {
-                    await toggleBiometric(value);
-                  } catch (e: any) {
-                    Alert.alert(t('commonError') || 'Feil', e.message);
-                  }
-                }}
-                trackColor={{ false: colors.ui.border, true: colors.accent.primary }}
-                thumbColor={colors.background.card}
-              />
-            </View>
-          )}
-          
-          {Platform.OS !== 'web' && biometricAvailable && <View style={{ height: spacing.sm }} />}
           
           <TouchableOpacity
             style={styles.settingRow}
