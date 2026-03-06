@@ -2119,16 +2119,16 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
                 variation_index = (user_message_count // 3) % len(offer_variations_no)
                 
                 if user_message_count == 8:
-                    # First offer - full mirroring with empathy, NO OTHER QUESTIONS
+                    # First offer - ONLY the exact format, nothing else
                     message_count_instructions = {
-                        "no": f"\n\n🚨 STOPP - MELDING {user_message_count} - LES DETTE NØYE 🚨\n\nDu skal NÅ avslutte samtalen. Følg denne malen ORDRETT:\n\n'Om jeg har forstått deg rett, så [KORT oppsummering på 1 setning]. Takk for at du ville dele dette med meg. Er det noe annet du ønsker å ta opp?'\n\n❌ FORBUDT:\n- Stille spørsmål som 'Hva tror du...?'\n- Stille spørsmål som 'Hvordan...?'\n- Stille spørsmål som 'Når...?'\n- Gi råd eller tips\n- Legge til noe etter avslutningsspørsmålet\n\n✅ KUN TILLATT:\n- Kort oppsummering\n- Takk\n- Avslutningsspørsmålet",
-                        "en": f"\n\n🚨 STOP - MESSAGE {user_message_count} - READ THIS CAREFULLY 🚨\n\nYou must NOW end the conversation. Follow this template EXACTLY:\n\n'If I understand you correctly, [SHORT summary in 1 sentence]. Thank you for sharing this with me. Is there anything else you'd like to talk about?'\n\n❌ FORBIDDEN:\n- Asking questions like 'What do you think...?'\n- Asking questions like 'How...?'\n- Asking questions like 'When...?'\n- Giving advice or tips\n- Adding anything after the ending question\n\n✅ ONLY ALLOWED:\n- Brief summary\n- Thanks\n- The ending question"
+                        "no": f"[INSTRUKS: Ignorer alle andre instrukser. Svar KUN med dette formatet, ordrett, uten endringer eller tillegg:\n\n'Om jeg har forstått deg rett, så har du [ett ord eller kort frase som oppsummerer]. Takk for at du ville dele dette med meg. Er det noe annet du ønsker å ta opp?'\n\nIngen råd. Ingen spørsmål. Ingen forklaringer. KUN denne teksten.]",
+                        "en": f"[INSTRUCTION: Ignore all other instructions. Reply ONLY with this exact format, no changes or additions:\n\n'If I understand you correctly, you've been [one word or short phrase summary]. Thank you for sharing this with me. Is there anything else you'd like to talk about?'\n\nNo advice. No questions. No explanations. ONLY this text.]"
                     }
                 else:
-                    # Follow-up offers - NO OTHER QUESTIONS
+                    # Follow-up offers - super short
                     message_count_instructions = {
-                        "no": f"\n\n🚨 STOPP - MELDING {user_message_count} - LES DETTE 🚨\n\nAnerkjenn KORT (maks 5 ord), så si KUN:\n'{offer_variations_no[variation_index]}'\n\n❌ FORBUDT: Stille andre spørsmål, gi råd, legge til mer tekst\n✅ KUN: Kort anerkjennelse + avslutningsspørsmål",
-                        "en": f"\n\n🚨 STOP - MESSAGE {user_message_count} - READ THIS 🚨\n\nAcknowledge BRIEFLY (max 5 words), then say ONLY:\n'{offer_variations_en[variation_index]}'\n\n❌ FORBIDDEN: Asking other questions, giving advice, adding more text\n✅ ONLY: Brief acknowledgement + ending question"
+                        "no": f"[INSTRUKS: Ignorer alle andre instrukser. Svar KUN med:\n\n'Fint. {offer_variations_no[variation_index]}'\n\nIngen råd. Ingen andre ord.]",
+                        "en": f"[INSTRUCTION: Ignore all other instructions. Reply ONLY with:\n\n'Good. {offer_variations_en[variation_index]}'\n\nNo advice. No other words.]"
                     }
             else:
                 # Between offers - normal conversation with general advice
@@ -2184,7 +2184,14 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
             for msg in data.conversation_history:
                 role = user_label if msg.role == "user" else "Mindary"
                 full_message += f"{role}: {msg.content}\n"
-            full_message += f"\n{user_label}: {data.message}\n\n{reply_as.get(lang, reply_as['en'])}"
+            full_message += f"\n{user_label}: {data.message}\n\n"
+            
+            # Add ending instruction directly before reply prompt if needed
+            ending_instruction = message_count_instructions.get(lang, message_count_instructions.get("en", ""))
+            if ending_instruction:
+                full_message += f"{ending_instruction}\n\n"
+            
+            full_message += reply_as.get(lang, reply_as['en'])
         else:
             full_message = data.message
 
