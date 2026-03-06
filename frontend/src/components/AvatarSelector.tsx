@@ -154,8 +154,8 @@ const generateAvatars = () => {
     });
   }
 
-  // GRÅTT HÅR (110 avatarer - 100 + 10 menn)
-  for (let i = 1; i <= 110; i++) {
+  // GRÅTT HÅR (103 avatarer - fjernet 7 som ikke lastet)
+  for (let i = 1; i <= 103; i++) {
     const skinColor = ALL_SKIN_COLORS[i % ALL_SKIN_COLORS.length];
     categories.gratt.push({
       id: `avatar_${idCounter++}`,
