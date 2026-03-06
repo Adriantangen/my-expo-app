@@ -2100,10 +2100,10 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
         
         # Add message count instruction to system message
         if user_message_count >= 8:
-            # After 8 messages, MUST offer to end
+            # After 8 messages, MUST mirror and offer to end
             message_count_instructions = {
-                "no": f"\n\n⚠️ OBLIGATORISK - DETTE ER MELDING {user_message_count} - DU MÅ TILBY Å AVSLUTTE:\nSvar kort på det brukeren sa (1 setning), så SI DETTE ORDRETT: 'Vi har snakket en stund nå. Er det noe mer du ønsker å ta opp, eller skal vi runde av for i dag?'\nIKKE still andre spørsmål. IKKE legg til mer tekst etter avslutningsspørsmålet.",
-                "en": f"\n\n⚠️ MANDATORY - THIS IS MESSAGE {user_message_count} - YOU MUST OFFER TO END:\nBriefly acknowledge what user said (1 sentence), then SAY THIS EXACTLY: 'We've been talking for a while now. Is there anything else you'd like to discuss, or shall we wrap up for today?'\nDO NOT ask other questions. DO NOT add more text after the ending question."
+                "no": f"\n\n⚠️ OBLIGATORISK - DETTE ER MELDING {user_message_count} - DU MÅ SPEILE OG TILBY Å AVSLUTTE:\nDu MÅ starte svaret med en oppsummering av samtalen. Bruk denne strukturen:\n'Du har fortalt meg at [oppsummer hovedtemaene fra samtalen - stress, søvn, venner, etc]. Er det noe mer du ønsker å ta opp, eller skal vi runde av for i dag?'\nIKKE still andre spørsmål. IKKE legg til tekst etter avslutningsspørsmålet.",
+                "en": f"\n\n⚠️ MANDATORY - THIS IS MESSAGE {user_message_count} - YOU MUST MIRROR AND OFFER TO END:\nYou MUST start your response with a summary of the conversation. Use this structure:\n'You've told me that [summarize the main topics from the conversation - stress, sleep, friends, etc]. Is there anything else you'd like to discuss, or shall we wrap up for today?'\nDO NOT ask other questions. DO NOT add text after the ending question."
             }
         elif user_message_count >= 5:
             message_count_instructions = {
