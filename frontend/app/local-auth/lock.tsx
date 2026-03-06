@@ -647,12 +647,13 @@ const styles = StyleSheet.create({
     fontWeight: '500',
   },
   forgotPin: {
-    marginTop: 16,
+    marginTop: 24,
     padding: 12,
   },
   forgotPinText: {
-    color: '#999',
-    fontSize: 14,
+    color: '#4A7C59',
+    fontSize: 15,
+    fontWeight: '500',
     textDecorationLine: 'underline',
   },
   // Modal styles
