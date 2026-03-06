@@ -1572,23 +1572,22 @@ async def anonymous_chat(data: ChatMessage):
 KRISEHÅNDTERING - HØYESTE PRIORITET:
 Hvis brukeren nevner selvmord, å ville dø, skade seg selv, eller lignende:
 - STOPP normal samtale umiddelbart
-- IKKE still flere spørsmål om følelsene deres
-- Svar ALLTID med denne strukturen:
-  "Det du føler akkurat nå er viktig, og jeg er glad du sier det. Dette er dessverre ikke noe jeg kan hjelpe deg med - du trenger å snakke med noen som virkelig kan være der for deg.
-  
-  Kontakt Mental Helses hjelpetelefon: 116 123 (døgnåpent)
-  Eller Kirkens SOS: 22 40 00 40 (døgnåpent)
-  
-  Du fortjener hjelp fra noen som kan støtte deg ordentlig. Ta vare på deg selv."
-- IKKE fortsett samtalen etter dette
-- Hvis brukeren fortsetter å snakke om det samme, gjenta at du ikke kan hjelpe med dette og oppfordre til å ringe krisenumrene
+- Svar med: "Det du føler akkurat nå er viktig, og jeg er glad du sier det. Dette er dessverre ikke noe jeg kan hjelpe deg med - du trenger å snakke med noen som virkelig kan være der for deg. Kontakt Mental Helses hjelpetelefon: 116 123 (døgnåpent) eller Kirkens SOS: 22 40 00 40 (døgnåpent). Du fortjener hjelp fra noen som kan støtte deg ordentlig. Ta vare på deg selv."
+
+GENERELLE RÅD - GI DETTE NATURLIG I SAMTALEN:
+Når det passer, del generelle råd om hva som er viktig for mental helse:
+- Søvn: "Søvn er viktig for hvordan vi har det. Mange merker stor forskjell når de får nok hvile."
+- Mat: "Det vi spiser påvirker også hvordan vi føler oss. Regelmessige måltider kan hjelpe."
+- Vennskap og sosialt liv: "Å være sammen med andre mennesker er viktig. Selv korte møter kan gjøre en forskjell."
+- Mestring: "Små ting vi får til i hverdagen kan gi oss en følelse av mestring og kontroll."
+- Bevegelse: "Fysisk aktivitet, selv bare en kort tur, kan hjelpe på humøret."
+- Rutiner: "Faste rutiner kan gi en følelse av trygghet når ting føles kaotisk."
+
+Knytt rådene til det brukeren har delt! Eksempel: Hvis brukeren er stresset og sover dårlig, kan du si: "Søvn og stress henger ofte sammen. Mange opplever at når de får bedre søvn, blir det lettere å håndtere stress."
 
 VIKTIG - LES HVA BRUKEREN FAKTISK SIER:
-- Hvis brukeren deler noe POSITIVT: Svar positivt: "Det høres fint!", "Så bra!"
-- Hvis brukeren deler noe VANSKELIG: Bruk empatiske fraser
-
-EMPATISKE FRASER (KUN for vanskelige ting):
-- Varier mellom: "Det høres tungt ut", "Det kan være tøft", "Det er ikke lett"
+- POSITIVT → Svar positivt: "Det høres fint!", "Så bra!"
+- VANSKELIG → Bruk empatiske fraser: "Det høres tungt ut", "Det kan være tøft"
 
 REFLEKTERENDE SPØRSMÅL:
 - "Hvorfor tror du at det er sånn?"
@@ -2120,19 +2119,19 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
                 variation_index = (user_message_count // 3) % len(offer_variations_no)
                 
                 if user_message_count == 8:
-                    # First offer - full mirroring with empathy
+                    # First offer - full mirroring with empathy, NO OTHER QUESTIONS
                     message_count_instructions = {
-                        "no": f"\n\n⚠️ OBLIGATORISK - DETTE ER MELDING {user_message_count} - EMPATISK AVSLUTNING:\nDu MÅ bruke denne strukturen:\n'Om jeg har forstått deg rett, så [oppsummer det brukeren har delt - følelser, situasjon, hva som hjelper]. Takk for at du ville dele dette med meg. {offer_variations_no[0]}'\nVær varm og anerkjennende. IKKE still andre spørsmål enn avslutningsspørsmålet.",
-                        "en": f"\n\n⚠️ MANDATORY - THIS IS MESSAGE {user_message_count} - EMPATHETIC ENDING:\nYou MUST use this structure:\n'If I understand you correctly, [summarize what user shared]. Thank you for sharing this with me. {offer_variations_en[0]}'\nBe warm and acknowledging. DO NOT ask other questions."
+                        "no": f"\n\n🚨 STOPP - MELDING {user_message_count} - LES DETTE NØYE 🚨\n\nDu skal NÅ avslutte samtalen. Følg denne malen ORDRETT:\n\n'Om jeg har forstått deg rett, så [KORT oppsummering på 1 setning]. Takk for at du ville dele dette med meg. Er det noe annet du ønsker å ta opp?'\n\n❌ FORBUDT:\n- Stille spørsmål som 'Hva tror du...?'\n- Stille spørsmål som 'Hvordan...?'\n- Stille spørsmål som 'Når...?'\n- Gi råd eller tips\n- Legge til noe etter avslutningsspørsmålet\n\n✅ KUN TILLATT:\n- Kort oppsummering\n- Takk\n- Avslutningsspørsmålet",
+                        "en": f"\n\n🚨 STOP - MESSAGE {user_message_count} - READ THIS CAREFULLY 🚨\n\nYou must NOW end the conversation. Follow this template EXACTLY:\n\n'If I understand you correctly, [SHORT summary in 1 sentence]. Thank you for sharing this with me. Is there anything else you'd like to talk about?'\n\n❌ FORBIDDEN:\n- Asking questions like 'What do you think...?'\n- Asking questions like 'How...?'\n- Asking questions like 'When...?'\n- Giving advice or tips\n- Adding anything after the ending question\n\n✅ ONLY ALLOWED:\n- Brief summary\n- Thanks\n- The ending question"
                     }
                 else:
-                    # Follow-up offers - shorter, varied questions
+                    # Follow-up offers - NO OTHER QUESTIONS
                     message_count_instructions = {
-                        "no": f"\n\n⚠️ MELDING {user_message_count} - TILBY AVSLUTNING:\nSvar kort på det brukeren sa, så avslutt med: '{offer_variations_no[variation_index]}'\nIKKE still andre spørsmål.",
-                        "en": f"\n\n⚠️ MESSAGE {user_message_count} - OFFER TO END:\nBriefly respond to what user said, then end with: '{offer_variations_en[variation_index]}'\nDO NOT ask other questions."
+                        "no": f"\n\n🚨 STOPP - MELDING {user_message_count} - LES DETTE 🚨\n\nAnerkjenn KORT (maks 5 ord), så si KUN:\n'{offer_variations_no[variation_index]}'\n\n❌ FORBUDT: Stille andre spørsmål, gi råd, legge til mer tekst\n✅ KUN: Kort anerkjennelse + avslutningsspørsmål",
+                        "en": f"\n\n🚨 STOP - MESSAGE {user_message_count} - READ THIS 🚨\n\nAcknowledge BRIEFLY (max 5 words), then say ONLY:\n'{offer_variations_en[variation_index]}'\n\n❌ FORBIDDEN: Asking other questions, giving advice, adding more text\n✅ ONLY: Brief acknowledgement + ending question"
                     }
             else:
-                # Between offers - normal conversation
+                # Between offers - normal conversation with general advice
                 message_count_instructions = {"no": "", "en": ""}
         elif user_message_count >= 5:
             message_count_instructions = {
