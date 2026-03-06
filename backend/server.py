@@ -2154,15 +2154,10 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
         print(f"Chat message count - History: {history_length}, User messages: {user_message_count}")
         
         # Add message count instruction to system message
-        if user_message_count >= 8:
+        if user_message_count >= 5:
             message_count_instructions = {
-                "no": f"\n\n⚠️ OBLIGATORISK - MELDING {user_message_count}:\nSamtalen har vart lenge nok. Du MÅ avslutte denne meldingen med å spørre: 'Er det noe mer du ønsker å ta opp?'\nHvis brukeren sier 'nei', 'takk', 'ok' eller lignende - avslutt med 'Ta vare på deg!' uten flere spørsmål.",
-                "en": f"\n\n⚠️ MANDATORY - MESSAGE {user_message_count}:\nThe conversation has gone on long enough. You MUST end by asking: 'Is there anything else you'd like to talk about?'\nIf user says 'no', 'thanks', 'ok' - end with 'Take care!' without more questions."
-            }
-        elif user_message_count >= 5:
-            message_count_instructions = {
-                "no": f"\n\n[Melding {user_message_count}: Du kan begynne å spørre om det er noe mer brukeren vil snakke om.]",
-                "en": f"\n\n[Message {user_message_count}: You can start asking if there's anything else.]"
+                "no": f"\n\n⚠️ OBLIGATORISK - MELDING {user_message_count}:\nSamtalen har vart lenge nok. Avslutt svaret ditt med å spørre: 'Er det noe mer du ønsker å ta opp?'",
+                "en": f"\n\n⚠️ MANDATORY - MESSAGE {user_message_count}:\nThe conversation has gone on long enough. End your response by asking: 'Is there anything else you'd like to talk about?'"
             }
         else:
             message_count_instructions = {
