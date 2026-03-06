@@ -54,17 +54,19 @@ interface Message {
 // Crisis keywords detection
 // Crisis keywords in multiple languages - including subtle variations
 const CRISIS_KEYWORDS = [
-  // Norwegian - direct and subtle
-  'vil dø', 'vil ikke leve', 'ta livet mitt', 'ta mitt liv', 'ta livet av meg',
+  // Norwegian - direct and subtle (inkludert variasjoner)
+  'vil dø', 'vil bare dø', 'egentlig dø', 'bare dø', 'ønsker å dø',
+  'vil ikke leve', 'ta livet mitt', 'ta mitt liv', 'ta livet av meg',
   'selvmord', 'suicid', 'ende livet', 'forlate livet', 'gi opp livet',
   'ikke orker mer', 'orker ikke mer', 'vil bare forsvinne', 'vil ikke være her',
   'ingen vits å leve', 'bedre uten meg', 'vil skade meg selv', 'kutte meg',
   'ønsker jeg var død', 'skulle ønske jeg var død', 'vil ikke våkne',
   'vil sovne for alltid', 'hater livet mitt', 'ser ingen utvei',
   'ingen grunn til å leve', 'vil forsvinne', 'vil ikke eksistere',
+  'ikke verdt å leve', 'vil avslutte alt', 'vil gi opp',
   
   // English - direct and subtle variations
-  'want to die', 'kill myself', 'end my life', 'suicide', 'self harm',
+  'want to die', 'wanna die', 'kill myself', 'end my life', 'suicide', 'self harm',
   'take my life', 'dont want to live', "don't want to live", 'better off dead',
   'no reason to live', 'hurt myself', 'cut myself', 'suicidal',
   'wish i was dead', 'wish i were dead', 'wished i was dead',
