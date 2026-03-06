@@ -2156,8 +2156,8 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
         # Add message count instruction to system message
         if user_message_count >= 5:
             message_count_instructions = {
-                "no": f"\n\n⚠️ OBLIGATORISK - MELDING {user_message_count}:\nSamtalen har vart lenge nok. Avslutt svaret ditt med å spørre: 'Er det noe mer du ønsker å ta opp?'",
-                "en": f"\n\n⚠️ MANDATORY - MESSAGE {user_message_count}:\nThe conversation has gone on long enough. End your response by asking: 'Is there anything else you'd like to talk about?'"
+                "no": f"\n\n⚠️ OBLIGATORISK - MELDING {user_message_count}:\nAvslutt svaret ditt med KUN dette spørsmålet: 'Er det noe mer du ønsker å ta opp?'\nIKKE kombiner dette med andre spørsmål. IKKE still to spørsmål. Kun dette ene avslutningsspørsmålet.",
+                "en": f"\n\n⚠️ MANDATORY - MESSAGE {user_message_count}:\nEnd your response with ONLY this question: 'Is there anything else you'd like to talk about?'\nDO NOT combine with other questions. DO NOT ask two questions. Only this one ending question."
             }
         else:
             message_count_instructions = {
