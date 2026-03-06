@@ -559,6 +559,7 @@ export default function DiaryScreen() {
 
   // Delete diary entry
   const handleDeleteEntry = (entryId: string) => {
+    console.log('Delete entry called with ID:', entryId);
     Alert.alert(
       t('deleteEntry') || 'Slett innlegg',
       t('confirmDeleteEntry') || 'Er du sikker på at du vil slette dette innlegget?',
@@ -568,8 +569,10 @@ export default function DiaryScreen() {
           text: t('delete') || 'Slett',
           style: 'destructive',
           onPress: async () => {
+            console.log('Delete confirmed for ID:', entryId);
             try {
               await LocalStorage.deleteDiaryEntry(entryId);
+              console.log('Entry deleted successfully');
               // Refresh entries
               fetchEntries();
               // Close entry view if we deleted the selected entry
@@ -1762,10 +1765,10 @@ export default function DiaryScreen() {
             </TouchableOpacity>
             <Text style={styles.pageTitle}>{dateInfo.day}. {dateInfo.month}</Text>
             <View style={styles.headerActions}>
-              <TouchableOpacity onPress={handleEditEntry} style={styles.editButton}>
+              <TouchableOpacity onPress={handleEditEntry} style={styles.editButton} hitSlop={{top: 10, bottom: 10, left: 10, right: 10}}>
                 <Ionicons name="pencil" size={22} color="#5D4037" />
               </TouchableOpacity>
-              <TouchableOpacity onPress={() => handleDeleteEntry(selectedEntry.entry_id)} style={styles.deleteButtonHeader}>
+              <TouchableOpacity onPress={() => handleDeleteEntry(selectedEntry.entry_id)} style={styles.deleteButtonHeader} hitSlop={{top: 10, bottom: 10, left: 10, right: 10}}>
                 <Ionicons name="trash-outline" size={22} color="#D32F2F" />
               </TouchableOpacity>
             </View>
@@ -2788,15 +2791,15 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   editButton: {
-    padding: 8,
+    padding: 12,
   },
   headerActions: {
     flexDirection: 'row',
     alignItems: 'center',
   },
   deleteButtonHeader: {
-    padding: 8,
-    marginLeft: 4,
+    padding: 12,
+    marginLeft: 8,
   },
 
   // ============ VIEW PAGE ============
