@@ -1,6 +1,6 @@
 /**
  * Lock Screen - Låseskjerm for appen
- * Krever biometri eller PIN for å låse opp
+ * Krever PIN for å låse opp
  */
 
 import React, { useState, useEffect } from 'react';
@@ -31,7 +31,6 @@ import Animated, {
 } from 'react-native-reanimated';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useRouter } from 'expo-router';
-import * as LocalAuthentication from 'expo-local-authentication';
 import { useTranslation } from 'react-i18next';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
@@ -40,9 +39,6 @@ export default function LockScreen() {
   const { t } = useTranslation();
   const { 
     user, 
-    biometricAvailable, 
-    biometricEnabled,
-    authenticateWithBiometric, 
     authenticateWithPin,
     resetAllData,
     verifySecurityAnswers,
@@ -56,8 +52,6 @@ export default function LockScreen() {
   const [attempts, setAttempts] = useState(0);
   const [locked, setLocked] = useState(false);
   const [lockTimer, setLockTimer] = useState(0);
-  const [biometricType, setBiometricType] = useState<'face' | 'fingerprint' | 'none'>('none');
-  const [localBiometricAvailable, setLocalBiometricAvailable] = useState(false);
   
   // Stay logged in state
   const [stayLoggedIn, setStayLoggedIn] = useState(false);
@@ -75,46 +69,6 @@ export default function LockScreen() {
   const [fontsLoaded] = useFonts({
     AmaticSC_700Bold,
   });
-
-  // Check biometric type and availability on mount
-  useEffect(() => {
-    const checkBiometrics = async () => {
-      try {
-        // Check if device has biometric hardware
-        const compatible = await LocalAuthentication.hasHardwareAsync();
-        const enrolled = await LocalAuthentication.isEnrolledAsync();
-        
-        console.log('Biometric check - Compatible:', compatible, 'Enrolled:', enrolled);
-        
-        if (compatible && enrolled) {
-          setLocalBiometricAvailable(true);
-          
-          // Check which type
-          const types = await LocalAuthentication.supportedAuthenticationTypesAsync();
-          console.log('Supported auth types:', types);
-          
-          if (types.includes(LocalAuthentication.AuthenticationType.FACIAL_RECOGNITION)) {
-            setBiometricType('face');
-            console.log('Face ID detected');
-          } else if (types.includes(LocalAuthentication.AuthenticationType.FINGERPRINT)) {
-            setBiometricType('fingerprint');
-            console.log('Touch ID/Fingerprint detected');
-          }
-          
-          // Auto-trigger biometric if enabled in settings
-          if (biometricEnabled) {
-            console.log('Auto-triggering biometric authentication...');
-            handleBiometric();
-          }
-        } else {
-          console.log('Biometrics not available');
-        }
-      } catch (e) {
-        console.log('Failed to check biometrics:', e);
-      }
-    };
-    checkBiometrics();
-  }, [biometricEnabled]);
 
   // Shake animation for wrong PIN
   const shakeX = useSharedValue(0);
@@ -134,27 +88,6 @@ export default function LockScreen() {
       setAttempts(0);
     }
   }, [lockTimer, locked]);
-
-  const handleBiometric = async () => {
-    try {
-      // Call LocalAuthentication directly to ensure it works
-      const result = await LocalAuthentication.authenticateAsync({
-        promptMessage: biometricType === 'face' ? 'Logg inn med Face ID' : 'Logg inn med fingeravtrykk',
-        cancelLabel: 'Bruk PIN',
-        disableDeviceFallback: true,
-      });
-      
-      if (result.success) {
-        // If stay logged in is checked, save the preference
-        if (stayLoggedIn) {
-          await AsyncStorage.setItem('@stay_logged_in', 'true');
-        }
-        router.replace('/(tabs)');
-      }
-    } catch (error) {
-      console.log('Biometric failed:', error);
-    }
-  };
 
   const handlePinSubmit = async () => {
     if (locked) return;
@@ -356,35 +289,14 @@ export default function LockScreen() {
       ['1', '2', '3'],
       ['4', '5', '6'],
       ['7', '8', '9'],
-      ['bio', '0', 'del'],
+      ['', '0', 'del'],
     ];
 
     return numbers.map((row, rowIndex) => (
       <View key={rowIndex} style={styles.numberRow}>
         {row.map((item) => {
-          if (item === 'bio') {
-            // Show biometric button on mobile devices only if biometric is available
-            if (Platform.OS === 'web' || !localBiometricAvailable) {
-              return <View key={item} style={styles.numberButtonEmpty} />;
-            }
-            
-            return (
-              <TouchableOpacity
-                key={item}
-                style={[styles.numberButton, !biometricEnabled && styles.numberButtonDisabled]}
-                onPress={handleBiometric}
-                disabled={!biometricEnabled}
-              >
-                <Ionicons 
-                  name={biometricType === 'face' ? 'scan' : 'finger-print'} 
-                  size={32} 
-                  color={biometricEnabled ? "#4A7C59" : "#ccc"} 
-                />
-                <Text style={[styles.biometricLabel, !biometricEnabled && { color: '#ccc' }]}>
-                  {biometricType === 'face' ? 'Face ID' : 'Biometri'}
-                </Text>
-              </TouchableOpacity>
-            );
+          if (item === '') {
+            return <View key="empty" style={styles.numberButtonEmpty} />;
           }
           if (item === 'del') {
             return (

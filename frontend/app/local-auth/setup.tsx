@@ -1,9 +1,9 @@
 /**
  * Setup Screen - Første gang brukeren åpner appen
- * Oppretter lokal konto med navn, PIN og biometri
+ * Oppretter lokal konto med navn og PIN
  */
 
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import {
   View,
   Text,
@@ -14,7 +14,6 @@ import {
   KeyboardAvoidingView,
   Platform,
   ScrollView,
-  Switch,
   Alert,
   Image,
   Dimensions,
@@ -25,13 +24,12 @@ import { useLocalAuth } from '../../src/context/LocalAuthContext';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 import { useRouter } from 'expo-router';
-import * as LocalAuthentication from 'expo-local-authentication';
 import { useTranslation } from 'react-i18next';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 
 export default function SetupScreen() {
-  const { setupAccount, biometricAvailable: contextBiometricAvailable } = useLocalAuth();
+  const { setupAccount } = useLocalAuth();
   const router = useRouter();
   const { t } = useTranslation();
   
@@ -39,52 +37,12 @@ export default function SetupScreen() {
   const [name, setName] = useState('');
   const [pin, setPin] = useState('');
   const [confirmPin, setConfirmPin] = useState('');
-  const [enableBiometric, setEnableBiometric] = useState(true);
   const [loading, setLoading] = useState(false);
-  const [localBiometricAvailable, setLocalBiometricAvailable] = useState(false);
   
   // Kun ETT sikkerhetsspørsmål
   const [customQuestion, setCustomQuestion] = useState('');
   const [answer, setAnswer] = useState('');
 
-  // Sjekk biometri tilgjengelighet direkte ved mount
-  useEffect(() => {
-    const checkBiometric = async () => {
-      if (Platform.OS === 'web') {
-        console.log('Setup: Web platform detected - biometric not available');
-        setLocalBiometricAvailable(false);
-        return;
-      }
-      try {
-        const compatible = await LocalAuthentication.hasHardwareAsync();
-        const enrolled = await LocalAuthentication.isEnrolledAsync();
-        const supportedTypes = await LocalAuthentication.supportedAuthenticationTypesAsync();
-        
-        console.log('Setup Biometric check:');
-        console.log('  - Platform:', Platform.OS);
-        console.log('  - hasHardware:', compatible);
-        console.log('  - isEnrolled:', enrolled);
-        console.log('  - supportedTypes:', supportedTypes);
-        
-        const isAvailable = compatible && enrolled;
-        console.log('  - Final result:', isAvailable);
-        
-        setLocalBiometricAvailable(isAvailable);
-        
-        // If hardware exists but not enrolled, show helpful message
-        if (compatible && !enrolled) {
-          console.log('Setup: Biometric hardware exists but user has not enrolled biometrics in device settings');
-        }
-      } catch (error) {
-        console.error('Setup Biometric check error:', error);
-        setLocalBiometricAvailable(false);
-      }
-    };
-    checkBiometric();
-  }, []);
-
-  // Bruk lokal sjekk eller context
-  const biometricAvailable = localBiometricAvailable || contextBiometricAvailable;
   const [fontsLoaded] = useFonts({
     AmaticSC_700Bold,
   });
@@ -108,10 +66,8 @@ export default function SetupScreen() {
         setConfirmPin('');
         return;
       }
+      // Gå direkte til sikkerhetsspørsmål (hopp over biometri)
       setStep(4);
-    } else if (step === 4) {
-      // Gå til sikkerhetsspørsmål
-      setStep(5);
     }
   };
 
@@ -134,7 +90,8 @@ export default function SetupScreen() {
         a2: '',
       };
       
-      await setupAccount(name.trim(), pin, enableBiometric && biometricAvailable, securityData);
+      // Biometri er alltid false nå
+      await setupAccount(name.trim(), pin, false, securityData);
       console.log('Setup complete! Navigating to main app...');
       router.replace('/(tabs)');
     } catch (error) {
@@ -242,55 +199,6 @@ export default function SetupScreen() {
 
   const renderStep4 = () => (
     <View style={styles.stepContainer}>
-      <Text style={styles.stepTitle}>{t('setupBiometricLogin')}</Text>
-      <Text style={styles.stepSubtitle}>
-        {biometricAvailable 
-          ? t('setupBiometricAvailable')
-          : t('setupBiometricNotAvailable')}
-      </Text>
-      
-      {biometricAvailable ? (
-        <View style={styles.biometricOption}>
-          <View style={styles.biometricIconContainer}>
-            <Ionicons name="finger-print" size={48} color="#4A7C59" />
-          </View>
-          
-          <View style={styles.biometricToggle}>
-            <Text style={styles.biometricLabel}>{t('setupEnableBiometric')}</Text>
-            <Switch
-              value={enableBiometric}
-              onValueChange={setEnableBiometric}
-              trackColor={{ false: '#ddd', true: '#4A7C59' }}
-              thumbColor="#fff"
-            />
-          </View>
-        </View>
-      ) : (
-        <View style={styles.biometricNotAvailableContainer}>
-          <Ionicons name="finger-print-outline" size={48} color="#999" />
-          <Text style={styles.biometricNotAvailableText}>
-            {Platform.OS === 'ios' 
-              ? t('setupBiometricEnableIos')
-              : t('setupBiometricEnableAndroid')}
-          </Text>
-          <Text style={styles.biometricSkipText}>
-            {t('setupBiometricEnableLater')}
-          </Text>
-        </View>
-      )}
-      
-      <TouchableOpacity 
-        style={styles.nextButton}
-        onPress={handleNext}
-      >
-        <Text style={styles.nextButtonText}>{t('commonNext')}</Text>
-        <Ionicons name="arrow-forward" size={20} color="#fff" />
-      </TouchableOpacity>
-    </View>
-  );
-
-  const renderStep5 = () => (
-    <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>{t('setupSecurityQuestion')}</Text>
       <Text style={styles.stepSubtitle}>
         {t('setupSecurityQuestionSubtitle')}
@@ -366,9 +274,9 @@ export default function SetupScreen() {
               </Text>
             </View>
             
-            {/* Progress dots */}
+            {/* Progress dots - nå bare 4 steg */}
             <View style={styles.progressContainer}>
-              {[1, 2, 3, 4, 5].map((s) => (
+              {[1, 2, 3, 4].map((s) => (
                 <View 
                   key={s} 
                   style={[
@@ -385,7 +293,6 @@ export default function SetupScreen() {
             {step === 2 && renderStep2()}
             {step === 3 && renderStep3()}
             {step === 4 && renderStep4()}
-            {step === 5 && renderStep5()}
             
             {/* Back button */}
             {step > 1 && (
