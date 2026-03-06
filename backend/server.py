@@ -2139,6 +2139,23 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
         }
         user_label = user_labels.get(lang, "User")
 
+        # Count total messages in conversation (user messages only)
+        message_count = len([m for m in (data.conversation_history or []) if m.role == "user"]) + 1
+        
+        # Add message count instruction to system message
+        message_count_instructions = {
+            "no": f"\n\n[VIKTIG: Dette er melding nummer {message_count} fra brukeren. " + 
+                  ("Du MÅ nå spørre: 'Er det noe mer du ønsker å ta opp?' og hvis brukeren sier nei, avslutt samtalen.]" if message_count >= 10 else
+                   "Vent med å tilby avslutning til melding 10.]" if message_count < 5 else
+                   "Du kan begynne å spørre om det er noe mer brukeren vil snakke om.]"),
+            "en": f"\n\n[IMPORTANT: This is message number {message_count} from the user. " +
+                  ("You MUST now ask: 'Is there anything else you'd like to talk about?' and if user says no, end the conversation.]" if message_count >= 10 else
+                   "Wait to offer ending until message 10.]" if message_count < 5 else
+                   "You can start asking if there's anything else the user wants to talk about.]")
+        }
+        
+        system_message_with_count = system_message + message_count_instructions.get(lang, message_count_instructions["en"])
+
         # Build the full message with conversation history
         full_message = ""
         if data.conversation_history:
@@ -2183,7 +2200,7 @@ Begin altijd nieuwsgierig naar hoe de gebruiker zich voelt."""
 
         # Generate AI response using Claude
         ai_response = await call_ai_with_emergent(
-            system_message=system_message,
+            system_message=system_message_with_count,
             user_message=full_message,
             max_tokens=500
         )
