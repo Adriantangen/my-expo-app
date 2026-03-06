@@ -178,8 +178,8 @@ export default function HomeScreen() {
       const dailyReflectionsData = await LocalStorage.getDailyReflections();
       setDailyReflections(dailyReflectionsData);
       
-      // Calculate total reflections (diary entries + daily reflections)
-      const totalReflections = data.length + dailyReflectionsData.length;
+      // Count diary entries separately (NOT including daily reflections)
+      const diaryEntriesCount = data.length;
       
       // Count daily reflections for the "Daglige refleksjoner" card
       const dailyReflectionsCount = dailyReflectionsData.length;
@@ -189,7 +189,7 @@ export default function HomeScreen() {
       
       setJournalStats(prev => ({
         ...prev,
-        totalReflections: totalReflections,
+        totalReflections: diaryEntriesCount, // Only diary entries, not daily reflections
         thisWeekReflections: dailyReflectionsCount,
         currentStreak,
         longestStreak,
