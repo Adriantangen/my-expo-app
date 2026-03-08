@@ -342,11 +342,11 @@ export default function HomeScreen() {
             style={styles.profileButton}
             onPress={() => router.push('/(tabs)/settings')}
           >
-            <View style={[styles.profileAvatar, { borderColor: '#A67C52' }]}>
+            <View style={styles.profileAvatar}>
               {avatarUrl ? (
                 <Image source={{ uri: avatarUrl }} style={styles.profileAvatarImage} />
               ) : (
-                <Text style={[styles.profileAvatarText, { color: '#A67C52' }]}>
+                <Text style={styles.profileAvatarText}>
                   {user?.name?.charAt(0).toUpperCase() || '👤'}
                 </Text>
               )}
@@ -398,18 +398,18 @@ export default function HomeScreen() {
           </Text>
         </View>
 
-        {/* Daglige refleksjoner - clickable card */}
+        {/* Chat - clickable card */}
         <TouchableOpacity 
           style={styles.dailyReflectionsCard}
-          onPress={() => router.push('/reflections')}
+          onPress={() => router.push('/(tabs)/chat')}
           activeOpacity={0.8}
         >
-          <View style={[styles.statIconContainer, { backgroundColor: '#F0E6FE' }]}>
-            <Ionicons name="journal-outline" size={24} color="#9B7EBD" />
+          <View style={[styles.statIconContainer, { backgroundColor: '#E8F5E9' }]}>
+            <Ionicons name="chatbubble-ellipses" size={24} color="#4A7C59" />
           </View>
           <View style={styles.dailyReflectionsText}>
-            <Text style={styles.dailyReflectionsTitle}>{t('homeDailyReflections') || 'Daily reflections'}</Text>
-            <Text style={styles.dailyReflectionsCount}>{journalStats.thisWeekReflections} {t('reflections') || 'reflections'}</Text>
+            <Text style={styles.dailyReflectionsTitle}>{t('reflectionChat') || 'Chat'}</Text>
+            <Text style={styles.dailyReflectionsCount}>{t('chatWithMindary') || 'Snakk med Mindary'}</Text>
           </View>
           <Ionicons name="chevron-forward" size={20} color={colors.text.tertiary} />
         </TouchableOpacity>
@@ -460,12 +460,13 @@ export default function HomeScreen() {
             
             <TouchableOpacity 
               style={styles.journalItem}
-              onPress={() => router.push('/chat')}
+              onPress={() => router.push('/reflections')}
             >
-              <View style={[styles.journalItemIcon, { backgroundColor: '#E8F5E9' }]}>
-                <Ionicons name="chatbubble-ellipses" size={20} color="#4A7C59" />
+              <View style={[styles.journalItemIcon, { backgroundColor: '#F0E6FE' }]}>
+                <Ionicons name="journal-outline" size={20} color="#9B7EBD" />
               </View>
-              <Text style={styles.journalItemLabel}>{t('reflectionChat') || 'Chat'}</Text>
+              <Text style={styles.journalItemNumber}>{journalStats.thisWeekReflections}</Text>
+              <Text style={styles.journalItemLabel}>{t('homeDailyReflections') || 'Refleksjoner'}</Text>
             </TouchableOpacity>
           </View>
         </View>
@@ -531,6 +532,11 @@ const styles = StyleSheet.create({
   greetingContainer: {
     alignItems: 'center',
     marginBottom: spacing.lg,
+    backgroundColor: 'rgba(255, 255, 255, 0.7)',
+    paddingVertical: spacing.md,
+    paddingHorizontal: spacing.xl,
+    borderRadius: 20,
+    alignSelf: 'center',
   },
   greeting: {
     fontSize: 52,
@@ -543,16 +549,16 @@ const styles = StyleSheet.create({
     textShadowRadius: 2,
   },
   profileButton: {
-    padding: spacing.xs,
+    padding: 4,
     backgroundColor: '#D4F1EC',
-    borderRadius: 28,
+    borderRadius: 30,
     borderWidth: 3,
     borderColor: '#2A8B7A',
   },
   profileAvatar: {
-    width: 48,
-    height: 48,
-    borderRadius: 24,
+    width: 44,
+    height: 44,
+    borderRadius: 22,
     backgroundColor: '#D4F1EC',
     justifyContent: 'center',
     alignItems: 'center',
