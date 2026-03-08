@@ -37,7 +37,7 @@ export interface AmbientTrack {
 export const AMBIENT_SOUNDS: AmbientTrack[] = [
   // ========================================
   // 🎵 MÅNEDLIGE MELODIER / MONTHLY MELODIES
-  // Acoustic Sweet - Relaxing piano music (NO COPYRIGHT)
+  // Last opp flere MP3-filer for å fylle ut månedene
   // ========================================
   {
     id: 'januar',
@@ -51,76 +51,76 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
     nameKey: 'monthFebruary',
     icon: '💕',
     descriptionKey: 'monthFebruaryDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
   {
     id: 'mars',
     nameKey: 'monthMarch',
     icon: '🌸',
     descriptionKey: 'monthMarchDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
   {
     id: 'april',
     nameKey: 'monthApril',
     icon: '🌧️',
     descriptionKey: 'monthAprilDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
   {
     id: 'mai',
     nameKey: 'monthMay',
     icon: '🌷',
     descriptionKey: 'monthMayDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
   {
     id: 'juni',
     nameKey: 'monthJune',
     icon: '☀️',
     descriptionKey: 'monthJuneDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
   {
     id: 'juli',
     nameKey: 'monthJuly',
     icon: '🏖️',
     descriptionKey: 'monthJulyDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'august',
     nameKey: 'monthAugust',
     icon: '🌻',
     descriptionKey: 'monthAugustDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
   {
     id: 'september',
     nameKey: 'monthSeptember',
     icon: '🍁',
     descriptionKey: 'monthSeptemberDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
   {
     id: 'oktober',
     nameKey: 'monthOctober',
     icon: '🍄',
     descriptionKey: 'monthOctoberDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
   {
     id: 'november',
     nameKey: 'monthNovember',
     icon: '🍂',
     descriptionKey: 'monthNovemberDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
   {
     id: 'desember',
     nameKey: 'monthDecember',
     icon: '🎄',
     descriptionKey: 'monthDecemberDesc',
-    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/n64h2wbh_Relaxing%20music%20%5BNO%20COPYRIGHT%5D%20Acoustic%20Sweet%20%F0%9F%8E%B5%F0%9F%8E%B6%20%5BOOVMEuMyOHI%5D.mp3',
+    url: '', // TRENGER SANG
   },
 ];
