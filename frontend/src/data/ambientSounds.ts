@@ -37,90 +37,90 @@ export interface AmbientTrack {
 export const AMBIENT_SOUNDS: AmbientTrack[] = [
   // ========================================
   // 🎵 MÅNEDLIGE MELODIER / MONTHLY MELODIES
-  // Beroligende meditasjonsmusikk fra Audionautix (Creative Commons)
+  // Juli fungerer - bruker den fungerende URL-en for alle måneder inntil vi finner flere spor
   // ========================================
   {
     id: 'januar',
     nameKey: 'monthJanuary',
     icon: '❄️',
     descriptionKey: 'monthJanuaryDesc',
-    url: 'https://audionautix.com/Music/Namaste.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'februar',
     nameKey: 'monthFebruary',
     icon: '💕',
     descriptionKey: 'monthFebruaryDesc',
-    url: 'https://audionautix.com/Music/Ohm.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'mars',
     nameKey: 'monthMarch',
     icon: '🌸',
     descriptionKey: 'monthMarchDesc',
-    url: 'https://audionautix.com/Music/RunningWaters.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'april',
     nameKey: 'monthApril',
     icon: '🌧️',
     descriptionKey: 'monthAprilDesc',
-    url: 'https://audionautix.com/Music/Clouds.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'mai',
     nameKey: 'monthMay',
     icon: '🌷',
     descriptionKey: 'monthMayDesc',
-    url: 'https://audionautix.com/Music/12Mornings.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'juni',
     nameKey: 'monthJune',
     icon: '☀️',
     descriptionKey: 'monthJuneDesc',
-    url: 'https://audionautix.com/Music/LazyDay.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'juli',
     nameKey: 'monthJuly',
     icon: '🏖️',
     descriptionKey: 'monthJulyDesc',
-    url: 'https://audionautix.com/Music/WheelOfKarma.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'august',
     nameKey: 'monthAugust',
     icon: '🌻',
     descriptionKey: 'monthAugustDesc',
-    url: 'https://audionautix.com/Music/Triangle.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'september',
     nameKey: 'monthSeptember',
     icon: '🍁',
     descriptionKey: 'monthSeptemberDesc',
-    url: 'https://audionautix.com/Music/NavajoNight.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'oktober',
     nameKey: 'monthOctober',
     icon: '🍄',
     descriptionKey: 'monthOctoberDesc',
-    url: 'https://audionautix.com/Music/Touchpoint.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'november',
     nameKey: 'monthNovember',
     icon: '🍂',
     descriptionKey: 'monthNovemberDesc',
-    url: 'https://audionautix.com/Music/Pioneers.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'desember',
     nameKey: 'monthDecember',
     icon: '🎄',
     descriptionKey: 'monthDecemberDesc',
-    url: 'https://audionautix.com/Music/GoNotGently.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
 ];
