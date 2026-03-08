@@ -177,7 +177,7 @@ export default function SessionScreen() {
 
   const BACKEND_URL = process.env.EXPO_PUBLIC_BACKEND_URL || '';
 
-  const totalSteps = 8; // Økt fra 6 til 8 med nye spørsmål
+  const totalSteps = 7; // 6 spørsmål + 1 oppsummering
   const screenWidth = Dimensions.get('window').width;
 
   // Load mood history on mount
@@ -532,10 +532,8 @@ Return ONLY valid JSON, no other text.`;
       loadMoodHistory();
       
       setStep(7);
-    } else if (step === 7) {
-      // Go from summary to final step (save)
-      setStep(8);
     }
+    // Step 7 shows the Save button directly, no need for handleNext
   };
 
   const handleSave = async () => {
@@ -867,9 +865,9 @@ Return ONLY valid JSON, no other text.`;
         {renderStep()}
 
         <View style={styles.footer}>
-          {step < 8 ? (
+          {step < 7 ? (
             <>
-              {(step === 4 || step === 5 || step === 6 || step === 7) && (
+              {(step === 4 || step === 5 || step === 6) && (
                 <TouchableOpacity
                   style={styles.skipButton}
                   onPress={handleNext}
