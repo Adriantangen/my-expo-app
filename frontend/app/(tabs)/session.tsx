@@ -532,6 +532,9 @@ Return ONLY valid JSON, no other text.`;
       loadMoodHistory();
       
       setStep(7);
+    } else if (step === 7) {
+      // Go from summary to final step (save)
+      setStep(8);
     }
   };
 
