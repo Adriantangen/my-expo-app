@@ -632,18 +632,13 @@ Return ONLY valid JSON, no other text.`;
 
       await LocalStorage.saveDailyReflection(reflectionEntry);
 
-      // Reset form and navigate to home
-      resetForm();
-      
-      // Use setTimeout to ensure state updates complete before navigation
-      setTimeout(() => {
-        router.replace('/(tabs)');
-      }, 100);
+      // Navigate to home immediately after save
+      setIsSaving(false);
+      router.push('/');
     } catch (e) {
       console.log('Failed to save entry:', e);
-      Alert.alert(t('commonError'), t('sessionSaveError'));
-    } finally {
       setIsSaving(false);
+      Alert.alert(t('commonError'), t('sessionSaveError'));
     }
   };
 
