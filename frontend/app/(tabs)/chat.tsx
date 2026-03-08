@@ -146,9 +146,21 @@ const containsCrisisKeywords = (text: string): boolean => {
   return CRISIS_KEYWORDS.some(keyword => lowerText.includes(keyword));
 };
 
-const API_BASE_URL = Constants.expoConfig?.extra?.EXPO_PUBLIC_BACKEND_URL || 
-                     process.env.EXPO_PUBLIC_BACKEND_URL || 
-                     '';
+// Get API URL - check multiple sources
+const getApiBaseUrl = () => {
+  // Try expo config first
+  if (Constants.expoConfig?.extra?.EXPO_PUBLIC_BACKEND_URL) {
+    return Constants.expoConfig.extra.EXPO_PUBLIC_BACKEND_URL;
+  }
+  // Try process.env
+  if (process.env.EXPO_PUBLIC_BACKEND_URL) {
+    return process.env.EXPO_PUBLIC_BACKEND_URL;
+  }
+  // Fallback to preview URL
+  return 'https://mindary-music-spa.preview.emergentagent.com';
+};
+
+const API_BASE_URL = getApiBaseUrl();
 
 export default function ChatScreen() {
   const { t, i18n } = useTranslation();
@@ -159,6 +171,33 @@ export default function ChatScreen() {
   const [showCrisisModal, setShowCrisisModal] = useState(false);
   const [selectedSeason, setSelectedSeason] = useState<string>('summer');
   const scrollViewRef = useRef<ScrollView>(null);
+
+  // Check connection status on mount
+  useEffect(() => {
+    const checkConnection = async () => {
+      try {
+        const response = await fetch(`${API_BASE_URL}/api/health`, {
+          method: 'GET',
+          headers: { 'Content-Type': 'application/json' },
+        });
+        setIsOnline(response.ok);
+      } catch (error) {
+        console.log('Connection check failed, trying chat endpoint...');
+        // Try the chat endpoint as fallback
+        try {
+          const response = await fetch(`${API_BASE_URL}/api/chat/anonymous`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ message: 'ping', language: 'no', conversation_history: [] }),
+          });
+          setIsOnline(response.ok);
+        } catch (e) {
+          setIsOnline(false);
+        }
+      }
+    };
+    checkConnection();
+  }, []);
 
   // Load background preference when screen comes into focus
   useFocusEffect(
