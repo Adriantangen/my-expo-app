@@ -121,6 +121,6 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
     nameKey: 'monthDecember',
     icon: '🎄',
     descriptionKey: 'monthDecemberDesc',
-    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/90703mip_Beautiful%20Soft%20Piano%20Music%20-%20Royalty%20Free%20-%20Warming%20Light.mp3',
   },
 ];
