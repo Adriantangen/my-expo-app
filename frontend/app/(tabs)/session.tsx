@@ -196,6 +196,28 @@ export default function SessionScreen() {
     try {
       const feelingsText = selectedFeelings.map(f => t(f) || f).join(', ');
       
+      // Check for crisis keywords
+      const crisisKeywords = ['dø', 'død', 'selvmord', 'ta livet', 'ende det', 'gi opp', 'ikke orke', 'die', 'suicide', 'kill myself', 'end it', 'give up', 'sterben', 'suizid', 'mourir', 'morir', 'morire'];
+      const allText = `${thoughts} ${bodySensations} ${whyFeelThisWay}`.toLowerCase();
+      const isCrisis = crisisKeywords.some(keyword => allText.includes(keyword));
+      
+      // Crisis helpline info by language
+      const crisisInfo: Record<string, string> = {
+        'no': '\\n\\nVIKTIG: Hvis du har tanker om å skade deg selv, vennligst kontakt Mental Helse Hjelpetelefonen: 116 123 (døgnåpen).',
+        'en': '\\n\\nIMPORTANT: If you have thoughts of harming yourself, please contact a crisis helpline in your area.',
+        'de': '\\n\\nWICHTIG: Wenn du Gedanken hast, dir selbst zu schaden, kontaktiere bitte die Telefonseelsorge: 0800 111 0 111.',
+        'fr': '\\n\\nIMPORTANT: Si tu as des pensées de te faire du mal, contacte SOS Amitié: 09 72 39 40 50.',
+        'es': '\\n\\nIMPORTANTE: Si tienes pensamientos de hacerte daño, contacta el Teléfono de la Esperanza: 717 003 717.',
+        'sv': '\\n\\nVIKTIGT: Om du har tankar på att skada dig själv, kontakta Mind Självmordslinjen: 90101.',
+        'da': '\\n\\nVIGTIGT: Hvis du har tanker om at skade dig selv, kontakt Livslinien: 70 201 201.',
+        'it': '\\n\\nIMPORTANTE: Se hai pensieri di farti del male, contatta Telefono Amico: 02 2327 2327.',
+        'nl': '\\n\\nBELANGRIJK: Als je gedachten hebt om jezelf pijn te doen, neem contact op met 113 Zelfmoordpreventie: 0900-0113.',
+        'pl': '\\n\\nWAŻNE: Jeśli masz myśli o skrzywdzeniu siebie, skontaktuj się z Telefonem Zaufania: 116 123.',
+        'fi': '\\n\\nTÄRKEÄÄ: Jos sinulla on ajatuksia vahingoittaa itseäsi, ota yhteyttä kriisipuhelimeen: 09 2525 0111.',
+        'ru': '\\n\\nВАЖНО: Если у тебя есть мысли о причинении себе вреда, позвони на линию доверия: 8-800-2000-122.',
+        'ar': '\\n\\nمهم: إذا كانت لديك أفكار بإيذاء نفسك، يرجى الاتصال بخط مساعدة الأزمات في منطقتك.',
+      };
+      
       // Language-specific prompts for AI summary
       const prompts: Record<string, string> = {
         'no': `Du er en varm, støttende mental helse-veileder. En bruker har nettopp fullført sin daglige refleksjon. Her er det de delte:
@@ -207,10 +229,16 @@ ${bodySensations ? `Kroppslige fornemmelser: ${bodySensations}` : ''}
 ${whyFeelThisWay ? `Hvorfor de føler det slik: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Takknemlig for: ${gratitude}` : ''}
 
+VIKTIGE REGLER:
+- ALDRI bruk ord som: sykdom, symptomer, diagnose, behandling, terapi, medisin, lidelse, forstyrrelse
+- Fokuser på følelser, opplevelser og hverdagslige mestringsstrategier
+- Vær varm og støttende, ikke klinisk
+${isCrisis ? '- VIKTIG: Brukeren har nevnt noe bekymringsfullt. Inkluder hjelpetelefon-info i support-feltet.' : ''}
+
 Svar i JSON-format med følgende struktur:
 {
   "validation": "2-3 setninger som bekrefter og validerer følelsene deres på en varm måte.",
-  "support": "2-3 setninger med støttende tanker basert på det de har delt.",
+  "support": "2-3 setninger med støttende tanker basert på det de har delt.${isCrisis ? crisisInfo['no'] : ''}",
   "exerciseTitle": "Kort tittel på øvelsen (3-5 ord)",
   "exerciseDescription": "Beskrivelse av én enkel øvelse de kan gjøre akkurat nå (2-5 minutter)."
 }
@@ -226,10 +254,16 @@ ${bodySensations ? `Körperempfindungen: ${bodySensations}` : ''}
 ${whyFeelThisWay ? `Warum sie sich so fühlen: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Dankbar für: ${gratitude}` : ''}
 
+WICHTIGE REGELN:
+- Verwende NIEMALS Wörter wie: Krankheit, Symptome, Diagnose, Behandlung, Therapie, Medizin, Störung
+- Konzentriere dich auf Gefühle, Erfahrungen und alltägliche Bewältigungsstrategien
+- Sei warm und unterstützend, nicht klinisch
+${isCrisis ? '- WICHTIG: Der Benutzer hat etwas Besorgniserregendes erwähnt. Füge Krisenhotline-Info im support-Feld hinzu.' : ''}
+
 Antworte im JSON-Format:
 {
   "validation": "2-3 Sätze, die ihre Gefühle warm bestätigen.",
-  "support": "2-3 Sätze mit unterstützenden Gedanken.",
+  "support": "2-3 Sätze mit unterstützenden Gedanken.${isCrisis ? crisisInfo['de'] : ''}",
   "exerciseTitle": "Kurzer Übungstitel (3-5 Wörter)",
   "exerciseDescription": "Beschreibung einer einfachen Übung für jetzt (2-5 Minuten)."
 }
@@ -245,10 +279,16 @@ ${bodySensations ? `Sensations corporelles: ${bodySensations}` : ''}
 ${whyFeelThisWay ? `Pourquoi il se sent ainsi: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Reconnaissant pour: ${gratitude}` : ''}
 
+RÈGLES IMPORTANTES:
+- N'utilise JAMAIS de mots comme: maladie, symptômes, diagnostic, traitement, thérapie, médicament, trouble
+- Concentre-toi sur les sentiments, les expériences et les stratégies d'adaptation quotidiennes
+- Sois chaleureux et bienveillant, pas clinique
+${isCrisis ? "- IMPORTANT: L'utilisateur a mentionné quelque chose d'inquiétant. Inclus les infos de ligne de crise dans le champ support." : ''}
+
 Réponds au format JSON:
 {
   "validation": "2-3 phrases validant chaleureusement ses sentiments.",
-  "support": "2-3 phrases de soutien basées sur ce qu'il a partagé.",
+  "support": "2-3 phrases de soutien basées sur ce qu'il a partagé.${isCrisis ? crisisInfo['fr'] : ''}",
   "exerciseTitle": "Titre court de l'exercice (3-5 mots)",
   "exerciseDescription": "Description d'un exercice simple à faire maintenant (2-5 minutes)."
 }
@@ -264,10 +304,16 @@ ${bodySensations ? `Sensaciones corporales: ${bodySensations}` : ''}
 ${whyFeelThisWay ? `Por qué se siente así: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Agradecido por: ${gratitude}` : ''}
 
+REGLAS IMPORTANTES:
+- NUNCA uses palabras como: enfermedad, síntomas, diagnóstico, tratamiento, terapia, medicamento, trastorno
+- Concéntrate en sentimientos, experiencias y estrategias de afrontamiento cotidianas
+- Sé cálido y comprensivo, no clínico
+${isCrisis ? '- IMPORTANTE: El usuario mencionó algo preocupante. Incluye info de línea de crisis en el campo support.' : ''}
+
 Responde en formato JSON:
 {
   "validation": "2-3 oraciones validando cálidamente sus sentimientos.",
-  "support": "2-3 oraciones de apoyo basadas en lo que compartió.",
+  "support": "2-3 oraciones de apoyo basadas en lo que compartió.${isCrisis ? crisisInfo['es'] : ''}",
   "exerciseTitle": "Título corto del ejercicio (3-5 palabras)",
   "exerciseDescription": "Descripción de un ejercicio simple para hacer ahora (2-5 minutos)."
 }
@@ -283,10 +329,16 @@ ${bodySensations ? `Sensazioni corporee: ${bodySensations}` : ''}
 ${whyFeelThisWay ? `Perché si sente così: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Grato per: ${gratitude}` : ''}
 
+REGOLE IMPORTANTI:
+- NON usare MAI parole come: malattia, sintomi, diagnosi, trattamento, terapia, farmaco, disturbo
+- Concentrati su sentimenti, esperienze e strategie di coping quotidiane
+- Sii caloroso e comprensivo, non clinico
+${isCrisis ? "- IMPORTANTE: L'utente ha menzionato qualcosa di preoccupante. Includi info linea di crisi nel campo support." : ''}
+
 Rispondi in formato JSON:
 {
   "validation": "2-3 frasi che convalidano calorosamente i suoi sentimenti.",
-  "support": "2-3 frasi di supporto basate su ciò che ha condiviso.",
+  "support": "2-3 frasi di supporto basate su ciò che ha condiviso.${isCrisis ? crisisInfo['it'] : ''}",
   "exerciseTitle": "Titolo breve dell'esercizio (3-5 parole)",
   "exerciseDescription": "Descrizione di un esercizio semplice da fare ora (2-5 minuti)."
 }
@@ -302,10 +354,16 @@ ${bodySensations ? `Телесные ощущения: ${bodySensations}` : ''}
 ${whyFeelThisWay ? `Почему он так себя чувствует: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Благодарен за: ${gratitude}` : ''}
 
+ВАЖНЫЕ ПРАВИЛА:
+- НИКОГДА не используй слова: болезнь, симптомы, диагноз, лечение, терапия, лекарство, расстройство
+- Сосредоточься на чувствах, опыте и повседневных стратегиях преодоления
+- Будь тёплым и поддерживающим, не клиническим
+${isCrisis ? '- ВАЖНО: Пользователь упомянул что-то тревожное. Включи инфо линии кризиса в поле support.' : ''}
+
 Ответь в формате JSON:
 {
   "validation": "2-3 предложения, тепло подтверждающие его чувства.",
-  "support": "2-3 предложения поддержки на основе того, чем он поделился.",
+  "support": "2-3 предложения поддержки на основе того, чем он поделился.${isCrisis ? crisisInfo['ru'] : ''}",
   "exerciseTitle": "Короткое название упражнения (3-5 слов)",
   "exerciseDescription": "Описание простого упражнения на сейчас (2-5 минут)."
 }
@@ -437,10 +495,16 @@ ${bodySensations ? `Body sensations: ${bodySensations}` : ''}
 ${whyFeelThisWay ? `Why they feel this way: ${whyFeelThisWay}` : ''}
 ${gratitude ? `Grateful for: ${gratitude}` : ''}
 
+IMPORTANT RULES:
+- NEVER use words like: disease, symptoms, diagnosis, treatment, therapy, medication, disorder
+- Focus on feelings, experiences and everyday coping strategies
+- Be warm and supportive, not clinical
+${isCrisis ? '- IMPORTANT: The user mentioned something concerning. Include crisis helpline info in the support field.' : ''}
+
 Respond in JSON format with the following structure:
 {
   "validation": "2-3 sentences validating their feelings in a warm way.",
-  "support": "2-3 sentences with supportive thoughts based on what they shared.",
+  "support": "2-3 sentences with supportive thoughts based on what they shared.${isCrisis ? crisisInfo['en'] : ''}",
   "exerciseTitle": "Short title for the exercise (3-5 words)",
   "exerciseDescription": "Description of one simple exercise they can do right now (2-5 minutes)."
 }
