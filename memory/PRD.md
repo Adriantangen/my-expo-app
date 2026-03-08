@@ -1,5 +1,21 @@
 # Mindary - Mental Health App PRD
 
+## CHANGELOG (2026-03-08)
+- **FIXED**: Bakgrunnsmusikk - Erstattet alle 12 spor med beroligende meditasjonsmusikk fra Audionautix
+  - Januar: Namaste (meditativ)
+  - Februar: Ohm (dyp meditativ)
+  - Mars: Running Waters (vannlyder)
+  - April: Clouds (rolig)
+  - Mai: 12 Mornings (oppløftende)
+  - Juni: Lazy Day (avslappende)
+  - Juli: Wheel Of Karma (meditativ)
+  - August: Triangle (rolig)
+  - September: Navajo Night (24 min lang meditasjon)
+  - Oktober: Touchpoint (rolig)
+  - November: Pioneers (rolig)
+  - Desember: Go Not Gently (avslappende)
+  - Alle URL-er verifisert og fungerer via Audionautix CDN (Creative Commons-lisensiert)
+
 ## CHANGELOG (2026-03-06)
 - **IMPROVED**: AI chat - Variasjon i anerkjennelsesfraser
   - Lagt til liste med 8+ varierte fraser per språk
@@ -108,6 +124,16 @@ Expand all quiz categories to have at least 50 questions per category/language.
 2. ✅ ~~P3: Code refactoring~~ (DONE!)
 3. ✅ ~~Translation verification~~ (DONE!)
 4. ✅ ~~Refactor translations.ts into language-specific files~~ (DONE! - Mar 2026)
+5. ✅ ~~Bakgrunnsmusikk~~ (DONE! - Mar 2026) - Audionautix meditasjonsmusikk
+
+## Pending User Verification
+- **Dagbok-sletting**: Modal-basert sletteknapp venter på testing
+- **AI Chat**: Samtaleflyt og avslutningslogikk venter på testing
+
+## Upcoming Tasks
+- **EAS Build**: Konfigurer for app-publisering
+- **Onboarding**: Feilsøk potensielt uresponsiv "Neste"-knapp
+- **UI/UX**: Forbedre trege/hakkete animasjoner
 
 ## Change Log
 - Mar 5, 2026: **100% TRANSLATION COVERAGE** - Added all missing translations including anxietyContent and depressionContent objects for all 12 non-English languages. Fixed 17 missing keys in Norwegian and 3 in Finnish. All 13 languages now have complete translation coverage (1881+ keys each).
