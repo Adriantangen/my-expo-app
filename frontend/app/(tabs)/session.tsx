@@ -568,25 +568,9 @@ Return ONLY valid JSON, no other text.`;
 
       await LocalStorage.saveDailyReflection(reflectionEntry);
 
-      if (Platform.OS === 'web') {
-        window.alert(t('sessionSaved'));
-        resetForm();
-        router.replace('/(tabs)');
-      } else {
-        Alert.alert(
-          t('sessionSaved'), 
-          t('sessionSavedDesc'),
-          [
-            {
-              text: 'OK',
-              onPress: () => {
-                resetForm();
-                router.replace('/(tabs)');
-              },
-            },
-          ]
-        );
-      }
+      // Reset form and navigate to home
+      resetForm();
+      router.replace('/(tabs)');
     } catch (e) {
       console.log('Failed to save entry:', e);
       Alert.alert(t('commonError'), t('sessionSaveError'));
