@@ -634,7 +634,11 @@ Return ONLY valid JSON, no other text.`;
 
       // Reset form and navigate to home
       resetForm();
-      router.replace('/(tabs)');
+      
+      // Use setTimeout to ensure state updates complete before navigation
+      setTimeout(() => {
+        router.replace('/(tabs)');
+      }, 100);
     } catch (e) {
       console.log('Failed to save entry:', e);
       Alert.alert(t('commonError'), t('sessionSaveError'));
