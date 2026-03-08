@@ -108,18 +108,25 @@ export default function ReflectionsScreen() {
   };
 
   const renderReflectionCard = (reflection: LocalStorage.DailyReflection) => (
-    <View key={reflection.id} style={styles.card}>
+    <TouchableOpacity 
+      key={reflection.id} 
+      style={styles.card}
+      onPress={() => router.push(`/reflections/${reflection.id}`)}
+      activeOpacity={0.7}
+    >
       <View style={styles.cardHeader}>
         <View style={styles.dateContainer}>
           <Ionicons name="calendar-outline" size={16} color={colors.text.tertiary} />
           <Text style={styles.dateText}>{formatDate(reflection.date)}</Text>
         </View>
-        <TouchableOpacity 
-          onPress={() => handleDeleteReflection(reflection.id)}
-          style={styles.deleteButton}
-        >
-          <Ionicons name="trash-outline" size={18} color="#E57373" />
-        </TouchableOpacity>
+        <View style={styles.cardActions}>
+          {reflection.aiSummary && (
+            <View style={styles.aiIndicator}>
+              <Ionicons name="sparkles" size={14} color={colors.accent.primary} />
+            </View>
+          )}
+          <Ionicons name="chevron-forward" size={18} color={colors.text.tertiary} />
+        </View>
       </View>
 
       {reflection.gratitude && (
@@ -128,27 +135,7 @@ export default function ReflectionsScreen() {
             <Ionicons name="heart" size={16} color="#E57373" />
             <Text style={styles.sectionTitle}>Takknemlig for</Text>
           </View>
-          <Text style={styles.sectionContent}>{reflection.gratitude}</Text>
-        </View>
-      )}
-
-      {reflection.highlight && (
-        <View style={styles.section}>
-          <View style={styles.sectionHeader}>
-            <Ionicons name="star" size={16} color="#FFD54F" />
-            <Text style={styles.sectionTitle}>Dagens høydepunkt</Text>
-          </View>
-          <Text style={styles.sectionContent}>{reflection.highlight}</Text>
-        </View>
-      )}
-
-      {reflection.responses?.howAreYou && (
-        <View style={styles.section}>
-          <View style={styles.sectionHeader}>
-            <Ionicons name="chatbubble" size={16} color="#7B9E87" />
-            <Text style={styles.sectionTitle}>Hvordan jeg hadde det</Text>
-          </View>
-          <Text style={styles.sectionContent}>{reflection.responses.howAreYou}</Text>
+          <Text style={styles.sectionContent} numberOfLines={2}>{reflection.gratitude}</Text>
         </View>
       )}
 
@@ -158,7 +145,7 @@ export default function ReflectionsScreen() {
             <Ionicons name="happy" size={16} color="#9B7EBD" />
             <Text style={styles.sectionTitle}>Følelser</Text>
           </View>
-          <Text style={styles.sectionContent}>
+          <Text style={styles.sectionContent} numberOfLines={1}>
             {reflection.responses.feelings
               .split(', ')
               .map((feeling: string) => t(feeling.trim()) || feeling.trim())
@@ -173,10 +160,10 @@ export default function ReflectionsScreen() {
             <Ionicons name="bulb" size={16} color="#F5B041" />
             <Text style={styles.sectionTitle}>Tanker</Text>
           </View>
-          <Text style={styles.sectionContent}>{reflection.responses.thoughts}</Text>
+          <Text style={styles.sectionContent} numberOfLines={2}>{reflection.responses.thoughts}</Text>
         </View>
       )}
-    </View>
+    </TouchableOpacity>
   );
 
   const renderChatMessageCard = (message: LocalStorage.SavedChatMessage) => (
@@ -558,5 +545,15 @@ const styles = StyleSheet.create({
     color: '#FFF',
     fontSize: typography.sizes.md,
     fontWeight: typography.weights.medium as any,
+  },
+  cardActions: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.sm,
+  },
+  aiIndicator: {
+    backgroundColor: 'rgba(74, 124, 89, 0.15)',
+    padding: 4,
+    borderRadius: 12,
   },
 });

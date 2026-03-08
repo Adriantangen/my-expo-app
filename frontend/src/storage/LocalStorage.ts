@@ -417,6 +417,12 @@ export interface DailyReflection {
   learning?: string;
   responses: Record<string, string>;
   createdAt: string;
+  aiSummary?: {
+    validation: string;
+    support: string;
+    exerciseTitle: string;
+    exerciseDescription: string;
+  };
 }
 
 export async function getDailyReflections(): Promise<DailyReflection[]> {

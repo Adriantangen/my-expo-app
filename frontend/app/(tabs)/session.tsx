@@ -559,8 +559,11 @@ Return ONLY valid JSON, no other text.`;
           howAreYou,
           feelings: selectedFeelings.join(', '),
           thoughts,
+          bodySensations: bodySensations.trim() || '',
+          whyFeelThisWay: whyFeelThisWay.trim() || '',
         },
         createdAt: new Date().toISOString(),
+        aiSummary: aiReflection || undefined,
       };
 
       await LocalStorage.saveDailyReflection(reflectionEntry);
