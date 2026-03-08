@@ -13,32 +13,57 @@ import '../src/i18n';
 // Preload image
 const splashImage = require('../assets/images/splash-book.png');
 
-// Simple Splash Screen - shows only when everything is ready
-const CustomSplashScreen = ({ onFinish }: { onFinish: () => void }) => {
+// Overlay Splash Screen - fades out over the app
+const SplashOverlay = ({ visible, onFinishFade }: { visible: boolean; onFinishFade: () => void }) => {
   const progressAnim = React.useRef(new Animated.Value(0)).current;
   const fadeAnim = React.useRef(new Animated.Value(1)).current;
+  const scaleAnim = React.useRef(new Animated.Value(1)).current;
+  const [showProgress, setShowProgress] = useState(true);
 
   useEffect(() => {
-    Animated.timing(progressAnim, {
-      toValue: 1,
-      duration: 2000,
-      useNativeDriver: false,
-    }).start(() => {
-      Animated.timing(fadeAnim, {
-        toValue: 0,
-        duration: 400,
-        useNativeDriver: true,
-      }).start(onFinish);
-    });
-  }, []);
+    if (visible) {
+      // Progress bar animation
+      Animated.timing(progressAnim, {
+        toValue: 1,
+        duration: 1800,
+        useNativeDriver: false,
+      }).start(() => {
+        setShowProgress(false);
+        // Smooth fade out with slight scale
+        Animated.parallel([
+          Animated.timing(fadeAnim, {
+            toValue: 0,
+            duration: 600,
+            useNativeDriver: true,
+          }),
+          Animated.timing(scaleAnim, {
+            toValue: 1.05,
+            duration: 600,
+            useNativeDriver: true,
+          }),
+        ]).start(onFinishFade);
+      });
+    }
+  }, [visible]);
 
   const progressWidth = progressAnim.interpolate({
     inputRange: [0, 1],
     outputRange: ['0%', '100%'],
   });
 
+  if (!visible) return null;
+
   return (
-    <Animated.View style={[styles.splashContainer, { opacity: fadeAnim }]}>
+    <Animated.View 
+      style={[
+        styles.splashOverlay, 
+        { 
+          opacity: fadeAnim,
+          transform: [{ scale: scaleAnim }],
+        }
+      ]}
+      pointerEvents="none"
+    >
       <View style={styles.splashContent}>
         <Image
           source={splashImage}
@@ -47,21 +72,25 @@ const CustomSplashScreen = ({ onFinish }: { onFinish: () => void }) => {
         />
         <Text style={styles.splashTitle}>M I N D A R Y</Text>
         <Text style={styles.splashTagline}>Let your thoughts flow</Text>
-        <View style={styles.loadingBarContainer}>
-          <View style={styles.loadingBarBackground}>
-            <Animated.View 
-              style={[styles.loadingBarFill, { width: progressWidth as any }]} 
-            />
+        {showProgress && (
+          <View style={styles.loadingBarContainer}>
+            <View style={styles.loadingBarBackground}>
+              <Animated.View 
+                style={[styles.loadingBarFill, { width: progressWidth as any }]} 
+              />
+            </View>
           </View>
-        </View>
+        )}
       </View>
     </Animated.View>
   );
 };
 
 export default function RootLayout() {
-  const [showSplash, setShowSplash] = useState(true);
+  const [splashVisible, setSplashVisible] = useState(true);
+  const [splashRemoved, setSplashRemoved] = useState(false);
   const [assetsReady, setAssetsReady] = useState(false);
+  const appFadeAnim = React.useRef(new Animated.Value(0)).current;
   
   const [fontsLoaded, fontError] = useFonts({
     Poppins_600SemiBold,
@@ -96,32 +125,51 @@ export default function RootLayout() {
     return () => clearTimeout(timer);
   }, [fontsLoaded]);
 
-  // Show blank white screen until everything is ready
+  // Fade in app when ready
+  useEffect(() => {
+    if (assetsReady && (fontsLoaded || fontError || fontTimeout)) {
+      Animated.timing(appFadeAnim, {
+        toValue: 1,
+        duration: 300,
+        useNativeDriver: true,
+      }).start();
+    }
+  }, [assetsReady, fontsLoaded, fontError, fontTimeout]);
+
+  // Show blank screen until everything is ready
   const allReady = assetsReady && (fontsLoaded || fontError || fontTimeout);
   
   if (!allReady) {
-    return <View style={styles.splashContainer} />;
-  }
-
-  if (showSplash) {
-    return <CustomSplashScreen onFinish={() => setShowSplash(false)} />;
+    return <View style={styles.splashOverlay} />;
   }
 
   return (
-    <View style={{ flex: 1 }} className="notranslate" translate="no">
-      <LocalAuthProvider>
-        <LanguageProvider>
-          <StatusBar style="light" />
-          <Stack
-            screenOptions={{
-              headerShown: false,
-              contentStyle: { backgroundColor: '#1a1f2e' },
-              animation: 'fade_from_bottom',
-              animationDuration: 250,
-          }}
-        />
-      </LanguageProvider>
-    </LocalAuthProvider>
+    <View style={{ flex: 1 }}>
+      {/* App content - renders behind splash */}
+      <Animated.View style={{ flex: 1, opacity: appFadeAnim }} className="notranslate" translate="no">
+        <LocalAuthProvider>
+          <LanguageProvider>
+            <StatusBar style="light" />
+            <Stack
+              screenOptions={{
+                headerShown: false,
+                contentStyle: { backgroundColor: '#1a1f2e' },
+                animation: 'fade',
+                animationDuration: 200,
+              }}
+            />
+          </LanguageProvider>
+        </LocalAuthProvider>
+      </Animated.View>
+      
+      {/* Splash overlay - fades out smoothly */}
+      <SplashOverlay 
+        visible={splashVisible} 
+        onFinishFade={() => {
+          setSplashVisible(false);
+          setSplashRemoved(true);
+        }} 
+      />
     </View>
   );
 }
@@ -138,6 +186,13 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
     justifyContent: 'center',
     alignItems: 'center',
+  },
+  splashOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: '#FFFFFF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    zIndex: 999,
   },
   splashContent: {
     flex: 1,
