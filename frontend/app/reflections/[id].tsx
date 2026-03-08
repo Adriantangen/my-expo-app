@@ -285,7 +285,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
     borderBottomWidth: 1,
-    borderBottomColor: colors.border.light,
+    borderBottomColor: colors.ui.border,
   },
   backButton: {
     padding: spacing.xs,
@@ -354,7 +354,7 @@ const styles = StyleSheet.create({
   moodBar: {
     width: '100%',
     height: 8,
-    backgroundColor: colors.border.light,
+    backgroundColor: colors.ui.border,
     borderRadius: 4,
     overflow: 'hidden',
   },
