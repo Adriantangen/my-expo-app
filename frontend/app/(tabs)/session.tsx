@@ -531,7 +531,7 @@ Return ONLY valid JSON, no other text.`;
       // Reload mood history to include any recent entries before showing chart
       loadMoodHistory();
       
-      setStep(8);
+      setStep(7);
     }
   };
 
