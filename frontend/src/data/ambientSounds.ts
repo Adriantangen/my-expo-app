@@ -79,7 +79,7 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
     nameKey: 'monthJune',
     icon: '☀️',
     descriptionKey: 'monthJuneDesc',
-    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
+    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/rgdmc6yu_Relaxing%20spa%20music%28%20No%20copyright%29.mp3',
   },
   {
     id: 'juli',
