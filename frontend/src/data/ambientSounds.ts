@@ -79,7 +79,7 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
     nameKey: 'monthJune',
     icon: '☀️',
     descriptionKey: 'monthJuneDesc',
-    url: '', // TRENGER SANG
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
   {
     id: 'juli',
@@ -121,6 +121,6 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
     nameKey: 'monthDecember',
     icon: '🎄',
     descriptionKey: 'monthDecemberDesc',
-    url: '', // TRENGER SANG
+    url: 'https://customer-assets.emergentagent.com/job_4556edf0-c6cd-4bab-9099-0aec59c0bb3d/artifacts/ljtujfik_18_01_26_01_14_47.mp3',
   },
 ];
