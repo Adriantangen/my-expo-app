@@ -69,11 +69,26 @@ export default function AmbientSoundPlayer({ visible = true }: AmbientSoundPlaye
   }, []);
 
   const playSound = async (track: typeof AMBIENT_SOUNDS[0]) => {
+    console.log('=== playSound called ===');
+    console.log('Track:', track.id, track.url);
     try {
       setIsLoading(true);
       
-      // Stop current sound if playing
-      await stopSound();
+      // Stop current sound if playing (but don't clear currentTrack yet)
+      if (Platform.OS === 'web' && audioRef.current) {
+        audioRef.current.pause();
+        audioRef.current.currentTime = 0;
+        audioRef.current = null;
+      }
+      if (expoSoundRef.current) {
+        await expoSoundRef.current.stopAsync?.();
+        await expoSoundRef.current.unloadAsync?.();
+        expoSoundRef.current = null;
+      }
+      setIsPlaying(false);
+      
+      // Now set the new track
+      setCurrentTrack(track.id);
 
       if (Platform.OS === 'web') {
         // Use HTML5 Audio for web
