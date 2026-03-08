@@ -93,7 +93,7 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
     nameKey: 'monthAugust',
     icon: '🌻',
     descriptionKey: 'monthAugustDesc',
-    url: '', // TRENGER SANG
+    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/9w0d43y2_No%20Copyright%20Relaxing%20Meditation%20Music%20%20%20Free%20Download%20Music%20Sea%20Sounds%20%20Copyright%20Free%20Music.mp3',
   },
   {
     id: 'september',
