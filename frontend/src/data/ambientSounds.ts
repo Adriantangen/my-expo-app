@@ -114,7 +114,7 @@ export const AMBIENT_SOUNDS: AmbientTrack[] = [
     nameKey: 'monthNovember',
     icon: '🍂',
     descriptionKey: 'monthNovemberDesc',
-    url: '', // TRENGER SANG
+    url: 'https://customer-assets.emergentagent.com/job_16156e42-0203-4fba-8a1f-caa04bf44ec4/artifacts/4xrtu7g3_Hallelujah%20-%20Instrumental%20SoundItsFree%20-%20NoCopyright.mp3',
   },
   {
     id: 'desember',
