@@ -2178,6 +2178,18 @@ gratitudePracticeContent: {
   text: "Gratitude is more than saying \"thank you\"—it’s a way of seeing the world that focuses on what’s good. Research shows that regular gratitude practice can:\n\n• Increase happiness\n• Improve sleep\n• Strengthen relationships\n• Reduce stress\n• Improve physical health"
 },
 {
+  heading: "🔬 What Research Shows",
+  text: "Robert Emmons, professor at the University of California, is a pioneer in gratitude research. His 2003 study showed that people who kept gratitude journals reported significantly higher life satisfaction.\n\nWhen we feel gratitude, the brain releases dopamine—a well-being hormone. At the same time, levels of the stress hormone cortisol decrease. The prefrontal cortex, which controls decision-making and social behavior, is strongly activated.\n\nStudies also show that grateful people have lower blood pressure and better heart health overall."
+},
+{
+  heading: "🌱 The Broaden-and-Build Theory",
+  text: "Barbara Fredrickson, another leading researcher, developed the \"broaden-and-build theory.\" It shows how positive emotions like gratitude expand our thought patterns and build mental resources over time.\n\nMartin Seligman, the founder of positive psychology (1998), placed gratitude as one of the most important strengths for a good life."
+},
+{
+  heading: "⏳ Hedonic Adaptation",
+  text: "The brain has a natural tendency to get used to good things—this is called \"hedonic adaptation.\" What once brought joy becomes \"normal.\"\n\nGratitude practice counteracts this by helping us consciously notice and appreciate the good—again and again."
+},
+{
   heading: "✍️ Gratitude Journal",
   text: "The simplest practice:\n\n1. Every evening, write down 3 things you’re grateful for\n2. Be specific—\"that warm cup of coffee this morning\" rather than just \"coffee\"\n3. Mix it up—find new things to appreciate\n4. Include both big and small things\n5. Reflect on why you’re grateful"
 },

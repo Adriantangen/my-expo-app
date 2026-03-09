@@ -1021,6 +1021,18 @@ gratitudePracticeContent: {
       text: "Takknemlighet er mer enn å si \"takk\" - det er en måte å se verden på som fokuserer på det gode. Forskning viser at regelmessig takknemlighetspraksis kan:\n\n• Øke lykkenivået\n• Forbedre søvn\n• Styrke relasjoner\n• Redusere stress\n• Forbedre fysisk helse"
     },
     {
+      heading: "🔬 Hva forskningen viser",
+      text: "Robert Emmons, professor ved Universitetet i California, er en pioner innen takknemlighetsforskning. Hans studie fra 2003 viste at personer som skrev takknemlighetsdagbok rapporterte betydelig høyere livstilfredshet.\n\nNår vi føler takknemlighet, frigjør hjernen dopamin - et velværehormon. Samtidig synker nivået av stresshormonet kortisol. Pannelappen, som styrer beslutningstaking og sosial atferd, aktiveres sterkt.\n\nStudier viser også at takknemlige mennesker har lavere blodtrykk og bedre hjertehelse generelt."
+    },
+    {
+      heading: "🌱 Utvide-og-bygge-teorien",
+      text: "Barbara Fredrickson, en annen ledende forsker, utviklet \"utvide-og-bygge-teorien\". Den viser hvordan positive følelser som takknemlighet utvider tankemønstrene våre og bygger mentale ressurser over tid.\n\nMartin Seligman, grunnleggeren av positiv psykologi (1998), plasserte takknemlighet som en av de viktigste styrker for et godt liv."
+    },
+    {
+      heading: "⏳ Tilvenningseffekten",
+      text: "Hjernen har en naturlig tendens til å venne seg til gode ting - dette kalles \"tilvenningseffekten\". Det som en gang ga glede, blir \"normalt\".\n\nTakknemlighetspraksis motvirker dette ved å hjelpe oss å bevisst legge merke til og verdsette det gode - gang på gang."
+    },
+    {
       heading: "✍️ Takknemlighetsjournal",
       text: "Den enkleste praksisen:\n\n1. Hver kveld, skriv ned 3 ting du er takknemlig for\n2. Vær spesifikk - \"den varme koppen kaffe i morges\" fremfor bare \"kaffe\"\n3. Varier - finn nye ting å verdsette\n4. Inkluder både store og små ting\n5. Reflekter over hvorfor du er takknemlig"
     },
