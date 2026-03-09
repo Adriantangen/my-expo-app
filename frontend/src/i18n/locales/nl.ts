@@ -221,6 +221,7 @@ chatDisclaimer: "Mindary is een AI-gesprekspartner en vervangt geen professionel
 startChat: "Start gesprek",
 startNewChat: "Nieuw gesprek",
 reflectionChat: "Chat",
+chatWithMindary: "Chat met Mindary",
 chatContinueMessage: "Natuurlijk! Waar wil je over praten?",
 chatGoodbye: "Zorg goed voor jezelf! 💙 Kom terug als je wilt praten.",
 moodTerrible: "Verschrikkelijk",

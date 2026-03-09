@@ -495,6 +495,7 @@ chatDisclaimer: "Mindary est un partenaire de conversation IA et ne remplace pas
 startChat: "Commencer la conversation",
 startNewChat: "Nouvelle conversation",
 reflectionChat: "Chat",
+chatWithMindary: "Discute avec Mindary",
 chatContinueMessage: "Bien sûr! De quoi voudrais-tu parler?",
 chatGoodbye: "À bientôt! 💙 Reviens quand tu as besoin de parler.",
 moodTerrible: "Terrible",

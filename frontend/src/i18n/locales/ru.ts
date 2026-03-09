@@ -448,6 +448,7 @@ chatDisclaimer: "Mindary - это ИИ-собеседник и не заменя
 startChat: "Начать разговор",
 startNewChat: "Новый разговор",
 reflectionChat: "Чат",
+chatWithMindary: "Поговорите с Mindary",
 chatContinueMessage: "Конечно! О чём ты хочешь поговорить?",
 chatGoodbye: "Береги себя! 💙 Возвращайся, когда нужно поговорить.",
 moodTerrible: "Ужасно",

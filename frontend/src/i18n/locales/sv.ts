@@ -352,6 +352,7 @@ chatDisclaimer: "Mindary är en AI-samtalspartner och ersätter inte professione
 startChat: "Starta konversation",
 startNewChat: "Ny konversation",
 reflectionChat: "Chat",
+chatWithMindary: "Chatta med Mindary",
 chatContinueMessage: "Självklart! Vad vill du prata om?",
 chatGoodbye: "Ta hand om dig! 💙 Kom tillbaka när du behöver prata.",
 moodTerrible: "Fruktansvärt",

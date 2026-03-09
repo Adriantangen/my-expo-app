@@ -224,6 +224,7 @@ chatDisclaimer: "Mindary on tekoälykeskustelukumppani eikä korvaa ammattiapua.
 startChat: "Aloita keskustelu",
 startNewChat: "Uusi keskustelu",
 reflectionChat: "Chat",
+chatWithMindary: "Keskustele Minaryn kanssa",
 chatContinueMessage: "Tietysti! Mistä haluaisit puhua?",
 chatGoodbye: "Pidä huolta itsestäsi! 💙 Tule takaisin kun tarvitset juttukaveria.",
 moodTerrible: "Kamala",

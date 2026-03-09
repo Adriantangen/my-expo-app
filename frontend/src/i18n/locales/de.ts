@@ -507,6 +507,7 @@ chatDisclaimer: "Mindary ist ein KI-Gesprächspartner und ersetzt keine professi
 startChat: "Gespräch starten",
 startNewChat: "Neues Gespräch starten",
 reflectionChat: "Chat",
+chatWithMindary: "Chatte mit Mindary",
 chatContinueMessage: "Natürlich! Worüber möchtest du sprechen?",
 chatGoodbye: "Mach's gut! 💙 Komm gerne wieder, wenn du ein Gespräch brauchst.",
 moodTerrible: "Schrecklich",

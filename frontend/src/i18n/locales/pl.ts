@@ -448,6 +448,7 @@ chatDisclaimer: "Mindary jest partnerem rozmowy AI i nie zastępuje profesjonaln
 startChat: "Rozpocznij rozmowę",
 startNewChat: "Nowa rozmowa",
 reflectionChat: "Chat",
+chatWithMindary: "Porozmawiaj z Mindary",
 chatContinueMessage: "Oczywiście! O czym chcesz porozmawiać?",
 chatGoodbye: "Dbaj o siebie! 💙 Wróć, gdy potrzebujesz porozmawiać.",
 moodTerrible: "Okropnie",

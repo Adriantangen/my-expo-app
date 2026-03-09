@@ -443,6 +443,7 @@ chatDisclaimer: "Mindary è un partner di conversazione AI e non sostituisce l'a
 startChat: "Inizia conversazione",
 startNewChat: "Nuova conversazione",
 reflectionChat: "Chat",
+chatWithMindary: "Chatta con Mindary",
 chatContinueMessage: "Certo! Di cosa vorresti parlare?",
 chatGoodbye: "Abbi cura di te! 💙 Torna quando hai bisogno di parlare.",
 moodTerrible: "Terribile",

@@ -448,6 +448,7 @@ chatDisclaimer: "Mindary هو شريك محادثة ذكاء اصطناعي ول
 startChat: "بدء المحادثة",
 startNewChat: "محادثة جديدة",
 reflectionChat: "دردشة",
+chatWithMindary: "تحدث مع Mindary",
 chatContinueMessage: "بالطبع! عن ماذا تريد أن تتحدث؟",
 chatGoodbye: "اعتنِ بنفسك! 💙 عد عندما تحتاج للتحدث.",
 moodTerrible: "فظيع",
