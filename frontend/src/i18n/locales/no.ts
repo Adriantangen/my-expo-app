@@ -1022,11 +1022,11 @@ gratitudePracticeContent: {
     },
     {
       heading: "🔬 Hva forskningen viser",
-      text: "Robert Emmons, professor ved Universitetet i California, er en pioner innen takknemlighetsforskning. Hans studie fra 2003 viste at personer som skrev takknemlighetsdagbok rapporterte betydelig høyere livstilfredshet.\n\nNår vi føler takknemlighet, frigjør hjernen dopamin - et velværehormon. Samtidig synker nivået av stresshormonet kortisol. Pannelappen, som styrer beslutningstaking og sosial atferd, aktiveres sterkt.\n\nStudier viser også at takknemlige mennesker har lavere blodtrykk og bedre hjertehelse generelt."
+      text: "En kjent studie fra 2003 viste at personer som skrev takknemlighetsdagbok rapporterte betydelig høyere livstilfredshet.\n\nNår vi føler takknemlighet, frigjør hjernen dopamin - et velværehormon. Samtidig synker nivået av stresshormonet kortisol. Pannelappen, som styrer beslutningstaking og sosial atferd, aktiveres sterkt.\n\nStudier viser også at takknemlige mennesker har lavere blodtrykk og bedre hjertehelse generelt."
     },
     {
       heading: "🌱 Utvide-og-bygge-teorien",
-      text: "Barbara Fredrickson, en annen ledende forsker, utviklet \"utvide-og-bygge-teorien\". Den viser hvordan positive følelser som takknemlighet utvider tankemønstrene våre og bygger mentale ressurser over tid.\n\nMartin Seligman, grunnleggeren av positiv psykologi (1998), plasserte takknemlighet som en av de viktigste styrker for et godt liv."
+      text: "\"Utvide-og-bygge-teorien\" viser hvordan positive følelser som takknemlighet utvider tankemønstrene våre og bygger mentale ressurser over tid.\n\nPositiv psykologi, som ble etablert som eget fagfelt i 1998, plasserer takknemlighet som en av de viktigste styrkene for et godt liv."
     },
     {
       heading: "⏳ Tilvenningseffekten",

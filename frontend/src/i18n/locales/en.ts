@@ -2179,11 +2179,11 @@ gratitudePracticeContent: {
 },
 {
   heading: "🔬 What Research Shows",
-  text: "Robert Emmons, professor at the University of California, is a pioneer in gratitude research. His 2003 study showed that people who kept gratitude journals reported significantly higher life satisfaction.\n\nWhen we feel gratitude, the brain releases dopamine—a well-being hormone. At the same time, levels of the stress hormone cortisol decrease. The prefrontal cortex, which controls decision-making and social behavior, is strongly activated.\n\nStudies also show that grateful people have lower blood pressure and better heart health overall."
+  text: "A famous 2003 study showed that people who kept gratitude journals reported significantly higher life satisfaction.\n\nWhen we feel gratitude, the brain releases dopamine—a well-being hormone. At the same time, levels of the stress hormone cortisol decrease. The prefrontal cortex, which controls decision-making and social behavior, is strongly activated.\n\nStudies also show that grateful people have lower blood pressure and better heart health overall."
 },
 {
   heading: "🌱 The Broaden-and-Build Theory",
-  text: "Barbara Fredrickson, another leading researcher, developed the \"broaden-and-build theory.\" It shows how positive emotions like gratitude expand our thought patterns and build mental resources over time.\n\nMartin Seligman, the founder of positive psychology (1998), placed gratitude as one of the most important strengths for a good life."
+  text: "The \"broaden-and-build theory\" shows how positive emotions like gratitude expand our thought patterns and build mental resources over time.\n\nPositive psychology, established as a field in 1998, places gratitude as one of the most important strengths for a good life."
 },
 {
   heading: "⏳ Hedonic Adaptation",
