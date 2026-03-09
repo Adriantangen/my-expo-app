@@ -634,7 +634,7 @@ Return ONLY valid JSON, no other text.`;
 
       // Navigate to home immediately after save
       setIsSaving(false);
-      router.push('/');
+      router.replace('/(tabs)');
     } catch (e) {
       console.log('Failed to save entry:', e);
       setIsSaving(false);

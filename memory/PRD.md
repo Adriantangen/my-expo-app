@@ -1,5 +1,12 @@
 # Mindary - Mental Health App PRD
 
+## CHANGELOG (2026-12-10)
+- **FIXED**: Android API-nivå konfigurert korrekt
+  - `minSdkVersion: 26` (Android 8.0) - Støtter 95%+ av enheter + biometriske funksjoner
+  - `targetSdkVersion: 35` (Android 15) - Oppfyller Play Store-krav
+- **FIXED**: Navigasjon etter lagring av daglig refleksjon
+  - Endret fra `router.push('/')` til `router.replace('/(tabs)')` for mer pålitelig navigering
+
 ## CHANGELOG (2026-12-09)
 - **COMPLETED**: Full translation of gratitude content to all 13 languages:
   - Quiz: 8 research-based questions per language (104 total new questions)

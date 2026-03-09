@@ -157,7 +157,7 @@ const getApiBaseUrl = () => {
     return process.env.EXPO_PUBLIC_BACKEND_URL;
   }
   // Fallback to preview URL
-  return 'https://mindary-reflections.preview.emergentagent.com';
+  return 'https://mindary-quiz-update.preview.emergentagent.com';
 };
 
 const API_BASE_URL = getApiBaseUrl();
