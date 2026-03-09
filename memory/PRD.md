@@ -1,5 +1,11 @@
 # Mindary - Mental Health App PRD
 
+## CHANGELOG (2026-12-XX)
+- **IMPROVED**: Takknemlighetsquiz - Byttet ut alle spørsmål med faglige, forskningsbaserte spørsmål
+  - 20 nye spørsmål per språk (260 totalt)
+  - Spørsmål dekker: Forskere (Emmons, Fredrickson, Seligman), nevrobiologi (dopamin, kortisol), psykologiske teorier (broaden-and-build, hedonisk tilpasning), måleinstrumenter (GQ-6)
+  - Alle 13 språk oppdatert: NO, EN, FI, IT, NL, AR, SV, DA, DE, ES, FR, PL, RU
+
 ## CHANGELOG (2026-03-08)
 - **FIXED**: Bakgrunnsmusikk - Erstattet alle 12 spor med beroligende meditasjonsmusikk fra Audionautix
   - Januar: Namaste (meditativ)
