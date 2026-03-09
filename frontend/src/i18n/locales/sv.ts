@@ -2102,6 +2102,18 @@ gratitudePracticeContent: {
   text: "Tacksamhet är mer än att säga \"tack\" – det är ett sätt att se på världen som fokuserar på det som är bra. Forskning visar att regelbunden tacksamhetspraktik kan:\n\n• Öka lyckonivån\n• Förbättra sömnen\n• Stärka relationer\n• Minska stress\n• Förbättra den fysiska hälsan"
 },
 {
+  heading: "🔬 Vad forskningen visar",
+  text: "En berömd studie visade att personer som förde tacksamhetsdagbok rapporterade betydligt högre livstillfredsställelse.\n\nNär vi känner tacksamhet frisätter hjärnan dopamin - ett välbefinnandehormon. Samtidigt sjunker nivåerna av stresshormonet kortisol. Prefrontala cortex, som styr beslutsfattande och socialt beteende, aktiveras starkt.\n\nStudier visar också att tacksamma människor har lägre blodtryck och bättre hjärthälsa."
+},
+{
+  heading: "🌱 Bredda-och-bygga-teorin",
+  text: "\"Bredda-och-bygga-teorin\" visar hur positiva känslor som tacksamhet utvidgar våra tankemönster och bygger mentala resurser över tid.\n\nPositiv psykologi placerar tacksamhet som en av de viktigaste styrkorna för ett gott liv."
+},
+{
+  heading: "⏳ Hedonisk anpassning",
+  text: "Hjärnan har en naturlig tendens att vänja sig vid bra saker - detta kallas \"hedonisk anpassning\". Det som en gång gav glädje blir \"normalt\".\n\nTacksamhetspraktik motverkar detta genom att hjälpa oss att medvetet lägga märke till och uppskatta det goda - om och om igen."
+},
+{
   heading: "✍️ Tacksamhetsdagbok",
   text: "Den enklaste praktiken:\n\n1. Varje kväll, skriv ner 3 saker du är tacksam för\n2. Var specifik – \"den varma koppen kaffe i morse\" i stället för bara \"kaffe\"\n3. Variera – hitta nya saker att uppskatta\n4. Inkludera både stora och små saker\n5. Reflektera över varför du är tacksam"
 },

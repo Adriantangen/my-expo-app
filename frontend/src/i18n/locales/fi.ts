@@ -2103,6 +2103,18 @@ gratitudePracticeContent: {
   text: "Kiitollisuus on enemmän kuin \"kiitos\" sanomista – se on tapa katsoa maailmaa ja keskittyä hyvään. Tutkimus osoittaa, että säännöllinen kiitollisuusharjoittelu voi:\n\n• Lisätä onnellisuutta\n• Parantaa unta\n• Vahvistaa ihmissuhteita\n• Vähentää stressiä\n• Parantaa fyysistä terveyttä"
 },
 {
+  heading: "🔬 Mitä tutkimus osoittaa",
+  text: "Kuuluisa tutkimus osoitti, että ihmiset jotka pitivät kiitollisuuspäiväkirjaa raportoivat merkittävästi korkeampaa elämäntyytyväisyyttä.\n\nKun tunnemme kiitollisuutta, aivot vapauttavat dopamiinia - hyvinvointihormonia. Samalla stressihormonin kortisolin taso laskee. Otsalohko, joka ohjaa päätöksentekoa ja sosiaalista käyttäytymistä, aktivoituu voimakkaasti.\n\nTutkimukset osoittavat myös, että kiitollisilla ihmisillä on matalampi verenpaine ja parempi sydänterveys."
+},
+{
+  heading: "🌱 Laajenna-ja-rakenna-teoria",
+  text: "\"Laajenna-ja-rakenna-teoria\" osoittaa, miten positiiviset tunteet kuten kiitollisuus laajentavat ajattelumallejamme ja rakentavat henkisiä voimavaroja ajan myötä.\n\nPositiivinen psykologia asettaa kiitollisuuden yhdeksi tärkeimmistä vahvuuksista hyvään elämään."
+},
+{
+  heading: "⏳ Tottumisefekti",
+  text: "Aivoilla on luonnollinen taipumus tottua hyviin asioihin - tätä kutsutaan \"tottumisefektiksi\". Se mikä kerran tuotti iloa, muuttuu \"normaaliksi\".\n\nKiitollisuusharjoitus torjuu tätä auttamalla meitä tietoisesti huomaamaan ja arvostamaan hyvää - yhä uudelleen."
+},
+{
   heading: "✍️ Kiitollisuuspäiväkirja",
   text: "Yksinkertaisin harjoitus:\n\n1. Kirjoita joka ilta ylös 3 asiaa, joista olet kiitollinen\n2. Ole tarkka – mieluummin \"lämmin kahvikuppi aamulla\" kuin pelkkä \"kahvi\"\n3. Vaihtele – etsi uusia asioita, joita arvostaa\n4. Sisällytä sekä suuria että pieniä asioita\n5. Pohdi, miksi olet kiitollinen"
 },

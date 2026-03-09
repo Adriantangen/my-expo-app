@@ -2101,6 +2101,19 @@ gratitudePracticeContent: {
   heading: "📖 Siła wdzięczności",
   text: "Wdzięczność to coś więcej niż powiedzenie „dziękuję” — to sposób patrzenia na świat, który koncentruje się na tym, co dobre. Badania pokazują, że regularna praktyka wdzięczności może:\n\n• Zwiększać poczucie szczęścia\n• Poprawiać sen\n• Wzmacniać relacje\n• Zmniejszać stres\n• Poprawiać zdrowie fizyczne"
 },
+
+{
+  heading: "🔬 Co pokazują badania",
+  text: "Słynne badanie wykazało, że osoby prowadzące dziennik wdzięczności zgłaszały znacznie wyższą satysfakcję z życia.\n\nKiedy czujemy wdzięczność, mózg uwalnia dopaminę - hormon dobrego samopoczucia. Jednocześnie poziom hormonu stresu kortyzolu spada. Kora przedczołowa, która kontroluje podejmowanie decyzji i zachowania społeczne, jest silnie aktywowana.\n\nBadania pokazują również, że wdzięczni ludzie mają niższe ciśnienie krwi i lepsze zdrowie serca."
+},
+{
+  heading: "🌱 Teoria poszerzania i budowania",
+  text: "\"Teoria poszerzania i budowania\" pokazuje, jak pozytywne emocje takie jak wdzięczność poszerzają nasze wzorce myślenia i budują zasoby mentalne z czasem.\n\nPsychologia pozytywna umieszcza wdzięczność jako jedną z najważniejszych sił dla dobrego życia."
+},
+{
+  heading: "⏳ Adaptacja hedoniczna",
+  text: "Mózg ma naturalną tendencję do przyzwyczajania się do dobrych rzeczy - nazywa się to \"adaptacją hedoniczną\". To, co kiedyś przynosiło radość, staje się \"normalne\".\n\nPraktyka wdzięczności przeciwdziała temu, pomagając nam świadomie zauważać i doceniać to, co dobre - raz za razem."
+},
 {
   heading: "✍️ Dziennik wdzięczności",
   text: "Najprostsza praktyka:\n\n1. Każdego wieczoru zapisz 3 rzeczy, za które jesteś wdzięczna/wdzięczny\n2. Bądź konkretna/konkretny — „ciepła kawa rano” zamiast po prostu „kawa”\n3. Urozmaicaj — szukaj nowych rzeczy, które możesz docenić\n4. Uwzględniaj zarówno duże, jak i małe rzeczy\n5. Zastanów się, dlaczego jesteś za nie wdzięczna/wdzięczny"

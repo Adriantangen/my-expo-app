@@ -2096,6 +2096,19 @@ gratitudePracticeContent: {
   heading: "📖 Il potere della gratitudine",
   text: "La gratitudine è più che dire \"grazie\": è un modo di guardare il mondo che mette a fuoco ciò che c’è di buono. La ricerca mostra che una pratica regolare della gratitudine può:\n\n• Aumentare il livello di felicità\n• Migliorare il sonno\n• Rafforzare le relazioni\n• Ridurre lo stress\n• Migliorare la salute fisica"
 },
+
+{
+  heading: "🔬 Cosa mostra la ricerca",
+  text: "Un famoso studio ha mostrato che le persone che tenevano un diario della gratitudine riportavano una soddisfazione di vita significativamente più alta.\n\nQuando proviamo gratitudine, il cervello rilascia dopamina - un ormone del benessere. Allo stesso tempo, i livelli del cortisolo diminuiscono. La corteccia prefrontale, che controlla il processo decisionale e il comportamento sociale, si attiva fortemente.\n\nGli studi mostrano anche che le persone grate hanno una pressione sanguigna più bassa e una migliore salute cardiaca."
+},
+{
+  heading: "🌱 La teoria amplia-e-costruisci",
+  text: "La \"teoria amplia-e-costruisci\" mostra come le emozioni positive come la gratitudine espandono i nostri schemi di pensiero e costruiscono risorse mentali nel tempo.\n\nLa psicologia positiva pone la gratitudine come una delle forze più importanti per una buona vita."
+},
+{
+  heading: "⏳ Adattamento edonico",
+  text: "Il cervello ha una tendenza naturale ad abituarsi alle cose buone - questo si chiama \"adattamento edonico\". Ciò che una volta portava gioia diventa \"normale\".\n\nLa pratica della gratitudine contrasta questo aiutandoci a notare e apprezzare consapevolmente il buono - ancora e ancora."
+},
 {
   heading: "✍️ Diario della gratitudine",
   text: "La pratica più semplice:\n\n1. Ogni sera, scrivi 3 cose per cui sei grato/a\n2. Sii specifico/a: \"la tazza di caffè caldo di stamattina\" invece di solo \"caffè\"\n3. Varia: trova cose nuove da apprezzare\n4. Includi sia cose grandi sia piccole\n5. Rifletti sul perché ne sei grato/a"

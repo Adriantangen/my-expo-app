@@ -2102,6 +2102,19 @@ gratitudePracticeContent: {
   heading: "📖 De kracht van dankbaarheid",
   text: "Dankbaarheid is meer dan \"dank je\" zeggen – het is een manier om naar de wereld te kijken waarbij je je richt op het goede. Onderzoek laat zien dat een regelmatige dankbaarheidspraktijk kan:\n\n• Het geluksniveau verhogen\n• De slaap verbeteren\n• Relaties versterken\n• Stress verminderen\n• De lichamelijke gezondheid verbeteren"
 },
+
+{
+  heading: "🔬 Wat onderzoek laat zien",
+  text: "Een beroemde studie toonde aan dat mensen die een dankbaarheidsdagboek bijhielden significant hogere levenstevredenheid rapporteerden.\n\nWanneer we dankbaarheid voelen, maakt de hersenen dopamine vrij - een welzijnshormoon. Tegelijkertijd dalen de niveaus van het stresshormoon cortisol. De prefrontale cortex, die besluitvorming en sociaal gedrag regelt, wordt sterk geactiveerd.\n\nStudies tonen ook aan dat dankbare mensen lagere bloeddruk en betere hartgezondheid hebben."
+},
+{
+  heading: "🌱 De verbreden-en-opbouwen theorie",
+  text: "De \"verbreden-en-opbouwen theorie\" laat zien hoe positieve emoties zoals dankbaarheid onze denkpatronen verbreden en mentale hulpbronnen opbouwen na verloop van tijd.\n\nPositieve psychologie plaatst dankbaarheid als een van de belangrijkste krachten voor een goed leven."
+},
+{
+  heading: "⏳ Hedonische adaptatie",
+  text: "De hersenen hebben een natuurlijke neiging om aan goede dingen te wennen - dit heet \"hedonische adaptatie\". Wat ooit vreugde bracht, wordt \"normaal\".\n\nDankbaarheidspraktijk werkt dit tegen door ons te helpen bewust het goede op te merken en te waarderen - keer op keer."
+},
 {
   heading: "✍️ Dankbaarheidsdagboek",
   text: "De eenvoudigste oefening:\n\n1. Schrijf elke avond 3 dingen op waarvoor je dankbaar bent\n2. Wees specifiek – \"die warme kop koffie van vanochtend\" in plaats van alleen \"koffie\"\n3. Varieer – zoek nieuwe dingen om te waarderen\n4. Neem zowel grote als kleine dingen mee\n5. Sta stil bij waarom je dankbaar bent"

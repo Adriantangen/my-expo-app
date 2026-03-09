@@ -2101,6 +2101,18 @@ gratitudePracticeContent: {
   text: "Taknemmelighed er mere end at sige \"tak\" – det er en måde at se verden på, hvor man fokuserer på det gode. Forskning viser, at regelmæssig taknemmelighedspraksis kan:\n\n• Øge lykkefølelsen\n• Forbedre søvnen\n• Styrke relationer\n• Reducere stress\n• Forbedre den fysiske sundhed"
 },
 {
+  heading: "🔬 Hvad forskningen viser",
+  text: "En berømt undersøgelse viste, at personer der førte taknemlighedsdagbog rapporterede betydeligt højere livstilfredshed.\n\nNår vi føler taknemmelighed, frigiver hjernen dopamin - et velværehormon. Samtidig falder niveauerne af stresshormonet kortisol. Præfrontal cortex, der styrer beslutningstagning og social adfærd, aktiveres kraftigt.\n\nUndersøgelser viser også, at taknemmelige mennesker har lavere blodtryk og bedre hjertesundhed."
+},
+{
+  heading: "🌱 Udvid-og-byg-teorien",
+  text: "\"Udvid-og-byg-teorien\" viser, hvordan positive følelser som taknemmelighed udvider vores tankemønstre og opbygger mentale ressourcer over tid.\n\nPositiv psykologi placerer taknemmelighed som en af de vigtigste styrker for et godt liv."
+},
+{
+  heading: "⏳ Hedonisk tilpasning",
+  text: "Hjernen har en naturlig tendens til at vænne sig til gode ting - dette kaldes \"hedonisk tilpasning\". Det der engang bragte glæde, bliver \"normalt\".\n\nTaknemlighedspraksis modvirker dette ved at hjælpe os med bevidst at lægge mærke til og værdsætte det gode - igen og igen."
+},
+{
   heading: "✍️ Taknemmelighedsdagbog",
   text: "Den enkleste praksis:\n\n1. Hver aften: skriv 3 ting ned, du er taknemmelig for\n2. Vær specifik – \"den varme kop kaffe i morges\" frem for bare \"kaffe\"\n3. Variér – find nye ting at værdsætte\n4. Medtag både store og små ting\n5. Reflektér over, hvorfor du er taknemmelig"
 },

@@ -2101,6 +2101,19 @@ gratitudePracticeContent: {
   heading: "📖 Die Kraft der Dankbarkeit",
   text: "Dankbarkeit ist mehr als nur \"Danke\" zu sagen – sie ist eine Art, die Welt zu betrachten, bei der das Gute im Fokus steht. Studien zeigen, dass eine regelmäßige Dankbarkeitspraxis:\n\n• das Glücksempfinden steigern kann\n• den Schlaf verbessern kann\n• Beziehungen stärken kann\n• Stress reduzieren kann\n• die körperliche Gesundheit verbessern kann"
 },
+
+{
+  heading: "🔬 Was die Forschung zeigt",
+  text: "Eine berühmte Studie zeigte, dass Menschen, die ein Dankbarkeitstagebuch führten, deutlich höhere Lebenszufriedenheit berichteten.\n\nWenn wir Dankbarkeit empfinden, setzt das Gehirn Dopamin frei - ein Wohlfühlhormon. Gleichzeitig sinken die Werte des Stresshormons Cortisol. Der präfrontale Cortex, der Entscheidungsfindung und soziales Verhalten steuert, wird stark aktiviert.\n\nStudien zeigen auch, dass dankbare Menschen niedrigeren Blutdruck und bessere Herzgesundheit haben."
+},
+{
+  heading: "🌱 Die Erweitern-und-Aufbauen-Theorie",
+  text: "Die \"Erweitern-und-Aufbauen-Theorie\" zeigt, wie positive Emotionen wie Dankbarkeit unsere Denkmuster erweitern und mentale Ressourcen aufbauen.\n\nPositive Psychologie stellt Dankbarkeit als eine der wichtigsten Stärken für ein gutes Leben dar."
+},
+{
+  heading: "⏳ Hedonische Anpassung",
+  text: "Das Gehirn hat eine natürliche Tendenz, sich an gute Dinge zu gewöhnen - das nennt man \"hedonische Anpassung\". Was einst Freude brachte, wird \"normal\".\n\nDankbarkeitspraxis wirkt dem entgegen, indem sie uns hilft, das Gute bewusst zu bemerken und zu schätzen - immer wieder."
+},
 {
   heading: "✍️ Dankbarkeitstagebuch",
   text: "Die einfachste Übung:\n\n1. Schreibe jeden Abend 3 Dinge auf, für die du dankbar bist\n2. Sei konkret – „die warme Tasse Kaffee heute Morgen“ statt nur „Kaffee“\n3. Sorge für Abwechslung – finde neue Dinge, die du wertschätzen kannst\n4. Beziehe sowohl große als auch kleine Dinge ein\n5. Reflektiere darüber, warum du dankbar bist"

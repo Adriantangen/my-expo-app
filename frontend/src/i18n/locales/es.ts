@@ -2101,6 +2101,19 @@ gratitudePracticeContent: {
   heading: "📖 El poder de la gratitud",
   text: "La gratitud es más que decir \"gracias\": es una manera de mirar el mundo que pone el foco en lo bueno. La investigación muestra que una práctica regular de gratitud puede:\n\n• Aumentar el nivel de felicidad\n• Mejorar el sueño\n• Fortalecer las relaciones\n• Reducir el estrés\n• Mejorar la salud física"
 },
+
+{
+  heading: "🔬 Qué muestra la investigación",
+  text: "Un famoso estudio mostró que las personas que llevaban un diario de gratitud reportaban una satisfacción de vida significativamente mayor.\n\nCuando sentimos gratitud, el cerebro libera dopamina - una hormona del bienestar. Al mismo tiempo, los niveles de la hormona del estrés cortisol disminuyen. La corteza prefrontal, que controla la toma de decisiones y el comportamiento social, se activa fuertemente.\n\nLos estudios también muestran que las personas agradecidas tienen menor presión arterial y mejor salud cardíaca."
+},
+{
+  heading: "🌱 La teoría ampliar y construir",
+  text: "La \"teoría ampliar y construir\" muestra cómo las emociones positivas como la gratitud expanden nuestros patrones de pensamiento y construyen recursos mentales con el tiempo.\n\nLa psicología positiva coloca la gratitud como una de las fortalezas más importantes para una buena vida."
+},
+{
+  heading: "⏳ Adaptación hedónica",
+  text: "El cerebro tiene una tendencia natural a acostumbrarse a las cosas buenas - esto se llama \"adaptación hedónica\". Lo que antes traía alegría se vuelve \"normal\".\n\nLa práctica de gratitud contrarresta esto ayudándonos a notar y apreciar conscientemente lo bueno - una y otra vez."
+},
 {
   heading: "✍️ Diario de gratitud",
   text: "La práctica más sencilla:\n\n1. Cada noche, anota 3 cosas por las que te sientas agradecida\n2. Sé específica: \"la taza de café caliente de esta mañana\" en lugar de solo \"café\"\n3. Varía: encuentra cosas nuevas que valorar\n4. Incluye tanto cosas grandes como pequeñas\n5. Reflexiona sobre por qué te sientes agradecida"

@@ -2100,6 +2100,19 @@ gratitudePracticeContent: {
   heading: "📖 Le pouvoir de la gratitude",
   text: "La gratitude, c’est plus que dire « merci » — c’est une manière de regarder le monde en se concentrant sur ce qui va bien. Les recherches montrent qu’une pratique régulière de la gratitude peut :\n\n• Augmenter le niveau de bonheur\n• Améliorer le sommeil\n• Renforcer les relations\n• Réduire le stress\n• Améliorer la santé physique"
 },
+
+{
+  heading: "🔬 Ce que montre la recherche",
+  text: "Une étude célèbre a montré que les personnes qui tenaient un journal de gratitude rapportaient une satisfaction de vie significativement plus élevée.\n\nQuand nous ressentons de la gratitude, le cerveau libère de la dopamine - une hormone du bien-être. En même temps, les niveaux de cortisol diminuent. Le cortex préfrontal, qui contrôle la prise de décision et le comportement social, est fortement activé.\n\nLes études montrent également que les personnes reconnaissantes ont une tension artérielle plus basse et une meilleure santé cardiaque."
+},
+{
+  heading: "🌱 La théorie élargir-et-construire",
+  text: "La \"théorie élargir-et-construire\" montre comment les émotions positives comme la gratitude élargissent nos schémas de pensée et construisent des ressources mentales au fil du temps.\n\nLa psychologie positive place la gratitude comme une des forces les plus importantes pour une bonne vie."
+},
+{
+  heading: "⏳ Adaptation hédonique",
+  text: "Le cerveau a une tendance naturelle à s habituer aux bonnes choses - cela s appelle \"adaptation hédonique\". Ce qui apportait autrefois de la joie devient \"normal\".\n\nLa pratique de la gratitude contrecarre cela en nous aidant à remarquer et apprécier consciemment le bon - encore et encore."
+},
 {
   heading: "✍️ Journal de gratitude",
   text: "La pratique la plus simple :\n\n1. Chaque soir, note 3 choses pour lesquelles tu éprouves de la gratitude\n2. Sois précise — « la tasse de café chaud de ce matin » plutôt que simplement « le café »\n3. Varie — trouve de nouvelles choses à apprécier\n4. Inclue aussi bien les grandes que les petites choses\n5. Réfléchis à la raison pour laquelle tu es reconnaissante"
