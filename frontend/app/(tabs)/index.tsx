@@ -564,6 +564,7 @@ const styles = StyleSheet.create({
   profileAvatarText: {
     fontSize: typography.sizes.xl,
     fontWeight: typography.weights.bold,
+    color: '#FFFFFF',
   },
   mainCard: {
     backgroundColor: colors.background.card,
