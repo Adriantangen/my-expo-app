@@ -1,10 +1,14 @@
 # Mindary - Mental Health App PRD
 
-## CHANGELOG (2026-12-XX)
-- **IMPROVED**: Takknemlighetsquiz - Byttet ut alle spørsmål med faglige, forskningsbaserte spørsmål
-  - 20 nye spørsmål per språk (260 totalt)
-  - Spørsmål dekker: Forskere (Emmons, Fredrickson, Seligman), nevrobiologi (dopamin, kortisol), psykologiske teorier (broaden-and-build, hedonisk tilpasning), måleinstrumenter (GQ-6)
-  - Alle 13 språk oppdatert: NO, EN, FI, IT, NL, AR, SV, DA, DE, ES, FR, PL, RU
+## CHANGELOG (2026-12-09)
+- **COMPLETED**: Full translation of gratitude content to all 13 languages:
+  - Quiz: 8 research-based questions per language (104 total new questions)
+  - Understanding section: 3 new theory sections per language
+  - Topics: dopamine, cortisol, prefrontal cortex, hedonic adaptation, broaden-and-build theory, positive psychology
+  - No researcher names or years - only theory
+- **COMPLETED**: chatWithMindary translated to all 13 languages
+- **COMPLETED**: Quiz results page translated to all 13 languages
+- **FIXED**: Norwegian phrasing "Når som helst passer deg" → "Når det passer deg"
 
 ## CHANGELOG (2026-03-08)
 - **FIXED**: Bakgrunnsmusikk - Erstattet alle 12 spor med beroligende meditasjonsmusikk fra Audionautix
