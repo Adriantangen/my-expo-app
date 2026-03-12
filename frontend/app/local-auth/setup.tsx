@@ -120,7 +120,6 @@ export default function SetupScreen() {
       <View style={styles.languageHeader}>
         <Ionicons name="language" size={40} color="#4A7C59" />
         <Text style={styles.stepTitle}>Choose your language</Text>
-        <Text style={styles.stepSubtitle}>Velg ditt språk</Text>
       </View>
       
       <ScrollView style={styles.languageList} showsVerticalScrollIndicator={true}>
