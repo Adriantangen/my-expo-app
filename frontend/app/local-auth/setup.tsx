@@ -17,10 +17,13 @@ import {
   Alert,
   Image,
   Dimensions,
+  FlatList,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useLocalAuth } from '../../src/context/LocalAuthContext';
+import { useLanguage } from '../../src/context/LanguageContext';
+import { LANGUAGES } from '../../src/i18n/locales';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useFonts, AmaticSC_700Bold } from '@expo-google-fonts/amatic-sc';
 import { useRouter } from 'expo-router';
@@ -32,6 +35,7 @@ export default function SetupScreen() {
   const { setupAccount } = useLocalAuth();
   const router = useRouter();
   const { t } = useTranslation();
+  const { language, setLanguage } = useLanguage();
   
   const [step, setStep] = useState(1);
   const [name, setName] = useState('');
@@ -47,27 +51,32 @@ export default function SetupScreen() {
     AmaticSC_700Bold,
   });
 
+  const handleSelectLanguage = async (langCode: string) => {
+    await setLanguage(langCode);
+    setStep(2);
+  };
+
   const handleNext = () => {
-    if (step === 1) {
+    if (step === 2) {
       if (!name.trim()) {
         Alert.alert(t('commonError'), t('setupErrorEnterName'));
         return;
       }
-      setStep(2);
-    } else if (step === 2) {
+      setStep(3);
+    } else if (step === 3) {
       if (pin.length !== 6) {
         Alert.alert(t('commonError'), t('setupErrorPin6Digits'));
         return;
       }
-      setStep(3);
-    } else if (step === 3) {
+      setStep(4);
+    } else if (step === 4) {
       if (pin !== confirmPin) {
         Alert.alert(t('commonError'), t('setupErrorPinMismatch'));
         setConfirmPin('');
         return;
       }
       // Gå direkte til sikkerhetsspørsmål (hopp over biometri)
-      setStep(4);
+      setStep(5);
     }
   };
 
@@ -105,7 +114,41 @@ export default function SetupScreen() {
     }
   };
 
+  // Språkvelger - Steg 1
   const renderStep1 = () => (
+    <View style={styles.stepContainer}>
+      <View style={styles.languageHeader}>
+        <Ionicons name="language" size={40} color="#4A7C59" />
+        <Text style={styles.stepTitle}>Choose your language</Text>
+        <Text style={styles.stepSubtitle}>Velg ditt språk</Text>
+      </View>
+      
+      <FlatList
+        data={LANGUAGES}
+        keyExtractor={(item) => item.code}
+        scrollEnabled={false}
+        renderItem={({ item }) => (
+          <TouchableOpacity
+            style={[
+              styles.languageItem,
+              language === item.code && styles.languageItemSelected,
+            ]}
+            onPress={() => handleSelectLanguage(item.code)}
+          >
+            <Text style={styles.languageItemText}>
+              {item.flag}  {item.name}
+            </Text>
+            {language === item.code && (
+              <Ionicons name="checkmark-circle" size={22} color="#4A7C59" />
+            )}
+          </TouchableOpacity>
+        )}
+        style={styles.languageList}
+      />
+    </View>
+  );
+
+  const renderStep2 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>{t('setupWhatIsYourName')}</Text>
       <Text style={styles.stepSubtitle}>{t('setupNameUsedLocally')}</Text>
@@ -131,7 +174,7 @@ export default function SetupScreen() {
     </View>
   );
 
-  const renderStep2 = () => (
+  const renderStep3 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>{t('setupChoosePin')}</Text>
       <Text style={styles.stepSubtitle}>{t('setupChoose6DigitPin')}</Text>
@@ -164,7 +207,7 @@ export default function SetupScreen() {
     </View>
   );
 
-  const renderStep3 = () => (
+  const renderStep4 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>{t('setupConfirmPin')}</Text>
       <Text style={styles.stepSubtitle}>{t('setupEnterPinAgain')}</Text>
@@ -197,7 +240,7 @@ export default function SetupScreen() {
     </View>
   );
 
-  const renderStep4 = () => (
+  const renderStep5 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>{t('setupSecurityQuestion')}</Text>
       <Text style={styles.stepSubtitle}>
@@ -274,9 +317,9 @@ export default function SetupScreen() {
               </Text>
             </View>
             
-            {/* Progress dots - nå bare 4 steg */}
+            {/* Progress dots - nå 5 steg */}
             <View style={styles.progressContainer}>
-              {[1, 2, 3, 4].map((s) => (
+              {[1, 2, 3, 4, 5].map((s) => (
                 <View 
                   key={s} 
                   style={[
@@ -293,6 +336,7 @@ export default function SetupScreen() {
             {step === 2 && renderStep2()}
             {step === 3 && renderStep3()}
             {step === 4 && renderStep4()}
+            {step === 5 && renderStep5()}
             
             {/* Back button */}
             {step > 1 && (
@@ -624,5 +668,33 @@ const styles = StyleSheet.create({
     fontSize: 12,
     color: '#4A7C59',
     flex: 1,
+  },
+  // Language selector styles
+  languageHeader: {
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  languageList: {
+    width: '100%',
+    maxHeight: 400,
+  },
+  languageItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingVertical: 14,
+    paddingHorizontal: 16,
+    borderRadius: 12,
+    marginBottom: 8,
+    backgroundColor: '#F5F5F5',
+  },
+  languageItemSelected: {
+    backgroundColor: '#E8F5E9',
+    borderWidth: 2,
+    borderColor: '#4A7C59',
+  },
+  languageItemText: {
+    fontSize: 16,
+    color: '#333',
   },
 });

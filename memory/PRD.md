@@ -1,6 +1,10 @@
 # Mindary - Mental Health App PRD
 
 ## CHANGELOG (2026-12-10)
+- **ADDED**: Språkvelger som første steg i onboarding
+  - Brukere kan velge mellom 13 språk før de starter oppsett
+  - Språket lagres og brukes umiddelbart
+  - Onboarding har nå 5 steg: Språk → Navn → PIN → Bekreft PIN → Sikkerhetsspørsmål
 - **FIXED**: Android API-nivå konfigurert korrekt
   - `minSdkVersion: 26` (Android 8.0) - Støtter 95%+ av enheter + biometriske funksjoner
   - `targetSdkVersion: 35` (Android 15) - Oppfyller Play Store-krav
