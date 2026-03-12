@@ -17,7 +17,6 @@ import {
   Alert,
   Image,
   Dimensions,
-  FlatList,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
@@ -123,12 +122,10 @@ export default function SetupScreen() {
         <Text style={styles.stepSubtitle}>Velg ditt språk</Text>
       </View>
       
-      <FlatList
-        data={LANGUAGES}
-        keyExtractor={(item) => item.code}
-        scrollEnabled={false}
-        renderItem={({ item }) => (
+      <ScrollView style={styles.languageList} showsVerticalScrollIndicator={true}>
+        {LANGUAGES.map((item) => (
           <TouchableOpacity
+            key={item.code}
             style={[
               styles.languageItem,
               language === item.code && styles.languageItemSelected,
@@ -142,9 +139,8 @@ export default function SetupScreen() {
               <Ionicons name="checkmark-circle" size={22} color="#4A7C59" />
             )}
           </TouchableOpacity>
-        )}
-        style={styles.languageList}
-      />
+        ))}
+      </ScrollView>
     </View>
   );
 
