@@ -115,14 +115,18 @@ export default function SetupScreen() {
 
   // Språkvelger - Steg 1
   const renderStep1 = () => (
-    <View style={styles.stepContainer}>
+    <View style={[styles.stepContainer, styles.languageStepContainer]}>
       <View style={styles.languageHeader}>
         <Ionicons name="language" size={40} color="#4A7C59" />
         <Text style={styles.stepTitle}>Choose your language</Text>
         <Text style={styles.stepSubtitle}>Velg ditt språk</Text>
       </View>
       
-      <ScrollView style={styles.languageList} showsVerticalScrollIndicator={true}>
+      <ScrollView 
+        style={styles.languageList} 
+        showsVerticalScrollIndicator={true}
+        nestedScrollEnabled={true}
+      >
         {LANGUAGES.map((item) => (
           <TouchableOpacity
             key={item.code}
@@ -421,6 +425,10 @@ const styles = StyleSheet.create({
     elevation: 5,
     alignItems: 'center',
   },
+  languageStepContainer: {
+    maxHeight: '80%',
+    flex: 0,
+  },
   stepTitle: {
     fontSize: 24,
     fontWeight: '700',
@@ -672,7 +680,7 @@ const styles = StyleSheet.create({
   },
   languageList: {
     width: '100%',
-    maxHeight: 400,
+    maxHeight: 450,
   },
   languageItem: {
     flexDirection: 'row',
