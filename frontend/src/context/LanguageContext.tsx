@@ -62,9 +62,13 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   };
 
   const setLanguage = useCallback(async (lang: string) => {
-    await switchLanguage(lang);
+    // Lagre språket først
     await AsyncStorage.setItem('preferred_language', lang);
     
+    // Bytt språk i appen
+    await switchLanguage(lang);
+    
+    // Oppdater brukerprofilen hvis bruker finnes
     if (user) {
       try {
         await updateProfile({ language: lang });
