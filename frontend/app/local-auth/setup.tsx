@@ -89,7 +89,7 @@ export default function SetupScreen() {
     
     try {
       setLoading(true);
-      console.log('Starting setup...', { name: name.trim(), pin: pin.length });
+      console.log('Starting setup...', { name: name.trim(), pin: pin.length, language });
       
       // Lagre sikkerhetsspørsmål (kun ett nå)
       const securityData = {
@@ -99,8 +99,8 @@ export default function SetupScreen() {
         a2: '',
       };
       
-      // Biometri er alltid false nå
-      await setupAccount(name.trim(), pin, false, securityData);
+      // Biometri er alltid false nå, send med valgt språk
+      await setupAccount(name.trim(), pin, false, securityData, language);
       console.log('Setup complete! Navigating to main app...');
       router.replace('/(tabs)');
     } catch (error) {
