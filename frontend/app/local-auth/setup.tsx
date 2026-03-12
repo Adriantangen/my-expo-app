@@ -52,11 +52,13 @@ export default function SetupScreen() {
 
   const handleSelectLanguage = async (langCode: string) => {
     await setLanguage(langCode);
-    setStep(2);
   };
 
   const handleNext = () => {
-    if (step === 2) {
+    if (step === 1) {
+      // Språk er allerede valgt, gå videre
+      setStep(2);
+    } else if (step === 2) {
       if (!name.trim()) {
         Alert.alert(t('commonError'), t('setupErrorEnterName'));
         return;
@@ -121,7 +123,7 @@ export default function SetupScreen() {
         <Text style={styles.stepSubtitle}>Velg ditt språk</Text>
       </View>
       
-      <View style={styles.languageGrid}>
+      <ScrollView style={styles.languageList} showsVerticalScrollIndicator={true}>
         {LANGUAGES.map((item) => (
           <TouchableOpacity
             key={item.code}
@@ -134,11 +136,19 @@ export default function SetupScreen() {
             <Text style={styles.languageFlag}>{item.flag}</Text>
             <Text style={styles.languageName}>{item.name}</Text>
             {language === item.code && (
-              <Ionicons name="checkmark-circle" size={18} color="#4A7C59" style={styles.languageCheck} />
+              <Ionicons name="checkmark-circle" size={20} color="#4A7C59" />
             )}
           </TouchableOpacity>
         ))}
-      </View>
+      </ScrollView>
+      
+      <TouchableOpacity 
+        style={styles.nextButton}
+        onPress={handleNext}
+      >
+        <Text style={styles.nextButtonText}>{t('commonNext')}</Text>
+        <Ionicons name="arrow-forward" size={20} color="#fff" />
+      </TouchableOpacity>
     </View>
   );
 
@@ -672,22 +682,19 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 16,
   },
-  languageGrid: {
+  languageList: {
     width: '100%',
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    justifyContent: 'space-between',
-    gap: 8,
+    maxHeight: 300,
+    marginBottom: 16,
   },
   languageItem: {
-    width: '48%',
     flexDirection: 'row',
     alignItems: 'center',
-    paddingVertical: 12,
-    paddingHorizontal: 10,
+    paddingVertical: 14,
+    paddingHorizontal: 16,
     borderRadius: 10,
     backgroundColor: '#F5F5F5',
-    marginBottom: 4,
+    marginBottom: 8,
   },
   languageItemSelected: {
     backgroundColor: '#E8F5E9',
@@ -695,15 +702,12 @@ const styles = StyleSheet.create({
     borderColor: '#4A7C59',
   },
   languageFlag: {
-    fontSize: 20,
-    marginRight: 8,
+    fontSize: 24,
+    marginRight: 12,
   },
   languageName: {
-    fontSize: 13,
+    fontSize: 16,
     color: '#333',
     flex: 1,
-  },
-  languageCheck: {
-    marginLeft: 4,
   },
 });
