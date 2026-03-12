@@ -74,7 +74,6 @@ export default function SetupScreen() {
         setConfirmPin('');
         return;
       }
-      // Gå direkte til sikkerhetsspørsmål (hopp over biometri)
       setStep(5);
     }
   };
@@ -113,20 +112,16 @@ export default function SetupScreen() {
     }
   };
 
-  // Språkvelger - Steg 1
+  // Steg 1: Språkvelger
   const renderStep1 = () => (
-    <View style={[styles.stepContainer, styles.languageStepContainer]}>
+    <View style={styles.stepContainer}>
       <View style={styles.languageHeader}>
         <Ionicons name="language" size={40} color="#4A7C59" />
         <Text style={styles.stepTitle}>Choose your language</Text>
         <Text style={styles.stepSubtitle}>Velg ditt språk</Text>
       </View>
       
-      <ScrollView 
-        style={styles.languageList} 
-        showsVerticalScrollIndicator={true}
-        nestedScrollEnabled={true}
-      >
+      <View style={styles.languageGrid}>
         {LANGUAGES.map((item) => (
           <TouchableOpacity
             key={item.code}
@@ -136,18 +131,18 @@ export default function SetupScreen() {
             ]}
             onPress={() => handleSelectLanguage(item.code)}
           >
-            <Text style={styles.languageItemText}>
-              {item.flag}  {item.name}
-            </Text>
+            <Text style={styles.languageFlag}>{item.flag}</Text>
+            <Text style={styles.languageName}>{item.name}</Text>
             {language === item.code && (
-              <Ionicons name="checkmark-circle" size={22} color="#4A7C59" />
+              <Ionicons name="checkmark-circle" size={18} color="#4A7C59" style={styles.languageCheck} />
             )}
           </TouchableOpacity>
         ))}
-      </ScrollView>
+      </View>
     </View>
   );
 
+  // Steg 2: Navn
   const renderStep2 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>{t('setupWhatIsYourName')}</Text>
@@ -174,6 +169,7 @@ export default function SetupScreen() {
     </View>
   );
 
+  // Steg 3: PIN
   const renderStep3 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>{t('setupChoosePin')}</Text>
@@ -207,6 +203,7 @@ export default function SetupScreen() {
     </View>
   );
 
+  // Steg 4: Bekreft PIN
   const renderStep4 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>{t('setupConfirmPin')}</Text>
@@ -240,6 +237,7 @@ export default function SetupScreen() {
     </View>
   );
 
+  // Steg 5: Sikkerhetsspørsmål
   const renderStep5 = () => (
     <View style={styles.stepContainer}>
       <Text style={styles.stepTitle}>{t('setupSecurityQuestion')}</Text>
@@ -424,10 +422,6 @@ const styles = StyleSheet.create({
     shadowRadius: 12,
     elevation: 5,
     alignItems: 'center',
-  },
-  languageStepContainer: {
-    maxHeight: '80%',
-    flex: 0,
   },
   stepTitle: {
     fontSize: 24,
@@ -673,32 +667,43 @@ const styles = StyleSheet.create({
     color: '#4A7C59',
     flex: 1,
   },
-  // Language selector styles
+  // Språkvelger stiler
   languageHeader: {
     alignItems: 'center',
-    marginBottom: 20,
+    marginBottom: 16,
   },
-  languageList: {
+  languageGrid: {
     width: '100%',
-    maxHeight: 450,
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+    gap: 8,
   },
   languageItem: {
+    width: '48%',
     flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingVertical: 14,
-    paddingHorizontal: 16,
-    borderRadius: 12,
-    marginBottom: 8,
+    paddingVertical: 12,
+    paddingHorizontal: 10,
+    borderRadius: 10,
     backgroundColor: '#F5F5F5',
+    marginBottom: 4,
   },
   languageItemSelected: {
     backgroundColor: '#E8F5E9',
     borderWidth: 2,
     borderColor: '#4A7C59',
   },
-  languageItemText: {
-    fontSize: 16,
+  languageFlag: {
+    fontSize: 20,
+    marginRight: 8,
+  },
+  languageName: {
+    fontSize: 13,
     color: '#333',
+    flex: 1,
+  },
+  languageCheck: {
+    marginLeft: 4,
   },
 });
