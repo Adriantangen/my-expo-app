@@ -686,6 +686,7 @@ const styles = StyleSheet.create({
     width: '100%',
     maxHeight: 300,
     marginBottom: 16,
+    paddingRight: 8,
   },
   languageItem: {
     flexDirection: 'row',
@@ -695,6 +696,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     backgroundColor: '#F5F5F5',
     marginBottom: 8,
+    marginRight: 4,
   },
   languageItemSelected: {
     backgroundColor: '#E8F5E9',
