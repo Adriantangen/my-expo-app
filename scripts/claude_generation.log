@@ -1,0 +1,8 @@
+[1/29] thoughtPatterns/it (40 questions)...
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm._turn_on_debug()'.
+
+Error: Failed to generate chat completion: litellm.BadGatewayError: BadGatewayError: OpenAIException - Error code: 502
+  ✗ Failed
+[2/29] thoughtPatterns/fi (40 questions)...
